@@ -1,47 +1,53 @@
 # Simulado PRF
 
-Site pessoal de itens Certo/Errado no estilo Cebraspe, separados pelas matérias do edital da PRF. O menu tem **Questões**, **Cartão-resposta** e **Desempenho**. A tela **Importar** só aparece no menu enquanto o banco está vazio; depois da carga inicial, ela fica no botão **Importar lote novo**, no fim do Desempenho.
+Site pessoal de itens Certo/Errado no estilo Cebraspe, separados pelas matérias do edital da PRF. O menu tem **Questões**, **Cartão-resposta** e **Desempenho**.
 
-O site funciona de dois jeitos e escolhe sozinho:
+## Como funciona
 
-- **Com banco** (recomendado): questões, respostas e votos ficam num Postgres ligado à Vercel. O histórico é o mesmo no celular e no computador.
-- **Sem banco**: lê os arquivos `questoes/*.json` e guarda o histórico só no navegador. É o que acontece antes de você configurar o banco.
+- **As questões moram no repositório**, em `questoes/*.json`. A cada `git push`, a Vercel publica o site e, durante a publicação, o script `ferramentas/sincronizar.mjs` atualiza o banco: cria as tabelas que faltarem, grava as questões novas e aplica as correções feitas nos arquivos. Ele nunca apaga questões, respostas nem votos.
+- **Suas respostas e votos ficam no banco** (Postgres da Neon, ligado à Vercel). O histórico é o mesmo no celular e no computador.
+- **Sem banco, o site continua funcionando:** ele lê os arquivos e guarda o histórico só no navegador. A linha abaixo do título mostra qual modo está ativo.
 
-A linha abaixo do título mostra qual modo está ativo.
+Não há nada para fazer pelo site: não existe tela de importação nem senha.
 
 ## Ligar o banco (uma vez só)
 
-1. **Suba os arquivos novos** (`api/`, `db/`, `package.json`, `.gitignore`) com `git add .`, `git commit` e `git push`.
-2. **Crie o banco pela Vercel:** abra o projeto Quiz → aba **Storage** → **Create Database** → escolha **Neon** (Postgres) no plano gratuito → conecte ao projeto. A Vercel cria sozinha a variável `DATABASE_URL`.
-3. **Crie as tabelas:** no banco recém-criado, abra o **SQL Editor** da Neon, cole o conteúdo de `db/schema.sql` e rode. Pode rodar de novo sem problema: o script não apaga nada.
-4. **Crie a chave de importação:** no projeto da Vercel → **Settings** → **Environment Variables** → adicione `ADMIN_KEY` com uma senha longa que só você saiba. Depois faça um **Redeploy** para as variáveis valerem.
-5. **Carga inicial:** abra o site. Enquanto o banco estiver vazio, a tela de Questões mostra o botão **Fazer a carga inicial**. Toque nele, digite a chave e clique em **Carga inicial**. As 716 questões entram no banco e o Importar sai do menu.
+1. Na Vercel, abra o projeto → **Storage** → **Create Database** → **Neon** (plano Free) → conecte ao projeto, com **Custom Prefix** em branco. A Vercel cria a variável `DATABASE_URL` sozinha.
+2. Faça `git push`. Na publicação, o script cria as tabelas e grava as questões. Cerca de um minuto depois, a linha abaixo do título diz “Conectado ao banco de dados”.
 
-Pronto: a linha abaixo do título passa a dizer “Conectado ao banco de dados”.
+Rodar o `db/schema.sql` à mão não é mais necessário (o script faz isso), mas também não atrapalha.
 
 O histórico que estiver só no navegador não é copiado para o banco.
-
-## Segurança
-
-- O endereço do banco (`DATABASE_URL`) e a `ADMIN_KEY` ficam só nas variáveis de ambiente da Vercel. Nunca coloque esses valores no código nem no GitHub; o `.gitignore` já bloqueia arquivos `.env`.
-- Responder e votar não pedem senha, por escolha sua (uso pessoal, sem compartilhar o endereço). Quem tiver o endereço do site pode responder questões em seu nome.
-- Importar exige a `ADMIN_KEY`. A API não tem nenhuma rota para alterar ou apagar questões.
 
 ## Pedir mais questões
 
 1. Resolva, vote “Fácil” ou “Difícil” e marque “Gabarito suspeito” quando algo não bater.
 2. Em **Desempenho**, toque em **Copiar desempenho** e cole no chat do Claude.
-3. Peça ao Claude o próximo lote. A mistura é: 40% para temas que você errou ou votou difícil, 10% para temas votados fácil e 50% pelo padrão da banca.
-4. O lote chega em `novos/<matéria>.json`. No fim do **Desempenho**, toque em **Importar lote novo** e escolha esses arquivos. Questões novas nunca apagam as antigas.
+3. O Claude acrescenta o lote aos arquivos de `questoes/` (40% para temas que você errou ou votou difícil, 10% para os votados fácil e 50% pelo padrão da banca).
+4. Você faz `git add .`, `git commit -m "lote novo"` e `git push`. Pronto: a publicação grava o lote no banco.
+
+## Se a publicação falhar
+
+O site continua na versão anterior. Abra a publicação na Vercel (**Deployments** → a última, com status de erro) e veja as linhas que começam com `[banco]`:
+
+- “Questões com problema; nada foi gravado”: algum item dos arquivos está incompleto. A mensagem diz qual.
+- “Falha ao sincronizar”: o banco não respondeu. Tente publicar de novo mais tarde (na Vercel, **Redeploy**).
+
+## Segurança
+
+- O endereço do banco fica só nas variáveis de ambiente da Vercel. Nunca coloque no código, no GitHub nem em prints.
+- Responder e votar não pedem senha, por escolha sua (uso pessoal, sem compartilhar o endereço). Quem tiver o endereço do site pode responder questões em seu nome.
+- A API não tem nenhuma rota que altere ou apague questões: elas só mudam pelos arquivos do repositório.
+- Só a publicação de produção mexe no banco; publicações de teste (preview) não.
 
 ## Estrutura
 
 - `index.html`: o site inteiro (HTML, CSS e JS).
-- `api/`: funções da Vercel (`materias`, `questoes`, `responder`, `votar`, `desempenho`, `importar`).
+- `api/`: funções da Vercel (`materias`, `questoes`, `responder`, `votar`, `desempenho`).
+- `vercel.json`: roda a sincronização a cada publicação e faz a API rodar em São Paulo (`gru1`), na mesma região do banco.
 - `db/schema.sql`: tabelas `materias`, `questoes`, `respostas` e `votos`.
-- `vercel.json`: faz as funções da API rodarem em São Paulo (`gru1`), na mesma região do banco.
-- `questoes/`: um JSON por matéria e o `indice.json`, usados na carga inicial e no modo sem banco.
-- `ferramentas/`: `indexar.py` (valida o banco de arquivos e refaz o índice) e `acrescentar.py` (junta um lote novo aos arquivos, sem apagar nada).
+- `questoes/`: um JSON por matéria e o `indice.json`. É a fonte das questões.
+- `ferramentas/`: `sincronizar.mjs` (atualiza o banco na publicação), `indexar.py` (valida os arquivos e refaz o índice) e `acrescentar.py` (junta um lote novo aos arquivos, sem apagar nada).
 - `skills/`: as regras do projeto (`simulado-prf`) e os padrões da banca (`padroes-cebraspe`).
 
 ## Testar no computador

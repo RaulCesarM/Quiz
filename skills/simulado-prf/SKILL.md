@@ -13,12 +13,13 @@ Para escrever os itens, siga também a skill **padroes-cebraspe** (mecânicas da
 
 - **Uso pessoal, custo zero.** Hospedagem no plano gratuito (Hobby) da Vercel, com o endereço `.vercel.app`; o plano é só para uso não comercial. Cloudflare Pages é a alternativa. Se um dia virar produto pago, a Vercel exige o plano Pro.
 - **Banco de dados na Vercel (decidido em 2026-12-07).** Postgres da Neon, conectado pelo Marketplace da Vercel, com funções em `api/` (driver `@neondatabase/serverless`). Tabelas: `materias`, `questoes`, `respostas` (uma linha por tentativa), `votos` (um registro por questão) e a view `ultimo_resultado`. Questões, respostas e votos ficam no banco.
-- **Sem login, por escolha do usuário:** uso pessoal, endereço não compartilhado. Responder e votar são abertos; só importar questões exige o cabeçalho `x-chave-admin` igual à variável `ADMIN_KEY`. Não existe rota para alterar nem apagar questões.
+- **O repositório é a fonte das questões (decidido em 2026-12-07):** o usuário não quer fazer nada pelo site. A cada publicação de produção, o `buildCommand` do `vercel.json` roda `ferramentas/sincronizar.mjs`, que confere todos os arquivos (se algum item tiver problema, não grava nada e a publicação falha), cria as tabelas que faltarem a partir do `db/schema.sql` e faz upsert das questões: insere as novas e atualiza só as que mudaram nos arquivos. Nunca apaga questões, respostas nem votos. Publicações de preview não mexem no banco. Não existe tela de importação, senha de importação nem rota da API que altere questões.
+- **Sem login, por escolha do usuário:** uso pessoal, endereço não compartilhado. Responder e votar são abertos.
 - **Modo sem banco continua funcionando:** se `/api` não responder, o site lê `questoes/*.json` e guarda o histórico no navegador (localStorage). Serve para o preview e para antes de o banco existir.
-- **Segredos:** `DATABASE_URL` e `ADMIN_KEY` só nas variáveis de ambiente da Vercel, nunca no código nem no GitHub. Pela política da empresa do usuário, Claude escreve código e SQL, mas não acessa nem executa nada no banco: criar o banco, rodar `db/schema.sql` e fazer a carga são passos do usuário (ver README).
+- **Segredos:** `DATABASE_URL` só nas variáveis de ambiente da Vercel, nunca no código, no GitHub nem em prints. O script de sincronização nunca escreve o endereço no log. Pela política da empresa do usuário, Claude escreve código e SQL e testa num Postgres descartável local, mas não acessa o banco, a API no ar nem o painel da Vercel/Neon, e não faz commit nem push: quem publica é o usuário (`git push`).
 - **A rodada começa do zero a cada visita.** O histórico de erros e votos é permanente; as respostas da rodada, não.
 - **Ordem dos itens na rodada:** primeiro os nunca respondidos, depois os errados por último, depois o resto, cada grupo sorteado. Exibe de 20 em 20.
-- **Menu:** Questões (abas Misto, uma por matéria e Meus erros), Cartão-resposta (bolhas da rodada; tocar no número leva ao item) e Desempenho (painel). A tela Importar só aparece no menu com o banco vazio; depois fica no botão “Importar lote novo”, no fim do Desempenho. Com o banco vazio, Questões mostra o botão “Fazer a carga inicial”.
+- **Menu:** Questões (abas Misto, uma por matéria e Meus erros), Cartão-resposta (bolhas da rodada; tocar no número leva ao item) e Desempenho (painel). Com o banco conectado mas vazio, Questões explica que as questões entram na próxima publicação (`git push`).
 - **O gabarito comentado continua no próprio item**, logo abaixo, depois de responder. O que fica no menu é o cartão-resposta, não o gabarito.
 - **Painel de Desempenho:** título com a taxa de acerto e o tema que mais derruba; indicadores (questões respondidas, % de acerto, nota líquida acumulada, itens marcados difíceis); barras de “Onde você mais erra”, “Onde você mais acerta” (mínimo de 2 tentativas quando houver), “O que você acha difícil”, “Seus últimos 30 dias” e “Acertos por matéria”; tabela completa por tema. Nos gráficos, azul = certas (#3462d8 / escuro #6b8cff) e vermelho = erradas (#c8102e / escuro #f2475a), par validado para daltonismo; verde e vermelho juntos reprovaram.
 - **Visual:** vermelho e verde só nas bordas laterais do card, nas linhas e na margem do papel pautado e nas bolhas. O texto fica sempre na cor normal, porque texto vermelho cansa a vista (pedido do usuário). A explicação tem quatro partes: por que, fundamento, pegadinha e para memorizar.
@@ -30,15 +31,17 @@ Para escrever os itens, siga também a skill **padroes-cebraspe** (mecânicas da
 ```
 Quiz/   (GitHub: RaulCesarM/Quiz, publicado na Vercel)
   index.html                 app inteiro (HTML + CSS + JS), com modo banco e modo navegador
-  api/                       funções da Vercel: materias, questoes, responder, votar, desempenho, importar (_db.js = conexão)
-  db/schema.sql              tabelas e view; idempotente
+  api/                       funções da Vercel: materias, questoes, responder, votar, desempenho (_db.js = conexão)
+  vercel.json                buildCommand = sincronização do banco; regions = gru1 (São Paulo, junto do banco)
+  db/schema.sql              tabelas e view; idempotente (o script de sincronização roda a cada publicação)
   package.json               dependência @neondatabase/serverless
   questoes/indice.json       lista de matérias, totais e temas (gerado pelo script)
   questoes/<slug>.json       itens de cada matéria (fonte da carga inicial e do modo sem banco)
-  novos/<slug>.json          lote novo, antes de importar
+  novos/<slug>.json          lote novo, só na área de trabalho do Claude antes de juntar a questoes/
   desempenho.json            exportado pelo site (ignorado pelo Git)
   ferramentas/indexar.py     valida os arquivos e reconstrói o indice.json
   ferramentas/acrescentar.py junta um lote de novos/ aos arquivos de questoes/, recusando ids repetidos
+  ferramentas/sincronizar.mjs roda na publicação: confere os arquivos, cria tabelas e grava/atualiza as questões no banco
   skills/                    esta skill e a padroes-cebraspe
 ```
 
@@ -100,9 +103,9 @@ Aberto direto do disco (`file://`), o navegador bloqueia a leitura dos JSON. Par
    - **50%** pelo padrão da banca: peso das matérias e temas no edital e na incidência das provas (skill padroes-cebraspe), começando pelos temas ainda não cobertos.
    - Sem desempenho ainda, o lote inteiro segue o padrão da banca.
 5. **Escreva os itens** com a skill padroes-cebraspe. Mantenha entre 45% e 55% de gabarito Certo por matéria e varie as mecânicas.
-6. **Acrescente sem apagar.** Escreva o lote em `novos/<slug>.json`, com ids seguintes ao maior id existente, o próximo número de `lote` e a `origem` certa. Rode `python ferramentas/acrescentar.py novos/<slug>.json` para juntar aos arquivos de `questoes/` (o script recusa ids repetidos) e `python ferramentas/indexar.py` para validar e atualizar o índice. Nunca remova, reordene ou reescreva itens existentes.
-7. **Entregue na pasta do usuário** (`novos/` e `questoes/`) e diga quantos itens entraram por matéria e por origem.
-8. **O usuário importa:** no site, botão “Importar lote novo” no fim do Desempenho, ele escolhe os arquivos de `novos/` (o nome do arquivo é a matéria). Depois faz commit e push para os arquivos ficarem versionados no GitHub.
+6. **Acrescente sem apagar.** Escreva o lote em `novos/<slug>.json` na sua área de trabalho, com ids seguintes ao maior id existente, o próximo número de `lote` e a `origem` certa. Rode `python ferramentas/acrescentar.py novos/<slug>.json` para juntar aos arquivos de `questoes/` (o script recusa ids repetidos) e `python ferramentas/indexar.py` para validar e atualizar o índice. Nunca remova, reordene nem troque o id de itens existentes. Corrigir o texto ou a explicação de um item é permitido: a publicação atualiza o banco. Trocar o gabarito de um item já respondido não recalcula os acertos antigos; avise o usuário.
+7. **Entregue na pasta do usuário** (`questoes/`) e diga quantos itens entraram por matéria e por origem.
+8. **O usuário publica:** `git add .`, `git commit -m "..."` (sempre com `-m`, senão o Git abre um editor e o commit é cancelado) e `git push`. A publicação grava o lote no banco; não há passo no site.
 
 ## Escala
 

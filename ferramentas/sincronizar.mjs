@@ -1,0 +1,89 @@
+// Sincroniza o banco com os arquivos do repositório. Roda sozinho a cada publicação na Vercel
+// (buildCommand do vercel.json), então um git push basta para atualizar as questões.
+//
+// O que faz, nesta ordem:
+//   1. confere todos os arquivos de questoes/ (se algum item estiver com problema, não grava nada e a publicação falha);
+//   2. cria as tabelas que faltarem (db/schema.sql, que nunca apaga nada);
+//   3. grava as questões novas e atualiza as que foram corrigidas nos arquivos.
+// Nunca apaga questões, respostas nem votos.
+//
+// Só mexe no banco na publicação de produção (VERCEL_ENV=production) ou com SINCRONIZAR=1.
+// O endereço do banco vem das variáveis de ambiente da Vercel e nunca aparece no log.
+import { readFile } from 'node:fs/promises';
+import { neon } from '@neondatabase/serverless';
+
+const RAIZ = new URL('..', import.meta.url);
+const ID_VALIDO = /^[a-z]{3}-\d{4}$/;
+const url = process.env.DATABASE_URL || process.env.POSTGRES_URL || process.env.STORAGE_URL;
+const limpa = t => String(t).replace(/postgres(ql)?:\/\/\S+/gi, '<REDACTED>');
+
+async function lerJson(caminho) {
+  return JSON.parse(await readFile(new URL(caminho, RAIZ), 'utf8'));
+}
+
+async function main() {
+  const permitido = process.env.VERCEL_ENV === 'production' || process.env.SINCRONIZAR === '1';
+  if (!permitido) { console.log(`[banco] Publicação de ${process.env.VERCEL_ENV || 'fora da Vercel'}: o banco não é alterado.`); return; }
+  if (!url) { console.log('[banco] Nenhum banco ligado ao projeto (DATABASE_URL ausente): o site funciona com os arquivos.'); return; }
+
+  // 1. Conferir tudo antes de gravar qualquer coisa.
+  const indice = await lerJson('questoes/indice.json');
+  const lotes = [], problemas = [], vistos = new Set();
+  for (const m of indice.materias) {
+    const itens = await lerJson('questoes/' + m.arquivo);
+    if (!Array.isArray(itens)) { problemas.push(`${m.arquivo}: não é uma lista`); continue; }
+    itens.forEach((q, i) => {
+      const e = q && q.explicacao, id = q && String(q.id);
+      if (!q || !ID_VALIDO.test(id) || !id.startsWith(m.prefixo + '-')) problemas.push(`${m.arquivo}, item ${i}: id inválido`);
+      else if (vistos.has(id)) problemas.push(`${id}: id repetido`);
+      else if (!q.tema || !q.enunciado) problemas.push(`${id}: falta tema ou enunciado`);
+      else if (!['C', 'E'].includes(q.gabarito)) problemas.push(`${id}: gabarito deve ser C ou E`);
+      else if (!e || !e.porque || !e.fundamento || !e.pegadinha || !e.dica) problemas.push(`${id}: explicação incompleta`);
+      if (id) vistos.add(id);
+    });
+    lotes.push({ slug: m.slug, itens });
+  }
+  if (problemas.length) {
+    console.error('[banco] Questões com problema; nada foi gravado e a publicação foi interrompida:\n  ' + problemas.slice(0, 40).join('\n  '));
+    process.exit(1);
+  }
+
+  const sql = neon(url);
+
+  // 2. Estrutura: cada comando do schema.sql, um por vez (todos são "if not exists" / "on conflict do nothing").
+  const schema = (await readFile(new URL('db/schema.sql', RAIZ), 'utf8'))
+    .split('\n').filter(l => !l.trim().startsWith('--')).join('\n')
+    .split(/;\s*(?:\n|$)/).map(s => s.trim()).filter(Boolean);
+  for (const comando of schema) await sql.query(comando);
+  console.log(`[banco] Estrutura conferida (${schema.length} comandos).`);
+
+  // 3. Questões: insere as novas e atualiza só as que mudaram no arquivo.
+  let novas = 0, atualizadas = 0, total = 0;
+  for (const { slug, itens } of lotes) {
+    const linhas = await sql`
+      insert into questoes as q (id, materia, tema, ref, texto, enunciado, gabarito, mecanica, explicacao, lote, origem)
+      select x.id, ${slug}, x.tema, nullif(x.ref, ''), nullif(x.texto, ''), x.enunciado, x.gabarito,
+             x.mecanica, x.explicacao, coalesce(x.lote, 1), x.origem
+      from jsonb_to_recordset(${JSON.stringify(itens)}::jsonb) as x(
+        id text, tema text, ref text, texto text, enunciado text, gabarito text,
+        mecanica text, explicacao jsonb, lote int, origem text)
+      on conflict (id) do update set
+        materia = excluded.materia, tema = excluded.tema, ref = excluded.ref, texto = excluded.texto,
+        enunciado = excluded.enunciado, gabarito = excluded.gabarito, mecanica = excluded.mecanica,
+        explicacao = excluded.explicacao, lote = excluded.lote, origem = excluded.origem
+      where (q.materia, q.tema, q.ref, q.texto, q.enunciado, q.gabarito, q.mecanica, q.explicacao, q.lote, q.origem)
+            is distinct from
+            (excluded.materia, excluded.tema, excluded.ref, excluded.texto, excluded.enunciado, excluded.gabarito,
+             excluded.mecanica, excluded.explicacao, excluded.lote, excluded.origem)
+      returning (xmax = 0) as nova`;
+    const n = linhas.filter(l => l.nova).length, a = linhas.length - n;
+    novas += n; atualizadas += a; total += itens.length;
+    if (n || a) console.log(`[banco] ${slug}: ${n} novas, ${a} corrigidas.`);
+  }
+  console.log(`[banco] Pronto: ${total} questões nos arquivos; ${novas} novas, ${atualizadas} corrigidas, ${total - novas - atualizadas} sem mudança.`);
+}
+
+main().catch(e => {
+  console.error('[banco] Falha ao sincronizar; a publicação foi interrompida e o site continua na versão anterior:', limpa(e && e.message || e));
+  process.exit(1);
+});
