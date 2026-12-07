@@ -18,12 +18,12 @@ Para escrever os itens, siga também a skill **padroes-cebraspe** (mecânicas da
 - **Segredos:** `DATABASE_URL` e `ADMIN_KEY` só nas variáveis de ambiente da Vercel, nunca no código nem no GitHub. Pela política da empresa do usuário, Claude escreve código e SQL, mas não acessa nem executa nada no banco: criar o banco, rodar `db/schema.sql` e fazer a carga são passos do usuário (ver README).
 - **A rodada começa do zero a cada visita.** O histórico de erros e votos é permanente; as respostas da rodada, não.
 - **Ordem dos itens na rodada:** primeiro os nunca respondidos, depois os errados por último, depois o resto, cada grupo sorteado. Exibe de 20 em 20.
-- **Menu com quatro telas:** Questões (abas Misto, uma por matéria e Meus erros), Cartão-resposta (bolhas da rodada; tocar no número leva ao item), Desempenho (painel) e Importar (carga inicial e lotes novos).
+- **Menu:** Questões (abas Misto, uma por matéria e Meus erros), Cartão-resposta (bolhas da rodada; tocar no número leva ao item) e Desempenho (painel). A tela Importar só aparece no menu com o banco vazio; depois fica no botão “Importar lote novo”, no fim do Desempenho. Com o banco vazio, Questões mostra o botão “Fazer a carga inicial”.
 - **O gabarito comentado continua no próprio item**, logo abaixo, depois de responder. O que fica no menu é o cartão-resposta, não o gabarito.
 - **Painel de Desempenho:** título com a taxa de acerto e o tema que mais derruba; indicadores (questões respondidas, % de acerto, nota líquida acumulada, itens marcados difíceis); barras de “Onde você mais erra”, “Onde você mais acerta” (mínimo de 2 tentativas quando houver), “O que você acha difícil”, “Seus últimos 30 dias” e “Acertos por matéria”; tabela completa por tema. Nos gráficos, azul = certas (#3462d8 / escuro #6b8cff) e vermelho = erradas (#c8102e / escuro #f2475a), par validado para daltonismo; verde e vermelho juntos reprovaram.
 - **Visual:** vermelho e verde só nas bordas laterais do card, nas linhas e na margem do papel pautado e nas bolhas. O texto fica sempre na cor normal, porque texto vermelho cansa a vista (pedido do usuário). A explicação tem quatro partes: por que, fundamento, pegadinha e para memorizar.
 - **Voto após responder:** botões “Fácil” e “Difícil”, mais “Gabarito suspeito” para itens que pareçam errados.
-- **Desempenho exportável:** no painel, botão que baixa ou copia o `desempenho.json` (vem de `/api/desempenho` no modo banco), com totais, desempenho por matéria e por tema, últimos 30 dias, erradas por último, votos e itens suspeitos.
+- **Desempenho exportável:** o usuário não quer baixar arquivos; no painel há só o botão “Copiar desempenho”, que copia o `desempenho.json` (vem de `/api/desempenho` no modo banco) para colar no chat, com totais, desempenho por matéria e por tema, últimos 30 dias, erradas por último, votos e itens suspeitos.
 
 ## Estrutura do projeto
 
@@ -91,7 +91,7 @@ Aberto direto do disco (`file://`), o navegador bloqueia a leitura dos JSON. Par
 
 ## Como gerar o próximo lote
 
-1. **Leia o desempenho.** O usuário baixa o `desempenho.json` no painel e deixa na pasta do projeto, ou cola o conteúdo no chat. Campos úteis: `temas` (por matéria e tema: tentativas, certas, erradas, taxa de erro, votos fácil e difícil, `classe`), `por_materia`, `erradas_por_ultimo`, `votos` e `gabarito_suspeito`.
+1. **Leia o desempenho.** O usuário toca em “Copiar desempenho” no painel e cola o conteúdo no chat. Claude não acessa o banco nem a API no ar (política da empresa do usuário). Campos úteis: `temas` (por matéria e tema: tentativas, certas, erradas, taxa de erro, votos fácil e difícil, `classe`), `por_materia`, `erradas_por_ultimo`, `votos` e `gabarito_suspeito`.
 2. **Leia o banco atual** (`questoes/*.json`) para saber os ids, os temas cobertos e os enunciados que já existem.
 3. **Resolva primeiro os suspeitos.** Para cada id em `gabarito_suspeito`, confira o item contra a fonte vigente e diga ao usuário o que encontrou. Só altere um item existente com a concordância dele, mantendo o mesmo id.
 4. **Calcule a mistura do lote** (regra combinada com o usuário):
@@ -102,7 +102,7 @@ Aberto direto do disco (`file://`), o navegador bloqueia a leitura dos JSON. Par
 5. **Escreva os itens** com a skill padroes-cebraspe. Mantenha entre 45% e 55% de gabarito Certo por matéria e varie as mecânicas.
 6. **Acrescente sem apagar.** Escreva o lote em `novos/<slug>.json`, com ids seguintes ao maior id existente, o próximo número de `lote` e a `origem` certa. Rode `python ferramentas/acrescentar.py novos/<slug>.json` para juntar aos arquivos de `questoes/` (o script recusa ids repetidos) e `python ferramentas/indexar.py` para validar e atualizar o índice. Nunca remova, reordene ou reescreva itens existentes.
 7. **Entregue na pasta do usuário** (`novos/` e `questoes/`) e diga quantos itens entraram por matéria e por origem.
-8. **O usuário importa:** no site, menu Importar, ele escolhe os arquivos de `novos/` (o nome do arquivo é a matéria). Depois faz commit e push para os arquivos ficarem versionados no GitHub.
+8. **O usuário importa:** no site, botão “Importar lote novo” no fim do Desempenho, ele escolhe os arquivos de `novos/` (o nome do arquivo é a matéria). Depois faz commit e push para os arquivos ficarem versionados no GitHub.
 
 ## Escala
 

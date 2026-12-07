@@ -1,6 +1,6 @@
 # Simulado PRF
 
-Site pessoal de itens Certo/Errado no estilo Cebraspe, separados pelas matérias do edital da PRF. Tem quatro telas no menu: **Questões**, **Cartão-resposta**, **Desempenho** e **Importar**.
+Site pessoal de itens Certo/Errado no estilo Cebraspe, separados pelas matérias do edital da PRF. O menu tem **Questões**, **Cartão-resposta** e **Desempenho**. A tela **Importar** só aparece no menu enquanto o banco está vazio; depois da carga inicial, ela fica no botão **Importar lote novo**, no fim do Desempenho.
 
 O site funciona de dois jeitos e escolhe sozinho:
 
@@ -15,7 +15,7 @@ A linha abaixo do título mostra qual modo está ativo.
 2. **Crie o banco pela Vercel:** abra o projeto Quiz → aba **Storage** → **Create Database** → escolha **Neon** (Postgres) no plano gratuito → conecte ao projeto. A Vercel cria sozinha a variável `DATABASE_URL`.
 3. **Crie as tabelas:** no banco recém-criado, abra o **SQL Editor** da Neon, cole o conteúdo de `db/schema.sql` e rode. Pode rodar de novo sem problema: o script não apaga nada.
 4. **Crie a chave de importação:** no projeto da Vercel → **Settings** → **Environment Variables** → adicione `ADMIN_KEY` com uma senha longa que só você saiba. Depois faça um **Redeploy** para as variáveis valerem.
-5. **Carga inicial:** abra o site → menu **Importar** → digite a chave → **Carga inicial**. As questões dos arquivos JSON entram no banco.
+5. **Carga inicial:** abra o site. Enquanto o banco estiver vazio, a tela de Questões mostra o botão **Fazer a carga inicial**. Toque nele, digite a chave e clique em **Carga inicial**. As 716 questões entram no banco e o Importar sai do menu.
 
 Pronto: a linha abaixo do título passa a dizer “Conectado ao banco de dados”.
 
@@ -30,9 +30,9 @@ O histórico que estiver só no navegador não é copiado para o banco.
 ## Pedir mais questões
 
 1. Resolva, vote “Fácil” ou “Difícil” e marque “Gabarito suspeito” quando algo não bater.
-2. Em **Desempenho**, toque em **Baixar desempenho.json** e salve o arquivo nesta pasta.
+2. Em **Desempenho**, toque em **Copiar desempenho** e cole no chat do Claude.
 3. Peça ao Claude o próximo lote. A mistura é: 40% para temas que você errou ou votou difícil, 10% para temas votados fácil e 50% pelo padrão da banca.
-4. O lote chega em `novos/<matéria>.json`. Em **Importar**, escolha esses arquivos. Questões novas nunca apagam as antigas.
+4. O lote chega em `novos/<matéria>.json`. No fim do **Desempenho**, toque em **Importar lote novo** e escolha esses arquivos. Questões novas nunca apagam as antigas.
 
 ## Estrutura
 

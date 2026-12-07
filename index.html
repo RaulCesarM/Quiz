@@ -75,7 +75,7 @@ h1{font-weight:700;font-size:clamp(32px,4.4vw,48px);line-height:1.05;letter-spac
     <a href="#questoes" data-v="questoes">Questões</a>
     <a href="#cartao" data-v="cartao">Cartão<span class="lg">-resposta</span></a>
     <a href="#desempenho" data-v="desempenho">Desempenho</a>
-    <a href="#importar" data-v="importar">Importar</a>
+    <a href="#importar" data-v="importar" id="menu-imp" hidden>Importar</a>
     <span class="mp"><b data-k="liq">0</b> líquida · <b data-k="c">0</b> certas · <b data-k="e">0</b> erradas</span>
   </div>
   <div class="strip" data-k="strip"></div>
@@ -83,6 +83,7 @@ h1{font-weight:700;font-size:clamp(32px,4.4vw,48px);line-height:1.05;letter-spac
 
 <style>
 .wrap{max-width:880px;margin:0 auto;padding:22px max(5vw,16px) 72px}
+[hidden]{display:none!important}
 .wrap.largo{max-width:1080px}
 .tabs{display:flex;gap:8px;overflow-x:auto;padding-bottom:6px;margin-bottom:16px}
 .chip{flex:none;min-height:44px;padding:0 14px;border-radius:999px;border:1px solid var(--rule);background:var(--card);color:var(--ink);font-weight:600;font-size:15px;cursor:pointer;white-space:nowrap}
@@ -231,7 +232,7 @@ details.mais-info summary{cursor:pointer;font-weight:600;min-height:44px;display
 </style>
   <section class="wrap view" id="v-importar" aria-label="Importar" hidden>
     <h2>Importar questões para o banco</h2>
-    <p class="sub">Use para a carga inicial e para cada lote novo que eu gerar. O banco só acrescenta: ids que já existem são ignorados.</p>
+    <p class="sub">Use uma vez para a carga inicial e depois só quando chegar um lote novo. O banco só acrescenta: ids que já existem são ignorados. Depois da carga inicial, esta tela sai do menu; para voltar, use o botão Importar lote novo no fim do Desempenho.</p>
     <div class="imp">
       <div>
         <label for="chave">Chave de importação (a mesma da variável ADMIN_KEY na Vercel)</label>
@@ -355,15 +356,18 @@ function cardHTML(q, n) {
   return `<article class="q ${st}" id="q-${esc(q.id)}" data-id="${esc(q.id)}"><header class="qh"><span class="num">${n}</span><span>${onde}</span>${q.ref ? `<span class="ref">${esc(q.ref)}</span>` : ''}${st ? `<span class="st">${st === 'ok' ? 'Acertou' : 'Errou'}</span>` : ''}</header>${texto}<p class="en">${esc(q.enunciado)}</p><div class="opts">${bolha('C')}${bolha('E')}${r ? '<button class="redo">Refazer</button>' : ''}</div>${fb}${voto}</article>`;
 }
 
+function bancoVazio() { return MODO === 'banco' && !MATERIAS.some(m => m.total > 0); }
 function renderAbas() {
   const comQ = MATERIAS.filter(m => m.total > 0);
   const total = comQ.reduce((s, m) => s + m.total, 0), erros = comQ.reduce((s, m) => s + (m.erradas_agora || 0), 0);
+  $('menu-imp').hidden = !bancoVazio();
   const abas = [{ id: 'misto', nome: 'Misto', n: total }, ...comQ.map(m => ({ id: m.slug, nome: m.curto || m.nome, n: m.total })), { id: 'erros', nome: 'Meus erros', n: erros }];
   $('abas').innerHTML = abas.map(a => `<button class="chip" data-aba="${esc(a.id)}" aria-pressed="${S.aba === a.id}">${esc(a.nome)} <span>${a.n}</span></button>`).join('');
 }
 
 function renderLista() {
   $('lista').innerHTML = S.itens.length ? S.itens.map((q, i) => cardHTML(q, i + 1)).join('')
+    : bancoVazio() ? `<div class="aviso"><p><b>O banco está conectado, mas ainda não tem questões.</b> Falta a carga inicial, feita uma única vez: ela copia as 716 questões do site para o banco.</p><div class="acts"><button class="act forte" data-ir="importar">Fazer a carga inicial</button></div></div>`
     : `<p class="aviso">${S.aba === 'erros' ? 'Nenhum erro registrado. Quando errar um item, ele aparece aqui para revisão.' : 'Nenhuma questão nesta aba ainda.'}</p>`;
   renderMais();
 }
@@ -507,11 +511,8 @@ async function renderDesempenho() {
   ligarExport();
 }
 
-function exportar() { return `<div class="acts"><button class="act forte" id="baixar">Baixar desempenho.json</button><button class="act" id="copiar">Copiar desempenho.json</button></div><textarea id="jsonout" readonly hidden aria-label="desempenho.json"></textarea>`; }
+function exportar() { return `<div class="acts"><button class="act" id="copiar">Copiar desempenho</button>${MODO === 'banco' ? '<button class="act" data-ir="importar">Importar lote novo</button>' : ''}</div><p class="nota">Para pedir questões novas, toque em Copiar desempenho e cole no chat do Claude.</p><textarea id="jsonout" readonly hidden aria-label="desempenho.json"></textarea>`; }
 function ligarExport() {
-  let embutido = false; try { embutido = window.self !== window.top; } catch(e) { embutido = true; }
-  if (embutido) $('baixar').hidden = true;
-  $('baixar').onclick = () => { const a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([JSON.stringify(DES, null, 2)], { type: 'application/json' })); a.download = 'desempenho.json'; document.body.appendChild(a); a.click(); a.remove(); setTimeout(() => URL.revokeObjectURL(a.href), 2000); };
   $('copiar').onclick = ev => { const b = ev.currentTarget, txt = JSON.stringify(DES, null, 2), out = $('jsonout'); const mostrar = () => { out.value = txt; out.hidden = false; out.focus(); out.select(); b.textContent = 'Selecione o texto abaixo e copie'; }; try { navigator.clipboard.writeText(txt).then(() => { b.textContent = 'Copiado'; }).catch(mostrar); } catch(e) { mostrar(); } };
 }
 
@@ -577,6 +578,7 @@ function mostrarView() {
   if (v === 'cartao') renderCartao();
 }
 addEventListener('hashchange', mostrarView);
+document.addEventListener('click', ev => { const b = ev.target.closest('[data-ir]'); if (b) { ev.preventDefault(); irPara(b.dataset.ir); scrollTo(0, 0); } });
 function irPara(v) { if (location.hash !== '#' + v) history.replaceState(null, '', '#' + v); mostrarView(); }
 
 async function iniciar() {
