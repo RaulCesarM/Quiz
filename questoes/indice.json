@@ -301,6 +301,22 @@
         "Energia": 3,
         "Agropecuária": 3
       }
+    },
+    {
+      "slug": "ingles",
+      "prefixo": "ing",
+      "nome": "Língua Inglesa",
+      "curto": "Inglês",
+      "bloco": "I",
+      "arquivo": "ingles.json",
+      "total": 50,
+      "temas": {
+        "Compreensão de texto": 28,
+        "Conectivos": 8,
+        "Vocabulário": 7,
+        "Referência pronominal": 6,
+        "Tipologia textual": 1
+      }
     }
   ]
 }

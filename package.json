@@ -1,0 +1,9 @@
+{
+  "name": "simulado-prf",
+  "private": true,
+  "type": "module",
+  "description": "Simulado PRF: site estático + funções da Vercel com Postgres (Neon).",
+  "dependencies": {
+    "@neondatabase/serverless": "^1.0.0"
+  }
+}

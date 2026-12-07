@@ -12,28 +12,37 @@ Para escrever os itens, siga também a skill **padroes-cebraspe** (mecânicas da
 ## Decisões já tomadas
 
 - **Uso pessoal, custo zero.** Hospedagem no plano gratuito (Hobby) da Vercel, com o endereço `.vercel.app`; o plano é só para uso não comercial. Cloudflare Pages é a alternativa. Se um dia virar produto pago, a Vercel exige o plano Pro.
-- **Site estático, sem servidor nem login.** As questões ficam em um arquivo JSON por matéria, baixado só quando a aba da matéria é aberta.
-- **Histórico no navegador (localStorage).** Fica guardado no próprio celular, por item: acertos, erros, último resultado, voto e marca de gabarito suspeito. São poucos KB. O usuário não usa iPhone, então a limpeza automática do Safari após 7 dias não se aplica.
+- **Banco de dados na Vercel (decidido em 2026-12-07).** Postgres da Neon, conectado pelo Marketplace da Vercel, com funções em `api/` (driver `@neondatabase/serverless`). Tabelas: `materias`, `questoes`, `respostas` (uma linha por tentativa), `votos` (um registro por questão) e a view `ultimo_resultado`. Questões, respostas e votos ficam no banco.
+- **Sem login, por escolha do usuário:** uso pessoal, endereço não compartilhado. Responder e votar são abertos; só importar questões exige o cabeçalho `x-chave-admin` igual à variável `ADMIN_KEY`. Não existe rota para alterar nem apagar questões.
+- **Modo sem banco continua funcionando:** se `/api` não responder, o site lê `questoes/*.json` e guarda o histórico no navegador (localStorage). Serve para o preview e para antes de o banco existir.
+- **Segredos:** `DATABASE_URL` e `ADMIN_KEY` só nas variáveis de ambiente da Vercel, nunca no código nem no GitHub. Pela política da empresa do usuário, Claude escreve código e SQL, mas não acessa nem executa nada no banco: criar o banco, rodar `db/schema.sql` e fazer a carga são passos do usuário (ver README).
 - **A rodada começa do zero a cada visita.** O histórico de erros e votos é permanente; as respostas da rodada, não.
 - **Ordem dos itens na rodada:** primeiro os nunca respondidos, depois os errados por último, depois o resto, cada grupo sorteado. Exibe de 20 em 20.
-- **Abas:** Misto (todas as matérias), uma por matéria, Meus erros.
+- **Menu com quatro telas:** Questões (abas Misto, uma por matéria e Meus erros), Cartão-resposta (bolhas da rodada; tocar no número leva ao item), Desempenho (painel) e Importar (carga inicial e lotes novos).
+- **O gabarito comentado continua no próprio item**, logo abaixo, depois de responder. O que fica no menu é o cartão-resposta, não o gabarito.
+- **Painel de Desempenho:** título com a taxa de acerto e o tema que mais derruba; indicadores (questões respondidas, % de acerto, nota líquida acumulada, itens marcados difíceis); barras de “Onde você mais erra”, “Onde você mais acerta” (mínimo de 2 tentativas quando houver), “O que você acha difícil”, “Seus últimos 30 dias” e “Acertos por matéria”; tabela completa por tema. Nos gráficos, azul = certas (#3462d8 / escuro #6b8cff) e vermelho = erradas (#c8102e / escuro #f2475a), par validado para daltonismo; verde e vermelho juntos reprovaram.
 - **Visual:** vermelho e verde só nas bordas laterais do card, nas linhas e na margem do papel pautado e nas bolhas. O texto fica sempre na cor normal, porque texto vermelho cansa a vista (pedido do usuário). A explicação tem quatro partes: por que, fundamento, pegadinha e para memorizar.
 - **Voto após responder:** botões “Fácil” e “Difícil”, mais “Gabarito suspeito” para itens que pareçam errados.
-- **Desempenho exportável:** botão que baixa (na Vercel) ou copia o `desempenho.json`, com os temas mais errados, os votos e os itens suspeitos.
+- **Desempenho exportável:** no painel, botão que baixa ou copia o `desempenho.json` (vem de `/api/desempenho` no modo banco), com totais, desempenho por matéria e por tema, últimos 30 dias, erradas por último, votos e itens suspeitos.
 
 ## Estrutura do projeto
 
 ```
-Quiz/
-  index.html                 app inteiro (HTML + CSS + JS)
+Quiz/   (GitHub: RaulCesarM/Quiz, publicado na Vercel)
+  index.html                 app inteiro (HTML + CSS + JS), com modo banco e modo navegador
+  api/                       funções da Vercel: materias, questoes, responder, votar, desempenho, importar (_db.js = conexão)
+  db/schema.sql              tabelas e view; idempotente
+  package.json               dependência @neondatabase/serverless
   questoes/indice.json       lista de matérias, totais e temas (gerado pelo script)
-  questoes/<slug>.json       itens de cada matéria
-  desempenho.json            exportado pelo site; o usuário coloca aqui antes de pedir um lote
-  ferramentas/indexar.py     valida o banco e reconstrói o indice.json
+  questoes/<slug>.json       itens de cada matéria (fonte da carga inicial e do modo sem banco)
+  novos/<slug>.json          lote novo, antes de importar
+  desempenho.json            exportado pelo site (ignorado pelo Git)
+  ferramentas/indexar.py     valida os arquivos e reconstrói o indice.json
+  ferramentas/acrescentar.py junta um lote de novos/ aos arquivos de questoes/, recusando ids repetidos
   skills/                    esta skill e a padroes-cebraspe
 ```
 
-Aberto direto do disco (`file://`), o navegador bloqueia a leitura dos JSON. Para testar no PC, use a extensão Live Server do VS Code ou publique na Vercel (importar a pasta, sem etapa de build).
+Aberto direto do disco (`file://`), o navegador bloqueia a leitura dos JSON. Para testar no PC, use a extensão Live Server do VS Code ou o endereço da Vercel. A pasta `.claude` do computador do usuário é protegida contra escrita remota; por isso as skills ficam em `skills/`.
 
 ## Formato do item
 
@@ -82,7 +91,7 @@ Aberto direto do disco (`file://`), o navegador bloqueia a leitura dos JSON. Par
 
 ## Como gerar o próximo lote
 
-1. **Leia o desempenho.** O usuário deixa o `desempenho.json` na pasta do projeto ou cola o conteúdo no chat. Campos úteis: `temas` (por matéria e tema: erradas, taxa de erro, votos fácil e difícil, `classe`), `erradas_por_ultimo`, `votos` e `gabarito_suspeito`.
+1. **Leia o desempenho.** O usuário baixa o `desempenho.json` no painel e deixa na pasta do projeto, ou cola o conteúdo no chat. Campos úteis: `temas` (por matéria e tema: tentativas, certas, erradas, taxa de erro, votos fácil e difícil, `classe`), `por_materia`, `erradas_por_ultimo`, `votos` e `gabarito_suspeito`.
 2. **Leia o banco atual** (`questoes/*.json`) para saber os ids, os temas cobertos e os enunciados que já existem.
 3. **Resolva primeiro os suspeitos.** Para cada id em `gabarito_suspeito`, confira o item contra a fonte vigente e diga ao usuário o que encontrou. Só altere um item existente com a concordância dele, mantendo o mesmo id.
 4. **Calcule a mistura do lote** (regra combinada com o usuário):
@@ -91,13 +100,13 @@ Aberto direto do disco (`file://`), o navegador bloqueia a leitura dos JSON. Par
    - **50%** pelo padrão da banca: peso das matérias e temas no edital e na incidência das provas (skill padroes-cebraspe), começando pelos temas ainda não cobertos.
    - Sem desempenho ainda, o lote inteiro segue o padrão da banca.
 5. **Escreva os itens** com a skill padroes-cebraspe. Mantenha entre 45% e 55% de gabarito Certo por matéria e varie as mecânicas.
-6. **Acrescente sem apagar.** Novos itens vão para o fim do arquivo da matéria, com ids seguintes, o próximo número de `lote` e a `origem` certa. Nunca remova, reordene ou reescreva itens existentes.
-7. **Valide e indexe:** `python ferramentas/indexar.py`. O script recusa ids repetidos, gabarito fora de C/E e explicação incompleta, e atualiza o `indice.json`.
-8. **Entregue na pasta do usuário** e diga quantos itens entraram por matéria e por origem.
+6. **Acrescente sem apagar.** Escreva o lote em `novos/<slug>.json`, com ids seguintes ao maior id existente, o próximo número de `lote` e a `origem` certa. Rode `python ferramentas/acrescentar.py novos/<slug>.json` para juntar aos arquivos de `questoes/` (o script recusa ids repetidos) e `python ferramentas/indexar.py` para validar e atualizar o índice. Nunca remova, reordene ou reescreva itens existentes.
+7. **Entregue na pasta do usuário** (`novos/` e `questoes/`) e diga quantos itens entraram por matéria e por origem.
+8. **O usuário importa:** no site, menu Importar, ele escolhe os arquivos de `novos/` (o nome do arquivo é a matéria). Depois faz commit e push para os arquivos ficarem versionados no GitHub.
 
 ## Escala
 
-- **Lote 1 (2026-12-07):** cerca de 50 itens por matéria, incluindo os 12 exemplos originais.
+- **Lote 1 (2026-12-07):** 716 itens: 50 por matéria nas 14 matérias do edital (Trânsito com 66), incluindo os 12 exemplos originais. Trânsito só cobre o CTB; resoluções do Contran ainda não entraram.
 - **Banco completo estimado:** 14 a 19 mil itens. Trânsito fica com mais da metade (CTB proporcional aos dispositivos, mais as resoluções do Contran); Português com 1.200 a 1.500 (textos com 8 a 12 itens cada, mais treino por tópico).
 - **Custo em tokens:** cerca de 500 tokens por item. Gerar em conversa consome bastante do limite do plano; pela API, o Sonnet em lote sai por volta de US$ 50 para 16 mil itens (preços de dezembro de 2026). Antes de escalar, faça um piloto e meça.
 - **Revisão humana** é o gargalo real: perto de 1 minuto por item.

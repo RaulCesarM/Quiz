@@ -1,0 +1,71 @@
+-- Simulado PRF: estrutura do banco (Postgres).
+-- Rode uma única vez no SQL Editor do banco (Neon), depois de criá-lo pela Vercel.
+-- Pode rodar de novo sem medo: nada é apagado (IF NOT EXISTS / ON CONFLICT DO NOTHING).
+
+create table if not exists materias (
+  slug     text primary key,
+  prefixo  text not null unique,
+  nome     text not null,
+  curto    text not null,
+  bloco    text not null,
+  ordem    int  not null
+);
+
+insert into materias (slug, prefixo, nome, curto, bloco, ordem) values
+  ('transito',         'tra', 'Legislação de Trânsito',       'Trânsito',       'II',  1),
+  ('portugues',        'por', 'Língua Portuguesa',            'Português',      'I',   2),
+  ('constitucional',   'con', 'Direito Constitucional',       'Constitucional', 'III', 3),
+  ('administrativo',   'adm', 'Direito Administrativo',       'Administrativo', 'III', 4),
+  ('penal',            'pen', 'Direito Penal',                'Penal',          'III', 5),
+  ('processo-penal',   'ppe', 'Direito Processual Penal',     'Processo Penal', 'III', 6),
+  ('leg-especial',     'lep', 'Legislação Especial',          'Leg. Especial',  'III', 7),
+  ('direitos-humanos', 'dhu', 'Direitos Humanos',             'Dir. Humanos',   'III', 8),
+  ('etica',            'eti', 'Ética e Cidadania',            'Ética',          'I',   9),
+  ('informatica',      'inf', 'Informática',                  'Informática',    'I',  10),
+  ('raciocinio',       'rlm', 'Raciocínio Lógico-Matemático', 'Raciocínio',     'I',  11),
+  ('fisica',           'fis', 'Física',                       'Física',         'I',  12),
+  ('geopolitica',      'geo', 'Geopolítica',                  'Geopolítica',    'I',  13),
+  ('ingles',           'ing', 'Língua Inglesa',               'Inglês',         'I',  14)
+on conflict (slug) do nothing;
+
+-- Banco de questões: só acrescenta. A API não tem rota para alterar nem apagar.
+create table if not exists questoes (
+  id         text primary key,
+  materia    text not null references materias(slug),
+  tema       text not null,
+  ref        text,
+  texto      text,
+  enunciado  text not null,
+  gabarito   char(1) not null check (gabarito in ('C', 'E')),
+  mecanica   text,
+  explicacao jsonb not null,
+  lote       int  not null default 1,
+  origem     text,
+  criada_em  timestamptz not null default now()
+);
+create index if not exists questoes_materia_idx on questoes (materia);
+
+-- Cada vez que você responde um item, uma linha nova.
+create table if not exists respostas (
+  id            bigserial primary key,
+  questao_id    text not null references questoes(id),
+  resposta      char(1) not null check (resposta in ('C', 'E')),
+  acertou       boolean not null,
+  respondida_em timestamptz not null default now()
+);
+create index if not exists respostas_questao_idx on respostas (questao_id, respondida_em desc);
+create index if not exists respostas_data_idx on respostas (respondida_em);
+
+-- Voto de dificuldade e marca de gabarito suspeito: um registro por questão.
+create table if not exists votos (
+  questao_id    text primary key references questoes(id),
+  dificuldade   char(1) check (dificuldade in ('f', 'd')),
+  suspeito      boolean not null default false,
+  atualizado_em timestamptz not null default now()
+);
+
+-- Último resultado de cada questão (usado na ordem das rodadas e na aba Meus erros).
+create or replace view ultimo_resultado as
+select distinct on (questao_id) questao_id, acertou, respondida_em
+from respostas
+order by questao_id, respondida_em desc;

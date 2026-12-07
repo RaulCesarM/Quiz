@@ -9,17 +9,17 @@
 <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Condensed:wght@500;600;700&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600;8..60,700&display=swap" rel="stylesheet">
 <style>
 /* VOICE estudo do dia a dia, sóbrio e claro
-   IDEA caderno de prova com cartão-resposta impresso em azul; a correção vem em papel pautado, com o vermelho só nas margens e nas linhas
-   PICTURE os próprios itens com bolhas ovais C/E e uma faixa de segmentos que se pinta conforme você responde
-   COLOUR papel branco, tinta grafite, azul de impressão, vermelho e verde só em bordas, linhas e bolhas (nunca no texto)
+   IDEA caderno de prova com cartão-resposta impresso em azul; correção em papel pautado, com o vermelho só nas margens e linhas
+   PICTURE os próprios itens com bolhas ovais C/E; no Desempenho, barras horizontais por tema e colunas por dia
+   COLOUR papel branco, tinta grafite, azul de impressão; nos gráficos, azul = certas e vermelho = erradas (testado para daltonismo)
    TYPE IBM Plex Sans Condensed (rótulos, números) + Source Serif 4 (enunciados e explicações)
-   LAYOUT laptop: faixa azul com título e placar; abas de matéria; itens à esquerda, cartão e pontos fracos à direita. Celular: título, barra fixa de placar, abas roláveis, itens, cartão */
-:root{color-scheme:light dark;--bg:light-dark(#ffffff,#111317);--card:light-dark(#ffffff,#171a20);--ink:light-dark(#15171c,#e8e9ee);--mute:light-dark(#5b606b,#a3a8b3);--rule:light-dark(#dde1e8,#2b2f37);--blue:light-dark(#1f3fae,#8eaaff);--band:light-dark(#1f3fae,#14245e);--red:light-dark(#c8102e,#ff6372);--green:light-dark(#1b7f47,#4fd08f);--paper:light-dark(#fffdfd,#1a1a1e)}
+   LAYOUT faixa azul com título e placar; menu fixo Questões, Cartão-resposta, Desempenho, Importar; uma coluna de leitura */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#111317);--card:light-dark(#ffffff,#171a20);--ink:light-dark(#15171c,#e8e9ee);--mute:light-dark(#5b606b,#a3a8b3);--rule:light-dark(#dde1e8,#2b2f37);--blue:light-dark(#1f3fae,#8eaaff);--band:light-dark(#1f3fae,#14245e);--red:light-dark(#c8102e,#ff6372);--green:light-dark(#1b7f47,#4fd08f);--paper:light-dark(#fffdfd,#1a1a1e);--sc:light-dark(#3462d8,#6b8cff);--se:light-dark(#c8102e,#f2475a);--sn:light-dark(#5b606b,#a3a8b3)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
-html{scroll-padding-top:84px}
+html{scroll-padding-top:120px}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 'IBM Plex Sans Condensed',system-ui,sans-serif;overflow-x:clip}
-.band{padding-block:clamp(24px,3.5vw,48px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.band{padding-block:clamp(22px,3vw,40px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
 button{font:inherit}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 </style>
@@ -28,72 +28,83 @@ button{font:inherit}
 
 <style>
 .top{background:var(--band);color:#fff}
-.top-in{max-width:1180px;margin:0 auto;display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:20px 56px;align-items:end}
-h1{font-weight:700;font-size:clamp(32px,4.6vw,50px);line-height:1.05;letter-spacing:-.02em;margin:0 0 12px;text-wrap:balance}
-.lead{font-family:'Source Serif 4',Georgia,serif;font-size:17px;line-height:1.55;max-width:56ch;margin:0;color:rgba(255,255,255,.92)}
-.sample{font-size:13px;margin:10px 0 0;color:rgba(255,255,255,.75);max-width:64ch}
-.hs{display:grid;grid-template-columns:auto minmax(0,1fr);gap:10px 28px;align-items:end}
-.liq{display:block;font-weight:700;font-size:clamp(60px,8vw,88px);line-height:.9;font-variant-numeric:tabular-nums}
-.ll{display:block;font-size:15px;color:rgba(255,255,255,.85)}
-.conta{display:block;font-size:13px;color:rgba(255,255,255,.7);white-space:nowrap}
+.top-in{max-width:1080px;margin:0 auto;display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:16px 48px;align-items:end}
+h1{font-weight:700;font-size:clamp(32px,4.4vw,48px);line-height:1.05;letter-spacing:-.02em;margin:0 0 10px}
+.lead{font-family:'Source Serif 4',Georgia,serif;font-size:17px;margin:0;max-width:56ch;color:rgba(255,255,255,.92)}
+.fonte{font-size:13px;margin:10px 0 0;color:rgba(255,255,255,.78)}
+.hs{display:grid;grid-template-columns:auto minmax(0,1fr);gap:8px 24px;align-items:end}
+.liq{display:block;font-weight:700;font-size:clamp(52px,7vw,80px);line-height:.9;font-variant-numeric:tabular-nums}
+.ll{display:block;font-size:14px;color:rgba(255,255,255,.85)}
 .cnt{margin:0;display:grid;gap:2px}
 .cnt div{display:flex;justify-content:space-between;gap:16px;border-bottom:1px solid rgba(255,255,255,.2);padding:3px 0}
 .cnt dt{color:rgba(255,255,255,.85)}
 .cnt dd{margin:0;font-weight:700;font-variant-numeric:tabular-nums}
-.strip{grid-column:1/-1;display:flex;gap:3px;margin-top:6px;min-height:10px}
-.strip i{flex:1;height:10px;border-radius:2px;background:rgba(255,255,255,.26)}
+.menu{position:sticky;top:0;z-index:6;background:var(--band);color:#fff;box-shadow:0 1px 0 rgba(0,0,0,.18)}
+.menu-in{max-width:1080px;margin:0 auto;padding:0 max(5vw,16px);display:flex;align-items:center;gap:2px;overflow-x:auto}
+.menu a{flex:none;display:flex;align-items:center;min-height:48px;padding:0 14px;color:rgba(255,255,255,.82);text-decoration:none;font-weight:600;font-size:15px;border-bottom:3px solid transparent}
+.menu a[aria-current=page]{color:#fff;border-bottom-color:#fff}
+.menu a:focus-visible{outline:2px solid #fff;outline-offset:-4px}
+.mp{margin-left:auto;flex:none;font-size:14px;color:rgba(255,255,255,.9);padding-left:12px;white-space:nowrap}
+.mp b{font-variant-numeric:tabular-nums}
+.strip{display:flex;gap:2px;max-width:1080px;margin:0 auto;padding:0 max(5vw,16px) 6px;min-height:8px}
+.strip i{flex:1;height:6px;border-radius:2px;background:rgba(255,255,255,.26)}
 .strip i.ok{background:#6ee7a8}
 .strip i.err{background:#ff7d8a}
-.mini{display:none;position:sticky;top:0;z-index:5;background:var(--band);color:#fff;padding:8px 16px 10px;box-shadow:0 1px 0 rgba(0,0,0,.15)}
-.mini-l{display:flex;flex-wrap:wrap;justify-content:space-between;gap:4px 16px;font-size:15px}
-.mini b{font-variant-numeric:tabular-nums}
-.mini a{color:#fff}
-@media(max-width:900px){.top-in{grid-template-columns:minmax(0,1fr)}.hs{display:none}.mini{display:block}}
+@media(max-width:820px){.top-in{grid-template-columns:minmax(0,1fr)}.hs{display:none}.menu a{padding:0 10px}}
+@media(max-width:600px){.menu-in{flex-wrap:wrap;gap:0}.menu a{padding:0 9px;min-height:44px}.lg{display:none}.mp{width:100%;margin-left:0;padding:0 9px 4px;font-size:13px}}
 </style>
 <header class="top band">
   <div class="top-in">
     <div>
       <h1>Simulado PRF</h1>
       <p class="lead">Itens Certo ou Errado no padrão Cebraspe, separados pelas matérias do edital. Errou, a correção aparece logo abaixo do item.</p>
-      <p class="sample">Itens inéditos escritos com Claude a partir da legislação vigente até 2026. Se algo não bater com a lei, marque “gabarito suspeito” para revisarmos.</p>
+      <p class="fonte" id="fonte">Conectando…</p>
     </div>
     <div class="hs" aria-live="polite">
-      <div><span class="liq" data-k="liq">0</span><span class="ll">nota líquida da rodada</span><span class="conta" data-k="conta"></span></div>
+      <div><span class="liq" data-k="liq">0</span><span class="ll">nota líquida da rodada</span></div>
       <dl class="cnt">
         <div><dt>Certas</dt><dd data-k="c">0</dd></div>
         <div><dt>Erradas</dt><dd data-k="e">0</dd></div>
         <div><dt>Em branco</dt><dd data-k="b">0</dd></div>
       </dl>
-      <div class="strip" data-k="strip"></div>
     </div>
   </div>
 </header>
-<div class="mini">
-  <div class="mini-l"><span>Nota líquida <b data-k="liq">0</b></span><span><b data-k="c">0</b> certas · <b data-k="e">0</b> erradas · <b data-k="b">0</b> em branco · <a href="#cartao-box">cartão</a></span></div>
+<nav class="menu" aria-label="Seções">
+  <div class="menu-in">
+    <a href="#questoes" data-v="questoes">Questões</a>
+    <a href="#cartao" data-v="cartao">Cartão<span class="lg">-resposta</span></a>
+    <a href="#desempenho" data-v="desempenho">Desempenho</a>
+    <a href="#importar" data-v="importar">Importar</a>
+    <span class="mp"><b data-k="liq">0</b> líquida · <b data-k="c">0</b> certas · <b data-k="e">0</b> erradas</span>
+  </div>
   <div class="strip" data-k="strip"></div>
-</div>
+</nav>
 
 <style>
-.main{max-width:1180px;margin:0 auto;padding:24px max(5vw,16px) 64px;display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:40px;align-items:start}
-.tabs{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:18px}
-.chip{min-height:44px;padding:0 14px;border-radius:999px;border:1px solid var(--rule);background:var(--card);color:var(--ink);font-weight:600;font-size:15px;cursor:pointer;white-space:nowrap}
+.wrap{max-width:880px;margin:0 auto;padding:22px max(5vw,16px) 72px}
+.wrap.largo{max-width:1080px}
+.tabs{display:flex;gap:8px;overflow-x:auto;padding-bottom:6px;margin-bottom:16px}
+.chip{flex:none;min-height:44px;padding:0 14px;border-radius:999px;border:1px solid var(--rule);background:var(--card);color:var(--ink);font-weight:600;font-size:15px;cursor:pointer;white-space:nowrap}
 .chip span{color:var(--mute);font-weight:500;margin-left:3px}
 .chip[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
 .chip[aria-pressed=true] span{color:inherit;opacity:.75}
-.chip:focus-visible,.bub:focus-visible,.row:focus-visible,.act:focus-visible,.redo:focus-visible,.vt:focus-visible{outline:3px solid color-mix(in srgb,var(--blue) 50%,transparent);outline-offset:2px}
+.chip:focus-visible,.bub:focus-visible,.row:focus-visible,.act:focus-visible,.redo:focus-visible,.vt:focus-visible,.mais:focus-visible{outline:3px solid color-mix(in srgb,var(--blue) 50%,transparent);outline-offset:2px}
 .aviso{padding:16px 18px;border:1px dashed var(--rule);border-radius:10px;color:var(--mute)}
 .mais{display:block;width:100%;min-height:48px;margin-top:4px;border:1.5px solid var(--blue);border-radius:10px;background:var(--card);color:var(--blue);font-weight:700;font-size:16px;cursor:pointer}
-@media(max-width:900px){.main{grid-template-columns:minmax(0,1fr)}.tabs{flex-wrap:nowrap;overflow-x:auto;margin-inline:-16px;padding:0 16px 6px}.chip{flex:none}}
+h2{font-size:26px;line-height:1.1;letter-spacing:-.01em;margin:0 0 6px}
+.sub{margin:0 0 18px;color:var(--mute);font-size:15px}
 </style>
 
 <style>
-.q{border:1px solid var(--rule);border-radius:10px;padding:20px 22px 20px;background:var(--card);margin-bottom:16px}
+.q{border:1px solid var(--rule);border-radius:10px;padding:20px 22px;background:var(--card);margin-bottom:16px}
 .q.ok{border-color:color-mix(in srgb,var(--green) 35%,var(--rule));border-left:5px solid var(--green);border-right:5px solid var(--green)}
 .q.err{border-color:color-mix(in srgb,var(--red) 35%,var(--rule));border-left:5px solid var(--red);border-right:5px solid var(--red)}
 .q.shake{animation:sh .38s ease-out}
 @keyframes sh{20%,60%{transform:translateX(-6px)}40%,80%{transform:translateX(6px)}}
 .qh{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 12px;margin-bottom:10px;color:var(--mute);font-size:14px;font-weight:500}
 .num{font-size:24px;font-weight:700;color:var(--blue);line-height:1;font-variant-numeric:tabular-nums}
+.ref{font-size:13px}
 .st{margin-left:auto;font-weight:700;font-size:13px;white-space:nowrap;border-radius:999px;padding:2px 10px;color:#fff}
 .q.err .st{background:var(--red)}
 .q.ok .st{background:var(--green)}
@@ -101,9 +112,9 @@ h1{font-weight:700;font-size:clamp(32px,4.6vw,50px);line-height:1.05;letter-spac
 .tx summary{cursor:pointer;font:600 14px 'IBM Plex Sans Condensed',sans-serif;color:var(--blue);min-height:32px;display:flex;align-items:center}
 .tx p{margin:6px 0}
 .tx b{font:700 13px 'IBM Plex Sans Condensed',sans-serif;color:var(--blue);margin-right:6px}
-.en{font:18px/1.6 'Source Serif 4',Georgia,serif;margin:0 0 16px;max-width:70ch}
+.en{font:18px/1.6 'Source Serif 4',Georgia,serif;margin:0 0 16px}
 .opts{display:flex;flex-wrap:wrap;align-items:center;gap:10px}
-.bub{display:inline-flex;align-items:center;gap:10px;min-height:44px;padding:6px 18px 6px 8px;border:1.5px solid var(--rule);border-radius:999px;background:var(--card);color:var(--ink);font-weight:600;font-size:15px;cursor:pointer;transition:border-color .15s}
+.bub{display:inline-flex;align-items:center;gap:10px;min-height:44px;padding:6px 18px 6px 8px;border:1.5px solid var(--rule);border-radius:999px;background:var(--card);color:var(--ink);font-weight:600;font-size:15px;cursor:pointer}
 .bub:hover:not(:disabled){border-color:var(--blue)}
 .bub .o{width:36px;height:24px;border-radius:50%;border:1.5px solid var(--blue);display:grid;place-items:center;color:var(--blue);font-size:13px;font-weight:700}
 .bub:disabled{cursor:default}
@@ -116,380 +127,451 @@ h1{font-weight:700;font-size:clamp(32px,4.6vw,50px);line-height:1.05;letter-spac
 .bub.gab .o{border-color:var(--green);color:var(--ink);box-shadow:0 0 0 3px color-mix(in srgb,var(--green) 30%,transparent)}
 .bub.gab::after{content:'gabarito';font-size:13px;font-weight:500;color:var(--mute)}
 .redo{margin-left:auto;min-height:44px;padding:0 6px;border:0;background:none;color:var(--blue);font-weight:600;font-size:15px;text-decoration:underline;text-underline-offset:3px;cursor:pointer}
-.verd{margin:18px 0 0;font-weight:700;font-size:16px;color:var(--ink);outline:none}
+.verd{margin:18px 0 0;font-weight:700;font-size:16px;outline:none}
 .verd i{font-style:normal;margin-right:6px}
 .q.err .verd i{color:var(--red)}
 .q.ok .verd i{color:var(--green)}
 .q details.com{margin-top:6px}
-.q details.com summary{cursor:pointer;color:var(--ink);font-weight:600;min-height:36px;display:flex;align-items:center}
+.q details.com summary{cursor:pointer;font-weight:600;min-height:36px;display:flex;align-items:center}
 .vote{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-top:14px;padding-top:12px;border-top:1px dashed var(--rule);font-size:14px;color:var(--mute)}
 .vt{min-height:40px;padding:0 14px;border-radius:999px;border:1px solid var(--rule);background:var(--card);color:var(--ink);font-weight:600;font-size:14px;cursor:pointer}
 .vt[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
 .vt.sus{margin-left:auto}
-</style>
-
-<style>
-/* Explicação em papel pautado: texto em tinta normal; o vermelho (ou verde) fica só nas linhas e na margem. Tudo anda em linhas de 28px. */
-.exp{--ln:var(--red);margin-top:12px;padding:28px 18px 28px 44px;font:16px/28px 'Source Serif 4',Georgia,serif;color:var(--ink);background-color:var(--paper);background-image:linear-gradient(90deg,transparent 28px,var(--ln) 28px 29px,transparent 29px 32px,var(--ln) 32px 33px,transparent 33px),repeating-linear-gradient(180deg,transparent 0 27px,color-mix(in srgb,var(--ln) 30%,transparent) 27px 28px);border:1px solid color-mix(in srgb,var(--ln) 35%,transparent);border-left:4px solid var(--ln);border-right:4px solid var(--ln);border-radius:4px}
+/* Explicação em papel pautado: texto em tinta normal; vermelho ou verde só nas linhas e margens. */
+.exp{--ln:var(--red);margin-top:12px;padding:28px 18px 28px 44px;font:16px/28px 'Source Serif 4',Georgia,serif;background-color:var(--paper);background-image:linear-gradient(90deg,transparent 28px,var(--ln) 28px 29px,transparent 29px 32px,var(--ln) 32px 33px,transparent 33px),repeating-linear-gradient(180deg,transparent 0 27px,color-mix(in srgb,var(--ln) 30%,transparent) 27px 28px);border:1px solid color-mix(in srgb,var(--ln) 35%,transparent);border-left:4px solid var(--ln);border-right:4px solid var(--ln);border-radius:4px}
 .exp p{margin:0}
-.exp b{color:var(--ink);font-weight:700}
 .exp.g{--ln:var(--green)}
-.ref{font-size:13px;color:var(--mute)}
 @media(max-width:600px){.exp{padding:28px 12px 28px 36px;background-image:linear-gradient(90deg,transparent 20px,var(--ln) 20px 21px,transparent 21px 24px,var(--ln) 24px 25px,transparent 25px),repeating-linear-gradient(180deg,transparent 0 27px,color-mix(in srgb,var(--ln) 30%,transparent) 27px 28px)}.q{padding:16px 14px 18px}.en{font-size:17px}.vt.sus{margin-left:0}}
 </style>
+<main>
+  <section class="wrap view" id="v-questoes" aria-label="Questões">
+    <nav class="tabs" id="abas" aria-label="Matérias"></nav>
+    <div id="lista"><p class="aviso">Carregando as matérias…</p></div>
+    <button class="mais" id="mais" hidden></button>
+  </section>
 
 <style>
-.side{position:sticky;top:16px;display:grid;gap:16px}
-.box{border:1.5px solid var(--blue);border-radius:8px;padding:14px 14px 12px}
-.box h2{margin:0 0 10px;font-size:17px;font-weight:700;color:var(--blue);display:flex;justify-content:space-between;align-items:baseline;gap:8px}
-.box h2 span{font-size:13px;font-weight:500;color:var(--mute)}
-.rows{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:14px;max-height:360px;overflow-y:auto}
-.row{display:flex;align-items:center;gap:8px;min-height:40px;padding:0 4px;border:0;border-bottom:1px dotted color-mix(in srgb,var(--blue) 40%,transparent);background:none;color:var(--blue);font-weight:600;font-size:15px;cursor:pointer}
+.cart{border:1.5px solid var(--blue);border-radius:10px;padding:16px;color:var(--blue)}
+.rows{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));column-gap:18px}
+.row{display:flex;align-items:center;gap:10px;min-height:44px;padding:0 6px;border:0;border-bottom:1px dotted color-mix(in srgb,var(--blue) 40%,transparent);background:none;color:var(--blue);font-weight:600;font-size:16px;cursor:pointer}
 .row:hover{background:color-mix(in srgb,var(--blue) 7%,transparent)}
-.row .n{width:2.2ch;text-align:right;font-variant-numeric:tabular-nums}
-.b{width:32px;height:20px;border:1.5px solid var(--blue);border-radius:50%;display:grid;place-items:center;font-size:11px;font-weight:700}
+.row .n{width:2.4ch;text-align:right;font-variant-numeric:tabular-nums}
+.b{width:34px;height:22px;border:1.5px solid var(--blue);border-radius:50%;display:grid;place-items:center;font-size:12px;font-weight:700}
 .b.g{background:var(--green);border-color:var(--green);color:#fff}
 .b.r{background:var(--red);border-color:var(--red);color:#fff}
 .b.ring{border-color:var(--green);box-shadow:0 0 0 2px color-mix(in srgb,var(--green) 35%,transparent)}
-.hint{margin:8px 0 0;font-size:13px;color:var(--mute)}
-.fr{display:grid;gap:10px;margin:0;padding:0;list-style:none}
-.fr li{font-size:14px;line-height:1.35}
-.fr b{display:block;font-size:15px}
-.fr .bar{height:6px;border-radius:3px;background:color-mix(in srgb,var(--ink) 10%,transparent);margin-top:4px;overflow:hidden}
-.fr .bar i{display:block;height:100%;background:var(--red)}
-.acts{display:grid;gap:8px}
-.act{min-height:44px;border:1px solid var(--rule);border-radius:8px;background:var(--card);color:var(--ink);font-weight:600;font-size:15px;cursor:pointer;text-align:left;padding:0 14px}
+.hint{margin:12px 0 0;font-size:14px;color:var(--mute)}
+.acts{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+.act{min-height:44px;border:1px solid var(--rule);border-radius:8px;background:var(--card);color:var(--ink);font-weight:600;font-size:15px;cursor:pointer;padding:0 16px}
 .act:hover{border-color:var(--ink)}
 .act.forte{border-color:var(--blue);color:var(--blue)}
-.act.perigo[data-arm]{border-color:var(--red)}
-#jsonout{width:100%;min-height:140px;font:12px/1.4 ui-monospace,Menlo,Consolas,monospace;border:1px solid var(--rule);border-radius:6px;padding:8px;background:var(--card);color:var(--ink)}
-.regra{margin:0;font:15px/1.5 'Source Serif 4',Georgia,serif;color:var(--mute)}
-@media(max-width:900px){.side{position:static}}
 </style>
-<main class="main">
-  <section aria-label="Itens">
-    <nav class="tabs" id="abas" aria-label="Matérias"></nav>
-    <div id="lista"><p class="aviso">Carregando as matérias…</p></div>
-    <button class="mais" id="mais" hidden>Mostrar mais 20</button>
+  <section class="wrap view" id="v-cartao" aria-label="Cartão-resposta" hidden>
+    <h2>Cartão-resposta</h2>
+    <p class="sub" id="cart-info"></p>
+    <div class="cart"><div class="rows" id="cartao"></div></div>
+    <p class="hint">Bolha verde: acerto. Vermelha: erro. Anel verde: o gabarito do item que você errou. Toque no número para ir ao item.</p>
+    <div class="acts">
+      <button class="act" id="ref">Refazer as erradas desta rodada</button>
+      <button class="act" id="nova">Nova rodada nesta matéria</button>
+    </div>
   </section>
 
-  <aside class="side">
-    <section class="box" id="cartao-box">
-      <h2>Cartão-resposta <span>toque no número</span></h2>
-      <div class="rows" id="cartao"></div>
-      <p class="hint">Verde: acerto. Vermelha: erro. Anel: o gabarito do item errado.</p>
-    </section>
-    <section class="box">
-      <h2>Seus pontos fracos <span>todas as rodadas</span></h2>
-      <ul class="fr" id="fracos"></ul>
-    </section>
-    <div class="acts">
-      <button class="act forte" id="baixar">Baixar desempenho.json</button>
-      <button class="act" id="copiar">Copiar desempenho.json</button>
-      <textarea id="jsonout" readonly hidden aria-label="desempenho.json"></textarea>
-      <button class="act" id="ref">Refazer as erradas desta rodada</button>
-      <button class="act" id="nova">Nova rodada nesta aba</button>
-      <button class="act perigo" id="zer">Apagar histórico de erros e votos</button>
+<style>
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(10em,1fr));gap:12px;margin:18px 0 26px}
+.kpi{border:1px solid var(--rule);border-radius:10px;padding:14px 16px;background:var(--card)}
+.kpi b{display:block;font-size:clamp(30px,4vw,40px);line-height:1;font-variant-numeric:tabular-nums}
+.kpi span{display:block;font-size:14px;color:var(--mute);margin-top:6px}
+.paineis{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.painel{border:1px solid var(--rule);border-radius:10px;padding:16px;background:var(--card)}
+.painel.full{grid-column:1/-1}
+.bars.cols{grid-template-columns:repeat(auto-fit,minmax(260px,1fr));column-gap:28px;row-gap:12px}
+.painel h3{font-size:18px;margin:0 0 2px}
+.painel .nota{font-size:13px;color:var(--mute);margin:0 0 12px}
+.bars{display:grid;gap:10px}
+.bar{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 12px;align-items:end}
+.bar .rot{font-size:15px;line-height:1.25}
+.bar .rot small{display:block;font-size:13px;color:var(--mute)}
+.bar .val{font-weight:700;font-variant-numeric:tabular-nums;white-space:nowrap;text-align:right}
+.bar .val small{font-weight:500;color:var(--mute)}
+.trilho{grid-column:1/-1;height:10px;border-radius:3px;background:color-mix(in srgb,var(--ink) 8%,transparent);display:flex;gap:2px;overflow:hidden}
+.trilho i{display:block;height:100%;border-radius:0 3px 3px 0}
+.trilho i.c{background:var(--sc)}
+.trilho i.e{background:var(--se)}
+.trilho i.n{background:var(--sn)}
+.leg{display:flex;gap:16px;font-size:14px;color:var(--mute);margin:0 0 12px}
+.leg i{display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:6px;vertical-align:-1px}
+.dias{display:flex;align-items:flex-end;gap:3px;height:160px;border-bottom:1px solid var(--rule);padding-top:8px}
+.dia{flex:1;display:flex;flex-direction:column-reverse;gap:2px;height:100%;justify-content:flex-start;cursor:default}
+.dia i{display:block;border-radius:3px 3px 0 0;min-height:0}
+.dia i.c{background:var(--sc)}
+.dia i.e{background:var(--se)}
+.eixo{display:flex;gap:3px;font-size:12px;color:var(--mute);margin-top:4px}
+.eixo span{flex:1;text-align:center;white-space:nowrap;overflow:visible}
+.vazio{color:var(--mute);font-size:15px;margin:4px 0}
+#tip{position:fixed;z-index:20;pointer-events:none;background:var(--ink);color:var(--bg);font-size:13px;padding:6px 9px;border-radius:6px;max-width:260px}
+.tabela{overflow-x:auto;margin-top:6px}
+table{border-collapse:collapse;width:100%;font-size:14px}
+th,td{padding:7px 8px;border-bottom:1px solid var(--rule);text-align:left}
+td.nm,th.nm{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+details.mais-info summary{cursor:pointer;font-weight:600;min-height:44px;display:flex;align-items:center}
+#jsonout{width:100%;min-height:140px;font:12px/1.4 ui-monospace,Menlo,Consolas,monospace;border:1px solid var(--rule);border-radius:6px;padding:8px;background:var(--card);color:var(--ink)}
+@media(max-width:760px){.paineis{grid-template-columns:minmax(0,1fr)}.dias{height:120px}}
+@media(max-width:600px){table{font-size:13px}th,td{padding:6px 4px}}
+</style>
+  <section class="wrap largo view" id="v-desempenho" aria-label="Desempenho" hidden>
+    <div id="dash"><p class="aviso">Calculando…</p></div>
+  </section>
+
+<style>
+.imp{display:grid;gap:16px}
+.imp label{display:block;font-weight:600;margin-bottom:6px}
+.imp input[type=password],.imp input[type=file]{font-size:16px;width:100%;max-width:420px;min-height:44px;padding:8px 10px;border:1px solid var(--rule);border-radius:8px;background:var(--card);color:var(--ink)}
+.log{font:13px/1.5 ui-monospace,Menlo,Consolas,monospace;background:color-mix(in srgb,var(--ink) 5%,var(--card));border-radius:8px;padding:10px 12px;white-space:pre-wrap;overflow-wrap:anywhere;min-height:44px}
+</style>
+  <section class="wrap view" id="v-importar" aria-label="Importar" hidden>
+    <h2>Importar questões para o banco</h2>
+    <p class="sub">Use para a carga inicial e para cada lote novo que eu gerar. O banco só acrescenta: ids que já existem são ignorados.</p>
+    <div class="imp">
+      <div>
+        <label for="chave">Chave de importação (a mesma da variável ADMIN_KEY na Vercel)</label>
+        <input type="password" id="chave" autocomplete="off">
+      </div>
+      <div class="acts" style="margin-top:0">
+        <button class="act forte" id="carga">Carga inicial: importar todas as matérias do site</button>
+      </div>
+      <div>
+        <label for="arqs">Lote novo: escolha um ou mais arquivos JSON (o nome do arquivo é a matéria, por exemplo transito.json)</label>
+        <input type="file" id="arqs" accept=".json,application/json" multiple>
+      </div>
+      <div class="log" id="implog" aria-live="polite">Nada importado nesta visita.</div>
     </div>
-    <p class="regra">Cada item errado anula um certo; em branco não conta. Depois de responder, vote se achou fácil ou difícil: isso decide a mistura do próximo lote de questões.</p>
-  </aside>
+  </section>
 </main>
+<div id="tip" role="tooltip" hidden></div>
 
 <script>
 {
-const LS_H = 'simulado-prf-historico-v1';
-const LS_ABA = 'simulado-prf-aba';
-const BLOCO = 20;
-const REGRA = { dificeis_e_erradas: 0.40, faceis: 0.10, padrao_da_banca: 0.50 };
 const $ = id => document.getElementById(id);
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 const nome = v => v === 'C' ? 'CERTO' : 'ERRADO';
 const pad = n => String(n).padStart(2, '0');
-const hoje = () => { const d = new Date(); return `${d.getFullYear()}-${pad(d.getMonth() + 1)}-${pad(d.getDate())}`; };
-const agora = () => { const d = new Date(); return `${hoje()} ${pad(d.getHours())}:${pad(d.getMinutes())}`; };
+const diaLocal = d => `${d.getFullYear()}-${pad(d.getMonth() + 1)}-${pad(d.getDate())}`;
+const pct = x => Math.round(x * 100);
+const BLOCO = 20;
+const REGRA = { dificeis_e_erradas: 0.4, faceis: 0.1, padrao_da_banca: 0.5, observacao: 'Temas com erro ou voto difícil recebem 40% das questões novas; temas votados fácil, 10%; os outros 50% seguem a incidência da banca no edital, priorizando temas ainda não cobertos. Questões novas nunca apagam as existentes.' };
+const guardar = (k, v) => { try { localStorage.setItem(k, JSON.stringify(v)); } catch(e){} };
+const ler = (k, padrao) => { try { const t = localStorage.getItem(k); return t ? JSON.parse(t) : padrao; } catch(e){ return padrao; } };
 
-let IND = null;              // questoes/indice.json
-const cache = new Map();     // slug -> Promise<itens>
-let H = lerH();              // histórico permanente: id -> {m, mn, t, c, e, u, d, v, s}
-let S = { aba: null, lista: [], vis: BLOCO, resp: {} }; // rodada atual (zera ao recarregar)
-let token = 0;
+/* ============ Dados: banco (API na Vercel) ou navegador (arquivos JSON + localStorage) ============ */
+const api = {
+  async get(rota, p) { const r = await fetch('api/' + rota + (p ? '?' + new URLSearchParams(p) : ''), { cache: 'no-store' }); if (!r.ok) throw new Error((await r.json().catch(() => ({}))).erro || r.status); return r.json(); },
+  async post(rota, corpo, extra) { const r = await fetch('api/' + rota, { method: 'POST', headers: { 'Content-Type': 'application/json', ...(extra || {}) }, body: JSON.stringify(corpo) }); const j = await r.json().catch(() => ({})); if (!r.ok) throw Object.assign(new Error(j.erro || r.status), { detalhes: j }); return j; }
+};
 
-function lerH(){ try { return JSON.parse(localStorage.getItem(LS_H)) || {}; } catch(e){ return {}; } }
-function salvarH(){ try { localStorage.setItem(LS_H, JSON.stringify(H)); } catch(e){} }
-function embaralhar(a){ for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; }
-
-function carregarMateria(slug){
-  if (!cache.has(slug)) {
-    const m = IND.materias.find(x => x.slug === slug);
-    const p = fetch('questoes/' + m.arquivo).then(r => { if (!r.ok) throw new Error(r.status); return r.json(); })
-      .then(arr => arr.map(q => ({ ...q, materia: m.slug, materiaNome: m.nome })))
-      .catch(err => { cache.delete(slug); throw err; });
-    cache.set(slug, p);
+const H_KEY = 'simulado-prf-historico-v1', LOG_KEY = 'simulado-prf-log-v1';
+const local = {
+  ind: null, cache: new Map(), H: ler(H_KEY, {}), LOG: ler(LOG_KEY, []),
+  async indice() { if (!this.ind) { const r = await fetch('questoes/indice.json', { cache: 'no-cache' }); if (!r.ok) throw new Error('sem indice'); this.ind = await r.json(); } return this.ind; },
+  async arquivo(m) {
+    if (!this.cache.has(m.slug)) this.cache.set(m.slug, fetch('questoes/' + m.arquivo).then(r => { if (!r.ok) throw new Error(r.status); return r.json(); }).then(a => a.map(q => ({ ...q, materia: m.slug, materia_nome: m.nome }))).catch(e => { this.cache.delete(m.slug); throw e; }));
+    return this.cache.get(m.slug);
+  },
+  enriquecer(q) { const h = this.H[q.id] || {}; return { ...q, ultimo_acerto: h.u ? h.u === 'c' : null, dificuldade: h.v || null, suspeito: !!h.s }; },
+  async materias() {
+    const ind = await this.indice();
+    return ind.materias.map((m, i) => { const hs = Object.entries(this.H).filter(([, h]) => h.m === m.slug); return { slug: m.slug, nome: m.nome, curto: m.curto, bloco: m.bloco, ordem: i + 1, total: m.total, respondidas: hs.length, erradas_agora: hs.filter(([, h]) => h.u === 'e').length }; });
+  },
+  async questoes({ aba, seed, offset, limite }) {
+    const ind = await this.indice();
+    const ms = aba === 'misto' || aba === 'erros' ? ind.materias : ind.materias.filter(m => m.slug === aba);
+    let pool = (await Promise.all(ms.map(m => this.arquivo(m)))).flat().map(q => this.enriquecer(q));
+    if (aba === 'erros') pool = pool.filter(q => q.ultimo_acerto === false);
+    const hash = s => { let h = 2166136261; for (const ch of s) { h ^= ch.charCodeAt(0); h = Math.imul(h, 16777619); } return h >>> 0; };
+    const grupo = q => q.ultimo_acerto === null ? 0 : (q.ultimo_acerto ? 2 : 1);
+    pool.sort((a, b) => grupo(a) - grupo(b) || hash(a.id + seed) - hash(b.id + seed));
+    return { total: pool.length, itens: pool.slice(offset, offset + limite) };
+  },
+  async responder(q, resposta) {
+    const ok = resposta === q.gabarito, h = this.H[q.id] || {};
+    this.H[q.id] = { m: q.materia, mn: q.materia_nome, t: q.tema, c: (h.c || 0) + (ok ? 1 : 0), e: (h.e || 0) + (ok ? 0 : 1), u: ok ? 'c' : 'e', d: diaLocal(new Date()), v: h.v, s: h.s };
+    this.LOG.push({ id: q.id, ok, d: diaLocal(new Date()) }); if (this.LOG.length > 20000) this.LOG = this.LOG.slice(-20000);
+    guardar(H_KEY, this.H); guardar(LOG_KEY, this.LOG);
+    return { acertou: ok };
+  },
+  async votar(q, dificuldade, suspeito) { const h = this.H[q.id]; if (!h) return; h.v = dificuldade || undefined; h.s = suspeito ? 1 : undefined; guardar(H_KEY, this.H); },
+  async desempenho() {
+    const ind = await this.indice(), H = this.H, vals = Object.entries(H);
+    const g = new Map();
+    for (const [, h] of vals) {
+      const k = h.m + '|' + h.t;
+      if (!g.has(k)) g.set(k, { materia: h.mn, slug: h.m, tema: h.t, tentativas: 0, certas: 0, erradas: 0, votos_facil: 0, votos_dificil: 0 });
+      const t = g.get(k); t.certas += h.c || 0; t.erradas += h.e || 0; t.tentativas += (h.c || 0) + (h.e || 0);
+      if (h.v === 'f') t.votos_facil++; if (h.v === 'd') t.votos_dificil++;
+    }
+    const temas = [...g.values()].map(t => ({ ...t, taxa_erro: t.tentativas ? Math.round(t.erradas / t.tentativas * 100) / 100 : 0, classe: (t.erradas > 0 || t.votos_dificil > t.votos_facil) ? 'dificil' : (t.votos_facil > 0 ? 'facil' : 'neutro') }))
+      .sort((a, b) => (b.erradas + b.votos_dificil) - (a.erradas + a.votos_dificil) || b.taxa_erro - a.taxa_erro);
+    const por_materia = ind.materias.map(m => { const hs = vals.filter(([, h]) => h.m === m.slug).map(([, h]) => h); const c = hs.reduce((s, h) => s + (h.c || 0), 0), e = hs.reduce((s, h) => s + (h.e || 0), 0); return { slug: m.slug, materia: m.nome, curto: m.curto, total_questoes: m.total, respondidas: hs.length, tentativas: c + e, certas: c, erradas: e }; });
+    const dias = new Map(); for (const l of this.LOG) { if (!dias.has(l.d)) dias.set(l.d, { dia: l.d, certas: 0, erradas: 0 }); dias.get(l.d)[l.ok ? 'certas' : 'erradas']++; }
+    const c = vals.reduce((s, [, h]) => s + (h.c || 0), 0), e = vals.reduce((s, [, h]) => s + (h.e || 0), 0);
+    return { versao: 2, fonte: 'navegador', gerado_em: new Date().toISOString(), regra_proximo_lote: REGRA,
+      totais: { questoes_no_banco: ind.materias.reduce((s, m) => s + m.total, 0), questoes_respondidas: vals.length, tentativas: c + e, certas: c, erradas: e },
+      por_materia, temas, por_dia: [...dias.values()].sort((a, b) => a.dia < b.dia ? -1 : 1),
+      erradas_por_ultimo: vals.filter(([, h]) => h.u === 'e').map(([id]) => id),
+      votos: { faceis: vals.filter(([, h]) => h.v === 'f').map(([id]) => id), dificeis: vals.filter(([, h]) => h.v === 'd').map(([id]) => id) },
+      gabarito_suspeito: vals.filter(([, h]) => h.s).map(([id]) => id) };
   }
-  return cache.get(slug);
-}
+};
 
-// Ordem da rodada: primeiro as nunca respondidas, depois as que você errou por último, depois o resto. Dentro de cada grupo, sorteio.
-function ordenar(arr){
-  const peso = q => { const h = H[q.id]; return !h ? 0 : (h.u === 'e' ? 1 : 2); };
-  return embaralhar(arr.slice()).sort((a, b) => peso(a) - peso(b));
-}
+const banco = {
+  materias: async () => (await api.get('materias')).materias,
+  questoes: p => api.get('questoes', p),
+  responder: (q, resposta) => api.post('responder', { id: q.id, resposta }),
+  votar: (q, dificuldade, suspeito) => api.post('votar', { id: q.id, dificuldade, suspeito }),
+  desempenho: () => api.get('desempenho')
+};
 
-const qtdErros = () => Object.values(H).filter(h => h.u === 'e').length;
+let dados = local, MODO = 'navegador';
+let MATERIAS = [];
+const S = { aba: null, seed: '', itens: [], total: 0, resp: {}, carregando: false };
 
-function renderAbas(){
-  const total = IND.materias.reduce((s, m) => s + (m.total || 0), 0);
-  const abas = [{ id: 'misto', nome: 'Misto', n: total }, ...IND.materias.map(m => ({ id: m.slug, nome: m.curto || m.nome, n: m.total })), { id: 'erros', nome: 'Meus erros', n: qtdErros() }];
-  $('abas').innerHTML = abas.map(a => `<button class="chip" data-aba="${esc(a.id)}" aria-pressed="${S.aba === a.id}">${esc(a.nome)} <span>${esc(a.n)}</span></button>`).join('');
-}
+/* ============ Questões ============ */
+function estado(q) { const r = S.resp[q.id]; return !r ? '' : (r === q.gabarito ? 'ok' : 'err'); }
 
-async function abrirAba(aba, restaurar){
-  const meu = ++token;
-  S.aba = aba; S.vis = BLOCO; S.resp = {};
-  try { localStorage.setItem(LS_ABA, aba); } catch(e){}
-  renderAbas();
-  $('lista').innerHTML = '<p class="aviso">Carregando questões…</p>';
-  $('mais').hidden = true;
-  let slugs = aba === 'misto' ? IND.materias.map(m => m.slug)
-            : aba === 'erros' ? [...new Set(Object.values(H).filter(h => h.u === 'e').map(h => h.m))].filter(s => IND.materias.some(m => m.slug === s))
-            : [aba];
-  try {
-    const arrs = await Promise.all(slugs.map(carregarMateria));
-    if (meu !== token) return;
-    let pool = arrs.flat();
-    if (aba === 'erros') pool = pool.filter(q => H[q.id] && H[q.id].u === 'e');
-    if (restaurar && Array.isArray(restaurar.ids)) {
-      const pos = new Map(restaurar.ids.map((id, i) => [id, i]));
-      S.lista = pool.filter(q => pos.has(q.id)).sort((a, b) => pos.get(a.id) - pos.get(b.id));
-      S.resp = restaurar.resp || {}; S.vis = restaurar.vis || BLOCO;
-    } else S.lista = ordenar(pool);
-    renderTudo();
-  } catch(err) {
-    if (meu !== token) return;
-    $('lista').innerHTML = '<p class="aviso">Não consegui carregar as questões desta aba. Se você abriu o index.html direto do computador, o navegador bloqueia a leitura dos arquivos JSON: publique na Vercel ou use um servidor local (por exemplo, a extensão Live Server do VS Code).</p>';
-  }
-}
-
-function estado(q){ const r = S.resp[q.id]; return !r ? '' : (r === q.gabarito ? 'ok' : 'err'); }
-
-function expHTML(q, ok){
+function expHTML(q, ok) {
   const e = q.explicacao || {};
-  return `<div class="exp${ok ? ' g' : ''}">
-    <p><b>Por que o item está ${nome(q.gabarito)}.</b> ${esc(e.porque)}</p>
-    <p><b>Fundamento.</b> ${esc(e.fundamento)}</p>
-    <p><b>A pegadinha.</b> ${esc(e.pegadinha)}</p>
-    <p><b>Para memorizar.</b> ${esc(e.dica)}</p>
-  </div>`;
+  return `<div class="exp${ok ? ' g' : ''}"><p><b>Por que o item está ${nome(q.gabarito)}.</b> ${esc(e.porque)}</p><p><b>Fundamento.</b> ${esc(e.fundamento)}</p><p><b>A pegadinha.</b> ${esc(e.pegadinha)}</p><p><b>Para memorizar.</b> ${esc(e.dica)}</p></div>`;
 }
 
-function textoHTML(t){
-  const ps = String(t).split(/\n+/).filter(Boolean);
-  return `<details class="tx" open><summary>Texto para o item</summary>${ps.map((p, i) => `<p><b>§${i + 1}</b>${esc(p)}</p>`).join('')}</details>`;
-}
-
-function cardHTML(q, n){
-  const r = S.resp[q.id], st = estado(q), h = H[q.id] || {};
-  const bolha = v => {
-    let c = 'bub';
-    if (r === v) c += ' on';
-    if (st === 'err' && v === q.gabarito) c += ' gab';
-    return `<button class="${c}" data-a="${v}" ${r ? 'disabled' : ''} aria-pressed="${r === v}"><span class="o">${v}</span>${v === 'C' ? 'Certo' : 'Errado'}</button>`;
-  };
+function cardHTML(q, n) {
+  const r = S.resp[q.id], st = estado(q);
+  const bolha = v => { let c = 'bub'; if (r === v) c += ' on'; if (st === 'err' && v === q.gabarito) c += ' gab'; return `<button class="${c}" data-a="${v}" ${r ? 'disabled' : ''} aria-pressed="${r === v}"><span class="o">${v}</span>${v === 'C' ? 'Certo' : 'Errado'}</button>`; };
   let fb = '';
   if (st === 'err') fb = `<p class="verd" tabindex="-1"><i>✕</i>Você marcou ${nome(r)}. Gabarito: ${nome(q.gabarito)}.</p>${expHTML(q, false)}`;
   if (st === 'ok') fb = `<p class="verd" tabindex="-1"><i>✓</i>Acertou. Gabarito: ${nome(q.gabarito)}.</p><details class="com"><summary>Ver comentário</summary>${expHTML(q, true)}</details>`;
-  const voto = r ? `<div class="vote">Achou este item
-      <button class="vt" data-v="f" aria-pressed="${h.v === 'f'}">Fácil</button>
-      <button class="vt" data-v="d" aria-pressed="${h.v === 'd'}">Difícil</button>
-      <button class="vt sus" data-s="1" aria-pressed="${!!h.s}">Gabarito suspeito</button></div>` : '';
-  const onde = S.aba === 'misto' || S.aba === 'erros' ? `${esc(q.materiaNome)} · ${esc(q.tema)}` : esc(q.tema);
-  return `<article class="q ${st}" id="q-${esc(q.id)}" data-id="${esc(q.id)}">
-    <header class="qh"><span class="num">${n}</span><span>${onde}</span>${q.ref ? `<span class="ref">${esc(q.ref)}</span>` : ''}${st ? `<span class="st">${st === 'ok' ? 'Acertou' : 'Errou'}</span>` : ''}</header>
-    ${q.texto ? textoHTML(q.texto) : ''}
-    <p class="en">${esc(q.enunciado)}</p>
-    <div class="opts">${bolha('C')}${bolha('E')}${r ? '<button class="redo">Refazer</button>' : ''}</div>
-    ${fb}${voto}
-  </article>`;
+  const voto = r ? `<div class="vote">Achou este item <button class="vt" data-v="f" aria-pressed="${q.dificuldade === 'f'}">Fácil</button><button class="vt" data-v="d" aria-pressed="${q.dificuldade === 'd'}">Difícil</button><button class="vt sus" data-s="1" aria-pressed="${!!q.suspeito}">Gabarito suspeito</button></div>` : '';
+  const onde = S.aba === 'misto' || S.aba === 'erros' ? `${esc(q.materia_nome)} · ${esc(q.tema)}` : esc(q.tema);
+  const texto = q.texto ? `<details class="tx" open><summary>Texto para o item</summary>${String(q.texto).split(/\n+/).filter(Boolean).map((p, i) => `<p><b>§${i + 1}</b>${esc(p)}</p>`).join('')}</details>` : '';
+  return `<article class="q ${st}" id="q-${esc(q.id)}" data-id="${esc(q.id)}"><header class="qh"><span class="num">${n}</span><span>${onde}</span>${q.ref ? `<span class="ref">${esc(q.ref)}</span>` : ''}${st ? `<span class="st">${st === 'ok' ? 'Acertou' : 'Errou'}</span>` : ''}</header>${texto}<p class="en">${esc(q.enunciado)}</p><div class="opts">${bolha('C')}${bolha('E')}${r ? '<button class="redo">Refazer</button>' : ''}</div>${fb}${voto}</article>`;
 }
 
-const visiveis = () => S.lista.slice(0, S.vis);
-
-function renderLista(){
-  const v = visiveis();
-  $('lista').innerHTML = v.length ? v.map((q, i) => cardHTML(q, i + 1)).join('')
-    : `<p class="aviso">${S.aba === 'erros' ? 'Nenhum erro registrado ainda. Quando errar um item, ele aparece aqui para revisão.' : 'Nenhuma questão nesta aba ainda.'}</p>`;
-  const resta = S.lista.length - S.vis;
-  $('mais').hidden = resta <= 0;
-  $('mais').textContent = `Mostrar mais ${Math.min(BLOCO, Math.max(resta, 0))} (faltam ${Math.max(resta, 0)})`;
+function renderAbas() {
+  const comQ = MATERIAS.filter(m => m.total > 0);
+  const total = comQ.reduce((s, m) => s + m.total, 0), erros = comQ.reduce((s, m) => s + (m.erradas_agora || 0), 0);
+  const abas = [{ id: 'misto', nome: 'Misto', n: total }, ...comQ.map(m => ({ id: m.slug, nome: m.curto || m.nome, n: m.total })), { id: 'erros', nome: 'Meus erros', n: erros }];
+  $('abas').innerHTML = abas.map(a => `<button class="chip" data-aba="${esc(a.id)}" aria-pressed="${S.aba === a.id}">${esc(a.nome)} <span>${a.n}</span></button>`).join('');
 }
 
-function renderPlacar(){
-  const v = visiveis();
-  let c = 0, e = 0;
-  v.forEach(q => { const s = estado(q); if (s === 'ok') c++; if (s === 'err') e++; });
-  const b = v.length - c - e, liq = c - e;
-  const put = (k, val) => document.querySelectorAll(`[data-k="${k}"]`).forEach(el => { el.textContent = val; });
-  put('liq', liq < 0 ? '−' + Math.abs(liq) : String(liq));
-  put('c', c); put('e', e); put('b', b);
-  put('conta', `${c} ${c === 1 ? 'certa' : 'certas'} − ${e} ${e === 1 ? 'errada' : 'erradas'}`);
-  const strip = v.map((q, i) => `<i class="${estado(q)}" title="Item ${i + 1}"></i>`).join('');
-  document.querySelectorAll('[data-k="strip"]').forEach(el => { el.innerHTML = strip; });
+function renderLista() {
+  $('lista').innerHTML = S.itens.length ? S.itens.map((q, i) => cardHTML(q, i + 1)).join('')
+    : `<p class="aviso">${S.aba === 'erros' ? 'Nenhum erro registrado. Quando errar um item, ele aparece aqui para revisão.' : 'Nenhuma questão nesta aba ainda.'}</p>`;
+  renderMais();
+}
+function renderMais() { const resta = S.total - S.itens.length; $('mais').hidden = resta <= 0; $('mais').textContent = `Mostrar mais ${Math.min(BLOCO, Math.max(resta, 0))} (faltam ${Math.max(resta, 0)})`; }
+
+function renderPlacar() {
+  let c = 0, e = 0; S.itens.forEach(q => { const s = estado(q); if (s === 'ok') c++; if (s === 'err') e++; });
+  const liq = c - e, put = (k, v) => document.querySelectorAll(`[data-k="${k}"]`).forEach(el => { el.textContent = v; });
+  put('liq', liq < 0 ? '−' + Math.abs(liq) : String(liq)); put('c', c); put('e', e); put('b', S.itens.length - c - e);
+  document.querySelectorAll('[data-k="strip"]').forEach(el => { el.innerHTML = S.itens.map(q => `<i class="${estado(q)}"></i>`).join(''); });
 }
 
-function renderCartao(){
-  $('cartao').innerHTML = visiveis().map((q, i) => {
-    const r = S.resp[q.id];
-    const cls = v => !r ? '' : (r === v ? (r === q.gabarito ? 'g' : 'r') : (v === q.gabarito ? 'ring' : ''));
+function renderCartao() {
+  const nomeAba = S.aba === 'misto' ? 'Misto' : S.aba === 'erros' ? 'Meus erros' : (MATERIAS.find(m => m.slug === S.aba) || {}).nome || '';
+  const resp = Object.keys(S.resp).length;
+  $('cart-info').textContent = S.itens.length ? `Rodada: ${nomeAba}. ${resp} de ${S.itens.length} itens respondidos.` : 'Abra uma matéria em Questões para começar uma rodada.';
+  $('cartao').innerHTML = S.itens.map((q, i) => {
+    const r = S.resp[q.id], cls = v => !r ? '' : (r === v ? (r === q.gabarito ? 'g' : 'r') : (v === q.gabarito ? 'ring' : ''));
     return `<button class="row" data-go="${esc(q.id)}" aria-label="Ir para o item ${i + 1}"><span class="n">${i + 1}</span><span class="b ${cls('C')}">C</span><span class="b ${cls('E')}">E</span></button>`;
-  }).join('') || '<p class="hint">Sem itens nesta rodada.</p>';
+  }).join('');
 }
 
-// Agrega o histórico por matéria + tema: é o coração do desempenho.json.
-function porTema(){
-  const g = new Map();
-  for (const [id, h] of Object.entries(H)) {
-    const k = h.m + '|' + h.t;
-    if (!g.has(k)) g.set(k, { materia: h.mn, slug: h.m, tema: h.t, respondidas: 0, certas: 0, erradas: 0, votos_facil: 0, votos_dificil: 0, ids_errados: [] });
-    const t = g.get(k);
-    t.certas += h.c || 0; t.erradas += h.e || 0; t.respondidas += (h.c || 0) + (h.e || 0);
-    if (h.v === 'f') t.votos_facil++;
-    if (h.v === 'd') t.votos_dificil++;
-    if (h.u === 'e') t.ids_errados.push(id);
-  }
-  return [...g.values()].map(t => ({
-    ...t,
-    taxa_erro: t.respondidas ? Math.round(t.erradas / t.respondidas * 100) / 100 : 0,
-    classe: (t.erradas > 0 || t.votos_dificil > t.votos_facil) ? 'dificil' : (t.votos_facil > 0 ? 'facil' : 'neutro')
-  })).sort((a, b) => (b.erradas + b.votos_dificil) - (a.erradas + a.votos_dificil) || b.taxa_erro - a.taxa_erro);
+async function abrirAba(aba) {
+  S.aba = aba; S.seed = Math.random().toString(36).slice(2, 10); S.itens = []; S.total = 0; S.resp = {};
+  guardar('simulado-prf-aba', aba); renderAbas(); renderPlacar();
+  $('lista').innerHTML = '<p class="aviso">Carregando questões…</p>'; $('mais').hidden = true;
+  await carregarMais(true);
 }
 
-function renderFracos(){
-  const t = porTema().filter(x => x.classe === 'dificil').slice(0, 6);
-  $('fracos').innerHTML = t.length ? t.map(x => `<li><b>${esc(x.tema)}</b>${esc(x.materia)} · ${x.erradas} ${x.erradas === 1 ? 'erro' : 'erros'} em ${x.respondidas}${x.votos_dificil ? ` · ${x.votos_dificil} difícil` : ''}<div class="bar"><i style="width:${Math.round(x.taxa_erro * 100)}%"></i></div></li>`).join('')
-    : '<li>Nenhum ponto fraco ainda. Os temas em que você errar ou votar “difícil” aparecem aqui.</li>';
+async function carregarMais(inicio) {
+  if (S.carregando) return; S.carregando = true;
+  const aba = S.aba;
+  try {
+    const r = await dados.questoes({ aba, seed: S.seed, offset: S.itens.length, limite: BLOCO });
+    if (aba !== S.aba) return;
+    S.total = inicio ? r.total : S.total; S.itens = S.itens.concat(r.itens);
+    renderLista(); renderPlacar(); renderCartao();
+  } catch (e) {
+    $('lista').innerHTML = `<p class="aviso">Não consegui carregar as questões (${esc(e.message)}). Se abriu o index.html direto do computador, publique na Vercel ou use um servidor local como o Live Server.</p>`;
+  } finally { S.carregando = false; }
 }
 
-function desempenho(){
-  const temas = porTema();
-  const vals = Object.values(H);
-  return {
-    versao: 1,
-    gerado_em: agora(),
-    regra_proximo_lote: { ...REGRA, observacao: 'Temas com erro ou voto difícil recebem 40% das questões novas; temas votados fácil, 10%; os outros 50% seguem a incidência da banca no edital, priorizando temas ainda não cobertos. Questões novas nunca apagam as existentes.' },
-    totais: { questoes_respondidas: vals.length, tentativas: vals.reduce((s, h) => s + (h.c || 0) + (h.e || 0), 0), certas: vals.reduce((s, h) => s + (h.c || 0), 0), erradas: vals.reduce((s, h) => s + (h.e || 0), 0) },
-    temas,
-    erradas_por_ultimo: Object.keys(H).filter(id => H[id].u === 'e'),
-    votos: { faceis: Object.keys(H).filter(id => H[id].v === 'f'), dificeis: Object.keys(H).filter(id => H[id].v === 'd') },
-    gabarito_suspeito: Object.keys(H).filter(id => H[id].s),
-    historico: H
-  };
-}
-
-function renderTudo(){ renderAbas(); renderLista(); renderPlacar(); renderCartao(); renderFracos(); }
-
-function trocarCard(id, tremer){
-  const el = document.getElementById('q-' + id);
-  const i = S.lista.findIndex(q => q.id === id);
-  if (!el || i < 0) return null;
-  el.outerHTML = cardHTML(S.lista[i], i + 1);
+function trocarCard(id, tremer) {
+  const i = S.itens.findIndex(q => q.id === id), el = document.getElementById('q-' + id);
+  if (i < 0 || !el) return null;
+  el.outerHTML = cardHTML(S.itens[i], i + 1);
   const novo = document.getElementById('q-' + id);
   if (tremer) novo.classList.add('shake');
-  renderPlacar(); renderCartao(); renderFracos(); renderAbas();
+  renderPlacar(); renderCartao();
   return novo;
 }
 
+function avisarFalha(e) { $('fonte').textContent = `Atenção: não consegui gravar no ${MODO === 'banco' ? 'banco' : 'navegador'} (${e.message}).`; }
+
 $('lista').addEventListener('click', ev => {
-  const card = ev.target.closest('.q');
-  if (!card) return;
-  const id = card.dataset.id;
-  const q = S.lista.find(x => x.id === id);
-  if (!q) return;
+  const card = ev.target.closest('.q'); if (!card) return;
+  const q = S.itens.find(x => x.id === card.dataset.id); if (!q) return;
   const bub = ev.target.closest('.bub');
   if (bub && !bub.disabled) {
-    const v = bub.dataset.a, ok = v === q.gabarito;
-    S.resp[id] = v;
-    const h = H[id] || {};
-    H[id] = { m: q.materia, mn: q.materiaNome, t: q.tema, c: (h.c || 0) + (ok ? 1 : 0), e: (h.e || 0) + (ok ? 0 : 1), u: ok ? 'c' : 'e', d: hoje(), v: h.v, s: h.s };
-    salvarH();
-    const novo = trocarCard(id, !ok);
-    const vd = novo && novo.querySelector('.verd');
-    if (vd) vd.focus({ preventScroll: true });
+    const v = bub.dataset.a; S.resp[q.id] = v;
+    const novo = trocarCard(q.id, v !== q.gabarito);
+    const vd = novo && novo.querySelector('.verd'); if (vd) vd.focus({ preventScroll: true });
+    q.ultimo_acerto = v === q.gabarito;
+    dados.responder(q, v).catch(avisarFalha);
     return;
   }
-  if (ev.target.closest('.redo')) {
-    delete S.resp[id];
-    const novo = trocarCard(id, false);
-    const b = novo && novo.querySelector('.bub');
-    if (b) b.focus({ preventScroll: true });
-    return;
-  }
+  if (ev.target.closest('.redo')) { delete S.resp[q.id]; const n = trocarCard(q.id, false); const b = n && n.querySelector('.bub'); if (b) b.focus({ preventScroll: true }); return; }
   const vt = ev.target.closest('.vt');
-  if (vt && H[id]) {
-    if (vt.dataset.v) H[id].v = H[id].v === vt.dataset.v ? undefined : vt.dataset.v;
-    if (vt.dataset.s) H[id].s = H[id].s ? undefined : 1;
-    salvarH();
-    trocarCard(id, false);
+  if (vt) {
+    if (vt.dataset.v) q.dificuldade = q.dificuldade === vt.dataset.v ? null : vt.dataset.v;
+    if (vt.dataset.s) q.suspeito = !q.suspeito;
+    trocarCard(q.id, false);
+    dados.votar(q, q.dificuldade, q.suspeito).catch(avisarFalha);
   }
 });
-
 $('abas').addEventListener('click', ev => { const c = ev.target.closest('.chip'); if (c) abrirAba(c.dataset.aba); });
-$('mais').addEventListener('click', () => { S.vis += BLOCO; renderLista(); renderPlacar(); renderCartao(); });
+$('mais').addEventListener('click', () => carregarMais(false));
 $('cartao').addEventListener('click', ev => {
   const row = ev.target.closest('.row'); if (!row) return;
-  const alvo = document.getElementById('q-' + row.dataset.go);
-  const suave = !matchMedia('(prefers-reduced-motion: reduce)').matches;
-  if (alvo) alvo.scrollIntoView({ behavior: suave ? 'smooth' : 'auto', block: 'start' });
+  irPara('questoes');
+  requestAnimationFrame(() => { const alvo = document.getElementById('q-' + row.dataset.go); if (alvo) alvo.scrollIntoView({ behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth', block: 'start' }); });
 });
-$('ref').addEventListener('click', () => { S.lista.forEach(q => { if (estado(q) === 'err') delete S.resp[q.id]; }); renderTudo(); });
-$('nova').addEventListener('click', () => { if (S.aba) abrirAba(S.aba); });
+$('ref').addEventListener('click', () => { S.itens.forEach(q => { if (estado(q) === 'err') delete S.resp[q.id]; }); renderLista(); renderPlacar(); renderCartao(); irPara('questoes'); });
+$('nova').addEventListener('click', () => { if (S.aba) { irPara('questoes'); abrirAba(S.aba); } });
 
-let armado = null;
-$('zer').addEventListener('click', ev => {
-  const b = ev.currentTarget;
-  if (!b.dataset.arm) {
-    b.dataset.arm = '1'; b.textContent = 'Toque de novo para apagar tudo';
-    armado = setTimeout(() => { delete b.dataset.arm; b.textContent = 'Apagar histórico de erros e votos'; }, 4000);
-    return;
-  }
-  clearTimeout(armado); delete b.dataset.arm; b.textContent = 'Histórico apagado';
-  H = {}; salvarH(); renderTudo();
-  setTimeout(() => { b.textContent = 'Apagar histórico de erros e votos'; }, 2500);
-});
-
-// Baixar funciona na Vercel ou num servidor local; dentro de uma janela embutida o download costuma ser bloqueado, então ali fica só o Copiar.
-let embutido = false; try { embutido = window.self !== window.top; } catch(e){ embutido = true; }
-if (embutido) $('baixar').hidden = true;
-$('baixar').addEventListener('click', () => {
-  const blob = new Blob([JSON.stringify(desempenho(), null, 2)], { type: 'application/json' });
-  const a = document.createElement('a');
-  a.href = URL.createObjectURL(blob); a.download = 'desempenho.json';
-  document.body.appendChild(a); a.click(); a.remove();
-  setTimeout(() => URL.revokeObjectURL(a.href), 2000);
-});
-$('copiar').addEventListener('click', ev => {
-  const b = ev.currentTarget, txt = JSON.stringify(desempenho(), null, 2), out = $('jsonout');
-  const mostrar = () => { out.value = txt; out.hidden = false; out.focus(); out.select(); b.textContent = 'Selecione o texto abaixo e copie'; };
-  try { navigator.clipboard.writeText(txt).then(() => { b.textContent = 'Copiado'; setTimeout(() => { b.textContent = 'Copiar desempenho.json'; }, 2500); }).catch(mostrar); } catch(e) { mostrar(); }
-});
-
-async function iniciar(d){
-  try {
-    const r = await fetch('questoes/indice.json', { cache: 'no-cache' });
-    if (!r.ok) throw new Error(r.status);
-    IND = await r.json();
-  } catch(err) {
-    $('lista').innerHTML = '<p class="aviso">Não consegui ler questoes/indice.json. Se você abriu o index.html direto do computador, o navegador bloqueia a leitura dos arquivos: publique na Vercel ou use um servidor local (por exemplo, a extensão Live Server do VS Code).</p>';
-    return;
-  }
-  if (window.claude && window.claude.hot && window.claude.hot.snapshot) window.claude.hot.snapshot(() => ({ aba: S.aba, ids: S.lista.map(q => q.id), resp: S.resp, vis: S.vis }));
-  let aba = d && d.aba;
-  if (!aba) { try { aba = localStorage.getItem(LS_ABA); } catch(e){} }
-  const valida = a => a === 'misto' || a === 'erros' || IND.materias.some(m => m.slug === a);
-  if (!valida(aba)) aba = IND.materias[0] ? IND.materias[0].slug : 'misto';
-  abrirAba(aba, d && d.aba ? d : null);
+/* ============ Desempenho ============ */
+let DES = null;
+function barra(rotulo, sub, partes, valor, tip) {
+  const t = partes.map(p => `<i class="${p.c}" style="width:${Math.max(0, Math.min(100, p.w)).toFixed(1)}%"></i>`).join('');
+  return `<div class="bar" data-tip="${esc(tip)}" tabindex="0"><span class="rot">${esc(rotulo)}${sub ? `<small>${esc(sub)}</small>` : ''}</span><span class="val">${valor}</span><div class="trilho">${t}</div></div>`;
 }
-const hot = window.claude && window.claude.hot;
-if (hot && hot.ready) hot.ready(iniciar); else iniciar(hot && hot.data ? hot.data : null);
+const vazio = txt => `<p class="vazio">${esc(txt)}</p>`;
+
+async function renderDesempenho() {
+  const alvo = $('dash'); alvo.innerHTML = '<p class="aviso">Calculando…</p>';
+  try { DES = await dados.desempenho(); } catch (e) { alvo.innerHTML = `<p class="aviso">Não consegui calcular o desempenho (${esc(e.message)}).</p>`; return; }
+  const t = DES.totais, temas = DES.temas || [];
+  if (!t.tentativas) { alvo.innerHTML = '<h2>Seu desempenho</h2><p class="aviso">Responda algumas questões e volte aqui: o painel mostra onde você mais erra, onde mais acerta e o que marcou como difícil.</p>' + exportar(); ligarExport(); return; }
+  const tx = t.certas / t.tentativas;
+  const com = temas.filter(x => x.tentativas > 0);
+  const filtra = campo => { const base = com.filter(x => x[campo] > 0), dois = base.filter(x => x.tentativas >= 2); return dois.length ? [dois, 2] : [base, 1]; };
+  const [baseErra, minE] = filtra('erradas'), [baseAcerta, minA] = filtra('certas');
+  const erra = baseErra.sort((a, b) => b.erradas / b.tentativas - a.erradas / a.tentativas || b.erradas - a.erradas).slice(0, 8);
+  const acerta = baseAcerta.sort((a, b) => b.certas / b.tentativas - a.certas / a.tentativas || b.certas - a.certas).slice(0, 8);
+  const dif = temas.filter(x => x.votos_dificil > 0).sort((a, b) => b.votos_dificil - a.votos_dificil || b.erradas - a.erradas).slice(0, 8);
+  const maxDif = Math.max(1, ...dif.map(x => x.votos_dificil));
+  const pior = erra[0];
+  const titulo = `Você acerta ${pct(tx)}% dos itens que responde`;
+  const linha = pior ? `O tema que mais te derruba é ${pior.tema} (${pior.materia}), com ${pct(pior.erradas / pior.tentativas)}% de erro em ${pior.tentativas} ${pior.tentativas === 1 ? 'tentativa' : 'tentativas'}.` : 'Ainda não há erros suficientes para apontar um tema fraco.';
+  const liq = t.certas - t.erradas;
+
+  const dias = []; const hoje = new Date(); const porDia = new Map((DES.por_dia || []).map(d => [d.dia, d]));
+  for (let i = 29; i >= 0; i--) { const d = new Date(hoje.getFullYear(), hoje.getMonth(), hoje.getDate() - i); const k = diaLocal(d); dias.push({ k, d, ...(porDia.get(k) || { certas: 0, erradas: 0 }) }); }
+  const maxDia = Math.max(1, ...dias.map(d => d.certas + d.erradas));
+  const colunas = dias.map(d => { const tot = d.certas + d.erradas, h = tot / maxDia * 100; return `<div class="dia" data-tip="${esc(`${pad(d.d.getDate())}/${pad(d.d.getMonth() + 1)}: ${d.certas} certas, ${d.erradas} erradas`)}" tabindex="0"><i class="c" style="height:${tot ? (d.certas / tot * h).toFixed(1) : 0}%"></i><i class="e" style="height:${tot ? (d.erradas / tot * h).toFixed(1) : 0}%"></i></div>`; }).join('');
+  const eixo = dias.map((d, i) => `<span>${i % 5 === 4 || i === 29 ? pad(d.d.getDate()) + '/' + pad(d.d.getMonth() + 1) : ''}</span>`).join('');
+
+  const legenda = '<p class="leg"><span><i style="background:var(--sc)"></i>certas</span><span><i style="background:var(--se)"></i>erradas</span></p>';
+  const materias = (DES.por_materia || []).filter(m => m.total_questoes > 0).map(m => m.tentativas
+    ? barra(m.curto || m.materia, `${m.respondidas} de ${m.total_questoes} questões respondidas`, [{ c: 'c', w: m.certas / m.tentativas * 100 }, { c: 'e', w: m.erradas / m.tentativas * 100 }], `${pct(m.certas / m.tentativas)}% <small>de acerto</small>`, `${m.materia}: ${m.certas} certas e ${m.erradas} erradas em ${m.tentativas} tentativas`)
+    : barra(m.curto || m.materia, `0 de ${m.total_questoes} questões respondidas`, [], '<small>ainda não começou</small>', `${m.materia}: nenhuma tentativa`)).join('');
+
+  alvo.innerHTML = `
+    <h2>${esc(titulo)}</h2><p class="sub">${esc(linha)}</p>
+    <div class="kpis">
+      <div class="kpi"><b>${t.questoes_respondidas}</b><span>questões respondidas, de ${t.questoes_no_banco} no banco</span></div>
+      <div class="kpi"><b>${pct(tx)}%</b><span>de acerto em ${t.tentativas} tentativas</span></div>
+      <div class="kpi"><b>${liq < 0 ? '−' + Math.abs(liq) : liq}</b><span>nota líquida acumulada (certas − erradas)</span></div>
+      <div class="kpi"><b>${(DES.votos.dificeis || []).length}</b><span>itens que você marcou como difíceis</span></div>
+    </div>
+    <div class="paineis">
+      <section class="painel"><h3>Onde você mais erra</h3><p class="nota">Taxa de erro por tema${minE > 1 ? ', com pelo menos 2 tentativas' : ''}.</p><div class="bars">${erra.length ? erra.map(x => barra(x.tema, x.materia, [{ c: 'e', w: x.erradas / x.tentativas * 100 }], `${pct(x.erradas / x.tentativas)}% <small>${x.erradas}/${x.tentativas}</small>`, `${x.tema}: ${x.erradas} erradas em ${x.tentativas} tentativas`)).join('') : vazio('Nenhum tema com erro ainda.')}</div></section>
+      <section class="painel"><h3>Onde você mais acerta</h3><p class="nota">Taxa de acerto por tema${minA > 1 ? ', com pelo menos 2 tentativas' : ''}.</p><div class="bars">${acerta.length ? acerta.map(x => barra(x.tema, x.materia, [{ c: 'c', w: x.certas / x.tentativas * 100 }], `${pct(x.certas / x.tentativas)}% <small>${x.certas}/${x.tentativas}</small>`, `${x.tema}: ${x.certas} certas em ${x.tentativas} tentativas`)).join('') : vazio('Nenhum acerto registrado ainda.')}</div></section>
+      <section class="painel"><h3>O que você acha difícil</h3><p class="nota">Temas com mais votos “Difícil” depois de responder.</p><div class="bars">${dif.length ? dif.map(x => barra(x.tema, x.materia, [{ c: 'n', w: x.votos_dificil / maxDif * 100 }], `${x.votos_dificil} <small>${x.votos_dificil === 1 ? 'voto' : 'votos'}</small>`, `${x.tema}: ${x.votos_dificil} votos difícil, ${x.erradas} erradas`)).join('') : vazio('Você ainda não votou nenhum item como difícil.')}</div></section>
+      <section class="painel"><h3>Seus últimos 30 dias</h3>${legenda}<div class="dias" role="img" aria-label="Itens respondidos por dia nos últimos 30 dias">${colunas}</div><div class="eixo" aria-hidden="true">${eixo}</div></section>
+      <section class="painel full"><h3>Acertos por matéria</h3>${legenda}<div class="bars cols">${materias}</div></section>
+    </div>
+    <details class="mais-info"><summary>Ver a tabela completa por tema</summary><div class="tabela"><table><thead><tr><th>Tema</th><th>Matéria</th><th class="nm">Tentativas</th><th class="nm">Certas</th><th class="nm">Erradas</th><th class="nm">Erro</th><th class="nm">Fácil</th><th class="nm">Difícil</th></tr></thead><tbody>${temas.map(x => `<tr><td>${esc(x.tema)}</td><td>${esc(x.materia)}</td><td class="nm">${x.tentativas}</td><td class="nm">${x.certas}</td><td class="nm">${x.erradas}</td><td class="nm">${x.tentativas ? pct(x.erradas / x.tentativas) + '%' : '–'}</td><td class="nm">${x.votos_facil}</td><td class="nm">${x.votos_dificil}</td></tr>`).join('')}</tbody></table></div></details>
+    ${(DES.gabarito_suspeito || []).length ? `<p class="hint">Gabarito suspeito marcado em: ${DES.gabarito_suspeito.map(esc).join(', ')}. Mande essa lista quando pedir o próximo lote.</p>` : ''}
+    ${exportar()}`;
+  ligarExport();
+}
+
+function exportar() { return `<div class="acts"><button class="act forte" id="baixar">Baixar desempenho.json</button><button class="act" id="copiar">Copiar desempenho.json</button></div><textarea id="jsonout" readonly hidden aria-label="desempenho.json"></textarea>`; }
+function ligarExport() {
+  let embutido = false; try { embutido = window.self !== window.top; } catch(e) { embutido = true; }
+  if (embutido) $('baixar').hidden = true;
+  $('baixar').onclick = () => { const a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([JSON.stringify(DES, null, 2)], { type: 'application/json' })); a.download = 'desempenho.json'; document.body.appendChild(a); a.click(); a.remove(); setTimeout(() => URL.revokeObjectURL(a.href), 2000); };
+  $('copiar').onclick = ev => { const b = ev.currentTarget, txt = JSON.stringify(DES, null, 2), out = $('jsonout'); const mostrar = () => { out.value = txt; out.hidden = false; out.focus(); out.select(); b.textContent = 'Selecione o texto abaixo e copie'; }; try { navigator.clipboard.writeText(txt).then(() => { b.textContent = 'Copiado'; }).catch(mostrar); } catch(e) { mostrar(); } };
+}
+
+/* dica flutuante dos gráficos */
+const tip = $('tip');
+function mostrarTip(el, x, y) { tip.textContent = el.dataset.tip; tip.hidden = false; const w = tip.offsetWidth; tip.style.left = Math.max(8, Math.min(innerWidth - w - 8, x - w / 2)) + 'px'; tip.style.top = Math.max(8, y - tip.offsetHeight - 12) + 'px'; }
+$('dash').addEventListener('pointermove', ev => { const el = ev.target.closest('[data-tip]'); if (el) mostrarTip(el, ev.clientX, ev.clientY); else tip.hidden = true; });
+$('dash').addEventListener('pointerleave', () => { tip.hidden = true; });
+$('dash').addEventListener('focusin', ev => { const el = ev.target.closest('[data-tip]'); if (el) { const r = el.getBoundingClientRect(); mostrarTip(el, r.left + r.width / 2, r.top); } });
+$('dash').addEventListener('focusout', () => { tip.hidden = true; });
+
+/* ============ Importar ============ */
+function logImp(t) { const l = $('implog'); l.textContent = (l.dataset.usado ? l.textContent + '\n' : '') + t; l.dataset.usado = '1'; }
+async function importar(materia, itens) {
+  const chave = $('chave').value.trim();
+  try { const r = await api.post('importar', { materia, itens }, { 'x-chave-admin': chave }); logImp(`${materia}: ${r.gravados} gravadas, ${r.ja_existiam} já existiam.`); }
+  catch (e) { logImp(`${materia}: ${e.message}${e.detalhes && e.detalhes.problemas ? '\n  ' + e.detalhes.problemas.join('\n  ') : ''}`); }
+}
+$('carga').addEventListener('click', async () => {
+  if (MODO !== 'banco') { logImp('O banco ainda não está configurado: siga os passos do README antes da carga inicial.'); return; }
+  try { const ind = await local.indice(); for (const m of ind.materias) { const r = await fetch('questoes/' + m.arquivo); await importar(m.slug, await r.json()); } MATERIAS = await dados.materias(); renderAbas(); logImp('Carga inicial concluída.'); }
+  catch (e) { logImp('Falha na carga: ' + e.message); }
+});
+$('arqs').addEventListener('change', async ev => {
+  if (MODO !== 'banco') { logImp('O banco ainda não está configurado: siga os passos do README.'); return; }
+  for (const f of ev.target.files) {
+    try { const itens = JSON.parse(await f.text()); const materia = f.name.replace(/\.json$/i, '').replace(/^novos[-_]/, ''); await importar(materia, itens); }
+    catch (e) { logImp(`${f.name}: arquivo inválido (${e.message}).`); }
+  }
+  ev.target.value = ''; MATERIAS = await dados.materias(); renderAbas();
+});
+
+/* ============ Navegação ============ */
+const VIEWS = ['questoes', 'cartao', 'desempenho', 'importar'];
+function mostrarView() {
+  const v = VIEWS.includes(location.hash.slice(1)) ? location.hash.slice(1) : 'questoes';
+  VIEWS.forEach(n => { $('v-' + n).hidden = n !== v; });
+  document.querySelectorAll('.menu a').forEach(a => { if (a.dataset.v === v) a.setAttribute('aria-current', 'page'); else a.removeAttribute('aria-current'); });
+  tip.hidden = true;
+  if (v === 'desempenho') renderDesempenho();
+  if (v === 'cartao') renderCartao();
+}
+addEventListener('hashchange', mostrarView);
+function irPara(v) { if (location.hash !== '#' + v) history.replaceState(null, '', '#' + v); mostrarView(); }
+
+async function iniciar() {
+  try {
+    MATERIAS = await banco.materias(); dados = banco; MODO = 'banco';
+    $('fonte').textContent = 'Conectado ao banco de dados: suas respostas valem em qualquer aparelho.';
+  } catch (e) {
+    dados = local; MODO = 'navegador'; const motivo = e && e.message && e.message !== '404' ? ` (${e.message})` : '';
+    try { MATERIAS = await local.materias(); } catch (e2) { $('lista').innerHTML = '<p class="aviso">Não consegui ler as questões. Se abriu o index.html direto do computador, publique na Vercel ou use um servidor local como o Live Server.</p>'; $('fonte').textContent = 'Sem dados.'; return; }
+    $('fonte').textContent = `Sem banco${motivo}: usando os arquivos do site, com o histórico guardado neste navegador.`;
+  }
+  const salva = ler('simulado-prf-aba', null);
+  const valida = a => a === 'misto' || a === 'erros' || MATERIAS.some(m => m.slug === a && m.total > 0);
+  mostrarView();
+  abrirAba(valida(salva) ? salva : ((MATERIAS.find(m => m.total > 0) || {}).slug || 'misto'));
+}
+iniciar();
 }
 </script>
 </body>
