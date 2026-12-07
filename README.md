@@ -1,6 +1,6 @@
 # Simulado PRF
 
-Site pessoal de itens Certo/Errado no estilo Cebraspe, separados pelas matérias do edital da PRF. O menu tem **Questões**, **Cartão-resposta** e **Desempenho**.
+Site pessoal de itens Certo/Errado no estilo Cebraspe, separados pelas matérias do edital da PRF. O menu tem **Questões**, **Cartão-resposta** e **Desempenho**. No fim do Desempenho há o botão **Resetar desempenho**, que zera as respostas (e, se você marcar, os votos) depois de uma confirmação. As questões nunca são apagadas.
 
 ## Como funciona
 
@@ -36,18 +36,18 @@ O site continua na versão anterior. Abra a publicação na Vercel (**Deployment
 ## Segurança
 
 - O endereço do banco fica só nas variáveis de ambiente da Vercel. Nunca coloque no código, no GitHub nem em prints.
-- Responder e votar não pedem senha, por escolha sua (uso pessoal, sem compartilhar o endereço). Quem tiver o endereço do site pode responder questões em seu nome.
+- Responder, votar e resetar não pedem senha, por escolha sua (uso pessoal, sem compartilhar o endereço). Quem tiver o endereço do site pode responder questões em seu nome e até zerar seu histórico.
 - A API não tem nenhuma rota que altere ou apague questões: elas só mudam pelos arquivos do repositório.
 - Só a publicação de produção mexe no banco; publicações de teste (preview) não.
 
 ## Estrutura
 
 - `index.html`: o site inteiro (HTML, CSS e JS).
-- `api/`: funções da Vercel (`materias`, `questoes`, `responder`, `votar`, `desempenho`).
+- `api/`: funções da Vercel (`materias`, `questoes`, `responder`, `votar`, `desempenho`, `resetar`).
 - `vercel.json`: a cada publicação, monta a pasta `public/` (só `index.html` e `questoes/`, que é o que fica visível na internet) e roda a sincronização do banco; também faz a API rodar em São Paulo (`gru1`), na mesma região do banco.
 - `db/schema.sql`: tabelas `materias`, `questoes`, `respostas` e `votos`.
 - `questoes/`: um JSON por matéria e o `indice.json`. É a fonte das questões.
-- `ferramentas/`: `montar-site.mjs` (monta a pasta `public/` na publicação; ela não vai para o Git), `sincronizar.mjs` (atualiza o banco na publicação), `indexar.py` (valida os arquivos e refaz o índice) e `acrescentar.py` (junta um lote novo aos arquivos, sem apagar nada).
+- `ferramentas/`: `montar-site.mjs` (monta a pasta `public/` na publicação; ela não vai para o Git), `sincronizar.mjs` (atualiza o banco na publicação), `indexar.py` (valida os arquivos e refaz o índice) e `acrescentar.py` (junta um lote novo aos arquivos, sem apagar nada) e `repetidos.py` (aponta itens de um lote novo parecidos demais com os que já existem).
 - `skills/`: as regras do projeto (`simulado-prf`) e os padrões da banca (`padroes-cebraspe`).
 
 ## Testar no computador

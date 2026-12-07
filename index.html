@@ -185,6 +185,14 @@ h2{font-size:26px;line-height:1.1;letter-spacing:-.01em;margin:0 0 6px}
 .paineis{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
 .painel{border:1px solid var(--rule);border-radius:10px;padding:16px;background:var(--card)}
 .painel.full{grid-column:1/-1}
+.reset{margin-top:40px;padding-top:20px;border-top:1px solid var(--rule)}
+.reset-conf{margin-top:12px;padding:16px;border:1px solid var(--red);border-radius:10px}
+.reset-conf p{margin:0 0 10px}
+.chk{display:flex;gap:10px;align-items:flex-start;min-height:44px;cursor:pointer}
+.chk input{width:20px;height:20px;margin:2px 0 0;flex:none}
+.act.perigo{color:var(--red);border-color:var(--red)}
+.act.perigo.forte{background:var(--red);border-color:var(--red);color:#fff}
+.ok-msg{border-style:solid;color:var(--ink);margin-bottom:16px}
 .bars.cols{grid-template-columns:repeat(auto-fit,minmax(260px,1fr));column-gap:28px;row-gap:12px}
 .painel h3{font-size:18px;margin:0 0 2px}
 .painel .nota{font-size:13px;color:var(--mute);margin:0 0 12px}
@@ -282,6 +290,16 @@ const local = {
     return { acertou: ok };
   },
   async votar(q, dificuldade, suspeito) { const h = this.H[q.id]; if (!h) return; h.v = dificuldade || undefined; h.s = suspeito ? 1 : undefined; guardar(H_KEY, this.H); },
+  async resetar(apagarVotos) {
+    let r = 0, v = 0;
+    for (const [id, h] of Object.entries(this.H)) {
+      r += (h.c || 0) + (h.e || 0);
+      if (!apagarVotos && (h.v || h.s)) this.H[id] = { m: h.m, mn: h.mn, t: h.t, v: h.v, s: h.s };
+      else { if (h.v || h.s) v++; delete this.H[id]; }
+    }
+    this.LOG = []; guardar(H_KEY, this.H); guardar(LOG_KEY, this.LOG);
+    return { respostas_apagadas: r, votos_apagados: v };
+  },
   async desempenho() {
     const ind = await this.indice(), H = this.H, vals = Object.entries(H);
     const g = new Map();
@@ -297,7 +315,7 @@ const local = {
     const dias = new Map(); for (const l of this.LOG) { if (!dias.has(l.d)) dias.set(l.d, { dia: l.d, certas: 0, erradas: 0 }); dias.get(l.d)[l.ok ? 'certas' : 'erradas']++; }
     const c = vals.reduce((s, [, h]) => s + (h.c || 0), 0), e = vals.reduce((s, [, h]) => s + (h.e || 0), 0);
     return { versao: 2, fonte: 'navegador', gerado_em: new Date().toISOString(), regra_proximo_lote: REGRA,
-      totais: { questoes_no_banco: ind.materias.reduce((s, m) => s + m.total, 0), questoes_respondidas: vals.length, tentativas: c + e, certas: c, erradas: e },
+      totais: { questoes_no_banco: ind.materias.reduce((s, m) => s + m.total, 0), questoes_respondidas: vals.filter(([, h]) => (h.c || 0) + (h.e || 0) > 0).length, tentativas: c + e, certas: c, erradas: e },
       por_materia, temas, por_dia: [...dias.values()].sort((a, b) => a.dia < b.dia ? -1 : 1),
       erradas_por_ultimo: vals.filter(([, h]) => h.u === 'e').map(([id]) => id),
       votos: { faceis: vals.filter(([, h]) => h.v === 'f').map(([id]) => id), dificeis: vals.filter(([, h]) => h.v === 'd').map(([id]) => id) },
@@ -310,6 +328,7 @@ const banco = {
   questoes: p => api.get('questoes', p),
   responder: (q, resposta) => api.post('responder', { id: q.id, resposta }),
   votar: (q, dificuldade, suspeito) => api.post('votar', { id: q.id, dificuldade, suspeito }),
+  resetar: apagarVotos => api.post('resetar', { confirmar: 'APAGAR', votos: !!apagarVotos }),
   desempenho: () => api.get('desempenho')
 };
 
@@ -445,7 +464,7 @@ async function renderDesempenho() {
   const alvo = $('dash'); alvo.innerHTML = '<p class="aviso">Calculando…</p>';
   try { DES = await dados.desempenho(); } catch (e) { alvo.innerHTML = `<p class="aviso">Não consegui calcular o desempenho (${esc(e.message)}).</p>`; return; }
   const t = DES.totais, temas = DES.temas || [];
-  if (!t.tentativas) { alvo.innerHTML = '<h2>Seu desempenho</h2><p class="aviso">Responda algumas questões e volte aqui: o painel mostra onde você mais erra, onde mais acerta e o que marcou como difícil.</p>' + exportar(); ligarExport(); return; }
+  if (!t.tentativas) { alvo.innerHTML = '<h2>Seu desempenho</h2><p class="aviso">Responda algumas questões e volte aqui: o painel mostra onde você mais erra, onde mais acerta e o que marcou como difícil.</p>' + exportar() + zonaReset(); ligarExport(); return; }
   const tx = t.certas / t.tentativas;
   const com = temas.filter(x => x.tentativas > 0);
   const filtra = campo => { const base = com.filter(x => x[campo] > 0), dois = base.filter(x => x.tentativas >= 2); return dois.length ? [dois, 2] : [base, 1]; };
@@ -487,12 +506,39 @@ async function renderDesempenho() {
     </div>
     <details class="mais-info"><summary>Ver a tabela completa por tema</summary><div class="tabela"><table><thead><tr><th>Tema</th><th>Matéria</th><th class="nm">Tentativas</th><th class="nm">Certas</th><th class="nm">Erradas</th><th class="nm">Erro</th><th class="nm">Fácil</th><th class="nm">Difícil</th></tr></thead><tbody>${temas.map(x => `<tr><td>${esc(x.tema)}</td><td>${esc(x.materia)}</td><td class="nm">${x.tentativas}</td><td class="nm">${x.certas}</td><td class="nm">${x.erradas}</td><td class="nm">${x.tentativas ? pct(x.erradas / x.tentativas) + '%' : '–'}</td><td class="nm">${x.votos_facil}</td><td class="nm">${x.votos_dificil}</td></tr>`).join('')}</tbody></table></div></details>
     ${(DES.gabarito_suspeito || []).length ? `<p class="hint">Gabarito suspeito marcado em: ${DES.gabarito_suspeito.map(esc).join(', ')}. Mande essa lista quando pedir o próximo lote.</p>` : ''}
-    ${exportar()}`;
+    ${exportar()}
+    ${zonaReset()}`;
   ligarExport();
 }
 
 function exportar() { return `<div class="acts"><button class="act" id="copiar">Copiar desempenho</button></div><p class="nota">Para pedir questões novas, toque em Copiar desempenho e cole no chat do Claude.</p><textarea id="jsonout" readonly hidden aria-label="desempenho.json"></textarea>`; }
+function zonaReset() {
+  return `<section class="reset" aria-label="Resetar desempenho">
+    <button class="act perigo" id="reset-abrir" aria-expanded="false" aria-controls="reset-conf">Resetar desempenho</button>
+    <div id="reset-conf" class="reset-conf" hidden>
+      <p><b>Apagar todo o seu histórico de respostas?</b> O painel volta a zero ${MODO === 'banco' ? 'em todos os aparelhos' : 'neste navegador'}. As questões continuam. Não dá para desfazer.</p>
+      <label class="chk"><input type="checkbox" id="reset-votos"> Apagar também os votos Fácil/Difícil e as marcas de gabarito suspeito</label>
+      <div class="acts"><button class="act perigo forte" id="reset-ok">Apagar desempenho</button><button class="act" id="reset-nao">Cancelar</button></div>
+      <p class="nota" id="reset-msg" role="status"></p>
+    </div>
+  </section>`;
+}
+function ligarReset() {
+  const abrir = $('reset-abrir'), conf = $('reset-conf');
+  const mostrar = v => { conf.hidden = !v; abrir.setAttribute('aria-expanded', String(v)); if (v) $('reset-nao').focus(); else abrir.focus(); };
+  abrir.onclick = () => mostrar(conf.hidden);
+  $('reset-nao').onclick = () => mostrar(false);
+  $('reset-ok').onclick = async ev => {
+    const b = ev.currentTarget; b.disabled = true; $('reset-msg').textContent = 'Apagando…';
+    try {
+      const r = await dados.resetar($('reset-votos').checked);
+      MATERIAS = await dados.materias(); await abrirAba(S.aba); await renderDesempenho();
+      $('dash').insertAdjacentHTML('afterbegin', `<p class="aviso ok-msg" role="status">Desempenho zerado: ${r.respostas_apagadas} ${r.respostas_apagadas === 1 ? 'resposta apagada' : 'respostas apagadas'}${r.votos_apagados ? ` e ${r.votos_apagados} ${r.votos_apagados === 1 ? 'voto' : 'votos'}` : ''}.</p>`);
+    } catch (e) { b.disabled = false; $('reset-msg').textContent = 'Não consegui apagar: ' + e.message; }
+  };
+}
 function ligarExport() {
+  ligarReset();
   $('copiar').onclick = ev => { const b = ev.currentTarget, txt = JSON.stringify(DES, null, 2), out = $('jsonout'); const mostrar = () => { out.value = txt; out.hidden = false; out.focus(); out.select(); b.textContent = 'Selecione o texto abaixo e copie'; }; try { navigator.clipboard.writeText(txt).then(() => { b.textContent = 'Copiado'; }).catch(mostrar); } catch(e) { mostrar(); } };
 }
 

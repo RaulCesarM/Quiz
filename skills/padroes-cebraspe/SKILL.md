@@ -99,6 +99,19 @@ Nas bases grandes, os itens da Cebraspe ficam perto de 50% Certo e 50% Errado. E
 13. **Gabarito comentado obrigatório:** fonte, mecânica e motivo do C/E.
 14. **Originalidade:** não copie itens de provas, apostilas ou simulados.
 
+## Mudanças de lei que alimentam a mecânica `desatualizada`
+
+Regras antigas que ainda circulam em material de estudo e rendem itens Errado. Confira sempre o texto compilado antes de usar.
+
+- **Feminicídio:** crime autônomo no art. 121-A do CP, com reclusão de 20 a 40 anos (Lei 14.994/2024); deixou de ser qualificadora do homicídio.
+- **Injúria racial:** art. 2º-A da Lei 7.716/1989, ação pública incondicionada (Lei 14.532/2023); saiu do art. 140, § 3º, do CP.
+- **Nacionalidade:** a perda do brasileiro nato só ocorre por pedido expresso; a do naturalizado, por cancelamento por fraude ou atentado à ordem constitucional (EC 131/2023).
+- **Improbidade:** só dolo, prescrição de oito anos a contar do fato (Lei 14.230/2021); o STF manteve a legitimidade da pessoa jurídica lesada (ADIs 7.042 e 7.043) e afastou a retroatividade sobre a coisa julgada (Tema 1.199).
+- **Licitações:** a Lei 14.133/2021 extinguiu tomada de preços e convite e criou o diálogo competitivo; julgamento antes da habilitação.
+- **Pacote Anticrime (Lei 13.964/2019):** limite de 40 anos de cumprimento de pena; preventiva nunca de ofício; ANPP; juiz das garantias (competência até o oferecimento da denúncia, segundo o STF).
+- **CTB (Lei 14.071/2020):** advertência obrigatória para leve ou média sem infração em 12 meses; exame médico a cada 10, 5 ou 3 anos conforme a idade; crianças menores de 10 anos e com menos de 1,45 m no banco traseiro.
+- **Drogas:** porte de maconha para uso pessoal é ilícito administrativo, com presunção relativa de usuário até 40 g ou seis plantas-fêmeas (STF, Tema 506, 2024).
+
 ## Fontes da pesquisa (dezembro de 2026)
 
 - Editais PRF 2018 e 2021 (Cebraspe): https://cdn.cebraspe.org.br/concursos/prf_21/arquivos/ED_1_PRF_2021_ABERTURA.PDF

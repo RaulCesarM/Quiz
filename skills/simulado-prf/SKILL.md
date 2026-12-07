@@ -14,7 +14,8 @@ Para escrever os itens, siga também a skill **padroes-cebraspe** (mecânicas da
 - **Uso pessoal, custo zero.** Hospedagem no plano gratuito (Hobby) da Vercel, com o endereço `.vercel.app`; o plano é só para uso não comercial. Cloudflare Pages é a alternativa. Se um dia virar produto pago, a Vercel exige o plano Pro.
 - **Banco de dados na Vercel (decidido em 2026-12-07).** Postgres da Neon, conectado pelo Marketplace da Vercel, com funções em `api/` (driver `@neondatabase/serverless`). Tabelas: `materias`, `questoes`, `respostas` (uma linha por tentativa), `votos` (um registro por questão) e a view `ultimo_resultado`. Questões, respostas e votos ficam no banco.
 - **O repositório é a fonte das questões (decidido em 2026-12-07):** o usuário não quer fazer nada pelo site. A cada publicação de produção, o `buildCommand` do `vercel.json` roda `ferramentas/sincronizar.mjs`, que confere todos os arquivos (se algum item tiver problema, não grava nada e a publicação falha), cria as tabelas que faltarem a partir do `db/schema.sql` e faz upsert das questões: insere as novas e atualiza só as que mudaram nos arquivos. Nunca apaga questões, respostas nem votos. Publicações de preview não mexem no banco. Não existe tela de importação, senha de importação nem rota da API que altere questões.
-- **Sem login, por escolha do usuário:** uso pessoal, endereço não compartilhado. Responder e votar são abertos.
+- **Sem login, por escolha do usuário:** uso pessoal, endereço não compartilhado. Responder, votar e resetar são abertos; quem tiver o endereço pode até zerar o histórico (risco aceito pelo usuário).
+- **Resetar desempenho (2026-12-07):** botão no fim do Desempenho, com confirmação. Apaga todas as respostas e, se a caixa for marcada, os votos Fácil/Difícil e as marcas de gabarito suspeito. Nunca apaga questões. Rota `POST /api/resetar` com `{"confirmar": "APAGAR", "votos": true|false}`; no modo navegador, limpa o localStorage.
 - **Modo sem banco continua funcionando:** se `/api` não responder, o site lê `questoes/*.json` e guarda o histórico no navegador (localStorage). Serve para o preview e para antes de o banco existir.
 - **Segredos:** `DATABASE_URL` só nas variáveis de ambiente da Vercel, nunca no código, no GitHub nem em prints. O script de sincronização nunca escreve o endereço no log. Pela política da empresa do usuário, Claude escreve código e SQL e testa num Postgres descartável local, mas não acessa o banco, a API no ar nem o painel da Vercel/Neon, e não faz commit nem push: quem publica é o usuário (`git push`).
 - **A rodada começa do zero a cada visita.** O histórico de erros e votos é permanente; as respostas da rodada, não.
@@ -31,7 +32,7 @@ Para escrever os itens, siga também a skill **padroes-cebraspe** (mecânicas da
 ```
 Quiz/   (GitHub: RaulCesarM/Quiz, publicado na Vercel)
   index.html                 app inteiro (HTML + CSS + JS), com modo banco e modo navegador
-  api/                       funções da Vercel: materias, questoes, responder, votar, desempenho (_db.js = conexão)
+  api/                       funções da Vercel: materias, questoes, responder, votar, desempenho, resetar (_db.js = conexão)
   vercel.json                buildCommand = montar-site.mjs + sincronizar.mjs; outputDirectory = public; regions = gru1 (São Paulo, junto do banco)
   db/schema.sql              tabelas e view; idempotente (o script de sincronização roda a cada publicação)
   package.json               dependência @neondatabase/serverless
@@ -103,7 +104,7 @@ Aberto direto do disco (`file://`), o navegador bloqueia a leitura dos JSON. Par
    - **10%** para temas de `classe: "facil"`.
    - **50%** pelo padrão da banca: peso das matérias e temas no edital e na incidência das provas (skill padroes-cebraspe), começando pelos temas ainda não cobertos.
    - Sem desempenho ainda, o lote inteiro segue o padrão da banca.
-5. **Escreva os itens** com a skill padroes-cebraspe. Mantenha entre 45% e 55% de gabarito Certo por matéria e varie as mecânicas.
+5. **Escreva os itens** com a skill padroes-cebraspe. Antes, liste os enunciados que já existem na matéria e escolha temas e dispositivos ainda não cobrados. Mantenha entre 45% e 55% de gabarito Certo por matéria e varie as mecânicas. Depois, rode `python ferramentas/repetidos.py novos/<slug>.json` e troque os itens apontados, mantendo o gabarito de cada um (no lote 2, 86 de 700 itens repetiam o lote 1 e foram trocados).
 6. **Acrescente sem apagar.** Escreva o lote em `novos/<slug>.json` na sua área de trabalho, com ids seguintes ao maior id existente, o próximo número de `lote` e a `origem` certa. Rode `python ferramentas/acrescentar.py novos/<slug>.json` para juntar aos arquivos de `questoes/` (o script recusa ids repetidos) e `python ferramentas/indexar.py` para validar e atualizar o índice. Nunca remova, reordene nem troque o id de itens existentes. Corrigir o texto ou a explicação de um item é permitido: a publicação atualiza o banco. Trocar o gabarito de um item já respondido não recalcula os acertos antigos; avise o usuário.
 7. **Entregue na pasta do usuário** (`questoes/`) e diga quantos itens entraram por matéria e por origem.
 8. **O usuário publica:** `git add .`, `git commit -m "..."` (sempre com `-m`, senão o Git abre um editor e o commit é cancelado) e `git push`. A publicação grava o lote no banco; não há passo no site.
@@ -111,6 +112,7 @@ Aberto direto do disco (`file://`), o navegador bloqueia a leitura dos JSON. Par
 ## Escala
 
 - **Lote 1 (2026-12-07):** 716 itens: 50 por matéria nas 14 matérias do edital (Trânsito com 66), incluindo os 12 exemplos originais. Trânsito só cobre o CTB; resoluções do Contran ainda não entraram.
+- **Lote 2 (2026-12-07):** 700 itens, 50 por matéria (ids 0051 a 0100; Trânsito 0067 a 0116), `lote: 2`, `origem: banca`. Sem histórico de respostas, a regra 40/10/50 não se aplicou: 100% padrão da banca, priorizando temas pouco cobertos no lote 1 (por exemplo, SNT, sinalização, registro e processo administrativo no CTB; improbidade, licitações e serviços públicos em Administrativo; Poderes, controle de constitucionalidade e defesa do Estado em Constitucional). Português e Inglês ganharam textos-base novos (três e cinco). Total: 1.416 itens, de 51% a 54% de Certo por matéria.
 - **Banco completo estimado:** 14 a 19 mil itens. Trânsito fica com mais da metade (CTB proporcional aos dispositivos, mais as resoluções do Contran); Português com 1.200 a 1.500 (textos com 8 a 12 itens cada, mais treino por tópico).
 - **Custo em tokens:** cerca de 500 tokens por item. Gerar em conversa consome bastante do limite do plano; pela API, o Sonnet em lote sai por volta de US$ 50 para 16 mil itens (preços de dezembro de 2026). Antes de escalar, faça um piloto e meça.
 - **Revisão humana** é o gargalo real: perto de 1 minuto por item.
