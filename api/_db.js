@@ -4,7 +4,7 @@ import { neon } from '@neondatabase/serverless';
 
 // A integração da Neon pela Vercel cria DATABASE_URL nas variáveis de ambiente.
 // O endereço do banco nunca vai no código nem no GitHub.
-const url = process.env.DATABASE_URL || process.env.POSTGRES_URL;
+const url = process.env.DATABASE_URL || process.env.POSTGRES_URL || process.env.STORAGE_URL;
 export const sql = url ? neon(url) : null;
 
 export function json(res, status, corpo) {

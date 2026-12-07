@@ -39,6 +39,7 @@ O histórico que estiver só no navegador não é copiado para o banco.
 - `index.html`: o site inteiro (HTML, CSS e JS).
 - `api/`: funções da Vercel (`materias`, `questoes`, `responder`, `votar`, `desempenho`, `importar`).
 - `db/schema.sql`: tabelas `materias`, `questoes`, `respostas` e `votos`.
+- `vercel.json`: faz as funções da API rodarem em São Paulo (`gru1`), na mesma região do banco.
 - `questoes/`: um JSON por matéria e o `indice.json`, usados na carga inicial e no modo sem banco.
 - `ferramentas/`: `indexar.py` (valida o banco de arquivos e refaz o índice) e `acrescentar.py` (junta um lote novo aos arquivos, sem apagar nada).
 - `skills/`: as regras do projeto (`simulado-prf`) e os padrões da banca (`padroes-cebraspe`).
