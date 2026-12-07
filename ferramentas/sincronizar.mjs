@@ -10,7 +10,6 @@
 // Só mexe no banco na publicação de produção (VERCEL_ENV=production) ou com SINCRONIZAR=1.
 // O endereço do banco vem das variáveis de ambiente da Vercel e nunca aparece no log.
 import { readFile } from 'node:fs/promises';
-import { neon } from '@neondatabase/serverless';
 
 const RAIZ = new URL('..', import.meta.url);
 const ID_VALIDO = /^[a-z]{3}-\d{4}$/;
@@ -48,6 +47,7 @@ async function main() {
     process.exit(1);
   }
 
+  const { neon } = await import('@neondatabase/serverless');
   const sql = neon(url);
 
   // 2. Estrutura: cada comando do schema.sql, um por vez (todos são "if not exists" / "on conflict do nothing").

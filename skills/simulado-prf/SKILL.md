@@ -32,7 +32,7 @@ Para escrever os itens, siga também a skill **padroes-cebraspe** (mecânicas da
 Quiz/   (GitHub: RaulCesarM/Quiz, publicado na Vercel)
   index.html                 app inteiro (HTML + CSS + JS), com modo banco e modo navegador
   api/                       funções da Vercel: materias, questoes, responder, votar, desempenho (_db.js = conexão)
-  vercel.json                buildCommand = sincronização do banco; regions = gru1 (São Paulo, junto do banco)
+  vercel.json                buildCommand = montar-site.mjs + sincronizar.mjs; outputDirectory = public; regions = gru1 (São Paulo, junto do banco)
   db/schema.sql              tabelas e view; idempotente (o script de sincronização roda a cada publicação)
   package.json               dependência @neondatabase/serverless
   questoes/indice.json       lista de matérias, totais e temas (gerado pelo script)
@@ -41,6 +41,7 @@ Quiz/   (GitHub: RaulCesarM/Quiz, publicado na Vercel)
   desempenho.json            exportado pelo site (ignorado pelo Git)
   ferramentas/indexar.py     valida os arquivos e reconstrói o indice.json
   ferramentas/acrescentar.py junta um lote de novos/ aos arquivos de questoes/, recusando ids repetidos
+  ferramentas/montar-site.mjs roda na publicação: copia index.html e questoes/ para public/ (só isso fica público; public/ está no .gitignore). Com buildCommand, a Vercel exige outputDirectory, senão falha com “No Output Directory named public”
   ferramentas/sincronizar.mjs roda na publicação: confere os arquivos, cria tabelas e grava/atualiza as questões no banco
   skills/                    esta skill e a padroes-cebraspe
 ```

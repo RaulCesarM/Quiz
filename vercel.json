@@ -1,5 +1,6 @@
 {
   "$schema": "https://openapi.vercel.sh/vercel.json",
-  "buildCommand": "node ferramentas/sincronizar.mjs",
+  "buildCommand": "node ferramentas/montar-site.mjs && node ferramentas/sincronizar.mjs",
+  "outputDirectory": "public",
   "regions": ["gru1"]
 }

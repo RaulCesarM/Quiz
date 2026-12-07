@@ -44,10 +44,10 @@ O site continua na versão anterior. Abra a publicação na Vercel (**Deployment
 
 - `index.html`: o site inteiro (HTML, CSS e JS).
 - `api/`: funções da Vercel (`materias`, `questoes`, `responder`, `votar`, `desempenho`).
-- `vercel.json`: roda a sincronização a cada publicação e faz a API rodar em São Paulo (`gru1`), na mesma região do banco.
+- `vercel.json`: a cada publicação, monta a pasta `public/` (só `index.html` e `questoes/`, que é o que fica visível na internet) e roda a sincronização do banco; também faz a API rodar em São Paulo (`gru1`), na mesma região do banco.
 - `db/schema.sql`: tabelas `materias`, `questoes`, `respostas` e `votos`.
 - `questoes/`: um JSON por matéria e o `indice.json`. É a fonte das questões.
-- `ferramentas/`: `sincronizar.mjs` (atualiza o banco na publicação), `indexar.py` (valida os arquivos e refaz o índice) e `acrescentar.py` (junta um lote novo aos arquivos, sem apagar nada).
+- `ferramentas/`: `montar-site.mjs` (monta a pasta `public/` na publicação; ela não vai para o Git), `sincronizar.mjs` (atualiza o banco na publicação), `indexar.py` (valida os arquivos e refaz o índice) e `acrescentar.py` (junta um lote novo aos arquivos, sem apagar nada).
 - `skills/`: as regras do projeto (`simulado-prf`) e os padrões da banca (`padroes-cebraspe`).
 
 ## Testar no computador
