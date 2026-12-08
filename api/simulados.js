@@ -1,7 +1,8 @@
 // Simulados no modo prova (Certo, Errado ou em branco; nota só no fim).
 // GET  /api/simulados                                  histórico: simulados recentes e itens para o roadmap
-// GET  /api/simulados?montar=<tipo>&alvo=<...>&seed=<texto> monta uma prova nova
+// GET  /api/simulados?montar=<tipo>&alvo=<...>&seed=<texto>&foco=<tema|tema> monta uma prova nova
 //      tipo: completa (120 itens) | bloco (alvo I, II ou III) | materia (alvo = slug, 20 itens) | erros (até 30)
+//      foco: temas de Português (Certo/Errado) ligados aos temas fracos da Stamina; entram primeiro.
 // POST /api/simulados  { tipo, alvo, duracao_s, respostas: [{ id, r: "C" | "E" | "B" }] }  entrega a prova
 import { sql, json, semBanco, falha, ID_VALIDO } from './_db.js';
 
@@ -34,32 +35,42 @@ async function montar(req, res) {
   const tipo = String(req.query.montar || '');
   const alvo = String(req.query.alvo || '').slice(0, 40);
   const seed = String(req.query.seed || '0').slice(0, 40);
+  const foco = String(req.query.foco || '').split('|').map(t => t.trim().slice(0, 60)).filter(Boolean).slice(0, 20);
   const p = plano(tipo, alvo);
   if (!p) return json(res, 400, { erro: 'Tipo de simulado inválido.' });
   const erros = tipo === 'erros';
-  // Prioridade dentro de cada matéria: nunca respondidos, depois errados da última vez, depois o resto.
+  // Prioridade dentro de cada matéria: nunca respondidos, depois errados da última vez, depois o resto;
+  // em cada grupo, os itens de Português dos temas em foco (um texto conta se algum item dele está em foco).
   // Itens do mesmo texto ficam juntos na ordem, para a prova não pular de texto em texto. Numa matéria que
   // mistura itens com e sem texto, a cota de itens com texto é FRACAO_TEXTO; se só tem itens com texto, todos são.
   const itens = await sql`
     with p as (select * from json_to_recordset(${JSON.stringify(p)}::json) as x(materia text, n int)),
     u as (select distinct on (questao_id) questao_id, acertou from respostas order by questao_id, respondida_em desc),
-    c as (
+    f as (select distinct json_array_elements_text(${JSON.stringify(foco)}::json) as tema),
+    b as (
       select q.id, q.materia, m.nome as materia_nome, m.bloco, q.tema, q.ref, q.texto, q.enunciado, q.gabarito,
              q.mecanica, q.explicacao, v.dificuldade, coalesce(v.suspeito, false) as suspeito, p.n,
              nullif(q.texto, '') is not null as tem_texto,
-             count(*) filter (where nullif(q.texto, '') is not null) over (partition by q.materia) as tot_texto,
-             count(*) filter (where nullif(q.texto, '') is null) over (partition by q.materia) as tot_sem,
-             row_number() over (
-               partition by case when ${erros}::boolean then 'todas' else q.materia end,
-                            case when ${erros}::boolean then false else nullif(q.texto, '') is not null end
-               order by case when u.questao_id is null then 0 when u.acertou = false then 1 else 2 end,
-                        md5(coalesce(md5(nullif(q.texto, '')), q.id) || ${seed}::text), q.id) as rn
+             case when u.questao_id is null then 0 when u.acertou = false then 1 else 2 end as grupo,
+             bool_or(q.materia = 'portugues' and f.tema is not null)
+               over (partition by q.materia, coalesce(nullif(q.texto, ''), q.id)) as em_foco
       from questoes q
       join p on p.materia = q.materia
       join materias m on m.slug = q.materia
       left join u on u.questao_id = q.id
       left join votos v on v.questao_id = q.id
-      where not ${erros}::boolean or u.acertou = false)
+      left join f on f.tema = q.tema
+      where not ${erros}::boolean or u.acertou = false),
+    c as (
+      select b.*,
+             count(*) filter (where tem_texto) over (partition by materia) as tot_texto,
+             count(*) filter (where not tem_texto) over (partition by materia) as tot_sem,
+             row_number() over (
+               partition by case when ${erros}::boolean then 'todas' else materia end,
+                            case when ${erros}::boolean then false else tem_texto end
+               order by grupo, case when em_foco then 0 else 1 end,
+                        md5(coalesce(md5(nullif(texto, '')), id) || ${seed}::text), id) as rn
+      from b)
     select id, materia, materia_nome, bloco, tema, ref, texto, enunciado, gabarito, mecanica, explicacao, dificuldade, suspeito
     from c, lateral (select case when tot_texto = 0 then 0 when tot_sem = 0 then n
                                  else least(round(n * ${FRACAO_TEXTO}::numeric)::int, tot_texto::int) end as cota) k

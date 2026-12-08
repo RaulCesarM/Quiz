@@ -3,7 +3,7 @@
 Site pessoal de estudo para a PRF, feito para o celular. O menu de baixo tem três partes:
 
 - **Início:** onde você está no roadmap e os dois modos de estudo.
-- **Stamina diária:** perguntas rápidas de Português (múltipla escolha), 10 por dia. Responde, aprende com a explicação curta e vota Fácil ou Difícil.
+- **Stamina diária:** perguntas rápidas de Português (múltipla escolha), sem limite, com meta de 10 por dia. Responde, aprende com a explicação curta e vota Fácil ou Difícil. Tem duas abas: **Treinar** e **Desempenho**.
 - **Simulado PRF:** itens Certo/Errado no padrão Cebraspe, no modo prova: Certo, Errado ou em branco, cronômetro, cartão-resposta e nota só no fim (erro anula acerto). Tem três abas:
   - **Resolver:** prova completa (120 itens), um bloco inteiro, uma matéria (20 itens) ou **Refazer meus erros**.
   - **Roadmap:** seu nível, calculado só pelos simulados.
@@ -47,13 +47,20 @@ O histórico que estiver só no navegador não é copiado para o banco.
 
 Treino rápido de gramática em múltipla escolha, fora do padrão Cebraspe: uma questão por tela, correção na hora e explicação curta com uma dica. Há 100 questões, com mais peso em verbos e orações, e também figuras de linguagem, termos da oração, classes de palavras, concordância, regência e crase, pontuação, colocação pronominal, semântica e ortografia.
 
-- A meta é de 10 perguntas por dia. O Início mostra quantas você fez hoje e há quantos dias seguidos bate a meta. Depois de 10, dá para pedir **Mais 10**.
+- Não há limite: responda quantas quiser. A meta de 10 por dia só conta para a sequência de dias; o Início mostra quantas você fez hoje e há quantos dias seguidos bate a meta.
+- **Desempenho da Stamina:**
+  - semana atual comparada com a anterior e três números: hoje, dias seguidos e acerto geral;
+  - gráfico do progresso por semana (8), mês (6) ou dia (14), com certas e erradas e o % de acerto de cada período;
+  - **Fácil × Difícil**, com os temas mais difíceis;
+  - **O que vai para o simulado**;
+  - a lista de **Temas**, com acerto, votos, erros para revisar e o botão **Treinar**.
 - O seletor **Tema** escolhe um tema só, **Meus erros** (as que você errou da última vez) ou **Difíceis** (as que você votou como difíceis).
 - Depois de responder, vote **Fácil** ou **Difícil** (e marque **Gabarito suspeito** se a resposta parecer errada). Os votos ficam no banco, como os do Certo/Errado.
 - Ordem de cada rodada: as que você nunca respondeu, depois as que errou da última vez, depois as votadas Difícil, depois o resto e, por último, as votadas Fácil.
 - No computador: teclas A a D (ou 1 a 4) respondem e Enter passa para a próxima.
 - Respostas e votos entram no painel de Desempenho e no **Copiar desempenho**.
-- Para ganhar mais questões, cole o **Copiar desempenho** no chat do Claude. A próxima bateria é montada assim: 60% para os temas com mais erros e votos Difícil (retomando o ponto exato das questões que você marcou), 10% para os temas votados Fácil e 30% para os outros temas. As questões entram em `objetivas/portugues.json` e no banco no próximo `git push`.
+- **A Stamina guia o simulado.** Os três temas mais fracos da Stamina (erros para revisar e votos Difícil contam a favor, votos Fácil contra) fazem os itens Certo/Errado de Português ligados a eles entrarem primeiro nos simulados. Por exemplo, Verbos puxa Tempos e modos verbais, Vozes verbais e Concordância verbal; Regência e crase puxa Regência e Crase. A tabela completa está na skill do projeto. A aba Resolver avisa quais temas estão em foco.
+- Para ganhar mais questões, cole o **Copiar desempenho** (Simulado › Desempenho › Ver tudo) no chat do Claude. Ele leva a semana, o mês, os temas e o foco da Stamina; o próximo lote de Certo/Errado de Português reforça esses temas. A próxima bateria da Stamina é montada assim: 60% para os temas com mais erros e votos Difícil (retomando o ponto exato das questões que você marcou), 10% para os temas votados Fácil e 30% para os outros temas. As questões entram em `objetivas/portugues.json` e no banco no próximo `git push`.
 
 ## Pedir mais questões
 

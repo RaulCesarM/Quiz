@@ -4,7 +4,8 @@
 // dentro de cada grupo, embaralhadas pela seed. O site pede a rodada inteira de uma vez.
 // "instante" funciona como em /api/questoes: as páginas seguintes usam só as respostas dadas até ele.
 // Também devolve, por tema, o total de questões, as tentativas, os acertos e os votos Difícil,
-// e quantas questões você respondeu por dia nos últimos 60 dias (meta e sequência da Stamina diária).
+// e, por dia (fuso de São Paulo), quantas questões você respondeu e acertou nos últimos 400 dias:
+// meta diária, sequência e progresso semanal e mensal da Stamina.
 import { sql, json, semBanco, falha, metodo, instante } from './_db.js';
 
 export default async function handler(req, res) {
@@ -46,16 +47,18 @@ export default async function handler(req, res) {
                count(r.id)::int as tentativas,
                count(r.id) filter (where r.acertou)::int as certas,
                count(distinct o.id) filter (where u.acertou = false)::int as erradas_agora,
-               count(distinct o.id) filter (where v.dificuldade = 'd')::int as dificeis
+               count(distinct o.id) filter (where v.dificuldade = 'd')::int as dificeis,
+               count(distinct o.id) filter (where v.dificuldade = 'f')::int as faceis
         from objetivas o
         left join respostas_obj r on r.objetiva_id = o.id
         left join ultimo_obj u on u.objetiva_id = o.id
         left join votos_obj v on v.objetiva_id = o.id
         group by o.tema order by min(o.id)`,
       sql`
-        select to_char(respondida_em at time zone 'America/Sao_Paulo', 'YYYY-MM-DD') as dia, count(*)::int as n
+        select to_char(respondida_em at time zone 'America/Sao_Paulo', 'YYYY-MM-DD') as dia,
+               count(*)::int as n, count(*) filter (where acertou)::int as c
         from respostas_obj
-        where respondida_em > now() - interval '60 days'
+        where respondida_em > now() - interval '400 days'
         group by 1 order by 1`
     ]);
     const total = linhas.length ? linhas[0].total : 0;
