@@ -98,3 +98,11 @@ create or replace view ultimo_obj as
 select distinct on (objetiva_id) objetiva_id, acertou, respondida_em
 from respostas_obj
 order by objetiva_id, respondida_em desc;
+
+-- Voto Fácil/Difícil e marca de gabarito suspeito das objetivas: um registro por questão.
+create table if not exists votos_obj (
+  objetiva_id   text primary key references objetivas(id),
+  dificuldade   char(1) check (dificuldade in ('f', 'd')),
+  suspeito      boolean not null default false,
+  atualizado_em timestamptz not null default now()
+);

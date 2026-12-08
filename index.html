@@ -173,7 +173,7 @@ h2{font-size:26px;line-height:1.1;letter-spacing:-.01em;margin:0 0 6px}
 </style>
   <section class="wrap view" id="v-objetivo" aria-label="Português objetivo" hidden>
     <h2>Português objetivo</h2>
-    <p class="sub">Múltipla escolha, uma por vez. Toque na alternativa e a correção aparece na hora. No teclado: A a D (ou 1 a 4) para responder e Enter para a próxima.</p>
+    <p class="sub">Múltipla escolha, uma por vez. Toque na alternativa e a correção aparece na hora. Depois marque Fácil ou Difícil: as difíceis voltam antes nas próximas rodadas e guiam a próxima bateria de questões. No teclado: A a D (ou 1 a 4) para responder e Enter para a próxima.</p>
     <nav class="tabs" id="ob-temas" aria-label="Temas"></nav>
     <div class="ob-placar" id="ob-placar" aria-live="polite"></div>
     <div id="ob-card"></div>
@@ -285,6 +285,7 @@ const diaLocal = d => `${d.getFullYear()}-${pad(d.getMonth() + 1)}-${pad(d.getDa
 const pct = x => Math.round(x * 100);
 const BLOCO = 20;
 const REGRA = { dificeis_e_erradas: 0.4, faceis: 0.1, padrao_da_banca: 0.5, observacao: 'Temas com erro ou voto difícil recebem 40% das questões novas; temas votados fácil, 10%; os outros 50% seguem a incidência da banca no edital, priorizando temas ainda não cobertos. Questões novas nunca apagam as existentes.' };
+const REGRA_OBJ = { dificeis_e_erradas: 0.6, faceis: 0.1, outros_temas: 0.3, observacao: 'Treino de Português: 60% das questões novas vão para os temas com mais erros e votos Difícil, retomando o ponto exato das questões votadas Difícil; 10% para temas votados Fácil; 30% para os outros temas e assuntos ainda não cobertos. Gabarito suspeito é conferido e corrigido no arquivo. Questões novas nunca apagam as existentes.' };
 const guardar = (k, v) => { try { localStorage.setItem(k, JSON.stringify(v)); } catch(e){} };
 const ler = (k, padrao) => { try { const t = localStorage.getItem(k); return t ? JSON.parse(t) : padrao; } catch(e){ return padrao; } };
 
@@ -303,28 +304,46 @@ const local = {
     return this.objCache;
   },
   async objetivas({ tema, seed, offset, limite }) {
-    const todas = (await this.objArquivo()).map(q => { const h = this.HO[q.id]; return { ...q, ultimo_acerto: h && h.u ? h.u === 'c' : null }; });
-    let pool = tema === 'todos' ? todas : tema === 'erros' ? todas.filter(q => q.ultimo_acerto === false) : todas.filter(q => q.tema === tema);
-    const grupo = q => q.ultimo_acerto === null ? 0 : (q.ultimo_acerto ? 2 : 1);
-    pool = [...pool].sort((a, b) => grupo(a) - grupo(b) || fnv(a.id + seed) - fnv(b.id + seed));
+    const todas = (await this.objArquivo()).map(q => { const h = this.HO[q.id] || {}; return { ...q, ultimo_acerto: h.u ? h.u === 'c' : null, dificuldade: h.v || null, suspeito: !!h.s }; });
+    const k = tema + '|' + seed;
+    if (offset === 0 || !this.rodadaObj || this.rodadaObj.k !== k) {
+      // A ordem é calculada uma vez por rodada; responder ou votar no meio dela não embaralha as páginas seguintes.
+      const pool = tema === 'todos' ? todas : tema === 'erros' ? todas.filter(q => q.ultimo_acerto === false) : tema === 'dificeis' ? todas.filter(q => q.dificuldade === 'd') : todas.filter(q => q.tema === tema);
+      const grupo = q => q.ultimo_acerto === null ? 0 : q.ultimo_acerto === false ? 1 : q.dificuldade === 'd' ? 2 : q.dificuldade === 'f' ? 4 : 3;
+      this.rodadaObj = { k, pool: [...pool].sort((a, b) => grupo(a) - grupo(b) || fnv(a.id + seed) - fnv(b.id + seed)) };
+    }
     const temas = [];
     for (const q of todas) {
-      let t = temas.find(x => x.tema === q.tema); if (!t) temas.push(t = { tema: q.tema, total: 0, tentativas: 0, certas: 0, erradas_agora: 0 });
-      const h = this.HO[q.id] || {}; t.total++; t.tentativas += (h.c || 0) + (h.e || 0); t.certas += h.c || 0; if (q.ultimo_acerto === false) t.erradas_agora++;
+      let t = temas.find(x => x.tema === q.tema); if (!t) temas.push(t = { tema: q.tema, total: 0, tentativas: 0, certas: 0, erradas_agora: 0, dificeis: 0 });
+      const h = this.HO[q.id] || {}; t.total++; t.tentativas += (h.c || 0) + (h.e || 0); t.certas += h.c || 0; if (q.ultimo_acerto === false) t.erradas_agora++; if (q.dificuldade === 'd') t.dificeis++;
     }
+    const pool = this.rodadaObj.pool;
     return { total: pool.length, itens: pool.slice(offset, offset + limite), temas };
   },
   async responderObj(q, resposta) {
     const ok = resposta === q.gabarito, h = this.HO[q.id] || {};
-    this.HO[q.id] = { t: q.tema, c: (h.c || 0) + (ok ? 1 : 0), e: (h.e || 0) + (ok ? 0 : 1), u: ok ? 'c' : 'e' };
+    this.HO[q.id] = { t: q.tema, c: (h.c || 0) + (ok ? 1 : 0), e: (h.e || 0) + (ok ? 0 : 1), u: ok ? 'c' : 'e', v: h.v, s: h.s };
     guardar(HO_KEY, this.HO);
     return { acertou: ok };
   },
+  async votarObj(q, dificuldade, suspeito) {
+    const h = this.HO[q.id] || (this.HO[q.id] = { t: q.tema });
+    h.v = dificuldade || undefined; h.s = suspeito ? 1 : undefined;
+    guardar(HO_KEY, this.HO);
+  },
   objResumo() {
-    const g = new Map();
-    for (const h of Object.values(this.HO)) { if (!g.has(h.t)) g.set(h.t, { tema: h.t, tentativas: 0, certas: 0, erradas: 0 }); const t = g.get(h.t); t.certas += h.c || 0; t.erradas += h.e || 0; t.tentativas += (h.c || 0) + (h.e || 0); }
-    const por_tema = [...g.values()].sort((a, b) => b.erradas - a.erradas || (a.tema < b.tema ? -1 : 1));
-    return { tentativas: por_tema.reduce((s, t) => s + t.tentativas, 0), certas: por_tema.reduce((s, t) => s + t.certas, 0), por_tema };
+    const g = new Map(), ent = Object.entries(this.HO);
+    for (const [, h] of ent) {
+      if (!g.has(h.t)) g.set(h.t, { tema: h.t, tentativas: 0, certas: 0, erradas: 0, votos_facil: 0, votos_dificil: 0 });
+      const t = g.get(h.t); t.certas += h.c || 0; t.erradas += h.e || 0; t.tentativas += (h.c || 0) + (h.e || 0);
+      if (h.v === 'f') t.votos_facil++; if (h.v === 'd') t.votos_dificil++;
+    }
+    const por_tema = [...g.values()].filter(t => t.tentativas || t.votos_facil || t.votos_dificil)
+      .map(t => ({ ...t, taxa_erro: t.tentativas ? Math.round(t.erradas / t.tentativas * 100) / 100 : 0, classe: (t.erradas > 0 || t.votos_dificil > t.votos_facil) ? 'dificil' : (t.votos_facil > 0 ? 'facil' : 'neutro') }))
+      .sort((a, b) => (b.erradas + b.votos_dificil) - (a.erradas + a.votos_dificil) || b.erradas - a.erradas || (a.tema < b.tema ? -1 : 1));
+    const ids = f => ent.filter(([, h]) => f(h)).map(([id]) => id).sort();
+    return { regra_proxima_bateria: REGRA_OBJ, tentativas: por_tema.reduce((s, t) => s + t.tentativas, 0), certas: por_tema.reduce((s, t) => s + t.certas, 0), por_tema,
+      erradas_por_ultimo: ids(h => h.u === 'e'), votos: { faceis: ids(h => h.v === 'f'), dificeis: ids(h => h.v === 'd') }, gabarito_suspeito: ids(h => h.s) };
   },
   async indice() { if (!this.ind) { const r = await fetch('questoes/indice.json', { cache: 'no-cache' }); if (!r.ok) throw new Error('sem indice'); this.ind = await r.json(); } return this.ind; },
   async arquivo(m) {
@@ -337,13 +356,18 @@ const local = {
     return ind.materias.map((m, i) => { const hs = Object.entries(this.H).filter(([, h]) => h.m === m.slug); return { slug: m.slug, nome: m.nome, curto: m.curto, bloco: m.bloco, ordem: i + 1, total: m.total, respondidas: hs.length, erradas_agora: hs.filter(([, h]) => h.u === 'e').length }; });
   },
   async questoes({ aba, seed, offset, limite }) {
-    const ind = await this.indice();
-    const ms = aba === 'misto' || aba === 'erros' ? ind.materias : ind.materias.filter(m => m.slug === aba);
-    let pool = (await Promise.all(ms.map(m => this.arquivo(m)))).flat().map(q => this.enriquecer(q));
-    if (aba === 'erros') pool = pool.filter(q => q.ultimo_acerto === false);
-    const hash = s => { let h = 2166136261; for (const ch of s) { h ^= ch.charCodeAt(0); h = Math.imul(h, 16777619); } return h >>> 0; };
-    const grupo = q => q.ultimo_acerto === null ? 0 : (q.ultimo_acerto ? 2 : 1);
-    pool.sort((a, b) => grupo(a) - grupo(b) || hash(a.id + seed) - hash(b.id + seed));
+    const k = aba + '|' + seed;
+    if (offset === 0 || !this.rodada || this.rodada.k !== k) {
+      // A ordem é calculada uma vez por rodada; responder no meio dela não faz "Mostrar mais" pular nem repetir itens.
+      const ind = await this.indice();
+      const ms = aba === 'misto' || aba === 'erros' ? ind.materias : ind.materias.filter(m => m.slug === aba);
+      let pool = (await Promise.all(ms.map(m => this.arquivo(m)))).flat().map(q => this.enriquecer(q));
+      if (aba === 'erros') pool = pool.filter(q => q.ultimo_acerto === false);
+      const grupo = q => q.ultimo_acerto === null ? 0 : (q.ultimo_acerto ? 2 : 1);
+      pool.sort((a, b) => grupo(a) - grupo(b) || fnv(a.id + seed) - fnv(b.id + seed));
+      this.rodada = { k, pool };
+    }
+    const pool = this.rodada.pool;
     return { total: pool.length, itens: pool.slice(offset, offset + limite) };
   },
   async responder(q, resposta) {
@@ -361,8 +385,12 @@ const local = {
       if (!apagarVotos && (h.v || h.s)) this.H[id] = { m: h.m, mn: h.mn, t: h.t, v: h.v, s: h.s };
       else { if (h.v || h.s) v++; delete this.H[id]; }
     }
-    for (const h of Object.values(this.HO)) r += (h.c || 0) + (h.e || 0);
-    this.LOG = []; this.HO = {}; guardar(H_KEY, this.H); guardar(LOG_KEY, this.LOG); guardar(HO_KEY, this.HO);
+    for (const [id, h] of Object.entries(this.HO)) {
+      r += (h.c || 0) + (h.e || 0);
+      if (!apagarVotos && (h.v || h.s)) this.HO[id] = { t: h.t, v: h.v, s: h.s };
+      else { if (h.v || h.s) v++; delete this.HO[id]; }
+    }
+    this.LOG = []; this.rodada = null; this.rodadaObj = null; guardar(H_KEY, this.H); guardar(LOG_KEY, this.LOG); guardar(HO_KEY, this.HO);
     return { respostas_apagadas: r, votos_apagados: v };
   },
   async desempenho() {
@@ -397,12 +425,13 @@ const banco = {
   resetar: apagarVotos => api.post('resetar', { confirmar: 'APAGAR', votos: !!apagarVotos }),
   desempenho: () => api.get('desempenho'),
   objetivas: p => api.get('objetivas', p),
-  responderObj: (q, resposta) => api.post('responder-objetiva', { id: q.id, resposta })
+  responderObj: (q, resposta) => api.post('responder-objetiva', { id: q.id, resposta }),
+  votarObj: (q, dificuldade, suspeito) => api.post('votar', { id: q.id, tipo: 'objetiva', dificuldade, suspeito })
 };
 
 let dados = local, MODO = 'navegador';
 let MATERIAS = [];
-const S = { aba: null, seed: '', itens: [], total: 0, resp: {}, carregando: false };
+const S = { aba: null, seed: '', instante: null, itens: [], total: 0, resp: {}, carregando: false };
 
 /* ============ Questões ============ */
 function estado(q) { const r = S.resp[q.id]; return !r ? '' : (r === q.gabarito ? 'ok' : 'err'); }
@@ -458,7 +487,7 @@ function renderCartao() {
 }
 
 async function abrirAba(aba) {
-  S.aba = aba; S.seed = Math.random().toString(36).slice(2, 10); S.itens = []; S.total = 0; S.resp = {};
+  S.aba = aba; S.seed = Math.random().toString(36).slice(2, 10); S.instante = null; S.itens = []; S.total = 0; S.resp = {};
   guardar('simulado-prf-aba', aba); renderAbas(); renderPlacar();
   $('lista').innerHTML = '<p class="aviso">Carregando questões…</p>'; $('mais').hidden = true;
   await carregarMais(true);
@@ -466,10 +495,12 @@ async function abrirAba(aba) {
 
 async function carregarMais(inicio) {
   if (S.carregando) return; S.carregando = true;
-  const aba = S.aba;
+  const aba = S.aba, seed = S.seed;
   try {
-    const r = await dados.questoes({ aba, seed: S.seed, offset: S.itens.length, limite: BLOCO });
-    if (aba !== S.aba) return;
+    const p = { aba, seed, offset: S.itens.length, limite: BLOCO }; if (S.instante) p.instante = S.instante;
+    const r = await dados.questoes(p);
+    if (aba !== S.aba || seed !== S.seed) return;
+    if (inicio && r.instante) S.instante = r.instante;
     S.total = inicio ? r.total : S.total; S.itens = S.itens.concat(r.itens);
     renderLista(); renderPlacar(); renderCartao();
   } catch (e) {
@@ -528,10 +559,20 @@ function barra(rotulo, sub, partes, valor, tip) {
 }
 const vazio = txt => `<p class="vazio">${esc(txt)}</p>`;
 function painelObjetivo() {
-  const po = DES && DES.portugues_objetivo; if (!po || !po.tentativas) return '';
+  const po = DES && DES.portugues_objetivo; if (!po || !(po.por_tema || []).length) return '';
   const leg = '<p class="leg"><span><i style="background:var(--sc)"></i>certas</span><span><i style="background:var(--se)"></i>erradas</span></p>';
-  const linhas = po.por_tema.map(t => barra(t.tema, `${t.tentativas} ${t.tentativas === 1 ? 'tentativa' : 'tentativas'}`, [{ c: 'c', w: t.certas / t.tentativas * 100 }, { c: 'e', w: t.erradas / t.tentativas * 100 }], `${pct(t.certas / t.tentativas)}% <small>de acerto</small>`, `${t.tema}: ${t.certas} certas e ${t.erradas} erradas`)).join('');
-  return `<section class="painel full"><h3>Português objetivo</h3><p class="nota">${po.certas} acertos em ${po.tentativas} tentativas (${pct(po.certas / po.tentativas)}%). Temas com mais erros primeiro.</p>${leg}<div class="bars cols">${linhas}</div></section>`;
+  const nVotos = (n, um, varios) => `${n} ${n === 1 ? um : varios}`;
+  const linhas = po.por_tema.map(t => {
+    const votos = [t.votos_dificil ? nVotos(t.votos_dificil, 'difícil', 'difíceis') : '', t.votos_facil ? nVotos(t.votos_facil, 'fácil', 'fáceis') : ''].filter(Boolean).join(' · ');
+    const sub = nVotos(t.tentativas, 'tentativa', 'tentativas') + (votos ? ' · ' + votos : ''), dica = votos ? `; votos: ${votos}` : '';
+    return t.tentativas
+      ? barra(t.tema, sub, [{ c: 'c', w: t.certas / t.tentativas * 100 }, { c: 'e', w: t.erradas / t.tentativas * 100 }], `${pct(t.certas / t.tentativas)}% <small>de acerto</small>`, `${t.tema}: ${t.certas} certas e ${t.erradas} erradas${dica}`)
+      : barra(t.tema, sub, [], '<small>sem respostas</small>', `${t.tema}: nenhuma resposta${dica}`);
+  }).join('');
+  const v = po.votos || {}, nd = (v.dificeis || []).length, nf = (v.faceis || []).length, sus = po.gabarito_suspeito || [];
+  const resumo = po.tentativas ? `${po.certas} acertos em ${po.tentativas} tentativas (${pct(po.certas / po.tentativas)}%).` : 'Nenhuma resposta desde o último reset.';
+  const votos = nd || nf ? ` Seus votos: ${nVotos(nd, 'difícil', 'difíceis')} e ${nVotos(nf, 'fácil', 'fáceis')}. A próxima bateria reforça o que você marcou como difícil.` : ' Depois de responder, marque Fácil ou Difícil: a próxima bateria reforça o que você achar difícil.';
+  return `<section class="painel full"><h3>Português objetivo</h3><p class="nota">${resumo} Temas com mais erros e votos Difícil primeiro.${votos}</p>${leg}<div class="bars cols">${linhas}</div>${sus.length ? `<p class="hint">Gabarito suspeito marcado em: ${sus.map(esc).join(', ')}. Mande essa lista quando pedir a próxima bateria.</p>` : ''}</section>`;
 }
 
 async function renderDesempenho() {
@@ -592,7 +633,7 @@ function zonaReset() {
     <button class="act perigo" id="reset-abrir" aria-expanded="false" aria-controls="reset-conf">Resetar desempenho</button>
     <div id="reset-conf" class="reset-conf" hidden>
       <p><b>Apagar todo o seu histórico de respostas, inclusive do Português objetivo?</b> O painel volta a zero ${MODO === 'banco' ? 'em todos os aparelhos' : 'neste navegador'}. As questões continuam. Não dá para desfazer.</p>
-      <label class="chk"><input type="checkbox" id="reset-votos"> Apagar também os votos Fácil/Difícil e as marcas de gabarito suspeito</label>
+      <label class="chk"><input type="checkbox" id="reset-votos"> Apagar também os votos Fácil/Difícil e as marcas de gabarito suspeito (Certo/Errado e Português objetivo)</label>
       <div class="acts"><button class="act perigo forte" id="reset-ok">Apagar desempenho</button><button class="act" id="reset-nao">Cancelar</button></div>
       <p class="nota" id="reset-msg" role="status"></p>
     </div>
@@ -626,12 +667,13 @@ $('dash').addEventListener('focusin', ev => { const el = ev.target.closest('[dat
 $('dash').addEventListener('focusout', () => { tip.hidden = true; });
 
 /* ============ Português objetivo ============ */
-const O = { tema: 'todos', seed: '', fila: [], total: 0, pos: 0, temas: [], resp: {}, sessao: { c: 0, e: 0, seq: 0, melhor: 0 }, carregando: null, iniciado: false };
+const O = { tema: 'todos', seed: '', instante: null, fila: [], total: 0, pos: 0, temas: [], resp: {}, sessao: { c: 0, e: 0, seq: 0, melhor: 0 }, carregando: null, iniciado: false };
+const OB_ESPECIAIS = ['todos', 'erros', 'dificeis'];
 const LETRAS = 'ABCDE';
 function renderObTemas() {
-  const tot = O.temas.reduce((s, t) => s + t.total, 0), erros = O.temas.reduce((s, t) => s + (t.erradas_agora || 0), 0);
+  const tot = O.temas.reduce((s, t) => s + t.total, 0), erros = O.temas.reduce((s, t) => s + (t.erradas_agora || 0), 0), dif = O.temas.reduce((s, t) => s + (t.dificeis || 0), 0);
   const chip = (v, rot, n) => `<button class="chip" data-t="${esc(v)}" aria-pressed="${O.tema === v}">${esc(rot)} <span>${n}</span></button>`;
-  $('ob-temas').innerHTML = chip('todos', 'Todos', tot) + O.temas.map(t => chip(t.tema, t.tema, t.total)).join('') + chip('erros', 'Meus erros', erros);
+  $('ob-temas').innerHTML = chip('todos', 'Todos', tot) + O.temas.map(t => chip(t.tema, t.tema, t.total)).join('') + chip('erros', 'Meus erros', erros) + chip('dificeis', 'Difíceis', dif);
 }
 function renderObPlacar() {
   const s = O.sessao, t = O.temas.find(x => x.tema === O.tema);
@@ -640,27 +682,33 @@ function renderObPlacar() {
 }
 function carregarOb() {
   if (O.carregando) return O.carregando;
-  O.carregando = dados.objetivas({ tema: O.tema, seed: O.seed, offset: O.fila.length, limite: 20 })
-    .then(r => { O.total = r.total; O.fila.push(...r.itens); if (r.temas) O.temas = r.temas; })
-    .finally(() => { O.carregando = null; });
-  return O.carregando;
+  // A rodada vem inteira de uma vez (até 500 questões), na ordem calculada no início.
+  const p = { tema: O.tema, seed: O.seed, offset: O.fila.length, limite: 500 }; if (O.instante) p.instante = O.instante;
+  const seed = O.seed;
+  const prom = dados.objetivas(p)
+    .then(r => { if (seed !== O.seed) return; if (!O.instante && r.instante) O.instante = r.instante; O.total = r.total; O.fila.push(...r.itens); if (r.temas) O.temas = r.temas; })
+    .finally(() => { if (O.carregando === prom) O.carregando = null; });
+  O.carregando = prom;
+  return prom;
 }
 async function abrirTema(t) {
-  O.tema = t; O.seed = Math.random().toString(36).slice(2, 8); O.fila = []; O.total = 0; O.pos = 0; O.resp = {}; O.sessao = { c: 0, e: 0, seq: 0, melhor: 0 };
+  O.tema = t; O.seed = Math.random().toString(36).slice(2, 8); O.instante = null; O.carregando = null; O.fila = []; O.total = 0; O.pos = 0; O.resp = {}; O.sessao = { c: 0, e: 0, seq: 0, melhor: 0 };
   guardar('simulado-prf-ob-tema', t);
   $('ob-card').innerHTML = '<p class="aviso">Carregando…</p>';
-  try { await carregarOb(); } catch (e) { $('ob-card').innerHTML = `<p class="aviso">Não consegui carregar as questões (${esc(e.message)}).</p>`; return; }
-  if (!O.total && t !== 'todos' && t !== 'erros' && !O.temas.some(x => x.tema === t)) return abrirTema('todos');
+  const seed = O.seed;
+  try { await carregarOb(); } catch (e) { if (seed === O.seed) $('ob-card').innerHTML = `<p class="aviso">Não consegui carregar as questões (${esc(e.message)}).</p>`; return; }
+  if (seed !== O.seed) return;
+  if (!O.total && !OB_ESPECIAIS.includes(t) && !O.temas.some(x => x.tema === t)) return abrirTema('todos');
   renderObTemas(); renderOb();
 }
 function renderOb(foco) {
   const alvo = $('ob-card');
   renderObPlacar();
-  if (!O.total) { alvo.innerHTML = `<p class="aviso">${O.tema === 'erros' ? 'Nenhum erro para revisar. Quando você errar uma questão, ela aparece aqui.' : 'Nenhuma questão neste tema.'}</p>`; return; }
+  if (!O.total) { alvo.innerHTML = `<p class="aviso">${O.tema === 'erros' ? 'Nenhum erro para revisar. Quando você errar uma questão, ela aparece aqui.' : O.tema === 'dificeis' ? 'Nenhuma questão marcada como difícil. Depois de responder, toque em Difícil e a questão fica guardada aqui para revisar.' : 'Nenhuma questão neste tema.'}</p>`; return; }
   if (O.pos >= O.total) {
-    const s = O.sessao, n = s.c + s.e, erros = O.temas.reduce((x, t) => x + (t.erradas_agora || 0), 0);
+    const s = O.sessao, n = s.c + s.e, erros = O.temas.reduce((x, t) => x + (t.erradas_agora || 0), 0), dif = O.temas.reduce((x, t) => x + (t.dificeis || 0), 0);
     alvo.innerHTML = `<div class="q oq fim"><h3>Fim da rodada</h3><p>Você acertou <b>${s.c}</b> de ${n} (${n ? pct(s.c / n) : 0}%). Melhor sequência: ${s.melhor}.</p>
-      <div class="acts"><button class="act forte" data-acao="nova">Nova rodada</button>${erros ? `<button class="act" data-acao="erros">Revisar meus erros (${erros})</button>` : ''}</div></div>`;
+      <div class="acts"><button class="act forte" data-acao="nova">Nova rodada</button>${erros ? `<button class="act" data-acao="erros">Revisar meus erros (${erros})</button>` : ''}${dif ? `<button class="act" data-acao="dificeis">Revisar as difíceis (${dif})</button>` : ''}</div></div>`;
     if (foco) alvo.querySelector('.act').focus({ preventScroll: true });
     return;
   }
@@ -680,6 +728,7 @@ function renderOb(foco) {
     <p class="en" id="oq-en" tabindex="-1">${esc(q.enunciado)}</p>
     <div class="alts" role="group" aria-label="Alternativas">${alts}</div>
     <div aria-live="polite">${exp}</div>
+    ${r ? `<div class="vote">Achou esta questão <button class="vt" data-v="f" aria-pressed="${q.dificuldade === 'f'}">Fácil</button><button class="vt" data-v="d" aria-pressed="${q.dificuldade === 'd'}">Difícil</button><button class="vt sus" data-s="1" aria-pressed="${!!q.suspeito}">Gabarito suspeito</button></div>` : ''}
     ${r ? `<div class="ob-acts"><button class="act forte" id="ob-prox">${O.pos + 1 < O.total ? 'Próxima' : 'Ver resultado'}</button></div>` : ''}
   </article>`;
   if (foco === 'en') $('oq-en').focus({ preventScroll: true });
@@ -706,7 +755,18 @@ $('ob-temas').addEventListener('click', ev => { const c = ev.target.closest('.ch
 $('ob-card').addEventListener('click', ev => {
   const b = ev.target.closest('.alt'); if (b && !b.disabled) { responderOb(b.dataset.l); return; }
   if (ev.target.closest('#ob-prox')) { proximaOb(); return; }
-  const a = ev.target.closest('[data-acao]'); if (a) abrirTema(a.dataset.acao === 'erros' ? 'erros' : O.tema);
+  const vt = ev.target.closest('.vt');
+  if (vt) {
+    const q = O.fila[O.pos]; if (!q || !O.resp[q.id]) return;
+    const antes = q.dificuldade;
+    if (vt.dataset.v) q.dificuldade = q.dificuldade === vt.dataset.v ? null : vt.dataset.v;
+    if (vt.dataset.s) q.suspeito = !q.suspeito;
+    vt.parentElement.querySelectorAll('.vt').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.v ? q.dificuldade === b.dataset.v : !!q.suspeito)));
+    if (antes !== q.dificuldade) { const t = O.temas.find(x => x.tema === q.tema); if (t) t.dificeis = Math.max(0, (t.dificeis || 0) + (q.dificuldade === 'd' ? 1 : 0) - (antes === 'd' ? 1 : 0)); renderObTemas(); }
+    dados.votarObj(q, q.dificuldade, q.suspeito).catch(() => { $('ob-placar').insertAdjacentHTML('beforeend', '<span>Não consegui salvar o voto.</span>'); });
+    return;
+  }
+  const a = ev.target.closest('[data-acao]'); if (a) abrirTema(a.dataset.acao === 'nova' ? O.tema : a.dataset.acao);
 });
 document.addEventListener('keydown', ev => {
   if ($('v-objetivo').hidden || ev.ctrlKey || ev.metaKey || ev.altKey || ev.target.closest('input, textarea, select')) return;

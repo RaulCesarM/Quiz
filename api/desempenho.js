@@ -8,11 +8,19 @@ export const REGRA = {
   observacao: 'Temas com erro ou voto difícil recebem 40% das questões novas; temas votados fácil, 10%; os outros 50% seguem a incidência da banca no edital, priorizando temas ainda não cobertos. Questões novas nunca apagam as existentes.'
 };
 
+// Português objetivo é treino, não simulado: a próxima bateria pesa mais nos pontos fracos.
+export const REGRA_OBJ = {
+  dificeis_e_erradas: 0.6,
+  faceis: 0.1,
+  outros_temas: 0.3,
+  observacao: 'Treino de Português: 60% das questões novas vão para os temas com mais erros e votos Difícil, retomando o ponto exato das questões votadas Difícil; 10% para temas votados Fácil; 30% para os outros temas e assuntos ainda não cobertos. Gabarito suspeito é conferido e corrigido no arquivo. Questões novas nunca apagam as existentes.'
+};
+
 export default async function handler(req, res) {
   if (!metodo(req, res, 'GET')) return;
   if (!sql) return semBanco(res);
   try {
-    const [totais, porMateria, temas, porDia, erradas, votos, objetivas] = await Promise.all([
+    const [totais, porMateria, temas, porDia, erradas, votos, objetivas, votosObj, erradasObj] = await Promise.all([
       sql`select (select count(*) from questoes)::int                          as questoes_no_banco,
                  (select count(distinct questao_id) from respostas)::int        as questoes_respondidas,
                  count(*)::int                                                   as tentativas,
@@ -57,11 +65,25 @@ export default async function handler(req, res) {
           group by 1 order by 1`,
       sql`select questao_id from ultimo_resultado where acertou = false order by questao_id`,
       sql`select questao_id, dificuldade, suspeito from votos order by questao_id`,
-      sql`select o.tema, count(r.id)::int as tentativas,
-                 count(r.id) filter (where r.acertou)::int as certas,
-                 count(r.id) filter (where not r.acertou)::int as erradas
-          from objetivas o join respostas_obj r on r.objetiva_id = o.id
-          group by o.tema order by 4 desc, 1`
+      sql`with r as (
+            select o.tema, count(r.id)::int as tentativas,
+                   count(r.id) filter (where r.acertou)::int as certas,
+                   count(r.id) filter (where not r.acertou)::int as erradas
+            from objetivas o join respostas_obj r on r.objetiva_id = o.id
+            group by o.tema),
+          v as (
+            select o.tema, count(*) filter (where v.dificuldade = 'f')::int as votos_facil,
+                   count(*) filter (where v.dificuldade = 'd')::int as votos_dificil
+            from votos_obj v join objetivas o on o.id = v.objetiva_id
+            group by o.tema)
+          select coalesce(r.tema, v.tema) as tema,
+                 coalesce(r.tentativas, 0) as tentativas, coalesce(r.certas, 0) as certas, coalesce(r.erradas, 0) as erradas,
+                 coalesce(v.votos_facil, 0) as votos_facil, coalesce(v.votos_dificil, 0) as votos_dificil
+          from r full join v on v.tema = r.tema
+          where coalesce(r.tentativas, 0) > 0 or coalesce(v.votos_facil, 0) + coalesce(v.votos_dificil, 0) > 0
+          order by coalesce(r.erradas, 0) + coalesce(v.votos_dificil, 0) desc, coalesce(r.erradas, 0) desc, 1`,
+      sql`select objetiva_id, dificuldade, suspeito from votos_obj order by objetiva_id`,
+      sql`select objetiva_id from ultimo_obj where acertou = false order by objetiva_id`
     ]);
 
     const temasCalc = temas.map(t => ({
@@ -86,9 +108,20 @@ export default async function handler(req, res) {
       },
       gabarito_suspeito: votos.filter(v => v.suspeito).map(v => v.questao_id),
       portugues_objetivo: {
+        regra_proxima_bateria: REGRA_OBJ,
         tentativas: objetivas.reduce((s, t) => s + t.tentativas, 0),
         certas: objetivas.reduce((s, t) => s + t.certas, 0),
-        por_tema: objetivas
+        por_tema: objetivas.map(t => ({
+          ...t,
+          taxa_erro: t.tentativas ? Math.round(t.erradas / t.tentativas * 100) / 100 : 0,
+          classe: (t.erradas > 0 || t.votos_dificil > t.votos_facil) ? 'dificil' : (t.votos_facil > 0 ? 'facil' : 'neutro')
+        })),
+        erradas_por_ultimo: erradasObj.map(r => r.objetiva_id),
+        votos: {
+          faceis: votosObj.filter(v => v.dificuldade === 'f').map(v => v.objetiva_id),
+          dificeis: votosObj.filter(v => v.dificuldade === 'd').map(v => v.objetiva_id)
+        },
+        gabarito_suspeito: votosObj.filter(v => v.suspeito).map(v => v.objetiva_id)
       }
     });
   } catch (e) {

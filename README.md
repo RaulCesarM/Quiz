@@ -23,16 +23,18 @@ O histórico que estiver só no navegador não é copiado para o banco.
 
 Treino rápido de gramática em múltipla escolha, fora do padrão Cebraspe: uma questão por tela, correção na hora e explicação curta com uma dica. Há 100 questões, com mais peso em verbos e orações, e também figuras de linguagem, termos da oração, classes de palavras, concordância, regência e crase, pontuação, colocação pronominal, semântica e ortografia.
 
-- Os temas aparecem como botões no topo; **Meus erros** junta as que você errou da última vez.
+- Os temas aparecem como botões no topo; **Meus erros** junta as que você errou da última vez e **Difíceis**, as que você votou como difíceis.
+- Depois de responder, vote **Fácil** ou **Difícil** (e marque **Gabarito suspeito** se a resposta parecer errada). Os votos ficam no banco, como os do Certo/Errado.
+- Ordem de cada rodada: as que você nunca respondeu, depois as que errou da última vez, depois as votadas Difícil, depois o resto e, por último, as votadas Fácil.
 - No computador: teclas A a D (ou 1 a 4) respondem e Enter passa para a próxima.
-- As respostas ficam no banco, como as outras, e entram no painel de Desempenho e no **Copiar desempenho**.
-- Para ganhar mais questões, peça ao Claude; elas entram em `objetivas/portugues.json` e no banco no próximo `git push`.
+- Respostas e votos entram no painel de Desempenho e no **Copiar desempenho**.
+- Para ganhar mais questões, cole o **Copiar desempenho** no chat do Claude. A próxima bateria é montada assim: 60% para os temas com mais erros e votos Difícil (retomando o ponto exato das questões que você marcou), 10% para os temas votados Fácil e 30% para os outros temas. As questões entram em `objetivas/portugues.json` e no banco no próximo `git push`.
 
 ## Pedir mais questões
 
 1. Resolva, vote “Fácil” ou “Difícil” e marque “Gabarito suspeito” quando algo não bater.
 2. Em **Desempenho**, toque em **Copiar desempenho** e cole no chat do Claude.
-3. O Claude acrescenta o lote aos arquivos de `questoes/` (40% para temas que você errou ou votou difícil, 10% para os votados fácil e 50% pelo padrão da banca).
+3. O Claude acrescenta o lote aos arquivos de `questoes/` (40% para temas que você errou ou votou difícil, 10% para os votados fácil e 50% pelo padrão da banca). No Português objetivo, que é treino, a conta é 60/10/30 (veja acima).
 4. Você faz `git add .`, `git commit -m "lote novo"` e `git push`. Pronto: a publicação grava o lote no banco.
 
 ## Se a publicação falhar
@@ -55,7 +57,7 @@ O site continua na versão anterior. Abra a publicação na Vercel (**Deployment
 - `api/`: funções da Vercel (`materias`, `questoes`, `responder`, `votar`, `desempenho`, `resetar`, `objetivas`, `responder-objetiva`).
 - `objetivas/portugues.json`: as questões de Português objetivo (múltipla escolha).
 - `vercel.json`: a cada publicação, monta a pasta `public/` (só `index.html` e `questoes/`, que é o que fica visível na internet) e roda a sincronização do banco; também faz a API rodar em São Paulo (`gru1`), na mesma região do banco.
-- `db/schema.sql`: tabelas `materias`, `questoes`, `respostas` e `votos`.
+- `db/schema.sql`: tabelas `materias`, `questoes`, `respostas` e `votos` (Certo/Errado) e `objetivas`, `respostas_obj` e `votos_obj` (Português objetivo).
 - `questoes/`: um JSON por matéria e o `indice.json`. É a fonte das questões.
 - `ferramentas/`: `montar-site.mjs` (monta a pasta `public/` na publicação; ela não vai para o Git), `sincronizar.mjs` (atualiza o banco na publicação), `indexar.py` (valida os arquivos e refaz o índice) e `acrescentar.py` (junta um lote novo aos arquivos, sem apagar nada) e `repetidos.py` (aponta itens de um lote novo parecidos demais com os que já existem).
 - `skills/`: as regras do projeto (`simulado-prf`) e os padrões da banca (`padroes-cebraspe`).

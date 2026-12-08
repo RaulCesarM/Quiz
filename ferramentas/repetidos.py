@@ -1,9 +1,10 @@
 """Procura, num lote novo, itens parecidos demais com os que já existem.
 
 Uso:  python ferramentas/repetidos.py novos/transito.json [novos/penal.json ...]
+      python ferramentas/repetidos.py novos/objetivas/portugues.json
 
-Compara cada enunciado novo com os da mesma matéria em questoes/ e com os
-outros itens do próprio lote. Aponta pares com sobreposição de palavras
+Compara cada enunciado novo com os da mesma matéria em questoes/ (ou, num lote de
+questões objetivas, com os de objetivas/) e com os outros itens do próprio lote. Aponta pares com sobreposição de palavras
 (Jaccard) a partir de 0,6 ou semelhança de texto a partir de 0,8.
 Troque os itens apontados antes de rodar acrescentar.py, mantendo o gabarito
 para não desequilibrar a proporção de Certo e Errado. Cálculos com os mesmos
@@ -35,7 +36,8 @@ def parecidos(a: str, b: str) -> float:
 
 def checar(caminho: Path) -> int:
     novos = json.loads(caminho.read_text(encoding="utf-8"))
-    destino = RAIZ / "questoes" / caminho.name
+    objetiva = bool(novos) and "alternativas" in novos[0]
+    destino = RAIZ / ("objetivas" if objetiva else "questoes") / caminho.name
     atuais = json.loads(destino.read_text(encoding="utf-8")) if destino.exists() else []
     achados = 0
     for i, q in enumerate(novos):
@@ -45,8 +47,12 @@ def checar(caminho: Path) -> int:
             if s:
                 achados += 1
                 print(f"{q['id']} ~ {v['id']} ({s:.2f})\n   novo: {q['enunciado'][:110]}\n   já:   {v['enunciado'][:110]}")
-    c = sum(q["gabarito"] == "C" for q in novos)
-    print(f"{caminho.name}: {len(novos)} itens, {achados} possíveis repetições, {round(100 * c / max(len(novos), 1))}% Certo")
+    if objetiva:
+        letras = {l: sum(q["gabarito"] == l for q in novos) for l in "ABCDE" if any(q["gabarito"] == l for q in novos)}
+        print(f"{caminho.name}: {len(novos)} questões objetivas, {achados} possíveis repetições, gabaritos {letras}")
+    else:
+        c = sum(q["gabarito"] == "C" for q in novos)
+        print(f"{caminho.name}: {len(novos)} itens, {achados} possíveis repetições, {round(100 * c / max(len(novos), 1))}% Certo")
     return achados
 
 
