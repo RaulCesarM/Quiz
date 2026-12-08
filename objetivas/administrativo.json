@@ -11,15 +11,12 @@
   ],
   "gabarito": "B",
   "explicacao": {
-   "regra": "Atributos do ato: presunção de legitimidade (é tido como legal até prova em contrário), imperatividade (impõe-se a terceiros sem concordância), autoexecutoriedade (execução direta, sem juiz) e tipicidade (corresponde a figura prevista em lei).",
-   "porque": "Executar por conta própria, sem passar pelo Judiciário, é a autoexecutoriedade, como remover um veículo estacionado irregularmente.",
-   "alternativas": {
-    "A": "A presunção de legitimidade faz o ato valer até prova em contrário; não trata de execução direta.",
-    "C": "Tipicidade é o ato corresponder a uma figura definida em lei.",
-    "D": "Imperatividade é impor obrigação sem concordância do particular; executar sem juiz é outra coisa."
-   },
-   "dica": "PATI: Presunção, Autoexecutoriedade, Tipicidade, Imperatividade.",
-   "exemplo": "A cobrança da multa, porém, não é autoexecutória: se o infrator não paga, é preciso execução judicial."
+   "texto": "Os atributos do ato administrativo formam o PATI. Presunção de legitimidade: o ato vale como legal até prova em contrário. Autoexecutoriedade: a Administração executa o ato diretamente, sem precisar de ordem judicial. Tipicidade: o ato corresponde a uma figura prevista em lei. Imperatividade: o ato se impõe ao particular sem a concordância dele. Executar por conta própria, sem juiz, é a autoexecutoriedade, como remover um veículo estacionado irregularmente.",
+   "exemplos": [
+    "A cobrança da multa, porém, não é autoexecutória: se o infrator não paga, é preciso execução judicial.",
+    "A vigilância sanitária inutiliza alimentos estragados na hora, sem ordem judicial."
+   ],
+   "dica": "PATI: Presunção, Autoexecutoriedade, Tipicidade, Imperatividade."
   },
   "lote": 1
  },
@@ -35,15 +32,12 @@
   ],
   "gabarito": "C",
   "explicacao": {
-   "regra": "Poder de polícia limita direitos individuais em favor do interesse coletivo (trânsito, saúde, segurança). Disciplinar pune quem tem vínculo especial com a Administração (servidores, contratados). Hierárquico organiza a relação de subordinação. Regulamentar edita normas para fiel execução da lei.",
-   "porque": "O condutor é um particular sem vínculo com a Administração: multá-lo é exercício do poder de polícia.",
-   "alternativas": {
-    "A": "O hierárquico atua dentro da estrutura (dar ordens, rever atos de subordinados).",
-    "B": "O disciplinar alcança servidores e quem tem vínculo especial; o motorista comum não tem.",
-    "D": "O regulamentar edita decretos e regulamentos, não aplica multa."
-   },
-   "dica": "Particular comum = poder de polícia. Servidor ou contratado = poder disciplinar.",
-   "exemplo": "A interdição de um estabelecimento pela vigilância sanitária também é poder de polícia."
+   "texto": "Poder de polícia é o poder de limitar direitos individuais em favor do interesse coletivo, como trânsito, saúde e segurança, e alcança qualquer particular. O poder disciplinar pune só quem tem vínculo especial com a Administração (servidores, contratados). O hierárquico organiza a subordinação interna, e o regulamentar edita normas para a fiel execução da lei. O motorista multado é um particular sem vínculo: poder de polícia.",
+   "exemplos": [
+    "A interdição de um estabelecimento pela vigilância sanitária também é poder de polícia.",
+    "Suspender um servidor que faltou ao serviço é poder disciplinar, não de polícia."
+   ],
+   "dica": "Particular comum = poder de polícia. Servidor ou contratado = poder disciplinar."
   },
   "lote": 1
  },
@@ -59,15 +53,12 @@
   ],
   "gabarito": "A",
   "explicacao": {
-   "regra": "Prazos da Lei 8.112: posse em até 30 dias da publicação do ato de provimento (art. 13, § 1º); entrada em exercício em até 15 dias da posse (art. 15, § 1º).",
-   "porque": "O art. 13, § 1º, dá 30 dias para a posse; se não houver posse, o ato de provimento fica sem efeito.",
-   "alternativas": {
-    "B": "Quinze dias é o prazo para entrar em exercício, contado da posse.",
-    "C": "O prazo conta da publicação do ato de provimento, não da homologação, e é de 30 dias.",
-    "D": "Dez dias não é prazo da posse."
-   },
-   "dica": "Posse 30, exercício 15. Sem posse: provimento sem efeito. Sem exercício: exonerado.",
-   "exemplo": "A posse pode ser feita por procuração específica."
+   "texto": "A Lei 8.112 tem dois prazos que a banca adora trocar. A posse deve ocorrer em até 30 dias da publicação do ato de provimento (art. 13, § 1º); sem posse no prazo, o ato fica sem efeito. Depois, o empossado tem 15 dias para entrar em exercício (art. 15, § 1º); se não entrar, é exonerado. O prazo da posse conta da publicação do provimento, não da homologação do concurso.",
+   "exemplos": [
+    "A posse pode ser feita por procuração específica.",
+    "Nomeado por ato publicado em 1º de março, o candidato tem até 31 de março para tomar posse e, depois dela, 15 dias para entrar em exercício."
+   ],
+   "dica": "Posse 30, exercício 15. Sem posse: provimento sem efeito. Sem exercício: exonerado."
   },
   "lote": 1
  },
@@ -83,15 +74,12 @@
   ],
   "gabarito": "D",
   "explicacao": {
-   "regra": "Modalidades da Lei 14.133: pregão, concorrência, concurso, leilão e diálogo competitivo. Convite e tomada de preços foram extintos.",
-   "porque": "Bens e serviços comuns (com padrão de desempenho e qualidade definível no edital) são licitados por pregão.",
-   "alternativas": {
-    "A": "A concorrência serve para bens e serviços especiais e obras e serviços de engenharia.",
-    "B": "O convite deixou de existir na nova lei.",
-    "C": "A tomada de preços também foi extinta."
-   },
-   "dica": "Nova lei: Pregão, Concorrência, Concurso, Leilão, Diálogo competitivo. Sem convite, sem tomada.",
-   "exemplo": "O leilão serve para alienar bens; o concurso, para escolher trabalho técnico, científico ou artístico."
+   "texto": "A Lei 14.133/2021 tem cinco modalidades de licitação: pregão, concorrência, concurso, leilão e diálogo competitivo. Convite e tomada de preços foram extintos. O pregão é obrigatório para bens e serviços comuns, aqueles cujo padrão de desempenho e qualidade pode ser definido no edital por especificações usuais de mercado. A concorrência fica para bens e serviços especiais e obras e serviços de engenharia.",
+   "exemplos": [
+    "O leilão serve para alienar bens; o concurso, para escolher trabalho técnico, científico ou artístico.",
+    "Comprar combustível para as viaturas: bem comum, licitado por pregão."
+   ],
+   "dica": "Nova lei: Pregão, Concorrência, Concurso, Leilão, Diálogo competitivo. Sem convite, sem tomada."
   },
   "lote": 1
  },
@@ -107,15 +95,12 @@
   ],
   "gabarito": "C",
   "explicacao": {
-   "regra": "Com a Lei 14.230/2021, só há improbidade dolosa: é preciso vontade livre e consciente de alcançar o resultado ilícito; a mera voluntariedade não basta.",
-   "porque": "A forma culposa (que existia para dano ao erário) foi extinta: hoje todo ato de improbidade exige dolo.",
-   "alternativas": {
-    "A": "A culpa deixou de caracterizar improbidade com a reforma.",
-    "B": "Nem a culpa grave basta.",
-    "D": "Sem dolo não há improbidade: não existe responsabilidade objetiva aqui."
-   },
-   "dica": "Improbidade hoje = só dolosa.",
-   "exemplo": "Divergência na interpretação da lei, baseada em jurisprudência, não configura improbidade."
+   "texto": "Com a reforma da Lei 14.230/2021, só existe improbidade dolosa: é preciso vontade livre e consciente de alcançar o resultado ilícito. A forma culposa, que antes valia para dano ao erário, foi extinta, e nem a culpa grave basta. Também não há responsabilidade sem elemento subjetivo: sem dolo, não há improbidade.",
+   "exemplos": [
+    "Divergência na interpretação da lei, baseada em jurisprudência, não configura improbidade.",
+    "O servidor que assina um pagamento errado por descuido, sem intenção de lesar, não comete improbidade."
+   ],
+   "dica": "Improbidade hoje = só dolosa."
   },
   "lote": 1
  }

@@ -331,7 +331,11 @@ body[data-view=stamina]{background:light-dark(#fbf8f4,#100f0d)}
 .chk-mini input{width:18px;height:18px;margin:0;accent-color:var(--green)}
 .cron{height:5px;border-radius:3px;background:color-mix(in srgb,var(--green) 18%,transparent);overflow:hidden}
 .cron i{display:block;height:100%;width:0;background:var(--green);border-radius:3px}
-.exp details summary{cursor:pointer;font:600 15px/28px 'IBM Plex Sans Condensed',sans-serif;color:var(--blue)}
+.exp2{--ln:var(--red);display:flex;flex-direction:column;gap:10px;padding:16px;font:16px/1.6 'Source Serif 4',Georgia,serif;background:var(--paper);border:1.5px solid color-mix(in srgb,var(--ln) 35%,transparent);border-radius:8px}
+.exp2.g{--ln:var(--green)}
+.exp2 p{margin:0}
+.exp2 b{color:var(--blue);font:700 15px/1.6 'IBM Plex Sans Condensed',sans-serif}
+.exp2 .res{font:700 18px/1.3 'IBM Plex Sans Condensed',sans-serif;color:var(--ln)}
 .st-tag{font-size:14px;font-weight:600;color:var(--orange)}
 .st-fim h2{font-size:24px}
 </style>
@@ -1098,17 +1102,13 @@ async function abrirStamina(materia, tema) {
   if (!ST.total && !['todos', 'erros', 'dificeis'].includes(tema) && !OBJ.temas.some(t => t.materia === materia && t.tema === tema)) return abrirStamina(materia, 'todos');
   renderStamina('en');
 }
-// Explicação: a resposta certa e o porquê, por que a sua estava errada, a regra, um macete e outro exemplo.
+// Explicação da Stamina: a mesma para quem acertou e quem errou; muda só o “Isso!” ou “Errou!” e a cor.
 function expObj(q, r) {
-  const e = q.explicacao || {}, ok = r === q.gabarito, alt = e.alternativas || {};
-  const p = [`<p><b>${ok ? 'Isso!' : `Resposta: ${q.gabarito}.`}</b> ${esc(e.porque)}</p>`];
-  if (!ok && alt[r]) p.push(`<p><b>Por que não ${r}:</b> ${esc(alt[r])}</p>`);
-  if (e.regra) p.push(`<p><b>Regra:</b> ${esc(e.regra)}</p>`);
+  const e = q.explicacao || {}, ok = r === q.gabarito;
+  const p = [`<p class="res">${ok ? 'Isso!' : 'Errou!'} A resposta é ${q.gabarito}.</p>`, `<p><b>Explicação:</b> ${esc(e.texto)}</p>`];
+  (e.exemplos || []).forEach((x, i) => p.push(`<p><b>Exemplo ${i + 1}:</b> ${esc(x)}</p>`));
   if (e.dica) p.push(`<p><b>Macete:</b> ${esc(e.dica)}</p>`);
-  if (e.exemplo) p.push(`<p><b>Outro exemplo:</b> ${esc(e.exemplo)}</p>`);
-  const outras = Object.keys(alt).filter(L => L !== r && L !== q.gabarito).sort();
-  const det = outras.length ? `<details><summary>Por que as outras estão erradas</summary>${outras.map(L => `<p><b>${L}:</b> ${esc(alt[L])}</p>`).join('')}</details>` : '';
-  return `<div class="exp${ok ? ' g' : ''}">${p.join('')}${det}</div>`;
+  return `<div class="exp2${ok ? ' g' : ''}">${p.join('')}</div>`;
 }
 function renderStamina(foco) {
   pararCron();

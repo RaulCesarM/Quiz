@@ -11,15 +11,12 @@
   ],
   "gabarito": "C",
   "explicacao": {
-   "regra": "Remédios: habeas corpus (liberdade de ir e vir), habeas data (informações sobre a própria pessoa), mandado de segurança (direito líquido e certo não amparado pelos outros), mandado de injunção (falta de norma regulamentadora) e ação popular (ato lesivo ao patrimônio público).",
-   "porque": "Prisão ilegal ou ameaça à liberdade de locomoção: habeas corpus (art. 5º, LXVIII).",
-   "alternativas": {
-    "A": "O mandado de segurança é residual: protege direito líquido e certo não amparado por habeas corpus ou habeas data.",
-    "B": "Habeas data serve para conhecer ou corrigir informações pessoais em bancos de dados públicos.",
-    "D": "Mandado de injunção é para quando falta a norma que regulamenta um direito."
-   },
-   "dica": "Corpus = corpo (liberdade). Data = dados. Segurança = o resto (líquido e certo). Injunção = falta norma.",
-   "exemplo": "Qualquer pessoa pode impetrar habeas corpus, sem advogado e sem custas."
+   "texto": "Cada remédio constitucional protege um direito específico. Habeas corpus protege a liberdade de locomoção, de ir e vir, contra prisão ou ameaça ilegal (art. 5º, LXVIII). Habeas data serve para conhecer ou corrigir informações sobre a própria pessoa. Mandado de injunção é para quando falta a norma que regulamenta um direito. Mandado de segurança é residual: protege direito líquido e certo não coberto pelos dois habeas.",
+   "exemplos": [
+    "Qualquer pessoa pode impetrar habeas corpus, sem advogado e sem custas.",
+    "Preso sem flagrante e sem ordem judicial, o cidadão pode pedir habeas corpus."
+   ],
+   "dica": "Corpus = corpo (liberdade). Data = dados. Segurança = o resto (líquido e certo). Injunção = falta norma."
   },
   "lote": 1
  },
@@ -35,15 +32,12 @@
   ],
   "gabarito": "B",
   "explicacao": {
-   "regra": "Habeas data (art. 5º, LXXII) assegura conhecer informações relativas à pessoa do impetrante em registros de entidades governamentais ou de caráter público, e retificá-las.",
-   "porque": "Informação sobre a própria pessoa, para conhecer ou corrigir: habeas data.",
-   "alternativas": {
-    "A": "Habeas corpus protege a liberdade de locomoção.",
-    "C": "A ação popular anula ato lesivo ao patrimônio público, à moralidade ou ao meio ambiente.",
-    "D": "Mandado de segurança é residual; para dados pessoais existe o habeas data."
-   },
-   "dica": "Data = dados SOBRE MIM.",
-   "exemplo": "O habeas data é gratuito, como o habeas corpus."
+   "texto": "Habeas data (art. 5º, LXXII) garante conhecer informações sobre a própria pessoa guardadas em registros de entidades governamentais ou de caráter público, e corrigi-las. A chave é “dados sobre mim”. Habeas corpus protege a liberdade de locomoção; ação popular anula ato lesivo ao patrimônio público, à moralidade ou ao meio ambiente; e o mandado de segurança é residual, então não se usa quando cabe habeas data.",
+   "exemplos": [
+    "O habeas data é gratuito, como o habeas corpus.",
+    "Um cadastro público registra o cidadão com um processo que já foi arquivado, e ele quer a correção: habeas data."
+   ],
+   "dica": "Data = dados SOBRE MIM."
   },
   "lote": 1
  },
@@ -59,15 +53,12 @@
   ],
   "gabarito": "A",
   "explicacao": {
-   "regra": "Alistamento e voto (art. 14, § 1º): obrigatórios para maiores de 18 anos; facultativos para analfabetos, maiores de 70 e quem tem 16 ou 17 anos. Estrangeiros e conscritos não podem se alistar.",
-   "porque": "O art. 14, § 1º, II, lista exatamente analfabetos, maiores de 70 anos e maiores de 16 e menores de 18.",
-   "alternativas": {
-    "B": "Servidor público vota obrigatoriamente, como qualquer maior de 18 anos.",
-    "C": "Conscritos, durante o serviço militar obrigatório, nem podem se alistar (são inalistáveis).",
-    "D": "A idade do voto facultativo é 70 anos, não 60."
-   },
-   "dica": "Facultativo: 16-17, 70+ e analfabeto. Proibido: estrangeiro e conscrito.",
-   "exemplo": "Analfabeto pode votar, mas é inelegível."
+   "texto": "Pela Constituição (art. 14, § 1º), alistamento e voto são obrigatórios para maiores de 18 anos e facultativos para três grupos: analfabetos, maiores de 70 anos e jovens de 16 e 17 anos. Estrangeiros e conscritos, durante o serviço militar obrigatório, nem podem se alistar. Servidor público vota como qualquer maior de 18 anos, e a idade do voto facultativo é 70, não 60.",
+   "exemplos": [
+    "Analfabeto pode votar, mas é inelegível.",
+    "Um eleitor de 72 anos pode deixar de votar sem precisar justificar."
+   ],
+   "dica": "Facultativo: 16-17, 70+ e analfabeto. Proibido: estrangeiro e conscrito."
   },
   "lote": 1
  },
@@ -83,15 +74,12 @@
   ],
   "gabarito": "D",
   "explicacao": {
-   "regra": "O art. 37 traz cinco princípios expressos: Legalidade, Impessoalidade, Moralidade, Publicidade e Eficiência (LIMPE). Outros, como razoabilidade e supremacia do interesse público, são implícitos ou estão em outras leis.",
-   "porque": "LIMPE: legalidade, impessoalidade, moralidade, publicidade e eficiência.",
-   "alternativas": {
-    "A": "Razoabilidade é princípio implícito (e da Lei 9.784), não está no caput do art. 37; falta a impessoalidade.",
-    "B": "Motivação e economicidade não estão no caput; faltam moralidade e eficiência.",
-    "C": "Supremacia do interesse público é princípio implícito; falta a impessoalidade."
-   },
-   "dica": "LIMPE.",
-   "exemplo": "A eficiência foi incluída pela Emenda Constitucional 19, de 1998."
+   "texto": "O caput do art. 37 traz cinco princípios expressos da administração pública: Legalidade, Impessoalidade, Moralidade, Publicidade e Eficiência, o LIMPE. Outros princípios, como razoabilidade, motivação e supremacia do interesse público, existem, mas são implícitos ou estão em outras leis (como a 9.784/1999). Cada alternativa errada troca um dos cinco por um desses.",
+   "exemplos": [
+    "A eficiência foi incluída pela Emenda Constitucional 19, de 1998.",
+    "Publicar no Diário Oficial o resultado de um concurso atende ao princípio da publicidade."
+   ],
+   "dica": "LIMPE."
   },
   "lote": 1
  },
@@ -107,15 +95,12 @@
   ],
   "gabarito": "B",
   "explicacao": {
-   "regra": "A casa é asilo inviolável (art. 5º, XI). Sem consentimento do morador, só se entra: a qualquer hora, em flagrante delito, desastre ou para prestar socorro; durante o dia, por determinação judicial.",
-   "porque": "A ordem judicial só autoriza a entrada durante o dia.",
-   "alternativas": {
-    "A": "A qualquer hora só nos casos de flagrante, desastre ou socorro.",
-    "C": "À noite, a ordem judicial não autoriza a entrada sem consentimento.",
-    "D": "Com ordem judicial, a entrada é permitida durante o dia."
-   },
-   "dica": "Flagrante, desastre, socorro: qualquer hora. Ordem do juiz: só de dia.",
-   "exemplo": "O conceito de casa inclui o escritório e o quarto de hotel ocupado."
+   "texto": "A casa é asilo inviolável (art. 5º, XI). Sem consentimento do morador, só se pode entrar a qualquer hora, de dia ou de noite, em caso de flagrante delito, desastre ou para prestar socorro. Por determinação judicial, a entrada só é permitida durante o dia. À noite, a ordem do juiz não autoriza entrar sem consentimento.",
+   "exemplos": [
+    "O conceito de casa inclui o escritório e o quarto de hotel ocupado.",
+    "Com mandado de busca, a equipe espera amanhecer para entrar; se houver flagrante, pode entrar na hora."
+   ],
+   "dica": "Flagrante, desastre, socorro: qualquer hora. Ordem do juiz: só de dia."
   },
   "lote": 1
  }

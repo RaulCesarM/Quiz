@@ -11,15 +11,12 @@
   ],
   "gabarito": "A",
   "explicacao": {
-   "regra": "Para passar de km/h para m/s, divide-se por 3,6; de m/s para km/h, multiplica-se por 3,6.",
-   "porque": "72 ÷ 3,6 = 20 m/s.",
-   "alternativas": {
-    "B": "Dividiu por 10 em vez de 3,6.",
-    "C": "Multiplicou por 3,6, que é a conversão de m/s para km/h.",
-    "D": "Dividiu por 2: não há essa conversão."
-   },
-   "dica": "km/h → m/s: ÷ 3,6 (o número diminui). m/s → km/h: × 3,6.",
-   "exemplo": "108 km/h = 30 m/s; 90 km/h = 25 m/s."
+   "texto": "Para passar de km/h para m/s, divide-se por 3,6; de m/s para km/h, multiplica-se por 3,6. O 3,6 vem de 1 km = 1.000 m e 1 h = 3.600 s. Então 72 ÷ 3,6 = 20 m/s. Multiplicar por 3,6 (259,2) é a conversão no sentido contrário, e dividir por 10 ou por 2 não tem base.",
+   "exemplos": [
+    "108 km/h = 30 m/s; 90 km/h = 25 m/s.",
+    "Um carro a 15 m/s está a 15 × 3,6 = 54 km/h."
+   ],
+   "dica": "km/h → m/s: ÷ 3,6 (o número diminui). m/s → km/h: × 3,6."
   },
   "lote": 1
  },
@@ -35,15 +32,12 @@
   ],
   "gabarito": "B",
   "explicacao": {
-   "regra": "Velocidade média = distância total ÷ tempo total.",
-   "porque": "150 km ÷ 2 h = 75 km/h.",
-   "alternativas": {
-    "A": "Multiplicou distância por tempo, em vez de dividir.",
-    "C": "Erro de conta: 150 ÷ 2 = 75.",
-    "D": "É a distância, não a velocidade."
-   },
-   "dica": "Vm = Δs ÷ Δt. Sempre total por total.",
-   "exemplo": "Ida a 60 km/h e volta a 40 km/h no mesmo trecho dão média de 48 km/h, não 50: conte o tempo total."
+   "texto": "Velocidade média é a distância total dividida pelo tempo total: Vm = Δs ÷ Δt. O carro percorreu 150 km em 2 horas, então Vm = 150 ÷ 2 = 75 km/h. Multiplicar distância por tempo (300) não dá velocidade, e 150 é a própria distância.",
+   "exemplos": [
+    "Ida a 60 km/h e volta a 40 km/h no mesmo trecho dão média de 48 km/h, não 50: conte o tempo total.",
+    "Um ônibus faz 240 km em 3 h: Vm = 80 km/h."
+   ],
+   "dica": "Vm = Δs ÷ Δt. Sempre total por total."
   },
   "lote": 1
  },
@@ -59,15 +53,12 @@
   ],
   "gabarito": "C",
   "explicacao": {
-   "regra": "1ª lei de Newton (inércia): um corpo tende a manter seu estado de movimento se nenhuma força o obrigar a mudar.",
-   "porque": "O carro freia, mas o corpo do passageiro tende a continuar na mesma velocidade: é a inércia que o joga para a frente. O cinto aplica a força que o faz parar junto com o carro.",
-   "alternativas": {
-    "A": "Ação e reação (3ª lei) fala de forças entre dois corpos, como o pneu empurrando o chão.",
-    "B": "A gravidade puxa para baixo, não para a frente.",
-    "D": "O atrito com o banco até segura um pouco; não é o que lança o passageiro."
-   },
-   "dica": "Inércia = o corpo “quer” continuar como estava.",
-   "exemplo": "No arranque, a inércia empurra o passageiro contra o encosto."
+   "texto": "A 1ª lei de Newton, a da inércia, diz que um corpo tende a manter seu estado de movimento se nenhuma força o obrigar a mudar. Na freada, o carro para, mas o corpo do passageiro tende a continuar na mesma velocidade: é a inércia que o lança para a frente. O cinto é a força que o faz parar junto com o carro. Ação e reação (3ª lei) fala de forças entre dois corpos, e a gravidade puxa para baixo, não para a frente.",
+   "exemplos": [
+    "No arranque, a inércia empurra o passageiro contra o encosto.",
+    "Numa curva fechada, a carga solta na caçamba escorrega para fora da curva: ela tende a seguir em linha reta."
+   ],
+   "dica": "Inércia = o corpo “quer” continuar como estava."
   },
   "lote": 1
  },
@@ -83,15 +74,12 @@
   ],
   "gabarito": "D",
   "explicacao": {
-   "regra": "Energia cinética: Ec = m·v²/2. Ela depende do quadrado da velocidade.",
-   "porque": "Com v dobrada, v² fica 2² = 4 vezes maior: a energia cinética quadruplica (e a distância de frenagem também cresce cerca de 4 vezes).",
-   "alternativas": {
-    "A": "Dobraria se a energia fosse proporcional a v; ela é proporcional a v².",
-    "B": "Mudou a velocidade, a energia muda.",
-    "C": "Ela aumenta, não diminui."
-   },
-   "dica": "Velocidade ao quadrado: 2× mais rápido = 4× mais energia; 3× = 9×.",
-   "exemplo": "Um carro a 100 km/h tem cerca de 4 vezes a energia que teria a 50 km/h."
+   "texto": "A energia cinética é Ec = m·v²/2: ela depende do quadrado da velocidade. Se a velocidade dobra, v² fica 2² = 4 vezes maior, e a energia quadruplica. Por isso a distância de frenagem também cresce cerca de 4 vezes: os freios precisam dissipar 4 vezes mais energia. Ela só dobraria se dependesse de v, e não de v².",
+   "exemplos": [
+    "Um carro a 100 km/h tem cerca de 4 vezes a energia que teria a 50 km/h.",
+    "Se a velocidade triplica, a energia cinética fica 3² = 9 vezes maior."
+   ],
+   "dica": "Velocidade ao quadrado: 2× mais rápido = 4× mais energia; 3× = 9×."
   },
   "lote": 1
  },
@@ -107,15 +95,12 @@
   ],
   "gabarito": "A",
   "explicacao": {
-   "regra": "2ª lei de Newton: força resultante = massa × aceleração (F = m·a), logo a = F ÷ m.",
-   "porque": "a = 2.000 N ÷ 1.000 kg = 2 m/s².",
-   "alternativas": {
-    "B": "Dividiu a massa pela força (1.000 ÷ 2.000).",
-    "C": "Esqueceu de dividir pela massa.",
-    "D": "Erro de ordem de grandeza: 2.000 ÷ 1.000 = 2."
-   },
-   "dica": "F = m·a. Quer a aceleração? Divida a força pela massa.",
-   "exemplo": "Para frear o mesmo carro a 5 m/s², são precisos 5.000 N."
+   "texto": "Pela 2ª lei de Newton, força resultante = massa × aceleração (F = m·a). Para achar a aceleração, divida a força pela massa: a = F ÷ m = 2.000 N ÷ 1.000 kg = 2 m/s². Dividir a massa pela força dá 0,5, que está invertido, e esquecer de dividir pela massa dá 2.000.",
+   "exemplos": [
+    "Para frear o mesmo carro a 5 m/s², são precisos 5.000 N.",
+    "Um caminhão de 10.000 kg acelerando a 1 m/s² precisa de força resultante de 10.000 N."
+   ],
+   "dica": "F = m·a. Quer a aceleração? Divida a força pela massa."
   },
   "lote": 1
  }

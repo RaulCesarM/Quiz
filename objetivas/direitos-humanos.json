@@ -11,15 +11,12 @@
   ],
   "gabarito": "C",
   "explicacao": {
-   "regra": "Pelo art. 5º, § 3º (EC 45/2004), tratado de direitos humanos aprovado com o rito de emenda (2 turnos, 3/5, nas duas Casas) equivale a emenda constitucional. Aprovado pelo rito comum, tem status supralegal (STF).",
-   "porque": "O rito descrito é o de emenda constitucional, por isso o tratado ganha status de emenda.",
-   "alternativas": {
-    "A": "Lei ordinária é o status dos tratados comuns, que não são de direitos humanos.",
-    "B": "Lei complementar não é status de tratado.",
-    "D": "Supralegal é o tratado de direitos humanos aprovado pelo rito comum, sem os 3/5 em dois turnos."
-   },
-   "dica": "DH + 3/5 + 2 turnos = emenda. DH sem esse rito = supralegal. Outros tratados = lei ordinária.",
-   "exemplo": "A Convenção sobre os Direitos das Pessoas com Deficiência foi o primeiro tratado aprovado com status de emenda."
+   "texto": "Pelo art. 5º, § 3º, da Constituição (EC 45/2004), tratado de direitos humanos aprovado em cada Casa do Congresso, em dois turnos, por três quintos dos votos, equivale a emenda constitucional. Se for aprovado pelo rito comum, o STF lhe dá status supralegal: acima das leis, abaixo da Constituição. Tratados que não são de direitos humanos entram como lei ordinária.",
+   "exemplos": [
+    "A Convenção sobre os Direitos das Pessoas com Deficiência foi o primeiro tratado aprovado com status de emenda.",
+    "O Pacto de San José, aprovado pelo rito comum antes de 2004, tem status supralegal."
+   ],
+   "dica": "DH + 3/5 + 2 turnos = emenda. DH sem esse rito = supralegal. Outros tratados = lei ordinária."
   },
   "lote": 1
  },
@@ -35,15 +32,12 @@
   ],
   "gabarito": "B",
   "explicacao": {
-   "regra": "A Convenção Americana sobre Direitos Humanos, de 1969, é o Pacto de San José da Costa Rica; criou a Corte Interamericana e reforçou a Comissão Interamericana.",
-   "porque": "Pacto de San José = Convenção Americana sobre Direitos Humanos (sistema da OEA).",
-   "alternativas": {
-    "A": "A Declaração Universal é de 1948, da ONU.",
-    "C": "O Estatuto de Roma criou o Tribunal Penal Internacional.",
-    "D": "A Carta da ONU, de 1945, criou as Nações Unidas."
-   },
-   "dica": "San José = Convenção Americana = OEA = Corte em São José da Costa Rica.",
-   "exemplo": "Com base nela, o STF afastou a prisão civil do depositário infiel; só resta a do devedor de alimentos."
+   "texto": "O Pacto de San José da Costa Rica é a Convenção Americana sobre Direitos Humanos, de 1969, do sistema da OEA. Ela criou a Corte Interamericana de Direitos Humanos, com sede em San José, e reforçou a Comissão Interamericana. A Declaração Universal (1948) é da ONU; o Estatuto de Roma criou o Tribunal Penal Internacional; e a Carta da ONU (1945) criou as Nações Unidas.",
+   "exemplos": [
+    "Com base nela, o STF afastou a prisão civil do depositário infiel; só resta a do devedor de alimentos.",
+    "A primeira condenação do Brasil pela Corte Interamericana foi no caso Ximenes Lopes, em 2006."
+   ],
+   "dica": "San José = Convenção Americana = OEA = Corte em São José da Costa Rica."
   },
   "lote": 1
  },
@@ -59,15 +53,12 @@
   ],
   "gabarito": "D",
   "explicacao": {
-   "regra": "A Lei 13.060/2014 manda priorizar instrumentos de menor potencial ofensivo e diz que não é legítimo usar arma de fogo contra pessoa em fuga desarmada ou sem risco imediato, nem contra veículo que fura bloqueio, salvo risco de morte ou lesão.",
-   "porque": "Furar o bloqueio, por si só, não autoriza o disparo; só o risco de morte ou lesão autoriza.",
-   "alternativas": {
-    "A": "A lei proíbe o disparo como regra.",
-    "B": "Tiro de advertência não torna o disparo legítimo.",
-    "C": "Não há obrigação de atirar; a prioridade é o menor potencial ofensivo."
-   },
-   "dica": "Fura bloqueio ≠ licença para atirar. Só com risco de morte ou lesão.",
-   "exemplo": "O mesmo vale para pessoa em fuga desarmada que não represente risco imediato."
+   "texto": "A Lei 13.060/2014 manda os agentes de segurança priorizarem instrumentos de menor potencial ofensivo. Ela diz que não é legítimo usar arma de fogo contra veículo que desrespeite bloqueio policial em via pública, salvo quando o ato representar risco de morte ou lesão aos agentes ou a terceiros. Furar o bloqueio, por si só, não autoriza o disparo, e tiro de advertência não torna o disparo legítimo.",
+   "exemplos": [
+    "O mesmo vale para pessoa em fuga desarmada que não represente risco imediato.",
+    "Um carro fura o bloqueio e acelera contra os agentes na pista: há risco de morte, e o uso da arma pode ser legítimo."
+   ],
+   "dica": "Fura bloqueio ≠ licença para atirar. Só com risco de morte ou lesão."
   },
   "lote": 1
  },
@@ -83,15 +74,12 @@
   ],
   "gabarito": "A",
   "explicacao": {
-   "regra": "A proibição da tortura é absoluta: nenhuma circunstância excepcional a justifica, e a ordem de superior não pode ser invocada como justificativa (art. 2).",
-   "porque": "Não há exceção: guerra, ameaça ou emergência não autorizam a tortura.",
-   "alternativas": {
-    "B": "O art. 2 exclui expressamente a guerra como justificativa.",
-    "C": "Ordem superior não justifica a tortura.",
-    "D": "Obter confissão é justamente uma das finalidades que caracterizam a tortura."
-   },
-   "dica": "Tortura: proibição absoluta, sem exceção.",
-   "exemplo": "No Brasil, a tortura é crime inafiançável e insuscetível de graça ou anistia (Lei 9.455/1997)."
+   "texto": "A proibição da tortura é absoluta. Pela Convenção da ONU contra a Tortura (art. 2), nenhuma circunstância excepcional a justifica: nem guerra, nem ameaça de guerra, nem instabilidade política ou emergência pública. A ordem de um superior também não pode ser invocada como justificativa. E obter confissão é justamente uma das finalidades que caracterizam a tortura.",
+   "exemplos": [
+    "No Brasil, a tortura é crime inafiançável e insuscetível de graça ou anistia (Lei 9.455/1997).",
+    "O agente que agride um preso para que ele confesse comete tortura, mesmo cumprindo ordem do chefe."
+   ],
+   "dica": "Tortura: proibição absoluta, sem exceção."
   },
   "lote": 1
  },
@@ -107,15 +95,12 @@
   ],
   "gabarito": "C",
   "explicacao": {
-   "regra": "Características: universalidade (são de todos), historicidade (construídos ao longo da história), irrenunciabilidade (não se pode abrir mão), imprescritibilidade (não se perdem pelo tempo), inalienabilidade (não se vendem) e indivisibilidade.",
-   "porque": "Não poder abrir mão = irrenunciabilidade.",
-   "alternativas": {
-    "A": "Universalidade significa que valem para todas as pessoas.",
-    "B": "Historicidade significa que surgiram e evoluíram ao longo do tempo.",
-    "D": "Imprescritibilidade significa que não se perdem por falta de uso no tempo."
-   },
-   "dica": "Irrenunciável = não abre mão. Imprescritível = o tempo não apaga. Inalienável = não se vende.",
-   "exemplo": "Você pode deixar de exercer um direito, mas não renunciar a ele de forma definitiva."
+   "texto": "Os direitos humanos têm características que caem em prova: universalidade (são de todas as pessoas), historicidade (foram construídos ao longo da história), irrenunciabilidade (o titular não pode abrir mão deles), imprescritibilidade (não se perdem com o tempo), inalienabilidade (não se vendem nem se transferem) e indivisibilidade. Não poder abrir mão é a irrenunciabilidade.",
+   "exemplos": [
+    "Você pode deixar de exercer um direito, mas não renunciar a ele de forma definitiva.",
+    "Uma cláusula pela qual alguém aceita trabalhar em condição análoga à de escravo é nula: o direito à liberdade é irrenunciável."
+   ],
+   "dica": "Irrenunciável = não abre mão. Imprescritível = o tempo não apaga. Inalienável = não se vende."
   },
   "lote": 1
  }

@@ -44,8 +44,8 @@ async function main() {
     lotes.push({ slug: m.slug, itens });
   }
   // Stamina (objetivas/<matéria>.json): múltipla escolha, gabarito de A a E. A matéria vem do nome do arquivo.
-  // Explicação: regra, porque (aplicação ao caso), alternativas (por que cada errada está errada), dica (macete)
-  // e exemplo (opcional).
+  // Explicação (igual para quem acertou e quem errou): texto (a explicação inteira, com a regra, o caso e por que
+  // as alternativas que confundem não servem), exemplos (dois) e dica (o macete).
   const objetivas = [], slugs = new Set(indice.materias.map(m => m.slug));
   let arquivosObj = [];
   try { arquivosObj = (await readdir(new URL('objetivas/', RAIZ))).filter(n => n.endsWith('.json')).sort(); } catch { /* pasta opcional */ }
@@ -61,9 +61,9 @@ async function main() {
       else if (!Array.isArray(alts) || alts.length < 4 || alts.length > 5 || alts.some(a => !String(a || '').trim()) || new Set(alts).size !== alts.length) problemas.push(`${id}: precisa de 4 ou 5 alternativas distintas`);
       else if (!letras.includes(q.gabarito)) problemas.push(`${id}: gabarito fora das alternativas`);
       else {
-        const e = q.explicacao || {}, alt = e.alternativas || {};
-        if (!e.regra || !e.porque || !e.dica) problemas.push(`${id}: a explicação precisa de regra, porque e dica`);
-        else if ([...letras].some(l => l !== q.gabarito && !String(alt[l] || '').trim())) problemas.push(`${id}: explique por que cada alternativa errada está errada`);
+        const e = q.explicacao || {}, ex = e.exemplos;
+        if (!String(e.texto || '').trim() || !String(e.dica || '').trim()) problemas.push(`${id}: a explicação precisa de texto e dica`);
+        else if (!Array.isArray(ex) || ex.length !== 2 || ex.some(x => !String(x || '').trim())) problemas.push(`${id}: a explicação precisa de dois exemplos`);
       }
       if (id) vistos.add(id);
     });

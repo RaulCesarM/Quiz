@@ -11,15 +11,12 @@
   ],
   "gabarito": "C",
   "explicacao": {
-   "regra": "A Comissão de Ética aplica só a censura, fundamentada em parecer. Penas disciplinares (advertência, suspensão, demissão) vêm da Lei 8.112, em processo administrativo disciplinar.",
-   "porque": "O item XXII do Código diz que a pena aplicável pela Comissão de Ética é a de censura.",
-   "alternativas": {
-    "A": "Demissão é pena disciplinar da Lei 8.112, aplicada após PAD, não pela Comissão de Ética.",
-    "B": "Suspensão também é pena da Lei 8.112.",
-    "D": "O Código não prevê multa; a única pena é a censura."
-   },
-   "dica": "Comissão de Ética = censura. Lei 8.112 = advertência, suspensão, demissão.",
-   "exemplo": "A Comissão de Ética fornece os registros da conduta ética do servidor para instruir promoções e outros atos da carreira (item XVIII)."
+   "texto": "O Código de Ética do servidor público federal (Decreto 1.171/1994) prevê uma única pena que a Comissão de Ética pode aplicar: a censura, fundamentada em parecer (item XXII). As penas disciplinares, como advertência, suspensão e demissão, vêm de outra lei, a 8.112/1990, e são aplicadas depois de processo administrativo disciplinar. O Código não prevê multa.",
+   "exemplos": [
+    "A Comissão de Ética fornece os registros da conduta ética do servidor para instruir promoções e outros atos da carreira (item XVIII).",
+    "O servidor que trata mal o público pode receber censura da Comissão de Ética; se a conduta também for infração da Lei 8.112, responde a PAD."
+   ],
+   "dica": "Comissão de Ética = censura. Lei 8.112 = advertência, suspensão, demissão."
   },
   "lote": 1
  },
@@ -35,15 +32,12 @@
   ],
   "gabarito": "A",
   "explicacao": {
-   "regra": "A LAI manda dar acesso imediato à informação disponível; se não for possível, o prazo é de até 20 dias, prorrogável por mais 10 com justificativa expressa (art. 11).",
-   "porque": "O art. 11, § 1º, fixa até 20 dias, e o § 2º permite prorrogar por 10, justificando.",
-   "alternativas": {
-    "B": "Cinco dias é o prazo para a autoridade decidir o recurso, não para responder ao pedido.",
-    "C": "O total pode chegar a 30 dias, mas o prazo é 20 + 10 de prorrogação justificada.",
-    "D": "Sessenta dias excede o prazo legal."
-   },
-   "dica": "LAI: 20 + 10. Recurso em 10 dias, decidido em 5.",
-   "exemplo": "Negado o acesso, o requerente pode recorrer em 10 dias à autoridade hierarquicamente superior."
+   "texto": "Pela Lei de Acesso à Informação, a informação disponível deve ser entregue na hora. Se não for possível, o órgão tem até 20 dias para responder, prazo que pode ser prorrogado por mais 10, com justificativa expressa ao requerente (art. 11). O total pode chegar a 30 dias, mas sempre como 20 + 10. Negado o pedido, o requerente tem 10 dias para recorrer, e a autoridade tem 5 dias para decidir o recurso.",
+   "exemplos": [
+    "Negado o acesso, o requerente pode recorrer em 10 dias à autoridade hierarquicamente superior.",
+    "Pediu os gastos com diárias de um órgão e não houve acesso imediato: a resposta vem em até 20 dias, ou até 30 com prorrogação justificada."
+   ],
+   "dica": "LAI: 20 + 10. Recurso em 10 dias, decidido em 5."
   },
   "lote": 1
  },
@@ -59,15 +53,12 @@
   ],
   "gabarito": "D",
   "explicacao": {
-   "regra": "Prazos máximos de sigilo (art. 24): reservada, 5 anos; secreta, 15 anos; ultrassecreta, 25 anos.",
-   "porque": "Ultrassecreta é o grau mais alto: até 25 anos, que podem ser renovados uma única vez.",
-   "alternativas": {
-    "A": "Cinco anos é o prazo da informação reservada.",
-    "B": "Quinze anos é o prazo da informação secreta.",
-    "C": "Cinquenta anos não é prazo de classificação da LAI."
-   },
-   "dica": "Reservada 5, secreta 15, ultrassecreta 25 (R-S-U: 5-15-25).",
-   "exemplo": "Informações pessoais íntimas têm acesso restrito por até 100 anos."
+   "texto": "A LAI classifica a informação sigilosa em três graus, cada um com prazo máximo de restrição (art. 24): reservada, 5 anos; secreta, 15 anos; ultrassecreta, 25 anos. Ultrassecreta é o grau mais alto, por isso tem o maior prazo, que pode ser renovado uma única vez. Cinquenta anos não é prazo de classificação da LAI.",
+   "exemplos": [
+    "Informações pessoais íntimas têm acesso restrito por até 100 anos.",
+    "Uma informação reservada classificada em 2020 fica liberada, no máximo, em 2025."
+   ],
+   "dica": "Reservada 5, secreta 15, ultrassecreta 25 (R-S-U: 5-15-25)."
   },
   "lote": 1
  },
@@ -83,15 +74,12 @@
   ],
   "gabarito": "A",
   "explicacao": {
-   "regra": "Familiar, para o decreto, é o cônjuge, o companheiro ou o parente em linha reta ou colateral, por consanguinidade ou afinidade, até o terceiro grau.",
-   "porque": "O limite é o 3º grau: alcança, por exemplo, tios e sobrinhos (3º grau colateral).",
-   "alternativas": {
-    "B": "Parar no 1º grau deixaria de fora irmãos, avós, tios e sobrinhos.",
-    "C": "Parar no 2º grau deixaria de fora tios e sobrinhos.",
-    "D": "O 4º grau (primos) não entra na vedação."
-   },
-   "dica": "Nepotismo: até o 3º grau (tio e sobrinho entram; primo, não).",
-   "exemplo": "A Súmula Vinculante 13 do STF também veda o nepotismo até o 3º grau, inclusive o cruzado."
+   "texto": "O Decreto 7.203/2010 proíbe nomear familiares do agente público para cargo em comissão ou função de confiança. Familiar, para o decreto, é o cônjuge, o companheiro e o parente em linha reta ou colateral, por sangue ou por afinidade, até o terceiro grau. O 3º grau alcança tios e sobrinhos; primos são 4º grau e ficam fora da vedação.",
+   "exemplos": [
+    "A Súmula Vinculante 13 do STF também veda o nepotismo até o 3º grau, inclusive o cruzado.",
+    "Um diretor não pode nomear o próprio sobrinho para cargo em comissão no seu órgão (3º grau colateral)."
+   ],
+   "dica": "Nepotismo: até o 3º grau (tio e sobrinho entram; primo, não)."
   },
   "lote": 1
  },
@@ -107,15 +95,12 @@
   ],
   "gabarito": "B",
   "explicacao": {
-   "regra": "O Código trata o atraso e a má vontade no atendimento como dano moral ao usuário, que paga tributos e merece serviço eficiente.",
-   "porque": "O item X diz que deixar a pessoa à espera e permitir longas filas não é só atitude antiética: é grave dano moral aos usuários.",
-   "alternativas": {
-    "A": "O Código dá a essa conduta peso ético expresso.",
-    "C": "Não há relação com o CTB.",
-    "D": "Prevaricação (art. 319 do CP) exige retardar ato de ofício para satisfazer interesse ou sentimento pessoal; o Código fala em dano moral."
-   },
-   "dica": "Fila e espera à toa = dano moral ao usuário (item X).",
-   "exemplo": "Tratar mal quem paga tributos também é dano moral, diz o Código."
+   "texto": "O Código de Ética trata o atendimento ruim como algo mais grave que falta de educação. Pelo item X, deixar a pessoa esperando por solução que cabe ao setor, permitindo longas filas ou outro atraso no serviço, não é só atitude antiética: é principalmente grave dano moral aos usuários dos serviços públicos. Não é prevaricação, crime que exige retardar ato de ofício para satisfazer interesse ou sentimento pessoal.",
+   "exemplos": [
+    "Tratar mal quem paga tributos também é dano moral, diz o Código.",
+    "Deixar o cidadão esperando horas no balcão enquanto o servidor conversa ao celular é o dano moral de que fala o item X."
+   ],
+   "dica": "Fila e espera à toa = dano moral ao usuário (item X)."
   },
   "lote": 1
  }

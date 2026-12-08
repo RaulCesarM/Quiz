@@ -11,15 +11,12 @@
   ],
   "gabarito": "A",
   "explicacao": {
-   "regra": "Furto (art. 155) é subtrair sem violência; roubo (art. 157) é subtrair com violência ou grave ameaça; extorsão (art. 158) é constranger alguém a fazer algo para obter vantagem; apropriação indébita (art. 168) é ficar com o que já estava em sua posse.",
-   "porque": "Subtração + violência ou grave ameaça = roubo.",
-   "alternativas": {
-    "B": "O furto não tem violência nem grave ameaça.",
-    "C": "Na extorsão, a vítima é obrigada a fazer algo (entregar, depositar); no roubo, o agente subtrai.",
-    "D": "Na apropriação indébita, o agente já tinha a posse e passa a agir como dono."
-   },
-   "dica": "Furto: sem violência. Roubo: com violência ou ameaça.",
-   "exemplo": "Tirar a carteira da bolsa de alguém distraído, sem violência nem ameaça, é furto (qualificado pela destreza)."
+   "texto": "Os crimes contra o patrimônio se separam pelo modo. Furto (art. 155) é subtrair coisa alheia móvel sem violência nem grave ameaça. Roubo (art. 157) é subtrair com violência ou grave ameaça à pessoa. Na extorsão (art. 158), a vítima é constrangida a fazer algo, como entregar ou depositar. Na apropriação indébita (art. 168), o agente já tinha a posse e passa a agir como dono.",
+   "exemplos": [
+    "Tirar a carteira da bolsa de alguém distraído, sem violência nem ameaça, é furto (qualificado pela destreza).",
+    "Apontar uma faca e levar o celular da vítima é roubo."
+   ],
+   "dica": "Furto: sem violência. Roubo: com violência ou ameaça."
   },
   "lote": 1
  },
@@ -35,15 +32,12 @@
   ],
   "gabarito": "B",
   "explicacao": {
-   "regra": "Concussão (art. 316) = exigir vantagem indevida em razão da função. Corrupção passiva (art. 317) = solicitar, receber ou aceitar promessa. Prevaricação (art. 319) = retardar ou deixar de praticar ato de ofício por interesse pessoal. Peculato (art. 312) = apropriar-se de bem de que tem posse em razão do cargo.",
-   "porque": "O verbo é “exigir”: é concussão.",
-   "alternativas": {
-    "A": "Corrupção passiva é solicitar ou receber, sem imposição.",
-    "C": "Prevaricação é deixar de agir ou agir contra a lei para satisfazer interesse pessoal.",
-    "D": "Peculato é se apropriar ou desviar bem público ou particular que está sob sua guarda."
-   },
-   "dica": "Exigiu = concussão. Pediu ou recebeu = corrupção passiva.",
-   "exemplo": "O policial que diz “ou paga, ou te prendo” comete concussão."
+   "texto": "Nos crimes do funcionário público, o verbo decide. Concussão (art. 316) é exigir vantagem indevida em razão da função. Corrupção passiva (art. 317) é solicitar, receber ou aceitar promessa, sem imposição. Prevaricação (art. 319) é retardar ou deixar de praticar ato de ofício para satisfazer interesse pessoal. Peculato (art. 312) é se apropriar de bem que tem em razão do cargo, ou desviá-lo. Exigiu: concussão.",
+   "exemplos": [
+    "O policial que diz “ou paga, ou te prendo” comete concussão.",
+    "O fiscal que pede “um café” para não autuar, sem ameaçar, comete corrupção passiva."
+   ],
+   "dica": "Exigiu = concussão. Pediu ou recebeu = corrupção passiva."
   },
   "lote": 1
  },
@@ -59,15 +53,12 @@
   ],
   "gabarito": "C",
   "explicacao": {
-   "regra": "Corrupção ativa (art. 333) é crime do particular: oferecer ou prometer vantagem ao funcionário. Corrupção passiva (art. 317) é crime do funcionário.",
-   "porque": "Quem oferece é o particular: corrupção ativa.",
-   "alternativas": {
-    "A": "Corrupção passiva é do funcionário que solicita ou recebe.",
-    "B": "Concussão é do funcionário que exige.",
-    "D": "Tráfico de influência é cobrar vantagem a pretexto de influir em ato de funcionário."
-   },
-   "dica": "Ativa = quem oferece (particular). Passiva = quem recebe (funcionário).",
-   "exemplo": "Oferecer dinheiro ao agente para não ser multado é corrupção ativa, mesmo que ele recuse."
+   "texto": "Corrupção ativa (art. 333) é crime do particular: oferecer ou prometer vantagem indevida a funcionário público para que ele pratique, omita ou retarde ato de ofício. Corrupção passiva (art. 317) é do funcionário que solicita ou recebe, e concussão é do funcionário que exige. O crime do particular se consuma com a oferta, mesmo que o funcionário recuse.",
+   "exemplos": [
+    "Oferecer dinheiro ao agente para não ser multado é corrupção ativa, mesmo que ele recuse.",
+    "O motorista que oferece R$ 200 ao agente para não ter o carro removido comete corrupção ativa."
+   ],
+   "dica": "Ativa = quem oferece (particular). Passiva = quem recebe (funcionário)."
   },
   "lote": 1
  },
@@ -83,15 +74,12 @@
   ],
   "gabarito": "D",
   "explicacao": {
-   "regra": "O art. 23 diz que não há crime quando o agente pratica o fato em estado de necessidade, em legítima defesa, em estrito cumprimento do dever legal ou no exercício regular de direito.",
-   "porque": "São as quatro excludentes de ilicitude: o fato é típico, mas autorizado pelo direito.",
-   "alternativas": {
-    "A": "Coação moral irresistível e obediência hierárquica excluem a culpabilidade (art. 22), não a ilicitude.",
-    "B": "Embriaguez completa por caso fortuito e menoridade afetam a imputabilidade (culpabilidade).",
-    "C": "Erro de tipo exclui o dolo; arrependimento posterior só reduz a pena."
-   },
-   "dica": "Ilicitude: LEED — Legítima defesa, Estado de necessidade, Estrito cumprimento, exercício regular de Direito.",
-   "exemplo": "O agente que prende em flagrante age em estrito cumprimento do dever legal."
+   "texto": "O art. 23 do Código Penal diz que não há crime quando o fato é praticado em estado de necessidade, em legítima defesa, em estrito cumprimento do dever legal ou no exercício regular de direito. São as excludentes de ilicitude: o fato é típico, mas autorizado pelo direito. Coação moral irresistível e obediência hierárquica excluem a culpabilidade (art. 22), não a ilicitude; erro de tipo exclui o dolo; arrependimento posterior só reduz a pena.",
+   "exemplos": [
+    "O agente que prende em flagrante age em estrito cumprimento do dever legal.",
+    "Quem quebra o vidro de um carro para tirar uma criança presa no calor age em estado de necessidade."
+   ],
+   "dica": "Ilicitude: LEED — Legítima defesa, Estado de necessidade, Estrito cumprimento, exercício regular de Direito."
   },
   "lote": 1
  },
@@ -107,15 +95,12 @@
   ],
   "gabarito": "A",
   "explicacao": {
-   "regra": "O art. 1º do CP e o art. 5º, XXXIX, da CF consagram a legalidade: só a lei define crime e pena; e a anterioridade: a lei tem de ser anterior ao fato.",
-   "porque": "A frase exige lei (legalidade) e lei anterior ao fato (anterioridade).",
-   "alternativas": {
-    "B": "Insignificância afasta a tipicidade de condutas com lesão ínfima ao bem jurídico.",
-    "C": "Proporcionalidade exige pena equilibrada com a gravidade do fato.",
-    "D": "Intervenção mínima diz que o direito penal é o último recurso."
-   },
-   "dica": "Sem lei anterior, não há crime nem pena.",
-   "exemplo": "A lei penal mais grave não retroage; a mais benéfica retroage."
+   "texto": "“Não há crime sem lei anterior que o defina, nem pena sem prévia cominação legal” (art. 1º do CP e art. 5º, XXXIX, da CF) reúne dois princípios: legalidade, porque só a lei pode definir crime e pena, e anterioridade, porque essa lei tem de existir antes do fato. Insignificância afasta crimes de lesão ínfima; proporcionalidade equilibra pena e gravidade; intervenção mínima faz do direito penal o último recurso.",
+   "exemplos": [
+    "A lei penal mais grave não retroage; a mais benéfica retroage.",
+    "Uma conduta que só virou crime em 2024 não pode ser punida se foi praticada em 2023."
+   ],
+   "dica": "Sem lei anterior, não há crime nem pena."
   },
   "lote": 1
  }

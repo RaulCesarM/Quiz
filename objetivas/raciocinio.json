@@ -11,15 +11,12 @@
   ],
   "gabarito": "B",
   "explicacao": {
-   "regra": "Negação de “todo A é B” = “algum A não é B”. Negação de “algum A é B” = “nenhum A é B”.",
-   "porque": "Para derrubar “todo motorista usa cinto”, basta um motorista sem cinto: “algum motorista não usa cinto”.",
-   "alternativas": {
-    "A": "“Nenhum” é o contrário extremo, não a negação: as duas frases podem ser falsas juntas (se só alguns usam).",
-    "C": "“Todo… não” equivale a “nenhum”: mesmo erro da A.",
-    "D": "“Algum usa” não contradiz “todo usa”: as duas podem ser verdadeiras juntas."
-   },
-   "dica": "Nega o TODO com ALGUM… NÃO. Nega o ALGUM com NENHUM.",
-   "exemplo": "Negação de “Algum agente faltou”: “Nenhum agente faltou”."
+   "texto": "Para negar “todo motorista usa cinto”, basta mostrar um motorista sem cinto. Por isso a negação de “todo A é B” é “algum A não é B”. “Nenhum motorista usa cinto” não é a negação, é o contrário extremo: as duas frases podem ser falsas ao mesmo tempo (se só alguns usam). “Algum usa” não contradiz “todo usa”, porque as duas podem ser verdadeiras juntas. Já a negação de “algum A é B” é “nenhum A é B”.",
+   "exemplos": [
+    "Negação de “Algum agente faltou”: “Nenhum agente faltou”.",
+    "Negação de “Todo radar está ligado”: “Algum radar não está ligado”."
+   ],
+   "dica": "Nega o TODO com ALGUM… NÃO. Nega o ALGUM com NENHUM."
   },
   "lote": 1
  },
@@ -35,15 +32,12 @@
   ],
   "gabarito": "A",
   "explicacao": {
-   "regra": "A condicional p → q só é falsa no caso V → F. Em todos os outros (V→V, F→V, F→F), é verdadeira.",
-   "porque": "Promessa quebrada: a condição aconteceu (p verdadeira) e o resultado não veio (q falsa). Só aí a condicional é falsa.",
-   "alternativas": {
-    "B": "F → V é verdadeira: a condição não aconteceu, então a promessa não foi quebrada.",
-    "C": "F → F é verdadeira pelo mesmo motivo.",
-    "D": "V → V é verdadeira: a promessa foi cumprida."
-   },
-   "dica": "Vera Fischer é falsa: V → F = F. O resto é verdadeiro.",
-   "exemplo": "“Se chover, a pista fecha”: só é mentira se chover e a pista não fechar."
+   "texto": "A condicional “se p, então q” funciona como uma promessa: só é quebrada quando a condição acontece e o resultado não vem. Por isso ela só é falsa no caso V → F (p verdadeira e q falsa). Se p é falsa, a promessa nem foi testada, e a condicional é verdadeira, seja q verdadeira ou falsa. E se as duas são verdadeiras, a promessa foi cumprida.",
+   "exemplos": [
+    "“Se chover, a pista fecha”: só é mentira se chover e a pista não fechar.",
+    "“Se o radar flagrar, o motorista é multado”: se o radar não flagrou, a frase é verdadeira, com ou sem multa."
+   ],
+   "dica": "Vera Fischer é falsa: V → F = F. O resto é verdadeiro."
   },
   "lote": 1
  },
@@ -59,15 +53,12 @@
   ],
   "gabarito": "A",
   "explicacao": {
-   "regra": "Aumentos e descontos sucessivos se multiplicam: +10% = × 1,1; −10% = × 0,9. O resultado é × 0,99, ou seja, 1% a menos.",
-   "porque": "200 × 1,1 = 220; 220 × 0,9 = 198. O desconto incide sobre um valor maior, por isso não volta aos 200.",
-   "alternativas": {
-    "B": "Só voltaria a 200 se o desconto fosse sobre o valor original; ele é sobre 220.",
-    "C": "Ficaria acima de 200 só se o aumento viesse depois do desconto e fosse maior.",
-    "D": "180 seria um desconto de 10% direto sobre 200, sem o aumento."
-   },
-   "dica": "Fatores: +x% → × (1 + x/100); −x% → × (1 − x/100). Multiplique tudo.",
-   "exemplo": "Aumento de 20% seguido de desconto de 20%: 1,2 × 0,8 = 0,96, ou seja, 4% a menos."
+   "texto": "Aumentos e descontos seguidos se multiplicam, não se somam. Aumentar 10% é multiplicar por 1,1; descontar 10% é multiplicar por 0,9. Então 200 × 1,1 = 220, e 220 × 0,9 = 198. O valor não volta a 200 porque o desconto é calculado sobre 220, um valor maior. No total, 1,1 × 0,9 = 0,99: 1% a menos.",
+   "exemplos": [
+    "Aumento de 20% seguido de desconto de 20%: 1,2 × 0,8 = 0,96, ou seja, 4% a menos.",
+    "Dois aumentos de 10% seguidos: 1,1 × 1,1 = 1,21, ou seja, 21% a mais (e não 20%)."
+   ],
+   "dica": "Fatores: +x% → × (1 + x/100); −x% → × (1 − x/100). Multiplique tudo."
   },
   "lote": 1
  },
@@ -83,15 +74,12 @@
   ],
   "gabarito": "D",
   "explicacao": {
-   "regra": "Probabilidade = casos favoráveis ÷ casos possíveis.",
-   "porque": "Favoráveis: 3; possíveis: 12. 3/12 = 1/4 (25%).",
-   "alternativas": {
-    "A": "1/3 dividiria 3 por 9, contando só os sem pneu careca no denominador.",
-    "B": "1/12 é a chance de sortear um veículo específico, não qualquer um dos 3.",
-    "C": "3/4 é a chance do contrário: veículo sem pneu careca (9/12)."
-   },
-   "dica": "O que eu quero ÷ tudo o que pode sair.",
-   "exemplo": "Chance de não ser careca: 1 − 1/4 = 3/4."
+   "texto": "Probabilidade é o número de casos favoráveis dividido pelo número de casos possíveis. Aqui, os favoráveis são os 3 veículos com pneu careca, e os possíveis são os 12 do pátio: 3/12 = 1/4, ou 25%. O erro comum é dividir pelos que sobram (3/9) ou calcular o contrário: 9/12 = 3/4 é a chance de o veículo não ter pneu careca.",
+   "exemplos": [
+    "Chance de não ser careca: 1 − 1/4 = 3/4.",
+    "Num dado comum, a chance de sair número par é 3/6 = 1/2."
+   ],
+   "dica": "O que eu quero ÷ tudo o que pode sair."
   },
   "lote": 1
  },
@@ -107,15 +95,12 @@
   ],
   "gabarito": "C",
   "explicacao": {
-   "regra": "p → q equivale à contrapositiva ~q → ~p (inverte e nega as duas) e também a ~p ∨ q.",
-   "porque": "p = bebeu; q = não dirige. Contrapositiva: ~q → ~p = “se dirige, então não bebeu”.",
-   "alternativas": {
-    "A": "Só inverteu sem negar (recíproca): não é equivalente.",
-    "B": "É uma conjunção, que afirma os dois fatos; a condicional não afirma que ele bebeu.",
-    "D": "A forma ~p ∨ q seria “não bebeu ou não dirige”; aqui trocaram “não dirige” por “dirige”."
-   },
-   "dica": "Contrapositiva: troca de lugar e nega os dois (vira e nega).",
-   "exemplo": "“Se é PRF, é servidor” ⇔ “Se não é servidor, não é PRF”."
+   "texto": "Uma condicional p → q tem duas equivalências que sempre caem: a contrapositiva, ~q → ~p (troca de lugar e nega os dois), e a disjunção ~p ∨ q. Com p = “bebeu” e q = “não dirige”, a contrapositiva fica: se dirige (negação de “não dirige”), então não bebeu. A recíproca (“se não dirige, então bebeu”) só inverte, sem negar, e não é equivalente. A outra forma correta seria “não bebeu ou não dirige”.",
+   "exemplos": [
+    "“Se é PRF, é servidor” ⇔ “Se não é servidor, não é PRF”.",
+    "“Se chove, a pista molha” ⇔ “Não chove ou a pista molha”."
+   ],
+   "dica": "Contrapositiva: troca de lugar e nega os dois (vira e nega)."
   },
   "lote": 1
  }

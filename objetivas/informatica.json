@@ -11,15 +11,12 @@
   ],
   "gabarito": "B",
   "explicacao": {
-   "regra": "Ransomware sequestra dados (criptografa) e pede resgate; worm se espalha sozinho pela rede; spyware espiona; adware exibe propaganda.",
-   "porque": "Criptografar e cobrar resgate é a definição de ransomware (ransom = resgate).",
-   "alternativas": {
-    "A": "Worm se replica sozinho pela rede, sem precisar de outro arquivo; não sequestra dados.",
-    "C": "Spyware coleta informações do usuário às escondidas.",
-    "D": "Adware mostra anúncios indesejados."
-   },
-   "dica": "Ransom = resgate. Spy = espião. Ad = anúncio. Worm = verme que se espalha.",
-   "exemplo": "A melhor defesa contra ransomware é ter backup atualizado e desconectado da rede."
+   "texto": "Cada malware tem um comportamento típico. Ransomware sequestra os dados: criptografa os arquivos e cobra um resgate para devolvê-los (ransom = resgate). Worm se espalha sozinho pela rede, sem precisar de outro arquivo; spyware espiona e coleta dados às escondidas; adware enche a tela de propaganda. Criptografar e cobrar é ransomware.",
+   "exemplos": [
+    "A melhor defesa contra ransomware é ter backup atualizado e desconectado da rede.",
+    "Um hospital teve os prontuários trancados e recebeu pedido de pagamento em criptomoeda: ataque de ransomware."
+   ],
+   "dica": "Ransom = resgate. Spy = espião. Ad = anúncio. Worm = verme que se espalha."
   },
   "lote": 1
  },
@@ -35,15 +32,12 @@
   ],
   "gabarito": "A",
   "explicacao": {
-   "regra": "Phishing é a fraude que “pesca” dados com mensagens e sites falsos, usando engenharia social.",
-   "porque": "Imitar uma instituição para obter senha é phishing.",
-   "alternativas": {
-    "B": "Firewall é um filtro de tráfego de rede: é proteção, não golpe.",
-    "C": "Backup é cópia de segurança dos dados.",
-    "D": "Cookie é um pequeno arquivo que o site grava no navegador para lembrar preferências e sessões."
-   },
-   "dica": "Phishing = pescaria de senhas com isca falsa.",
-   "exemplo": "Desconfie de link com urgência (“sua conta será bloqueada”) e confira o endereço do site."
+   "texto": "Phishing é a fraude que “pesca” dados: uma mensagem ou um site falso imita uma instituição conhecida para levar a vítima a digitar senha, número do cartão ou outros dados. É engenharia social, não um defeito do computador. Firewall é um filtro de rede, que protege; backup é cópia de segurança; cookie é um pequeno arquivo que o site grava no navegador.",
+   "exemplos": [
+    "Desconfie de link com urgência (“sua conta será bloqueada”) e confira o endereço do site.",
+    "SMS dizendo que sua CNH será suspensa, com link para “regularizar” pagando uma taxa: phishing."
+   ],
+   "dica": "Phishing = pescaria de senhas com isca falsa."
   },
   "lote": 1
  },
@@ -59,15 +53,12 @@
   ],
   "gabarito": "C",
   "explicacao": {
-   "regra": "Os dois-pontos (:) indicam intervalo, “até”; o ponto e vírgula (;) separa células avulsas, “e”.",
-   "porque": "A1:A3 = de A1 até A3: soma A1, A2 e A3.",
-   "alternativas": {
-    "A": "Para somar só A1 e A3, o certo seria =SOMA(A1;A3).",
-    "B": "O intervalo termina em A3, não em A30.",
-    "D": "A coluna inteira seria =SOMA(A:A)."
-   },
-   "dica": "Dois-pontos = ATÉ. Ponto e vírgula = E.",
-   "exemplo": "=SOMA(B2:B5;D2) soma B2, B3, B4, B5 e D2."
+   "texto": "Nas fórmulas de planilha, os dois-pontos indicam intervalo (“até”) e o ponto e vírgula separa células avulsas (“e”). A1:A3 quer dizer de A1 até A3, então a soma inclui A1, A2 e A3. Para somar só A1 e A3, a fórmula seria =SOMA(A1;A3). A coluna inteira seria =SOMA(A:A).",
+   "exemplos": [
+    "=SOMA(B2:B5;D2) soma B2, B3, B4, B5 e D2.",
+    "=MÉDIA(C1:C4) calcula a média de C1, C2, C3 e C4."
+   ],
+   "dica": "Dois-pontos = ATÉ. Ponto e vírgula = E."
   },
   "lote": 1
  },
@@ -83,15 +74,12 @@
   ],
   "gabarito": "D",
   "explicacao": {
-   "regra": "HTTPS é o HTTP com TLS: os dados trafegam criptografados entre o navegador e o site, e o certificado digital identifica o servidor.",
-   "porque": "O “S” vem de secure: a conexão é cifrada, o que protege senhas e dados no caminho.",
-   "alternativas": {
-    "A": "A criptografia protege, não acelera a página.",
-    "B": "E-mail usa outros protocolos (SMTP, POP3, IMAP).",
-    "C": "HTTPS é protocolo da web: precisa de conexão."
-   },
-   "dica": "S = Seguro (criptografia com TLS).",
-   "exemplo": "O cadeado mostra que a conexão é cifrada, mas não garante que o site seja honesto: golpistas também usam HTTPS."
+   "texto": "HTTPS é o HTTP com uma camada de segurança, o TLS. O “S” vem de secure: os dados trafegam criptografados entre o navegador e o site, o que protege senhas e números de cartão no caminho, e o certificado digital identifica o servidor. A criptografia não deixa a página mais rápida nem dispensa internet, e e-mail usa outros protocolos (SMTP, POP3, IMAP).",
+   "exemplos": [
+    "O cadeado mostra que a conexão é cifrada, mas não garante que o site seja honesto: golpistas também usam HTTPS.",
+    "Num Wi-Fi público, um site em HTTPS impede que quem está na mesma rede leia a senha que você digita."
+   ],
+   "dica": "S = Seguro (criptografia com TLS)."
   },
   "lote": 1
  },
@@ -107,15 +95,12 @@
   ],
   "gabarito": "C",
   "explicacao": {
-   "regra": "Modelos de nuvem: IaaS (infraestrutura: máquinas virtuais, armazenamento), PaaS (plataforma para desenvolver e hospedar sistemas) e SaaS (software pronto, usado como serviço).",
-   "porque": "Webmail é software pronto que o usuário só usa: SaaS (Software as a Service).",
-   "alternativas": {
-    "A": "IaaS entrega infraestrutura (servidores virtuais) para você montar o que quiser.",
-    "B": "PaaS entrega plataforma para desenvolvedores criarem e rodarem aplicações.",
-    "D": "LAN é rede local, não modelo de nuvem."
-   },
-   "dica": "I = Infra (máquina), P = Plataforma (programar), S = Software (só usar).",
-   "exemplo": "Editores de texto on-line e armazenamento de arquivos pelo navegador também são SaaS."
+   "texto": "Os três modelos de nuvem se diferenciam pelo que o provedor entrega. IaaS entrega infraestrutura: máquinas virtuais e armazenamento, para você montar o que quiser. PaaS entrega uma plataforma para desenvolver e hospedar sistemas. SaaS entrega o software pronto, que o usuário só usa, em geral pelo navegador. Webmail é software pronto: SaaS. LAN é rede local, não modelo de nuvem.",
+   "exemplos": [
+    "Editores de texto on-line e armazenamento de arquivos pelo navegador também são SaaS.",
+    "Uma empresa que aluga servidores virtuais para instalar o próprio sistema contrata IaaS."
+   ],
+   "dica": "I = Infra (máquina), P = Plataforma (programar), S = Software (só usar)."
   },
   "lote": 1
  }

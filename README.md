@@ -49,7 +49,7 @@ Treino rápido em múltipla escolha, fora do padrão Cebraspe: uma questão por 
 
 - Escolha a **Matéria** (ou **Todas misturadas**) e o **Tema**.
 - **10 segundos por pergunta:** uma barra verde fina enche em 10 segundos; sem resposta, a pergunta é pulada e volta numa próxima rodada (pulada não conta como erro). O tempo só corre com o app aberto na tela da Stamina e pode ser desligado na caixa logo abaixo dos seletores.
-- **A explicação ensina em camadas:** primeiro a resposta certa e o porquê; se você errou, por que a sua alternativa não serve; depois a **Regra**, um **Macete** curto e **Outro exemplo** da mesma regra. Em “Por que as outras estão erradas” ficam as demais alternativas.
+- **Uma explicação só, bem explicada:** a mesma para quem acertou e quem errou. Muda só a primeira linha, “Isso! A resposta é D.” em verde ou “Errou! A resposta é D.” em vermelho, e a borda fraquinha da caixa, verde ou vermelha. Depois vêm a **Explicação** (a regra, o caso da pergunta e por que as alternativas que confundem não servem), o **Exemplo 1**, o **Exemplo 2** e o **Macete**, com esses nomes em azul.
 - **Errou? A pergunta volta** três perguntas depois, marcada como Revisão, para você tentar de novo com a explicação fresca.
 
 - Não há limite: responda quantas quiser. A meta de 10 por dia só conta para a sequência de dias; o Início mostra quantas você fez hoje e há quantos dias seguidos bate a meta.
@@ -80,7 +80,7 @@ Treino rápido em múltipla escolha, fora do padrão Cebraspe: uma questão por 
 
 O site continua na versão anterior. Abra a publicação na Vercel (**Deployments** → a última, com status de erro) e veja as linhas que começam com `[banco]`:
 
-- “Questões com problema; nada foi gravado”: algum item dos arquivos está incompleto (na Stamina, por exemplo, falta explicar uma alternativa errada, ou o arquivo não tem o nome de uma matéria). A mensagem diz qual.
+- “Questões com problema; nada foi gravado”: algum item dos arquivos está incompleto (na Stamina, por exemplo, falta a explicação, um dos dois exemplos ou o macete, ou o arquivo não tem o nome de uma matéria). A mensagem diz qual.
 - “Falha ao sincronizar”: o banco não respondeu. Tente publicar de novo mais tarde (na Vercel, **Redeploy**).
 
 ## Resetar
