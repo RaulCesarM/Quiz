@@ -1,29 +1,54 @@
 # Simulado PRF
 
-Site pessoal de itens Certo/Errado no estilo Cebraspe, separados pelas matérias do edital da PRF. O menu tem **Questões** (Certo/Errado no padrão Cebraspe), **Português objetivo** (múltipla escolha rápida, uma por vez), **Cartão-resposta** e **Desempenho**. No fim do Desempenho há o botão **Resetar desempenho**, que zera as respostas (e, se você marcar, os votos) depois de uma confirmação. As questões nunca são apagadas.
+Site pessoal de estudo para a PRF, feito para o celular. O menu de baixo tem três partes:
+
+- **Início:** onde você está no roadmap e os dois modos de estudo.
+- **Stamina diária:** perguntas rápidas de Português (múltipla escolha), 10 por dia. Responde, aprende com a explicação curta e vota Fácil ou Difícil.
+- **Simulado PRF:** itens Certo/Errado no padrão Cebraspe, no modo prova: Certo, Errado ou em branco, cronômetro, cartão-resposta e nota só no fim (erro anula acerto). Tem três abas:
+  - **Resolver:** prova completa (120 itens), um bloco inteiro, uma matéria (20 itens) ou **Refazer meus erros**.
+  - **Roadmap:** seu nível, calculado só pelos simulados.
+  - **Desempenho:** nota de cada simulado, as matérias que mais tiram pontos e, em **Ver tudo**, os detalhes, o **Copiar desempenho** e o **Resetar desempenho**.
+
+As questões nunca são apagadas.
+
+## Roadmap
+
+O objetivo é passar com folga nos três blocos. O site projeta sua nota na prova (120 itens, em pontos líquidos: certas menos erradas) a partir dos seus últimos itens de simulado de cada matéria, 2,5 vezes o peso dela na prova, até 300 no total. Cada matéria pesa como na PRF 2021: Português 18, Inglês 8, Informática 7, Raciocínio 6, Ética 6, Física 5 e Geopolítica 5 no Bloco I (55); Trânsito 30 no Bloco II; Administrativo 7, Constitucional 7, Leg. Especial 6, Penal 5, Processo Penal 5 e Direitos Humanos 5 no Bloco III (35). Uma matéria sem dados entra com a média das outras do mesmo bloco; um bloco sem nenhum simulado deixa você sem nível.
+
+| Nível | Regra |
+|---|---|
+| 0 · Começo | abaixo de algum mínimo |
+| 1 · Fora da eliminação | pelo menos 15 no Bloco I, 10 no II, 10 no III e 50 no total (mínimos do edital de 2021) |
+| 2 · Zona de corte | 73 ou mais (nota do último aprovado da ampla concorrência em 2021) |
+| 3 · Com folga | cada bloco na meta: 39 no I, 21 no II e 25 no III (85 no total) |
+| 4 · Topo | 100 ou mais (o primeiro colocado de 2021 fez 101) |
+
+O cartão “próximo passo” diz quantos pontos faltam, qual bloco está mais longe e quais matérias rendem mais; o botão abre um simulado dessa matéria.
 
 ## Como funciona
 
 - **As questões moram no repositório**, em `questoes/*.json`. A cada `git push`, a Vercel publica o site e, durante a publicação, o script `ferramentas/sincronizar.mjs` atualiza o banco: cria as tabelas que faltarem, grava as questões novas e aplica as correções feitas nos arquivos. Ele nunca apaga questões, respostas nem votos.
 - **Suas respostas e votos ficam no banco** (Postgres da Neon, ligado à Vercel). O histórico é o mesmo no celular e no computador.
-- **Sem banco, o site continua funcionando:** ele lê os arquivos e guarda o histórico só no navegador. A linha abaixo do título mostra qual modo está ativo.
+- **Sem banco, o site continua funcionando:** ele lê os arquivos e guarda o histórico só no navegador. O rodapé do Início mostra qual modo está ativo.
+- **Um simulado em andamento fica guardado no aparelho** onde você começou: dá para fechar e continuar depois. Depois de entregue, ele vai para o banco.
 
 Não há nada para fazer pelo site: não existe tela de importação nem senha.
 
 ## Ligar o banco (uma vez só)
 
 1. Na Vercel, abra o projeto → **Storage** → **Create Database** → **Neon** (plano Free) → conecte ao projeto, com **Custom Prefix** em branco. A Vercel cria a variável `DATABASE_URL` sozinha.
-2. Faça `git push`. Na publicação, o script cria as tabelas e grava as questões. Cerca de um minuto depois, a linha abaixo do título diz “Conectado ao banco de dados”.
+2. Faça `git push`. Na publicação, o script cria as tabelas e grava as questões. Cerca de um minuto depois, o rodapé do Início diz “Conectado ao banco”.
 
 Rodar o `db/schema.sql` à mão não é mais necessário (o script faz isso), mas também não atrapalha.
 
 O histórico que estiver só no navegador não é copiado para o banco.
 
-## Português objetivo
+## Stamina diária (Português objetivo)
 
 Treino rápido de gramática em múltipla escolha, fora do padrão Cebraspe: uma questão por tela, correção na hora e explicação curta com uma dica. Há 100 questões, com mais peso em verbos e orações, e também figuras de linguagem, termos da oração, classes de palavras, concordância, regência e crase, pontuação, colocação pronominal, semântica e ortografia.
 
-- Os temas aparecem como botões no topo; **Meus erros** junta as que você errou da última vez e **Difíceis**, as que você votou como difíceis.
+- A meta é de 10 perguntas por dia. O Início mostra quantas você fez hoje e há quantos dias seguidos bate a meta. Depois de 10, dá para pedir **Mais 10**.
+- O seletor **Tema** escolhe um tema só, **Meus erros** (as que você errou da última vez) ou **Difíceis** (as que você votou como difíceis).
 - Depois de responder, vote **Fácil** ou **Difícil** (e marque **Gabarito suspeito** se a resposta parecer errada). Os votos ficam no banco, como os do Certo/Errado.
 - Ordem de cada rodada: as que você nunca respondeu, depois as que errou da última vez, depois as votadas Difícil, depois o resto e, por último, as votadas Fácil.
 - No computador: teclas A a D (ou 1 a 4) respondem e Enter passa para a próxima.
@@ -51,13 +76,22 @@ O site continua na versão anterior. Abra a publicação na Vercel (**Deployment
 - A API não tem nenhuma rota que altere ou apague questões: elas só mudam pelos arquivos do repositório.
 - Só a publicação de produção mexe no banco; publicações de teste (preview) não.
 
+## Simulado (modo prova)
+
+- **Montagem:** a prova completa tem 120 itens, com cada matéria no seu peso. O simulado de um bloco usa os mesmos pesos, e o de uma matéria tem 20 itens.
+- **Quais itens entram:** primeiro os que você nunca respondeu, depois os que errou, depois o resto. Em Português, cerca de 72% dos itens vêm de textos-base, como na prova (13 de 18 em 2021), e os itens do mesmo texto ficam juntos.
+- **Tempo:** 2 minutos e 15 segundos por item (4h30 para 120). O cronômetro só informa: nada é entregue sozinho.
+- **Resultado:** nota líquida, certas, erradas e brancos e a situação de cada bloco diante do mínimo. Na prova completa, também diz em que nível você ficaria.
+- **Correção:** primeiro os erros e brancos, com a explicação completa. Ali mesmo você vota Fácil, Difícil ou Gabarito suspeito, como antes.
+- **O que fica gravado:** cada entrega vira um registro em `simulados` e `simulado_itens`. As respostas Certo/Errado também entram em `respostas`, para Meus erros e para os temas do desempenho.
+
 ## Estrutura
 
 - `index.html`: o site inteiro (HTML, CSS e JS).
-- `api/`: funções da Vercel (`materias`, `questoes`, `responder`, `votar`, `desempenho`, `resetar`, `objetivas`, `responder-objetiva`).
+- `api/`: funções da Vercel (9 de 12 no plano Hobby): `simulados` (monta, entrega e lista os simulados), `materias`, `votar`, `desempenho`, `resetar`, `objetivas`, `responder-objetiva`, e `questoes` e `responder` (da tela antiga de questões, sem uso na tela nova).
 - `objetivas/portugues.json`: as questões de Português objetivo (múltipla escolha).
 - `vercel.json`: a cada publicação, monta a pasta `public/` (só `index.html` e `questoes/`, que é o que fica visível na internet) e roda a sincronização do banco; também faz a API rodar em São Paulo (`gru1`), na mesma região do banco.
-- `db/schema.sql`: tabelas `materias`, `questoes`, `respostas` e `votos` (Certo/Errado) e `objetivas`, `respostas_obj` e `votos_obj` (Português objetivo).
+- `db/schema.sql`: tabelas `materias`, `questoes`, `respostas` e `votos` (Certo/Errado), `simulados` e `simulado_itens` (provas entregues) e `objetivas`, `respostas_obj` e `votos_obj` (Stamina).
 - `questoes/`: um JSON por matéria e o `indice.json`. É a fonte das questões.
 - `ferramentas/`: `montar-site.mjs` (monta a pasta `public/` na publicação; ela não vai para o Git), `sincronizar.mjs` (atualiza o banco na publicação), `indexar.py` (valida os arquivos e refaz o índice) e `acrescentar.py` (junta um lote novo aos arquivos, sem apagar nada) e `repetidos.py` (aponta itens de um lote novo parecidos demais com os que já existem).
 - `skills/`: as regras do projeto (`simulado-prf`) e os padrões da banca (`padroes-cebraspe`).

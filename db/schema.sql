@@ -106,3 +106,28 @@ create table if not exists votos_obj (
   suspeito      boolean not null default false,
   atualizado_em timestamptz not null default now()
 );
+
+-- Simulados no modo prova: cada entrega vira um registro, com os itens e a resposta dada (C, E ou B = em branco).
+-- O roadmap e o desempenho saem daqui. As respostas C/E também entram em "respostas", como antes.
+create table if not exists simulados (
+  id         bigserial primary key,
+  tipo       text not null check (tipo in ('completa', 'bloco', 'materia', 'erros')),
+  alvo       text,
+  itens      int  not null,
+  certas     int  not null,
+  erradas    int  not null,
+  brancos    int  not null,
+  duracao_s  int,
+  criado_em  timestamptz not null default now()
+);
+create index if not exists simulados_data_idx on simulados (criado_em desc);
+
+create table if not exists simulado_itens (
+  simulado_id bigint not null references simulados(id) on delete cascade,
+  ordem       int    not null,
+  questao_id  text   not null references questoes(id),
+  resposta    char(1) not null check (resposta in ('C', 'E', 'B')),
+  acertou     boolean,
+  primary key (simulado_id, ordem)
+);
+create index if not exists simulado_itens_questao_idx on simulado_itens (questao_id);

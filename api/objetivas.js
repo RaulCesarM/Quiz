@@ -3,7 +3,8 @@
 // da última vez, depois as votadas Difícil, depois o resto e, por fim, as votadas Fácil;
 // dentro de cada grupo, embaralhadas pela seed. O site pede a rodada inteira de uma vez.
 // "instante" funciona como em /api/questoes: as páginas seguintes usam só as respostas dadas até ele.
-// Também devolve, por tema, o total de questões, as tentativas, os acertos e os votos Difícil.
+// Também devolve, por tema, o total de questões, as tentativas, os acertos e os votos Difícil,
+// e quantas questões você respondeu por dia nos últimos 60 dias (meta e sequência da Stamina diária).
 import { sql, json, semBanco, falha, metodo, instante } from './_db.js';
 
 export default async function handler(req, res) {
@@ -16,7 +17,7 @@ export default async function handler(req, res) {
   const inst = instante(req.query.instante);
   try {
     const agora = inst || (await sql`select now()::text as agora`)[0].agora;
-    const [linhas, temas] = await Promise.all([
+    const [linhas, temas, dias] = await Promise.all([
       sql`
         with u as (
           select distinct on (objetiva_id) objetiva_id, acertou
@@ -50,10 +51,15 @@ export default async function handler(req, res) {
         left join respostas_obj r on r.objetiva_id = o.id
         left join ultimo_obj u on u.objetiva_id = o.id
         left join votos_obj v on v.objetiva_id = o.id
-        group by o.tema order by min(o.id)`
+        group by o.tema order by min(o.id)`,
+      sql`
+        select to_char(respondida_em at time zone 'America/Sao_Paulo', 'YYYY-MM-DD') as dia, count(*)::int as n
+        from respostas_obj
+        where respondida_em > now() - interval '60 days'
+        group by 1 order by 1`
     ]);
     const total = linhas.length ? linhas[0].total : 0;
-    json(res, 200, { total, instante: agora, itens: linhas.map(({ total: _t, ...q }) => q), temas });
+    json(res, 200, { total, instante: agora, itens: linhas.map(({ total: _t, ...q }) => q), temas, dias });
   } catch (e) {
     falha(res, e);
   }

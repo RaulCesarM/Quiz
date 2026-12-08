@@ -2,212 +2,290 @@
 <html lang="pt-BR">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Simulado PRF</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Condensed:wght@500;600;700&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600;8..60,700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Condensed:wght@400;500;600;700&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600;8..60,700&display=swap" rel="stylesheet">
 <style>
 /* VOICE estudo do dia a dia, sóbrio e claro
-   IDEA caderno de prova com cartão-resposta impresso em azul; correção em papel pautado, com o vermelho só nas margens e linhas
-   PICTURE os próprios itens com bolhas ovais C/E; no Desempenho, barras horizontais por tema e colunas por dia
-   COLOUR papel branco, tinta grafite, azul de impressão; nos gráficos, azul = certas e vermelho = erradas (testado para daltonismo)
+   IDEA dois modos: Stamina diária (laranja, rápido, aprender) e Simulado PRF (azul de impressão, prova Cebraspe, nota só no fim)
+   PICTURE cartões grandes no Início; no Roadmap, uma escada de níveis e uma barra por bloco com o mínimo e a meta
+   COLOUR fundo cinza claro, cartões brancos, tinta grafite; azul = simulado, laranja = stamina; nos gráficos, azul = certas e vermelho = erradas
    TYPE IBM Plex Sans Condensed (rótulos, números) + Source Serif 4 (enunciados e explicações)
-   LAYOUT faixa azul com título e placar; menu fixo Questões, Português objetivo, Cartão-resposta, Desempenho; uma coluna de leitura */
-:root{color-scheme:light dark;--bg:light-dark(#ffffff,#111317);--card:light-dark(#ffffff,#171a20);--ink:light-dark(#15171c,#e8e9ee);--mute:light-dark(#5b606b,#a3a8b3);--rule:light-dark(#dde1e8,#2b2f37);--blue:light-dark(#1f3fae,#8eaaff);--band:light-dark(#1f3fae,#14245e);--red:light-dark(#c8102e,#ff6372);--green:light-dark(#1b7f47,#4fd08f);--paper:light-dark(#fffdfd,#1a1a1e);--sc:light-dark(#3462d8,#6b8cff);--se:light-dark(#c8102e,#f2475a);--sn:light-dark(#5b606b,#a3a8b3)}
-:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+   LAYOUT uma coluna de celular, menu de baixo com Início, Stamina e Simulado; o Simulado tem as abas Resolver, Roadmap e Desempenho */
+:root{color-scheme:light dark;--bg:light-dark(#f4f5f7,#0f1115);--card:light-dark(#ffffff,#181b21);--ink:light-dark(#15171c,#e8e9ee);--ink2:light-dark(#33363d,#c9ccd4);--mute:light-dark(#5b606b,#a3a8b3);--rule:light-dark(#e3e6ec,#2b2f37);--blue:light-dark(#1f3fae,#8eaaff);--band:light-dark(#1f3fae,#14245e);--band-mute:#d6defb;--blue-soft:light-dark(#e8edfb,#1b2444);--orange:light-dark(#b45309,#f2a65a);--orange-soft:light-dark(#fdf0e1,#2b2014);--btn-blue:#1f3fae;--btn-orange:#b45309;--red:light-dark(#c8102e,#ff6372);--green:light-dark(#1b7f47,#4fd08f);--paper:light-dark(#fffdfd,#1a1a1e);--sc:light-dark(#3462d8,#6b8cff);--se:light-dark(#c8102e,#f2475a);--sn:light-dark(#5b606b,#a3a8b3)}
 *{box-sizing:border-box;min-width:0}
-html{scroll-padding-top:120px}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 'IBM Plex Sans Condensed',system-ui,sans-serif;overflow-x:clip}
-.band{padding-block:clamp(22px,3vw,40px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
-button{font:inherit}
-@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
-</style>
-</head>
-<body>
-
-<style>
-.top{background:var(--band);color:#fff}
-.top-in{max-width:1080px;margin:0 auto;display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:16px 48px;align-items:end}
-h1{font-weight:700;font-size:clamp(32px,4.4vw,48px);line-height:1.05;letter-spacing:-.02em;margin:0 0 10px}
-.lead{font-family:'Source Serif 4',Georgia,serif;font-size:17px;margin:0;max-width:56ch;color:rgba(255,255,255,.92)}
-.fonte{font-size:13px;margin:10px 0 0;color:rgba(255,255,255,.78)}
-.hs{display:grid;grid-template-columns:auto minmax(0,1fr);gap:8px 24px;align-items:end}
-.liq{display:block;font-weight:700;font-size:clamp(52px,7vw,80px);line-height:.9;font-variant-numeric:tabular-nums}
-.ll{display:block;font-size:14px;color:rgba(255,255,255,.85)}
-.cnt{margin:0;display:grid;gap:2px}
-.cnt div{display:flex;justify-content:space-between;gap:16px;border-bottom:1px solid rgba(255,255,255,.2);padding:3px 0}
-.cnt dt{color:rgba(255,255,255,.85)}
-.cnt dd{margin:0;font-weight:700;font-variant-numeric:tabular-nums}
-.menu{position:sticky;top:0;z-index:6;background:var(--band);color:#fff;box-shadow:0 1px 0 rgba(0,0,0,.18)}
-.menu-in{max-width:1080px;margin:0 auto;padding:0 max(5vw,16px);display:flex;align-items:center;gap:2px;overflow-x:auto}
-.menu a{flex:none;display:flex;align-items:center;min-height:48px;padding:0 14px;color:rgba(255,255,255,.82);text-decoration:none;font-weight:600;font-size:15px;border-bottom:3px solid transparent}
-.menu a[aria-current=page]{color:#fff;border-bottom-color:#fff}
-.menu a:focus-visible{outline:2px solid #fff;outline-offset:-4px}
-.mp{margin-left:auto;flex:none;font-size:14px;color:rgba(255,255,255,.9);padding-left:12px;white-space:nowrap}
-.mp b{font-variant-numeric:tabular-nums}
-.strip{display:flex;gap:2px;max-width:1080px;margin:0 auto;padding:0 max(5vw,16px) 6px;min-height:8px}
-.strip i{flex:1;height:6px;border-radius:2px;background:rgba(255,255,255,.26)}
-.strip i.ok{background:#6ee7a8}
-.strip i.err{background:#ff7d8a}
-@media(max-width:820px){.top-in{grid-template-columns:minmax(0,1fr)}.hs{display:none}.menu a{padding:0 10px}}
-@media(max-width:600px){.menu-in{flex-wrap:wrap;gap:0}.menu a{padding:0 9px;min-height:44px}.lg{display:none}.mp{width:100%;margin-left:0;padding:0 9px 4px;font-size:13px}}
-@media(max-width:420px){.menu a{padding:0 7px;font-size:14px}}
-@media(max-width:380px){.menu a{padding:0 5px;font-size:13px}}
-body[data-view=objetivo] .mp{display:none}
-body[data-view=objetivo] .strip{visibility:hidden}
-</style>
-<header class="top band">
-  <div class="top-in">
-    <div>
-      <h1>Simulado PRF</h1>
-      <p class="lead">Itens Certo ou Errado no padrão Cebraspe, separados pelas matérias do edital. Errou, a correção aparece logo abaixo do item.</p>
-      <p class="fonte" id="fonte">Conectando…</p>
-    </div>
-    <div class="hs" aria-live="polite">
-      <div><span class="liq" data-k="liq">0</span><span class="ll">nota líquida da rodada</span></div>
-      <dl class="cnt">
-        <div><dt>Certas</dt><dd data-k="c">0</dd></div>
-        <div><dt>Erradas</dt><dd data-k="e">0</dd></div>
-        <div><dt>Em branco</dt><dd data-k="b">0</dd></div>
-      </dl>
-    </div>
-  </div>
-</header>
-<nav class="menu" aria-label="Seções">
-  <div class="menu-in">
-    <a href="#questoes" data-v="questoes">Questões</a>
-    <a href="#objetivo" data-v="objetivo">Português<span class="lg"> objetivo</span></a>
-    <a href="#cartao" data-v="cartao">Cartão<span class="lg">-resposta</span></a>
-    <a href="#desempenho" data-v="desempenho">Desempenho</a>
-    <span class="mp"><b data-k="liq">0</b> líquida · <b data-k="c">0</b> certas · <b data-k="e">0</b> erradas</span>
-  </div>
-  <div class="strip" data-k="strip"></div>
-</nav>
-
-<style>
-.wrap{max-width:880px;margin:0 auto;padding:22px max(5vw,16px) 72px}
 [hidden]{display:none!important}
-.wrap.largo{max-width:1080px}
-.tabs{display:flex;gap:8px;overflow-x:auto;padding-bottom:6px;margin-bottom:16px}
-.chip{flex:none;min-height:44px;padding:0 14px;border-radius:999px;border:1px solid var(--rule);background:var(--card);color:var(--ink);font-weight:600;font-size:15px;cursor:pointer;white-space:nowrap}
-.chip span{color:var(--mute);font-weight:500;margin-left:3px}
-.chip[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
-.chip[aria-pressed=true] span{color:inherit;opacity:.75}
-.chip:focus-visible,.bub:focus-visible,.row:focus-visible,.act:focus-visible,.redo:focus-visible,.vt:focus-visible,.mais:focus-visible{outline:3px solid color-mix(in srgb,var(--blue) 50%,transparent);outline-offset:2px}
-.aviso{padding:16px 18px;border:1px dashed var(--rule);border-radius:10px;color:var(--mute)}
-.mais{display:block;width:100%;min-height:48px;margin-top:4px;border:1.5px solid var(--blue);border-radius:10px;background:var(--card);color:var(--blue);font-weight:700;font-size:16px;cursor:pointer}
-h2{font-size:26px;line-height:1.1;letter-spacing:-.01em;margin:0 0 6px}
-.sub{margin:0 0 18px;color:var(--mute);font-size:15px}
-</style>
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 'IBM Plex Sans Condensed',system-ui,sans-serif;overflow-x:clip}
+button,select{font:inherit}
+a{color:var(--blue)}
+h1,h2,h3{margin:0}
+.serif{font-family:'Source Serif 4',Georgia,serif}
+:focus-visible{outline:3px solid color-mix(in srgb,var(--blue) 55%,transparent);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 
-<style>
-.q{border:1px solid var(--rule);border-radius:10px;padding:20px 22px;background:var(--card);margin-bottom:16px}
-.q.ok{border-color:color-mix(in srgb,var(--green) 35%,var(--rule));border-left:5px solid var(--green);border-right:5px solid var(--green)}
-.q.err{border-color:color-mix(in srgb,var(--red) 35%,var(--rule));border-left:5px solid var(--red);border-right:5px solid var(--red)}
-.q.shake{animation:sh .38s ease-out}
-@keyframes sh{20%,60%{transform:translateX(-6px)}40%,80%{transform:translateX(6px)}}
-.qh{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 12px;margin-bottom:10px;color:var(--mute);font-size:14px;font-weight:500}
-.num{font-size:24px;font-weight:700;color:var(--blue);line-height:1;font-variant-numeric:tabular-nums}
-.ref{font-size:13px}
-.st{margin-left:auto;font-weight:700;font-size:13px;white-space:nowrap;border-radius:999px;padding:2px 10px;color:#fff}
-.q.err .st{background:var(--red)}
-.q.ok .st{background:var(--green)}
-.tx{margin:0 0 14px;padding:10px 16px;border-left:3px solid var(--blue);background:color-mix(in srgb,var(--blue) 5%,var(--card));font:16px/1.6 'Source Serif 4',Georgia,serif}
-.tx summary{cursor:pointer;font:600 14px 'IBM Plex Sans Condensed',sans-serif;color:var(--blue);min-height:32px;display:flex;align-items:center}
+.app{max-width:680px;margin:0 auto;min-height:100vh;padding-bottom:calc(84px + env(safe-area-inset-bottom))}
+body[data-view=prova] .app,body[data-view=stamina] .app{padding-bottom:28px}
+.pag{padding:18px 16px 8px;display:flex;flex-direction:column;gap:14px}
+.nav{position:fixed;left:0;right:0;bottom:0;z-index:10;background:var(--card);border-top:1px solid var(--rule);padding:4px 8px calc(6px + env(safe-area-inset-bottom))}
+.nav-in{max-width:680px;margin:0 auto;display:grid;grid-template-columns:repeat(3,minmax(0,1fr))}
+.nav a{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;min-height:54px;text-decoration:none;color:var(--mute);font-weight:600;font-size:13px}
+.nav a[aria-current=page]{color:var(--ink);font-weight:700}
+.nav a[data-v=stamina][aria-current=page]{color:var(--orange)}
+.nav a[data-v=simulado][aria-current=page]{color:var(--blue)}
+body[data-view=prova] .nav,body[data-view=stamina] .nav{display:none}
+.ico{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;flex:none}
+
+.card{background:var(--card);border:1px solid var(--rule);border-radius:16px;padding:16px 18px}
+.btn{min-height:44px;display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:0 18px;border-radius:10px;border:0;font-weight:700;font-size:16px;cursor:pointer;text-decoration:none;text-align:center}
+.btn.azul{background:var(--btn-blue);color:#fff}
+.btn.laranja{background:var(--btn-orange);color:#fff}
+.btn.linha{background:var(--card);border:1.5px solid var(--blue);color:var(--blue)}
+.btn.cinza{background:var(--card);border:1px solid var(--rule);color:var(--ink)}
+.btn.perigo{background:var(--card);border:1.5px solid var(--red);color:var(--red)}
+.btn.perigo.cheio{background:var(--red);border-color:var(--red);color:#fff}
+.btn.largo{width:100%}
+.btn:disabled{opacity:.6;cursor:default}
+.eyebrow{font-size:13px;font-weight:600;letter-spacing:.06em;color:var(--mute)}
+.nota{font-size:14px;color:var(--mute);margin:0}
+.aviso{padding:14px 16px;border:1px dashed var(--rule);border-radius:12px;color:var(--mute);margin:0}
+.aviso.ok{border-style:solid;color:var(--ink)}
+.pill{display:inline-flex;align-items:center;gap:4px;font-size:13px;font-weight:600;border-radius:999px;padding:3px 10px;white-space:nowrap}
+
+/* Início */
+.topo{display:flex;justify-content:space-between;align-items:center;gap:12px}
+.marca{font-weight:700;font-size:17px;letter-spacing:.02em;color:var(--blue)}
+.road{display:block;text-decoration:none;background:var(--band);color:#fff;border-radius:16px;padding:16px 18px}
+.road .linha1{display:flex;justify-content:space-between;align-items:baseline;gap:8px;font-size:14px;color:var(--band-mute)}
+.road .linha1 b{font-size:13px;font-weight:600;letter-spacing:.06em}
+.road .nv{display:block;font-size:22px;font-weight:700;margin-top:6px}
+.road .pts{display:flex;align-items:baseline;gap:8px;margin-top:8px;color:#e6ebfd;font-size:15px}
+.road .pts b{font-size:40px;line-height:1;color:#fff;font-variant-numeric:tabular-nums}
+.road .trilho-b{display:block;position:relative;height:8px;border-radius:4px;background:rgba(255,255,255,.25);margin-top:12px}
+.road .trilho-b i{position:absolute;left:0;top:0;bottom:0;border-radius:4px;background:#fff}
+.road .txt{display:block;font-size:14px;color:#e6ebfd;margin-top:8px}
+.modo{display:flex;flex-direction:column;gap:8px;text-decoration:none;color:var(--ink)}
+.modo .cab{display:flex;align-items:center;gap:10px}
+.modo .ic{width:40px;height:40px;border-radius:12px;display:grid;place-items:center;flex:none}
+.modo .nome{font-size:21px;font-weight:700}
+.modo .pill{margin-left:auto}
+.modo .desc{font:16px/1.45 'Source Serif 4',Georgia,serif;color:var(--ink2);margin:0}
+.modo .pe{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-top:4px;font-size:14px;color:var(--mute)}
+.modo.st .ic,.modo.st .pill{background:var(--orange-soft);color:var(--orange)}
+.modo.si .ic,.modo.si .pill{background:var(--blue-soft);color:var(--blue)}
+
+/* Faixa azul do Simulado, com as abas */
+.banda{background:var(--band);color:#fff;padding:16px 18px 0}
+.banda .l1{display:flex;align-items:baseline;justify-content:space-between;gap:8px}
+.banda h1{font-size:24px}
+.banda .l1 span{font-size:14px;color:var(--band-mute)}
+.abas{display:flex;gap:4px;margin-top:8px;overflow-x:auto}
+.abas a{flex:none;min-height:44px;display:flex;align-items:center;padding:0 12px;color:var(--band-mute);text-decoration:none;font-weight:600;font-size:15px;border-bottom:3px solid transparent}
+.abas a[aria-current=page]{color:#fff;font-weight:700;border-bottom-color:#fff}
+.abas a:focus-visible{outline:2px solid #fff;outline-offset:-4px}
+
+/* Resolver */
+.completa{display:flex;align-items:center;gap:14px;border:1.5px solid var(--blue)}
+.completa .t{display:flex;flex-direction:column;gap:2px;flex:1}
+.completa .t b{font-size:19px}
+.bloco{padding:0;overflow:hidden}
+.bloco-cab{display:flex;align-items:center;gap:10px;width:100%;padding:12px 14px;border:0;background:none;color:var(--ink);text-align:left;cursor:pointer;min-height:64px}
+.bloco-cab .t{display:flex;flex-direction:column;flex:1}
+.bloco-cab .t b{font-size:17px}
+.bloco-cab .t span,.bloco-cab .p small{font-size:13px;color:var(--mute)}
+.bloco-cab .p{text-align:right;font-size:20px;font-weight:700;font-variant-numeric:tabular-nums;line-height:1.15}
+.bloco-cab .p small{display:block;font-weight:500}
+.bloco-cab .seta{transition:transform .15s}
+.bloco-cab[aria-expanded=true] .seta{transform:rotate(90deg)}
+.bloco-corpo{display:flex;flex-direction:column;gap:10px;padding:0 14px 14px}
+.chips{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px}
+.chip-m{min-height:44px;display:flex;align-items:center;justify-content:space-between;gap:6px;padding:0 10px;border-radius:10px;border:0;background:var(--bg);color:var(--ink);font-size:15px;font-weight:600;cursor:pointer;text-align:left}
+.chip-m small{font-size:13px;font-weight:600;color:var(--ink2);font-variant-numeric:tabular-nums}
+.chip-m small.fraco{color:var(--red)}
+.rascunho{border:1.5px solid var(--orange);display:flex;flex-direction:column;gap:10px}
+.rascunho .acts{display:flex;gap:8px;flex-wrap:wrap}
+
+/* Prova (modo Cebraspe) */
+.pv-top{background:var(--band);color:#fff;padding:8px 16px 12px;display:flex;flex-direction:column;gap:10px;position:sticky;top:0;z-index:5}
+.pv-l1{display:flex;align-items:center;gap:8px}
+.pv-x{width:44px;height:44px;display:grid;place-items:center;color:#fff;margin-left:-10px;border:0;background:none;cursor:pointer;border-radius:10px}
+.pv-tit{display:flex;flex-direction:column}
+.pv-tit b{font-size:17px}
+.pv-tit span,.pv-rel small{font-size:13px;color:var(--band-mute)}
+.pv-rel{margin-left:auto;text-align:right;font-size:18px;font-weight:700;font-variant-numeric:tabular-nums;line-height:1.2}
+.pv-rel small{display:block;font-weight:500}
+.pv-rel.passou{color:#ffd3a8}
+.pv-l2{display:flex;align-items:center;gap:10px;font-size:14px;color:var(--band-mute)}
+.pv-barra{flex:1;height:6px;border-radius:3px;background:rgba(255,255,255,.22);position:relative;overflow:hidden}
+.pv-barra i{position:absolute;left:0;top:0;bottom:0;background:#fff;border-radius:3px}
+.pv-cart-btn{min-height:36px;padding:0 12px;border-radius:999px;border:1px solid rgba(255,255,255,.5);background:none;color:#fff;font-weight:600;font-size:14px;cursor:pointer}
+.pv-cart{display:grid;grid-template-columns:repeat(auto-fill,minmax(40px,1fr));gap:4px;max-height:40vh;overflow:auto;padding:2px}
+.pv-cel{min-height:40px;border-radius:8px;border:1px solid rgba(255,255,255,.35);background:rgba(255,255,255,.08);color:#fff;font-size:12px;font-weight:700;cursor:pointer;display:flex;flex-direction:column;align-items:center;justify-content:center;line-height:1.1;font-variant-numeric:tabular-nums}
+.pv-cel b{font-size:11px;color:#ffd3a8}
+.pv-cel.feito{background:#fff;color:var(--btn-blue)}
+.pv-cel.feito b{color:var(--btn-blue)}
+.pv-cel.atual{box-shadow:0 0 0 2px #fff}
+.pv-entregar-top{justify-self:start}
+.pv-corpo{padding:18px 18px 8px;display:flex;flex-direction:column;gap:14px}
+.pv-mat{font-size:14px;color:var(--mute);font-weight:600}
+.pv-item{display:flex;gap:10px}
+.pv-item .n{flex:none;font-size:22px;font-weight:700;color:var(--blue);font-variant-numeric:tabular-nums;line-height:1.25}
+.pv-item p{margin:0;font:19px/1.5 'Source Serif 4',Georgia,serif}
+.tx{border-left:3px solid var(--blue);background:color-mix(in srgb,var(--blue) 5%,var(--card));padding:8px 14px;border-radius:0 8px 8px 0;font:16px/1.6 'Source Serif 4',Georgia,serif}
+.tx summary{cursor:pointer;font:600 14px 'IBM Plex Sans Condensed',sans-serif;color:var(--blue);min-height:36px;display:flex;align-items:center}
 .tx p{margin:6px 0}
-.tx b{font:700 13px 'IBM Plex Sans Condensed',sans-serif;color:var(--blue);margin-right:6px}
-.en{font:18px/1.6 'Source Serif 4',Georgia,serif;margin:0 0 16px}
-.opts{display:flex;flex-wrap:wrap;align-items:center;gap:10px}
-.bub{display:inline-flex;align-items:center;gap:10px;min-height:44px;padding:6px 18px 6px 8px;border:1.5px solid var(--rule);border-radius:999px;background:var(--card);color:var(--ink);font-weight:600;font-size:15px;cursor:pointer}
-.bub:hover:not(:disabled){border-color:var(--blue)}
-.bub .o{width:36px;height:24px;border-radius:50%;border:1.5px solid var(--blue);display:grid;place-items:center;color:var(--blue);font-size:13px;font-weight:700}
-.bub:disabled{cursor:default}
-.bub:disabled:not(.on):not(.gab){opacity:.45}
-.q.ok .bub.on{border-color:var(--green)}
-.q.ok .bub.on .o{background:var(--green);border-color:var(--green);color:#fff}
-.q.err .bub.on{border-color:var(--red)}
-.q.err .bub.on .o{background:var(--red);border-color:var(--red);color:#fff}
-.bub.gab{border-color:var(--green)}
-.bub.gab .o{border-color:var(--green);color:var(--ink);box-shadow:0 0 0 3px color-mix(in srgb,var(--green) 30%,transparent)}
-.bub.gab::after{content:'gabarito';font-size:13px;font-weight:500;color:var(--mute)}
-.redo{margin-left:auto;min-height:44px;padding:0 6px;border:0;background:none;color:var(--blue);font-weight:600;font-size:15px;text-decoration:underline;text-underline-offset:3px;cursor:pointer}
-.verd{margin:18px 0 0;font-weight:700;font-size:16px;outline:none}
-.verd i{font-style:normal;margin-right:6px}
-.q.err .verd i{color:var(--red)}
-.q.ok .verd i{color:var(--green)}
-.q details.com{margin-top:6px}
-.q details.com summary{cursor:pointer;font-weight:600;min-height:36px;display:flex;align-items:center}
-.vote{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-top:14px;padding-top:12px;border-top:1px dashed var(--rule);font-size:14px;color:var(--mute)}
-.vt{min-height:40px;padding:0 14px;border-radius:999px;border:1px solid var(--rule);background:var(--card);color:var(--ink);font-weight:600;font-size:14px;cursor:pointer}
-.vt[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
-.vt.sus{margin-left:auto}
+.tx p b{font:700 13px 'IBM Plex Sans Condensed',sans-serif;color:var(--blue);margin-right:6px}
+.ce{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.ce button{min-height:60px;display:flex;align-items:center;justify-content:center;gap:10px;border-radius:14px;border:2px solid var(--rule);background:var(--card);color:var(--ink);font-weight:700;font-size:18px;cursor:pointer}
+.ce button .o{width:34px;height:24px;border-radius:50%;border:2px solid var(--blue);display:grid;place-items:center;font-size:13px;color:var(--blue)}
+.ce button[aria-pressed=true]{border-color:var(--blue);background:var(--blue-soft)}
+.ce button[aria-pressed=true] .o{background:var(--btn-blue);border-color:var(--btn-blue);color:#fff}
+.branco{min-height:48px;border-radius:12px;border:1.5px dashed var(--mute);background:var(--card);color:var(--ink2);font-weight:600;font-size:16px;cursor:pointer}
+.branco[aria-pressed=true]{border-color:var(--blue);border-style:solid;background:var(--blue-soft);color:var(--ink)}
+.pv-nav{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:6px}
+.confirma{border:1.5px solid var(--blue);display:flex;flex-direction:column;gap:10px}
+.confirma .acts{display:flex;gap:8px;flex-wrap:wrap}
+
+/* Resultado */
+.placar-res{display:flex;align-items:baseline;gap:10px}
+.placar-res b{font-size:52px;line-height:1;font-variant-numeric:tabular-nums}
+.contas{display:flex;flex-wrap:wrap;gap:6px 16px;font-size:15px;color:var(--mute)}
+.contas b{color:var(--ink);font-variant-numeric:tabular-nums}
+.res-blocos{display:flex;flex-direction:column;gap:8px}
+.res-bloco{display:flex;justify-content:space-between;gap:10px;font-size:15px;border-top:1px solid var(--rule);padding-top:8px}
+.filtros{display:flex;gap:8px;flex-wrap:wrap}
+.filtro{min-height:44px;padding:0 14px;border-radius:999px;border:1px solid var(--rule);background:var(--card);color:var(--ink);font-weight:600;font-size:15px;cursor:pointer}
+.filtro[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.corr{display:flex;flex-direction:column;gap:10px}
+.corr .cab{display:flex;align-items:baseline;gap:10px;font-size:14px;color:var(--mute)}
+.corr .cab .n{font-size:20px;font-weight:700;color:var(--blue)}
+.tag{margin-left:auto;font-size:13px;font-weight:700;border-radius:999px;padding:2px 10px;color:#fff;white-space:nowrap}
+.tag.ok{background:var(--green)}
+.tag.err{background:var(--red)}
+.tag.bra{background:var(--sn)}
+.corr .en{margin:0;font:17px/1.55 'Source Serif 4',Georgia,serif}
+.corr .vc{margin:0;font-weight:600}
+.corr details summary{cursor:pointer;font-weight:600;min-height:40px;display:flex;align-items:center;color:var(--blue)}
 /* Explicação em papel pautado: texto em tinta normal; vermelho ou verde só nas linhas e margens. */
-.exp{--ln:var(--red);margin-top:12px;padding:28px 18px 28px 44px;font:16px/28px 'Source Serif 4',Georgia,serif;background-color:var(--paper);background-image:linear-gradient(90deg,transparent 28px,var(--ln) 28px 29px,transparent 29px 32px,var(--ln) 32px 33px,transparent 33px),repeating-linear-gradient(180deg,transparent 0 27px,color-mix(in srgb,var(--ln) 30%,transparent) 27px 28px);border:1px solid color-mix(in srgb,var(--ln) 35%,transparent);border-left:4px solid var(--ln);border-right:4px solid var(--ln);border-radius:4px}
+.exp{--ln:var(--red);padding:24px 16px 24px 40px;font:16px/28px 'Source Serif 4',Georgia,serif;background-color:var(--paper);background-image:linear-gradient(90deg,transparent 22px,var(--ln) 22px 23px,transparent 23px 26px,var(--ln) 26px 27px,transparent 27px),repeating-linear-gradient(180deg,transparent 0 27px,color-mix(in srgb,var(--ln) 30%,transparent) 27px 28px);border:1px solid color-mix(in srgb,var(--ln) 35%,transparent);border-left:4px solid var(--ln);border-right:4px solid var(--ln);border-radius:4px}
 .exp p{margin:0}
 .exp.g{--ln:var(--green)}
-@media(max-width:600px){.exp{padding:28px 12px 28px 36px;background-image:linear-gradient(90deg,transparent 20px,var(--ln) 20px 21px,transparent 21px 24px,var(--ln) 24px 25px,transparent 25px),repeating-linear-gradient(180deg,transparent 0 27px,color-mix(in srgb,var(--ln) 30%,transparent) 27px 28px)}.q{padding:16px 14px 18px}.en{font-size:17px}.vt.sus{margin-left:0}}
-</style>
-<main>
-  <section class="wrap view" id="v-questoes" aria-label="Questões">
-    <nav class="tabs" id="abas" aria-label="Matérias"></nav>
-    <div id="lista"><p class="aviso">Carregando as matérias…</p></div>
-    <button class="mais" id="mais" hidden></button>
-  </section>
+.exp .dica{margin-top:4px}
+.vote{display:flex;flex-wrap:wrap;align-items:center;gap:8px;font-size:15px;color:var(--mute)}
+.vt{min-height:44px;padding:0 16px;border-radius:999px;border:1.5px solid var(--rule);background:var(--card);color:var(--ink);font-weight:600;font-size:15px;cursor:pointer}
+.vt[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.vt.sus{margin-left:auto;border-style:dashed}
+.vt.link{border:0;background:none;color:var(--mute);text-decoration:underline;text-underline-offset:3px;padding:0 4px;margin-left:auto}
+.vt.link[aria-pressed=true]{color:var(--red);background:none}
 
-<style>
-.cart{border:1.5px solid var(--blue);border-radius:10px;padding:16px;color:var(--blue)}
-.rows{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));column-gap:18px}
-.row{display:flex;align-items:center;gap:10px;min-height:44px;padding:0 6px;border:0;border-bottom:1px dotted color-mix(in srgb,var(--blue) 40%,transparent);background:none;color:var(--blue);font-weight:600;font-size:16px;cursor:pointer}
-.row:hover{background:color-mix(in srgb,var(--blue) 7%,transparent)}
-.row .n{width:2.4ch;text-align:right;font-variant-numeric:tabular-nums}
-.b{width:34px;height:22px;border:1.5px solid var(--blue);border-radius:50%;display:grid;place-items:center;font-size:12px;font-weight:700}
-.b.g{background:var(--green);border-color:var(--green);color:#fff}
-.b.r{background:var(--red);border-color:var(--red);color:#fff}
-.b.ring{border-color:var(--green);box-shadow:0 0 0 2px color-mix(in srgb,var(--green) 35%,transparent)}
-.hint{margin:12px 0 0;font-size:14px;color:var(--mute)}
-.acts{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
-.act{min-height:44px;border:1px solid var(--rule);border-radius:8px;background:var(--card);color:var(--ink);font-weight:600;font-size:15px;cursor:pointer;padding:0 16px}
-.act:hover{border-color:var(--ink)}
-.act.forte{border-color:var(--blue);color:var(--blue)}
-</style>
-  <section class="wrap view" id="v-objetivo" aria-label="Português objetivo" hidden>
-    <h2>Português objetivo</h2>
-    <p class="sub">Múltipla escolha, uma por vez. Toque na alternativa e a correção aparece na hora. Depois marque Fácil ou Difícil: as difíceis voltam antes nas próximas rodadas e guiam a próxima bateria de questões. No teclado: A a D (ou 1 a 4) para responder e Enter para a próxima.</p>
-    <nav class="tabs" id="ob-temas" aria-label="Temas"></nav>
-    <div class="ob-placar" id="ob-placar" aria-live="polite"></div>
-    <div id="ob-card"></div>
-  </section>
+/* Roadmap */
+.escada{list-style:none;margin:0;padding:10px 14px 6px;display:flex;flex-direction:column}
+.escada li{display:flex;gap:12px;min-height:48px}
+.escada .trilha{flex:none;width:22px;display:flex;flex-direction:column;align-items:center}
+.escada .trilha i{width:2px;background:var(--rule)}
+.escada .trilha i.cima{height:6px}
+.escada .trilha i.baixo{flex:1}
+.escada .trilha i.feito{background:var(--blue)}
+.escada .no{width:18px;height:18px;border-radius:50%;border:2px solid var(--mute);background:var(--card);flex:none}
+.escada .no.feito{border-color:var(--blue);background:var(--blue)}
+.escada .no.atual{box-shadow:0 0 0 4px color-mix(in srgb,var(--blue) 25%,transparent)}
+.escada .txt{display:flex;flex-direction:column;flex:1;padding-bottom:6px}
+.escada .l1{display:flex;align-items:center;gap:8px}
+.escada .l1 b{font-size:15px}
+.escada .l1 .pts{margin-left:auto;font-weight:700;font-variant-numeric:tabular-nums}
+.escada .l1 .voce{margin-left:auto;background:var(--btn-blue);color:#fff}
+.escada .regra{font-size:13px;color:var(--mute)}
+.escada li.longe .l1 b,.escada li.longe .pts{color:var(--mute)}
+.blocos-r{display:flex;flex-direction:column;gap:10px}
+.blocos-r .cab{display:flex;justify-content:space-between;align-items:baseline;gap:8px;flex-wrap:wrap}
+.blocos-r .leg{display:flex;gap:10px;font-size:12px;color:var(--mute)}
+.blocos-r .leg span{display:inline-flex;align-items:center;gap:4px}
+.blocos-r .leg i{width:3px;height:12px;display:inline-block}
+.br-linha{display:flex;justify-content:space-between;gap:8px;font-size:14px}
+.br-linha span:last-child{font-variant-numeric:tabular-nums}
+.br-trilho{position:relative;height:10px;border-radius:5px;background:color-mix(in srgb,var(--ink) 10%,transparent);margin-top:4px}
+.br-trilho i{position:absolute;top:0;bottom:0;left:0;border-radius:5px;background:var(--sc)}
+.br-trilho .min,.br-trilho .meta{position:absolute;top:-3px;width:3px;height:16px}
+.br-trilho .min{background:var(--red)}
+.br-trilho .meta{background:var(--ink)}
+.prox{background:var(--blue-soft);border-radius:14px;padding:12px 14px;display:flex;flex-wrap:wrap;align-items:center;gap:10px 12px}
+.prox .t{display:flex;flex-direction:column;flex:1 1 200px}
+.prox .t b{font-size:16px}
+.prox .t span{font-size:14px;color:var(--ink2)}
 
-  <section class="wrap view" id="v-cartao" aria-label="Cartão-resposta" hidden>
-    <h2>Cartão-resposta</h2>
-    <p class="sub" id="cart-info"></p>
-    <div class="cart"><div class="rows" id="cartao"></div></div>
-    <p class="hint">Bolha verde: acerto. Vermelha: erro. Anel verde: o gabarito do item que você errou. Toque no número para ir ao item.</p>
-    <div class="acts">
-      <button class="act" id="ref">Refazer as erradas desta rodada</button>
-      <button class="act" id="nova">Nova rodada nesta matéria</button>
-    </div>
-  </section>
+/* Desempenho */
+.kpis{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+.kpi{background:var(--card);border:1px solid var(--rule);border-radius:12px;padding:10px 12px}
+.kpi b{display:block;font-size:26px;font-variant-numeric:tabular-nums;line-height:1.2}
+.kpi span{display:block;font-size:13px;color:var(--mute);line-height:1.3}
+.graf{position:relative;height:150px;margin-top:12px}
+.graf .ref{position:absolute;left:0;right:0;border-top:1.5px dashed var(--ink)}
+.graf .ref.min{border-top-color:var(--red)}
+.graf .rot{position:absolute;right:0;font-size:11px;line-height:1.2;background:var(--card);padding-left:4px}
+.graf .rot.min{color:var(--red)}
+.graf .colunas{position:absolute;left:0;right:78px;top:0;bottom:0;display:flex;align-items:flex-end;gap:8px}
+.graf .col{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;height:100%}
+.graf .col span{font-size:11px;font-weight:700;font-variant-numeric:tabular-nums}
+.graf .col i{width:100%;max-width:34px;border-radius:4px 4px 0 0;background:var(--sc);min-height:2px}
+.eixo-x{display:flex;gap:8px;margin-right:78px;margin-top:4px}
+.eixo-x span{flex:1;text-align:center;font-size:11px;color:var(--mute);white-space:nowrap;overflow:hidden}
+.fracos a,.fracos button{min-height:48px;display:flex;align-items:center;gap:10px;width:100%;border:0;border-bottom:1px solid var(--rule);background:none;color:var(--ink);text-align:left;cursor:pointer;padding:0}
+.fracos .t{display:flex;flex-direction:column;flex:1}
+.fracos .t b{font-size:15px}
+.fracos .t span{font-size:13px;color:var(--mute)}
+.fracos .ir{font-weight:700;color:var(--blue);font-size:15px}
+.st-linha{display:flex;align-items:center;gap:10px;background:var(--orange-soft);border-radius:12px;padding:10px 14px;text-decoration:none;color:var(--ink);font-size:14px}
+.st-linha .ico{color:var(--orange);width:20px;height:20px}
+details.tudo>summary{cursor:pointer;font-weight:700;color:var(--blue);min-height:44px;display:flex;align-items:center}
+.tudo-corpo{display:flex;flex-direction:column;gap:16px;margin-top:6px}
+.tabela{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:14px}
+th,td{padding:7px 6px;border-bottom:1px solid var(--rule);text-align:left}
+td.nm,th.nm{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.painel h3{font-size:17px;margin:0 0 2px}
+.bars{display:grid;gap:10px}
+.bar{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 12px;align-items:end}
+.bar .rotulo{font-size:15px;line-height:1.25}
+.bar .rotulo small{display:block;font-size:13px;color:var(--mute)}
+.bar .val{font-weight:700;font-variant-numeric:tabular-nums;white-space:nowrap;text-align:right}
+.bar .val small{font-weight:500;color:var(--mute)}
+.trilho{grid-column:1/-1;height:10px;border-radius:3px;background:color-mix(in srgb,var(--ink) 8%,transparent);display:flex;gap:2px;overflow:hidden}
+.trilho i{display:block;height:100%}
+.trilho i.c{background:var(--sc)}
+.trilho i.e{background:var(--se)}
+.leg2{display:flex;gap:16px;font-size:14px;color:var(--mute);margin:8px 0 10px}
+.leg2 i{display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:6px;vertical-align:-1px}
+#jsonout{width:100%;min-height:140px;font:12px/1.4 ui-monospace,Menlo,Consolas,monospace;border:1px solid var(--rule);border-radius:8px;padding:8px;background:var(--card);color:var(--ink)}
+.reset-conf{border:1.5px solid var(--red);border-radius:12px;padding:14px;display:flex;flex-direction:column;gap:10px}
+.reset-conf p{margin:0}
+.chk{display:flex;gap:10px;align-items:flex-start;min-height:44px;cursor:pointer}
+.chk input{width:20px;height:20px;margin:2px 0 0;flex:none}
+.acts{display:flex;gap:8px;flex-wrap:wrap}
 
-<style>
-.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(10em,1fr));gap:12px;margin:18px 0 26px}
-.kpi{border:1px solid var(--rule);border-radius:10px;padding:14px 16px;background:var(--card)}
-.kpi b{display:block;font-size:clamp(30px,4vw,40px);line-height:1;font-variant-numeric:tabular-nums}
-.kpi span{display:block;font-size:14px;color:var(--mute);margin-top:6px}
-.paineis{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
-.painel{border:1px solid var(--rule);border-radius:10px;padding:16px;background:var(--card)}
-.painel.full{grid-column:1/-1}
-/* Português objetivo: uma questão por vez, alternativas largas; vermelho e verde só em bordas e marcadores. */
-.ob-placar{display:flex;flex-wrap:wrap;gap:6px 18px;margin:0 0 12px;font-size:15px;color:var(--mute)}
-.ob-placar b{color:var(--ink);font-variant-numeric:tabular-nums}
-.oq .alts{display:grid;gap:10px}
-.alt{display:flex;align-items:center;gap:12px;width:100%;min-height:52px;padding:10px 14px;border:1.5px solid var(--rule);border-radius:12px;background:var(--card);color:var(--ink);font:500 16px/1.4 'IBM Plex Sans Condensed',sans-serif;text-align:left;cursor:pointer}
-.alt:hover:not(:disabled){border-color:var(--blue)}
-.alt:focus-visible,.oq .en:focus-visible{outline:3px solid color-mix(in srgb,var(--blue) 50%,transparent);outline-offset:2px}
-.alt .lt{flex:none;width:32px;height:32px;border-radius:50%;border:1.5px solid var(--blue);display:grid;place-items:center;color:var(--blue);font-weight:700;font-size:15px}
+/* Stamina diária */
+body[data-view=stamina]{background:light-dark(#fbf8f4,#100f0d)}
+.st-top{display:flex;align-items:center;gap:10px}
+.st-x{width:44px;height:44px;display:grid;place-items:center;border-radius:12px;color:var(--ink);margin-left:-10px;text-decoration:none}
+.st-top b{font-size:18px}
+.st-top .seq{margin-left:auto;display:inline-flex;align-items:center;gap:4px;font-size:14px;font-weight:600;color:var(--orange)}
+.st-top .seq .ico{width:16px;height:16px}
+.passos{display:grid;grid-template-columns:repeat(10,minmax(0,1fr));gap:4px}
+.passos i{height:6px;border-radius:3px;background:light-dark(#e9e4dd,#2c2823)}
+.passos i.feito{background:var(--btn-orange)}
+.passos i.agora{background:light-dark(#e8b98c,#7a4f26)}
+.st-meta{display:flex;justify-content:space-between;gap:8px;font-size:14px;color:var(--mute)}
+.st-meta b{color:var(--ink)}
+.st-tema{display:flex;align-items:center;gap:8px;font-size:14px;color:var(--mute)}
+.st-tema select{min-height:40px;border-radius:10px;border:1px solid var(--rule);background:var(--card);color:var(--ink);padding:0 10px;font-size:15px;flex:1;max-width:260px}
+.oq{display:flex;flex-direction:column;gap:12px}
+.oq .en{margin:0;font:20px/1.4 'Source Serif 4',Georgia,serif;outline:none}
+.alts{display:flex;flex-direction:column;gap:8px}
+.alt{display:flex;align-items:center;gap:12px;width:100%;min-height:52px;padding:8px 14px;border:1.5px solid light-dark(#e3e1dc,#34302a);border-radius:12px;background:var(--card);color:var(--ink);font:500 16px/1.35 'IBM Plex Sans Condensed',sans-serif;text-align:left;cursor:pointer}
+.alt:hover:not(:disabled){border-color:var(--orange)}
+.alt .lt{flex:none;width:30px;height:30px;border-radius:50%;border:1.5px solid light-dark(#d9a77a,#8a6440);display:grid;place-items:center;color:var(--orange);font-weight:700;font-size:14px}
 .alt .at{flex:1}
-.alt .mk{flex:none;font-weight:700;font-size:18px}
+.alt .mk{flex:none;font-weight:700;font-size:17px}
 .alt:disabled{cursor:default}
 .alt.certa{border:2px solid var(--green)}
 .alt.certa .lt{background:var(--green);border-color:var(--green);color:#fff}
@@ -215,90 +293,149 @@ h2{font-size:26px;line-height:1.1;letter-spacing:-.01em;margin:0 0 6px}
 .alt.errada{border:2px solid var(--red)}
 .alt.errada .lt{background:var(--red);border-color:var(--red);color:#fff}
 .alt.errada .mk{color:var(--red)}
-.alt.apagada{opacity:.5}
-.oq .exp .dica{margin-top:4px}
-.ob-acts{display:flex;align-items:center;gap:12px;margin-top:14px}
-.ob-acts .act{min-width:170px}
-.oq.fim h3{margin:0 0 6px;font-size:22px}
-.reset{margin-top:40px;padding-top:20px;border-top:1px solid var(--rule)}
-.reset-conf{margin-top:12px;padding:16px;border:1px solid var(--red);border-radius:10px}
-.reset-conf p{margin:0 0 10px}
-.chk{display:flex;gap:10px;align-items:flex-start;min-height:44px;cursor:pointer}
-.chk input{width:20px;height:20px;margin:2px 0 0;flex:none}
-.act.perigo{color:var(--red);border-color:var(--red)}
-.act.perigo.forte{background:var(--red);border-color:var(--red);color:#fff}
-.ok-msg{border-style:solid;color:var(--ink);margin-bottom:16px}
-.bars.cols{grid-template-columns:repeat(auto-fit,minmax(260px,1fr));column-gap:28px;row-gap:12px}
-.painel h3{font-size:18px;margin:0 0 2px}
-.painel .nota{font-size:13px;color:var(--mute);margin:0 0 12px}
-.bars{display:grid;gap:10px}
-.bar{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 12px;align-items:end}
-.bar .rot{font-size:15px;line-height:1.25}
-.bar .rot small{display:block;font-size:13px;color:var(--mute)}
-.bar .val{font-weight:700;font-variant-numeric:tabular-nums;white-space:nowrap;text-align:right}
-.bar .val small{font-weight:500;color:var(--mute)}
-.trilho{grid-column:1/-1;height:10px;border-radius:3px;background:color-mix(in srgb,var(--ink) 8%,transparent);display:flex;gap:2px;overflow:hidden}
-.trilho i{display:block;height:100%;border-radius:0 3px 3px 0}
-.trilho i.c{background:var(--sc)}
-.trilho i.e{background:var(--se)}
-.trilho i.n{background:var(--sn)}
-.leg{display:flex;gap:16px;font-size:14px;color:var(--mute);margin:0 0 12px}
-.leg i{display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:6px;vertical-align:-1px}
-.dias{display:flex;align-items:flex-end;gap:3px;height:160px;border-bottom:1px solid var(--rule);padding-top:8px}
-.dia{flex:1;display:flex;flex-direction:column-reverse;gap:2px;height:100%;justify-content:flex-start;cursor:default}
-.dia i{display:block;border-radius:3px 3px 0 0;min-height:0}
-.dia i.c{background:var(--sc)}
-.dia i.e{background:var(--se)}
-.eixo{display:flex;gap:3px;font-size:12px;color:var(--mute);margin-top:4px}
-.eixo span{flex:1;text-align:center;white-space:nowrap;overflow:visible}
-.vazio{color:var(--mute);font-size:15px;margin:4px 0}
-#tip{position:fixed;z-index:20;pointer-events:none;background:var(--ink);color:var(--bg);font-size:13px;padding:6px 9px;border-radius:6px;max-width:260px}
-.tabela{overflow-x:auto;margin-top:6px}
-table{border-collapse:collapse;width:100%;font-size:14px}
-th,td{padding:7px 8px;border-bottom:1px solid var(--rule);text-align:left}
-td.nm,th.nm{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
-details.mais-info summary{cursor:pointer;font-weight:600;min-height:44px;display:flex;align-items:center}
-#jsonout{width:100%;min-height:140px;font:12px/1.4 ui-monospace,Menlo,Consolas,monospace;border:1px solid var(--rule);border-radius:6px;padding:8px;background:var(--card);color:var(--ink)}
-@media(max-width:760px){.paineis{grid-template-columns:minmax(0,1fr)}.dias{height:120px}}
-@media(max-width:600px){table{font-size:13px}th,td{padding:6px 4px}}
+.alt.apagada{opacity:.55}
+.st-fim{display:flex;flex-direction:column;gap:12px;text-align:left}
+.st-fim h2{font-size:24px}
 </style>
-  <section class="wrap largo view" id="v-desempenho" aria-label="Desempenho" hidden>
-    <div id="dash"><p class="aviso">Calculando…</p></div>
-  </section>
-
-<style>
-.imp{display:grid;gap:16px}
-.imp label{display:block;font-weight:600;margin-bottom:6px}
-.imp input[type=password],.imp input[type=file]{font-size:16px;width:100%;max-width:420px;min-height:44px;padding:8px 10px;border:1px solid var(--rule);border-radius:8px;background:var(--card);color:var(--ink)}
-.log{font:13px/1.5 ui-monospace,Menlo,Consolas,monospace;background:color-mix(in srgb,var(--ink) 5%,var(--card));border-radius:8px;padding:10px 12px;white-space:pre-wrap;overflow-wrap:anywhere;min-height:44px}
-</style>
-</main>
-<div id="tip" role="tooltip" hidden></div>
+</head>
+<body data-view="inicio">
+<div class="app">
+  <section id="v-inicio" class="view" aria-label="Início"></section>
+  <section id="v-stamina" class="view" aria-label="Stamina diária" hidden></section>
+  <section id="v-simulado" class="view" aria-label="Simulado" hidden></section>
+  <section id="v-prova" class="view" aria-label="Simulado em andamento" hidden></section>
+  <section id="v-resultado" class="view" aria-label="Resultado do simulado" hidden></section>
+  <section id="v-roadmap" class="view" aria-label="Roadmap" hidden></section>
+  <section id="v-desempenho" class="view" aria-label="Desempenho" hidden></section>
+</div>
+<nav class="nav" aria-label="Principal">
+  <div class="nav-in">
+    <a href="#inicio" data-v="inicio"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11 12 4l9 7"/><path d="M5 10v10h14V10"/></svg>Início</a>
+    <a href="#stamina" data-v="stamina"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M13 2 4 14h7l-1 8 9-12h-7l1-8z"/></svg>Stamina</a>
+    <a href="#simulado" data-v="simulado"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 4h6v3H9z"/><path d="M9 5H6v16h12V5h-3"/><path d="m9 14 2 2 4-4"/></svg>Simulado</a>
+  </div>
+</nav>
 
 <script>
 {
 const $ = id => document.getElementById(id);
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
-const nome = v => v === 'C' ? 'CERTO' : 'ERRADO';
 const pad = n => String(n).padStart(2, '0');
 const diaLocal = d => `${d.getFullYear()}-${pad(d.getMonth() + 1)}-${pad(d.getDate())}`;
 const pct = x => Math.round(x * 100);
-const BLOCO = 20;
+const sinal = n => n < 0 ? '−' + Math.abs(n) : String(n);
+const plural = (n, um, varios) => `${n} ${n === 1 ? um : varios}`;
+const juntar = xs => xs.length <= 1 ? (xs[0] || '') : xs.slice(0, -1).join(', ') + ' e ' + xs[xs.length - 1];
+const guardar = (k, v) => { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) {} };
+const ler = (k, padrao) => { try { const t = localStorage.getItem(k); return t ? JSON.parse(t) : padrao; } catch (e) { return padrao; } };
+const apagar = k => { try { localStorage.removeItem(k); } catch (e) {} };
+const fnv = s => { let h = 2166136261; for (const ch of s) { h ^= ch.charCodeAt(0); h = Math.imul(h, 16777619); } return h >>> 0; };
+const nomeLetra = v => v === 'C' ? 'Certo' : v === 'E' ? 'Errado' : 'Em branco';
+const ICO = {
+  raio: '<svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M13 2 4 14h7l-1 8 9-12h-7l1-8z"/></svg>',
+  prancheta: '<svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 4h6v3H9z"/><path d="M9 5H6v16h12V5h-3"/><path d="m9 14 2 2 4-4"/></svg>',
+  x: '<svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>',
+  seta: '<svg class="ico seta" viewBox="0 0 24 24" aria-hidden="true" style="width:18px;height:18px;color:var(--mute)"><path d="m9 6 6 6-6 6"/></svg>'
+};
+
+/* ============ A prova da PRF (edital de 2021, Cebraspe) ============ */
+// Ordem das matérias no caderno e itens de cada uma numa prova completa (contagem de cursinhos; o edital não fixa).
+const ORDEM = ['portugues', 'raciocinio', 'informatica', 'fisica', 'etica', 'geopolitica', 'ingles', 'transito', 'administrativo', 'constitucional', 'penal', 'processo-penal', 'leg-especial', 'direitos-humanos'];
+const PESOS = { portugues: 18, raciocinio: 6, informatica: 7, fisica: 5, etica: 6, geopolitica: 5, ingles: 8, transito: 30, administrativo: 7, constitucional: 7, penal: 5, 'processo-penal': 5, 'leg-especial': 6, 'direitos-humanos': 5 };
+const BLOCO_DE = { portugues: 'I', raciocinio: 'I', informatica: 'I', fisica: 'I', etica: 'I', geopolitica: 'I', ingles: 'I', transito: 'II', administrativo: 'III', constitucional: 'III', penal: 'III', 'processo-penal': 'III', 'leg-especial': 'III', 'direitos-humanos': 'III' };
+const CURTO = { portugues: 'Português', raciocinio: 'Raciocínio', informatica: 'Informática', fisica: 'Física', etica: 'Ética', geopolitica: 'Geopolítica', ingles: 'Inglês', transito: 'Trânsito', administrativo: 'Administrativo', constitucional: 'Constitucional', penal: 'Penal', 'processo-penal': 'Processo Penal', 'leg-especial': 'Leg. Especial', 'direitos-humanos': 'Dir. Humanos' };
+// Mínimos do edital de 2021 e metas de folga (85 no total, cerca de 71% líquido em cada bloco).
+const BLOCOS = [
+  { id: 'I', nome: 'Bloco I', sub: 'Básicas', itens: 55, min: 15, meta: 39 },
+  { id: 'II', nome: 'Bloco II', sub: 'Trânsito', itens: 30, min: 10, meta: 21 },
+  { id: 'III', nome: 'Bloco III', sub: 'Direito', itens: 35, min: 10, meta: 25 }
+];
+const NIVEIS = [
+  { n: 4, nome: 'Topo', pontos: 100, regra: 'perto do 1º colocado de 2021 (101)' },
+  { n: 3, nome: 'Com folga', pontos: 85, regra: 'cada bloco na meta: I 39, II 21, III 25' },
+  { n: 2, nome: 'Zona de corte', pontos: 73, regra: 'nota do último aprovado em 2021' },
+  { n: 1, nome: 'Fora da eliminação', pontos: 50, regra: 'total 50 e mínimos I 15, II 10, III 10' },
+  { n: 0, nome: 'Começo', pontos: null, regra: 'ainda abaixo de algum mínimo' }
+];
+const BASE_FATOR = 2.5;      // base do nível: os últimos (2,5 × peso) itens de simulado de cada matéria; 300 no total
+const MIN_MAT = 5;           // itens mínimos de uma matéria para entrar na projeção
+const META_STAMINA = 10;     // perguntas por dia
+const MIN_POR_ITEM = 2.25;   // 4h30 para 120 itens
+const POR_MATERIA = 20, MAX_ERROS = 30, FRACAO_TEXTO = 0.72; // Português: ~13 de 18 itens vêm de textos, como em 2021
 const REGRA = { dificeis_e_erradas: 0.4, faceis: 0.1, padrao_da_banca: 0.5, observacao: 'Temas com erro ou voto difícil recebem 40% das questões novas; temas votados fácil, 10%; os outros 50% seguem a incidência da banca no edital, priorizando temas ainda não cobertos. Questões novas nunca apagam as existentes.' };
 const REGRA_OBJ = { dificeis_e_erradas: 0.6, faceis: 0.1, outros_temas: 0.3, observacao: 'Treino de Português: 60% das questões novas vão para os temas com mais erros e votos Difícil, retomando o ponto exato das questões votadas Difícil; 10% para temas votados Fácil; 30% para os outros temas e assuntos ainda não cobertos. Gabarito suspeito é conferido e corrigido no arquivo. Questões novas nunca apagam as existentes.' };
-const guardar = (k, v) => { try { localStorage.setItem(k, JSON.stringify(v)); } catch(e){} };
-const ler = (k, padrao) => { try { const t = localStorage.getItem(k); return t ? JSON.parse(t) : padrao; } catch(e){ return padrao; } };
+const curto = slug => (MATERIAS.find(m => m.slug === slug) || {}).curto || CURTO[slug] || slug;
+function tituloProva(tipo, alvo) {
+  if (tipo === 'completa') return 'Prova completa';
+  if (tipo === 'bloco') { const B = BLOCOS.find(b => b.id === alvo); return B ? `${B.nome} · ${B.sub}` : 'Bloco'; }
+  if (tipo === 'materia') return curto(alvo);
+  return 'Meus erros';
+}
 
 /* ============ Dados: banco (API na Vercel) ou navegador (arquivos JSON + localStorage) ============ */
 const api = {
   async get(rota, p) { const r = await fetch('api/' + rota + (p ? '?' + new URLSearchParams(p) : ''), { cache: 'no-store' }); if (!r.ok) throw new Error((await r.json().catch(() => ({}))).erro || r.status); return r.json(); },
-  async post(rota, corpo, extra) { const r = await fetch('api/' + rota, { method: 'POST', headers: { 'Content-Type': 'application/json', ...(extra || {}) }, body: JSON.stringify(corpo) }); const j = await r.json().catch(() => ({})); if (!r.ok) throw Object.assign(new Error(j.erro || r.status), { detalhes: j, status: r.status }); return j; }
+  async post(rota, corpo) { const r = await fetch('api/' + rota, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(corpo) }); const j = await r.json().catch(() => ({})); if (!r.ok) throw new Error(j.erro || r.status); return j; }
 };
 
-const H_KEY = 'simulado-prf-historico-v1', LOG_KEY = 'simulado-prf-log-v1', HO_KEY = 'simulado-prf-objetivo-v1';
-const fnv = s => { let h = 2166136261; for (const ch of s) { h ^= ch.charCodeAt(0); h = Math.imul(h, 16777619); } return h >>> 0; };
+const H_KEY = 'simulado-prf-historico-v1', LOG_KEY = 'simulado-prf-log-v1', HO_KEY = 'simulado-prf-objetivo-v1', HOD_KEY = 'simulado-prf-objetivo-dias-v1', SIM_KEY = 'simulado-prf-simulados-v1';
 const local = {
-  ind: null, cache: new Map(), H: ler(H_KEY, {}), LOG: ler(LOG_KEY, []), HO: ler(HO_KEY, {}), objCache: null,
+  ind: null, cache: new Map(), H: ler(H_KEY, {}), LOG: ler(LOG_KEY, []), HO: ler(HO_KEY, {}), HOD: ler(HOD_KEY, {}), SIM: ler(SIM_KEY, { seq: 0, lista: [], itens: [] }), objCache: null, rodadaObj: null,
+  async indice() { if (!this.ind) { const r = await fetch('questoes/indice.json', { cache: 'no-cache' }); if (!r.ok) throw new Error('sem índice'); this.ind = await r.json(); } return this.ind; },
+  async arquivo(m) {
+    if (!this.cache.has(m.slug)) this.cache.set(m.slug, fetch('questoes/' + m.arquivo).then(r => { if (!r.ok) throw new Error(r.status); return r.json(); }).then(a => a.map(q => ({ ...q, materia: m.slug, materia_nome: m.nome }))).catch(e => { this.cache.delete(m.slug); throw e; }));
+    return this.cache.get(m.slug);
+  },
+  enriquecer(q) { const h = this.H[q.id] || {}; return { ...q, ultimo_acerto: h.u ? h.u === 'c' : null, dificuldade: h.v || null, suspeito: !!h.s }; },
+  async materias() {
+    const ind = await this.indice();
+    return ind.materias.map((m, i) => { const hs = Object.entries(this.H).filter(([, h]) => h.m === m.slug); return { slug: m.slug, nome: m.nome, curto: m.curto, bloco: m.bloco, ordem: i + 1, total: m.total, respondidas: hs.filter(([, h]) => h.u).length, erradas_agora: hs.filter(([, h]) => h.u === 'e').length }; });
+  },
+  registrar(q, resposta) {
+    const ok = resposta === q.gabarito, h = this.H[q.id] || {};
+    this.H[q.id] = { m: q.materia, mn: q.materia_nome, t: q.tema, c: (h.c || 0) + (ok ? 1 : 0), e: (h.e || 0) + (ok ? 0 : 1), u: ok ? 'c' : 'e', d: diaLocal(new Date()), v: h.v, s: h.s };
+    this.LOG.push({ id: q.id, ok, d: diaLocal(new Date()) }); if (this.LOG.length > 20000) this.LOG = this.LOG.slice(-20000);
+    return ok;
+  },
+  async votar(q, dificuldade, suspeito) {
+    const h = this.H[q.id] || (this.H[q.id] = { m: q.materia, mn: q.materia_nome, t: q.tema });
+    h.v = dificuldade || undefined; h.s = suspeito ? 1 : undefined; guardar(H_KEY, this.H);
+  },
+  async montarProva({ tipo, alvo, seed }) {
+    const ind = await this.indice();
+    const plano = tipo === 'completa' || tipo === 'erros' ? ORDEM : tipo === 'bloco' ? ORDEM.filter(s => BLOCO_DE[s] === alvo) : tipo === 'materia' ? [alvo] : [];
+    const grupo = q => q.ultimo_acerto === null ? 0 : (q.ultimo_acerto ? 2 : 1);
+    const chave = q => fnv((q.texto ? 't' + fnv(q.texto) : q.id) + seed);
+    let itens = [];
+    for (const slug of plano) {
+      const m = ind.materias.find(x => x.slug === slug); if (!m) continue;
+      let qs = (await this.arquivo(m)).map(q => ({ ...this.enriquecer(q), bloco: m.bloco }));
+      if (tipo === 'erros') qs = qs.filter(q => q.ultimo_acerto === false);
+      qs.sort((a, b) => grupo(a) - grupo(b) || chave(a) - chave(b) || (a.id < b.id ? -1 : 1));
+      if (tipo === 'erros') { itens.push(...qs); continue; }
+      const n = tipo === 'materia' ? POR_MATERIA : PESOS[slug], com = qs.filter(q => q.texto), sem = qs.filter(q => !q.texto);
+      const cota = !com.length ? 0 : !sem.length ? n : Math.min(Math.round(n * FRACAO_TEXTO), com.length);
+      itens.push(...com.slice(0, cota), ...sem.slice(0, n - cota));
+    }
+    if (tipo === 'erros') itens = itens.sort((a, b) => chave(a) - chave(b)).slice(0, MAX_ERROS);
+    return { tipo, alvo, seed, itens };
+  },
+  async entregarProva(corpo, itens) {
+    const mapa = new Map(itens.map(q => [q.id, q])), sid = 'n' + (++this.SIM.seq), linhas = [];
+    let c = 0, e = 0, b = 0;
+    for (const x of corpo.respostas) {
+      const q = mapa.get(x.id); if (!q) continue;
+      if (x.r === 'B') { b++; linhas.push([sid, q.materia, 'B', null]); continue; }
+      const ok = this.registrar(q, x.r); if (ok) c++; else e++;
+      linhas.push([sid, q.materia, x.r, ok]);
+    }
+    const simulado = { id: sid, tipo: corpo.tipo, alvo: corpo.alvo || null, itens: linhas.length, certas: c, erradas: e, brancos: b, duracao_s: corpo.duracao_s, criado_em: new Date().toISOString() };
+    this.SIM.lista = [simulado, ...this.SIM.lista].slice(0, 200);
+    this.SIM.itens = linhas.concat(this.SIM.itens).slice(0, 5000);
+    guardar(SIM_KEY, this.SIM); guardar(H_KEY, this.H); guardar(LOG_KEY, this.LOG);
+    return { simulado };
+  },
+  async historico() { return { simulados: this.SIM.lista.slice(0, 60), itens: this.SIM.itens.slice(0, 3000) }; },
   async objArquivo() {
     if (!this.objCache) this.objCache = fetch('objetivas/portugues.json', { cache: 'no-cache' }).then(r => { if (!r.ok) throw new Error(r.status); return r.json(); }).catch(e => { this.objCache = null; throw e; });
     return this.objCache;
@@ -318,12 +455,14 @@ const local = {
       const h = this.HO[q.id] || {}; t.total++; t.tentativas += (h.c || 0) + (h.e || 0); t.certas += h.c || 0; if (q.ultimo_acerto === false) t.erradas_agora++; if (q.dificuldade === 'd') t.dificeis++;
     }
     const pool = this.rodadaObj.pool;
-    return { total: pool.length, itens: pool.slice(offset, offset + limite), temas };
+    return { total: pool.length, itens: pool.slice(offset, offset + limite), temas, dias: Object.entries(this.HOD).map(([dia, n]) => ({ dia, n })).sort((a, b) => a.dia < b.dia ? -1 : 1) };
   },
   async responderObj(q, resposta) {
-    const ok = resposta === q.gabarito, h = this.HO[q.id] || {};
+    const ok = resposta === q.gabarito, h = this.HO[q.id] || {}, d = diaLocal(new Date());
     this.HO[q.id] = { t: q.tema, c: (h.c || 0) + (ok ? 1 : 0), e: (h.e || 0) + (ok ? 0 : 1), u: ok ? 'c' : 'e', v: h.v, s: h.s };
-    guardar(HO_KEY, this.HO);
+    this.HOD[d] = (this.HOD[d] || 0) + 1;
+    const corte = diaLocal(new Date(Date.now() - 90 * 864e5)); for (const k of Object.keys(this.HOD)) if (k < corte) delete this.HOD[k];
+    guardar(HO_KEY, this.HO); guardar(HOD_KEY, this.HOD);
     return { acertou: ok };
   },
   async votarObj(q, dificuldade, suspeito) {
@@ -345,39 +484,6 @@ const local = {
     return { regra_proxima_bateria: REGRA_OBJ, tentativas: por_tema.reduce((s, t) => s + t.tentativas, 0), certas: por_tema.reduce((s, t) => s + t.certas, 0), por_tema,
       erradas_por_ultimo: ids(h => h.u === 'e'), votos: { faceis: ids(h => h.v === 'f'), dificeis: ids(h => h.v === 'd') }, gabarito_suspeito: ids(h => h.s) };
   },
-  async indice() { if (!this.ind) { const r = await fetch('questoes/indice.json', { cache: 'no-cache' }); if (!r.ok) throw new Error('sem indice'); this.ind = await r.json(); } return this.ind; },
-  async arquivo(m) {
-    if (!this.cache.has(m.slug)) this.cache.set(m.slug, fetch('questoes/' + m.arquivo).then(r => { if (!r.ok) throw new Error(r.status); return r.json(); }).then(a => a.map(q => ({ ...q, materia: m.slug, materia_nome: m.nome }))).catch(e => { this.cache.delete(m.slug); throw e; }));
-    return this.cache.get(m.slug);
-  },
-  enriquecer(q) { const h = this.H[q.id] || {}; return { ...q, ultimo_acerto: h.u ? h.u === 'c' : null, dificuldade: h.v || null, suspeito: !!h.s }; },
-  async materias() {
-    const ind = await this.indice();
-    return ind.materias.map((m, i) => { const hs = Object.entries(this.H).filter(([, h]) => h.m === m.slug); return { slug: m.slug, nome: m.nome, curto: m.curto, bloco: m.bloco, ordem: i + 1, total: m.total, respondidas: hs.length, erradas_agora: hs.filter(([, h]) => h.u === 'e').length }; });
-  },
-  async questoes({ aba, seed, offset, limite }) {
-    const k = aba + '|' + seed;
-    if (offset === 0 || !this.rodada || this.rodada.k !== k) {
-      // A ordem é calculada uma vez por rodada; responder no meio dela não faz "Mostrar mais" pular nem repetir itens.
-      const ind = await this.indice();
-      const ms = aba === 'misto' || aba === 'erros' ? ind.materias : ind.materias.filter(m => m.slug === aba);
-      let pool = (await Promise.all(ms.map(m => this.arquivo(m)))).flat().map(q => this.enriquecer(q));
-      if (aba === 'erros') pool = pool.filter(q => q.ultimo_acerto === false);
-      const grupo = q => q.ultimo_acerto === null ? 0 : (q.ultimo_acerto ? 2 : 1);
-      pool.sort((a, b) => grupo(a) - grupo(b) || fnv(a.id + seed) - fnv(b.id + seed));
-      this.rodada = { k, pool };
-    }
-    const pool = this.rodada.pool;
-    return { total: pool.length, itens: pool.slice(offset, offset + limite) };
-  },
-  async responder(q, resposta) {
-    const ok = resposta === q.gabarito, h = this.H[q.id] || {};
-    this.H[q.id] = { m: q.materia, mn: q.materia_nome, t: q.tema, c: (h.c || 0) + (ok ? 1 : 0), e: (h.e || 0) + (ok ? 0 : 1), u: ok ? 'c' : 'e', d: diaLocal(new Date()), v: h.v, s: h.s };
-    this.LOG.push({ id: q.id, ok, d: diaLocal(new Date()) }); if (this.LOG.length > 20000) this.LOG = this.LOG.slice(-20000);
-    guardar(H_KEY, this.H); guardar(LOG_KEY, this.LOG);
-    return { acertou: ok };
-  },
-  async votar(q, dificuldade, suspeito) { const h = this.H[q.id]; if (!h) return; h.v = dificuldade || undefined; h.s = suspeito ? 1 : undefined; guardar(H_KEY, this.H); },
   async resetar(apagarVotos) {
     let r = 0, v = 0;
     for (const [id, h] of Object.entries(this.H)) {
@@ -390,8 +496,10 @@ const local = {
       if (!apagarVotos && (h.v || h.s)) this.HO[id] = { t: h.t, v: h.v, s: h.s };
       else { if (h.v || h.s) v++; delete this.HO[id]; }
     }
-    this.LOG = []; this.rodada = null; this.rodadaObj = null; guardar(H_KEY, this.H); guardar(LOG_KEY, this.LOG); guardar(HO_KEY, this.HO);
-    return { respostas_apagadas: r, votos_apagados: v };
+    const s = this.SIM.lista.length;
+    this.LOG = []; this.HOD = {}; this.SIM = { seq: this.SIM.seq, lista: [], itens: [] }; this.rodadaObj = null;
+    guardar(H_KEY, this.H); guardar(LOG_KEY, this.LOG); guardar(HO_KEY, this.HO); guardar(HOD_KEY, this.HOD); guardar(SIM_KEY, this.SIM);
+    return { respostas_apagadas: r, simulados_apagados: s, votos_apagados: v };
   },
   async desempenho() {
     const ind = await this.indice(), H = this.H, vals = Object.entries(H);
@@ -402,9 +510,9 @@ const local = {
       const t = g.get(k); t.certas += h.c || 0; t.erradas += h.e || 0; t.tentativas += (h.c || 0) + (h.e || 0);
       if (h.v === 'f') t.votos_facil++; if (h.v === 'd') t.votos_dificil++;
     }
-    const temas = [...g.values()].map(t => ({ ...t, taxa_erro: t.tentativas ? Math.round(t.erradas / t.tentativas * 100) / 100 : 0, classe: (t.erradas > 0 || t.votos_dificil > t.votos_facil) ? 'dificil' : (t.votos_facil > 0 ? 'facil' : 'neutro') }))
+    const temas = [...g.values()].filter(t => t.tentativas || t.votos_facil || t.votos_dificil).map(t => ({ ...t, taxa_erro: t.tentativas ? Math.round(t.erradas / t.tentativas * 100) / 100 : 0, classe: (t.erradas > 0 || t.votos_dificil > t.votos_facil) ? 'dificil' : (t.votos_facil > 0 ? 'facil' : 'neutro') }))
       .sort((a, b) => (b.erradas + b.votos_dificil) - (a.erradas + a.votos_dificil) || b.taxa_erro - a.taxa_erro);
-    const por_materia = ind.materias.map(m => { const hs = vals.filter(([, h]) => h.m === m.slug).map(([, h]) => h); const c = hs.reduce((s, h) => s + (h.c || 0), 0), e = hs.reduce((s, h) => s + (h.e || 0), 0); return { slug: m.slug, materia: m.nome, curto: m.curto, total_questoes: m.total, respondidas: hs.length, tentativas: c + e, certas: c, erradas: e }; });
+    const por_materia = ind.materias.map(m => { const hs = vals.filter(([, h]) => h.m === m.slug).map(([, h]) => h); const c = hs.reduce((s, h) => s + (h.c || 0), 0), e = hs.reduce((s, h) => s + (h.e || 0), 0); return { slug: m.slug, materia: m.nome, curto: m.curto, total_questoes: m.total, respondidas: hs.filter(h => h.u).length, tentativas: c + e, certas: c, erradas: e }; });
     const dias = new Map(); for (const l of this.LOG) { if (!dias.has(l.d)) dias.set(l.d, { dia: l.d, certas: 0, erradas: 0 }); dias.get(l.d)[l.ok ? 'certas' : 'erradas']++; }
     const c = vals.reduce((s, [, h]) => s + (h.c || 0), 0), e = vals.reduce((s, [, h]) => s + (h.e || 0), 0);
     return { versao: 2, fonte: 'navegador', gerado_em: new Date().toISOString(), regra_proximo_lote: REGRA,
@@ -419,395 +527,572 @@ const local = {
 
 const banco = {
   materias: async () => (await api.get('materias')).materias,
-  questoes: p => api.get('questoes', p),
-  responder: (q, resposta) => api.post('responder', { id: q.id, resposta }),
   votar: (q, dificuldade, suspeito) => api.post('votar', { id: q.id, dificuldade, suspeito }),
-  resetar: apagarVotos => api.post('resetar', { confirmar: 'APAGAR', votos: !!apagarVotos }),
-  desempenho: () => api.get('desempenho'),
+  montarProva: p => api.get('simulados', { montar: p.tipo, alvo: p.alvo || '', seed: p.seed }),
+  entregarProva: corpo => api.post('simulados', corpo),
+  historico: () => api.get('simulados'),
   objetivas: p => api.get('objetivas', p),
   responderObj: (q, resposta) => api.post('responder-objetiva', { id: q.id, resposta }),
-  votarObj: (q, dificuldade, suspeito) => api.post('votar', { id: q.id, tipo: 'objetiva', dificuldade, suspeito })
+  votarObj: (q, dificuldade, suspeito) => api.post('votar', { id: q.id, tipo: 'objetiva', dificuldade, suspeito }),
+  resetar: apagarVotos => api.post('resetar', { confirmar: 'APAGAR', votos: !!apagarVotos }),
+  desempenho: () => api.get('desempenho')
 };
 
-let dados = local, MODO = 'navegador';
-let MATERIAS = [];
-const S = { aba: null, seed: '', instante: null, itens: [], total: 0, resp: {}, carregando: false };
+let dados = local, MODO = 'navegador', MATERIAS = [];
+let HIST = { simulados: [], itens: [] }, ROAD = null, OBJ = { temas: [], dias: [] };
+const PR_KEY = 'simulado-prf-prova-v1', RES_KEY = 'simulado-prf-resultado-v1';
+let PR = ler(PR_KEY, null), RES = ler(RES_KEY, null);
 
-/* ============ Questões ============ */
-function estado(q) { const r = S.resp[q.id]; return !r ? '' : (r === q.gabarito ? 'ok' : 'err'); }
-
-function expHTML(q, ok) {
-  const e = q.explicacao || {};
-  return `<div class="exp${ok ? ' g' : ''}"><p><b>Por que o item está ${nome(q.gabarito)}.</b> ${esc(e.porque)}</p><p><b>Fundamento.</b> ${esc(e.fundamento)}</p><p><b>A pegadinha.</b> ${esc(e.pegadinha)}</p><p><b>Para memorizar.</b> ${esc(e.dica)}</p></div>`;
+/* ============ Roadmap: projeção da nota na prova a partir dos simulados ============ */
+function projetar(itens) {
+  const porMat = {};
+  for (const [, m, r, ok] of itens) {
+    if (!PESOS[m]) continue;
+    const a = porMat[m] || (porMat[m] = { n: 0, c: 0, e: 0, b: 0 });
+    if (a.n >= Math.round(PESOS[m] * BASE_FATOR)) continue;
+    a.n++; if (r === 'B') a.b++; else if (ok) a.c++; else a.e++;
+  }
+  const mats = ORDEM.map(slug => { const a = porMat[slug] || { n: 0, c: 0, e: 0, b: 0 }; return { slug, bloco: BLOCO_DE[slug], peso: PESOS[slug], ...a, taxa: a.n >= MIN_MAT ? (a.c - a.e) / a.n : null }; });
+  const blocos = {};
+  for (const B of BLOCOS) {
+    const ms = mats.filter(m => m.bloco === B.id), conh = ms.filter(m => m.taxa !== null);
+    if (!conh.length) { blocos[B.id] = { ...B, proj: null, parcial: false }; continue; }
+    const pc = conh.reduce((s, m) => s + m.peso, 0), media = conh.reduce((s, m) => s + m.taxa * m.peso, 0) / pc;
+    // Matéria ainda sem dados entra com a média das outras do mesmo bloco.
+    blocos[B.id] = { ...B, proj: ms.reduce((s, m) => s + (m.taxa !== null ? m.taxa : media) * m.peso, 0), parcial: conh.length < ms.length };
+  }
+  const completo = BLOCOS.every(B => blocos[B.id].proj !== null);
+  const total = completo ? Math.round(BLOCOS.reduce((s, B) => s + blocos[B.id].proj, 0)) : null;
+  let nivel = null;
+  if (completo) {
+    const p = id => blocos[id].proj;
+    if (!(BLOCOS.every(B => p(B.id) >= B.min) && total >= 50)) nivel = 0;
+    else if (total < 73) nivel = 1;
+    else if (!BLOCOS.every(B => p(B.id) >= B.meta)) nivel = 2;
+    else if (total < 100) nivel = 3;
+    else nivel = 4;
+  }
+  const soma = k => mats.reduce((s, m) => s + m[k], 0);
+  return { mats, blocos, total, nivel, base: soma('n'), certas: soma('c'), erradas: soma('e'), brancos: soma('b') };
+}
+function proximo(R) {
+  if (R.nivel === null) {
+    const sem = BLOCOS.filter(B => R.blocos[B.id].proj === null);
+    return { titulo: 'Meça seu nível', texto: `Faça um simulado ${sem.length === 3 ? 'de cada bloco' : 'do ' + juntar(sem.map(b => b.nome))}: o nível precisa dos três.`, acao: { tipo: 'bloco', alvo: sem[0].id, rotulo: 'Fazer o ' + sem[0].nome } };
+  }
+  if (R.nivel >= 4) return { titulo: 'Você está no topo', texto: 'Mantenha o ritmo com provas completas.', acao: { tipo: 'completa', rotulo: 'Prova completa' } };
+  const prox = NIVEIS.find(x => x.n === R.nivel + 1);
+  const alvoBloco = B => R.nivel === 0 ? Math.max(B.min, B.itens * 50 / 120) : R.nivel === 2 ? B.meta : B.itens * prox.pontos / 120;
+  // No Nível 0, um bloco abaixo do mínimo elimina sozinho: ele vem primeiro.
+  const abaixo = R.nivel === 0 ? BLOCOS.filter(B => R.blocos[B.id].proj < B.min).sort((a, b) => (b.min - R.blocos[b.id].proj) - (a.min - R.blocos[a.id].proj)) : [];
+  const foco = abaixo[0] || BLOCOS.map(B => ({ B, gap: alvoBloco(B) - R.blocos[B.id].proj })).sort((a, b) => b.gap - a.gap)[0].B;
+  const eliminando = !!abaixo.length, alvoFoco = eliminando ? foco.min : alvoBloco(foco);
+  const falta = Math.max(0, Math.ceil(prox.pontos - R.total));
+  const taxaAlvo = alvoFoco / foco.itens;
+  const rendem = R.mats.filter(m => m.bloco === foco.id && m.taxa !== null && m.taxa < taxaAlvo).map(m => ({ ...m, ganho: m.peso * (taxaAlvo - m.taxa) })).sort((a, b) => b.ganho - a.ganho).slice(0, 2);
+  const semDados = R.mats.filter(m => m.bloco === foco.id && m.taxa === null);
+  const titulo = falta > 0 ? `${falta === 1 ? 'Falta' : 'Faltam'} ${plural(falta, 'ponto', 'pontos')} para o Nível ${prox.n}` : eliminando ? `O ${foco.nome} está abaixo do mínimo (${foco.min})` : `Falta o ${foco.nome} chegar a ${Math.ceil(alvoFoco)}`;
+  const texto = (eliminando ? `Abaixo de ${foco.min} no ${foco.nome}, a prova elimina.` : `O ${foco.nome} está mais longe da meta.`) + (rendem.length ? ` ${juntar(rendem.map(m => curto(m.slug)))} ${rendem.length === 1 ? 'rende' : 'rendem'} mais.` : semDados.length ? ` Ainda faltam dados de ${juntar(semDados.map(m => curto(m.slug)))}.` : '');
+  const m = rendem[0] || semDados[0];
+  return { titulo, texto, acao: m ? { tipo: 'materia', alvo: m.slug, rotulo: 'Treinar ' + curto(m.slug) } : { tipo: 'bloco', alvo: foco.id, rotulo: 'Fazer o ' + foco.nome } };
+}
+async function atualizarHist() {
+  try { HIST = await dados.historico(); } catch (e) { HIST = { simulados: [], itens: [] }; }
+  ROAD = projetar(HIST.itens);
+}
+async function atualizarObj() {
+  try { const r = await dados.objetivas({ tema: 'todos', seed: 'resumo', offset: 0, limite: 1 }); OBJ = { temas: r.temas || [], dias: r.dias || [] }; } catch (e) {}
 }
 
-function cardHTML(q, n) {
-  const r = S.resp[q.id], st = estado(q);
-  const bolha = v => { let c = 'bub'; if (r === v) c += ' on'; if (st === 'err' && v === q.gabarito) c += ' gab'; return `<button class="${c}" data-a="${v}" ${r ? 'disabled' : ''} aria-pressed="${r === v}"><span class="o">${v}</span>${v === 'C' ? 'Certo' : 'Errado'}</button>`; };
-  let fb = '';
-  if (st === 'err') fb = `<p class="verd" tabindex="-1"><i>✕</i>Você marcou ${nome(r)}. Gabarito: ${nome(q.gabarito)}.</p>${expHTML(q, false)}`;
-  if (st === 'ok') fb = `<p class="verd" tabindex="-1"><i>✓</i>Acertou. Gabarito: ${nome(q.gabarito)}.</p><details class="com"><summary>Ver comentário</summary>${expHTML(q, true)}</details>`;
-  const voto = r ? `<div class="vote">Achou este item <button class="vt" data-v="f" aria-pressed="${q.dificuldade === 'f'}">Fácil</button><button class="vt" data-v="d" aria-pressed="${q.dificuldade === 'd'}">Difícil</button><button class="vt sus" data-s="1" aria-pressed="${!!q.suspeito}">Gabarito suspeito</button></div>` : '';
-  const onde = S.aba === 'misto' || S.aba === 'erros' ? `${esc(q.materia_nome)} · ${esc(q.tema)}` : esc(q.tema);
-  const texto = q.texto ? `<details class="tx" open><summary>Texto para o item</summary>${String(q.texto).split(/\n+/).filter(Boolean).map((p, i) => `<p><b>§${i + 1}</b>${esc(p)}</p>`).join('')}</details>` : '';
-  return `<article class="q ${st}" id="q-${esc(q.id)}" data-id="${esc(q.id)}"><header class="qh"><span class="num">${n}</span><span>${onde}</span>${q.ref ? `<span class="ref">${esc(q.ref)}</span>` : ''}${st ? `<span class="st">${st === 'ok' ? 'Acertou' : 'Errou'}</span>` : ''}</header>${texto}<p class="en">${esc(q.enunciado)}</p><div class="opts">${bolha('C')}${bolha('E')}${r ? '<button class="redo">Refazer</button>' : ''}</div>${fb}${voto}</article>`;
+/* ============ Stamina: meta diária e sequência ============ */
+const hojeStr = () => diaLocal(new Date());
+const mapaDias = () => new Map(OBJ.dias.map(d => [d.dia, d.n]));
+function hojeN() { return mapaDias().get(hojeStr()) || 0; }
+function sequencia() {
+  const m = mapaDias(), d = new Date(); let s = 0;
+  if ((m.get(diaLocal(d)) || 0) < META_STAMINA) d.setDate(d.getDate() - 1);
+  while ((m.get(diaLocal(d)) || 0) >= META_STAMINA) { s++; d.setDate(d.getDate() - 1); }
+  return s;
+}
+function diasNaSemana() { const m = mapaDias(), d = new Date(); let k = 0; for (let i = 0; i < 7; i++) { if ((m.get(diaLocal(d)) || 0) >= META_STAMINA) k++; d.setDate(d.getDate() - 1); } return k; }
+function contarHoje() { const h = hojeStr(), d = OBJ.dias.find(x => x.dia === h); if (d) d.n++; else OBJ.dias.push({ dia: h, n: 1 }); }
+
+/* ============ Início ============ */
+function renderInicio() {
+  const R = ROAD, el = $('v-inicio');
+  const hoje = new Date().toLocaleDateString('pt-BR', { weekday: 'long', day: 'numeric', month: 'long' });
+  let road;
+  if (R.nivel === null) {
+    road = `<a class="road" href="#roadmap"><span class="linha1"><b>ONDE VOCÊ ESTÁ</b><span>Ver roadmap ›</span></span><span class="nv">Ainda sem nível</span><span class="txt">${esc(proximo(R).texto)} O nível vem só dos simulados, não do tempo de uso.</span></a>`;
+  } else {
+    const N = NIVEIS.find(x => x.n === R.nivel), prox = NIVEIS.find(x => x.n === R.nivel + 1), P = proximo(R);
+    const prog = prox ? Math.max(0, Math.min(1, R.total / prox.pontos)) : 1;
+    road = `<a class="road" href="#roadmap"><span class="linha1"><b>ONDE VOCÊ ESTÁ</b><span>Ver roadmap ›</span></span>
+      <span class="nv">Nível ${N.n} · ${esc(N.nome)}</span>
+      <span class="pts"><b>${sinal(R.total)}</b><span>de 120 pontos líquidos projetados</span></span>
+      <span class="trilho-b" aria-hidden="true"><i style="width:${(prog * 100).toFixed(1)}%"></i></span>
+      <span class="txt">${prox ? esc(P.titulo) : 'Você chegou ao topo do roadmap.'}</span></a>`;
+  }
+  const hn = hojeN(), seq = sequencia();
+  const stBotao = hn >= META_STAMINA ? 'Mais 10' : hn > 0 ? 'Continuar' : 'Começar';
+  const ult = HIST.simulados[0];
+  const siPe = PR ? `Em andamento: ${esc(PR.titulo)}, ${Object.keys(PR.resp).length} de ${PR.itens.length}` : ult ? `Último: ${esc(tituloProva(ult.tipo, ult.alvo))}, ${sinal(ult.certas - ult.erradas)} de ${ult.itens}` : 'Nenhum simulado ainda';
+  el.innerHTML = `<div class="pag">
+    <div class="topo"><span class="marca">SIMULADO PRF</span><span class="nota">${esc(hoje)}</span></div>
+    <h1 style="font-size:26px;line-height:1.15">O que vamos treinar hoje?</h1>
+    ${road}
+    <a class="card modo st" href="#stamina">
+      <span class="cab"><span class="ic">${ICO.raio}</span><span class="nome">Stamina diária</span>${seq ? `<span class="pill">${plural(seq, 'dia seguido', 'dias seguidos')}</span>` : ''}</span>
+      <p class="desc">Perguntas rápidas de Português. Responda, aprenda e diga se foi fácil ou difícil.</p>
+      <span class="pe"><span>${hn >= META_STAMINA ? `Hoje: ${hn} · meta feita` : `Hoje: ${hn} de ${META_STAMINA} · uns 5 minutos`}</span><span class="btn laranja">${stBotao}</span></span>
+    </a>
+    <a class="card modo si" href="${PR ? '#prova' : '#simulado'}">
+      <span class="cab"><span class="ic">${ICO.prancheta}</span><span class="nome">Simulado PRF</span><span class="pill">Cebraspe</span></span>
+      <p class="desc">Certo ou Errado por bloco e matéria. Erro anula acerto; daqui sai seu nível.</p>
+      <span class="pe"><span>${siPe}</span><span class="btn azul">${PR ? 'Continuar' : 'Abrir'}</span></span>
+    </a>
+    <p class="nota">${MODO === 'banco' ? 'Conectado ao banco: suas respostas valem em qualquer aparelho.' : 'Sem banco: usando os arquivos do site, com o histórico guardado neste navegador.'}</p>
+  </div>`;
 }
 
-function bancoVazio() { return MODO === 'banco' && !MATERIAS.some(m => m.total > 0); }
-function renderAbas() {
-  const comQ = MATERIAS.filter(m => m.total > 0);
-  const total = comQ.reduce((s, m) => s + m.total, 0), erros = comQ.reduce((s, m) => s + (m.erradas_agora || 0), 0);
-  const abas = [{ id: 'misto', nome: 'Misto', n: total }, ...comQ.map(m => ({ id: m.slug, nome: m.curto || m.nome, n: m.total })), { id: 'erros', nome: 'Meus erros', n: erros }];
-  $('abas').innerHTML = abas.map(a => `<button class="chip" data-aba="${esc(a.id)}" aria-pressed="${S.aba === a.id}">${esc(a.nome)} <span>${a.n}</span></button>`).join('');
+/* ============ Simulado: Resolver ============ */
+const SV = { aberto: 'I', msg: '' };
+function banda(ativo) {
+  const a = (v, t) => `<a href="#${v}"${v === ativo ? ' aria-current="page"' : ''}>${t}</a>`;
+  return `<header class="banda"><div class="l1"><h1>Simulado PRF</h1><span>padrão Cebraspe</span></div><nav class="abas" aria-label="Simulado">${a('simulado', 'Resolver')}${a('roadmap', 'Roadmap')}${a('desempenho', 'Desempenho')}</nav></header>`;
 }
-
-function renderLista() {
-  $('lista').innerHTML = S.itens.length ? S.itens.map((q, i) => cardHTML(q, i + 1)).join('')
-    : bancoVazio() ? `<div class="aviso"><p><b>O banco está conectado, mas ainda não tem questões.</b> Elas entram sozinhas a cada publicação: faça o <code>git push</code> e, cerca de um minuto depois, recarregue esta página.</p></div>`
-    : `<p class="aviso">${S.aba === 'erros' ? 'Nenhum erro registrado. Quando errar um item, ele aparece aqui para revisão.' : 'Nenhuma questão nesta aba ainda.'}</p>`;
-  renderMais();
-}
-function renderMais() { const resta = S.total - S.itens.length; $('mais').hidden = resta <= 0; $('mais').textContent = `Mostrar mais ${Math.min(BLOCO, Math.max(resta, 0))} (faltam ${Math.max(resta, 0)})`; }
-
-function renderPlacar() {
-  let c = 0, e = 0; S.itens.forEach(q => { const s = estado(q); if (s === 'ok') c++; if (s === 'err') e++; });
-  const liq = c - e, put = (k, v) => document.querySelectorAll(`[data-k="${k}"]`).forEach(el => { el.textContent = v; });
-  put('liq', liq < 0 ? '−' + Math.abs(liq) : String(liq)); put('c', c); put('e', e); put('b', S.itens.length - c - e);
-  document.querySelectorAll('[data-k="strip"]').forEach(el => { el.innerHTML = S.itens.map(q => `<i class="${estado(q)}"></i>`).join(''); });
-}
-
-function renderCartao() {
-  const nomeAba = S.aba === 'misto' ? 'Misto' : S.aba === 'erros' ? 'Meus erros' : (MATERIAS.find(m => m.slug === S.aba) || {}).nome || '';
-  const resp = Object.keys(S.resp).length;
-  $('cart-info').textContent = S.itens.length ? `Rodada: ${nomeAba}. ${resp} de ${S.itens.length} itens respondidos.` : 'Abra uma matéria em Questões para começar uma rodada.';
-  $('cartao').innerHTML = S.itens.map((q, i) => {
-    const r = S.resp[q.id], cls = v => !r ? '' : (r === v ? (r === q.gabarito ? 'g' : 'r') : (v === q.gabarito ? 'ring' : ''));
-    return `<button class="row" data-go="${esc(q.id)}" aria-label="Ir para o item ${i + 1}"><span class="n">${i + 1}</span><span class="b ${cls('C')}">C</span><span class="b ${cls('E')}">E</span></button>`;
+function renderSimulado() {
+  const R = ROAD, el = $('v-simulado');
+  const erros = MATERIAS.reduce((s, m) => s + (m.erradas_agora || 0), 0);
+  const rasc = PR ? `<div class="card rascunho" id="rascunho"><b>Simulado em andamento: ${esc(PR.titulo)}</b><span class="nota">${Object.keys(PR.resp).length} de ${PR.itens.length} respondidos.${SV.msg ? ' ' + esc(SV.msg) : ''}</span><div class="acts"><a class="btn laranja" href="#prova">Continuar</a><button class="btn cinza" data-acao="descartar">Descartar</button></div></div>` : '';
+  const blocos = BLOCOS.map(B => {
+    const b = R.blocos[B.id], aberto = SV.aberto === B.id;
+    const ms = R.mats.filter(m => m.bloco === B.id);
+    const chips = ms.map(m => { const meta = B.meta / B.itens, t = m.taxa; return `<button class="chip-m" data-prova="materia" data-alvo="${m.slug}"><span>${esc(curto(m.slug))}</span><small class="${t !== null && t < meta - .2 ? 'fraco' : ''}">${t === null ? '—' : pct(t) + '%'}</small></button>`; }).join('');
+    const corpo = aberto ? `<div class="bloco-corpo" id="bc-${B.id}"><button class="btn linha largo" data-prova="bloco" data-alvo="${B.id}">Simulado do ${B.nome} (${B.itens} itens)</button>${ms.length > 1 ? `<div class="chips">${chips}</div>` : ''}</div>` : '';
+    const desc = B.id === 'II' ? `${B.itens} itens · CTB e Contran · mínimo ${B.min}` : `${B.itens} itens na prova · mínimo ${B.min}`;
+    return `<div class="card bloco"><button class="bloco-cab" data-bloco="${B.id}" aria-expanded="${aberto}" aria-controls="bc-${B.id}"><span class="t"><b>${B.nome} · ${B.sub}</b><span>${desc}</span></span><span class="p">${b.proj === null ? '—' : sinal(Math.round(b.proj))}<small>de ${B.itens}</small></span>${ICO.seta}</button>${corpo}</div>`;
   }).join('');
+  el.innerHTML = banda('simulado') + `<div class="pag">
+    ${rasc}
+    <div class="card completa"><span class="t"><b>Prova completa</b><span class="nota">120 itens nos 3 blocos · 4h30 · nota só no fim</span></span><button class="btn azul" data-prova="completa">Começar</button></div>
+    <span class="eyebrow">OU TREINE POR BLOCO E MATÉRIA</span>
+    ${blocos}
+    ${erros ? `<div class="card completa" style="border-color:var(--rule)"><span class="t"><b>Refazer meus erros</b><span class="nota">${plural(erros, 'item errado', 'itens errados')} da última vez · até ${MAX_ERROS} por simulado</span></span><button class="btn linha" data-prova="erros">Fazer</button></div>` : ''}
+    <p class="nota">Blocos: pontos líquidos projetados para a prova. Matérias: aproveitamento líquido (certas menos erradas, dividido pelos itens) nos seus simulados. Cada matéria sozinha tem ${POR_MATERIA} itens.</p>
+  </div>`;
+  SV.msg = '';
 }
+$('v-simulado').addEventListener('click', ev => {
+  const cab = ev.target.closest('[data-bloco]'); if (cab) { SV.aberto = SV.aberto === cab.dataset.bloco ? null : cab.dataset.bloco; renderSimulado(); const n = document.querySelector(`[data-bloco="${cab.dataset.bloco}"]`); if (n) n.focus(); return; }
+  const d = ev.target.closest('[data-acao=descartar]'); if (d) { PR = null; apagar(PR_KEY); SV.msg = ''; renderSimulado(); return; }
+});
+document.addEventListener('click', ev => {
+  const b = ev.target.closest('[data-prova]'); if (!b) return;
+  ev.preventDefault(); iniciarProva(b.dataset.prova, b.dataset.alvo || '', b);
+});
 
-async function abrirAba(aba) {
-  S.aba = aba; S.seed = Math.random().toString(36).slice(2, 10); S.instante = null; S.itens = []; S.total = 0; S.resp = {};
-  guardar('simulado-prf-aba', aba); renderAbas(); renderPlacar();
-  $('lista').innerHTML = '<p class="aviso">Carregando questões…</p>'; $('mais').hidden = true;
-  await carregarMais(true);
-}
-
-async function carregarMais(inicio) {
-  if (S.carregando) return; S.carregando = true;
-  const aba = S.aba, seed = S.seed;
+/* ============ Prova (modo Cebraspe: nota só no fim) ============ */
+let relogio = null;
+async function iniciarProva(tipo, alvo, botao) {
+  if (PR) { SV.msg = 'Termine ou descarte este antes de começar outro.'; irPara('simulado'); requestAnimationFrame(() => { const r = $('rascunho'); if (r) r.scrollIntoView({ block: 'start' }); }); return; }
+  const rot = botao ? botao.innerHTML : ''; if (botao) { botao.disabled = true; botao.textContent = 'Montando…'; }
   try {
-    const p = { aba, seed, offset: S.itens.length, limite: BLOCO }; if (S.instante) p.instante = S.instante;
-    const r = await dados.questoes(p);
-    if (aba !== S.aba || seed !== S.seed) return;
-    if (inicio && r.instante) S.instante = r.instante;
-    S.total = inicio ? r.total : S.total; S.itens = S.itens.concat(r.itens);
-    renderLista(); renderPlacar(); renderCartao();
+    const seed = Math.random().toString(36).slice(2, 10);
+    const r = await dados.montarProva({ tipo, alvo, seed });
+    if (!r.itens.length) throw new Error(tipo === 'erros' ? 'nenhum erro para refazer' : 'nenhum item disponível');
+    const ordem = s => ORDEM.indexOf(s);
+    // Na ordem do caderno: matéria a matéria; dentro dela, os itens de texto primeiro, agrupados por texto.
+    const itens = [...r.itens].sort((a, b) => ordem(a.materia) - ordem(b.materia) || (a.texto ? 0 : 1) - (b.texto ? 0 : 1) || fnv((a.texto ? 't' + a.texto : a.id) + seed) - fnv((b.texto ? 't' + b.texto : b.id) + seed) || (a.id < b.id ? -1 : 1));
+    PR = { tipo, alvo, titulo: tituloProva(tipo, alvo), seed, itens, resp: {}, pos: 0, inicio: Date.now(), limite_s: Math.round(itens.length * MIN_POR_ITEM * 60), cartao: false, confirmar: false, erro: '' };
+    salvarPR(); SV.msg = ''; irPara('prova');
   } catch (e) {
-    $('lista').innerHTML = `<p class="aviso">Não consegui carregar as questões (${esc(e.message)}). Se abriu o index.html direto do computador, publique na Vercel ou use um servidor local como o Live Server.</p>`;
-  } finally { S.carregando = false; }
-}
-
-function trocarCard(id, tremer) {
-  const i = S.itens.findIndex(q => q.id === id), el = document.getElementById('q-' + id);
-  if (i < 0 || !el) return null;
-  el.outerHTML = cardHTML(S.itens[i], i + 1);
-  const novo = document.getElementById('q-' + id);
-  if (tremer) novo.classList.add('shake');
-  renderPlacar(); renderCartao();
-  return novo;
-}
-
-function avisarFalha(e) { $('fonte').textContent = `Atenção: não consegui gravar no ${MODO === 'banco' ? 'banco' : 'navegador'} (${e.message}).`; }
-
-$('lista').addEventListener('click', ev => {
-  const card = ev.target.closest('.q'); if (!card) return;
-  const q = S.itens.find(x => x.id === card.dataset.id); if (!q) return;
-  const bub = ev.target.closest('.bub');
-  if (bub && !bub.disabled) {
-    const v = bub.dataset.a; S.resp[q.id] = v;
-    const novo = trocarCard(q.id, v !== q.gabarito);
-    const vd = novo && novo.querySelector('.verd'); if (vd) vd.focus({ preventScroll: true });
-    q.ultimo_acerto = v === q.gabarito;
-    dados.responder(q, v).catch(avisarFalha);
-    return;
+    if (botao) { botao.disabled = false; botao.innerHTML = rot; }
+    SV.msg = 'Não consegui montar o simulado (' + e.message + ').';
+    const alvoEl = $('v-' + (location.hash.slice(1) || 'inicio')); if (alvoEl) alvoEl.insertAdjacentHTML('afterbegin', `<p class="aviso" role="alert" style="margin:12px 16px 0">${esc(SV.msg)}</p>`);
+    SV.msg = '';
   }
-  if (ev.target.closest('.redo')) { delete S.resp[q.id]; const n = trocarCard(q.id, false); const b = n && n.querySelector('.bub'); if (b) b.focus({ preventScroll: true }); return; }
-  const vt = ev.target.closest('.vt');
-  if (vt) {
-    if (vt.dataset.v) q.dificuldade = q.dificuldade === vt.dataset.v ? null : vt.dataset.v;
-    if (vt.dataset.s) q.suspeito = !q.suspeito;
-    trocarCard(q.id, false);
-    dados.votar(q, q.dificuldade, q.suspeito).catch(avisarFalha);
-  }
+}
+function salvarPR() { if (PR) guardar(PR_KEY, PR); }
+const hms = s => { s = Math.max(0, Math.floor(s)); return `${Math.floor(s / 3600)}:${pad(Math.floor(s / 60) % 60)}:${pad(s % 60)}`; };
+const hm = s => { const m = Math.round(s / 60); if (m < 1) return 'menos de 1 min'; return m >= 60 ? `${Math.floor(m / 60)}h${m % 60 ? pad(m % 60) : ''}` : `${m} min`; };
+function tickRelogio() { if (!PR) return; const e = $('pv-rel'); if (!e) return; const pass = (Date.now() - PR.inicio) / 1000; e.firstChild.nodeValue = hms(pass); e.classList.toggle('passou', pass > PR.limite_s); }
+function renderProva(foco) {
+  const el = $('v-prova');
+  if (!PR) { el.innerHTML = `<div class="pag"><p class="aviso">Nenhum simulado em andamento.</p><a class="btn azul" href="#simulado">Escolher um simulado</a></div>`; return; }
+  const N = PR.itens.length, q = PR.itens[PR.pos], r = PR.resp[q.id];
+  const feitos = Object.values(PR.resp).filter(v => v === 'C' || v === 'E').length, brancos = Object.values(PR.resp).filter(v => v === 'B').length;
+  const B = BLOCOS.find(b => b.id === q.bloco);
+  const cart = PR.cartao ? `<div class="pv-cart" role="group" aria-label="Cartão-resposta">${PR.itens.map((x, i) => { const v = PR.resp[x.id]; return `<button class="pv-cel${v ? ' feito' : ''}${i === PR.pos ? ' atual' : ''}" data-ir-item="${i}" aria-label="Item ${i + 1}: ${v ? nomeLetra(v) : 'sem resposta'}">${i + 1}<b>${v === 'B' ? '–' : v || ''}</b></button>`; }).join('')}</div><button class="btn laranja pv-entregar-top" data-acao="entregar" style="justify-self:start">Entregar agora</button>` : '';
+  const ant = PR.itens[PR.pos - 1];
+  const mostrarTexto = q.texto && (!ant || ant.texto !== q.texto);
+  const texto = q.texto ? `<details class="tx"${mostrarTexto ? ' open' : ''}><summary>${mostrarTexto ? 'Texto para os próximos itens' : 'Texto (o mesmo do item anterior)'}</summary>${String(q.texto).split(/\n+/).filter(Boolean).map((p, i) => `<p><b>§${i + 1}</b>${esc(p)}</p>`).join('')}</details>` : '';
+  const ultimo = PR.pos === N - 1;
+  const conf = PR.confirmar ? (() => { const sem = N - Object.keys(PR.resp).length; return `<div class="card confirma" role="alertdialog" aria-labelledby="cf-t"><b id="cf-t">Entregar a prova?</b><span class="nota">${feitos} ${feitos === 1 ? 'resposta' : 'respostas'}, ${plural(brancos, 'item em branco', 'itens em branco')}${sem ? ` e ${plural(sem, 'item sem resposta', 'itens sem resposta')} (conta como branco)` : ''}. Branco vale zero; erro tira um ponto.</span>${PR.erro ? `<span class="nota" role="alert" style="color:var(--red)">${esc(PR.erro)}</span>` : ''}<div class="acts"><button class="btn azul" data-acao="entregar-sim" id="pv-entregar-sim">Entregar e ver a nota</button><button class="btn cinza" data-acao="entregar-nao">Voltar à prova</button></div></div>`; })() : '';
+  el.innerHTML = `<div class="pv-top">
+      <div class="pv-l1"><button class="pv-x" data-acao="sair" aria-label="Sair do simulado (as respostas ficam guardadas)">${ICO.x}</button>
+        <span class="pv-tit"><b>${esc(PR.titulo)}</b><span>Modo prova · nota só no fim</span></span>
+        <span class="pv-rel" id="pv-rel" aria-label="Tempo de prova">${hms((Date.now() - PR.inicio) / 1000)}<small>de ${hm(PR.limite_s)}</small></span></div>
+      <div class="pv-l2"><span>Item ${PR.pos + 1} de ${N}</span><span class="pv-barra" aria-hidden="true"><i style="width:${(Object.keys(PR.resp).length / N * 100).toFixed(1)}%"></i></span><button class="pv-cart-btn" data-acao="cartao" aria-expanded="${PR.cartao}">Cartão</button></div>
+      ${cart}
+    </div>
+    <div class="pv-corpo">
+      ${texto}
+      <span class="pv-mat">${esc(q.materia_nome || curto(q.materia))}${B && PR.tipo === 'completa' ? ' · ' + B.nome : ''}</span>
+      <div class="pv-item"><span class="n">${PR.pos + 1}</span><p id="pv-en" tabindex="-1">${esc(q.enunciado)}</p></div>
+      <div class="ce" role="group" aria-label="Sua resposta">
+        <button data-marcar="C" aria-pressed="${r === 'C'}"><span class="o">C</span>Certo</button>
+        <button data-marcar="E" aria-pressed="${r === 'E'}"><span class="o">E</span>Errado</button>
+      </div>
+      <button class="branco" data-marcar="B" aria-pressed="${r === 'B'}">Deixar em branco (vale zero)</button>
+      <p class="nota">Como na prova: acerto +1, erro −1, branco 0. A correção e a explicação de cada item aparecem no resultado. No teclado: C, E, B e as setas.</p>
+      ${conf}
+      <div class="pv-nav">
+        ${PR.pos > 0 ? `<button class="btn cinza" data-acao="ant">‹ Item ${PR.pos}</button>` : '<span></span>'}
+        ${ultimo ? `<button class="btn laranja" data-acao="entregar" id="pv-prox">Entregar</button>` : `<button class="btn azul" data-acao="prox" id="pv-prox">Item ${PR.pos + 2} ›</button>`}
+      </div>
+    </div>`;
+  if (foco === 'en') $('pv-en').focus({ preventScroll: true });
+  if (foco === 'prox' && $('pv-prox')) $('pv-prox').focus({ preventScroll: true });
+  if (foco === 'conf' && $('pv-entregar-sim')) $('pv-entregar-sim').focus();
+  if (foco === 'cart') { const c = document.querySelector('.pv-cel.atual'); if (c) c.focus(); }
+}
+function irItem(i, foco) { if (!PR) return; PR.pos = Math.max(0, Math.min(PR.itens.length - 1, i)); PR.confirmar = false; salvarPR(); renderProva(foco || 'en'); scrollTo(0, 0); }
+function marcar(v) {
+  if (!PR) return; const q = PR.itens[PR.pos];
+  if (PR.resp[q.id] === v) delete PR.resp[q.id]; else PR.resp[q.id] = v;
+  salvarPR(); renderProva('prox');
+}
+async function entregar() {
+  if (!PR) return;
+  const corpo = { tipo: PR.tipo, alvo: PR.alvo, duracao_s: Math.round((Date.now() - PR.inicio) / 1000), respostas: PR.itens.map(q => ({ id: q.id, r: PR.resp[q.id] || 'B' })) };
+  const bt = $('pv-entregar-sim'); if (bt) { bt.disabled = true; bt.textContent = 'Corrigindo…'; }
+  try {
+    const r = await dados.entregarProva(corpo, PR.itens);
+    RES = { simulado: r.simulado, tipo: PR.tipo, alvo: PR.alvo, titulo: PR.titulo, itens: PR.itens, resp: Object.fromEntries(corpo.respostas.map(x => [x.id, x.r])), filtro: 'erros' };
+    guardar(RES_KEY, RES); PR = null; apagar(PR_KEY);
+    await atualizarHist(); try { MATERIAS = await dados.materias(); } catch (e) {}
+    irPara('resultado'); scrollTo(0, 0);
+  } catch (e) { PR.erro = 'Não consegui entregar (' + e.message + '). Suas respostas continuam guardadas; tente de novo.'; renderProva('conf'); }
+}
+$('v-prova').addEventListener('click', ev => {
+  const m = ev.target.closest('[data-marcar]'); if (m) { marcar(m.dataset.marcar); return; }
+  const it = ev.target.closest('[data-ir-item]'); if (it) { PR.cartao = false; irItem(Number(it.dataset.irItem)); return; }
+  const a = ev.target.closest('[data-acao]'); if (!a || !PR) return;
+  const acao = a.dataset.acao;
+  if (acao === 'prox') irItem(PR.pos + 1);
+  else if (acao === 'ant') irItem(PR.pos - 1);
+  else if (acao === 'cartao') { PR.cartao = !PR.cartao; salvarPR(); renderProva(PR.cartao ? 'cart' : null); }
+  else if (acao === 'entregar') { PR.confirmar = true; PR.cartao = false; PR.erro = ''; renderProva('conf'); }
+  else if (acao === 'entregar-nao') { PR.confirmar = false; renderProva('prox'); }
+  else if (acao === 'entregar-sim') entregar();
+  else if (acao === 'sair') irPara('simulado');
 });
-$('abas').addEventListener('click', ev => { const c = ev.target.closest('.chip'); if (c) abrirAba(c.dataset.aba); });
-$('mais').addEventListener('click', () => carregarMais(false));
-$('cartao').addEventListener('click', ev => {
-  const row = ev.target.closest('.row'); if (!row) return;
-  irPara('questoes');
-  requestAnimationFrame(() => { const alvo = document.getElementById('q-' + row.dataset.go); if (alvo) alvo.scrollIntoView({ behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth', block: 'start' }); });
+
+/* ============ Resultado ============ */
+function expCE(q, ok) {
+  const e = q.explicacao || {};
+  return `<div class="exp${ok ? ' g' : ''}"><p><b>Por que o item está ${q.gabarito === 'C' ? 'CERTO' : 'ERRADO'}.</b> ${esc(e.porque)}</p>${e.fundamento ? `<p><b>Fundamento.</b> ${esc(e.fundamento)}</p>` : ''}${e.pegadinha ? `<p><b>A pegadinha.</b> ${esc(e.pegadinha)}</p>` : ''}${e.dica ? `<p><b>Para memorizar.</b> ${esc(e.dica)}</p>` : ''}</div>`;
+}
+function votoCE(q) {
+  return `<div class="vote" data-voto="${esc(q.id)}">Para você foi <button class="vt" data-v="f" aria-pressed="${q.dificuldade === 'f'}">Fácil</button><button class="vt" data-v="d" aria-pressed="${q.dificuldade === 'd'}">Difícil</button><button class="vt sus" data-s="1" aria-pressed="${!!q.suspeito}">Gabarito suspeito</button></div>`;
+}
+function renderResultado() {
+  const el = $('v-resultado');
+  if (!RES) { el.innerHTML = banda('') + `<div class="pag"><p class="aviso">Nenhum resultado para mostrar. Entregue um simulado para ver a correção aqui.</p><a class="btn azul" href="#simulado">Escolher um simulado</a></div>`; return; }
+  const S = RES.simulado, liq = S.certas - S.erradas;
+  const porBloco = BLOCOS.map(B => { const xs = RES.itens.filter(q => q.bloco === B.id); if (!xs.length) return null; let c = 0, e = 0, b = 0; xs.forEach(q => { const r = RES.resp[q.id]; if (r === 'B') b++; else if (r === q.gabarito) c++; else e++; }); return { B, n: xs.length, liq: c - e, c, e, b }; }).filter(Boolean);
+  const blocosHTML = (RES.tipo === 'completa' || RES.tipo === 'bloco') ? `<div class="res-blocos">${porBloco.map(x => { const proj = Math.round(x.liq / x.n * x.B.itens); const cheio = x.n === x.B.itens; const v = cheio ? x.liq : proj; return `<div class="res-bloco"><span><b>${x.B.nome}</b> · ${sinal(x.liq)} em ${x.n}${cheio ? '' : ` (≈ ${sinal(proj)} em ${x.B.itens})`}</span><span>${v >= x.B.min ? `acima do mínimo (${x.B.min})` : `<b style="color:var(--red)">abaixo do mínimo (${x.B.min})</b>`}</span></div>`; }).join('')}</div>` : '';
+  let nivelTxt = '';
+  if (RES.tipo === 'completa') { const p = Object.fromEntries(porBloco.map(x => [x.B.id, x.liq])); const ok1 = BLOCOS.every(B => (p[B.id] ?? 0) >= B.min) && liq >= 50; const n = !ok1 ? 0 : liq < 73 ? 1 : !BLOCOS.every(B => p[B.id] >= B.meta) ? 2 : liq < 100 ? 3 : 4; const N = NIVEIS.find(x => x.n === n); nivelTxt = `<p class="nota">Com essa nota, nesta prova você estaria no <b>Nível ${n} · ${esc(N.nome)}</b>.</p>`; }
+  const status = q => { const r = RES.resp[q.id]; return r === 'B' ? 'bra' : r === q.gabarito ? 'ok' : 'err'; };
+  const nErr = RES.itens.filter(q => status(q) !== 'ok').length;
+  const lista = RES.itens.map((q, i) => ({ q, i, st: status(q) })).filter(x => RES.filtro === 'todos' || x.st !== 'ok');
+  const card = ({ q, i, st }) => {
+    const r = RES.resp[q.id];
+    const texto = q.texto ? `<details class="tx"><summary>Ver o texto do item</summary>${String(q.texto).split(/\n+/).filter(Boolean).map((p, k) => `<p><b>§${k + 1}</b>${esc(p)}</p>`).join('')}</details>` : '';
+    const exp = st === 'ok' ? `<details><summary>Ver o comentário</summary>${expCE(q, true)}</details>` : expCE(q, false);
+    return `<article class="card corr" data-id="${esc(q.id)}"><div class="cab"><span class="n">${i + 1}</span><span>${esc(curto(q.materia))} · ${esc(q.tema)}</span><span class="tag ${st}">${st === 'ok' ? 'Acertou' : st === 'err' ? 'Errou' : 'Em branco'}</span></div>${texto}<p class="en">${esc(q.enunciado)}</p><p class="vc">Você: ${nomeLetra(r)} · Gabarito: ${q.gabarito === 'C' ? 'Certo' : 'Errado'}</p>${exp}${votoCE(q)}</article>`;
+  };
+  const data = new Date(S.criado_em).toLocaleDateString('pt-BR', { day: 'numeric', month: 'long' });
+  el.innerHTML = banda('') + `<div class="pag">
+    <div class="card" style="display:flex;flex-direction:column;gap:10px">
+      <span class="eyebrow">RESULTADO · ${esc(RES.titulo.toUpperCase())} · ${esc(data)}</span>
+      <div class="placar-res"><b>${sinal(liq)}</b><span>pontos líquidos em ${S.itens} itens</span></div>
+      <div class="contas"><span><b>${S.certas}</b> certas</span><span><b>${S.erradas}</b> erradas</span><span><b>${S.brancos}</b> em branco</span>${S.duracao_s ? `<span>tempo <b>${hm(S.duracao_s)}</b></span>` : ''}</div>
+      ${blocosHTML}${nivelTxt}
+      <div class="acts"><a class="btn azul" href="#roadmap">Ver roadmap</a><a class="btn cinza" href="#simulado">Novo simulado</a></div>
+    </div>
+    <h2 style="font-size:20px">Correção</h2>
+    <div class="filtros" role="group" aria-label="Quais itens mostrar"><button class="filtro" data-filtro="erros" aria-pressed="${RES.filtro !== 'todos'}">Erros e brancos (${nErr})</button><button class="filtro" data-filtro="todos" aria-pressed="${RES.filtro === 'todos'}">Todos (${RES.itens.length})</button></div>
+    ${lista.length ? lista.map(card).join('') : '<p class="aviso ok">Nenhum erro nem branco. Gabaritou!</p>'}
+  </div>`;
+}
+$('v-resultado').addEventListener('click', ev => {
+  const f = ev.target.closest('[data-filtro]'); if (f && RES) { RES.filtro = f.dataset.filtro; guardar(RES_KEY, RES); renderResultado(); return; }
+  const vt = ev.target.closest('.vt'); if (!vt || !RES) return;
+  const id = vt.closest('[data-voto]').dataset.voto, q = RES.itens.find(x => x.id === id); if (!q) return;
+  if (vt.dataset.v) q.dificuldade = q.dificuldade === vt.dataset.v ? null : vt.dataset.v;
+  if (vt.dataset.s) q.suspeito = !q.suspeito;
+  vt.parentElement.querySelectorAll('.vt').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.v ? q.dificuldade === b.dataset.v : !!q.suspeito)));
+  guardar(RES_KEY, RES);
+  dados.votar(q, q.dificuldade, q.suspeito).catch(() => { vt.parentElement.insertAdjacentHTML('beforeend', '<span>Não consegui salvar o voto.</span>'); });
 });
-$('ref').addEventListener('click', () => { S.itens.forEach(q => { if (estado(q) === 'err') delete S.resp[q.id]; }); renderLista(); renderPlacar(); renderCartao(); irPara('questoes'); });
-$('nova').addEventListener('click', () => { if (S.aba) { irPara('questoes'); abrirAba(S.aba); } });
+
+/* ============ Roadmap ============ */
+function renderRoadmap() {
+  const R = ROAD, el = $('v-roadmap'), P = proximo(R);
+  const escada = NIVEIS.map((N, i) => {
+    const feito = R.nivel !== null && N.n <= R.nivel, atual = R.nivel === N.n;
+    const cima = i === 0 ? 'transparent' : (R.nivel !== null && N.n < R.nivel ? 'var(--blue)' : 'var(--rule)');
+    const baixo = i === NIVEIS.length - 1 ? 'transparent' : (R.nivel !== null && N.n <= R.nivel ? 'var(--blue)' : 'var(--rule)');
+    return `<li class="${feito ? '' : 'longe'}"><span class="trilha" aria-hidden="true"><i class="cima" style="background:${cima}"></i><span class="no${feito ? ' feito' : ''}${atual ? ' atual' : ''}"></span><i class="baixo" style="background:${baixo}"></i></span>
+      <span class="txt"><span class="l1"><b>Nível ${N.n} · ${esc(N.nome)}</b>${atual ? `<span class="pill voce">VOCÊ · ${sinal(R.total)}</span>` : N.pontos ? `<span class="pts">${N.pontos}+</span>` : ''}</span><span class="regra">${esc(N.regra)}</span></span></li>`;
+  }).join('');
+  const bl = BLOCOS.map(B => {
+    const b = R.blocos[B.id], p = b.proj, w = p === null ? 0 : Math.max(0, Math.min(1, p / B.itens));
+    return `<div><div class="br-linha"><span><b>${B.nome}</b> <span class="nota" style="display:inline">${B.sub.toLowerCase()}${b.parcial ? ' · parcial' : ''}</span></span><span><b>${p === null ? '—' : sinal(Math.round(p))}</b><span class="nota" style="display:inline"> de ${B.itens} · meta ${B.meta}</span></span></div>
+      <div class="br-trilho" role="img" aria-label="${B.nome}: ${p === null ? 'sem dados' : Math.round(p) + ' de ' + B.itens}, mínimo ${B.min}, meta ${B.meta}"><i style="width:${(w * 100).toFixed(1)}%"></i><span class="min" style="left:${(B.min / B.itens * 100).toFixed(1)}%"></span><span class="meta" style="left:${(B.meta / B.itens * 100).toFixed(1)}%"></span></div></div>`;
+  }).join('');
+  el.innerHTML = banda('roadmap') + `<div class="pag">
+    <div><h2 style="font-size:24px;line-height:1.15">Meta: folga nos 3 blocos</h2><p class="nota" style="margin-top:4px">Base: seus últimos ${R.base} de até 300 itens de simulado (2,5 vezes o peso de cada matéria na prova). Tempo de uso não conta.</p></div>
+    <ol class="card escada">${escada}</ol>
+    <div class="card blocos-r"><div class="cab"><b style="font-size:16px">Seus blocos</b><span class="leg"><span><i style="background:var(--red)"></i>mínimo</span><span><i style="background:var(--ink)"></i>meta de folga</span></span></div>${bl}</div>
+    <div class="prox"><span class="t"><b>${esc(P.titulo)}</b><span>${esc(P.texto)}</span></span><button class="btn azul" data-prova="${P.acao.tipo}" data-alvo="${esc(P.acao.alvo || '')}">${esc(P.acao.rotulo)}</button></div>
+    <p class="nota">Os níveis usam o edital de 2021: elimina quem fizer menos de 15 no Bloco I, 10 no II, 10 no III ou 50 no total. O último aprovado da ampla concorrência fez 73; o primeiro, 101. A meta de folga é 85.</p>
+  </div>`;
+}
 
 /* ============ Desempenho ============ */
 let DES = null;
-function barra(rotulo, sub, partes, valor, tip) {
+function barra(rotulo, sub, partes, valor, dica) {
   const t = partes.map(p => `<i class="${p.c}" style="width:${Math.max(0, Math.min(100, p.w)).toFixed(1)}%"></i>`).join('');
-  return `<div class="bar" data-tip="${esc(tip)}" tabindex="0"><span class="rot">${esc(rotulo)}${sub ? `<small>${esc(sub)}</small>` : ''}</span><span class="val">${valor}</span><div class="trilho">${t}</div></div>`;
+  return `<div class="bar" title="${esc(dica)}"><span class="rotulo">${esc(rotulo)}${sub ? `<small>${esc(sub)}</small>` : ''}</span><span class="val">${valor}</span><div class="trilho">${t}</div></div>`;
 }
-const vazio = txt => `<p class="vazio">${esc(txt)}</p>`;
 function painelObjetivo() {
   const po = DES && DES.portugues_objetivo; if (!po || !(po.por_tema || []).length) return '';
-  const leg = '<p class="leg"><span><i style="background:var(--sc)"></i>certas</span><span><i style="background:var(--se)"></i>erradas</span></p>';
-  const nVotos = (n, um, varios) => `${n} ${n === 1 ? um : varios}`;
+  const nV = (n, um, varios) => `${n} ${n === 1 ? um : varios}`;
   const linhas = po.por_tema.map(t => {
-    const votos = [t.votos_dificil ? nVotos(t.votos_dificil, 'difícil', 'difíceis') : '', t.votos_facil ? nVotos(t.votos_facil, 'fácil', 'fáceis') : ''].filter(Boolean).join(' · ');
-    const sub = nVotos(t.tentativas, 'tentativa', 'tentativas') + (votos ? ' · ' + votos : ''), dica = votos ? `; votos: ${votos}` : '';
-    return t.tentativas
-      ? barra(t.tema, sub, [{ c: 'c', w: t.certas / t.tentativas * 100 }, { c: 'e', w: t.erradas / t.tentativas * 100 }], `${pct(t.certas / t.tentativas)}% <small>de acerto</small>`, `${t.tema}: ${t.certas} certas e ${t.erradas} erradas${dica}`)
-      : barra(t.tema, sub, [], '<small>sem respostas</small>', `${t.tema}: nenhuma resposta${dica}`);
+    const votos = [t.votos_dificil ? nV(t.votos_dificil, 'difícil', 'difíceis') : '', t.votos_facil ? nV(t.votos_facil, 'fácil', 'fáceis') : ''].filter(Boolean).join(' · ');
+    const sub = nV(t.tentativas, 'tentativa', 'tentativas') + (votos ? ' · ' + votos : '');
+    return t.tentativas ? barra(t.tema, sub, [{ c: 'c', w: t.certas / t.tentativas * 100 }, { c: 'e', w: t.erradas / t.tentativas * 100 }], `${pct(t.certas / t.tentativas)}% <small>de acerto</small>`, `${t.tema}: ${t.certas} certas e ${t.erradas} erradas`) : barra(t.tema, sub, [], '<small>sem respostas</small>', t.tema);
   }).join('');
-  const v = po.votos || {}, nd = (v.dificeis || []).length, nf = (v.faceis || []).length, sus = po.gabarito_suspeito || [];
-  const resumo = po.tentativas ? `${po.certas} acertos em ${po.tentativas} tentativas (${pct(po.certas / po.tentativas)}%).` : 'Nenhuma resposta desde o último reset.';
-  const votos = nd || nf ? ` Seus votos: ${nVotos(nd, 'difícil', 'difíceis')} e ${nVotos(nf, 'fácil', 'fáceis')}. A próxima bateria reforça o que você marcou como difícil.` : ' Depois de responder, marque Fácil ou Difícil: a próxima bateria reforça o que você achar difícil.';
-  return `<section class="painel full"><h3>Português objetivo</h3><p class="nota">${resumo} Temas com mais erros e votos Difícil primeiro.${votos}</p>${leg}<div class="bars cols">${linhas}</div>${sus.length ? `<p class="hint">Gabarito suspeito marcado em: ${sus.map(esc).join(', ')}. Mande essa lista quando pedir a próxima bateria.</p>` : ''}</section>`;
+  const sus = po.gabarito_suspeito || [];
+  return `<section class="card painel"><h3>Stamina: Português por tema</h3><p class="nota">${po.tentativas ? `${po.certas} acertos em ${po.tentativas} respostas (${pct(po.certas / po.tentativas)}%).` : 'Nenhuma resposta desde o último reset.'} Temas com mais erros e votos Difícil primeiro.</p><p class="leg2"><span><i style="background:var(--sc)"></i>certas</span><span><i style="background:var(--se)"></i>erradas</span></p><div class="bars">${linhas}</div>${sus.length ? `<p class="nota" style="margin-top:10px">Gabarito suspeito: ${sus.map(esc).join(', ')}.</p>` : ''}</section>`;
 }
-
-async function renderDesempenho() {
-  const alvo = $('dash'); alvo.innerHTML = '<p class="aviso">Calculando…</p>';
-  try { DES = await dados.desempenho(); } catch (e) { alvo.innerHTML = `<p class="aviso">Não consegui calcular o desempenho (${esc(e.message)}).</p>`; return; }
-  const t = DES.totais, temas = DES.temas || [];
-  if (!t.tentativas) { const po = painelObjetivo(); alvo.innerHTML = '<h2>Seu desempenho</h2><p class="aviso">Responda algumas questões de Certo ou Errado e volte aqui: o painel mostra onde você mais erra, onde mais acerta e o que marcou como difícil.</p>' + (po ? `<div class="paineis">${po}</div>` : '') + exportar() + zonaReset(); ligarExport(); return; }
-  const tx = t.certas / t.tentativas;
-  const com = temas.filter(x => x.tentativas > 0);
-  const filtra = campo => { const base = com.filter(x => x[campo] > 0), dois = base.filter(x => x.tentativas >= 2); return dois.length ? [dois, 2] : [base, 1]; };
-  const [baseErra, minE] = filtra('erradas'), [baseAcerta, minA] = filtra('certas');
-  const erra = baseErra.sort((a, b) => b.erradas / b.tentativas - a.erradas / a.tentativas || b.erradas - a.erradas).slice(0, 8);
-  const acerta = baseAcerta.sort((a, b) => b.certas / b.tentativas - a.certas / a.tentativas || b.certas - a.certas).slice(0, 8);
-  const dif = temas.filter(x => x.votos_dificil > 0).sort((a, b) => b.votos_dificil - a.votos_dificil || b.erradas - a.erradas).slice(0, 8);
-  const maxDif = Math.max(1, ...dif.map(x => x.votos_dificil));
-  const pior = erra[0];
-  const titulo = `Você acerta ${pct(tx)}% dos itens que responde`;
-  const linha = pior ? `O tema que mais te derruba é ${pior.tema} (${pior.materia}), com ${pct(pior.erradas / pior.tentativas)}% de erro em ${pior.tentativas} ${pior.tentativas === 1 ? 'tentativa' : 'tentativas'}.` : 'Ainda não há erros suficientes para apontar um tema fraco.';
-  const liq = t.certas - t.erradas;
-
-  const dias = []; const hoje = new Date(); const porDia = new Map((DES.por_dia || []).map(d => [d.dia, d]));
-  for (let i = 29; i >= 0; i--) { const d = new Date(hoje.getFullYear(), hoje.getMonth(), hoje.getDate() - i); const k = diaLocal(d); dias.push({ k, d, ...(porDia.get(k) || { certas: 0, erradas: 0 }) }); }
-  const maxDia = Math.max(1, ...dias.map(d => d.certas + d.erradas));
-  const colunas = dias.map(d => { const tot = d.certas + d.erradas, h = tot / maxDia * 100; return `<div class="dia" data-tip="${esc(`${pad(d.d.getDate())}/${pad(d.d.getMonth() + 1)}: ${d.certas} certas, ${d.erradas} erradas`)}" tabindex="0"><i class="c" style="height:${tot ? (d.certas / tot * h).toFixed(1) : 0}%"></i><i class="e" style="height:${tot ? (d.erradas / tot * h).toFixed(1) : 0}%"></i></div>`; }).join('');
-  const eixo = dias.map((d, i) => `<span>${i % 5 === 4 || i === 29 ? pad(d.d.getDate()) + '/' + pad(d.d.getMonth() + 1) : ''}</span>`).join('');
-
-  const legenda = '<p class="leg"><span><i style="background:var(--sc)"></i>certas</span><span><i style="background:var(--se)"></i>erradas</span></p>';
-  const materias = (DES.por_materia || []).filter(m => m.total_questoes > 0).map(m => m.tentativas
-    ? barra(m.curto || m.materia, `${m.respondidas} de ${m.total_questoes} questões respondidas`, [{ c: 'c', w: m.certas / m.tentativas * 100 }, { c: 'e', w: m.erradas / m.tentativas * 100 }], `${pct(m.certas / m.tentativas)}% <small>de acerto</small>`, `${m.materia}: ${m.certas} certas e ${m.erradas} erradas em ${m.tentativas} tentativas`)
-    : barra(m.curto || m.materia, `0 de ${m.total_questoes} questões respondidas`, [], '<small>ainda não começou</small>', `${m.materia}: nenhuma tentativa`)).join('');
-
-  alvo.innerHTML = `
-    <h2>${esc(titulo)}</h2><p class="sub">${esc(linha)}</p>
-    <div class="kpis">
-      <div class="kpi"><b>${t.questoes_respondidas}</b><span>questões respondidas, de ${t.questoes_no_banco} no banco</span></div>
-      <div class="kpi"><b>${pct(tx)}%</b><span>de acerto em ${t.tentativas} tentativas</span></div>
-      <div class="kpi"><b>${liq < 0 ? '−' + Math.abs(liq) : liq}</b><span>nota líquida acumulada (certas − erradas)</span></div>
-      <div class="kpi"><b>${(DES.votos.dificeis || []).length}</b><span>itens que você marcou como difíceis</span></div>
-    </div>
-    <div class="paineis">
-      <section class="painel"><h3>Onde você mais erra</h3><p class="nota">Taxa de erro por tema${minE > 1 ? ', com pelo menos 2 tentativas' : ''}.</p><div class="bars">${erra.length ? erra.map(x => barra(x.tema, x.materia, [{ c: 'e', w: x.erradas / x.tentativas * 100 }], `${pct(x.erradas / x.tentativas)}% <small>${x.erradas}/${x.tentativas}</small>`, `${x.tema}: ${x.erradas} erradas em ${x.tentativas} tentativas`)).join('') : vazio('Nenhum tema com erro ainda.')}</div></section>
-      <section class="painel"><h3>Onde você mais acerta</h3><p class="nota">Taxa de acerto por tema${minA > 1 ? ', com pelo menos 2 tentativas' : ''}.</p><div class="bars">${acerta.length ? acerta.map(x => barra(x.tema, x.materia, [{ c: 'c', w: x.certas / x.tentativas * 100 }], `${pct(x.certas / x.tentativas)}% <small>${x.certas}/${x.tentativas}</small>`, `${x.tema}: ${x.certas} certas em ${x.tentativas} tentativas`)).join('') : vazio('Nenhum acerto registrado ainda.')}</div></section>
-      <section class="painel"><h3>O que você acha difícil</h3><p class="nota">Temas com mais votos “Difícil” depois de responder.</p><div class="bars">${dif.length ? dif.map(x => barra(x.tema, x.materia, [{ c: 'n', w: x.votos_dificil / maxDif * 100 }], `${x.votos_dificil} <small>${x.votos_dificil === 1 ? 'voto' : 'votos'}</small>`, `${x.tema}: ${x.votos_dificil} votos difícil, ${x.erradas} erradas`)).join('') : vazio('Você ainda não votou nenhum item como difícil.')}</div></section>
-      <section class="painel"><h3>Seus últimos 30 dias</h3>${legenda}<div class="dias" role="img" aria-label="Itens respondidos por dia nos últimos 30 dias">${colunas}</div><div class="eixo" aria-hidden="true">${eixo}</div></section>
-      <section class="painel full"><h3>Acertos por matéria</h3>${legenda}<div class="bars cols">${materias}</div></section>
-      ${painelObjetivo()}
-    </div>
-    <details class="mais-info"><summary>Ver a tabela completa por tema</summary><div class="tabela"><table><thead><tr><th>Tema</th><th>Matéria</th><th class="nm">Tentativas</th><th class="nm">Certas</th><th class="nm">Erradas</th><th class="nm">Erro</th><th class="nm">Fácil</th><th class="nm">Difícil</th></tr></thead><tbody>${temas.map(x => `<tr><td>${esc(x.tema)}</td><td>${esc(x.materia)}</td><td class="nm">${x.tentativas}</td><td class="nm">${x.certas}</td><td class="nm">${x.erradas}</td><td class="nm">${x.tentativas ? pct(x.erradas / x.tentativas) + '%' : '–'}</td><td class="nm">${x.votos_facil}</td><td class="nm">${x.votos_dificil}</td></tr>`).join('')}</tbody></table></div></details>
-    ${(DES.gabarito_suspeito || []).length ? `<p class="hint">Gabarito suspeito marcado em: ${DES.gabarito_suspeito.map(esc).join(', ')}. Mande essa lista quando pedir o próximo lote.</p>` : ''}
-    ${exportar()}
-    ${zonaReset()}`;
-  ligarExport();
+function renderDesempenho() {
+  const R = ROAD, el = $('v-desempenho');
+  const S = HIST.simulados.slice(0, 8).reverse();
+  const conv = s => Math.round((s.certas - s.erradas) / s.itens * 120);
+  const titulo = S.length >= 2 ? `De ${sinal(conv(S[0]))} para ${sinal(conv(S[S.length - 1]))} pontos em ${S.length} simulados` : S.length === 1 ? `Primeiro simulado: ${sinal(conv(S[0]))} pontos em 120` : 'Faça seu primeiro simulado';
+  const resp = R.certas + R.erradas;
+  const kpis = `<div class="kpis"><div class="kpi"><b>${R.total === null ? '—' : sinal(R.total)}</b><span>projetados</span></div><div class="kpi"><b>${resp ? pct(R.certas / resp) + '%' : '—'}</b><span>de acerto</span></div><div class="kpi"><b>${R.base ? pct(R.brancos / R.base) + '%' : '—'}</b><span>em branco</span></div></div>`;
+  let graf = '';
+  if (S.length) {
+    const vals = S.map(conv), ymax = Math.max(90, Math.ceil((Math.max(...vals) + 8) / 10) * 10), H = 130, y = v => Math.max(0, v) / ymax * H;
+    const ab = s => s.tipo === 'completa' ? 'Prova' : s.tipo === 'bloco' ? s.alvo : s.tipo === 'erros' ? 'Erros' : curto(s.alvo).slice(0, 4);
+    graf = `<div class="card"><b style="font-size:16px">Seus simulados, convertidos para 120 itens</b><p class="nota">pontos líquidos (certas − erradas) na escala da prova</p>
+      <div class="graf" role="img" aria-label="Notas convertidas dos últimos ${S.length} simulados: ${vals.map(sinal).join(', ')}">
+        <span class="ref" style="bottom:${y(73).toFixed(0)}px"></span><span class="rot" style="bottom:${(y(73) + 1).toFixed(0)}px">corte 2021: 73</span>
+        <span class="ref min" style="bottom:${y(50).toFixed(0)}px"></span><span class="rot min" style="bottom:${(y(50) + 1).toFixed(0)}px">mínimo: 50</span>
+        <div class="colunas">${vals.map(v => `<div class="col"><span>${sinal(v)}</span><i style="height:${y(v).toFixed(0)}px"></i></div>`).join('')}</div>
+      </div><div class="eixo-x" aria-hidden="true">${S.map(s => `<span>${esc(ab(s))}</span>`).join('')}</div></div>`;
+  }
+  const fracos = R.mats.filter(m => m.taxa !== null).map(m => { const B = BLOCOS.find(b => b.id === m.bloco); return { ...m, perda: m.peso * (B.meta / B.itens - m.taxa), B }; }).filter(m => m.perda > 0).sort((a, b) => b.perda - a.perda).slice(0, 3);
+  const fr = `<div class="card fracos"><b style="font-size:16px">Onde você mais perde pontos</b>${fracos.length ? fracos.map(m => `<button data-prova="materia" data-alvo="${m.slug}"><span class="t"><b>${esc(curto(m.slug))}</b><span>${pct(m.taxa)}% líquido · ${m.B.nome} · ${plural(m.n, 'item', 'itens')} na base</span></span><span class="ir">Treinar ›</span></button>`).join('') : `<p class="nota" style="margin-top:6px">${R.base ? 'Nenhuma matéria abaixo da meta de folga. Boa!' : 'Faça simulados para ver aqui as matérias que mais tiram pontos.'}</p>`}</div>`;
+  const difT = [...OBJ.temas].filter(t => t.dificeis).sort((a, b) => b.dificeis - a.dificeis)[0];
+  const st = `<a class="st-linha" href="#stamina">${ICO.raio}<span>Stamina: ${diasNaSemana()} de 7 dias com a meta${difT ? ` · mais difícil: ${esc(difT.tema)}` : ''}</span></a>`;
+  const tab = `<div class="card"><b style="font-size:16px">Matérias na base do roadmap</b><div class="tabela" style="margin-top:6px"><table><thead><tr><th>Matéria</th><th>Bloco</th><th class="nm">Itens</th><th class="nm">Líquido</th><th class="nm">Na prova</th></tr></thead><tbody>${R.mats.map(m => `<tr><td>${esc(curto(m.slug))}</td><td>${m.bloco}</td><td class="nm">${m.n}</td><td class="nm">${m.taxa === null ? '–' : pct(m.taxa) + '%'}</td><td class="nm">${m.taxa === null ? '–' : (m.taxa * m.peso).toFixed(1)} de ${m.peso}</td></tr>`).join('')}</tbody></table></div></div>`;
+  el.innerHTML = banda('desempenho') + `<div class="pag">
+    <h2 style="font-size:22px;line-height:1.2">${esc(titulo)}</h2>
+    ${kpis}${graf}${fr}${st}
+    <details class="tudo" id="tudo"><summary>Ver tudo: matérias, temas, Português, copiar e resetar</summary><div class="tudo-corpo">${tab}<div id="tudo-des"><p class="nota">Carregando…</p></div></div></details>
+  </div>`;
+  carregarDetalhes();
 }
-
-function exportar() { return `<div class="acts"><button class="act" id="copiar">Copiar desempenho</button></div><p class="nota">Para pedir questões novas, toque em Copiar desempenho e cole no chat do Claude.</p><textarea id="jsonout" readonly hidden aria-label="desempenho.json"></textarea>`; }
-function zonaReset() {
-  return `<section class="reset" aria-label="Resetar desempenho">
-    <button class="act perigo" id="reset-abrir" aria-expanded="false" aria-controls="reset-conf">Resetar desempenho</button>
-    <div id="reset-conf" class="reset-conf" hidden>
-      <p><b>Apagar todo o seu histórico de respostas, inclusive do Português objetivo?</b> O painel volta a zero ${MODO === 'banco' ? 'em todos os aparelhos' : 'neste navegador'}. As questões continuam. Não dá para desfazer.</p>
-      <label class="chk"><input type="checkbox" id="reset-votos"> Apagar também os votos Fácil/Difícil e as marcas de gabarito suspeito (Certo/Errado e Português objetivo)</label>
-      <div class="acts"><button class="act perigo forte" id="reset-ok">Apagar desempenho</button><button class="act" id="reset-nao">Cancelar</button></div>
-      <p class="nota" id="reset-msg" role="status"></p>
-    </div>
-  </section>`;
-}
-function ligarReset() {
+async function carregarDetalhes() {
+  const alvo = $('tudo-des'); if (!alvo) return;
+  try { DES = await dados.desempenho(); } catch (e) { alvo.innerHTML = `<p class="aviso">Não consegui carregar os detalhes (${esc(e.message)}).</p>`; return; }
+  const temas = (DES.temas || []).filter(t => t.tentativas || t.votos_dificil || t.votos_facil);
+  const tabT = temas.length ? `<div class="card"><b style="font-size:16px">Certo/Errado por tema</b><p class="nota">Todas as respostas, de simulados e de antes. Temas com mais erros e votos Difícil primeiro.</p><div class="tabela" style="margin-top:6px"><table><thead><tr><th>Tema</th><th>Matéria</th><th class="nm">Tent.</th><th class="nm">Erro</th><th class="nm">Fácil</th><th class="nm">Difícil</th></tr></thead><tbody>${temas.map(x => `<tr><td>${esc(x.tema)}</td><td>${esc(x.materia)}</td><td class="nm">${x.tentativas}</td><td class="nm">${x.tentativas ? pct(x.erradas / x.tentativas) + '%' : '–'}</td><td class="nm">${x.votos_facil}</td><td class="nm">${x.votos_dificil}</td></tr>`).join('')}</tbody></table></div>${(DES.gabarito_suspeito || []).length ? `<p class="nota" style="margin-top:8px">Gabarito suspeito: ${DES.gabarito_suspeito.map(esc).join(', ')}.</p>` : ''}</div>` : '';
+  alvo.innerHTML = `${tabT}${painelObjetivo()}
+    <div class="card"><b style="font-size:16px">Pedir questões novas</b><p class="nota">Toque em Copiar desempenho e cole no chat do Claude: vão junto o roadmap, os simulados, os erros e os votos.</p><div class="acts" style="margin-top:10px"><button class="btn linha" id="copiar">Copiar desempenho</button></div><textarea id="jsonout" readonly hidden aria-label="desempenho.json"></textarea></div>
+    <section class="card" aria-label="Resetar desempenho"><button class="btn perigo" id="reset-abrir" aria-expanded="false" aria-controls="reset-conf">Resetar desempenho</button>
+      <div id="reset-conf" class="reset-conf" hidden style="margin-top:12px">
+        <p><b>Apagar todo o seu histórico?</b> Somem os simulados, as respostas (Certo/Errado e Stamina) e o nível ${MODO === 'banco' ? 'em todos os aparelhos' : 'neste navegador'}. As questões continuam. Não dá para desfazer.</p>
+        <label class="chk"><input type="checkbox" id="reset-votos"> Apagar também os votos Fácil/Difícil e as marcas de gabarito suspeito</label>
+        <div class="acts"><button class="btn perigo cheio" id="reset-ok">Apagar desempenho</button><button class="btn cinza" id="reset-nao">Cancelar</button></div>
+        <p class="nota" id="reset-msg" role="status"></p>
+      </div></section>`;
+  $('copiar').onclick = ev => {
+    const b = ev.currentTarget, R = ROAD;
+    const copia = { ...DES, roadmap: { base_itens: R.base, total_projetado: R.total, nivel: R.nivel, blocos: Object.fromEntries(BLOCOS.map(B => [B.id, { projetado: R.blocos[B.id].proj === null ? null : Math.round(R.blocos[B.id].proj * 10) / 10, parcial: R.blocos[B.id].parcial, minimo: B.min, meta: B.meta, itens: B.itens }])), materias: R.mats.map(m => ({ slug: m.slug, bloco: m.bloco, peso: m.peso, itens_na_base: m.n, certas: m.c, erradas: m.e, brancos: m.b, liquido: m.taxa === null ? null : Math.round(m.taxa * 100) / 100 })) }, simulados_recentes: HIST.simulados.slice(0, 20), stamina: { hoje: hojeN(), sequencia: sequencia(), dias_com_meta_na_semana: diasNaSemana() } };
+    const txt = JSON.stringify(copia, null, 2), out = $('jsonout');
+    const mostrar = () => { out.value = txt; out.hidden = false; out.focus(); out.select(); b.textContent = 'Selecione o texto abaixo e copie'; };
+    try { navigator.clipboard.writeText(txt).then(() => { b.textContent = 'Copiado'; }).catch(mostrar); } catch (e) { mostrar(); }
+  };
   const abrir = $('reset-abrir'), conf = $('reset-conf');
-  const mostrar = v => { conf.hidden = !v; abrir.setAttribute('aria-expanded', String(v)); if (v) $('reset-nao').focus(); else abrir.focus(); };
-  abrir.onclick = () => mostrar(conf.hidden);
-  $('reset-nao').onclick = () => mostrar(false);
+  const mostrarR = v => { conf.hidden = !v; abrir.setAttribute('aria-expanded', String(v)); if (v) $('reset-nao').focus(); else abrir.focus(); };
+  abrir.onclick = () => mostrarR(conf.hidden);
+  $('reset-nao').onclick = () => mostrarR(false);
   $('reset-ok').onclick = async ev => {
     const b = ev.currentTarget; b.disabled = true; $('reset-msg').textContent = 'Apagando…';
     try {
       const r = await dados.resetar($('reset-votos').checked);
-      MATERIAS = await dados.materias(); O.iniciado = false; await abrirAba(S.aba); await renderDesempenho();
-      $('dash').insertAdjacentHTML('afterbegin', `<p class="aviso ok-msg" role="status">Desempenho zerado: ${r.respostas_apagadas} ${r.respostas_apagadas === 1 ? 'resposta apagada' : 'respostas apagadas'}${r.votos_apagados ? ` e ${r.votos_apagados} ${r.votos_apagados === 1 ? 'voto' : 'votos'}` : ''}.</p>`);
+      RES = null; apagar(RES_KEY); ST.iniciado = false;
+      await Promise.all([atualizarHist(), atualizarObj(), dados.materias().then(m => { MATERIAS = m; }).catch(() => {})]);
+      renderDesempenho();
+      const pag = $('v-desempenho').querySelector('.pag');
+      pag.insertAdjacentHTML('afterbegin', `<p class="aviso ok" role="status">Desempenho zerado: ${plural(r.respostas_apagadas, 'resposta apagada', 'respostas apagadas')}${r.simulados_apagados ? `, ${plural(r.simulados_apagados, 'simulado', 'simulados')}` : ''}${r.votos_apagados ? ` e ${plural(r.votos_apagados, 'voto', 'votos')}` : ''}.</p>`);
     } catch (e) { b.disabled = false; $('reset-msg').textContent = 'Não consegui apagar: ' + e.message; }
   };
 }
-function ligarExport() {
-  ligarReset();
-  $('copiar').onclick = ev => { const b = ev.currentTarget, txt = JSON.stringify(DES, null, 2), out = $('jsonout'); const mostrar = () => { out.value = txt; out.hidden = false; out.focus(); out.select(); b.textContent = 'Selecione o texto abaixo e copie'; }; try { navigator.clipboard.writeText(txt).then(() => { b.textContent = 'Copiado'; }).catch(mostrar); } catch(e) { mostrar(); } };
-}
 
-/* dica flutuante dos gráficos */
-const tip = $('tip');
-function mostrarTip(el, x, y) { tip.textContent = el.dataset.tip; tip.hidden = false; const w = tip.offsetWidth; tip.style.left = Math.max(8, Math.min(innerWidth - w - 8, x - w / 2)) + 'px'; tip.style.top = Math.max(8, y - tip.offsetHeight - 12) + 'px'; }
-$('dash').addEventListener('pointermove', ev => { const el = ev.target.closest('[data-tip]'); if (el) mostrarTip(el, ev.clientX, ev.clientY); else tip.hidden = true; });
-$('dash').addEventListener('pointerleave', () => { tip.hidden = true; });
-$('dash').addEventListener('focusin', ev => { const el = ev.target.closest('[data-tip]'); if (el) { const r = el.getBoundingClientRect(); mostrarTip(el, r.left + r.width / 2, r.top); } });
-$('dash').addEventListener('focusout', () => { tip.hidden = true; });
-
-/* ============ Português objetivo ============ */
-const O = { tema: 'todos', seed: '', instante: null, fila: [], total: 0, pos: 0, temas: [], resp: {}, sessao: { c: 0, e: 0, seq: 0, melhor: 0 }, carregando: null, iniciado: false };
-const OB_ESPECIAIS = ['todos', 'erros', 'dificeis'];
+/* ============ Stamina diária ============ */
+const ST = { tema: ler('simulado-prf-ob-tema', 'todos'), seed: '', instante: null, fila: [], total: 0, pos: 0, resp: {}, feitas: 0, certas: 0, fim: false, carregando: null, iniciado: false, erro: '' };
 const LETRAS = 'ABCDE';
-function renderObTemas() {
-  const tot = O.temas.reduce((s, t) => s + t.total, 0), erros = O.temas.reduce((s, t) => s + (t.erradas_agora || 0), 0), dif = O.temas.reduce((s, t) => s + (t.dificeis || 0), 0);
-  const chip = (v, rot, n) => `<button class="chip" data-t="${esc(v)}" aria-pressed="${O.tema === v}">${esc(rot)} <span>${n}</span></button>`;
-  $('ob-temas').innerHTML = chip('todos', 'Todos', tot) + O.temas.map(t => chip(t.tema, t.tema, t.total)).join('') + chip('erros', 'Meus erros', erros) + chip('dificeis', 'Difíceis', dif);
-}
-function renderObPlacar() {
-  const s = O.sessao, t = O.temas.find(x => x.tema === O.tema);
-  const geral = t && t.tentativas ? `<span>No geral, neste tema: <b>${pct(t.certas / t.tentativas)}%</b> de acerto em ${t.tentativas} ${t.tentativas === 1 ? 'tentativa' : 'tentativas'}</span>` : '';
-  $('ob-placar').innerHTML = `<span>Nesta rodada: <b>${s.c}</b> ${s.c === 1 ? 'acerto' : 'acertos'} · <b>${s.e}</b> ${s.e === 1 ? 'erro' : 'erros'}</span><span>Sequência: <b>${s.seq}</b> (melhor ${s.melhor})</span>${geral}`;
-}
-function carregarOb() {
-  if (O.carregando) return O.carregando;
-  // A rodada vem inteira de uma vez (até 500 questões), na ordem calculada no início.
-  const p = { tema: O.tema, seed: O.seed, offset: O.fila.length, limite: 500 }; if (O.instante) p.instante = O.instante;
-  const seed = O.seed;
+function carregarSt() {
+  if (ST.carregando) return ST.carregando;
+  const p = { tema: ST.tema, seed: ST.seed, offset: ST.fila.length, limite: 500 }; if (ST.instante) p.instante = ST.instante;
+  const seed = ST.seed;
   const prom = dados.objetivas(p)
-    .then(r => { if (seed !== O.seed) return; if (!O.instante && r.instante) O.instante = r.instante; O.total = r.total; O.fila.push(...r.itens); if (r.temas) O.temas = r.temas; })
-    .finally(() => { if (O.carregando === prom) O.carregando = null; });
-  O.carregando = prom;
-  return prom;
+    .then(r => { if (seed !== ST.seed) return; if (!ST.instante && r.instante) ST.instante = r.instante; ST.total = r.total; ST.fila.push(...r.itens); OBJ = { temas: r.temas || OBJ.temas, dias: r.dias || OBJ.dias }; })
+    .finally(() => { if (ST.carregando === prom) ST.carregando = null; });
+  ST.carregando = prom; return prom;
 }
-async function abrirTema(t) {
-  O.tema = t; O.seed = Math.random().toString(36).slice(2, 8); O.instante = null; O.carregando = null; O.fila = []; O.total = 0; O.pos = 0; O.resp = {}; O.sessao = { c: 0, e: 0, seq: 0, melhor: 0 };
-  guardar('simulado-prf-ob-tema', t);
-  $('ob-card').innerHTML = '<p class="aviso">Carregando…</p>';
-  const seed = O.seed;
-  try { await carregarOb(); } catch (e) { if (seed === O.seed) $('ob-card').innerHTML = `<p class="aviso">Não consegui carregar as questões (${esc(e.message)}).</p>`; return; }
-  if (seed !== O.seed) return;
-  if (!O.total && !OB_ESPECIAIS.includes(t) && !O.temas.some(x => x.tema === t)) return abrirTema('todos');
-  renderObTemas(); renderOb();
+async function abrirStamina(tema) {
+  ST.tema = tema; ST.seed = Math.random().toString(36).slice(2, 8); ST.instante = null; ST.carregando = null; ST.fila = []; ST.total = 0; ST.pos = 0; ST.resp = {}; ST.feitas = 0; ST.certas = 0; ST.fim = false; ST.erro = ''; ST.iniciado = true;
+  guardar('simulado-prf-ob-tema', tema);
+  renderStamina('carregando');
+  const seed = ST.seed;
+  try { await carregarSt(); } catch (e) { if (seed === ST.seed) { ST.erro = e.message; renderStamina(); } return; }
+  if (seed !== ST.seed) return;
+  if (!ST.total && !['todos', 'erros', 'dificeis'].includes(tema) && !OBJ.temas.some(x => x.tema === tema)) return abrirStamina('todos');
+  renderStamina();
 }
-function renderOb(foco) {
-  const alvo = $('ob-card');
-  renderObPlacar();
-  if (!O.total) { alvo.innerHTML = `<p class="aviso">${O.tema === 'erros' ? 'Nenhum erro para revisar. Quando você errar uma questão, ela aparece aqui.' : O.tema === 'dificeis' ? 'Nenhuma questão marcada como difícil. Depois de responder, toque em Difícil e a questão fica guardada aqui para revisar.' : 'Nenhuma questão neste tema.'}</p>`; return; }
-  if (O.pos >= O.total) {
-    const s = O.sessao, n = s.c + s.e, erros = O.temas.reduce((x, t) => x + (t.erradas_agora || 0), 0), dif = O.temas.reduce((x, t) => x + (t.dificeis || 0), 0);
-    alvo.innerHTML = `<div class="q oq fim"><h3>Fim da rodada</h3><p>Você acertou <b>${s.c}</b> de ${n} (${n ? pct(s.c / n) : 0}%). Melhor sequência: ${s.melhor}.</p>
-      <div class="acts"><button class="act forte" data-acao="nova">Nova rodada</button>${erros ? `<button class="act" data-acao="erros">Revisar meus erros (${erros})</button>` : ''}${dif ? `<button class="act" data-acao="dificeis">Revisar as difíceis (${dif})</button>` : ''}</div></div>`;
-    if (foco) alvo.querySelector('.act').focus({ preventScroll: true });
-    return;
+function renderStamina(foco) {
+  const el = $('v-stamina'), hn = hojeN(), seq = sequencia(), q = ST.fila[ST.pos], r = q ? ST.resp[q.id] : null;
+  const atual = ST.fim ? ST.feitas : r ? ST.feitas : ST.feitas + 1;
+  const passos = Array.from({ length: META_STAMINA }, (_, i) => `<i class="${i < ST.feitas ? 'feito' : (!ST.fim && i === ST.feitas && !r) ? 'agora' : ''}"></i>`).join('');
+  const temas = OBJ.temas, nErr = temas.reduce((s, t) => s + (t.erradas_agora || 0), 0), nDif = temas.reduce((s, t) => s + (t.dificeis || 0), 0);
+  const opt = (v, rot) => `<option value="${esc(v)}"${ST.tema === v ? ' selected' : ''}>${esc(rot)}</option>`;
+  const sel = `<label class="st-tema">Tema <select id="st-tema">${opt('todos', 'Todos os temas')}${temas.map(t => opt(t.tema, t.tema)).join('')}${opt('erros', `Meus erros (${nErr})`)}${opt('dificeis', `Difíceis (${nDif})`)}</select></label>`;
+  let corpo;
+  if (foco === 'carregando') corpo = '<p class="aviso">Carregando…</p>';
+  else if (ST.erro) corpo = `<p class="aviso">Não consegui carregar as perguntas (${esc(ST.erro)}).</p>`;
+  else if (!ST.total) corpo = `<p class="aviso">${ST.tema === 'erros' ? 'Nenhum erro para revisar. Quando errar uma pergunta, ela aparece aqui.' : ST.tema === 'dificeis' ? 'Nenhuma pergunta marcada como difícil ainda.' : 'Nenhuma pergunta neste tema.'}</p>`;
+  else if (ST.fim || ST.pos >= ST.total) {
+    const acabou = ST.pos >= ST.total;
+    corpo = `<div class="card st-fim"><h2>${hn >= META_STAMINA ? 'Meta de hoje feita!' : 'Rodada feita'}</h2><p style="margin:0">Você acertou <b>${ST.certas}</b> de ${ST.feitas}. Hoje: ${hn} ${hn === 1 ? 'pergunta' : 'perguntas'}.${seq ? ` ${plural(seq, 'dia seguido', 'dias seguidos')} com a meta.` : ''}</p>${acabou ? '<p class="nota">Você passou por todas as perguntas deste tema nesta rodada.</p>' : ''}<div class="acts">${acabou ? '<button class="btn laranja" data-acao="nova">Nova rodada</button>' : '<button class="btn laranja" data-acao="mais">Mais 10</button>'}<a class="btn cinza" href="#inicio">Voltar ao início</a></div></div>`;
+  } else if (!q) { corpo = '<p class="aviso">Carregando…</p>'; carregarSt().then(() => renderStamina(foco)).catch(() => {}); }
+  else {
+    const ok = r === q.gabarito;
+    const alts = q.alternativas.map((a, i) => {
+      const L = LETRAS[i]; let cls = 'alt', mk = '';
+      if (r) { if (L === q.gabarito) { cls += ' certa'; mk = '<span class="mk" aria-hidden="true">✓</span>'; } else if (L === r) { cls += ' errada'; mk = '<span class="mk" aria-hidden="true">✗</span>'; } else cls += ' apagada'; }
+      const rotulo = r ? (L === q.gabarito ? ' (correta)' : L === r ? ' (sua resposta)' : '') : '';
+      return `<button class="${cls}" data-l="${L}" ${r ? 'disabled' : ''} aria-label="${L}: ${esc(a)}${rotulo}"><span class="lt" aria-hidden="true">${L}</span><span class="at">${esc(a)}</span>${mk}</button>`;
+    }).join('');
+    const e = q.explicacao || {};
+    const depois = r ? `<div class="exp${ok ? ' g' : ''}"><p><b>${ok ? 'Isso!' : `Resposta: ${q.gabarito}.`}</b> ${esc(e.porque)}</p>${e.dica ? `<p class="dica"><b>Dica:</b> ${esc(e.dica)}</p>` : ''}</div>
+      <div class="vote">Para você foi <button class="vt" data-v="f" aria-pressed="${q.dificuldade === 'f'}">Fácil</button><button class="vt" data-v="d" aria-pressed="${q.dificuldade === 'd'}">Difícil</button><button class="vt link" data-s="1" aria-pressed="${!!q.suspeito}">Gabarito errado?</button></div>
+      <button class="btn laranja largo" id="st-prox" style="min-height:50px">${ST.feitas >= META_STAMINA ? 'Ver resultado' : 'Próxima'}</button>` : '<p class="nota">Toque na alternativa. A correção aparece na hora. No teclado: A a D e Enter.</p>';
+    corpo = `<article class="oq" data-id="${esc(q.id)}"><p class="en" id="st-en" tabindex="-1">${esc(q.enunciado)}</p><div class="alts" role="group" aria-label="Alternativas">${alts}</div><div aria-live="polite" style="display:flex;flex-direction:column;gap:12px">${depois}</div></article>`;
   }
-  const q = O.fila[O.pos];
-  if (!q) { alvo.innerHTML = '<p class="aviso">Carregando…</p>'; carregarOb().then(() => renderOb(foco)).catch(e => { alvo.innerHTML = `<p class="aviso">Não consegui carregar (${esc(e.message)}).</p>`; }); return; }
-  const r = O.resp[q.id], ok = r === q.gabarito;
-  const alts = q.alternativas.map((a, i) => {
-    const L = LETRAS[i]; let cls = 'alt', mk = '';
-    if (r) { if (L === q.gabarito) { cls += ' certa'; mk = '<span class="mk" aria-hidden="true">✓</span>'; } else if (L === r) { cls += ' errada'; mk = '<span class="mk" aria-hidden="true">✗</span>'; } else cls += ' apagada'; }
-    const rotulo = r ? (L === q.gabarito ? ' (correta)' : L === r ? ' (sua resposta)' : '') : '';
-    return `<button class="${cls}" data-l="${L}" ${r ? 'disabled' : ''} aria-label="${L}: ${esc(a)}${rotulo}"><span class="lt" aria-hidden="true">${L}</span><span class="at">${esc(a)}</span>${mk}</button>`;
-  }).join('');
-  const e = q.explicacao || {};
-  const exp = r ? `<div class="exp ${ok ? 'g' : ''}"><p><b>${ok ? 'Isso!' : `Resposta: ${q.gabarito}.`}</b> ${esc(e.porque)}</p>${e.dica ? `<p class="dica"><b>Dica:</b> ${esc(e.dica)}</p>` : ''}</div>` : '';
-  alvo.innerHTML = `<article class="q oq ${r ? (ok ? 'ok' : 'err') : ''}" data-id="${esc(q.id)}">
-    <div class="qh"><span class="num">${O.pos + 1}</span><span>de ${O.total} · ${esc(q.tema)}</span>${r ? `<span class="st">${ok ? 'Acertou' : 'Errou'}</span>` : ''}</div>
-    <p class="en" id="oq-en" tabindex="-1">${esc(q.enunciado)}</p>
-    <div class="alts" role="group" aria-label="Alternativas">${alts}</div>
-    <div aria-live="polite">${exp}</div>
-    ${r ? `<div class="vote">Achou esta questão <button class="vt" data-v="f" aria-pressed="${q.dificuldade === 'f'}">Fácil</button><button class="vt" data-v="d" aria-pressed="${q.dificuldade === 'd'}">Difícil</button><button class="vt sus" data-s="1" aria-pressed="${!!q.suspeito}">Gabarito suspeito</button></div>` : ''}
-    ${r ? `<div class="ob-acts"><button class="act forte" id="ob-prox">${O.pos + 1 < O.total ? 'Próxima' : 'Ver resultado'}</button></div>` : ''}
-  </article>`;
-  if (foco === 'en') $('oq-en').focus({ preventScroll: true });
-  if (foco === 'prox' && $('ob-prox')) $('ob-prox').focus({ preventScroll: true });
+  el.innerHTML = `<div class="pag" style="gap:12px">
+    <div class="st-top"><a class="st-x" href="#inicio" aria-label="Sair da stamina">${ICO.x}</a><b>Stamina diária</b>${seq ? `<span class="seq">${ICO.raio}${plural(seq, 'dia', 'dias')}</span>` : ''}</div>
+    <div class="passos" role="img" aria-label="Pergunta ${Math.min(atual, META_STAMINA)} de ${META_STAMINA}">${passos}</div>
+    <div class="st-meta"><span>Pergunta ${Math.min(Math.max(atual, 1), META_STAMINA)} de ${META_STAMINA}${q && !ST.fim ? ` · <b>${esc(q.tema)}</b>` : ''}</span><span>${hn >= META_STAMINA ? `Hoje: ${hn} · meta feita` : `Hoje: ${hn} de ${META_STAMINA}`}</span></div>
+    ${sel}
+    ${corpo}
+  </div>`;
+  if (foco === 'en' && $('st-en')) $('st-en').focus({ preventScroll: true });
+  if (foco === 'prox' && $('st-prox')) $('st-prox').focus({ preventScroll: true });
 }
-function responderOb(L) {
-  const q = O.fila[O.pos]; if (!q || O.resp[q.id]) return;
-  O.resp[q.id] = L; const ok = L === q.gabarito, s = O.sessao;
-  if (ok) { s.c++; s.seq++; s.melhor = Math.max(s.melhor, s.seq); } else { s.e++; s.seq = 0; }
-  const t = O.temas.find(x => x.tema === q.tema);
+function responderSt(L) {
+  const q = ST.fila[ST.pos]; if (!q || ST.resp[q.id] || ST.fim) return;
+  ST.resp[q.id] = L; const ok = L === q.gabarito;
+  ST.feitas++; if (ok) ST.certas++;
+  const t = OBJ.temas.find(x => x.tema === q.tema);
   if (t) { t.tentativas++; if (ok) t.certas++; if (!ok && q.ultimo_acerto !== false) t.erradas_agora = (t.erradas_agora || 0) + 1; if (ok && q.ultimo_acerto === false) t.erradas_agora = Math.max(0, (t.erradas_agora || 0) - 1); }
-  q.ultimo_acerto = ok;
-  renderOb('prox'); renderObTemas();
-  dados.responderObj(q, L).catch(() => { $('ob-placar').insertAdjacentHTML('beforeend', '<span>Não consegui salvar a última resposta.</span>'); });
+  q.ultimo_acerto = ok; contarHoje();
+  renderStamina('prox');
+  dados.responderObj(q, L).catch(() => { const v = document.querySelector('#v-stamina .vote'); if (v) v.insertAdjacentHTML('beforeend', '<span>Não consegui salvar a resposta.</span>'); });
 }
-function proximaOb() {
-  const q = O.fila[O.pos]; if (!q || !O.resp[q.id]) return;
-  O.pos++;
-  if (O.fila.length - O.pos < 5 && O.fila.length < O.total) carregarOb().catch(() => {});
-  renderOb('en');
-  const top = $('ob-card').getBoundingClientRect().top; if (top < 0) $('ob-card').scrollIntoView({ block: 'start' });
+function proximaSt() {
+  const q = ST.fila[ST.pos]; if (!q || !ST.resp[q.id]) return;
+  ST.pos++;
+  if (ST.feitas >= META_STAMINA) ST.fim = true;
+  if (ST.fila.length - ST.pos < 5 && ST.fila.length < ST.total) carregarSt().catch(() => {});
+  renderStamina(ST.fim ? null : 'en'); scrollTo(0, 0);
 }
-$('ob-temas').addEventListener('click', ev => { const c = ev.target.closest('.chip'); if (c) abrirTema(c.dataset.t); });
-$('ob-card').addEventListener('click', ev => {
-  const b = ev.target.closest('.alt'); if (b && !b.disabled) { responderOb(b.dataset.l); return; }
-  if (ev.target.closest('#ob-prox')) { proximaOb(); return; }
+$('v-stamina').addEventListener('click', ev => {
+  const b = ev.target.closest('.alt'); if (b && !b.disabled) { responderSt(b.dataset.l); return; }
+  if (ev.target.closest('#st-prox')) { proximaSt(); return; }
   const vt = ev.target.closest('.vt');
   if (vt) {
-    const q = O.fila[O.pos]; if (!q || !O.resp[q.id]) return;
+    const q = ST.fila[ST.pos]; if (!q || !ST.resp[q.id]) return;
     const antes = q.dificuldade;
     if (vt.dataset.v) q.dificuldade = q.dificuldade === vt.dataset.v ? null : vt.dataset.v;
     if (vt.dataset.s) q.suspeito = !q.suspeito;
-    vt.parentElement.querySelectorAll('.vt').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.v ? q.dificuldade === b.dataset.v : !!q.suspeito)));
-    if (antes !== q.dificuldade) { const t = O.temas.find(x => x.tema === q.tema); if (t) t.dificeis = Math.max(0, (t.dificeis || 0) + (q.dificuldade === 'd' ? 1 : 0) - (antes === 'd' ? 1 : 0)); renderObTemas(); }
-    dados.votarObj(q, q.dificuldade, q.suspeito).catch(() => { $('ob-placar').insertAdjacentHTML('beforeend', '<span>Não consegui salvar o voto.</span>'); });
+    vt.parentElement.querySelectorAll('.vt').forEach(x => x.setAttribute('aria-pressed', String(x.dataset.v ? q.dificuldade === x.dataset.v : !!q.suspeito)));
+    if (antes !== q.dificuldade) { const t = OBJ.temas.find(x => x.tema === q.tema); if (t) t.dificeis = Math.max(0, (t.dificeis || 0) + (q.dificuldade === 'd' ? 1 : 0) - (antes === 'd' ? 1 : 0)); }
+    dados.votarObj(q, q.dificuldade, q.suspeito).catch(() => { vt.parentElement.insertAdjacentHTML('beforeend', '<span>Não consegui salvar o voto.</span>'); });
     return;
   }
-  const a = ev.target.closest('[data-acao]'); if (a) abrirTema(a.dataset.acao === 'nova' ? O.tema : a.dataset.acao);
+  const a = ev.target.closest('[data-acao]'); if (!a) return;
+  if (a.dataset.acao === 'mais') { ST.fim = false; ST.feitas = 0; ST.certas = 0; renderStamina('en'); }
+  if (a.dataset.acao === 'nova') abrirStamina(ST.tema);
 });
+$('v-stamina').addEventListener('change', ev => { if (ev.target.id === 'st-tema') abrirStamina(ev.target.value); });
+
 document.addEventListener('keydown', ev => {
-  if ($('v-objetivo').hidden || ev.ctrlKey || ev.metaKey || ev.altKey || ev.target.closest('input, textarea, select')) return;
-  const q = O.fila[O.pos]; if (!q) return;
-  const k = ev.key.toUpperCase(), n = q.alternativas.length;
-  let L = null;
-  if (/^[A-E]$/.test(k) && LETRAS.indexOf(k) < n) L = k; else if (/^[1-5]$/.test(k) && Number(k) <= n) L = LETRAS[Number(k) - 1];
-  if (L && !O.resp[q.id]) { ev.preventDefault(); responderOb(L); }
-  else if ((ev.key === 'Enter' || ev.key === 'ArrowRight') && O.resp[q.id] && !ev.target.closest('button')) { ev.preventDefault(); proximaOb(); }
+  if (ev.ctrlKey || ev.metaKey || ev.altKey || ev.target.closest('input, textarea, select')) return;
+  const v = document.body.dataset.view, k = ev.key.toUpperCase();
+  if (v === 'stamina') {
+    const q = ST.fila[ST.pos]; if (!q || ST.fim) return;
+    const n = q.alternativas.length; let L = null;
+    if (/^[A-E]$/.test(k) && LETRAS.indexOf(k) < n) L = k; else if (/^[1-5]$/.test(k) && Number(k) <= n) L = LETRAS[Number(k) - 1];
+    if (L && !ST.resp[q.id]) { ev.preventDefault(); responderSt(L); }
+    else if ((ev.key === 'Enter' || ev.key === 'ArrowRight') && ST.resp[q.id] && !ev.target.closest('button, a')) { ev.preventDefault(); proximaSt(); }
+  } else if (v === 'prova' && PR && !PR.confirmar) {
+    if (k === 'C' || k === 'E' || k === 'B') { ev.preventDefault(); marcar(k); }
+    else if (ev.key === 'ArrowRight' && PR.pos < PR.itens.length - 1) { ev.preventDefault(); irItem(PR.pos + 1); }
+    else if (ev.key === 'ArrowLeft' && PR.pos > 0) { ev.preventDefault(); irItem(PR.pos - 1); }
+  }
 });
 
 /* ============ Navegação ============ */
-const VIEWS = ['questoes', 'objetivo', 'cartao', 'desempenho'];
+const VIEWS = ['inicio', 'stamina', 'simulado', 'prova', 'resultado', 'roadmap', 'desempenho'];
+const ABA_DA_VIEW = { inicio: 'inicio', stamina: 'stamina', simulado: 'simulado', prova: 'simulado', resultado: 'simulado', roadmap: 'simulado', desempenho: 'simulado' };
 function mostrarView() {
-  const v = VIEWS.includes(location.hash.slice(1)) ? location.hash.slice(1) : 'questoes';
+  const v = VIEWS.includes(location.hash.slice(1)) ? location.hash.slice(1) : 'inicio';
   VIEWS.forEach(n => { $('v-' + n).hidden = n !== v; });
   document.body.dataset.view = v;
-  document.querySelectorAll('.menu a').forEach(a => { if (a.dataset.v === v) a.setAttribute('aria-current', 'page'); else a.removeAttribute('aria-current'); });
-  tip.hidden = true;
+  document.querySelectorAll('.nav a').forEach(a => { if (a.dataset.v === ABA_DA_VIEW[v]) a.setAttribute('aria-current', 'page'); else a.removeAttribute('aria-current'); });
+  clearInterval(relogio); relogio = null;
+  if (v === 'inicio') renderInicio();
+  if (v === 'simulado') renderSimulado();
+  if (v === 'roadmap') renderRoadmap();
   if (v === 'desempenho') renderDesempenho();
-  if (v === 'cartao') renderCartao();
-  if (v === 'objetivo' && !O.iniciado) { O.iniciado = true; abrirTema(ler('simulado-prf-ob-tema', 'todos')); }
+  if (v === 'resultado') renderResultado();
+  if (v === 'prova') { PR && (PR.confirmar = false); renderProva(); relogio = setInterval(tickRelogio, 1000); }
+  if (v === 'stamina') { if (!ST.iniciado) abrirStamina(ST.tema); else renderStamina(); }
 }
-addEventListener('hashchange', mostrarView);
-document.addEventListener('click', ev => { const b = ev.target.closest('[data-ir]'); if (b) { ev.preventDefault(); irPara(b.dataset.ir); scrollTo(0, 0); } });
-function irPara(v) { if (location.hash !== '#' + v) history.replaceState(null, '', '#' + v); mostrarView(); }
+addEventListener('hashchange', () => { mostrarView(); scrollTo(0, 0); });
+function irPara(v) { if (location.hash !== '#' + v) location.hash = v; else mostrarView(); }
 
 async function iniciar() {
-  try {
-    MATERIAS = await banco.materias(); dados = banco; MODO = 'banco';
-    $('fonte').textContent = 'Conectado ao banco de dados: suas respostas valem em qualquer aparelho.';
-  } catch (e) {
-    dados = local; MODO = 'navegador'; const motivo = e && e.message && e.message !== '404' ? ` (${e.message})` : '';
-    try { MATERIAS = await local.materias(); } catch (e2) { $('lista').innerHTML = '<p class="aviso">Não consegui ler as questões. Se abriu o index.html direto do computador, publique na Vercel ou use um servidor local como o Live Server.</p>'; $('fonte').textContent = 'Sem dados.'; return; }
-    $('fonte').textContent = `Sem banco${motivo}: usando os arquivos do site, com o histórico guardado neste navegador.`;
+  $('v-inicio').innerHTML = '<div class="pag"><p class="aviso">Carregando…</p></div>';
+  try { MATERIAS = await banco.materias(); dados = banco; MODO = 'banco'; }
+  catch (e) {
+    dados = local; MODO = 'navegador';
+    try { MATERIAS = await local.materias(); } catch (e2) { $('v-inicio').innerHTML = '<div class="pag"><p class="aviso">Não consegui ler as questões. Se abriu o index.html direto do computador, publique na Vercel ou use um servidor local.</p></div>'; return; }
   }
-  const salva = ler('simulado-prf-aba', null);
-  const valida = a => a === 'misto' || a === 'erros' || MATERIAS.some(m => m.slug === a && m.total > 0);
+  await Promise.all([atualizarHist(), atualizarObj()]);
   mostrarView();
-  abrirAba(valida(salva) ? salva : ((MATERIAS.find(m => m.total > 0) || {}).slug || 'misto'));
 }
+ROAD = projetar([]);
 iniciar();
 }
 </script>
