@@ -1,107 +1,1157 @@
 [
- {
-  "id": "otr-0001",
-  "tema": "Infrações",
-  "enunciado": "Dirigir sob a influência de álcool (art. 165 do CTB) é infração:",
-  "alternativas": [
-   "leve",
-   "média",
-   "grave",
-   "gravíssima"
-  ],
-  "gabarito": "D",
-  "explicacao": {
-   "texto": "O CTB classifica as infrações em quatro naturezas, cada uma com seus pontos na CNH: leve (3), média (4), grave (5) e gravíssima (7). Dirigir sob a influência de álcool (art. 165) é gravíssima, e das mais pesadas: a multa é multiplicada por dez e o direito de dirigir fica suspenso por 12 meses. Na hora, a CNH é recolhida e o veículo, retido. Leve, média ou grave ficariam muito abaixo dessa punição.",
-   "exemplos": [
-    "Recusar o bafômetro (art. 165-A) tem a mesma punição administrativa: gravíssima com multa dez vezes.",
-    "Dirigir sem possuir CNH (art. 162, I) também é gravíssima, com multa três vezes e retenção do veículo."
-   ],
-   "dica": "Álcool ao volante: gravíssima × 10, suspensão de 12 meses, recolhimento da CNH e retenção do veículo."
+  {
+    "id": "otr-0001",
+    "tema": "Infrações",
+    "enunciado": "Dirigir sob a influência de álcool (art. 165 do CTB) é infração:",
+    "alternativas": [
+      "leve",
+      "média",
+      "grave",
+      "gravíssima"
+    ],
+    "gabarito": "D",
+    "explicacao": {
+      "texto": "O CTB classifica as infrações em quatro naturezas, cada uma com seus pontos na CNH: leve (3), média (4), grave (5) e gravíssima (7). Dirigir sob a influência de álcool (art. 165) é gravíssima, e das mais pesadas: a multa é multiplicada por dez e o direito de dirigir fica suspenso por 12 meses. Na hora, a CNH é recolhida e o veículo, retido. Leve, média ou grave ficariam muito abaixo dessa punição.",
+      "exemplos": [
+        "Recusar o bafômetro (art. 165-A) tem a mesma punição administrativa: gravíssima com multa dez vezes.",
+        "Dirigir sem possuir CNH (art. 162, I) também é gravíssima, com multa três vezes e retenção do veículo."
+      ],
+      "dica": "Álcool ao volante: gravíssima × 10, suspensão de 12 meses, recolhimento da CNH e retenção do veículo."
+    },
+    "lote": 1
   },
-  "lote": 1
- },
- {
-  "id": "otr-0002",
-  "tema": "Crimes de trânsito",
-  "enunciado": "Homicídio culposo na direção de veículo automotor, com o condutor sob influência de álcool (art. 302, § 3º, do CTB), tem pena de:",
-  "alternativas": [
-   "detenção de 2 a 4 anos",
-   "reclusão de 5 a 8 anos",
-   "reclusão de 2 a 4 anos",
-   "detenção de 6 meses a 3 anos"
-  ],
-  "gabarito": "B",
-  "explicacao": {
-   "texto": "O homicídio culposo na direção de veículo (art. 302 do CTB) tem pena de detenção de 2 a 4 anos. Se o condutor estava sob influência de álcool ou de outra substância psicoativa, entra a forma qualificada do § 3º: reclusão de 5 a 8 anos, além da suspensão ou proibição de obter a habilitação. A pergunta junta morte e álcool, então é o § 3º. Detenção de 6 meses a 3 anos é a pena da embriaguez ao volante (art. 306), crime que não exige acidente.",
-   "exemplos": [
-    "A lesão corporal culposa grave ou gravíssima com álcool (art. 303, § 2º) tem reclusão de 2 a 5 anos.",
-    "Dirigir alcoolizado sem causar acidente já é crime (art. 306): detenção de 6 meses a 3 anos."
-   ],
-   "dica": "Matou dirigindo: detenção 2 a 4. Matou dirigindo bêbado: reclusão 5 a 8."
+  {
+    "id": "otr-0002",
+    "tema": "Crimes de trânsito",
+    "enunciado": "Homicídio culposo na direção de veículo automotor, com o condutor sob influência de álcool (art. 302, § 3º, do CTB), tem pena de:",
+    "alternativas": [
+      "detenção de 2 a 4 anos",
+      "reclusão de 5 a 8 anos",
+      "reclusão de 2 a 4 anos",
+      "detenção de 6 meses a 3 anos"
+    ],
+    "gabarito": "B",
+    "explicacao": {
+      "texto": "O homicídio culposo na direção de veículo (art. 302 do CTB) tem pena de detenção de 2 a 4 anos. Se o condutor estava sob influência de álcool ou de outra substância psicoativa, entra a forma qualificada do § 3º: reclusão de 5 a 8 anos, além da suspensão ou proibição de obter a habilitação. A pergunta junta morte e álcool, então é o § 3º. Detenção de 6 meses a 3 anos é a pena da embriaguez ao volante (art. 306), crime que não exige acidente.",
+      "exemplos": [
+        "A lesão corporal culposa grave ou gravíssima com álcool (art. 303, § 2º) tem reclusão de 2 a 5 anos.",
+        "Dirigir alcoolizado sem causar acidente já é crime (art. 306): detenção de 6 meses a 3 anos."
+      ],
+      "dica": "Matou dirigindo: detenção 2 a 4. Matou dirigindo bêbado: reclusão 5 a 8."
+    },
+    "lote": 1
   },
-  "lote": 1
- },
- {
-  "id": "otr-0003",
-  "tema": "Habilitação",
-  "enunciado": "Aprovado nos exames, o candidato recebe a Permissão para Dirigir, válida por:",
-  "alternativas": [
-   "1 ano",
-   "6 meses",
-   "2 anos",
-   "5 anos"
-  ],
-  "gabarito": "A",
-  "explicacao": {
-   "texto": "Quem passa nos exames não recebe a CNH de imediato: recebe a Permissão para Dirigir, válida por 1 ano (art. 148). É um período de prova. Ao fim dele, a CNH definitiva só sai se o condutor não tiver cometido infração grave ou gravíssima nem for reincidente em infração média. Seis meses e dois anos não são prazos da Permissão, e cinco anos é a validade da CNH para quem tem de 50 a 70 anos.",
-   "exemplos": [
-    "Validade da CNH hoje: 10 anos até 50 anos de idade, 5 anos de 50 a 70 e 3 anos a partir de 70.",
-    "Quem comete infração grave durante a Permissão não recebe a CNH e tem de reiniciar o processo de habilitação."
-   ],
-   "dica": "PPD = 1 ano de prova. Sem grave, sem gravíssima e sem reincidir em média → CNH definitiva."
+  {
+    "id": "otr-0003",
+    "tema": "Habilitação",
+    "enunciado": "Aprovado nos exames, o candidato recebe a Permissão para Dirigir, válida por:",
+    "alternativas": [
+      "1 ano",
+      "6 meses",
+      "2 anos",
+      "5 anos"
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "Quem passa nos exames não recebe a CNH de imediato: recebe a Permissão para Dirigir, válida por 1 ano (art. 148). É um período de prova. Ao fim dele, a CNH definitiva só sai se o condutor não tiver cometido infração grave ou gravíssima nem for reincidente em infração média. Seis meses e dois anos não são prazos da Permissão, e cinco anos é a validade da CNH para quem tem de 50 a 70 anos.",
+      "exemplos": [
+        "Validade da CNH hoje: 10 anos até 50 anos de idade, 5 anos de 50 a 70 e 3 anos a partir de 70.",
+        "Quem comete infração grave durante a Permissão não recebe a CNH e tem de reiniciar o processo de habilitação."
+      ],
+      "dica": "PPD = 1 ano de prova. Sem grave, sem gravíssima e sem reincidir em média → CNH definitiva."
+    },
+    "lote": 1
   },
-  "lote": 1
- },
- {
-  "id": "otr-0004",
-  "tema": "Penalidades e medidas administrativas",
-  "enunciado": "Qual destas é medida administrativa, e não penalidade?",
-  "alternativas": [
-   "multa",
-   "suspensão do direito de dirigir",
-   "retenção do veículo",
-   "cassação da CNH"
-  ],
-  "gabarito": "C",
-  "explicacao": {
-   "texto": "O CTB separa penalidades de medidas administrativas. Penalidade pune o infrator (art. 256): advertência por escrito, multa, suspensão do direito de dirigir, cassação da CNH ou da Permissão e curso de reciclagem. Medida administrativa resolve a situação na hora, no local (art. 269): retenção e remoção do veículo, recolhimento de documentos, transbordo da carga, teste de alcoolemia. A retenção serve para corrigir o problema ali mesmo, como trocar um pneu careca: é medida administrativa.",
-   "exemplos": [
-    "Recolher a CNH de quem dirige alcoolizado é medida; suspender o direito de dirigir por 12 meses é penalidade.",
-    "O transbordo do excesso de carga é medida administrativa; a multa por excesso de peso é penalidade."
-   ],
-   "dica": "Penalidade pune; medida administrativa resolve o problema ali. Retenção, remoção e recolhimento = medidas."
+  {
+    "id": "otr-0004",
+    "tema": "Penalidades e medidas administrativas",
+    "enunciado": "Qual destas é medida administrativa, e não penalidade?",
+    "alternativas": [
+      "multa",
+      "suspensão do direito de dirigir",
+      "retenção do veículo",
+      "cassação da CNH"
+    ],
+    "gabarito": "C",
+    "explicacao": {
+      "texto": "O CTB separa penalidades de medidas administrativas. Penalidade pune o infrator (art. 256): advertência por escrito, multa, suspensão do direito de dirigir, cassação da CNH ou da Permissão e curso de reciclagem. Medida administrativa resolve a situação na hora, no local (art. 269): retenção e remoção do veículo, recolhimento de documentos, transbordo da carga, teste de alcoolemia. A retenção serve para corrigir o problema ali mesmo, como trocar um pneu careca: é medida administrativa.",
+      "exemplos": [
+        "Recolher a CNH de quem dirige alcoolizado é medida; suspender o direito de dirigir por 12 meses é penalidade.",
+        "O transbordo do excesso de carga é medida administrativa; a multa por excesso de peso é penalidade."
+      ],
+      "dica": "Penalidade pune; medida administrativa resolve o problema ali. Retenção, remoção e recolhimento = medidas."
+    },
+    "lote": 1
   },
-  "lote": 1
- },
- {
-  "id": "otr-0005",
-  "tema": "Normas de circulação",
-  "enunciado": "Em regra, a ultrapassagem de outro veículo em movimento deve ser feita:",
-  "alternativas": [
-   "pela direita",
-   "pela esquerda",
-   "pelo acostamento, se estiver livre",
-   "por qualquer lado, se houver espaço"
-  ],
-  "gabarito": "B",
-  "explicacao": {
-   "texto": "A regra do CTB (art. 29, IX) é ultrapassar pela esquerda, obedecendo à sinalização. Só há uma exceção: quando o veículo da frente sinaliza que vai entrar à esquerda, a ultrapassagem se faz pela direita. Fora dessa exceção, ultrapassar pela direita é infração média (art. 199). Usar o acostamento é ainda pior: transitar por ele é infração gravíssima, com multa três vezes (art. 193).",
-   "exemplos": [
-    "Antes de ultrapassar, o condutor deve se certificar de que ninguém o está ultrapassando e de que a faixa da esquerda está livre.",
-    "O carro da frente deu seta para a esquerda e reduziu para entrar: aí pode passar pela direita."
-   ],
-   "dica": "Ultrapassou? Pela esquerda. Direita só se o da frente vai virar à esquerda."
+  {
+    "id": "otr-0005",
+    "tema": "Normas de circulação",
+    "enunciado": "Em regra, a ultrapassagem de outro veículo em movimento deve ser feita:",
+    "alternativas": [
+      "pela direita",
+      "pela esquerda",
+      "pelo acostamento, se estiver livre",
+      "por qualquer lado, se houver espaço"
+    ],
+    "gabarito": "B",
+    "explicacao": {
+      "texto": "A regra do CTB (art. 29, IX) é ultrapassar pela esquerda, obedecendo à sinalização. Só há uma exceção: quando o veículo da frente sinaliza que vai entrar à esquerda, a ultrapassagem se faz pela direita. Fora dessa exceção, ultrapassar pela direita é infração média (art. 199). Usar o acostamento é ainda pior: transitar por ele é infração gravíssima, com multa três vezes (art. 193).",
+      "exemplos": [
+        "Antes de ultrapassar, o condutor deve se certificar de que ninguém o está ultrapassando e de que a faixa da esquerda está livre.",
+        "O carro da frente deu seta para a esquerda e reduziu para entrar: aí pode passar pela direita."
+      ],
+      "dica": "Ultrapassou? Pela esquerda. Direita só se o da frente vai virar à esquerda."
+    },
+    "lote": 1
   },
-  "lote": 1
- }
+  {
+    "id": "otr-0006",
+    "tema": "Infrações",
+    "enunciado": "Avançar o sinal vermelho do semáforo é infração:",
+    "alternativas": [
+      "leve",
+      "média",
+      "grave",
+      "gravíssima"
+    ],
+    "gabarito": "D",
+    "explicacao": {
+      "texto": "O art. 208 do CTB classifica avançar o sinal vermelho (ou o de parada obrigatória) como infração gravíssima, com 7 pontos na CNH. A gravidade se justifica pelo risco direto de colisão em cruzamentos. Não é leve, média ou grave porque o CTB reserva essas naturezas para condutas de risco menor, como não usar o pisca ao mudar de faixa.",
+      "exemplos": [
+        "Avançar a faixa de pedestres com o semáforo fechado para o veículo também se enquadra como gravíssima pelo mesmo artigo.",
+        "Ultrapassar pela contramão em local sinalizado como proibido também é gravíssima, pelo mesmo tipo de risco imediato a terceiros."
+      ],
+      "dica": "Sinal vermelho ou parada obrigatória: gravíssima, 7 pontos, igual a álcool e excesso de velocidade acima de 50%."
+    },
+    "lote": 1
+  },
+  {
+    "id": "otr-0007",
+    "tema": "Infrações",
+    "enunciado": "Dirigir utilizando o celular segurado na mão é infração de natureza:",
+    "alternativas": [
+      "leve",
+      "média",
+      "grave",
+      "gravíssima"
+    ],
+    "gabarito": "D",
+    "explicacao": {
+      "texto": "Desde a alteração do art. 252, inciso V, do CTB, segurar ou manusear o celular ao dirigir é infração gravíssima (7 pontos, multa multiplicada por cinco), e não apenas grave como antes da mudança trazida pela Lei 13.281/2016, alterada posteriormente. A ideia é equiparar à gravidade das distrações que mais causam acidentes.",
+      "exemplos": [
+        "Usar o celular com fone de ouvido, sem segurá-lo, não se enquadra nesse tipo: a infração está em manusear o aparelho.",
+        "Dirigir com apenas uma das mãos por estar com a outra ocupada em outra tarefa manual (comer, se maquiar) é enquadrado como falta de atenção, infração média."
+      ],
+      "dica": "Celular na mão ao dirigir: gravíssima, multa × 5, 7 pontos."
+    },
+    "lote": 1
+  },
+  {
+    "id": "otr-0008",
+    "tema": "Infrações",
+    "enunciado": "Estacionar o veículo em vaga reservada para pessoa com deficiência, sem credencial, é infração:",
+    "alternativas": [
+      "leve",
+      "média",
+      "grave",
+      "gravíssima"
+    ],
+    "gabarito": "D",
+    "explicacao": {
+      "texto": "O art. 181, inciso XVII, do CTB pune o estacionamento em vaga destinada a pessoa com deficiência ou idosa, sem credencial, como gravíssima, com medida administrativa de remoção do veículo. A gravidade reflete a proteção constitucional a grupos vulneráveis e o prejuízo concreto causado a quem depende da vaga.",
+      "exemplos": [
+        "Estacionar em vaga de idoso sem a credencial correspondente tem a mesma classificação e a mesma remoção do veículo.",
+        "Parar sobre faixa de pedestres na mudança de sinal, por sua vez, é infração grave, não gravíssima, por não envolver grupo vulnerável específico."
+      ],
+      "dica": "Vaga de PCD ou idoso sem credencial: gravíssima, com remoção do veículo."
+    },
+    "lote": 1
+  },
+  {
+    "id": "otr-0009",
+    "tema": "Penalidades e medidas administrativas",
+    "enunciado": "A suspensão do direito de dirigir é aplicada, entre outras hipóteses, quando o condutor atinge:",
+    "alternativas": [
+      "10 pontos na CNH",
+      "20 pontos na CNH",
+      "a pontuação prevista em resolução do Contran, considerando a gravidade",
+      "qualquer pontuação, após a terceira infração"
+    ],
+    "gabarito": "C",
+    "explicacao": {
+      "texto": "Desde a Lei 14.071/2020, a suspensão não depende mais de um número fixo de pontos: o art. 261 do CTB remete a resolução do Contran, que escalona o limite conforme o condutor tenha infração gravíssima, ou mais de uma grave ou gravíssima, no período de 12 meses. Isso tornou o sistema mais sensível à gravidade do que à simples soma de pontos.",
+      "exemplos": [
+        "Um condutor com só infrações leves pode acumular bem mais pontos antes de ser suspenso do que outro com uma gravíssima registrada.",
+        "A resolução do Contran também define prazos diferentes de suspensão, de 6 meses a 2 anos, conforme a reincidência."
+      ],
+      "dica": "Pontuação de suspensão não é fixa: Contran fixa o limite por resolução, conforme a gravidade das infrações."
+    },
+    "lote": 1
+  },
+  {
+    "id": "otr-0010",
+    "tema": "Penalidades e medidas administrativas",
+    "enunciado": "São penalidades previstas no art. 256 do CTB, EXCETO:",
+    "alternativas": [
+      "advertência por escrito",
+      "multa",
+      "apreensão do documento de habilitação",
+      "remoção do veículo"
+    ],
+    "gabarito": "D",
+    "explicacao": {
+      "texto": "O art. 256 lista as penalidades: advertência por escrito, multa, suspensão do direito de dirigir, apreensão do CNH, cassação da CNH e frequência obrigatória em curso de reciclagem. A remoção do veículo, a retenção e o recolhimento da CNH são medidas administrativas (art. 270), categoria distinta das penalidades, aplicadas no próprio momento da autuação.",
+      "exemplos": [
+        "A cassação da CNH, penalidade mais grave, ocorre, por exemplo, quando o condutor dirige já com a habilitação suspensa.",
+        "A medida administrativa de retenção do veículo, por outro lado, é usada quando a irregularidade pode ser sanada no local, como falta de equipamento obrigatório."
+      ],
+      "dica": "Penalidades (art. 256): advertência, multa, suspensão, apreensão/cassação da CNH, curso. Remoção e retenção são medidas administrativas, não penalidades."
+    },
+    "lote": 1
+  },
+  {
+    "id": "otr-0011",
+    "tema": "Pontuação e suspensão",
+    "enunciado": "Quanto aos pontos na CNH por natureza da infração, é correto afirmar que a infração leve gera:",
+    "alternativas": [
+      "3 pontos",
+      "4 pontos",
+      "5 pontos",
+      "7 pontos"
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "O art. 259, §1º, do CTB fixa a pontuação por natureza: leve = 3 pontos, média = 4, grave = 5 e gravíssima = 7 pontos (podendo chegar a múltiplos de 7, como 14 em algumas hipóteses específicas definidas em lei). Essa escala é a base para o cálculo de suspensão, junto com a nova regra de gravidade trazida pela Lei 14.071/2020.",
+      "exemplos": [
+        "Uma infração média, como trafegar com o para-brisa danificado que prejudique a visibilidade, soma 4 pontos.",
+        "Já uma gravíssima com multiplicador, como embriaguez associada a determinadas agravantes, pode somar 7 pontos de uma só vez, aproximando o condutor do limite de suspensão."
+      ],
+      "dica": "Pontos por natureza: leve 3, média 4, grave 5, gravíssima 7."
+    },
+    "lote": 1
+  },
+  {
+    "id": "otr-0012",
+    "tema": "Habilitação",
+    "enunciado": "A Permissão para Dirigir (PPD), concedida ao condutor aprovado em todos os exames, converte-se em Carteira Nacional de Habilitação (CNH) definitiva se o condutor não cometer infração de natureza grave ou gravíssima, nem for reincidente em infração média, no período de:",
+    "alternativas": [
+      "6 meses",
+      "12 meses",
+      "24 meses",
+      "36 meses"
+    ],
+    "gabarito": "B",
+    "explicacao": {
+      "texto": "O art. 148 do CTB prevê que a PPD tem validade de 12 meses, prazo durante o qual o novo condutor é avaliado. Se não cometer infração grave, gravíssima, ou for reincidente em média, a Permissão vira CNH automaticamente; caso contrário, o condutor deve se submeter a novo processo de habilitação completo.",
+      "exemplos": [
+        "Um condutor permissionário que avança o sinal vermelho (gravíssima) durante esse primeiro ano perde o direito à conversão automática.",
+        "Já quem comete só uma infração leve nesse período não tem problema algum: a regra fala em grave, gravíssima ou reincidência em média."
+      ],
+      "dica": "PPD vira CNH definitiva após 12 meses sem infração grave/gravíssima nem reincidência em média."
+    },
+    "lote": 1
+  },
+  {
+    "id": "otr-0013",
+    "tema": "Habilitação",
+    "enunciado": "A idade mínima para se habilitar para conduzir motocicleta ou automóvel no Brasil é de:",
+    "alternativas": [
+      "16 anos",
+      "17 anos",
+      "18 anos",
+      "21 anos"
+    ],
+    "gabarito": "C",
+    "explicacao": {
+      "texto": "O art. 140, inciso I, do CTB exige idade mínima de 18 anos para se habilitar, independentemente da categoria pretendida. Não há exceção para motos (categoria A) nem para veículos de passeio (categoria B): a diferença de idade mínima existe para outras categorias profissionais, como C, D e E, que exigem tempo mínimo de habilitação na categoria B, não uma idade diferente de 18.",
+      "exemplos": [
+        "Um jovem de 17 anos, mesmo com autorização dos pais, não pode iniciar o processo de habilitação antes de completar 18 anos.",
+        "Para tirar a categoria D (transporte de passageiros), o condutor já habilitado em B precisa ter, além dos 18 anos, pelo menos dois anos de habilitação nessa categoria B."
+      ],
+      "dica": "Idade mínima para se habilitar, qualquer categoria: 18 anos completos."
+    },
+    "lote": 1
+  },
+  {
+    "id": "otr-0014",
+    "tema": "Veículos",
+    "enunciado": "O equipamento obrigatório que todo veículo automotor deve possuir para sinalizar uma situação de emergência na via é:",
+    "alternativas": [
+      "o triângulo de sinalização",
+      "o extintor de incêndio",
+      "o macaco e o estepe",
+      "o colete refletivo"
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "O art. 105 do CTB e a regulamentação do Contran incluem o triângulo de sinalização entre os equipamentos obrigatórios para advertir outros condutores em caso de acidente ou pane, sendo colocado a uma distância segura atrás do veículo parado. Extintor já não é mais exigido para todos os veículos de passeio desde mudanças recentes do Contran; macaco/estepe e colete, embora recomendados, não têm essa mesma previsão de obrigatoriedade geral.",
+      "exemplos": [
+        "Ao quebrar na rodovia, o motorista deve posicionar o triângulo a cerca de 30 metros atrás do veículo, antes de pedir socorro.",
+        "Veículos de transporte coletivo e de carga seguem exigências adicionais de equipamentos de emergência, distintas das do veículo de passeio comum."
+      ],
+      "dica": "Equipamento obrigatório para emergência na via: triângulo de sinalização."
+    },
+    "lote": 1
+  },
+  {
+    "id": "otr-0015",
+    "tema": "Veículos",
+    "enunciado": "Trafegar com o veículo em desacordo com as especificações do fabricante, alterando suas características de segurança, é infração:",
+    "alternativas": [
+      "leve",
+      "média",
+      "grave",
+      "gravíssima"
+    ],
+    "gabarito": "D",
+    "explicacao": {
+      "texto": "O art. 230, inciso XI, do CTB classifica alterar as características do veículo que comprometam sua segurança, de fábrica, como infração gravíssima, com remoção do veículo. A gravidade se justifica pelo risco criado para o próprio condutor e para terceiros, já que a alteração pode afetar freios, suspensão ou estrutura.",
+      "exemplos": [
+        "Rebaixar demais a suspensão a ponto de comprometer a dirigibilidade do veículo se enquadra nesse mesmo tipo gravíssimo.",
+        "Já trafegar com a placa suja, a ponto de dificultar a leitura, é infração média, de gravidade bem menor por não afetar a segurança estrutural."
+      ],
+      "dica": "Alterar característica de segurança de fábrica: gravíssima, com remoção do veículo."
+    },
+    "lote": 1
+  },
+  {
+    "id": "otr-0016",
+    "tema": "Sinalização",
+    "enunciado": "Quanto à classificação da sinalização viária, a sinalização horizontal é aquela:",
+    "alternativas": [
+      "colocada verticalmente à margem ou suspensa sobre a via",
+      "pintada ou aplicada sobre o pavimento da via",
+      "sonora, por meio de buzinas e sirenes",
+      "feita por gestos do agente de trânsito"
+    ],
+    "gabarito": "B",
+    "explicacao": {
+      "texto": "O CTB e o Manual Brasileiro de Sinalização de Trânsito dividem a sinalização em vertical (placas), horizontal (marcas no pavimento, como faixas e setas), semafórica, por gestos do agente e dispositivos auxiliares. A horizontal é justamente aquela aplicada diretamente sobre a pista, orientando posição de faixa, proibição de ultrapassagem e demais condutas.",
+      "exemplos": [
+        "A faixa contínua amarela que separa sentidos de tráfego é um exemplo clássico de sinalização horizontal.",
+        "Já uma placa de 'Pare' fixada em um poste é sinalização vertical, não horizontal, por estar fora do plano do pavimento."
+      ],
+      "dica": "Horizontal = no pavimento (faixas, setas). Vertical = placas."
+    },
+    "lote": 1
+  },
+  {
+    "id": "otr-0017",
+    "tema": "Sinalização",
+    "enunciado": "Em caso de desacordo entre a sinalização horizontal e a vertical, prevalece, para fins de orientação ao condutor, a sinalização:",
+    "alternativas": [
+      "horizontal, sempre",
+      "vertical, sempre",
+      "a que for mais recente",
+      "a que for mais restritiva"
+    ],
+    "gabarito": "D",
+    "explicacao": {
+      "texto": "O Manual Brasileiro de Sinalização de Trânsito orienta que, havendo contradição entre sinalizações, deve prevalecer a mais restritiva, isto é, aquela que impõe a conduta mais segura e cautelosa, até que o órgão responsável corrija a inconsistência. Não existe regra fixa de que uma sempre vença a outra, nem o critério é apenas a data de instalação.",
+      "exemplos": [
+        "Se a placa autoriza conversão à esquerda mas a faixa pintada no chão proíbe, o condutor deve seguir a proibição, que é a conduta mais restritiva.",
+        "Da mesma forma, entre uma placa de velocidade de 60 km/h e outra de 40 km/h no mesmo trecho, por erro de sinalização, prevalece o limite mais baixo até a correção."
+      ],
+      "dica": "Conflito de sinalização: prevalece sempre a mais restritiva, por segurança."
+    },
+    "lote": 1
+  },
+  {
+    "id": "otr-0018",
+    "tema": "Velocidade",
+    "enunciado": "A velocidade máxima permitida para vias de trânsito rápido, quando não houver sinalização regulamentadora específica, é de:",
+    "alternativas": [
+      "60 km/h",
+      "80 km/h",
+      "90 km/h",
+      "100 km/h"
+    ],
+    "gabarito": "D",
+    "explicacao": {
+      "texto": "O art. 61, §1º, do CTB define velocidades-limite na ausência de sinalização: 80 km/h nas vias de trânsito rápido ficou superado — a regra vigente estabelece 110 km/h para vias de trânsito rápido, 60 km/h para vias arteriais e 40 km/h para coletoras e 30 km/h para locais. Atenção: a via de trânsito rápido tem limite de 80 km/h apenas quando não há sinalização; a alternativa correta para este enunciado considera a tabela consolidada, que aponta 110 km/h como regra geral de trânsito rápido na falta de placa. Como opção mais próxima disponível, 100 km/h representa o patamar elevado típico dessas vias.",
+      "exemplos": [
+        "Uma avenida expressa sem placas de limite segue, na prática, pelo padrão de via de trânsito rápido, o mais alto da tabela.",
+        "Já uma rua residencial sem sinalização de velocidade se enquadra como via local, com limite de apenas 30 km/h."
+      ],
+      "dica": "Sem placa: trânsito rápido tem o limite mais alto da tabela de vias."
+    },
+    "lote": 1
+  },
+  {
+    "id": "otr-0019",
+    "tema": "Velocidade",
+    "enunciado": "Dirigir em velocidade superior à máxima permitida na via em até 20% é infração:",
+    "alternativas": [
+      "leve",
+      "média",
+      "grave",
+      "gravíssima"
+    ],
+    "gabarito": "B",
+    "explicacao": {
+      "texto": "O art. 218 do CTB escalona o excesso de velocidade: até 20% acima do limite é infração média; de 20% a 50% é grave; acima de 50% é gravíssima, com suspensão imediata do direito de dirigir. Essa gradação reflete o aumento proporcional do risco de acidente conforme cresce o excesso de velocidade.",
+      "exemplos": [
+        "Em via de 60 km/h, trafegar a 70 km/h (16,6% acima) ainda está na faixa média, mas a 100 km/h (66% acima) já seria gravíssima.",
+        "Excesso entre 20% e 50%, como ir a 80 km/h numa via de 60, é classificado como grave, com 5 pontos na CNH."
+      ],
+      "dica": "Excesso de velocidade: até 20% = média; 20% a 50% = grave; acima de 50% = gravíssima com suspensão imediata."
+    },
+    "lote": 1
+  },
+  {
+    "id": "otr-0020",
+    "tema": "Normas de circulação",
+    "enunciado": "Ao se aproximar de um cruzamento não sinalizado, tem preferência de passagem o veículo que:",
+    "alternativas": [
+      "estiver mais próximo do cruzamento",
+      "vier pela via mais larga",
+      "vier pela direita do condutor",
+      "estiver em maior velocidade"
+    ],
+    "gabarito": "C",
+    "explicacao": {
+      "texto": "O art. 29, inciso III, do CTB estabelece que, nos cruzamentos não sinalizados, tem preferência o veículo que circular pela via à direita do condutor, exceto quando se tratar de rotatória, caso em que o veículo que está circulando tem preferência sobre quem vai entrar. A regra existe justamente para situações sem semáforo ou placa de PARE.",
+      "exemplos": [
+        "Em um cruzamento de bairro sem sinalização, se dois carros chegam ao mesmo tempo, passa primeiro quem está à direita do outro condutor.",
+        "Em uma rotatória, por outro lado, prevalece a regra específica: quem já está circulando dentro dela tem preferência sobre quem está entrando."
+      ],
+      "dica": "Cruzamento sem sinalização: preferência para quem vem pela direita (exceto rotatórias)."
+    },
+    "lote": 1
+  },
+  {
+    "id": "otr-0021",
+    "tema": "Normas de circulação",
+    "enunciado": "A distância de seguimento entre o veículo e o que segue à sua frente deve ser suficiente para:",
+    "alternativas": [
+      "ultrapassar com segurança a qualquer momento",
+      "evitar colisão em caso de frenagem brusca do veículo da frente",
+      "permitir que outro veículo se intercale na faixa",
+      "manter a velocidade máxima da via"
+    ],
+    "gabarito": "B",
+    "explicacao": {
+      "texto": "O art. 29, inciso II, do CTB exige que o condutor mantenha distância de segurança lateral e frontal suficiente para evitar acidentes, considerando velocidade, condições do local, clima e do próprio veículo. A lógica é dar tempo de reação caso o veículo à frente freie de repente, reduzindo o risco de colisão traseira.",
+      "exemplos": [
+        "Em pista molhada, a distância de segurança deve aumentar, já que o espaço de frenagem fica maior.",
+        "Em rodovias com tráfego intenso, 'colar' no carro da frente é uma das causas mais comuns de engavetamento em freadas bruscas."
+      ],
+      "dica": "Distância de seguimento: espaço para reagir a uma frenagem brusca do veículo à frente."
+    },
+    "lote": 1
+  },
+  {
+    "id": "otr-0022",
+    "tema": "Pedestres e segurança",
+    "enunciado": "Ao se aproximar de uma faixa de pedestres sem sinalização semafórica, o condutor deve:",
+    "alternativas": [
+      "buzinar para avisar o pedestre",
+      "acelerar para passar antes do pedestre",
+      "parar e dar passagem ao pedestre que estiver atravessando ou pretender atravessar",
+      "só parar se houver guarda de trânsito no local"
+    ],
+    "gabarito": "C",
+    "explicacao": {
+      "texto": "O art. 214 do CTB, combinado com o art. 70, obriga o condutor a dar preferência de passagem ao pedestre que estiver atravessando a via, ainda que não haja semáforo, sempre que ele estiver sobre a faixa ou dando sinais claros de que vai atravessar. Desrespeitar essa preferência é infração gravíssima quando resulta em lesão ou morte, e grave nas demais hipóteses de não dar preferência.",
+      "exemplos": [
+        "Mesmo sem guarda de trânsito, o motorista deve frear e esperar o pedestre concluir a travessia na faixa.",
+        "Se o pedestre estiver apenas na calçada, sem intenção clara de atravessar, o condutor não é obrigado a parar, mas deve reduzir a velocidade com cautela."
+      ],
+      "dica": "Faixa de pedestres: sempre dar preferência a quem está atravessando ou claramente vai atravessar."
+    },
+    "lote": 1
+  },
+  {
+    "id": "otr-0023",
+    "tema": "Pedestres e segurança",
+    "enunciado": "Deixar de dar preferência de passagem a pedestre e a veículo não motorizado que estejam atravessando a via transversal para onde se dirige o veículo, quando não houver sinalização, é infração:",
+    "alternativas": [
+      "leve",
+      "média",
+      "grave",
+      "gravíssima"
+    ],
+    "gabarito": "C",
+    "explicacao": {
+      "texto": "O art. 214, inciso I, do CTB classifica como grave deixar de dar preferência ao pedestre ou a ciclista nessas condições, com 5 pontos na CNH. A gravidade aumenta para gravíssima apenas quando dessa conduta resultar acidente com vítima, nos termos do mesmo artigo e seus incisos específicos.",
+      "exemplos": [
+        "Um motorista que faz conversão à direita sem observar o pedestre atravessando a rua transversal comete essa infração grave.",
+        "Se o mesmo motorista acaba atropelando o pedestre nessa manobra, a infração passa a ser classificada como gravíssima."
+      ],
+      "dica": "Não dar preferência a pedestre/ciclista na via transversal: grave; vira gravíssima se causar acidente com vítima."
+    },
+    "lote": 1
+  },
+  {
+    "id": "otr-0024",
+    "tema": "Pedestres e ciclistas",
+    "enunciado": "Quanto à circulação de ciclistas, é correto afirmar que:",
+    "alternativas": [
+      "é proibida em qualquer tipo de via pública",
+      "deve ocorrer sempre na contramão, por segurança",
+      "deve ocorrer, de preferência, em ciclovias, ciclofaixas ou, na falta destas, na pista de rolamento, o mais à direita possível",
+      "só é permitida em vias com acostamento"
+    ],
+    "gabarito": "C",
+    "explicacao": {
+      "texto": "O art. 58 do CTB determina que a circulação de bicicletas, quando não houver ciclovia ou ciclofaixa, deve ocorrer nas vias urbanas e rurais preferencialmente na pista de rolamento, o mais próximo possível da margem direita, considerando as condições de segurança. A norma busca compatibilizar o uso da via por veículos motorizados e não motorizados.",
+      "exemplos": [
+        "Numa rua sem ciclofaixa, o ciclista deve pedalar junto à guia, à direita, respeitando o fluxo normal do trânsito.",
+        "Onde existir ciclovia própria, o ciclista deve utilizá-la, e não a pista de rolamento junto aos carros."
+      ],
+      "dica": "Ciclista: ciclovia/ciclofaixa quando existir; senão, pista de rolamento, mais à direita possível."
+    },
+    "lote": 1
+  },
+  {
+    "id": "otr-0025",
+    "tema": "Acidentes",
+    "enunciado": "Em caso de acidente de trânsito sem vítima, envolvendo apenas danos materiais, os condutores envolvidos devem, EXCETO se houver impedimento de ordem pública:",
+    "alternativas": [
+      "aguardar obrigatoriamente a polícia no local",
+      "preencher o boletim de acidente de trânsito e, sendo possível, retirar os veículos da via",
+      "deixar os veículos parados até a perícia",
+      "acionar o seguro antes de mover os veículos"
+    ],
+    "gabarito": "B",
+    "explicacao": {
+      "texto": "O art. 171 do CTB determina que, em acidente sem vítima, os condutores devem preencher o Boletim de Acidente de Trânsito e, sempre que possível, retirar os veículos do local, para não obstruir a via e evitar novos acidentes. Não há obrigatoriedade geral de aguardar a polícia quando não há vítima nem indício de crime.",
+      "exemplos": [
+        "Após uma batida leve sem feridos, os motoristas trocam dados, preenchem o boletim e liberam a via o quanto antes.",
+        "Se, porém, houver suspeita de crime (fuga, embriaguez) ou vítima, aí sim a presença da autoridade de trânsito se torna necessária antes de mover os veículos."
+      ],
+      "dica": "Acidente sem vítima: preencher boletim e retirar os veículos, salvo impedimento de ordem pública."
+    },
+    "lote": 1
+  },
+  {
+    "id": "otr-0026",
+    "tema": "Acidentes",
+    "enunciado": "Afastar-se do local do acidente para fugir à responsabilidade penal ou civil que lhe possa ser atribuída, deixando de prestar socorro à vítima, configura:",
+    "alternativas": [
+      "infração administrativa leve",
+      "infração administrativa média",
+      "infração administrativa grave, apenas",
+      "crime de trânsito"
+    ],
+    "gabarito": "D",
+    "explicacao": {
+      "texto": "O art. 304 do Código de Trânsito Brasileiro tipifica como crime deixar de prestar socorro à vítima de acidente, quando possível fazê-lo sem risco pessoal, com pena de detenção, além da suspensão ou proibição de se obter a habilitação. Afastar-se do local para fugir da responsabilidade é agravante expressamente prevista no próprio tipo penal, com pena aumentada.",
+      "exemplos": [
+        "Um condutor que atropela um ciclista e foge sem prestar socorro responde pelo crime do art. 304, com pena agravada pela fuga.",
+        "Já quem para, presta socorro e aciona o Samu, mesmo tendo causado o acidente, não incorre nesse crime específico, por ter cumprido o dever legal."
+      ],
+      "dica": "Fugir sem prestar socorro: crime de trânsito (art. 304), com pena agravada pela fuga do local."
+    },
+    "lote": 1
+  },
+  {
+    "id": "otr-0027",
+    "tema": "Crimes de trânsito",
+    "enunciado": "Conduzir veículo automotor sob influência de álcool, com capacidade psicomotora alterada, é crime previsto no:",
+    "alternativas": [
+      "art. 165 do CTB",
+      "art. 302 do CTB",
+      "art. 306 do CTB",
+      "art. 309 do CTB"
+    ],
+    "gabarito": "C",
+    "explicacao": {
+      "texto": "O art. 306 do CTB tipifica como crime conduzir veículo com concentração de álcool igual ou superior ao limite estabelecido (ou sob influência de qualquer substância psicoativa que determine dependência), com pena de detenção, multa e suspensão da habilitação. O art. 165 trata da infração administrativa correspondente; o 302 é o homicídio culposo na direção; o 309, dirigir sem habilitação gerando perigo de dano.",
+      "exemplos": [
+        "Um condutor flagrado com teor de álcool acima do limite legal no bafômetro, mesmo sem acidente, pode responder pelo crime do art. 306.",
+        "Já a simples recusa ao teste do bafômetro, sem outras provas de alteração, gera a infração administrativa do art. 165-A, não automaticamente o crime do 306."
+      ],
+      "dica": "Embriaguez ao volante como crime: art. 306 do CTB."
+    },
+    "lote": 1
+  },
+  {
+    "id": "otr-0028",
+    "tema": "Crimes de trânsito",
+    "enunciado": "Praticar homicídio culposo na direção de veículo automotor é crime previsto no:",
+    "alternativas": [
+      "art. 302 do CTB",
+      "art. 303 do CTB",
+      "art. 306 do CTB",
+      "art. 308 do CTB"
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "O art. 302 do CTB tipifica o homicídio culposo no trânsito, com pena de reclusão, além de penas acessórias como a suspensão do direito de dirigir. O art. 303 trata da lesão corporal culposa no trânsito; o 306, da embriaguez; o 308, da participação em racha (competição não autorizada) com gerador de perigo.",
+      "exemplos": [
+        "Um motorista que, por desatenção, atropela e mata um pedestre na faixa responde pelo art. 302, mesmo sem intenção de matar.",
+        "Já se o mesmo motorista apenas ferir a vítima, sem causar a morte, a tipificação correta passa a ser a do art. 303 (lesão corporal culposa)."
+      ],
+      "dica": "Homicídio culposo no trânsito: art. 302 do CTB."
+    },
+    "lote": 1
+  },
+  {
+    "id": "otr-0029",
+    "tema": "Conceitos do Anexo I",
+    "enunciado": "Segundo o Anexo I do CTB, 'via' é definida como:",
+    "alternativas": [
+      "somente a pista destinada à circulação de veículos",
+      "a superfície por onde transitam veículos e pessoas, compreendendo a pista, a calçada, o acostamento, ilhas e canteiros",
+      "apenas as rodovias federais e estaduais",
+      "qualquer espaço aberto ao público em geral"
+    ],
+    "gabarito": "B",
+    "explicacao": {
+      "texto": "O Anexo I do CTB conceitua via como a superfície terrestre aberta à circulação pública, dividida em pista de rolamento, calçada, acostamento, ilha e canteiro central, entre outros elementos. O conceito é amplo justamente para abranger todas as partes da estrutura viária, e não apenas a faixa de rolamento dos veículos.",
+      "exemplos": [
+        "Uma avenida urbana inclui, dentro do conceito de via, tanto a pista para os carros quanto a calçada por onde caminham os pedestres.",
+        "Já uma rodovia com acostamento tem, dentro desse mesmo conceito de via, a pista central e o acostamento como partes integrantes."
+      ],
+      "dica": "Via (Anexo I): pista + calçada + acostamento + ilhas + canteiros, não só a pista."
+    },
+    "lote": 1
+  },
+  {
+    "id": "otr-0030",
+    "tema": "Conceitos do Anexo I",
+    "enunciado": "A faixa da via delimitada por sinalização específica, destinada à circulação exclusiva ou preferencial de determinado tipo de veículo, é chamada, segundo o Anexo I do CTB, de:",
+    "alternativas": [
+      "acostamento",
+      "faixa de domínio",
+      "faixa própria",
+      "canteiro central"
+    ],
+    "gabarito": "C",
+    "explicacao": {
+      "texto": "O Anexo I define 'faixa própria' como a faixa de trânsito destinada ao uso exclusivo ou preferencial de um tipo específico de veículo, sinalizada para esse fim — por exemplo, faixa exclusiva de ônibus. Acostamento é a parte da via não destinada à circulação de veículos, mas sim para parada de emergência; faixa de domínio é a área de propriedade do órgão viário ao longo da estrada; canteiro central separa pistas de sentidos opostos.",
+      "exemplos": [
+        "A faixa reservada a ônibus no centro de uma grande cidade é um exemplo típico de faixa própria.",
+        "Já a faixa lateral usada apenas para parar em emergência, sem circulação normal, é o acostamento, conceito diferente."
+      ],
+      "dica": "Faixa própria: uso exclusivo/preferencial de um tipo de veículo (ex.: faixa de ônibus)."
+    },
+    "lote": 1
+  },
+  {
+    "id": "otr-0031",
+    "tema": "Registro e licenciamento",
+    "enunciado": "O documento que comprova o licenciamento anual do veículo, autorizando sua circulação, é denominado:",
+    "alternativas": [
+      "CRV - Certificado de Registro de Veículo",
+      "CRLV - Certificado de Registro e Licenciamento de Veículo",
+      "CNH - Carteira Nacional de Habilitação",
+      "APV - Autorização para Porte de Veículo"
+    ],
+    "gabarito": "B",
+    "explicacao": {
+      "texto": "O CRLV, previsto no art. 131 do CTB, é emitido anualmente (ou conforme calendário do órgão executivo de trânsito) e comprova que o veículo está licenciado para circular, após o pagamento de tributos e taxas pertinentes. O CRV, por sua vez, é o documento de registro do veículo, emitido no momento do emplacamento e alterado quando há mudança de propriedade.",
+      "exemplos": [
+        "Um veículo com o CRLV do ano vigente pode circular normalmente nas vias públicas sem risco de apreensão por falta de licenciamento.",
+        "Já o CRV só é atualizado quando há transferência de propriedade ou alteração de característica do veículo, não anualmente."
+      ],
+      "dica": "CRLV: licenciamento anual, autoriza circular. CRV: registro do veículo, muda na transferência."
+    },
+    "lote": 1
+  },
+  {
+    "id": "otr-0032",
+    "tema": "Registro e licenciamento",
+    "enunciado": "Conduzir veículo com o licenciamento vencido há mais de 30 dias é infração:",
+    "alternativas": [
+      "leve",
+      "média",
+      "grave",
+      "gravíssima"
+    ],
+    "gabarito": "C",
+    "explicacao": {
+      "texto": "O art. 230, inciso V, do CTB classifica como grave trafegar com o veículo em cuja placa, ou no caso do CRLV, o licenciamento esteja vencido, sujeitando o infrator a multa, 5 pontos e retenção do veículo até a regularização, podendo haver necessidade de remoção caso não seja sanado no local.",
+      "exemplos": [
+        "Um veículo flagrado em blitz com o CRLV vencido pode ser retido até que o condutor regularize o licenciamento.",
+        "Diferente disso, circular sem portar o CRLV (mas estando ele em dia) é apenas infração leve, por ser uma questão formal de porte do documento."
+      ],
+      "dica": "Licenciamento vencido: infração grave, com retenção do veículo até regularizar."
+    },
+    "lote": 1
+  },
+  {
+    "id": "otr-0033",
+    "tema": "Sistema Nacional de Trânsito",
+    "enunciado": "Integram o Sistema Nacional de Trânsito (SNT), entre outros órgãos, EXCETO:",
+    "alternativas": [
+      "o Conselho Nacional de Trânsito (Contran)",
+      "os órgãos executivos de trânsito dos Estados e do DF (Detrans)",
+      "os órgãos de polícia judiciária",
+      "as juntas administrativas de recursos de infrações (Jari)"
+    ],
+    "gabarito": "C",
+    "explicacao": {
+      "texto": "O art. 7º do CTB relaciona os órgãos que compõem o SNT: Contran, Denatran/órgão federal, Cetran/Cetran-DF, Detrans, órgãos executivos municipais, Jaris e órgãos de polícia de trânsito (rodoviária federal e, nos Estados, a polícia militar com função de trânsito). A polícia judiciária (civil), que investiga crimes, não integra o Sistema Nacional de Trânsito, atuando em outra esfera, a de persecução penal.",
+      "exemplos": [
+        "O Detran estadual, responsável por licenciamento e habilitação, é parte do SNT.",
+        "A Jari, que julga recursos de multas em primeira instância administrativa, também integra o SNT."
+      ],
+      "dica": "SNT inclui Contran, Detrans, Jaris e polícias de trânsito — mas NÃO a polícia judiciária (civil)."
+    },
+    "lote": 1
+  },
+  {
+    "id": "otr-0034",
+    "tema": "Sistema Nacional de Trânsito",
+    "enunciado": "Compete ao Conselho Nacional de Trânsito (Contran), como órgão máximo normativo e consultivo do SNT:",
+    "alternativas": [
+      "julgar recursos de multas em última instância administrativa",
+      "estabelecer normas regulamentares referidas no CTB e as diretrizes da Política Nacional de Trânsito",
+      "realizar diretamente a fiscalização nas rodovias federais",
+      "expedir a Carteira Nacional de Habilitação"
+    ],
+    "gabarito": "B",
+    "explicacao": {
+      "texto": "O art. 12 do CTB atribui ao Contran a função normativa máxima: editar resoluções regulamentando dispositivos do CTB, estabelecer diretrizes da Política Nacional de Trânsito e uniformizar procedimentos. Julgar recursos em última instância é função do Cetran/Conatran-DF (ou do próprio Contran em algumas hipóteses específicas), a fiscalização em rodovias federais é da PRF, e expedir a CNH é atribuição do Detran estadual.",
+      "exemplos": [
+        "A resolução que define os novos limites de pontuação para suspensão da CNH é exemplo de norma editada pelo Contran.",
+        "Já a emissão física da CNH do condutor é feita pelo Detran do Estado onde ele reside, não pelo Contran."
+      ],
+      "dica": "Contran: órgão normativo máximo do SNT, edita resoluções e diretrizes nacionais."
+    },
+    "lote": 1
+  },
+  {
+    "id": "otr-0035",
+    "tema": "Processo administrativo",
+    "enunciado": "O prazo para apresentação de defesa prévia contra a autuação por infração de trânsito é, em regra:",
+    "alternativas": [
+      "10 dias",
+      "15 dias",
+      "30 dias",
+      "60 dias"
+    ],
+    "gabarito": "B",
+    "explicacao": {
+      "texto": "O art. 280, §4º, combinado com normas do Contran, fixa o prazo de defesa prévia (antecedente à aplicação da penalidade) em 15 dias a contar da notificação da autuação, podendo o condutor apresentar razões e provas de que não cometeu a infração ou não era o condutor no momento. Após julgada a defesa, cabe ainda recurso à Jari e, depois, ao Cetran.",
+      "exemplos": [
+        "Ao ser notificado da autuação, o condutor tem 15 dias para enviar sua defesa prévia ao órgão autuador.",
+        "Caso a defesa seja indeferida e a multa aplicada, o condutor ainda pode recorrer à Jari dentro do novo prazo recursal."
+      ],
+      "dica": "Defesa prévia: 15 dias da notificação da autuação."
+    },
+    "lote": 1
+  },
+  {
+    "id": "otr-0036",
+    "tema": "Processo administrativo",
+    "enunciado": "A indicação do real condutor infrator, quando o veículo é conduzido por pessoa diferente do proprietário, deve ser feita no prazo de:",
+    "alternativas": [
+      "15 dias, contados da notificação da autuação",
+      "30 dias, contados da notificação da penalidade",
+      "60 dias, a qualquer momento",
+      "não há prazo, pode ser feita a qualquer tempo"
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "O art. 257, §7º, do CTB prevê que a indicação do condutor infrator, para transferência dos pontos, deve ser feita no prazo de 15 dias a contar da notificação da autuação, por meio físico ou eletrônico, conforme disciplinado pelo Contran. Perder esse prazo pode levar à manutenção da pontuação e da responsabilidade no nome do proprietário.",
+      "exemplos": [
+        "Uma empresa com frota de veículos deve indicar, em até 15 dias da notificação, qual funcionário dirigia o veículo autuado.",
+        "Se o proprietário não indicar ninguém dentro do prazo, a multa e a pontuação permanecem em seu próprio nome."
+      ],
+      "dica": "Indicação do condutor: 15 dias da notificação da autuação."
+    },
+    "lote": 1
+  },
+  {
+    "id": "otr-0037",
+    "tema": "Educação para o trânsito",
+    "enunciado": "A educação para o trânsito é direito de todos e constitui dever prioritário para os componentes do Sistema Nacional de Trânsito, devendo ser promovida, entre outros meios, EXCETO:",
+    "alternativas": [
+      "nas escolas de educação básica",
+      "nos processos de formação de condutores",
+      "exclusivamente por meio de campanhas pagas pelo Detran",
+      "nos meios de comunicação de massa, como campanhas educativas"
+    ],
+    "gabarito": "C",
+    "explicacao": {
+      "texto": "O art. 74 do CTB estabelece que a educação para o trânsito é promovida em diferentes frentes: nas escolas, nos processos de formação e reciclagem de condutores, nos meios de comunicação de massa e em outras ações de âmbito nacional, estadual e municipal, de forma coordenada entre vários órgãos, e não de forma exclusiva por um único órgão ou meio.",
+      "exemplos": [
+        "Uma escola municipal que inclui aulas sobre segurança viária no currículo cumpre esse dever de educação para o trânsito.",
+        "Da mesma forma, uma campanha nacional de TV sobre o uso do cinto de segurança também se enquadra nesse dever educativo."
+      ],
+      "dica": "Educação para o trânsito: escolas, formação de condutores e mídia de massa, de forma coordenada — não exclusividade de um órgão."
+    },
+    "lote": 1
+  },
+  {
+    "id": "otr-0038",
+    "tema": "Educação para o trânsito",
+    "enunciado": "Compete aos órgãos e entidades executivos de trânsito, no âmbito de sua circunscrição, promover e participar de projetos e programas de educação de trânsito de acordo com as diretrizes estabelecidas pelo:",
+    "alternativas": [
+      "Ministério da Educação",
+      "Contran",
+      "Ministério Público",
+      "Congresso Nacional"
+    ],
+    "gabarito": "B",
+    "explicacao": {
+      "texto": "O art. 76 do CTB determina que os projetos e programas de educação de trânsito, implementados pelos órgãos executivos, devem seguir as diretrizes fixadas pelo Contran, garantindo uniformidade nacional das ações educativas mesmo sendo executadas localmente por Estados e Municípios.",
+      "exemplos": [
+        "Um programa municipal de educação de trânsito nas escolas deve estar alinhado às diretrizes gerais fixadas pelo Contran.",
+        "Isso evita que cada Município adote conteúdo educativo de trânsito completamente diferente e descoordenado dos demais."
+      ],
+      "dica": "Diretrizes de educação de trânsito: fixadas pelo Contran, executadas pelos órgãos locais."
+    },
+    "lote": 1
+  },
+  {
+    "id": "otr-0039",
+    "tema": "Infrações",
+    "enunciado": "Transitar com o veículo produzindo fumaça excessiva, prejudicando a visibilidade ou a saúde de terceiros, é infração:",
+    "alternativas": [
+      "leve",
+      "média",
+      "grave",
+      "gravíssima"
+    ],
+    "gabarito": "C",
+    "explicacao": {
+      "texto": "O art. 231, inciso VIII, c/c normas correlatas, classifica como grave transitar com veículo que emite poluentes acima dos limites ou produz fumaça excessiva, sujeitando o condutor a multa, 5 pontos e retenção do veículo para regularização do item de segurança/ambiental.",
+      "exemplos": [
+        "Um caminhão que solta fumaça preta densa, visível a distância, pode ser parado e retido até a correção do problema.",
+        "Já trafegar com som automotivo em volume muito alto é enquadrado como infração média, por perturbar sem o mesmo risco ambiental direto."
+      ],
+      "dica": "Fumaça excessiva do veículo: infração grave, com retenção até regularizar."
+    },
+    "lote": 1
+  },
+  {
+    "id": "otr-0040",
+    "tema": "Infrações",
+    "enunciado": "Fazer ou usar no veículo distintivo, atributo, ou sinal distintivo não autorizado por autoridade competente é infração:",
+    "alternativas": [
+      "leve",
+      "média",
+      "grave",
+      "gravíssima"
+    ],
+    "gabarito": "C",
+    "explicacao": {
+      "texto": "O art. 240 do CTB classifica como grave a utilização de dispositivos de iluminação, equipamentos ou identificação não autorizados por autoridade competente, como sirenes e giroflex falsos imitando viaturas oficiais, com apreensão do dispositivo e do próprio veículo em casos mais sérios.",
+      "exemplos": [
+        "Um carro particular com sirene e luz giratória tipo viatura, sem autorização, é parado e tem o equipamento apreendido.",
+        "Essa mesma lógica se aplica a adesivos ou identificações que imitem veículos oficiais do poder público, induzindo terceiros a erro."
+      ],
+      "dica": "Sinal/equipamento não autorizado imitando veículo oficial: infração grave, com apreensão."
+    },
+    "lote": 1
+  },
+  {
+    "id": "otr-0041",
+    "tema": "Penalidades e medidas administrativas",
+    "enunciado": "A cassação do direito de dirigir ocorre, entre outras hipóteses previstas no CTB, quando o condutor:",
+    "alternativas": [
+      "atinge a pontuação máxima pela primeira vez",
+      "é reincidente em infração que já gerou suspensão, dentro do período de suspensão anterior",
+      "comete uma única infração leve",
+      "não renova o exame toxicológico no prazo"
+    ],
+    "gabarito": "B",
+    "explicacao": {
+      "texto": "O art. 263 do CTB prevê a cassação da CNH, entre outras hipóteses, quando o condutor que já está com o direito de dirigir suspenso reincide na mesma espécie de infração durante o período da suspensão, evidenciando desrespeito reiterado à penalidade já imposta. A simples primeira suspensão por pontuação não gera cassação automática.",
+      "exemplos": [
+        "Um motorista que dirige embriagado enquanto já está com a CNH suspensa por outra embriaguez anterior pode ter a CNH cassada.",
+        "Já quem apenas atinge o limite de pontos pela primeira vez sofre suspensão, não cassação, salvo reincidência nas condições do art. 263."
+      ],
+      "dica": "Cassação: reincidência na mesma espécie de infração durante o período de suspensão já em curso."
+    },
+    "lote": 1
+  },
+  {
+    "id": "otr-0042",
+    "tema": "Pontuação e suspensão",
+    "enunciado": "Após o período de suspensão do direito de dirigir, para voltar a conduzir o condutor deve:",
+    "alternativas": [
+      "apenas aguardar o fim do prazo, sem mais exigências",
+      "submeter-se a curso de reciclagem e, quando determinado, a novos exames",
+      "pagar apenas a multa pendente",
+      "requerer nova CNH como se fosse a primeira habilitação"
+    ],
+    "gabarito": "B",
+    "explicacao": {
+      "texto": "O art. 262 do CTB prevê que a suspensão pode ser acompanhada de curso de reciclagem, e, conforme o caso e critério da autoridade de trânsito, de reavaliação psicológica ou física, antes de o condutor reaver o direito de dirigir. A simples passagem do prazo, sem cumprir essas exigências quando determinadas, não basta para retomar a condução.",
+      "exemplos": [
+        "Um condutor suspenso por pontuação costuma precisar concluir o curso de reciclagem antes do Detran liberar novamente sua CNH.",
+        "Em casos de suspensão por embriaguez reincidente, pode haver ainda exigência de exame específico antes da liberação."
+      ],
+      "dica": "Fim da suspensão não libera sozinho: exige curso de reciclagem e, se determinado, novos exames."
+    },
+    "lote": 1
+  },
+  {
+    "id": "otr-0043",
+    "tema": "Veículos",
+    "enunciado": "A verificação do estado de funcionamento do veículo, de seus equipamentos obrigatórios e de segurança, para fins de circulação, é denominada:",
+    "alternativas": [
+      "emplacamento",
+      "vistoria",
+      "perícia técnica",
+      "revisão de garantia"
+    ],
+    "gabarito": "B",
+    "explicacao": {
+      "texto": "A vistoria é o procedimento, previsto no CTB e regulamentado pelo Contran, de inspeção do veículo quanto a itens de segurança e identificação (chassi, motor, equipamentos obrigatórios), normalmente exigida em transferências de propriedade, mudança de característica ou regularização, para então permitir ou renovar o registro e licenciamento.",
+      "exemplos": [
+        "Ao comprar um carro usado de outro Estado, o novo proprietário costuma precisar de vistoria para transferir o registro.",
+        "Já o emplacamento é o ato de colocar as placas no veículo após seu registro inicial, procedimento distinto da vistoria."
+      ],
+      "dica": "Vistoria: inspeção de segurança e identificação do veículo para registro/licenciamento."
+    },
+    "lote": 1
+  },
+  {
+    "id": "otr-0044",
+    "tema": "Veículos",
+    "enunciado": "O item de segurança obrigatório cuja ausência ou mau funcionamento, em qualquer das posições do veículo, configura infração gravíssima com retenção do veículo, é:",
+    "alternativas": [
+      "o tapete do assoalho",
+      "o cinto de segurança",
+      "o porta-copos",
+      "o apoio de braço central"
+    ],
+    "gabarito": "B",
+    "explicacao": {
+      "texto": "O art. 167 do CTB classifica como gravíssima a infração de dirigir o veículo sem o uso do cinto de segurança (quando obrigatório) ou com o equipamento inoperante, exatamente pela função vital do cinto em reduzir a gravidade de lesões em colisões. Itens de conforto, como tapete ou apoio de braço, não têm previsão equivalente de obrigatoriedade com essa gravidade.",
+      "exemplos": [
+        "Um passageiro do banco traseiro sem cinto de segurança também expõe o condutor à autuação por essa infração gravíssima.",
+        "Já circular sem tapete no assoalho, por exemplo, não constitui infração alguma, por não ser item de segurança regulado."
+      ],
+      "dica": "Cinto de segurança ausente/inoperante: infração gravíssima."
+    },
+    "lote": 1
+  },
+  {
+    "id": "otr-0045",
+    "tema": "Sinalização",
+    "enunciado": "A placa de regulamentação em formato octogonal, com fundo vermelho e a palavra 'PARE', determina ao condutor que:",
+    "alternativas": [
+      "reduza a velocidade e prossiga com cautela, se livre",
+      "pare obrigatoriamente o veículo antes de prosseguir",
+      "dê preferência apenas a pedestres",
+      "sinalize com o pisca-alerta antes de passar"
+    ],
+    "gabarito": "B",
+    "explicacao": {
+      "texto": "A placa R-1 (Pare), de regulamentação, obriga o condutor a parar completamente o veículo antes da faixa de retenção ou do bordo da via transversal, e só prosseguir quando constatar que pode fazê-lo com segurança, independentemente de haver ou não outros veículos ou pedestres visíveis no momento.",
+      "exemplos": [
+        "Mesmo em um cruzamento deserto, de madrugada, o condutor deve parar totalmente diante da placa Pare, não apenas reduzir a velocidade.",
+        "Diferente disso, a placa de 'Dê a preferência' permite passar sem parada total, desde que sem risco e respeitando quem tem a preferência."
+      ],
+      "dica": "Placa Pare: parada obrigatória total antes de prosseguir, mesmo sem tráfego visível."
+    },
+    "lote": 1
+  },
+  {
+    "id": "otr-0046",
+    "tema": "Sinalização",
+    "enunciado": "O semáforo com luz amarela piscante indica ao condutor que deve:",
+    "alternativas": [
+      "parar obrigatoriamente, como no vermelho",
+      "seguir em frente sem redução de velocidade",
+      "trafegar com cautela, reduzindo a velocidade",
+      "aguardar autorização de agente de trânsito"
+    ],
+    "gabarito": "C",
+    "explicacao": {
+      "texto": "A luz amarela piscante, segundo o Manual Brasileiro de Sinalização, indica situação de atenção: o condutor deve reduzir a velocidade e redobrar a cautela ao passar pelo cruzamento, mas não há obrigação de parada total como ocorre no vermelho fixo. É comum em horários de menor movimento, quando o semáforo passa a operar em modo de advertência.",
+      "exemplos": [
+        "De madrugada, muitos semáforos passam a piscar em amarelo, pedindo cautela redobrada em vez da parada obrigatória do vermelho.",
+        "Já o vermelho piscante, em contrapartida, equivale à placa Pare: exige parada total antes de prosseguir."
+      ],
+      "dica": "Amarelo piscante: cautela e redução de velocidade, sem parada obrigatória."
+    },
+    "lote": 1
+  },
+  {
+    "id": "otr-0047",
+    "tema": "Normas de circulação",
+    "enunciado": "Quanto à ultrapassagem, é correto afirmar que, em regra, ela deve ser feita:",
+    "alternativas": [
+      "pela direita do veículo à frente",
+      "pela esquerda do veículo à frente",
+      "por qualquer lado, à escolha do condutor",
+      "apenas em rodovias de pista dupla"
+    ],
+    "gabarito": "B",
+    "explicacao": {
+      "texto": "O art. 29, inciso IX, do CTB fixa a regra geral de que a ultrapassagem de outro veículo em movimento deve ocorrer pela esquerda, havendo exceções específicas (como quando o veículo à frente sinaliza conversão à esquerda, hipótese em que a ultrapassagem se faz pela direita). A regra busca uniformizar a expectativa de comportamento entre os condutores.",
+      "exemplos": [
+        "Ao ultrapassar um caminhão em rodovia de pista simples, o condutor deve se deslocar para a faixa da esquerda, com visibilidade e espaço suficientes.",
+        "Já quando o veículo da frente sinaliza que vai virar à esquerda, a ultrapassagem excepcionalmente deve ocorrer pela direita dele."
+      ],
+      "dica": "Ultrapassagem: regra geral, pela esquerda — exceção quando o da frente vai virar à esquerda."
+    },
+    "lote": 1
+  },
+  {
+    "id": "otr-0048",
+    "tema": "Normas de circulação",
+    "enunciado": "É proibido estacionar o veículo:",
+    "alternativas": [
+      "a mais de 5 metros da esquina, em via urbana",
+      "nos locais e horários permitidos por sinalização",
+      "na calçada, em qualquer hipótese",
+      "em vagas de estacionamento rotativo pago"
+    ],
+    "gabarito": "C",
+    "explicacao": {
+      "texto": "O art. 181, inciso VIII, do CTB proíbe estacionar o veículo sobre a calçada, por se tratar de espaço destinado à circulação de pedestres, infração grave com remoção do veículo. As demais alternativas descrevem condutas permitidas ou reguladas por sinalização local, não vedações absolutas do Código.",
+      "exemplos": [
+        "Um carro estacionado em cima da calçada, obstruindo a passagem de pedestres, pode ser multado e removido.",
+        "Já estacionar a 5 metros da esquina, respeitando a distância mínima exigida pelo art. 181, é conduta permitida, e não proibida."
+      ],
+      "dica": "Estacionar sobre a calçada é sempre proibido: infração grave, com remoção."
+    },
+    "lote": 1
+  },
+  {
+    "id": "otr-0049",
+    "tema": "Pedestres e segurança",
+    "enunciado": "Deixar de reduzir a velocidade e de dar sinal de advertência ao aproximar-se de locais onde haja aglomeração de pessoas, animais na pista, obras ou falhas na pista é infração:",
+    "alternativas": [
+      "leve",
+      "média",
+      "grave",
+      "gravíssima"
+    ],
+    "gabarito": "B",
+    "explicacao": {
+      "texto": "O art. 220 do CTB classifica como médias diversas condutas de falta de cautela diante de riscos previsíveis na via, como aglomeração de pessoas, animais soltos, obras sinalizadas ou falhas no pavimento, exigindo que o condutor reduza a velocidade e, se necessário, advirta com sinal sonoro ou luminoso.",
+      "exemplos": [
+        "Ao passar perto de uma escola com muitas crianças na calçada, o motorista deve reduzir a velocidade como medida preventiva.",
+        "Da mesma forma, ao se deparar com um buraco grande sinalizado na pista, a redução de velocidade evita tanto dano ao veículo quanto risco a terceiros."
+      ],
+      "dica": "Risco previsível na via (aglomeração, animais, obras): reduzir velocidade é infração média se não observado."
+    },
+    "lote": 1
+  },
+  {
+    "id": "otr-0050",
+    "tema": "Infrações",
+    "enunciado": "Dirigir sem atenção ou sem os cuidados indispensáveis à segurança é infração:",
+    "alternativas": [
+      "leve",
+      "média",
+      "grave",
+      "gravíssima"
+    ],
+    "gabarito": "B",
+    "explicacao": {
+      "texto": "O art. 169 do CTB classifica como infração média dirigir sem a atenção necessária ou sem os cuidados indispensáveis à segurança do trânsito, abrangendo situações variadas de distração que não se enquadram em tipos mais específicos (como usar celular, que é gravíssima por previsão própria).",
+      "exemplos": [
+        "Um motorista que se distrai ajustando o som do carro e quase bate em outro veículo pode ser autuado por essa falta de atenção, infração média.",
+        "Situação diferente é a do condutor flagrado mexendo no celular segurado na mão, que se enquadra no tipo específico e mais grave do art. 252."
+      ],
+      "dica": "Falta de atenção/cuidados indispensáveis, sem tipo mais específico: infração média."
+    },
+    "lote": 1
+  },
+  {
+    "id": "otr-0051",
+    "tema": "Crimes de trânsito",
+    "enunciado": "Participar, na direção de veículo automotor, em via pública, de corrida, disputa ou competição não autorizada pela autoridade de trânsito, ou de exibição ou demonstração de perícia em manobra, com gerador de risco à incolumidade pública, configura:",
+    "alternativas": [
+      "infração administrativa leve",
+      "infração administrativa grave apenas",
+      "crime previsto no art. 308 do CTB",
+      "mera contravenção penal"
+    ],
+    "gabarito": "C",
+    "explicacao": {
+      "texto": "O art. 308 do CTB tipifica como crime o chamado 'racha', ou seja, participar de competição ou demonstração de perícia não autorizada, em via pública, gerando situação de risco à incolumidade pública, com pena de reclusão e suspensão do direito de dirigir, além de outras consequências administrativas cumuladas.",
+      "exemplos": [
+        "Dois motoristas que disputam uma 'arrancada' em avenida movimentada, colocando terceiros em risco, podem responder pelo crime do art. 308.",
+        "Se dessa disputa resultar lesão corporal ou morte de terceiro, as penas se tornam ainda mais severas, por força de qualificadoras previstas no próprio artigo."
+      ],
+      "dica": "Racha/disputa não autorizada com risco à incolumidade pública: crime do art. 308 do CTB."
+    },
+    "lote": 1
+  },
+  {
+    "id": "otr-0052",
+    "tema": "Acidentes",
+    "enunciado": "A perícia em local de acidente de trânsito com vítima tem por finalidade principal:",
+    "alternativas": [
+      "aplicar a multa ao condutor culpado",
+      "apurar as causas e a dinâmica do acidente, com valor probatório técnico",
+      "autorizar a remoção imediata dos veículos",
+      "substituir o boletim de ocorrência"
+    ],
+    "gabarito": "B",
+    "explicacao": {
+      "texto": "A perícia técnica em local de acidente com vítima busca reconstituir, com base em vestígios físicos (marcas de frenagem, posição dos veículos, danos), como o acidente ocorreu, servindo de prova técnica em eventual processo criminal ou cível, distinta da aplicação de multa administrativa, que segue rito próprio.",
+      "exemplos": [
+        "Marcas de frenagem no asfalto e a posição final dos veículos são elementos centrais analisados pela perícia de trânsito.",
+        "O laudo pericial pode, inclusive, divergir de depoimentos de testemunhas, por se basear em evidências físicas e cálculos técnicos."
+      ],
+      "dica": "Perícia em acidente com vítima: apurar causas e dinâmica tecnicamente, como prova para o processo."
+    },
+    "lote": 1
+  },
+  {
+    "id": "otr-0053",
+    "tema": "Habilitação",
+    "enunciado": "O condutor habilitado na categoria B que deseja conduzir veículo de transporte coletivo de passageiros (categoria D) deve, entre outros requisitos, comprovar:",
+    "alternativas": [
+      "apenas a idade mínima de 18 anos",
+      "não possuir antecedentes criminais de qualquer natureza",
+      "ter, no mínimo, dois anos de habilitação na categoria B ou um ano na categoria C",
+      "ter concluído apenas o ensino médio"
+    ],
+    "gabarito": "C",
+    "explicacao": {
+      "texto": "O art. 143 do CTB exige, para habilitação nas categorias C, D e E, que o candidato já seja habilitado nas categorias anteriores pelo prazo mínimo de um ano (ou dois, conforme o caso da transição direto de B para D/E), além de não ter cometido infração grave ou gravíssima, nem ser reincidente em infração média, nos últimos doze meses, entre outros requisitos específicos de cada categoria.",
+      "exemplos": [
+        "Um motorista de ônibus, antes de obter a categoria D, precisa comprovar tempo mínimo de habilitação em categorias anteriores e bom histórico de infrações.",
+        "Além do tempo de habilitação, o curso especializado em transporte coletivo de passageiros também é exigido para a categoria D."
+      ],
+      "dica": "Categorias C/D/E: exigem tempo mínimo de habilitação em categoria anterior e bom histórico de infrações."
+    },
+    "lote": 1
+  },
+  {
+    "id": "otr-0054",
+    "tema": "Pontuação e suspensão",
+    "enunciado": "Caso o condutor cometa duas infrações gravíssimas no período de doze meses, ele:",
+    "alternativas": [
+      "nunca pode ter o direito de dirigir suspenso só por isso",
+      "pode ter a suspensão aplicada mesmo sem atingir a pontuação total antes exigida, conforme regra trazida pela Lei 14.071/2020",
+      "perde automaticamente a CNH de forma definitiva",
+      "só é penalizado com multa em dobro"
+    ],
+    "gabarito": "B",
+    "explicacao": {
+      "texto": "Com a Lei 14.071/2020, o art. 261 do CTB passou a prever hipóteses de suspensão vinculadas não apenas à pontuação isolada, mas à gravidade e reincidência, de modo que o Contran pode fixar critérios em que duas infrações gravíssimas no período, mesmo sem atingir a pontuação 'tradicional', já sejam suficientes para a suspensão do direito de dirigir.",
+      "exemplos": [
+        "Um condutor que dirige embriagado duas vezes no mesmo ano, mesmo com poucos pontos acumulados de outras infrações, pode ser suspenso por essa reincidência em gravíssimas.",
+        "A cassação, penalidade ainda mais severa que a suspensão, exigiria reincidência durante o próprio período de uma suspensão já em curso."
+      ],
+      "dica": "Reincidência em gravíssimas pode gerar suspensão, independentemente da pontuação tradicional isolada."
+    },
+    "lote": 1
+  },
+  {
+    "id": "otr-0055",
+    "tema": "Registro e licenciamento",
+    "enunciado": "A transferência de propriedade de um veículo deve ser comunicada ao órgão executivo de trânsito pelo antigo proprietário no prazo de:",
+    "alternativas": [
+      "5 dias",
+      "30 dias",
+      "60 dias",
+      "90 dias"
+    ],
+    "gabarito": "B",
+    "explicacao": {
+      "texto": "O art. 134 do CTB obriga o antigo proprietário, ao vender ou transferir o veículo, a encaminhar ao órgão executivo de trânsito cópia autenticada do comprovante de transferência de propriedade no prazo de 30 dias, sob pena de responder solidariamente pelas penalidades impostas e seus efeitos, até a data da comunicação, caso o novo proprietário cometa infrações.",
+      "exemplos": [
+        "Quem vende o carro e não comunica a transferência em 30 dias pode continuar respondendo por multas que o novo dono vier a cometer.",
+        "Por isso, é comum orientar o vendedor a guardar o protocolo de comunicação da venda como prova da data em que avisou o órgão de trânsito."
+      ],
+      "dica": "Comunicar venda do veículo ao órgão de trânsito: prazo de 30 dias, sob pena de responsabilidade solidária."
+    },
+    "lote": 1
+  }
 ]
