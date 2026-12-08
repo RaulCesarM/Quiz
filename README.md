@@ -1,6 +1,6 @@
 # Simulado PRF
 
-Site pessoal de itens Certo/Errado no estilo Cebraspe, separados pelas matérias do edital da PRF. O menu tem **Questões**, **Cartão-resposta** e **Desempenho**. No fim do Desempenho há o botão **Resetar desempenho**, que zera as respostas (e, se você marcar, os votos) depois de uma confirmação. As questões nunca são apagadas.
+Site pessoal de itens Certo/Errado no estilo Cebraspe, separados pelas matérias do edital da PRF. O menu tem **Questões** (Certo/Errado no padrão Cebraspe), **Português objetivo** (múltipla escolha rápida, uma por vez), **Cartão-resposta** e **Desempenho**. No fim do Desempenho há o botão **Resetar desempenho**, que zera as respostas (e, se você marcar, os votos) depois de uma confirmação. As questões nunca são apagadas.
 
 ## Como funciona
 
@@ -18,6 +18,15 @@ Não há nada para fazer pelo site: não existe tela de importação nem senha.
 Rodar o `db/schema.sql` à mão não é mais necessário (o script faz isso), mas também não atrapalha.
 
 O histórico que estiver só no navegador não é copiado para o banco.
+
+## Português objetivo
+
+Treino rápido de gramática em múltipla escolha, fora do padrão Cebraspe: uma questão por tela, correção na hora e explicação curta com uma dica. Há 100 questões, com mais peso em verbos e orações, e também figuras de linguagem, termos da oração, classes de palavras, concordância, regência e crase, pontuação, colocação pronominal, semântica e ortografia.
+
+- Os temas aparecem como botões no topo; **Meus erros** junta as que você errou da última vez.
+- No computador: teclas A a D (ou 1 a 4) respondem e Enter passa para a próxima.
+- As respostas ficam no banco, como as outras, e entram no painel de Desempenho e no **Copiar desempenho**.
+- Para ganhar mais questões, peça ao Claude; elas entram em `objetivas/portugues.json` e no banco no próximo `git push`.
 
 ## Pedir mais questões
 
@@ -43,7 +52,8 @@ O site continua na versão anterior. Abra a publicação na Vercel (**Deployment
 ## Estrutura
 
 - `index.html`: o site inteiro (HTML, CSS e JS).
-- `api/`: funções da Vercel (`materias`, `questoes`, `responder`, `votar`, `desempenho`, `resetar`).
+- `api/`: funções da Vercel (`materias`, `questoes`, `responder`, `votar`, `desempenho`, `resetar`, `objetivas`, `responder-objetiva`).
+- `objetivas/portugues.json`: as questões de Português objetivo (múltipla escolha).
 - `vercel.json`: a cada publicação, monta a pasta `public/` (só `index.html` e `questoes/`, que é o que fica visível na internet) e roda a sincronização do banco; também faz a API rodar em São Paulo (`gru1`), na mesma região do banco.
 - `db/schema.sql`: tabelas `materias`, `questoes`, `respostas` e `votos`.
 - `questoes/`: um JSON por matéria e o `indice.json`. É a fonte das questões.

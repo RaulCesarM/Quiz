@@ -1,5 +1,5 @@
 // POST /api/resetar  { "confirmar": "APAGAR", "votos": true|false }
-// Zera o desempenho: apaga todas as respostas e, se "votos" for true, também os votos Fácil/Difícil
+// Zera o desempenho: apaga todas as respostas (Certo/Errado e objetivas) e, se "votos" for true, também os votos Fácil/Difícil
 // e as marcas de gabarito suspeito. Nunca apaga questões.
 // Sem login, por escolha do usuário: quem tiver o endereço do site também consegue chamar esta rota.
 import { sql, json, semBanco, falha, metodo } from './_db.js';
@@ -10,8 +10,9 @@ export default async function handler(req, res) {
   const { confirmar, votos } = req.body || {};
   if (confirmar !== 'APAGAR') return json(res, 400, { erro: 'Para resetar, envie confirmar: "APAGAR".' });
   try {
-    const [r] = await sql`select count(*)::int as n from respostas`;
+    const [r] = await sql`select (select count(*) from respostas)::int + (select count(*) from respostas_obj)::int as n`;
     await sql`delete from respostas`;
+    await sql`delete from respostas_obj`;
     let v = 0;
     if (votos === true) {
       const [x] = await sql`select count(*)::int as n from votos`;

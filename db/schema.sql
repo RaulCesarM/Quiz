@@ -69,3 +69,32 @@ create or replace view ultimo_resultado as
 select distinct on (questao_id) questao_id, acertou, respondida_em
 from respostas
 order by questao_id, respondida_em desc;
+
+-- Português objetivo: questões de múltipla escolha, separadas do Certo/Errado.
+create table if not exists objetivas (
+  id           text primary key,
+  materia      text not null default 'portugues',
+  tema         text not null,
+  enunciado    text not null,
+  alternativas jsonb not null,
+  gabarito     char(1) not null check (gabarito in ('A', 'B', 'C', 'D', 'E')),
+  explicacao   jsonb not null,
+  lote         int  not null default 1,
+  criada_em    timestamptz not null default now()
+);
+create index if not exists objetivas_tema_idx on objetivas (tema);
+
+create table if not exists respostas_obj (
+  id            bigserial primary key,
+  objetiva_id   text not null references objetivas(id),
+  resposta      char(1) not null check (resposta in ('A', 'B', 'C', 'D', 'E')),
+  acertou       boolean not null,
+  respondida_em timestamptz not null default now()
+);
+create index if not exists respostas_obj_idx on respostas_obj (objetiva_id, respondida_em desc);
+
+-- Último resultado de cada questão objetiva.
+create or replace view ultimo_obj as
+select distinct on (objetiva_id) objetiva_id, acertou, respondida_em
+from respostas_obj
+order by objetiva_id, respondida_em desc;

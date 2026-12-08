@@ -13,7 +13,7 @@
    PICTURE os próprios itens com bolhas ovais C/E; no Desempenho, barras horizontais por tema e colunas por dia
    COLOUR papel branco, tinta grafite, azul de impressão; nos gráficos, azul = certas e vermelho = erradas (testado para daltonismo)
    TYPE IBM Plex Sans Condensed (rótulos, números) + Source Serif 4 (enunciados e explicações)
-   LAYOUT faixa azul com título e placar; menu fixo Questões, Cartão-resposta, Desempenho, Importar; uma coluna de leitura */
+   LAYOUT faixa azul com título e placar; menu fixo Questões, Português objetivo, Cartão-resposta, Desempenho; uma coluna de leitura */
 :root{color-scheme:light dark;--bg:light-dark(#ffffff,#111317);--card:light-dark(#ffffff,#171a20);--ink:light-dark(#15171c,#e8e9ee);--mute:light-dark(#5b606b,#a3a8b3);--rule:light-dark(#dde1e8,#2b2f37);--blue:light-dark(#1f3fae,#8eaaff);--band:light-dark(#1f3fae,#14245e);--red:light-dark(#c8102e,#ff6372);--green:light-dark(#1b7f47,#4fd08f);--paper:light-dark(#fffdfd,#1a1a1e);--sc:light-dark(#3462d8,#6b8cff);--se:light-dark(#c8102e,#f2475a);--sn:light-dark(#5b606b,#a3a8b3)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
@@ -52,6 +52,10 @@ h1{font-weight:700;font-size:clamp(32px,4.4vw,48px);line-height:1.05;letter-spac
 .strip i.err{background:#ff7d8a}
 @media(max-width:820px){.top-in{grid-template-columns:minmax(0,1fr)}.hs{display:none}.menu a{padding:0 10px}}
 @media(max-width:600px){.menu-in{flex-wrap:wrap;gap:0}.menu a{padding:0 9px;min-height:44px}.lg{display:none}.mp{width:100%;margin-left:0;padding:0 9px 4px;font-size:13px}}
+@media(max-width:420px){.menu a{padding:0 7px;font-size:14px}}
+@media(max-width:380px){.menu a{padding:0 5px;font-size:13px}}
+body[data-view=objetivo] .mp{display:none}
+body[data-view=objetivo] .strip{visibility:hidden}
 </style>
 <header class="top band">
   <div class="top-in">
@@ -73,6 +77,7 @@ h1{font-weight:700;font-size:clamp(32px,4.4vw,48px);line-height:1.05;letter-spac
 <nav class="menu" aria-label="Seções">
   <div class="menu-in">
     <a href="#questoes" data-v="questoes">Questões</a>
+    <a href="#objetivo" data-v="objetivo">Português<span class="lg"> objetivo</span></a>
     <a href="#cartao" data-v="cartao">Cartão<span class="lg">-resposta</span></a>
     <a href="#desempenho" data-v="desempenho">Desempenho</a>
     <span class="mp"><b data-k="liq">0</b> líquida · <b data-k="c">0</b> certas · <b data-k="e">0</b> erradas</span>
@@ -166,6 +171,14 @@ h2{font-size:26px;line-height:1.1;letter-spacing:-.01em;margin:0 0 6px}
 .act:hover{border-color:var(--ink)}
 .act.forte{border-color:var(--blue);color:var(--blue)}
 </style>
+  <section class="wrap view" id="v-objetivo" aria-label="Português objetivo" hidden>
+    <h2>Português objetivo</h2>
+    <p class="sub">Múltipla escolha, uma por vez. Toque na alternativa e a correção aparece na hora. No teclado: A a D (ou 1 a 4) para responder e Enter para a próxima.</p>
+    <nav class="tabs" id="ob-temas" aria-label="Temas"></nav>
+    <div class="ob-placar" id="ob-placar" aria-live="polite"></div>
+    <div id="ob-card"></div>
+  </section>
+
   <section class="wrap view" id="v-cartao" aria-label="Cartão-resposta" hidden>
     <h2>Cartão-resposta</h2>
     <p class="sub" id="cart-info"></p>
@@ -185,6 +198,28 @@ h2{font-size:26px;line-height:1.1;letter-spacing:-.01em;margin:0 0 6px}
 .paineis{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
 .painel{border:1px solid var(--rule);border-radius:10px;padding:16px;background:var(--card)}
 .painel.full{grid-column:1/-1}
+/* Português objetivo: uma questão por vez, alternativas largas; vermelho e verde só em bordas e marcadores. */
+.ob-placar{display:flex;flex-wrap:wrap;gap:6px 18px;margin:0 0 12px;font-size:15px;color:var(--mute)}
+.ob-placar b{color:var(--ink);font-variant-numeric:tabular-nums}
+.oq .alts{display:grid;gap:10px}
+.alt{display:flex;align-items:center;gap:12px;width:100%;min-height:52px;padding:10px 14px;border:1.5px solid var(--rule);border-radius:12px;background:var(--card);color:var(--ink);font:500 16px/1.4 'IBM Plex Sans Condensed',sans-serif;text-align:left;cursor:pointer}
+.alt:hover:not(:disabled){border-color:var(--blue)}
+.alt:focus-visible,.oq .en:focus-visible{outline:3px solid color-mix(in srgb,var(--blue) 50%,transparent);outline-offset:2px}
+.alt .lt{flex:none;width:32px;height:32px;border-radius:50%;border:1.5px solid var(--blue);display:grid;place-items:center;color:var(--blue);font-weight:700;font-size:15px}
+.alt .at{flex:1}
+.alt .mk{flex:none;font-weight:700;font-size:18px}
+.alt:disabled{cursor:default}
+.alt.certa{border:2px solid var(--green)}
+.alt.certa .lt{background:var(--green);border-color:var(--green);color:#fff}
+.alt.certa .mk{color:var(--green)}
+.alt.errada{border:2px solid var(--red)}
+.alt.errada .lt{background:var(--red);border-color:var(--red);color:#fff}
+.alt.errada .mk{color:var(--red)}
+.alt.apagada{opacity:.5}
+.oq .exp .dica{margin-top:4px}
+.ob-acts{display:flex;align-items:center;gap:12px;margin-top:14px}
+.ob-acts .act{min-width:170px}
+.oq.fim h3{margin:0 0 6px;font-size:22px}
 .reset{margin-top:40px;padding-top:20px;border-top:1px solid var(--rule)}
 .reset-conf{margin-top:12px;padding:16px;border:1px solid var(--red);border-radius:10px}
 .reset-conf p{margin:0 0 10px}
@@ -259,9 +294,38 @@ const api = {
   async post(rota, corpo, extra) { const r = await fetch('api/' + rota, { method: 'POST', headers: { 'Content-Type': 'application/json', ...(extra || {}) }, body: JSON.stringify(corpo) }); const j = await r.json().catch(() => ({})); if (!r.ok) throw Object.assign(new Error(j.erro || r.status), { detalhes: j, status: r.status }); return j; }
 };
 
-const H_KEY = 'simulado-prf-historico-v1', LOG_KEY = 'simulado-prf-log-v1';
+const H_KEY = 'simulado-prf-historico-v1', LOG_KEY = 'simulado-prf-log-v1', HO_KEY = 'simulado-prf-objetivo-v1';
+const fnv = s => { let h = 2166136261; for (const ch of s) { h ^= ch.charCodeAt(0); h = Math.imul(h, 16777619); } return h >>> 0; };
 const local = {
-  ind: null, cache: new Map(), H: ler(H_KEY, {}), LOG: ler(LOG_KEY, []),
+  ind: null, cache: new Map(), H: ler(H_KEY, {}), LOG: ler(LOG_KEY, []), HO: ler(HO_KEY, {}), objCache: null,
+  async objArquivo() {
+    if (!this.objCache) this.objCache = fetch('objetivas/portugues.json', { cache: 'no-cache' }).then(r => { if (!r.ok) throw new Error(r.status); return r.json(); }).catch(e => { this.objCache = null; throw e; });
+    return this.objCache;
+  },
+  async objetivas({ tema, seed, offset, limite }) {
+    const todas = (await this.objArquivo()).map(q => { const h = this.HO[q.id]; return { ...q, ultimo_acerto: h && h.u ? h.u === 'c' : null }; });
+    let pool = tema === 'todos' ? todas : tema === 'erros' ? todas.filter(q => q.ultimo_acerto === false) : todas.filter(q => q.tema === tema);
+    const grupo = q => q.ultimo_acerto === null ? 0 : (q.ultimo_acerto ? 2 : 1);
+    pool = [...pool].sort((a, b) => grupo(a) - grupo(b) || fnv(a.id + seed) - fnv(b.id + seed));
+    const temas = [];
+    for (const q of todas) {
+      let t = temas.find(x => x.tema === q.tema); if (!t) temas.push(t = { tema: q.tema, total: 0, tentativas: 0, certas: 0, erradas_agora: 0 });
+      const h = this.HO[q.id] || {}; t.total++; t.tentativas += (h.c || 0) + (h.e || 0); t.certas += h.c || 0; if (q.ultimo_acerto === false) t.erradas_agora++;
+    }
+    return { total: pool.length, itens: pool.slice(offset, offset + limite), temas };
+  },
+  async responderObj(q, resposta) {
+    const ok = resposta === q.gabarito, h = this.HO[q.id] || {};
+    this.HO[q.id] = { t: q.tema, c: (h.c || 0) + (ok ? 1 : 0), e: (h.e || 0) + (ok ? 0 : 1), u: ok ? 'c' : 'e' };
+    guardar(HO_KEY, this.HO);
+    return { acertou: ok };
+  },
+  objResumo() {
+    const g = new Map();
+    for (const h of Object.values(this.HO)) { if (!g.has(h.t)) g.set(h.t, { tema: h.t, tentativas: 0, certas: 0, erradas: 0 }); const t = g.get(h.t); t.certas += h.c || 0; t.erradas += h.e || 0; t.tentativas += (h.c || 0) + (h.e || 0); }
+    const por_tema = [...g.values()].sort((a, b) => b.erradas - a.erradas || (a.tema < b.tema ? -1 : 1));
+    return { tentativas: por_tema.reduce((s, t) => s + t.tentativas, 0), certas: por_tema.reduce((s, t) => s + t.certas, 0), por_tema };
+  },
   async indice() { if (!this.ind) { const r = await fetch('questoes/indice.json', { cache: 'no-cache' }); if (!r.ok) throw new Error('sem indice'); this.ind = await r.json(); } return this.ind; },
   async arquivo(m) {
     if (!this.cache.has(m.slug)) this.cache.set(m.slug, fetch('questoes/' + m.arquivo).then(r => { if (!r.ok) throw new Error(r.status); return r.json(); }).then(a => a.map(q => ({ ...q, materia: m.slug, materia_nome: m.nome }))).catch(e => { this.cache.delete(m.slug); throw e; }));
@@ -297,7 +361,8 @@ const local = {
       if (!apagarVotos && (h.v || h.s)) this.H[id] = { m: h.m, mn: h.mn, t: h.t, v: h.v, s: h.s };
       else { if (h.v || h.s) v++; delete this.H[id]; }
     }
-    this.LOG = []; guardar(H_KEY, this.H); guardar(LOG_KEY, this.LOG);
+    for (const h of Object.values(this.HO)) r += (h.c || 0) + (h.e || 0);
+    this.LOG = []; this.HO = {}; guardar(H_KEY, this.H); guardar(LOG_KEY, this.LOG); guardar(HO_KEY, this.HO);
     return { respostas_apagadas: r, votos_apagados: v };
   },
   async desempenho() {
@@ -319,7 +384,8 @@ const local = {
       por_materia, temas, por_dia: [...dias.values()].sort((a, b) => a.dia < b.dia ? -1 : 1),
       erradas_por_ultimo: vals.filter(([, h]) => h.u === 'e').map(([id]) => id),
       votos: { faceis: vals.filter(([, h]) => h.v === 'f').map(([id]) => id), dificeis: vals.filter(([, h]) => h.v === 'd').map(([id]) => id) },
-      gabarito_suspeito: vals.filter(([, h]) => h.s).map(([id]) => id) };
+      gabarito_suspeito: vals.filter(([, h]) => h.s).map(([id]) => id),
+      portugues_objetivo: this.objResumo() };
   }
 };
 
@@ -329,7 +395,9 @@ const banco = {
   responder: (q, resposta) => api.post('responder', { id: q.id, resposta }),
   votar: (q, dificuldade, suspeito) => api.post('votar', { id: q.id, dificuldade, suspeito }),
   resetar: apagarVotos => api.post('resetar', { confirmar: 'APAGAR', votos: !!apagarVotos }),
-  desempenho: () => api.get('desempenho')
+  desempenho: () => api.get('desempenho'),
+  objetivas: p => api.get('objetivas', p),
+  responderObj: (q, resposta) => api.post('responder-objetiva', { id: q.id, resposta })
 };
 
 let dados = local, MODO = 'navegador';
@@ -459,12 +527,18 @@ function barra(rotulo, sub, partes, valor, tip) {
   return `<div class="bar" data-tip="${esc(tip)}" tabindex="0"><span class="rot">${esc(rotulo)}${sub ? `<small>${esc(sub)}</small>` : ''}</span><span class="val">${valor}</span><div class="trilho">${t}</div></div>`;
 }
 const vazio = txt => `<p class="vazio">${esc(txt)}</p>`;
+function painelObjetivo() {
+  const po = DES && DES.portugues_objetivo; if (!po || !po.tentativas) return '';
+  const leg = '<p class="leg"><span><i style="background:var(--sc)"></i>certas</span><span><i style="background:var(--se)"></i>erradas</span></p>';
+  const linhas = po.por_tema.map(t => barra(t.tema, `${t.tentativas} ${t.tentativas === 1 ? 'tentativa' : 'tentativas'}`, [{ c: 'c', w: t.certas / t.tentativas * 100 }, { c: 'e', w: t.erradas / t.tentativas * 100 }], `${pct(t.certas / t.tentativas)}% <small>de acerto</small>`, `${t.tema}: ${t.certas} certas e ${t.erradas} erradas`)).join('');
+  return `<section class="painel full"><h3>Português objetivo</h3><p class="nota">${po.certas} acertos em ${po.tentativas} tentativas (${pct(po.certas / po.tentativas)}%). Temas com mais erros primeiro.</p>${leg}<div class="bars cols">${linhas}</div></section>`;
+}
 
 async function renderDesempenho() {
   const alvo = $('dash'); alvo.innerHTML = '<p class="aviso">Calculando…</p>';
   try { DES = await dados.desempenho(); } catch (e) { alvo.innerHTML = `<p class="aviso">Não consegui calcular o desempenho (${esc(e.message)}).</p>`; return; }
   const t = DES.totais, temas = DES.temas || [];
-  if (!t.tentativas) { alvo.innerHTML = '<h2>Seu desempenho</h2><p class="aviso">Responda algumas questões e volte aqui: o painel mostra onde você mais erra, onde mais acerta e o que marcou como difícil.</p>' + exportar() + zonaReset(); ligarExport(); return; }
+  if (!t.tentativas) { const po = painelObjetivo(); alvo.innerHTML = '<h2>Seu desempenho</h2><p class="aviso">Responda algumas questões de Certo ou Errado e volte aqui: o painel mostra onde você mais erra, onde mais acerta e o que marcou como difícil.</p>' + (po ? `<div class="paineis">${po}</div>` : '') + exportar() + zonaReset(); ligarExport(); return; }
   const tx = t.certas / t.tentativas;
   const com = temas.filter(x => x.tentativas > 0);
   const filtra = campo => { const base = com.filter(x => x[campo] > 0), dois = base.filter(x => x.tentativas >= 2); return dois.length ? [dois, 2] : [base, 1]; };
@@ -503,6 +577,7 @@ async function renderDesempenho() {
       <section class="painel"><h3>O que você acha difícil</h3><p class="nota">Temas com mais votos “Difícil” depois de responder.</p><div class="bars">${dif.length ? dif.map(x => barra(x.tema, x.materia, [{ c: 'n', w: x.votos_dificil / maxDif * 100 }], `${x.votos_dificil} <small>${x.votos_dificil === 1 ? 'voto' : 'votos'}</small>`, `${x.tema}: ${x.votos_dificil} votos difícil, ${x.erradas} erradas`)).join('') : vazio('Você ainda não votou nenhum item como difícil.')}</div></section>
       <section class="painel"><h3>Seus últimos 30 dias</h3>${legenda}<div class="dias" role="img" aria-label="Itens respondidos por dia nos últimos 30 dias">${colunas}</div><div class="eixo" aria-hidden="true">${eixo}</div></section>
       <section class="painel full"><h3>Acertos por matéria</h3>${legenda}<div class="bars cols">${materias}</div></section>
+      ${painelObjetivo()}
     </div>
     <details class="mais-info"><summary>Ver a tabela completa por tema</summary><div class="tabela"><table><thead><tr><th>Tema</th><th>Matéria</th><th class="nm">Tentativas</th><th class="nm">Certas</th><th class="nm">Erradas</th><th class="nm">Erro</th><th class="nm">Fácil</th><th class="nm">Difícil</th></tr></thead><tbody>${temas.map(x => `<tr><td>${esc(x.tema)}</td><td>${esc(x.materia)}</td><td class="nm">${x.tentativas}</td><td class="nm">${x.certas}</td><td class="nm">${x.erradas}</td><td class="nm">${x.tentativas ? pct(x.erradas / x.tentativas) + '%' : '–'}</td><td class="nm">${x.votos_facil}</td><td class="nm">${x.votos_dificil}</td></tr>`).join('')}</tbody></table></div></details>
     ${(DES.gabarito_suspeito || []).length ? `<p class="hint">Gabarito suspeito marcado em: ${DES.gabarito_suspeito.map(esc).join(', ')}. Mande essa lista quando pedir o próximo lote.</p>` : ''}
@@ -516,7 +591,7 @@ function zonaReset() {
   return `<section class="reset" aria-label="Resetar desempenho">
     <button class="act perigo" id="reset-abrir" aria-expanded="false" aria-controls="reset-conf">Resetar desempenho</button>
     <div id="reset-conf" class="reset-conf" hidden>
-      <p><b>Apagar todo o seu histórico de respostas?</b> O painel volta a zero ${MODO === 'banco' ? 'em todos os aparelhos' : 'neste navegador'}. As questões continuam. Não dá para desfazer.</p>
+      <p><b>Apagar todo o seu histórico de respostas, inclusive do Português objetivo?</b> O painel volta a zero ${MODO === 'banco' ? 'em todos os aparelhos' : 'neste navegador'}. As questões continuam. Não dá para desfazer.</p>
       <label class="chk"><input type="checkbox" id="reset-votos"> Apagar também os votos Fácil/Difícil e as marcas de gabarito suspeito</label>
       <div class="acts"><button class="act perigo forte" id="reset-ok">Apagar desempenho</button><button class="act" id="reset-nao">Cancelar</button></div>
       <p class="nota" id="reset-msg" role="status"></p>
@@ -532,7 +607,7 @@ function ligarReset() {
     const b = ev.currentTarget; b.disabled = true; $('reset-msg').textContent = 'Apagando…';
     try {
       const r = await dados.resetar($('reset-votos').checked);
-      MATERIAS = await dados.materias(); await abrirAba(S.aba); await renderDesempenho();
+      MATERIAS = await dados.materias(); O.iniciado = false; await abrirAba(S.aba); await renderDesempenho();
       $('dash').insertAdjacentHTML('afterbegin', `<p class="aviso ok-msg" role="status">Desempenho zerado: ${r.respostas_apagadas} ${r.respostas_apagadas === 1 ? 'resposta apagada' : 'respostas apagadas'}${r.votos_apagados ? ` e ${r.votos_apagados} ${r.votos_apagados === 1 ? 'voto' : 'votos'}` : ''}.</p>`);
     } catch (e) { b.disabled = false; $('reset-msg').textContent = 'Não consegui apagar: ' + e.message; }
   };
@@ -550,15 +625,110 @@ $('dash').addEventListener('pointerleave', () => { tip.hidden = true; });
 $('dash').addEventListener('focusin', ev => { const el = ev.target.closest('[data-tip]'); if (el) { const r = el.getBoundingClientRect(); mostrarTip(el, r.left + r.width / 2, r.top); } });
 $('dash').addEventListener('focusout', () => { tip.hidden = true; });
 
+/* ============ Português objetivo ============ */
+const O = { tema: 'todos', seed: '', fila: [], total: 0, pos: 0, temas: [], resp: {}, sessao: { c: 0, e: 0, seq: 0, melhor: 0 }, carregando: null, iniciado: false };
+const LETRAS = 'ABCDE';
+function renderObTemas() {
+  const tot = O.temas.reduce((s, t) => s + t.total, 0), erros = O.temas.reduce((s, t) => s + (t.erradas_agora || 0), 0);
+  const chip = (v, rot, n) => `<button class="chip" data-t="${esc(v)}" aria-pressed="${O.tema === v}">${esc(rot)} <span>${n}</span></button>`;
+  $('ob-temas').innerHTML = chip('todos', 'Todos', tot) + O.temas.map(t => chip(t.tema, t.tema, t.total)).join('') + chip('erros', 'Meus erros', erros);
+}
+function renderObPlacar() {
+  const s = O.sessao, t = O.temas.find(x => x.tema === O.tema);
+  const geral = t && t.tentativas ? `<span>No geral, neste tema: <b>${pct(t.certas / t.tentativas)}%</b> de acerto em ${t.tentativas} ${t.tentativas === 1 ? 'tentativa' : 'tentativas'}</span>` : '';
+  $('ob-placar').innerHTML = `<span>Nesta rodada: <b>${s.c}</b> ${s.c === 1 ? 'acerto' : 'acertos'} · <b>${s.e}</b> ${s.e === 1 ? 'erro' : 'erros'}</span><span>Sequência: <b>${s.seq}</b> (melhor ${s.melhor})</span>${geral}`;
+}
+function carregarOb() {
+  if (O.carregando) return O.carregando;
+  O.carregando = dados.objetivas({ tema: O.tema, seed: O.seed, offset: O.fila.length, limite: 20 })
+    .then(r => { O.total = r.total; O.fila.push(...r.itens); if (r.temas) O.temas = r.temas; })
+    .finally(() => { O.carregando = null; });
+  return O.carregando;
+}
+async function abrirTema(t) {
+  O.tema = t; O.seed = Math.random().toString(36).slice(2, 8); O.fila = []; O.total = 0; O.pos = 0; O.resp = {}; O.sessao = { c: 0, e: 0, seq: 0, melhor: 0 };
+  guardar('simulado-prf-ob-tema', t);
+  $('ob-card').innerHTML = '<p class="aviso">Carregando…</p>';
+  try { await carregarOb(); } catch (e) { $('ob-card').innerHTML = `<p class="aviso">Não consegui carregar as questões (${esc(e.message)}).</p>`; return; }
+  if (!O.total && t !== 'todos' && t !== 'erros' && !O.temas.some(x => x.tema === t)) return abrirTema('todos');
+  renderObTemas(); renderOb();
+}
+function renderOb(foco) {
+  const alvo = $('ob-card');
+  renderObPlacar();
+  if (!O.total) { alvo.innerHTML = `<p class="aviso">${O.tema === 'erros' ? 'Nenhum erro para revisar. Quando você errar uma questão, ela aparece aqui.' : 'Nenhuma questão neste tema.'}</p>`; return; }
+  if (O.pos >= O.total) {
+    const s = O.sessao, n = s.c + s.e, erros = O.temas.reduce((x, t) => x + (t.erradas_agora || 0), 0);
+    alvo.innerHTML = `<div class="q oq fim"><h3>Fim da rodada</h3><p>Você acertou <b>${s.c}</b> de ${n} (${n ? pct(s.c / n) : 0}%). Melhor sequência: ${s.melhor}.</p>
+      <div class="acts"><button class="act forte" data-acao="nova">Nova rodada</button>${erros ? `<button class="act" data-acao="erros">Revisar meus erros (${erros})</button>` : ''}</div></div>`;
+    if (foco) alvo.querySelector('.act').focus({ preventScroll: true });
+    return;
+  }
+  const q = O.fila[O.pos];
+  if (!q) { alvo.innerHTML = '<p class="aviso">Carregando…</p>'; carregarOb().then(() => renderOb(foco)).catch(e => { alvo.innerHTML = `<p class="aviso">Não consegui carregar (${esc(e.message)}).</p>`; }); return; }
+  const r = O.resp[q.id], ok = r === q.gabarito;
+  const alts = q.alternativas.map((a, i) => {
+    const L = LETRAS[i]; let cls = 'alt', mk = '';
+    if (r) { if (L === q.gabarito) { cls += ' certa'; mk = '<span class="mk" aria-hidden="true">✓</span>'; } else if (L === r) { cls += ' errada'; mk = '<span class="mk" aria-hidden="true">✗</span>'; } else cls += ' apagada'; }
+    const rotulo = r ? (L === q.gabarito ? ' (correta)' : L === r ? ' (sua resposta)' : '') : '';
+    return `<button class="${cls}" data-l="${L}" ${r ? 'disabled' : ''} aria-label="${L}: ${esc(a)}${rotulo}"><span class="lt" aria-hidden="true">${L}</span><span class="at">${esc(a)}</span>${mk}</button>`;
+  }).join('');
+  const e = q.explicacao || {};
+  const exp = r ? `<div class="exp ${ok ? 'g' : ''}"><p><b>${ok ? 'Isso!' : `Resposta: ${q.gabarito}.`}</b> ${esc(e.porque)}</p>${e.dica ? `<p class="dica"><b>Dica:</b> ${esc(e.dica)}</p>` : ''}</div>` : '';
+  alvo.innerHTML = `<article class="q oq ${r ? (ok ? 'ok' : 'err') : ''}" data-id="${esc(q.id)}">
+    <div class="qh"><span class="num">${O.pos + 1}</span><span>de ${O.total} · ${esc(q.tema)}</span>${r ? `<span class="st">${ok ? 'Acertou' : 'Errou'}</span>` : ''}</div>
+    <p class="en" id="oq-en" tabindex="-1">${esc(q.enunciado)}</p>
+    <div class="alts" role="group" aria-label="Alternativas">${alts}</div>
+    <div aria-live="polite">${exp}</div>
+    ${r ? `<div class="ob-acts"><button class="act forte" id="ob-prox">${O.pos + 1 < O.total ? 'Próxima' : 'Ver resultado'}</button></div>` : ''}
+  </article>`;
+  if (foco === 'en') $('oq-en').focus({ preventScroll: true });
+  if (foco === 'prox' && $('ob-prox')) $('ob-prox').focus({ preventScroll: true });
+}
+function responderOb(L) {
+  const q = O.fila[O.pos]; if (!q || O.resp[q.id]) return;
+  O.resp[q.id] = L; const ok = L === q.gabarito, s = O.sessao;
+  if (ok) { s.c++; s.seq++; s.melhor = Math.max(s.melhor, s.seq); } else { s.e++; s.seq = 0; }
+  const t = O.temas.find(x => x.tema === q.tema);
+  if (t) { t.tentativas++; if (ok) t.certas++; if (!ok && q.ultimo_acerto !== false) t.erradas_agora = (t.erradas_agora || 0) + 1; if (ok && q.ultimo_acerto === false) t.erradas_agora = Math.max(0, (t.erradas_agora || 0) - 1); }
+  q.ultimo_acerto = ok;
+  renderOb('prox'); renderObTemas();
+  dados.responderObj(q, L).catch(() => { $('ob-placar').insertAdjacentHTML('beforeend', '<span>Não consegui salvar a última resposta.</span>'); });
+}
+function proximaOb() {
+  const q = O.fila[O.pos]; if (!q || !O.resp[q.id]) return;
+  O.pos++;
+  if (O.fila.length - O.pos < 5 && O.fila.length < O.total) carregarOb().catch(() => {});
+  renderOb('en');
+  const top = $('ob-card').getBoundingClientRect().top; if (top < 0) $('ob-card').scrollIntoView({ block: 'start' });
+}
+$('ob-temas').addEventListener('click', ev => { const c = ev.target.closest('.chip'); if (c) abrirTema(c.dataset.t); });
+$('ob-card').addEventListener('click', ev => {
+  const b = ev.target.closest('.alt'); if (b && !b.disabled) { responderOb(b.dataset.l); return; }
+  if (ev.target.closest('#ob-prox')) { proximaOb(); return; }
+  const a = ev.target.closest('[data-acao]'); if (a) abrirTema(a.dataset.acao === 'erros' ? 'erros' : O.tema);
+});
+document.addEventListener('keydown', ev => {
+  if ($('v-objetivo').hidden || ev.ctrlKey || ev.metaKey || ev.altKey || ev.target.closest('input, textarea, select')) return;
+  const q = O.fila[O.pos]; if (!q) return;
+  const k = ev.key.toUpperCase(), n = q.alternativas.length;
+  let L = null;
+  if (/^[A-E]$/.test(k) && LETRAS.indexOf(k) < n) L = k; else if (/^[1-5]$/.test(k) && Number(k) <= n) L = LETRAS[Number(k) - 1];
+  if (L && !O.resp[q.id]) { ev.preventDefault(); responderOb(L); }
+  else if ((ev.key === 'Enter' || ev.key === 'ArrowRight') && O.resp[q.id] && !ev.target.closest('button')) { ev.preventDefault(); proximaOb(); }
+});
+
 /* ============ Navegação ============ */
-const VIEWS = ['questoes', 'cartao', 'desempenho'];
+const VIEWS = ['questoes', 'objetivo', 'cartao', 'desempenho'];
 function mostrarView() {
   const v = VIEWS.includes(location.hash.slice(1)) ? location.hash.slice(1) : 'questoes';
   VIEWS.forEach(n => { $('v-' + n).hidden = n !== v; });
+  document.body.dataset.view = v;
   document.querySelectorAll('.menu a').forEach(a => { if (a.dataset.v === v) a.setAttribute('aria-current', 'page'); else a.removeAttribute('aria-current'); });
   tip.hidden = true;
   if (v === 'desempenho') renderDesempenho();
   if (v === 'cartao') renderCartao();
+  if (v === 'objetivo' && !O.iniciado) { O.iniciado = true; abrirTema(ler('simulado-prf-ob-tema', 'todos')); }
 }
 addEventListener('hashchange', mostrarView);
 document.addEventListener('click', ev => { const b = ev.target.closest('[data-ir]'); if (b) { ev.preventDefault(); irPara(b.dataset.ir); scrollTo(0, 0); } });

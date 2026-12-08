@@ -12,7 +12,7 @@ export default async function handler(req, res) {
   if (!metodo(req, res, 'GET')) return;
   if (!sql) return semBanco(res);
   try {
-    const [totais, porMateria, temas, porDia, erradas, votos] = await Promise.all([
+    const [totais, porMateria, temas, porDia, erradas, votos, objetivas] = await Promise.all([
       sql`select (select count(*) from questoes)::int                          as questoes_no_banco,
                  (select count(distinct questao_id) from respostas)::int        as questoes_respondidas,
                  count(*)::int                                                   as tentativas,
@@ -56,7 +56,12 @@ export default async function handler(req, res) {
           where respondida_em > now() - interval '30 days'
           group by 1 order by 1`,
       sql`select questao_id from ultimo_resultado where acertou = false order by questao_id`,
-      sql`select questao_id, dificuldade, suspeito from votos order by questao_id`
+      sql`select questao_id, dificuldade, suspeito from votos order by questao_id`,
+      sql`select o.tema, count(r.id)::int as tentativas,
+                 count(r.id) filter (where r.acertou)::int as certas,
+                 count(r.id) filter (where not r.acertou)::int as erradas
+          from objetivas o join respostas_obj r on r.objetiva_id = o.id
+          group by o.tema order by 4 desc, 1`
     ]);
 
     const temasCalc = temas.map(t => ({
@@ -79,7 +84,12 @@ export default async function handler(req, res) {
         faceis: votos.filter(v => v.dificuldade === 'f').map(v => v.questao_id),
         dificeis: votos.filter(v => v.dificuldade === 'd').map(v => v.questao_id)
       },
-      gabarito_suspeito: votos.filter(v => v.suspeito).map(v => v.questao_id)
+      gabarito_suspeito: votos.filter(v => v.suspeito).map(v => v.questao_id),
+      portugues_objetivo: {
+        tentativas: objetivas.reduce((s, t) => s + t.tentativas, 0),
+        certas: objetivas.reduce((s, t) => s + t.certas, 0),
+        por_tema: objetivas
+      }
     });
   } catch (e) {
     falha(res, e);

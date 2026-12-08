@@ -4,12 +4,13 @@
 // O que faz, nesta ordem:
 //   1. confere todos os arquivos de questoes/ (se algum item estiver com problema, não grava nada e a publicação falha);
 //   2. cria as tabelas que faltarem (db/schema.sql, que nunca apaga nada);
-//   3. grava as questões novas e atualiza as que foram corrigidas nos arquivos.
+//   3. grava as questões novas e atualiza as que foram corrigidas nos arquivos;
+//   4. faz o mesmo com as questões de Português objetivo (pasta objetivas/).
 // Nunca apaga questões, respostas nem votos.
 //
 // Só mexe no banco na publicação de produção (VERCEL_ENV=production) ou com SINCRONIZAR=1.
 // O endereço do banco vem das variáveis de ambiente da Vercel e nunca aparece no log.
-import { readFile } from 'node:fs/promises';
+import { readFile, readdir } from 'node:fs/promises';
 
 const RAIZ = new URL('..', import.meta.url);
 const ID_VALIDO = /^[a-z]{3}-\d{4}$/;
@@ -42,6 +43,26 @@ async function main() {
     });
     lotes.push({ slug: m.slug, itens });
   }
+  // Português objetivo (objetivas/*.json): múltipla escolha, gabarito de A a E.
+  const objetivas = [];
+  let arquivosObj = [];
+  try { arquivosObj = (await readdir(new URL('objetivas/', RAIZ))).filter(n => n.endsWith('.json')).sort(); } catch { /* pasta opcional */ }
+  for (const arquivo of arquivosObj) {
+    const itens = await lerJson('objetivas/' + arquivo);
+    if (!Array.isArray(itens)) { problemas.push(`objetivas/${arquivo}: não é uma lista`); continue; }
+    itens.forEach((q, i) => {
+      const id = q && String(q.id), alts = q && q.alternativas, letras = 'ABCDE'.slice(0, Array.isArray(alts) ? alts.length : 0);
+      if (!q || !ID_VALIDO.test(id)) problemas.push(`objetivas/${arquivo}, item ${i}: id inválido`);
+      else if (vistos.has(id)) problemas.push(`${id}: id repetido`);
+      else if (!q.tema || !q.enunciado) problemas.push(`${id}: falta tema ou enunciado`);
+      else if (!Array.isArray(alts) || alts.length < 4 || alts.length > 5 || alts.some(a => !String(a || '').trim()) || new Set(alts).size !== alts.length) problemas.push(`${id}: precisa de 4 ou 5 alternativas distintas`);
+      else if (!letras.includes(q.gabarito)) problemas.push(`${id}: gabarito fora das alternativas`);
+      else if (!q.explicacao || !q.explicacao.porque) problemas.push(`${id}: falta a explicação`);
+      if (id) vistos.add(id);
+    });
+    objetivas.push(...itens);
+  }
+
   if (problemas.length) {
     console.error('[banco] Questões com problema; nada foi gravado e a publicação foi interrompida:\n  ' + problemas.slice(0, 40).join('\n  '));
     process.exit(1);
@@ -81,6 +102,24 @@ async function main() {
     if (n || a) console.log(`[banco] ${slug}: ${n} novas, ${a} corrigidas.`);
   }
   console.log(`[banco] Pronto: ${total} questões nos arquivos; ${novas} novas, ${atualizadas} corrigidas, ${total - novas - atualizadas} sem mudança.`);
+
+  // 4. Português objetivo, com a mesma lógica: insere novas e atualiza as corrigidas.
+  if (objetivas.length) {
+    const linhas = await sql`
+      insert into objetivas as o (id, tema, enunciado, alternativas, gabarito, explicacao, lote)
+      select x.id, x.tema, x.enunciado, x.alternativas, x.gabarito, x.explicacao, coalesce(x.lote, 1)
+      from jsonb_to_recordset(${JSON.stringify(objetivas)}::jsonb) as x(
+        id text, tema text, enunciado text, alternativas jsonb, gabarito text, explicacao jsonb, lote int)
+      on conflict (id) do update set
+        tema = excluded.tema, enunciado = excluded.enunciado, alternativas = excluded.alternativas,
+        gabarito = excluded.gabarito, explicacao = excluded.explicacao, lote = excluded.lote
+      where (o.tema, o.enunciado, o.alternativas, o.gabarito, o.explicacao, o.lote)
+            is distinct from
+            (excluded.tema, excluded.enunciado, excluded.alternativas, excluded.gabarito, excluded.explicacao, excluded.lote)
+      returning (xmax = 0) as nova`;
+    const n = linhas.filter(l => l.nova).length;
+    console.log(`[banco] Português objetivo: ${objetivas.length} questões nos arquivos; ${n} novas, ${linhas.length - n} corrigidas.`);
+  }
 }
 
 main().catch(e => {
