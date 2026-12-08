@@ -1,8 +1,8 @@
 // Simulados no modo prova (Certo, Errado ou em branco; nota só no fim).
 // GET  /api/simulados                                  histórico: simulados recentes e itens para o roadmap
-// GET  /api/simulados?montar=<tipo>&alvo=<...>&seed=<texto>&foco=<tema|tema> monta uma prova nova
+// GET  /api/simulados?montar=<tipo>&alvo=<...>&seed=<texto>&foco=<JSON> monta uma prova nova
 //      tipo: completa (120 itens) | bloco (alvo I, II ou III) | materia (alvo = slug, 20 itens) | erros (até 30)
-//      foco: temas de Português (Certo/Errado) ligados aos temas fracos da Stamina; entram primeiro.
+//      foco: lista JSON de pares [matéria, tema] do Certo/Errado ligados aos temas fracos da Stamina; entram primeiro.
 // POST /api/simulados  { tipo, alvo, duracao_s, respostas: [{ id, r: "C" | "E" | "B" }] }  entrega a prova
 import { sql, json, semBanco, falha, ID_VALIDO } from './_db.js';
 
@@ -35,31 +35,35 @@ async function montar(req, res) {
   const tipo = String(req.query.montar || '');
   const alvo = String(req.query.alvo || '').slice(0, 40);
   const seed = String(req.query.seed || '0').slice(0, 40);
-  const foco = String(req.query.foco || '').split('|').map(t => t.trim().slice(0, 60)).filter(Boolean).slice(0, 20);
+  let foco = [];
+  try {
+    const f = JSON.parse(String(req.query.foco || '[]'));
+    if (Array.isArray(f)) foco = f.filter(x => Array.isArray(x) && x.length === 2).slice(0, 80).map(([m, t]) => [String(m).slice(0, 40), String(t).slice(0, 60)]);
+  } catch { /* foco inválido: monta sem foco */ }
   const p = plano(tipo, alvo);
   if (!p) return json(res, 400, { erro: 'Tipo de simulado inválido.' });
   const erros = tipo === 'erros';
   // Prioridade dentro de cada matéria: nunca respondidos, depois errados da última vez, depois o resto;
-  // em cada grupo, os itens de Português dos temas em foco (um texto conta se algum item dele está em foco).
+  // em cada grupo, os itens dos temas em foco (um texto conta se algum item dele está em foco).
   // Itens do mesmo texto ficam juntos na ordem, para a prova não pular de texto em texto. Numa matéria que
   // mistura itens com e sem texto, a cota de itens com texto é FRACAO_TEXTO; se só tem itens com texto, todos são.
   const itens = await sql`
     with p as (select * from json_to_recordset(${JSON.stringify(p)}::json) as x(materia text, n int)),
     u as (select distinct on (questao_id) questao_id, acertou from respostas order by questao_id, respondida_em desc),
-    f as (select distinct json_array_elements_text(${JSON.stringify(foco)}::json) as tema),
+    f as (select distinct x->>0 as materia, x->>1 as tema from json_array_elements(${JSON.stringify(foco)}::json) as x),
     b as (
       select q.id, q.materia, m.nome as materia_nome, m.bloco, q.tema, q.ref, q.texto, q.enunciado, q.gabarito,
              q.mecanica, q.explicacao, v.dificuldade, coalesce(v.suspeito, false) as suspeito, p.n,
              nullif(q.texto, '') is not null as tem_texto,
              case when u.questao_id is null then 0 when u.acertou = false then 1 else 2 end as grupo,
-             bool_or(q.materia = 'portugues' and f.tema is not null)
+             bool_or(f.tema is not null)
                over (partition by q.materia, coalesce(nullif(q.texto, ''), q.id)) as em_foco
       from questoes q
       join p on p.materia = q.materia
       join materias m on m.slug = q.materia
       left join u on u.questao_id = q.id
       left join votos v on v.questao_id = q.id
-      left join f on f.tema = q.tema
+      left join f on f.materia = q.materia and f.tema = q.tema
       where not ${erros}::boolean or u.acertou = false),
     c as (
       select b.*,

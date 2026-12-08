@@ -1,0 +1,122 @@
+[
+ {
+  "id": "opp-0001",
+  "tema": "Prisão em flagrante",
+  "enunciado": "Pelo art. 301 do CPP, qualquer do povo ___ e as autoridades policiais e seus agentes ___ prender quem esteja em flagrante delito.",
+  "alternativas": [
+   "deverá / poderão",
+   "poderá / deverão",
+   "deverá / deverão",
+   "poderá / poderão"
+  ],
+  "gabarito": "B",
+  "explicacao": {
+   "regra": "Flagrante facultativo: qualquer pessoa pode prender. Flagrante obrigatório: a polícia deve prender.",
+   "porque": "O cidadão pode (faculdade); o policial deve (dever funcional).",
+   "alternativas": {
+    "A": "Inverteu: o cidadão não é obrigado, e a polícia não tem mera faculdade.",
+    "C": "O cidadão não tem o dever de prender.",
+    "D": "Para a polícia, prender em flagrante é dever, não faculdade."
+   },
+   "dica": "Povo PODE, polícia DEVE.",
+   "exemplo": "Se o policial deixa de prender em flagrante por interesse pessoal, pode responder por prevaricação."
+  },
+  "lote": 1
+ },
+ {
+  "id": "opp-0002",
+  "tema": "Inquérito policial",
+  "enunciado": "O inquérito policial é um procedimento:",
+  "alternativas": [
+   "judicial e com contraditório pleno",
+   "indispensável para oferecer a denúncia",
+   "administrativo, inquisitivo e dispensável",
+   "conduzido pelo juiz"
+  ],
+  "gabarito": "C",
+  "explicacao": {
+   "regra": "O inquérito é procedimento administrativo, presidido pelo delegado, inquisitivo (sem contraditório pleno), escrito, sigiloso quando necessário e dispensável: o MP pode denunciar com outras provas.",
+   "porque": "É administrativo (não judicial), inquisitivo e dispensável se o MP já tiver elementos.",
+   "alternativas": {
+    "A": "É administrativo, e o contraditório pleno é próprio do processo, não do inquérito.",
+    "B": "É dispensável: a denúncia pode se basear em outras peças de informação.",
+    "D": "Quem preside é o delegado de polícia."
+   },
+   "dica": "IP: administrativo, inquisitivo, escrito, sigiloso, dispensável, indisponível (o delegado não arquiva).",
+   "exemplo": "O delegado não pode arquivar o inquérito."
+  },
+  "lote": 1
+ },
+ {
+  "id": "opp-0003",
+  "tema": "Prisão em flagrante",
+  "enunciado": "Recebido o auto de prisão em flagrante, o juiz deve fazer a audiência de custódia em até:",
+  "alternativas": [
+   "24 horas da prisão",
+   "48 horas da prisão",
+   "72 horas da prisão",
+   "5 dias da prisão"
+  ],
+  "gabarito": "A",
+  "explicacao": {
+   "regra": "Pelo art. 310 do CPP, o juiz promove a audiência de custódia em até 24 horas após a prisão, com o preso, o advogado ou defensor e o MP.",
+   "porque": "O prazo legal é de até 24 horas.",
+   "alternativas": {
+    "B": "Quarenta e oito horas excede o prazo legal.",
+    "C": "Setenta e duas horas também excede.",
+    "D": "Cinco dias é prazo de outros atos, não da custódia."
+   },
+   "dica": "Custódia: 24 horas. Nota de culpa ao preso: também em 24 horas.",
+   "exemplo": "Na audiência, o juiz relaxa a prisão ilegal, converte em preventiva ou concede liberdade provisória."
+  },
+  "lote": 1
+ },
+ {
+  "id": "opp-0004",
+  "tema": "Ação penal",
+  "enunciado": "A ação penal pública incondicionada é promovida:",
+  "alternativas": [
+   "pelo ofendido, por queixa",
+   "pelo delegado, por portaria",
+   "pelo juiz, de ofício",
+   "pelo Ministério Público, por denúncia"
+  ],
+  "gabarito": "D",
+  "explicacao": {
+   "regra": "Ação pública (incondicionada ou condicionada à representação) é do MP, por denúncia. Ação privada é do ofendido, por queixa-crime.",
+   "porque": "Pública incondicionada: o MP denuncia sem depender de ninguém.",
+   "alternativas": {
+    "A": "Queixa do ofendido é a ação penal privada.",
+    "B": "Portaria do delegado instaura inquérito, não ação penal.",
+    "C": "O juiz não inicia ação penal: sistema acusatório."
+   },
+   "dica": "Pública = MP + denúncia. Privada = vítima + queixa.",
+   "exemplo": "Se o MP fica inerte no prazo, o ofendido pode propor ação privada subsidiária da pública."
+  },
+  "lote": 1
+ },
+ {
+  "id": "opp-0005",
+  "tema": "Provas",
+  "enunciado": "As provas obtidas por meios ilícitos, segundo o art. 157 do CPP, são:",
+  "alternativas": [
+   "válidas, se forem úteis para condenar",
+   "inadmissíveis e devem ser desentranhadas do processo",
+   "válidas só contra o réu",
+   "nulas apenas se a defesa pedir"
+  ],
+  "gabarito": "B",
+  "explicacao": {
+   "regra": "Provas ilícitas (que violam normas constitucionais ou legais) são inadmissíveis e devem ser desentranhadas. As derivadas delas também, salvo quando não houver nexo ou puderem ser obtidas por fonte independente.",
+   "porque": "O art. 157 manda desentranhar a prova ilícita do processo.",
+   "alternativas": {
+    "A": "A utilidade não salva a prova ilícita.",
+    "C": "Não pode ser usada contra o réu; a favor do réu, a jurisprudência admite em casos excepcionais.",
+    "D": "A inadmissibilidade não depende de pedido."
+   },
+   "dica": "Prova ilícita: fora do processo, e as frutas da árvore envenenada também.",
+   "exemplo": "Uma confissão obtida sob tortura é ilícita, assim como o que se descobrir só por causa dela."
+  },
+  "lote": 1
+ }
+]

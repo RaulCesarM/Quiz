@@ -1,0 +1,122 @@
+[
+ {
+  "id": "oig-0001",
+  "tema": "Vocabulário",
+  "enunciado": "In English, the verb “pretend” means:",
+  "alternativas": [
+   "pretender",
+   "fingir",
+   "prender",
+   "apresentar"
+  ],
+  "gabarito": "B",
+  "explicacao": {
+   "regra": "“Pretend” é falso cognato: parece “pretender”, mas significa fingir. “Pretender” em inglês é “intend”.",
+   "porque": "“He pretended to be asleep” = ele fingiu estar dormindo.",
+   "alternativas": {
+    "A": "“Pretender” (ter a intenção) em inglês é “intend” ou “plan”.",
+    "C": "“Prender” é “arrest” (prender alguém) ou “fasten” (prender algo).",
+    "D": "“Apresentar” é “present” ou “introduce”."
+   },
+   "dica": "Falsos amigos: pretend = fingir; actually = na verdade; push = empurrar.",
+   "exemplo": "The suspect pretended not to understand the officer."
+  },
+  "lote": 1
+ },
+ {
+  "id": "oig-0002",
+  "tema": "Conectivos",
+  "enunciado": "The connector “however” expresses:",
+  "alternativas": [
+   "cause",
+   "addition",
+   "contrast",
+   "conclusion"
+  ],
+  "gabarito": "C",
+  "explicacao": {
+   "regra": "Conectivos de contraste: however, but, yet, nevertheless, although. Causa: because, since. Adição: moreover, in addition. Conclusão: therefore, thus.",
+   "porque": "“However” = porém, no entanto: indica contraste com o que veio antes.",
+   "alternativas": {
+    "A": "Causa seria because, since, as.",
+    "B": "Adição seria moreover, furthermore, in addition.",
+    "D": "Conclusão seria therefore, thus, hence."
+   },
+   "dica": "However = porém (contraste).",
+   "exemplo": "The road was clear; however, the driver slowed down."
+  },
+  "lote": 1
+ },
+ {
+  "id": "oig-0003",
+  "tema": "Vocabulário",
+  "enunciado": "A “speed bump” is a:",
+  "alternativas": [
+   "lombada",
+   "limite de velocidade",
+   "radar",
+   "acostamento"
+  ],
+  "gabarito": "A",
+  "explicacao": {
+   "regra": "Vocabulário de trânsito: speed bump = lombada; speed limit = limite de velocidade; speed camera = radar; shoulder = acostamento.",
+   "porque": "“Bump” é uma saliência: speed bump é a lombada que obriga a reduzir.",
+   "alternativas": {
+    "B": "Limite de velocidade é “speed limit”.",
+    "C": "Radar fixo é “speed camera”.",
+    "D": "Acostamento é “shoulder” (hard shoulder)."
+   },
+   "dica": "Bump = calombo. Speed bump = lombada.",
+   "exemplo": "Slow down: there is a speed bump ahead."
+  },
+  "lote": 1
+ },
+ {
+  "id": "oig-0004",
+  "tema": "Referência pronominal",
+  "enunciado": "In “The officers stopped the truck because it had no plates”, the pronoun “it” refers to:",
+  "alternativas": [
+   "the officers",
+   "the plates",
+   "the stop",
+   "the truck"
+  ],
+  "gabarito": "D",
+  "explicacao": {
+   "regra": "Pronome de referência retoma o termo compatível em número e sentido: “it” é singular e não humano.",
+   "porque": "Quem não tinha placas? O caminhão. “It” retoma “the truck”.",
+   "alternativas": {
+    "A": "“The officers” é plural e humano: seria retomado por “they”.",
+    "B": "“The plates” é plural: seria “they/them”.",
+    "C": "“Stop” aparece como verbo (stopped), não como nome a ser retomado."
+   },
+   "dica": "It = coisa no singular. They = plural (pessoas ou coisas).",
+   "exemplo": "The driver showed his license, but it was expired (it = the license)."
+  },
+  "lote": 1
+ },
+ {
+  "id": "oig-0005",
+  "tema": "Conectivos",
+  "enunciado": "The word “therefore” can be replaced, without change in meaning, by:",
+  "alternativas": [
+   "although",
+   "thus",
+   "unless",
+   "whereas"
+  ],
+  "gabarito": "B",
+  "explicacao": {
+   "regra": "Conectivos de conclusão: therefore, thus, hence, consequently, so.",
+   "porque": "“Therefore” e “thus” significam portanto: os dois introduzem conclusão.",
+   "alternativas": {
+    "A": "“Although” é concessivo (embora).",
+    "C": "“Unless” é condicional (a menos que).",
+    "D": "“Whereas” é de contraste (enquanto que)."
+   },
+   "dica": "Therefore = thus = hence = portanto.",
+   "exemplo": "The tire was bald; thus, the vehicle was held."
+  },
+  "lote": 1
+ }
+]

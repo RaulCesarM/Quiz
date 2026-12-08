@@ -3,11 +3,11 @@
 Site pessoal de estudo para a PRF, feito para o celular. O menu de baixo tem três partes:
 
 - **Início:** onde você está no roadmap e os dois modos de estudo.
-- **Stamina diária:** perguntas rápidas de Português (múltipla escolha), sem limite, com meta de 10 por dia. Responde, aprende com a explicação curta e vota Fácil ou Difícil. Tem duas abas: **Treinar** e **Desempenho**.
+- **Stamina diária:** perguntas rápidas de múltipla escolha, de todas as matérias, sem limite, com meta de 10 por dia e 10 segundos por pergunta. Responde, aprende com a explicação e vota Fácil ou Difícil. Tem duas abas: **Treinar** e **Desempenho**.
 - **Simulado PRF:** itens Certo/Errado no padrão Cebraspe, no modo prova: Certo, Errado ou em branco, cronômetro, cartão-resposta e nota só no fim (erro anula acerto). Tem três abas:
   - **Resolver:** prova completa (120 itens), um bloco inteiro, uma matéria (20 itens) ou **Refazer meus erros**.
   - **Roadmap:** seu nível, calculado só pelos simulados.
-  - **Desempenho:** nota de cada simulado, as matérias que mais tiram pontos e, em **Ver tudo**, os detalhes, o **Copiar desempenho** e o **Resetar desempenho**.
+  - **Desempenho:** nota de cada simulado, as matérias que mais tiram pontos e, em **Ver tudo**, os detalhes, o **Copiar desempenho** e o **Resetar desempenho do simulado**.
 
 As questões nunca são apagadas.
 
@@ -43,9 +43,14 @@ Rodar o `db/schema.sql` à mão não é mais necessário (o script faz isso), ma
 
 O histórico que estiver só no navegador não é copiado para o banco.
 
-## Stamina diária (Português objetivo)
+## Stamina diária
 
-Treino rápido de gramática em múltipla escolha, fora do padrão Cebraspe: uma questão por tela, correção na hora e explicação curta com uma dica. Há 100 questões, com mais peso em verbos e orações, e também figuras de linguagem, termos da oração, classes de palavras, concordância, regência e crase, pontuação, colocação pronominal, semântica e ortografia.
+Treino rápido em múltipla escolha, fora do padrão Cebraspe: uma questão por tela e correção na hora. Português tem 100 questões, com mais peso em verbos e orações, e também figuras de linguagem, termos da oração, classes de palavras, concordância, regência e crase, pontuação, colocação pronominal, semântica e ortografia. As outras 13 matérias começam com 5 questões cada, com os mesmos temas do Certo/Errado delas; os próximos lotes crescem conforme o seu desempenho.
+
+- Escolha a **Matéria** (ou **Todas misturadas**) e o **Tema**.
+- **10 segundos por pergunta:** uma barra verde fina enche em 10 segundos; sem resposta, a pergunta é pulada e volta numa próxima rodada (pulada não conta como erro). O tempo só corre com o app aberto na tela da Stamina e pode ser desligado na caixa logo abaixo dos seletores.
+- **A explicação ensina em camadas:** primeiro a resposta certa e o porquê; se você errou, por que a sua alternativa não serve; depois a **Regra**, um **Macete** curto e **Outro exemplo** da mesma regra. Em “Por que as outras estão erradas” ficam as demais alternativas.
+- **Errou? A pergunta volta** três perguntas depois, marcada como Revisão, para você tentar de novo com a explicação fresca.
 
 - Não há limite: responda quantas quiser. A meta de 10 por dia só conta para a sequência de dias; o Início mostra quantas você fez hoje e há quantos dias seguidos bate a meta.
 - **Desempenho da Stamina:**
@@ -53,28 +58,38 @@ Treino rápido de gramática em múltipla escolha, fora do padrão Cebraspe: uma
   - gráfico do progresso por semana (8), mês (6) ou dia (14), com certas e erradas e o % de acerto de cada período;
   - **Fácil × Difícil**, com os temas mais difíceis;
   - **O que vai para o simulado**;
-  - a lista de **Temas**, com acerto, votos, erros para revisar e o botão **Treinar**.
+  - **Por matéria**, com acerto, votos e o botão **Treinar**;
+  - a lista de **Temas** de cada matéria, com acerto, votos, erros para revisar e o botão **Treinar**;
+  - **Resetar desempenho da Stamina**, de uma matéria ou de todas.
 - O seletor **Tema** escolhe um tema só, **Meus erros** (as que você errou da última vez) ou **Difíceis** (as que você votou como difíceis).
 - Depois de responder, vote **Fácil** ou **Difícil** (e marque **Gabarito suspeito** se a resposta parecer errada). Os votos ficam no banco, como os do Certo/Errado.
 - Ordem de cada rodada: as que você nunca respondeu, depois as que errou da última vez, depois as votadas Difícil, depois o resto e, por último, as votadas Fácil.
 - No computador: teclas A a D (ou 1 a 4) respondem e Enter passa para a próxima.
 - Respostas e votos entram no painel de Desempenho e no **Copiar desempenho**.
-- **A Stamina guia o simulado.** Os três temas mais fracos da Stamina (erros para revisar e votos Difícil contam a favor, votos Fácil contra) fazem os itens Certo/Errado de Português ligados a eles entrarem primeiro nos simulados. Por exemplo, Verbos puxa Tempos e modos verbais, Vozes verbais e Concordância verbal; Regência e crase puxa Regência e Crase. A tabela completa está na skill do projeto. A aba Resolver avisa quais temas estão em foco.
-- Para ganhar mais questões, cole o **Copiar desempenho** (Simulado › Desempenho › Ver tudo) no chat do Claude. Ele leva a semana, o mês, os temas e o foco da Stamina; o próximo lote de Certo/Errado de Português reforça esses temas. A próxima bateria da Stamina é montada assim: 60% para os temas com mais erros e votos Difícil (retomando o ponto exato das questões que você marcou), 10% para os temas votados Fácil e 30% para os outros temas. As questões entram em `objetivas/portugues.json` e no banco no próximo `git push`.
+- **A Stamina guia o simulado.** Em cada matéria, os três temas mais fracos da Stamina (erros para revisar e votos Difícil contam a favor, votos Fácil contra) fazem os itens Certo/Errado da mesma matéria e do mesmo tema entrarem primeiro nos simulados. Em Português os nomes mudam: Verbos puxa Tempos e modos verbais, Vozes verbais e Concordância verbal; Regência e crase puxa Regência e Crase (a tabela completa está na skill do projeto). A aba Resolver avisa, em cada bloco, quais temas estão em foco.
+- Para ganhar mais questões, cole o **Copiar desempenho** (Simulado › Desempenho › Ver tudo) no chat do Claude. Ele leva a semana, o mês, os temas e o foco da Stamina; o próximo lote de Certo/Errado reforça esses temas. A próxima bateria da Stamina é montada assim: 60% para os temas com mais erros e votos Difícil (retomando o ponto exato das questões que você marcou), 10% para os temas votados Fácil e 30% para os outros temas. As questões entram em `objetivas/<matéria>.json` e no banco no próximo `git push`.
 
 ## Pedir mais questões
 
 1. Resolva, vote “Fácil” ou “Difícil” e marque “Gabarito suspeito” quando algo não bater.
 2. Em **Desempenho**, toque em **Copiar desempenho** e cole no chat do Claude.
-3. O Claude acrescenta o lote aos arquivos de `questoes/` (40% para temas que você errou ou votou difícil, 10% para os votados fácil e 50% pelo padrão da banca). No Português objetivo, que é treino, a conta é 60/10/30 (veja acima).
+3. O Claude acrescenta o lote aos arquivos de `questoes/` (40% para temas que você errou ou votou difícil, 10% para os votados fácil e 50% pelo padrão da banca). Na Stamina, que é treino, a conta é 60/10/30 (veja acima).
 4. Você faz `git add .`, `git commit -m "lote novo"` e `git push`. Pronto: a publicação grava o lote no banco.
 
 ## Se a publicação falhar
 
 O site continua na versão anterior. Abra a publicação na Vercel (**Deployments** → a última, com status de erro) e veja as linhas que começam com `[banco]`:
 
-- “Questões com problema; nada foi gravado”: algum item dos arquivos está incompleto. A mensagem diz qual.
+- “Questões com problema; nada foi gravado”: algum item dos arquivos está incompleto (na Stamina, por exemplo, falta explicar uma alternativa errada, ou o arquivo não tem o nome de uma matéria). A mensagem diz qual.
 - “Falha ao sincronizar”: o banco não respondeu. Tente publicar de novo mais tarde (na Vercel, **Redeploy**).
+
+## Resetar
+
+São dois resets separados, cada um com confirmação. Nenhum apaga questões.
+
+- **Resetar desempenho do simulado** (Simulado › Desempenho › Ver tudo): apaga os simulados entregues e as respostas Certo/Errado. Não mexe na Stamina.
+- **Resetar desempenho da Stamina** (Stamina › Desempenho): apaga as respostas da Stamina de uma matéria ou de todas. Não mexe nos simulados.
+- Nos dois, os votos Fácil/Difícil e as marcas de gabarito suspeito só são apagados se você marcar a caixa.
 
 ## Segurança
 
@@ -96,8 +111,8 @@ O site continua na versão anterior. Abra a publicação na Vercel (**Deployment
 
 - `index.html`: o site inteiro (HTML, CSS e JS).
 - `api/`: funções da Vercel (9 de 12 no plano Hobby): `simulados` (monta, entrega e lista os simulados), `materias`, `votar`, `desempenho`, `resetar`, `objetivas`, `responder-objetiva`, e `questoes` e `responder` (da tela antiga de questões, sem uso na tela nova).
-- `objetivas/portugues.json`: as questões de Português objetivo (múltipla escolha).
-- `vercel.json`: a cada publicação, monta a pasta `public/` (só `index.html` e `questoes/`, que é o que fica visível na internet) e roda a sincronização do banco; também faz a API rodar em São Paulo (`gru1`), na mesma região do banco.
+- `objetivas/`: as questões da Stamina, um JSON por matéria, com o mesmo nome do arquivo da matéria em `questoes/` (`portugues.json`, `transito.json`…).
+- `vercel.json`: a cada publicação, monta a pasta `public/` (só `index.html`, `questoes/` e `objetivas/`, que é o que fica visível na internet) e roda a sincronização do banco; também faz a API rodar em São Paulo (`gru1`), na mesma região do banco.
 - `db/schema.sql`: tabelas `materias`, `questoes`, `respostas` e `votos` (Certo/Errado), `simulados` e `simulado_itens` (provas entregues) e `objetivas`, `respostas_obj` e `votos_obj` (Stamina).
 - `questoes/`: um JSON por matéria e o `indice.json`. É a fonte das questões.
 - `ferramentas/`: `montar-site.mjs` (monta a pasta `public/` na publicação; ela não vai para o Git), `sincronizar.mjs` (atualiza o banco na publicação), `indexar.py` (valida os arquivos e refaz o índice) e `acrescentar.py` (junta um lote novo aos arquivos, sem apagar nada) e `repetidos.py` (aponta itens de um lote novo parecidos demais com os que já existem).

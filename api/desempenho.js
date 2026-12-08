@@ -13,7 +13,7 @@ export const REGRA_OBJ = {
   dificeis_e_erradas: 0.6,
   faceis: 0.1,
   outros_temas: 0.3,
-  observacao: 'Treino de Português: 60% das questões novas vão para os temas com mais erros e votos Difícil, retomando o ponto exato das questões votadas Difícil; 10% para temas votados Fácil; 30% para os outros temas e assuntos ainda não cobertos. Gabarito suspeito é conferido e corrigido no arquivo. Questões novas nunca apagam as existentes.'
+  observacao: 'Treino da Stamina (por matéria): 60% das perguntas novas vão para os temas com mais erros e votos Difícil, retomando o ponto exato das perguntas votadas Difícil; 10% para temas votados Fácil; 30% para os outros temas e assuntos ainda não cobertos. Gabarito suspeito é conferido e corrigido no arquivo. Questões novas nunca apagam as existentes.'
 };
 
 export default async function handler(req, res) {
@@ -66,22 +66,22 @@ export default async function handler(req, res) {
       sql`select questao_id from ultimo_resultado where acertou = false order by questao_id`,
       sql`select questao_id, dificuldade, suspeito from votos order by questao_id`,
       sql`with r as (
-            select o.tema, count(r.id)::int as tentativas,
+            select o.materia, o.tema, count(r.id)::int as tentativas,
                    count(r.id) filter (where r.acertou)::int as certas,
                    count(r.id) filter (where not r.acertou)::int as erradas
             from objetivas o join respostas_obj r on r.objetiva_id = o.id
-            group by o.tema),
+            group by o.materia, o.tema),
           v as (
-            select o.tema, count(*) filter (where v.dificuldade = 'f')::int as votos_facil,
+            select o.materia, o.tema, count(*) filter (where v.dificuldade = 'f')::int as votos_facil,
                    count(*) filter (where v.dificuldade = 'd')::int as votos_dificil
             from votos_obj v join objetivas o on o.id = v.objetiva_id
-            group by o.tema)
-          select coalesce(r.tema, v.tema) as tema,
+            group by o.materia, o.tema)
+          select coalesce(r.materia, v.materia) as materia, coalesce(r.tema, v.tema) as tema,
                  coalesce(r.tentativas, 0) as tentativas, coalesce(r.certas, 0) as certas, coalesce(r.erradas, 0) as erradas,
                  coalesce(v.votos_facil, 0) as votos_facil, coalesce(v.votos_dificil, 0) as votos_dificil
-          from r full join v on v.tema = r.tema
+          from r full join v on v.materia = r.materia and v.tema = r.tema
           where coalesce(r.tentativas, 0) > 0 or coalesce(v.votos_facil, 0) + coalesce(v.votos_dificil, 0) > 0
-          order by coalesce(r.erradas, 0) + coalesce(v.votos_dificil, 0) desc, coalesce(r.erradas, 0) desc, 1`,
+          order by coalesce(r.erradas, 0) + coalesce(v.votos_dificil, 0) desc, coalesce(r.erradas, 0) desc, 1, 2`,
       sql`select objetiva_id, dificuldade, suspeito from votos_obj order by objetiva_id`,
       sql`select objetiva_id from ultimo_obj where acertou = false order by objetiva_id`
     ]);
@@ -107,7 +107,7 @@ export default async function handler(req, res) {
         dificeis: votos.filter(v => v.dificuldade === 'd').map(v => v.questao_id)
       },
       gabarito_suspeito: votos.filter(v => v.suspeito).map(v => v.questao_id),
-      portugues_objetivo: {
+      stamina_detalhe: {
         regra_proxima_bateria: REGRA_OBJ,
         tentativas: objetivas.reduce((s, t) => s + t.tentativas, 0),
         certas: objetivas.reduce((s, t) => s + t.certas, 0),

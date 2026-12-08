@@ -12,4 +12,4 @@ let objetivas = [];
 try { objetivas = (await readdir(new URL('objetivas/', raiz))).filter(n => n.endsWith('.json')); } catch { /* pasta opcional */ }
 if (objetivas.length) await mkdir(new URL('objetivas/', destino), { recursive: true });
 for (const n of objetivas) await cp(new URL('objetivas/' + n, raiz), new URL('objetivas/' + n, destino));
-console.log(`[site] public/ montada: index.html, ${arquivos.length} arquivos de questões e ${objetivas.length} de Português objetivo.`);
+console.log(`[site] public/ montada: index.html, ${arquivos.length} arquivos de questões e ${objetivas.length} da Stamina.`);

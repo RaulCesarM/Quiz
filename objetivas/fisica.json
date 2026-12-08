@@ -1,0 +1,122 @@
+[
+ {
+  "id": "ofi-0001",
+  "tema": "Cinemática escalar",
+  "enunciado": "Uma velocidade de 72 km/h equivale a:",
+  "alternativas": [
+   "20 m/s",
+   "7,2 m/s",
+   "259,2 m/s",
+   "36 m/s"
+  ],
+  "gabarito": "A",
+  "explicacao": {
+   "regra": "Para passar de km/h para m/s, divide-se por 3,6; de m/s para km/h, multiplica-se por 3,6.",
+   "porque": "72 ÷ 3,6 = 20 m/s.",
+   "alternativas": {
+    "B": "Dividiu por 10 em vez de 3,6.",
+    "C": "Multiplicou por 3,6, que é a conversão de m/s para km/h.",
+    "D": "Dividiu por 2: não há essa conversão."
+   },
+   "dica": "km/h → m/s: ÷ 3,6 (o número diminui). m/s → km/h: × 3,6.",
+   "exemplo": "108 km/h = 30 m/s; 90 km/h = 25 m/s."
+  },
+  "lote": 1
+ },
+ {
+  "id": "ofi-0002",
+  "tema": "Cinemática escalar",
+  "enunciado": "Um carro percorre 150 km em 2 horas. Sua velocidade média é:",
+  "alternativas": [
+   "300 km/h",
+   "75 km/h",
+   "70 km/h",
+   "150 km/h"
+  ],
+  "gabarito": "B",
+  "explicacao": {
+   "regra": "Velocidade média = distância total ÷ tempo total.",
+   "porque": "150 km ÷ 2 h = 75 km/h.",
+   "alternativas": {
+    "A": "Multiplicou distância por tempo, em vez de dividir.",
+    "C": "Erro de conta: 150 ÷ 2 = 75.",
+    "D": "É a distância, não a velocidade."
+   },
+   "dica": "Vm = Δs ÷ Δt. Sempre total por total.",
+   "exemplo": "Ida a 60 km/h e volta a 40 km/h no mesmo trecho dão média de 48 km/h, não 50: conte o tempo total."
+  },
+  "lote": 1
+ },
+ {
+  "id": "ofi-0003",
+  "tema": "Leis de Newton",
+  "enunciado": "Numa freada brusca, o passageiro sem cinto é lançado para a frente por causa:",
+  "alternativas": [
+   "da ação e reação",
+   "da gravidade",
+   "da inércia",
+   "do atrito com o banco"
+  ],
+  "gabarito": "C",
+  "explicacao": {
+   "regra": "1ª lei de Newton (inércia): um corpo tende a manter seu estado de movimento se nenhuma força o obrigar a mudar.",
+   "porque": "O carro freia, mas o corpo do passageiro tende a continuar na mesma velocidade: é a inércia que o joga para a frente. O cinto aplica a força que o faz parar junto com o carro.",
+   "alternativas": {
+    "A": "Ação e reação (3ª lei) fala de forças entre dois corpos, como o pneu empurrando o chão.",
+    "B": "A gravidade puxa para baixo, não para a frente.",
+    "D": "O atrito com o banco até segura um pouco; não é o que lança o passageiro."
+   },
+   "dica": "Inércia = o corpo “quer” continuar como estava.",
+   "exemplo": "No arranque, a inércia empurra o passageiro contra o encosto."
+  },
+  "lote": 1
+ },
+ {
+  "id": "ofi-0004",
+  "tema": "Energia",
+  "enunciado": "Se a velocidade de um carro dobra, sua energia cinética:",
+  "alternativas": [
+   "dobra",
+   "fica igual",
+   "cai pela metade",
+   "quadruplica"
+  ],
+  "gabarito": "D",
+  "explicacao": {
+   "regra": "Energia cinética: Ec = m·v²/2. Ela depende do quadrado da velocidade.",
+   "porque": "Com v dobrada, v² fica 2² = 4 vezes maior: a energia cinética quadruplica (e a distância de frenagem também cresce cerca de 4 vezes).",
+   "alternativas": {
+    "A": "Dobraria se a energia fosse proporcional a v; ela é proporcional a v².",
+    "B": "Mudou a velocidade, a energia muda.",
+    "C": "Ela aumenta, não diminui."
+   },
+   "dica": "Velocidade ao quadrado: 2× mais rápido = 4× mais energia; 3× = 9×.",
+   "exemplo": "Um carro a 100 km/h tem cerca de 4 vezes a energia que teria a 50 km/h."
+  },
+  "lote": 1
+ },
+ {
+  "id": "ofi-0005",
+  "tema": "Leis de Newton",
+  "enunciado": "Uma força resultante de 2.000 N age sobre um carro de 1.000 kg. A aceleração é de:",
+  "alternativas": [
+   "2 m/s²",
+   "0,5 m/s²",
+   "2.000 m/s²",
+   "20 m/s²"
+  ],
+  "gabarito": "A",
+  "explicacao": {
+   "regra": "2ª lei de Newton: força resultante = massa × aceleração (F = m·a), logo a = F ÷ m.",
+   "porque": "a = 2.000 N ÷ 1.000 kg = 2 m/s².",
+   "alternativas": {
+    "B": "Dividiu a massa pela força (1.000 ÷ 2.000).",
+    "C": "Esqueceu de dividir pela massa.",
+    "D": "Erro de ordem de grandeza: 2.000 ÷ 1.000 = 2."
+   },
+   "dica": "F = m·a. Quer a aceleração? Divida a força pela massa.",
+   "exemplo": "Para frear o mesmo carro a 5 m/s², são precisos 5.000 N."
+  },
+  "lote": 1
+ }
+]

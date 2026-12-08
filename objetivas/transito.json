@@ -1,0 +1,122 @@
+[
+ {
+  "id": "otr-0001",
+  "tema": "Infrações",
+  "enunciado": "Dirigir sob a influência de álcool (art. 165 do CTB) é infração:",
+  "alternativas": [
+   "leve",
+   "média",
+   "grave",
+   "gravíssima"
+  ],
+  "gabarito": "D",
+  "explicacao": {
+   "regra": "O CTB tem quatro naturezas de infração, com pontos na CNH: leve (3), média (4), grave (5) e gravíssima (7). Algumas gravíssimas têm multa multiplicada.",
+   "porque": "O art. 165 classifica a direção sob influência de álcool como gravíssima, com multa multiplicada por dez e suspensão do direito de dirigir por 12 meses.",
+   "alternativas": {
+    "A": "Leve é a mais branda (3 pontos), como estacionar afastado da guia de 50 cm a 1 m.",
+    "B": "Média vale 4 pontos; álcool ao volante é muito mais grave que isso.",
+    "C": "Grave vale 5 pontos; o art. 165 vai além: gravíssima, com multa dez vezes."
+   },
+   "dica": "Álcool ao volante: gravíssima × 10, suspensão de 12 meses, recolhimento da CNH e retenção do veículo.",
+   "exemplo": "Recusar o bafômetro (art. 165-A) tem a mesma punição administrativa: gravíssima com multa dez vezes."
+  },
+  "lote": 1
+ },
+ {
+  "id": "otr-0002",
+  "tema": "Crimes de trânsito",
+  "enunciado": "Homicídio culposo na direção de veículo automotor, com o condutor sob influência de álcool (art. 302, § 3º, do CTB), tem pena de:",
+  "alternativas": [
+   "detenção de 2 a 4 anos",
+   "reclusão de 5 a 8 anos",
+   "reclusão de 2 a 4 anos",
+   "detenção de 6 meses a 3 anos"
+  ],
+  "gabarito": "B",
+  "explicacao": {
+   "regra": "O homicídio culposo de trânsito (art. 302) tem pena de detenção de 2 a 4 anos. Se o condutor estava sob influência de álcool ou de outra substância psicoativa, a pena sobe para reclusão de 5 a 8 anos (§ 3º).",
+   "porque": "A frase junta homicídio culposo e álcool: é a forma qualificada do § 3º, com reclusão de 5 a 8 anos, além da suspensão ou proibição de obter a habilitação.",
+   "alternativas": {
+    "A": "Detenção de 2 a 4 anos é a pena do homicídio culposo simples, sem álcool.",
+    "C": "Essa pena não existe no art. 302: o simples é detenção de 2 a 4 e o qualificado, reclusão de 5 a 8.",
+    "D": "Detenção de 6 meses a 3 anos é a pena da embriaguez ao volante (art. 306), crime sem morte."
+   },
+   "dica": "Matou dirigindo: detenção 2 a 4. Matou dirigindo bêbado: reclusão 5 a 8.",
+   "exemplo": "A lesão corporal culposa grave ou gravíssima com álcool (art. 303, § 2º) tem reclusão de 2 a 5 anos."
+  },
+  "lote": 1
+ },
+ {
+  "id": "otr-0003",
+  "tema": "Habilitação",
+  "enunciado": "Aprovado nos exames, o candidato recebe a Permissão para Dirigir, válida por:",
+  "alternativas": [
+   "1 ano",
+   "6 meses",
+   "2 anos",
+   "5 anos"
+  ],
+  "gabarito": "A",
+  "explicacao": {
+   "regra": "A Permissão para Dirigir vale 1 ano (art. 148, § 2º). Ao fim dele, recebe a CNH quem não cometeu infração grave ou gravíssima nem foi reincidente em infração média.",
+   "porque": "O art. 148 dá ao condutor novato um período de prova de 1 ano com a Permissão para Dirigir.",
+   "alternativas": {
+    "B": "Seis meses é menos que o período de prova previsto no CTB.",
+    "C": "Dois anos não aparece no art. 148: a Permissão vale 1 ano.",
+    "D": "Cinco anos é validade de CNH para quem tem de 50 a 70 anos, não da Permissão."
+   },
+   "dica": "PPD = 1 ano de prova. Sem grave, sem gravíssima e sem reincidir em média → CNH definitiva.",
+   "exemplo": "Validade da CNH hoje: 10 anos até 50 anos de idade, 5 anos de 50 a 70 e 3 anos a partir de 70."
+  },
+  "lote": 1
+ },
+ {
+  "id": "otr-0004",
+  "tema": "Penalidades e medidas administrativas",
+  "enunciado": "Qual destas é medida administrativa, e não penalidade?",
+  "alternativas": [
+   "multa",
+   "suspensão do direito de dirigir",
+   "retenção do veículo",
+   "cassação da CNH"
+  ],
+  "gabarito": "C",
+  "explicacao": {
+   "regra": "Penalidades (art. 256) punem: advertência por escrito, multa, suspensão do direito de dirigir, cassação da CNH ou da Permissão e curso de reciclagem. Medidas administrativas (art. 269) corrigem a situação na hora: retenção, remoção, recolhimento de documentos, transbordo, teste de alcoolemia.",
+   "porque": "A retenção do veículo serve para regularizar a situação no local (por exemplo, trocar um pneu careca): é medida administrativa do art. 269.",
+   "alternativas": {
+    "A": "Multa é penalidade do art. 256.",
+    "B": "Suspensão do direito de dirigir é penalidade do art. 256.",
+    "D": "Cassação da CNH é penalidade do art. 256."
+   },
+   "dica": "Penalidade pune; medida administrativa resolve o problema ali. Retenção, remoção e recolhimento = medidas.",
+   "exemplo": "Recolher a CNH de quem dirige alcoolizado é medida; suspender o direito de dirigir por 12 meses é penalidade."
+  },
+  "lote": 1
+ },
+ {
+  "id": "otr-0005",
+  "tema": "Normas de circulação",
+  "enunciado": "Em regra, a ultrapassagem de outro veículo em movimento deve ser feita:",
+  "alternativas": [
+   "pela direita",
+   "pela esquerda",
+   "pelo acostamento, se estiver livre",
+   "por qualquer lado, se houver espaço"
+  ],
+  "gabarito": "B",
+  "explicacao": {
+   "regra": "O art. 29, IX, manda ultrapassar pela esquerda. A exceção é quando o veículo da frente sinaliza que vai entrar à esquerda: aí se ultrapassa pela direita.",
+   "porque": "A regra geral do CTB é ultrapassar pela esquerda, obedecendo à sinalização.",
+   "alternativas": {
+    "A": "Pela direita só na exceção (veículo da frente sinalizando que vai virar à esquerda); fora dela, é infração média (art. 199).",
+    "C": "Transitar pelo acostamento é infração gravíssima com multa três vezes (art. 193).",
+    "D": "O CTB fixa o lado: esquerda, com uma única exceção."
+   },
+   "dica": "Ultrapassou? Pela esquerda. Direita só se o da frente vai virar à esquerda.",
+   "exemplo": "Antes de ultrapassar, o condutor deve se certificar de que ninguém o está ultrapassando e de que a faixa da esquerda está livre."
+  },
+  "lote": 1
+ }
+]

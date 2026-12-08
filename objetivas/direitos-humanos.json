@@ -1,0 +1,122 @@
+[
+ {
+  "id": "odh-0001",
+  "tema": "Incorporação dos tratados",
+  "enunciado": "Um tratado de direitos humanos aprovado em cada Casa do Congresso, em dois turnos, por três quintos dos votos, equivale a:",
+  "alternativas": [
+   "lei ordinária",
+   "lei complementar",
+   "emenda constitucional",
+   "norma supralegal"
+  ],
+  "gabarito": "C",
+  "explicacao": {
+   "regra": "Pelo art. 5º, § 3º (EC 45/2004), tratado de direitos humanos aprovado com o rito de emenda (2 turnos, 3/5, nas duas Casas) equivale a emenda constitucional. Aprovado pelo rito comum, tem status supralegal (STF).",
+   "porque": "O rito descrito é o de emenda constitucional, por isso o tratado ganha status de emenda.",
+   "alternativas": {
+    "A": "Lei ordinária é o status dos tratados comuns, que não são de direitos humanos.",
+    "B": "Lei complementar não é status de tratado.",
+    "D": "Supralegal é o tratado de direitos humanos aprovado pelo rito comum, sem os 3/5 em dois turnos."
+   },
+   "dica": "DH + 3/5 + 2 turnos = emenda. DH sem esse rito = supralegal. Outros tratados = lei ordinária.",
+   "exemplo": "A Convenção sobre os Direitos das Pessoas com Deficiência foi o primeiro tratado aprovado com status de emenda."
+  },
+  "lote": 1
+ },
+ {
+  "id": "odh-0002",
+  "tema": "Sistema interamericano",
+  "enunciado": "O Pacto de San José da Costa Rica é o nome dado à:",
+  "alternativas": [
+   "Declaração Universal dos Direitos Humanos",
+   "Convenção Americana sobre Direitos Humanos",
+   "Estatuto de Roma",
+   "Carta das Nações Unidas"
+  ],
+  "gabarito": "B",
+  "explicacao": {
+   "regra": "A Convenção Americana sobre Direitos Humanos, de 1969, é o Pacto de San José da Costa Rica; criou a Corte Interamericana e reforçou a Comissão Interamericana.",
+   "porque": "Pacto de San José = Convenção Americana sobre Direitos Humanos (sistema da OEA).",
+   "alternativas": {
+    "A": "A Declaração Universal é de 1948, da ONU.",
+    "C": "O Estatuto de Roma criou o Tribunal Penal Internacional.",
+    "D": "A Carta da ONU, de 1945, criou as Nações Unidas."
+   },
+   "dica": "San José = Convenção Americana = OEA = Corte em São José da Costa Rica.",
+   "exemplo": "Com base nela, o STF afastou a prisão civil do depositário infiel; só resta a do devedor de alimentos."
+  },
+  "lote": 1
+ },
+ {
+  "id": "odh-0003",
+  "tema": "Uso da força",
+  "enunciado": "Pela Lei 13.060/2014, disparar arma de fogo contra veículo que desrespeita bloqueio policial em via pública é:",
+  "alternativas": [
+   "sempre permitido",
+   "permitido depois de um tiro de advertência",
+   "obrigatório para parar o veículo",
+   "não legítimo, salvo quando o ato representar risco de morte ou lesão aos agentes ou a terceiros"
+  ],
+  "gabarito": "D",
+  "explicacao": {
+   "regra": "A Lei 13.060/2014 manda priorizar instrumentos de menor potencial ofensivo e diz que não é legítimo usar arma de fogo contra pessoa em fuga desarmada ou sem risco imediato, nem contra veículo que fura bloqueio, salvo risco de morte ou lesão.",
+   "porque": "Furar o bloqueio, por si só, não autoriza o disparo; só o risco de morte ou lesão autoriza.",
+   "alternativas": {
+    "A": "A lei proíbe o disparo como regra.",
+    "B": "Tiro de advertência não torna o disparo legítimo.",
+    "C": "Não há obrigação de atirar; a prioridade é o menor potencial ofensivo."
+   },
+   "dica": "Fura bloqueio ≠ licença para atirar. Só com risco de morte ou lesão.",
+   "exemplo": "O mesmo vale para pessoa em fuga desarmada que não represente risco imediato."
+  },
+  "lote": 1
+ },
+ {
+  "id": "odh-0004",
+  "tema": "Tortura",
+  "enunciado": "Pela Convenção da ONU contra a Tortura, a tortura pode ser admitida:",
+  "alternativas": [
+   "nunca, nem em guerra, ameaça de guerra ou emergência pública",
+   "em estado de guerra",
+   "por ordem de superior hierárquico",
+   "para obter confissão de crime grave"
+  ],
+  "gabarito": "A",
+  "explicacao": {
+   "regra": "A proibição da tortura é absoluta: nenhuma circunstância excepcional a justifica, e a ordem de superior não pode ser invocada como justificativa (art. 2).",
+   "porque": "Não há exceção: guerra, ameaça ou emergência não autorizam a tortura.",
+   "alternativas": {
+    "B": "O art. 2 exclui expressamente a guerra como justificativa.",
+    "C": "Ordem superior não justifica a tortura.",
+    "D": "Obter confissão é justamente uma das finalidades que caracterizam a tortura."
+   },
+   "dica": "Tortura: proibição absoluta, sem exceção.",
+   "exemplo": "No Brasil, a tortura é crime inafiançável e insuscetível de graça ou anistia (Lei 9.455/1997)."
+  },
+  "lote": 1
+ },
+ {
+  "id": "odh-0005",
+  "tema": "Teoria geral",
+  "enunciado": "A característica dos direitos humanos segundo a qual o titular não pode abrir mão deles é a:",
+  "alternativas": [
+   "universalidade",
+   "historicidade",
+   "irrenunciabilidade",
+   "imprescritibilidade"
+  ],
+  "gabarito": "C",
+  "explicacao": {
+   "regra": "Características: universalidade (são de todos), historicidade (construídos ao longo da história), irrenunciabilidade (não se pode abrir mão), imprescritibilidade (não se perdem pelo tempo), inalienabilidade (não se vendem) e indivisibilidade.",
+   "porque": "Não poder abrir mão = irrenunciabilidade.",
+   "alternativas": {
+    "A": "Universalidade significa que valem para todas as pessoas.",
+    "B": "Historicidade significa que surgiram e evoluíram ao longo do tempo.",
+    "D": "Imprescritibilidade significa que não se perdem por falta de uso no tempo."
+   },
+   "dica": "Irrenunciável = não abre mão. Imprescritível = o tempo não apaga. Inalienável = não se vende.",
+   "exemplo": "Você pode deixar de exercer um direito, mas não renunciar a ele de forma definitiva."
+  },
+  "lote": 1
+ }
+]

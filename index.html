@@ -26,7 +26,7 @@ h1,h2,h3{margin:0}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 
 .app{max-width:680px;margin:0 auto;min-height:100vh;padding-bottom:calc(84px + env(safe-area-inset-bottom))}
-body[data-view=prova] .app,body[data-view=stamina] .app{padding-bottom:28px}
+body[data-view=prova] .app{padding-bottom:28px}
 .pag{padding:18px 16px 8px;display:flex;flex-direction:column;gap:14px}
 .nav{position:fixed;left:0;right:0;bottom:0;z-index:10;background:var(--card);border-top:1px solid var(--rule);padding:4px 8px calc(6px + env(safe-area-inset-bottom))}
 .nav-in{max-width:680px;margin:0 auto;display:grid;grid-template-columns:repeat(3,minmax(0,1fr))}
@@ -34,7 +34,7 @@ body[data-view=prova] .app,body[data-view=stamina] .app{padding-bottom:28px}
 .nav a[aria-current=page]{color:var(--ink);font-weight:700}
 .nav a[data-v=stamina][aria-current=page]{color:var(--orange)}
 .nav a[data-v=simulado][aria-current=page]{color:var(--blue)}
-body[data-view=prova] .nav,body[data-view=stamina] .nav{display:none}
+body[data-view=prova] .nav{display:none}
 .ico{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;flex:none}
 
 .card{background:var(--card);border:1px solid var(--rule);border-radius:16px;padding:16px 18px}
@@ -307,8 +307,6 @@ body[data-view=stamina]{background:light-dark(#fbf8f4,#100f0d)}
 .passos i.agora{background:light-dark(#e8b98c,#7a4f26)}
 .st-meta{display:flex;flex-wrap:wrap;justify-content:space-between;gap:2px 12px;font-size:14px;color:var(--mute)}
 .st-meta b{color:var(--ink)}
-.st-tema{display:flex;align-items:center;gap:8px;font-size:14px;color:var(--mute)}
-.st-tema select{min-height:40px;border-radius:10px;border:1px solid var(--rule);background:var(--card);color:var(--ink);padding:0 10px;font-size:15px;flex:1;max-width:260px}
 .oq{display:flex;flex-direction:column;gap:12px}
 .oq .en{margin:0;font:20px/1.4 'Source Serif 4',Georgia,serif;outline:none}
 .alts{display:flex;flex-direction:column;gap:8px}
@@ -326,6 +324,14 @@ body[data-view=stamina]{background:light-dark(#fbf8f4,#100f0d)}
 .alt.errada .mk{color:var(--red)}
 .alt.apagada{opacity:.55}
 .st-fim{display:flex;flex-direction:column;gap:12px;text-align:left}
+.sel2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.campo{display:flex;flex-direction:column;gap:2px;font-size:13px;color:var(--mute)}
+.campo select{min-height:44px;border-radius:10px;border:1px solid var(--rule);background:var(--card);color:var(--ink);padding:0 8px;font-size:15px;width:100%}
+.chk-mini{display:flex;align-items:center;gap:8px;font-size:14px;color:var(--mute);min-height:32px;cursor:pointer}
+.chk-mini input{width:18px;height:18px;margin:0;accent-color:var(--green)}
+.cron{height:5px;border-radius:3px;background:color-mix(in srgb,var(--green) 18%,transparent);overflow:hidden}
+.cron i{display:block;height:100%;width:0;background:var(--green);border-radius:3px}
+.exp details summary{cursor:pointer;font:600 15px/28px 'IBM Plex Sans Condensed',sans-serif;color:var(--blue)}
 .st-tag{font-size:14px;font-weight:600;color:var(--orange)}
 .st-fim h2{font-size:24px}
 </style>
@@ -396,7 +402,7 @@ const META_STAMINA = 10;     // perguntas por dia
 const MIN_POR_ITEM = 2.25;   // 4h30 para 120 itens
 const POR_MATERIA = 20, MAX_ERROS = 30, FRACAO_TEXTO = 0.72; // Português: ~13 de 18 itens vêm de textos, como em 2021
 const REGRA = { dificeis_e_erradas: 0.4, faceis: 0.1, padrao_da_banca: 0.5, observacao: 'Temas com erro ou voto difícil recebem 40% das questões novas; temas votados fácil, 10%; os outros 50% seguem a incidência da banca no edital, priorizando temas ainda não cobertos. Questões novas nunca apagam as existentes.' };
-const REGRA_OBJ = { dificeis_e_erradas: 0.6, faceis: 0.1, outros_temas: 0.3, observacao: 'Treino de Português: 60% das questões novas vão para os temas com mais erros e votos Difícil, retomando o ponto exato das questões votadas Difícil; 10% para temas votados Fácil; 30% para os outros temas e assuntos ainda não cobertos. Gabarito suspeito é conferido e corrigido no arquivo. Questões novas nunca apagam as existentes.' };
+const REGRA_OBJ = { dificeis_e_erradas: 0.6, faceis: 0.1, outros_temas: 0.3, observacao: 'Treino da Stamina (por matéria): 60% das perguntas novas vão para os temas com mais erros e votos Difícil, retomando o ponto exato das perguntas votadas Difícil; 10% para temas votados Fácil; 30% para os outros temas e assuntos ainda não cobertos. Gabarito suspeito é conferido e corrigido no arquivo. Questões novas nunca apagam as existentes.' };
 const curto = slug => (MATERIAS.find(m => m.slug === slug) || {}).curto || CURTO[slug] || slug;
 function tituloProva(tipo, alvo) {
   if (tipo === 'completa') return 'Prova completa';
@@ -435,7 +441,7 @@ const local = {
     h.v = dificuldade || undefined; h.s = suspeito ? 1 : undefined; guardar(H_KEY, this.H);
   },
   async montarProva({ tipo, alvo, seed, foco }) {
-    const ind = await this.indice(), focoSet = new Set(foco || []);
+    const ind = await this.indice(), focoSet = new Set((foco || []).map(([m, t]) => m + '|' + t));
     const plano = tipo === 'completa' || tipo === 'erros' ? ORDEM : tipo === 'bloco' ? ORDEM.filter(s => BLOCO_DE[s] === alvo) : tipo === 'materia' ? [alvo] : [];
     const grupo = q => q.ultimo_acerto === null ? 0 : (q.ultimo_acerto ? 2 : 1);
     const chave = q => fnv((q.texto ? 't' + fnv(q.texto) : q.id) + seed);
@@ -444,9 +450,9 @@ const local = {
       const m = ind.materias.find(x => x.slug === slug); if (!m) continue;
       let qs = (await this.arquivo(m)).map(q => ({ ...this.enriquecer(q), bloco: m.bloco }));
       if (tipo === 'erros') qs = qs.filter(q => q.ultimo_acerto === false);
-      // Português: temas ligados aos pontos fracos da Stamina entram primeiro (um texto conta se algum item dele está em foco).
-      const textosFoco = new Set(slug === 'portugues' ? qs.filter(q => q.texto && focoSet.has(q.tema)).map(q => q.texto) : []);
-      const foraDoFoco = q => slug !== 'portugues' ? 0 : (q.texto ? textosFoco.has(q.texto) : focoSet.has(q.tema)) ? 0 : 1;
+      // Temas ligados aos pontos fracos da Stamina entram primeiro (um texto conta se algum item dele está em foco).
+      const textosFoco = new Set(qs.filter(q => q.texto && focoSet.has(slug + '|' + q.tema)).map(q => q.texto));
+      const foraDoFoco = q => (q.texto ? textosFoco.has(q.texto) : focoSet.has(slug + '|' + q.tema)) ? 0 : 1;
       qs.sort((a, b) => grupo(a) - grupo(b) || foraDoFoco(a) - foraDoFoco(b) || chave(a) - chave(b) || (a.id < b.id ? -1 : 1));
       if (tipo === 'erros') { itens.push(...qs); continue; }
       const n = tipo === 'materia' ? POR_MATERIA : PESOS[slug], com = qs.filter(q => q.texto), sem = qs.filter(q => !q.texto);
@@ -472,22 +478,26 @@ const local = {
     return { simulado };
   },
   async historico() { return { simulados: this.SIM.lista.slice(0, 60), itens: this.SIM.itens.slice(0, 3000) }; },
+  // Um arquivo por matéria (objetivas/<matéria>.json); matéria sem arquivo fica de fora.
   async objArquivo() {
-    if (!this.objCache) this.objCache = fetch('objetivas/portugues.json', { cache: 'no-cache' }).then(r => { if (!r.ok) throw new Error(r.status); return r.json(); }).catch(e => { this.objCache = null; throw e; });
+    if (!this.objCache) this.objCache = Promise.all(ORDEM.map(slug => fetch(`objetivas/${slug}.json`, { cache: 'no-cache' }).then(r => r.ok ? r.json() : []).then(a => a.map(q => ({ ...q, materia: slug }))).catch(() => [])))
+      .then(listas => { const todas = listas.flat(); if (!todas.length) { this.objCache = null; throw new Error('sem perguntas'); } return todas; });
     return this.objCache;
   },
-  async objetivas({ tema, seed, offset, limite }) {
+  async objetivas({ materia, tema, seed, offset, limite }) {
+    materia = materia || 'portugues';
     const todas = (await this.objArquivo()).map(q => { const h = this.HO[q.id] || {}; return { ...q, ultimo_acerto: h.u ? h.u === 'c' : null, dificuldade: h.v || null, suspeito: !!h.s }; });
-    const k = tema + '|' + seed;
+    const k = materia + '|' + tema + '|' + seed;
     if (offset === 0 || !this.rodadaObj || this.rodadaObj.k !== k) {
       // A ordem é calculada uma vez por rodada; responder ou votar no meio dela não embaralha as páginas seguintes.
-      const pool = tema === 'todos' ? todas : tema === 'erros' ? todas.filter(q => q.ultimo_acerto === false) : tema === 'dificeis' ? todas.filter(q => q.dificuldade === 'd') : todas.filter(q => q.tema === tema);
+      const daMateria = materia === 'todas' ? todas : todas.filter(q => q.materia === materia);
+      const pool = tema === 'todos' ? daMateria : tema === 'erros' ? daMateria.filter(q => q.ultimo_acerto === false) : tema === 'dificeis' ? daMateria.filter(q => q.dificuldade === 'd') : daMateria.filter(q => q.tema === tema);
       const grupo = q => q.ultimo_acerto === null ? 0 : q.ultimo_acerto === false ? 1 : q.dificuldade === 'd' ? 2 : q.dificuldade === 'f' ? 4 : 3;
       this.rodadaObj = { k, pool: [...pool].sort((a, b) => grupo(a) - grupo(b) || fnv(a.id + seed) - fnv(b.id + seed)) };
     }
     const temas = [];
     for (const q of todas) {
-      let t = temas.find(x => x.tema === q.tema); if (!t) temas.push(t = { tema: q.tema, total: 0, tentativas: 0, certas: 0, erradas_agora: 0, dificeis: 0, faceis: 0 });
+      let t = temas.find(x => x.materia === q.materia && x.tema === q.tema); if (!t) temas.push(t = { materia: q.materia, tema: q.tema, total: 0, tentativas: 0, certas: 0, erradas_agora: 0, dificeis: 0, faceis: 0 });
       const h = this.HO[q.id] || {}; t.total++; t.tentativas += (h.c || 0) + (h.e || 0); t.certas += h.c || 0; if (q.ultimo_acerto === false) t.erradas_agora++; if (q.dificuldade === 'd') t.dificeis++; if (q.dificuldade === 'f') t.faceis++;
     }
     const pool = this.rodadaObj.pool;
@@ -497,23 +507,27 @@ const local = {
   },
   async responderObj(q, resposta) {
     const ok = resposta === q.gabarito, h = this.HO[q.id] || {}, d = diaLocal(new Date());
-    this.HO[q.id] = { t: q.tema, c: (h.c || 0) + (ok ? 1 : 0), e: (h.e || 0) + (ok ? 0 : 1), u: ok ? 'c' : 'e', v: h.v, s: h.s };
-    const v = this.HOD[d], dia = typeof v === 'number' ? { n: v, c: null } : (v || { n: 0, c: 0 });
-    this.HOD[d] = { n: dia.n + 1, c: dia.c === null ? null : dia.c + (ok ? 1 : 0) };
+    this.HO[q.id] = { m: q.materia, t: q.tema, c: (h.c || 0) + (ok ? 1 : 0), e: (h.e || 0) + (ok ? 0 : 1), u: ok ? 'c' : 'e', v: h.v, s: h.s };
+    // Por dia: total, acertos e a divisão por matéria (para o reset de uma matéria só).
+    const v = this.HOD[d], dia = typeof v === 'number' ? { n: v, c: null, m: { portugues: { n: v, c: null } } } : (v || { n: 0, c: 0, m: {} });
+    const pm = (dia.m || (dia.m = {}))[q.materia] || { n: 0, c: 0 };
+    dia.m[q.materia] = { n: pm.n + 1, c: pm.c === null ? null : pm.c + (ok ? 1 : 0) };
+    this.HOD[d] = { n: dia.n + 1, c: dia.c === null ? null : dia.c + (ok ? 1 : 0), m: dia.m };
     const corte = diaLocal(new Date(Date.now() - 400 * 864e5)); for (const k of Object.keys(this.HOD)) if (k < corte) delete this.HOD[k];
     guardar(HO_KEY, this.HO); guardar(HOD_KEY, this.HOD);
     return { acertou: ok };
   },
   async votarObj(q, dificuldade, suspeito) {
-    const h = this.HO[q.id] || (this.HO[q.id] = { t: q.tema });
+    const h = this.HO[q.id] || (this.HO[q.id] = { m: q.materia, t: q.tema });
     h.v = dificuldade || undefined; h.s = suspeito ? 1 : undefined;
     guardar(HO_KEY, this.HO);
   },
   objResumo() {
     const g = new Map(), ent = Object.entries(this.HO);
     for (const [, h] of ent) {
-      if (!g.has(h.t)) g.set(h.t, { tema: h.t, tentativas: 0, certas: 0, erradas: 0, votos_facil: 0, votos_dificil: 0 });
-      const t = g.get(h.t); t.certas += h.c || 0; t.erradas += h.e || 0; t.tentativas += (h.c || 0) + (h.e || 0);
+      const m = h.m || 'portugues', k = m + '|' + h.t;
+      if (!g.has(k)) g.set(k, { materia: m, tema: h.t, tentativas: 0, certas: 0, erradas: 0, votos_facil: 0, votos_dificil: 0 });
+      const t = g.get(k); t.certas += h.c || 0; t.erradas += h.e || 0; t.tentativas += (h.c || 0) + (h.e || 0);
       if (h.v === 'f') t.votos_facil++; if (h.v === 'd') t.votos_dificil++;
     }
     const por_tema = [...g.values()].filter(t => t.tentativas || t.votos_facil || t.votos_dificil)
@@ -523,22 +537,36 @@ const local = {
     return { regra_proxima_bateria: REGRA_OBJ, tentativas: por_tema.reduce((s, t) => s + t.tentativas, 0), certas: por_tema.reduce((s, t) => s + t.certas, 0), por_tema,
       erradas_por_ultimo: ids(h => h.u === 'e'), votos: { faceis: ids(h => h.v === 'f'), dificeis: ids(h => h.v === 'd') }, gabarito_suspeito: ids(h => h.s) };
   },
-  async resetar(apagarVotos) {
-    let r = 0, v = 0;
-    for (const [id, h] of Object.entries(this.H)) {
-      r += (h.c || 0) + (h.e || 0);
-      if (!apagarVotos && (h.v || h.s)) this.H[id] = { m: h.m, mn: h.mn, t: h.t, v: h.v, s: h.s };
-      else { if (h.v || h.s) v++; delete this.H[id]; }
+  async resetar({ escopo, votos, materia }) {
+    let r = 0, v = 0, sims = 0;
+    if (escopo === 'simulado') {
+      for (const [id, h] of Object.entries(this.H)) {
+        r += (h.c || 0) + (h.e || 0);
+        if (!votos && (h.v || h.s)) this.H[id] = { m: h.m, mn: h.mn, t: h.t, v: h.v, s: h.s };
+        else { if (h.v || h.s) v++; delete this.H[id]; }
+      }
+      sims = this.SIM.lista.length;
+      this.LOG = []; this.SIM = { seq: this.SIM.seq, lista: [], itens: [] };
+      guardar(H_KEY, this.H); guardar(LOG_KEY, this.LOG); guardar(SIM_KEY, this.SIM);
+    } else {
+      const daMateria = h => !materia || (h.m || 'portugues') === materia;
+      for (const [id, h] of Object.entries(this.HO)) {
+        if (!daMateria(h)) continue;
+        r += (h.c || 0) + (h.e || 0);
+        if (!votos && (h.v || h.s)) this.HO[id] = { m: h.m, t: h.t, v: h.v, s: h.s };
+        else { if (h.v || h.s) v++; delete this.HO[id]; }
+      }
+      if (!materia) this.HOD = {};
+      else for (const [d, x] of Object.entries(this.HOD)) {
+        const dia = typeof x === 'number' ? { n: x, c: null, m: { portugues: { n: x, c: null } } } : x, pm = (dia.m || {})[materia];
+        if (!pm) continue;
+        dia.n -= pm.n; if (dia.c !== null && pm.c !== null) dia.c -= pm.c; delete dia.m[materia];
+        if (dia.n > 0) this.HOD[d] = dia; else delete this.HOD[d];
+      }
+      this.rodadaObj = null;
+      guardar(HO_KEY, this.HO); guardar(HOD_KEY, this.HOD);
     }
-    for (const [id, h] of Object.entries(this.HO)) {
-      r += (h.c || 0) + (h.e || 0);
-      if (!apagarVotos && (h.v || h.s)) this.HO[id] = { t: h.t, v: h.v, s: h.s };
-      else { if (h.v || h.s) v++; delete this.HO[id]; }
-    }
-    const s = this.SIM.lista.length;
-    this.LOG = []; this.HOD = {}; this.SIM = { seq: this.SIM.seq, lista: [], itens: [] }; this.rodadaObj = null;
-    guardar(H_KEY, this.H); guardar(LOG_KEY, this.LOG); guardar(HO_KEY, this.HO); guardar(HOD_KEY, this.HOD); guardar(SIM_KEY, this.SIM);
-    return { respostas_apagadas: r, simulados_apagados: s, votos_apagados: v };
+    return { escopo, respostas_apagadas: r, simulados_apagados: sims, votos_apagados: v };
   },
   async desempenho() {
     const ind = await this.indice(), H = this.H, vals = Object.entries(H);
@@ -560,20 +588,20 @@ const local = {
       erradas_por_ultimo: vals.filter(([, h]) => h.u === 'e').map(([id]) => id),
       votos: { faceis: vals.filter(([, h]) => h.v === 'f').map(([id]) => id), dificeis: vals.filter(([, h]) => h.v === 'd').map(([id]) => id) },
       gabarito_suspeito: vals.filter(([, h]) => h.s).map(([id]) => id),
-      portugues_objetivo: this.objResumo() };
+      stamina_detalhe: this.objResumo() };
   }
 };
 
 const banco = {
   materias: async () => (await api.get('materias')).materias,
   votar: (q, dificuldade, suspeito) => api.post('votar', { id: q.id, dificuldade, suspeito }),
-  montarProva: p => api.get('simulados', { montar: p.tipo, alvo: p.alvo || '', seed: p.seed, foco: (p.foco || []).join('|') }),
+  montarProva: p => api.get('simulados', { montar: p.tipo, alvo: p.alvo || '', seed: p.seed, foco: JSON.stringify(p.foco || []) }),
   entregarProva: corpo => api.post('simulados', corpo),
   historico: () => api.get('simulados'),
   objetivas: p => api.get('objetivas', p),
   responderObj: (q, resposta) => api.post('responder-objetiva', { id: q.id, resposta }),
   votarObj: (q, dificuldade, suspeito) => api.post('votar', { id: q.id, tipo: 'objetiva', dificuldade, suspeito }),
-  resetar: apagarVotos => api.post('resetar', { confirmar: 'APAGAR', votos: !!apagarVotos }),
+  resetar: o => api.post('resetar', { confirmar: 'APAGAR', escopo: o.escopo, votos: !!o.votos, materia: o.materia || undefined }),
   desempenho: () => api.get('desempenho')
 };
 
@@ -644,7 +672,7 @@ const PENDENTES = new Set();
 function enviar(prom) { PENDENTES.add(prom); prom.finally(() => PENDENTES.delete(prom)).catch(() => {}); return prom; }
 async function atualizarObj() {
   await Promise.allSettled([...PENDENTES]);
-  try { const r = await dados.objetivas({ tema: 'todos', seed: 'resumo', offset: 0, limite: 1 }); OBJ = { temas: r.temas || [], dias: r.dias || [] }; } catch (e) {}
+  try { const r = await dados.objetivas({ materia: 'todas', tema: 'todos', seed: 'resumo', offset: 0, limite: 1 }); OBJ = { temas: r.temas || [], dias: r.dias || [] }; } catch (e) {}
 }
 
 /* ============ Stamina: meta diária e sequência ============ */
@@ -686,7 +714,7 @@ function renderInicio() {
     ${road}
     <a class="card modo st" href="#stamina">
       <span class="cab"><span class="ic">${ICO.raio}</span><span class="nome">Stamina diária</span>${seq ? `<span class="pill">${plural(seq, 'dia seguido', 'dias seguidos')}</span>` : ''}</span>
-      <p class="desc">Perguntas rápidas de Português, quantas quiser. Os temas que você erra e acha difíceis guiam o simulado.</p>
+      <p class="desc">Perguntas rápidas de todas as matérias, 10 segundos cada, quantas quiser. O que você erra e acha difícil guia o simulado.</p>
       <span class="pe"><span>${hn >= META_STAMINA ? `Hoje: ${hn} · meta feita` : `Hoje: ${hn} de ${META_STAMINA} · meta diária`}</span><span class="btn laranja">${stBotao}</span></span>
     </a>
     <a class="card modo si" href="${PR ? '#prova' : '#simulado'}">
@@ -712,8 +740,8 @@ function renderSimulado() {
     const b = R.blocos[B.id], aberto = SV.aberto === B.id;
     const ms = R.mats.filter(m => m.bloco === B.id);
     const chips = ms.map(m => { const meta = B.meta / B.itens, t = m.taxa; return `<button class="chip-m" data-prova="materia" data-alvo="${m.slug}"><span>${esc(curto(m.slug))}</span><small class="${t !== null && t < meta - .2 ? 'fraco' : ''}">${t === null ? '—' : pct(t) + '%'}</small></button>`; }).join('');
-    const fr = B.id === 'I' ? temasFracos() : [];
-    const avisoFoco = fr.length ? `<p class="nota">Português prioriza os temas fracos da Stamina: ${esc(juntar(fr.map(t => t.tema)))}.</p>` : '';
+    const fpm = fracosPorMateria(), focoB = ORDEM.filter(m => BLOCO_DE[m] === B.id && fpm[m]);
+    const avisoFoco = focoB.length ? `<p class="nota">Entram primeiro os temas fracos da Stamina: ${esc(focoB.map(m => `${curto(m)} (${juntar(fpm[m].map(t => t.tema))})`).join('; '))}.</p>` : '';
     const corpo = aberto ? `<div class="bloco-corpo" id="bc-${B.id}"><button class="btn linha largo" data-prova="bloco" data-alvo="${B.id}">Simulado do ${B.nome} (${B.itens} itens)</button>${ms.length > 1 ? `<div class="chips">${chips}</div>` : ''}${avisoFoco}</div>` : '';
     const desc = B.id === 'II' ? `${B.itens} itens · CTB e Contran · mínimo ${B.min}` : `${B.itens} itens na prova · mínimo ${B.min}`;
     return `<div class="card bloco"><button class="bloco-cab" data-bloco="${B.id}" aria-expanded="${aberto}" aria-controls="bc-${B.id}"><span class="t"><b>${B.nome} · ${B.sub}</b><span>${desc}</span></span><span class="p">${b.proj === null ? '—' : sinal(Math.round(b.proj))}<small>de ${B.itens}</small></span>${ICO.seta}</button>${corpo}</div>`;
@@ -934,8 +962,8 @@ function renderDesempenho() {
   }
   const fracos = R.mats.filter(m => m.taxa !== null).map(m => { const B = BLOCOS.find(b => b.id === m.bloco); return { ...m, perda: m.peso * (B.meta / B.itens - m.taxa), B }; }).filter(m => m.perda > 0).sort((a, b) => b.perda - a.perda).slice(0, 3);
   const fr = `<div class="card fracos"><b style="font-size:16px">Onde você mais perde pontos</b>${fracos.length ? fracos.map(m => `<button data-prova="materia" data-alvo="${m.slug}"><span class="t"><b>${esc(curto(m.slug))}</b><span>${pct(m.taxa)}% líquido · ${m.B.nome} · ${plural(m.n, 'item', 'itens')} na base</span></span><span class="ir">Treinar ›</span></button>`).join('') : `<p class="nota" style="margin-top:6px">${R.base ? 'Nenhuma matéria abaixo da meta de folga. Boa!' : 'Faça simulados para ver aqui as matérias que mais tiram pontos.'}</p>`}</div>`;
-  const frSt = temasFracos();
-  const st = `<a class="st-linha" href="#stamina-desempenho">${ICO.raio}<span>Stamina: ${diasNaSemana()} de 7 dias com a meta${frSt.length ? ` · temas fracos: ${esc(juntar(frSt.map(t => t.tema)))}` : ''} ›</span></a>`;
+  const frSt = temasFracos('todas');
+  const st = `<a class="st-linha" href="#stamina-desempenho">${ICO.raio}<span>Stamina: ${diasNaSemana()} de 7 dias com a meta${frSt.length ? ` · temas fracos: ${esc(juntar(frSt.map(nomeTema)))}` : ''} ›</span></a>`;
   const tab = `<div class="card"><b style="font-size:16px">Matérias na base do roadmap</b><div class="tabela" style="margin-top:6px"><table><thead><tr><th>Matéria</th><th>Bloco</th><th class="nm">Itens</th><th class="nm">Líquido</th><th class="nm">Na prova</th></tr></thead><tbody>${R.mats.map(m => `<tr><td>${esc(curto(m.slug))}</td><td>${m.bloco}</td><td class="nm">${m.n}</td><td class="nm">${m.taxa === null ? '–' : pct(m.taxa) + '%'}</td><td class="nm">${m.taxa === null ? '–' : (m.taxa * m.peso).toFixed(1)} de ${m.peso}</td></tr>`).join('')}</tbody></table></div></div>`;
   el.innerHTML = banda('desempenho') + `<div class="pag">
     <h2 style="font-size:22px;line-height:1.2">${esc(titulo)}</h2>
@@ -951,10 +979,10 @@ async function carregarDetalhes() {
   const tabT = temas.length ? `<div class="card"><b style="font-size:16px">Certo/Errado por tema</b><p class="nota">Todas as respostas, de simulados e de antes. Temas com mais erros e votos Difícil primeiro.</p><div class="tabela" style="margin-top:6px"><table><thead><tr><th>Tema</th><th>Matéria</th><th class="nm">Tent.</th><th class="nm">Erro</th><th class="nm">Fácil</th><th class="nm">Difícil</th></tr></thead><tbody>${temas.map(x => `<tr><td>${esc(x.tema)}</td><td>${esc(x.materia)}</td><td class="nm">${x.tentativas}</td><td class="nm">${x.tentativas ? pct(x.erradas / x.tentativas) + '%' : '–'}</td><td class="nm">${x.votos_facil}</td><td class="nm">${x.votos_dificil}</td></tr>`).join('')}</tbody></table></div>${(DES.gabarito_suspeito || []).length ? `<p class="nota" style="margin-top:8px">Gabarito suspeito: ${DES.gabarito_suspeito.map(esc).join(', ')}.</p>` : ''}</div>` : '';
   alvo.innerHTML = `${tabT}
     <div class="card"><b style="font-size:16px">Pedir questões novas</b><p class="nota">Toque em Copiar desempenho e cole no chat do Claude: vão junto o roadmap, os simulados, os erros e os votos.</p><div class="acts" style="margin-top:10px"><button class="btn linha" id="copiar">Copiar desempenho</button></div><textarea id="jsonout" readonly hidden aria-label="desempenho.json"></textarea></div>
-    <section class="card" aria-label="Resetar desempenho"><button class="btn perigo" id="reset-abrir" aria-expanded="false" aria-controls="reset-conf">Resetar desempenho</button>
+    <section class="card" aria-label="Resetar desempenho do simulado"><button class="btn perigo" id="reset-abrir" aria-expanded="false" aria-controls="reset-conf">Resetar desempenho do simulado</button>
       <div id="reset-conf" class="reset-conf" hidden style="margin-top:12px">
-        <p><b>Apagar todo o seu histórico?</b> Somem os simulados, as respostas (Certo/Errado e Stamina) e o nível ${MODO === 'banco' ? 'em todos os aparelhos' : 'neste navegador'}. As questões continuam. Não dá para desfazer.</p>
-        <label class="chk"><input type="checkbox" id="reset-votos"> Apagar também os votos Fácil/Difícil e as marcas de gabarito suspeito</label>
+        <p><b>Apagar o histórico do simulado?</b> Somem os simulados entregues, as respostas Certo/Errado e o nível do roadmap ${MODO === 'banco' ? 'em todos os aparelhos' : 'neste navegador'}. A Stamina não muda (ela tem o próprio reset, no Desempenho dela). As questões continuam. Não dá para desfazer.</p>
+        <label class="chk"><input type="checkbox" id="reset-votos"> Apagar também os votos Fácil/Difícil e as marcas de gabarito suspeito do Certo/Errado</label>
         <div class="acts"><button class="btn perigo cheio" id="reset-ok">Apagar desempenho</button><button class="btn cinza" id="reset-nao">Cancelar</button></div>
         <p class="nota" id="reset-msg" role="status"></p>
       </div></section>`;
@@ -972,20 +1000,22 @@ async function carregarDetalhes() {
   $('reset-ok').onclick = async ev => {
     const b = ev.currentTarget; b.disabled = true; $('reset-msg').textContent = 'Apagando…';
     try {
-      const r = await dados.resetar($('reset-votos').checked);
-      RES = null; apagar(RES_KEY); ST.iniciado = false;
-      await Promise.all([atualizarHist(), atualizarObj(), dados.materias().then(m => { MATERIAS = m; }).catch(() => {})]);
+      const r = await dados.resetar({ escopo: 'simulado', votos: $('reset-votos').checked });
+      RES = null; apagar(RES_KEY);
+      await Promise.all([atualizarHist(), dados.materias().then(m => { MATERIAS = m; }).catch(() => {})]);
       renderDesempenho();
       const pag = $('v-desempenho').querySelector('.pag');
-      pag.insertAdjacentHTML('afterbegin', `<p class="aviso ok" role="status">Desempenho zerado: ${plural(r.respostas_apagadas, 'resposta apagada', 'respostas apagadas')}${r.simulados_apagados ? `, ${plural(r.simulados_apagados, 'simulado', 'simulados')}` : ''}${r.votos_apagados ? ` e ${plural(r.votos_apagados, 'voto', 'votos')}` : ''}.</p>`);
+      pag.insertAdjacentHTML('afterbegin', `<p class="aviso ok" role="status">Simulado zerado: ${plural(r.respostas_apagadas, 'resposta apagada', 'respostas apagadas')}${r.simulados_apagados ? `, ${plural(r.simulados_apagados, 'simulado', 'simulados')}` : ''}${r.votos_apagados ? ` e ${plural(r.votos_apagados, 'voto', 'votos')}` : ''}.</p>`);
     } catch (e) { b.disabled = false; $('reset-msg').textContent = 'Não consegui apagar: ' + e.message; }
   };
 }
 
-/* ============ Stamina diária: treino sem limite, meta diária de 10 para a sequência ============ */
-const ST = { tema: ler('simulado-prf-ob-tema', 'todos'), seed: '', instante: null, fila: [], total: 0, pos: 0, resp: {}, feitas: 0, certas: 0, carregando: null, iniciado: false, erro: '' };
-const LETRAS = 'ABCDE';
-// Cada tema da Stamina alimenta temas do Certo/Errado de Português: os mais fracos entram primeiro no simulado.
+/* ============ Stamina diária: todas as matérias, sem limite, 10 s por pergunta, meta diária de 10 ============ */
+const ST = { materia: ler('simulado-prf-st-materia', 'portugues'), tema: ler('simulado-prf-ob-tema', 'todos'), seed: '', instante: null, fila: [], total: 0, pos: 0, resp: {}, feitas: 0, certas: 0, puladas: 0, aviso: '', carregando: null, iniciado: false, erro: '' };
+const LETRAS = 'ABCDE', TEMPO_MS = 10000, REVER_DEPOIS = 4;
+let TEMPO_LIGADO = ler('simulado-prf-st-tempo', true);
+const kq = q => q._k || q.id; // a cópia de revisão de uma pergunta tem chave própria
+// Tema da Stamina de Português → temas do Certo/Errado de Português. Nas outras matérias, os temas têm o mesmo nome dos dois lados.
 const MAPA_STAMINA = {
   'Verbos': ['Tempos e modos verbais', 'Vozes verbais', 'Concordância verbal'],
   'Orações subordinadas': ['Orações subordinadas', 'Sintaxe', 'Coesão e conectivos', 'Funções do “se”'],
@@ -1000,52 +1030,105 @@ const MAPA_STAMINA = {
   'Colocação pronominal': ['Colocação pronominal'],
   'Acentuação e ortografia': ['Acentuação']
 };
-function temasSt() {
-  return OBJ.temas.map(t => ({ ...t, faceis: t.faceis || 0, dificeis: t.dificeis || 0, erradas: t.tentativas - t.certas, acerto: t.tentativas ? t.certas / t.tentativas : null,
+const materiasSt = () => ORDEM.filter(s => OBJ.temas.some(t => t.materia === s));
+function temasSt(materia) {
+  return OBJ.temas.filter(t => !materia || materia === 'todas' || t.materia === materia).map(t => ({ ...t, faceis: t.faceis || 0, dificeis: t.dificeis || 0, erradas: t.tentativas - t.certas, acerto: t.tentativas ? t.certas / t.tentativas : null,
     peso: (t.erradas_agora || 0) + (t.dificeis || 0) - 0.5 * (t.faceis || 0) }));
 }
 // Temas fracos: erros para revisar e votos Difícil pesam a favor; votos Fácil, contra.
-function temasFracos() { return temasSt().filter(t => t.peso > 0).sort((a, b) => b.peso - a.peso || (a.acerto ?? 1) - (b.acerto ?? 1)).slice(0, 3); }
-function focoSimulado() { return [...new Set(temasFracos().flatMap(t => MAPA_STAMINA[t.tema] || []))]; }
+function temasFracos(materia) { return temasSt(materia).filter(t => t.peso > 0).sort((a, b) => b.peso - a.peso || (a.acerto ?? 1) - (b.acerto ?? 1)).slice(0, 3); }
+function fracosPorMateria() { const out = {}; for (const s of ORDEM) { const f = temasFracos(s); if (f.length) out[s] = f; } return out; }
+// Pares [matéria, tema do Certo/Errado] que entram primeiro no simulado: até 3 temas fracos por matéria.
+function focoSimulado() {
+  const vistos = new Set(), pares = [];
+  for (const [m, ts] of Object.entries(fracosPorMateria())) for (const t of ts) for (const ce of (m === 'portugues' ? (MAPA_STAMINA[t.tema] || []) : [t.tema])) { const k = m + '|' + ce; if (!vistos.has(k)) { vistos.add(k); pares.push([m, ce]); } }
+  return pares;
+}
+const nomeTema = t => `${t.tema} (${curto(t.materia)})`;
 function bandaSt(ativo) {
   const seq = sequencia(), a = (v, t) => `<a href="#${v}"${v === ativo ? ' aria-current="page"' : ''}>${t}</a>`;
-  return `<header class="banda st"><div class="l1">${ativo === 'stamina' ? `<a class="bx" href="#inicio" aria-label="Voltar ao início">${ICO.x}</a>` : ''}<h1>Stamina diária</h1>${seq ? `<span class="seq">${ICO.raio}${plural(seq, 'dia seguido', 'dias seguidos')}</span>` : '<span>Português</span>'}</div><nav class="abas" aria-label="Stamina">${a('stamina', 'Treinar')}${a('stamina-desempenho', 'Desempenho')}</nav></header>`;
+  return `<header class="banda st"><div class="l1"><h1>Stamina diária</h1>${seq ? `<span class="seq">${ICO.raio}${plural(seq, 'dia seguido', 'dias seguidos')}</span>` : '<span>todas as matérias</span>'}</div><nav class="abas" aria-label="Stamina">${a('stamina', 'Treinar')}${a('stamina-desempenho', 'Desempenho')}</nav></header>`;
 }
+
+/* Cronômetro de 10 s: só corre com a pergunta sem resposta, na tela da Stamina e com o app visível. */
+let cron = null;
+function pararCron() { if (cron) { clearInterval(cron.id); cron = null; } }
+function iniciarCron() {
+  pararCron();
+  const q = ST.fila[ST.pos];
+  if (!TEMPO_LIGADO || !q || ST.resp[kq(q)] || document.body.dataset.view !== 'stamina') return;
+  cron = { k: kq(q), gasto: 0, ultimo: Date.now(), id: setInterval(tickCron, 100) };
+}
+function tickCron() {
+  if (!cron) return;
+  const agora = Date.now();
+  if (!document.hidden && document.body.dataset.view === 'stamina') cron.gasto += agora - cron.ultimo;
+  cron.ultimo = agora;
+  const q = ST.fila[ST.pos];
+  if (!q || kq(q) !== cron.k || ST.resp[cron.k]) { pararCron(); return; }
+  const b = $('st-cron'); if (b) b.style.width = Math.min(100, cron.gasto / TEMPO_MS * 100).toFixed(1) + '%';
+  if (cron.gasto >= TEMPO_MS) { pararCron(); pularSt(); }
+}
+function pularSt() {
+  const q = ST.fila[ST.pos]; if (!q || ST.resp[kq(q)]) return;
+  ST.puladas++; ST.pos++;
+  ST.aviso = 'Tempo esgotado: pulei a pergunta. Ela volta numa próxima rodada.';
+  renderStamina(ST.pos < ST.fila.length ? 'en' : null); scrollTo(0, 0);
+}
+
 function carregarSt() {
   if (ST.carregando) return ST.carregando;
-  const p = { tema: ST.tema, seed: ST.seed, offset: ST.fila.length, limite: 500 }; if (ST.instante) p.instante = ST.instante;
+  const p = { materia: ST.materia, tema: ST.tema, seed: ST.seed, offset: ST.fila.length, limite: 500 }; if (ST.instante) p.instante = ST.instante;
   const seed = ST.seed;
   const prom = dados.objetivas(p)
     .then(r => { if (seed !== ST.seed) return; if (!ST.instante && r.instante) ST.instante = r.instante; ST.total = r.total; ST.fila.push(...r.itens); OBJ = { temas: r.temas || OBJ.temas, dias: r.dias || OBJ.dias }; })
     .finally(() => { if (ST.carregando === prom) ST.carregando = null; });
   ST.carregando = prom; return prom;
 }
-async function abrirStamina(tema) {
-  ST.tema = tema; ST.seed = Math.random().toString(36).slice(2, 8); ST.instante = null; ST.carregando = null; ST.fila = []; ST.total = 0; ST.pos = 0; ST.resp = {}; ST.feitas = 0; ST.certas = 0; ST.erro = ''; ST.iniciado = true;
-  guardar('simulado-prf-ob-tema', tema);
+async function abrirStamina(materia, tema) {
+  pararCron();
+  ST.materia = materia; ST.tema = tema; ST.seed = Math.random().toString(36).slice(2, 8); ST.instante = null; ST.carregando = null; ST.fila = []; ST.total = 0; ST.pos = 0; ST.resp = {};
+  ST.feitas = 0; ST.certas = 0; ST.puladas = 0; ST.aviso = ''; ST.erro = ''; ST.iniciado = true;
+  guardar('simulado-prf-st-materia', materia); guardar('simulado-prf-ob-tema', tema);
   renderStamina('carregando');
   const seed = ST.seed;
   try { await carregarSt(); } catch (e) { if (seed === ST.seed) { ST.erro = e.message; renderStamina(); } return; }
   if (seed !== ST.seed) return;
-  if (!ST.total && !['todos', 'erros', 'dificeis'].includes(tema) && !OBJ.temas.some(x => x.tema === tema)) return abrirStamina('todos');
-  renderStamina();
+  if (materia !== 'todas' && !OBJ.temas.some(t => t.materia === materia)) return abrirStamina('portugues', 'todos');
+  if (!ST.total && !['todos', 'erros', 'dificeis'].includes(tema) && !OBJ.temas.some(t => t.materia === materia && t.tema === tema)) return abrirStamina(materia, 'todos');
+  renderStamina('en');
+}
+// Explicação: a resposta certa e o porquê, por que a sua estava errada, a regra, um macete e outro exemplo.
+function expObj(q, r) {
+  const e = q.explicacao || {}, ok = r === q.gabarito, alt = e.alternativas || {};
+  const p = [`<p><b>${ok ? 'Isso!' : `Resposta: ${q.gabarito}.`}</b> ${esc(e.porque)}</p>`];
+  if (!ok && alt[r]) p.push(`<p><b>Por que não ${r}:</b> ${esc(alt[r])}</p>`);
+  if (e.regra) p.push(`<p><b>Regra:</b> ${esc(e.regra)}</p>`);
+  if (e.dica) p.push(`<p><b>Macete:</b> ${esc(e.dica)}</p>`);
+  if (e.exemplo) p.push(`<p><b>Outro exemplo:</b> ${esc(e.exemplo)}</p>`);
+  const outras = Object.keys(alt).filter(L => L !== r && L !== q.gabarito).sort();
+  const det = outras.length ? `<details><summary>Por que as outras estão erradas</summary>${outras.map(L => `<p><b>${L}:</b> ${esc(alt[L])}</p>`).join('')}</details>` : '';
+  return `<div class="exp${ok ? ' g' : ''}">${p.join('')}${det}</div>`;
 }
 function renderStamina(foco) {
-  const el = $('v-stamina'), hn = hojeN(), q = ST.fila[ST.pos], r = q ? ST.resp[q.id] : null;
+  pararCron();
+  const el = $('v-stamina'), hn = hojeN(), q = ST.fila[ST.pos], r = q ? ST.resp[kq(q)] : null;
   const passos = Array.from({ length: META_STAMINA }, (_, i) => `<i class="${i < hn ? 'feito' : ''}"></i>`).join('');
   const meta = hn >= META_STAMINA ? `Hoje: <b>${hn}</b> · meta feita, siga quanto quiser` : `Hoje: <b>${hn}</b> de ${META_STAMINA} da meta`;
-  const sessao = ST.feitas ? `Nesta sessão: ${ST.certas} de ${ST.feitas} certas` : '';
-  const temas = OBJ.temas, nErr = temas.reduce((s, t) => s + (t.erradas_agora || 0), 0), nDif = temas.reduce((s, t) => s + (t.dificeis || 0), 0);
-  const opt = (v, rot) => `<option value="${esc(v)}"${ST.tema === v ? ' selected' : ''}>${esc(rot)}</option>`;
-  const sel = `<label class="st-tema">Tema <select id="st-tema">${opt('todos', 'Todos os temas')}${temas.map(t => opt(t.tema, t.tema)).join('')}${opt('erros', `Meus erros (${nErr})`)}${opt('dificeis', `Difíceis (${nDif})`)}</select></label>`;
+  const sessao = ST.feitas || ST.puladas ? `Nesta sessão: ${ST.certas} de ${ST.feitas} certas${ST.puladas ? ` · ${plural(ST.puladas, 'pulada', 'puladas')}` : ''}` : '';
+  const ms = materiasSt(), temas = OBJ.temas.filter(t => ST.materia === 'todas' || t.materia === ST.materia);
+  const nErr = temas.reduce((s, t) => s + (t.erradas_agora || 0), 0), nDif = temas.reduce((s, t) => s + (t.dificeis || 0), 0);
+  const opt = (v, rot, atual) => `<option value="${esc(v)}"${atual === v ? ' selected' : ''}>${esc(rot)}</option>`;
+  const selM = `<label class="campo"><span>Matéria</span><select id="st-materia">${ms.map(s => opt(s, `${curto(s)} (${OBJ.temas.filter(t => t.materia === s).reduce((n, t) => n + t.total, 0)})`, ST.materia)).join('')}${opt('todas', 'Todas misturadas', ST.materia)}</select></label>`;
+  const selT = `<label class="campo"><span>Tema</span><select id="st-tema">${opt('todos', 'Todos os temas', ST.tema)}${ST.materia === 'todas' ? '' : temas.map(t => opt(t.tema, t.tema, ST.tema)).join('')}${opt('erros', `Meus erros (${nErr})`, ST.tema)}${opt('dificeis', `Difíceis (${nDif})`, ST.tema)}</select></label>`;
+  const tempo = `<label class="chk-mini"><input type="checkbox" id="st-tempo"${TEMPO_LIGADO ? ' checked' : ''}> 10 segundos por pergunta (sem resposta, pula)</label>`;
   let corpo;
   if (foco === 'carregando') corpo = '<p class="aviso">Carregando…</p>';
   else if (ST.erro) corpo = `<p class="aviso">Não consegui carregar as perguntas (${esc(ST.erro)}).</p>`;
-  else if (!ST.total) corpo = `<p class="aviso">${ST.tema === 'erros' ? 'Nenhum erro para revisar. Quando errar uma pergunta, ela aparece aqui.' : ST.tema === 'dificeis' ? 'Nenhuma pergunta marcada como difícil ainda.' : 'Nenhuma pergunta neste tema.'}</p>`;
-  else if (ST.pos >= ST.total) {
-    corpo = `<div class="card st-fim"><h2>Rodada completa</h2><p style="margin:0">Você passou por todas as perguntas ${ST.tema === 'todos' ? '' : 'deste tema '}nesta rodada e acertou <b>${ST.certas}</b> de ${ST.feitas}.</p><div class="acts"><button class="btn laranja" data-acao="nova">Nova rodada</button><a class="btn cinza" href="#stamina-desempenho">Ver desempenho</a></div></div>`;
-  } else if (!q) { corpo = '<p class="aviso">Carregando…</p>'; carregarSt().then(() => renderStamina(foco)).catch(() => {}); }
-  else {
+  else if (!ST.total) corpo = `<p class="aviso">${ST.tema === 'erros' ? 'Nenhum erro para revisar. Quando errar uma pergunta, ela aparece aqui.' : ST.tema === 'dificeis' ? 'Nenhuma pergunta marcada como difícil ainda.' : 'Nenhuma pergunta aqui.'}</p>`;
+  else if (ST.pos >= ST.fila.length) {
+    corpo = `<div class="card st-fim"><h2>Rodada completa</h2><p style="margin:0">Você passou por todas as perguntas ${ST.tema === 'todos' ? '' : 'deste tema '}nesta rodada e acertou <b>${ST.certas}</b> de ${ST.feitas}${ST.puladas ? ` (${plural(ST.puladas, 'pulada', 'puladas')})` : ''}.</p><div class="acts"><button class="btn laranja" data-acao="nova">Nova rodada</button><a class="btn cinza" href="#stamina-desempenho">Ver desempenho</a></div></div>`;
+  } else {
     const ok = r === q.gabarito;
     const alts = q.alternativas.map((a, i) => {
       const L = LETRAS[i]; let cls = 'alt', mk = '';
@@ -1053,60 +1136,74 @@ function renderStamina(foco) {
       const rotulo = r ? (L === q.gabarito ? ' (correta)' : L === r ? ' (sua resposta)' : '') : '';
       return `<button class="${cls}" data-l="${L}" ${r ? 'disabled' : ''} aria-label="${L}: ${esc(a)}${rotulo}"><span class="lt" aria-hidden="true">${L}</span><span class="at">${esc(a)}</span>${mk}</button>`;
     }).join('');
-    const e = q.explicacao || {};
-    const depois = r ? `<div class="exp${ok ? ' g' : ''}"><p><b>${ok ? 'Isso!' : `Resposta: ${q.gabarito}.`}</b> ${esc(e.porque)}</p>${e.dica ? `<p class="dica"><b>Dica:</b> ${esc(e.dica)}</p>` : ''}</div>
+    const depois = r ? `${expObj(q, r)}
       <div class="vote">Para você foi <button class="vt" data-v="f" aria-pressed="${q.dificuldade === 'f'}">Fácil</button><button class="vt" data-v="d" aria-pressed="${q.dificuldade === 'd'}">Difícil</button><button class="vt link" data-s="1" aria-pressed="${!!q.suspeito}">Gabarito errado?</button></div>
+      ${!ok && !q._rev ? (() => { const d = ST.fila.findIndex(x => x._k === q.id + '#rev') - ST.pos - 1; return `<p class="nota">Esta pergunta volta ${d > 0 ? `daqui a ${plural(d, 'pergunta', 'perguntas')}` : 'logo em seguida'}, para você fixar.</p>`; })() : ''}
       <button class="btn laranja largo" id="st-prox" style="min-height:50px">Próxima</button>` : '<p class="nota">Toque na alternativa. A correção aparece na hora. No teclado: A a D e Enter.</p>';
-    corpo = `<article class="oq" data-id="${esc(q.id)}"><span class="st-tag">${esc(q.tema)}</span><p class="en" id="st-en" tabindex="-1">${esc(q.enunciado)}</p><div class="alts" role="group" aria-label="Alternativas">${alts}</div><div aria-live="polite" style="display:flex;flex-direction:column;gap:12px">${depois}</div></article>`;
+    const tag = `${q._rev ? '<b>Revisão</b> · ' : ''}${ST.materia === 'todas' ? esc(curto(q.materia)) + ' · ' : ''}${esc(q.tema)}`;
+    const barra = !r && TEMPO_LIGADO ? '<div class="cron" aria-hidden="true"><i id="st-cron"></i></div>' : '';
+    corpo = `<article class="oq" data-id="${esc(q.id)}"><span class="st-tag">${tag}</span>${barra}<p class="en" id="st-en" tabindex="-1">${esc(q.enunciado)}</p><div class="alts" role="group" aria-label="Alternativas">${alts}</div><div aria-live="polite" style="display:flex;flex-direction:column;gap:12px">${depois}</div></article>`;
   }
   el.innerHTML = bandaSt('stamina') + `<div class="pag" style="gap:12px">
     <div class="passos" role="img" aria-label="Meta de hoje: ${Math.min(hn, META_STAMINA)} de ${META_STAMINA}">${passos}</div>
-    <div class="st-meta" aria-live="polite"><span>${meta}</span><span>${sessao}</span></div>
-    ${sel}
+    <div class="st-meta"><span>${meta}</span><span>${sessao}</span></div>
+    <div class="sel2">${selM}${selT}</div>
+    ${tempo}
+    <p class="nota" id="st-aviso" role="status"${ST.aviso ? '' : ' hidden'}>${esc(ST.aviso)}</p>
     ${corpo}
   </div>`;
+  ST.aviso = '';
   if (foco === 'en' && $('st-en')) $('st-en').focus({ preventScroll: true });
   if (foco === 'prox' && $('st-prox')) $('st-prox').focus({ preventScroll: true });
+  iniciarCron();
 }
 function responderSt(L) {
-  const q = ST.fila[ST.pos]; if (!q || ST.resp[q.id]) return;
-  ST.resp[q.id] = L; const ok = L === q.gabarito;
+  const q = ST.fila[ST.pos]; if (!q || ST.resp[kq(q)]) return;
+  pararCron();
+  ST.resp[kq(q)] = L; const ok = L === q.gabarito;
   ST.feitas++; if (ok) ST.certas++;
-  const t = OBJ.temas.find(x => x.tema === q.tema);
+  const t = OBJ.temas.find(x => x.materia === q.materia && x.tema === q.tema);
   if (t) { t.tentativas++; if (ok) t.certas++; if (!ok && q.ultimo_acerto !== false) t.erradas_agora = (t.erradas_agora || 0) + 1; if (ok && q.ultimo_acerto === false) t.erradas_agora = Math.max(0, (t.erradas_agora || 0) - 1); }
-  q.ultimo_acerto = ok; contarHoje(ok);
+  ST.fila.forEach(x => { if (x.id === q.id) x.ultimo_acerto = ok; });
+  contarHoje(ok);
+  // Errou: a mesma pergunta volta algumas perguntas depois, para tentar de novo com a explicação fresca.
+  if (!ok && !q._rev) ST.fila.splice(Math.min(ST.pos + REVER_DEPOIS, ST.fila.length), 0, { ...q, _rev: true, _k: q.id + '#rev' });
   renderStamina('prox');
   enviar(dados.responderObj(q, L)).catch(() => { const v = document.querySelector('#v-stamina .vote'); if (v) v.insertAdjacentHTML('beforeend', '<span>Não consegui salvar a resposta.</span>'); });
 }
 function proximaSt() {
-  const q = ST.fila[ST.pos]; if (!q || !ST.resp[q.id]) return;
+  const q = ST.fila[ST.pos]; if (!q || !ST.resp[kq(q)]) return;
   ST.pos++;
   if (ST.fila.length - ST.pos < 5 && ST.fila.length < ST.total) carregarSt().catch(() => {});
-  renderStamina(ST.pos < ST.total ? 'en' : null); scrollTo(0, 0);
+  renderStamina(ST.pos < ST.fila.length ? 'en' : null); scrollTo(0, 0);
 }
 $('v-stamina').addEventListener('click', ev => {
   const b = ev.target.closest('.alt'); if (b && !b.disabled) { responderSt(b.dataset.l); return; }
   if (ev.target.closest('#st-prox')) { proximaSt(); return; }
   const vt = ev.target.closest('.vt');
   if (vt) {
-    const q = ST.fila[ST.pos]; if (!q || !ST.resp[q.id]) return;
+    const q = ST.fila[ST.pos]; if (!q || !ST.resp[kq(q)]) return;
     const antes = q.dificuldade;
-    if (vt.dataset.v) q.dificuldade = q.dificuldade === vt.dataset.v ? null : vt.dataset.v;
-    if (vt.dataset.s) q.suspeito = !q.suspeito;
-    vt.parentElement.querySelectorAll('.vt').forEach(x => x.setAttribute('aria-pressed', String(x.dataset.v ? q.dificuldade === x.dataset.v : !!q.suspeito)));
-    if (antes !== q.dificuldade) {
-      const t = OBJ.temas.find(x => x.tema === q.tema);
-      if (t) { t.dificeis = Math.max(0, (t.dificeis || 0) + (q.dificuldade === 'd') - (antes === 'd')); t.faceis = Math.max(0, (t.faceis || 0) + (q.dificuldade === 'f') - (antes === 'f')); }
+    const dif = vt.dataset.v ? (q.dificuldade === vt.dataset.v ? null : vt.dataset.v) : q.dificuldade, sus = vt.dataset.s ? !q.suspeito : q.suspeito;
+    ST.fila.forEach(x => { if (x.id === q.id) { x.dificuldade = dif; x.suspeito = sus; } });
+    vt.parentElement.querySelectorAll('.vt').forEach(x => x.setAttribute('aria-pressed', String(x.dataset.v ? dif === x.dataset.v : !!sus)));
+    if (antes !== dif) {
+      const t = OBJ.temas.find(x => x.materia === q.materia && x.tema === q.tema);
+      if (t) { t.dificeis = Math.max(0, (t.dificeis || 0) + (dif === 'd') - (antes === 'd')); t.faceis = Math.max(0, (t.faceis || 0) + (dif === 'f') - (antes === 'f')); }
     }
-    enviar(dados.votarObj(q, q.dificuldade, q.suspeito)).catch(() => { vt.parentElement.insertAdjacentHTML('beforeend', '<span>Não consegui salvar o voto.</span>'); });
+    enviar(dados.votarObj(q, dif, sus)).catch(() => { vt.parentElement.insertAdjacentHTML('beforeend', '<span>Não consegui salvar o voto.</span>'); });
     return;
   }
-  const a = ev.target.closest('[data-acao]'); if (a && a.dataset.acao === 'nova') abrirStamina(ST.tema);
+  const a = ev.target.closest('[data-acao]'); if (a && a.dataset.acao === 'nova') abrirStamina(ST.materia, ST.tema);
 });
-$('v-stamina').addEventListener('change', ev => { if (ev.target.id === 'st-tema') abrirStamina(ev.target.value); });
+$('v-stamina').addEventListener('change', ev => {
+  if (ev.target.id === 'st-materia') abrirStamina(ev.target.value, 'todos');
+  if (ev.target.id === 'st-tema') abrirStamina(ST.materia, ev.target.value);
+  if (ev.target.id === 'st-tempo') { TEMPO_LIGADO = ev.target.checked; guardar('simulado-prf-st-tempo', TEMPO_LIGADO); renderStamina(); }
+});
 
 /* ============ Desempenho da Stamina ============ */
-const SD = { modo: 'semanas' };
+const SD = { modo: 'semanas', materia: null, resetAberto: false, msg: '' };
 const inicioSemana = d => new Date(d.getFullYear(), d.getMonth(), d.getDate() - ((d.getDay() + 6) % 7)); // segunda-feira
 function somaDias(de, ate) {
   let n = 0, c = 0, u = 0;
@@ -1120,15 +1217,19 @@ function serieSt(modo) {
   if (modo === 'meses') for (let k = 5; k >= 0; k--) { const d = new Date(hoje.getFullYear(), hoje.getMonth() - k, 1), f = new Date(d.getFullYear(), d.getMonth() + 1, 0); out.push({ rot: d.toLocaleDateString('pt-BR', { month: 'short' }).replace('.', ''), nome: d.toLocaleDateString('pt-BR', { month: 'long', year: 'numeric' }), ...somaDias(diaLocal(d), diaLocal(f)) }); }
   return out;
 }
+function porMateriaSt() {
+  return materiasSt().map(s => { const T = temasSt(s), tent = T.reduce((n, t) => n + t.tentativas, 0), cert = T.reduce((n, t) => n + t.certas, 0);
+    return { slug: s, perguntas: T.reduce((n, t) => n + t.total, 0), tentativas: tent, certas: cert, acerto: tent ? cert / tent : null, dificeis: T.reduce((n, t) => n + t.dificeis, 0), faceis: T.reduce((n, t) => n + t.faceis, 0), revisar: T.reduce((n, t) => n + (t.erradas_agora || 0), 0) }; });
+}
 function resumoStamina() {
-  const T = temasSt(), fr = temasFracos();
-  const sem = serieSt('semanas'), mes = serieSt('meses');
-  const ac = x => x.n - x.u ? Math.round(x.c / (x.n - x.u) * 100) / 100 : null;
+  const T = temasSt('todas'), fpm = fracosPorMateria();
+  const ac = x => x.n - x.u ? Math.round(x.c / (x.n - x.u) * 100) / 100 : null, r2 = x => x === null ? null : Math.round(x * 100) / 100;
   return { hoje: hojeN(), meta_diaria: META_STAMINA, sequencia: sequencia(), dias_com_meta_na_semana: diasNaSemana(),
-    semanas: sem.map(x => ({ periodo: x.nome, perguntas: x.n, acerto: ac(x) })), meses: mes.map(x => ({ periodo: x.nome, perguntas: x.n, acerto: ac(x) })),
+    semanas: serieSt('semanas').map(x => ({ periodo: x.nome, perguntas: x.n, acerto: ac(x) })), meses: serieSt('meses').map(x => ({ periodo: x.nome, perguntas: x.n, acerto: ac(x) })),
     votos: { dificeis: T.reduce((s, t) => s + t.dificeis, 0), faceis: T.reduce((s, t) => s + t.faceis, 0) },
-    temas: T.map(t => ({ tema: t.tema, questoes: t.total, respostas: t.tentativas, certas: t.certas, acerto: t.acerto === null ? null : Math.round(t.acerto * 100) / 100, erros_para_revisar: t.erradas_agora || 0, dificeis: t.dificeis, faceis: t.faceis })),
-    foco_no_simulado: { temas_fracos: fr.map(t => t.tema), temas_certo_errado: focoSimulado() } };
+    por_materia: porMateriaSt().map(m => ({ ...m, acerto: r2(m.acerto) })),
+    temas: T.map(t => ({ materia: t.materia, tema: t.tema, perguntas: t.total, respostas: t.tentativas, certas: t.certas, acerto: r2(t.acerto), erros_para_revisar: t.erradas_agora || 0, dificeis: t.dificeis, faceis: t.faceis })),
+    foco_no_simulado: { temas_fracos: Object.fromEntries(Object.entries(fpm).map(([m, ts]) => [m, ts.map(t => t.tema)])), temas_certo_errado: focoSimulado() } };
 }
 function renderStDesempenho() {
   const el = $('v-stamina-desempenho'), hoje = new Date(), s0 = inicioSemana(hoje);
@@ -1136,7 +1237,7 @@ function renderStDesempenho() {
   const pc = x => x.n - x.u ? pct(x.c / (x.n - x.u)) + '%' : '–';
   const titulo = est.n ? `Esta semana: ${plural(est.n, 'pergunta', 'perguntas')}, ${pc(est)} de acerto` : 'Nenhuma pergunta nesta semana ainda';
   const comp = ant.n ? `Semana passada: ${plural(ant.n, 'pergunta', 'perguntas')}, ${pc(ant)} de acerto.` : 'Semana passada: nenhuma pergunta.';
-  const T = temasSt(), tent = T.reduce((s, t) => s + t.tentativas, 0), cert = T.reduce((s, t) => s + t.certas, 0);
+  const T = temasSt('todas'), tent = T.reduce((s, t) => s + t.tentativas, 0), cert = T.reduce((s, t) => s + t.certas, 0);
   const nDif = T.reduce((s, t) => s + t.dificeis, 0), nFac = T.reduce((s, t) => s + t.faceis, 0), hn = hojeN(), seq = sequencia();
   const kpis = `<div class="kpis"><div class="kpi"><b>${hn}</b><span>hoje${hn >= META_STAMINA ? ' · meta feita' : ` · meta ${META_STAMINA}`}</span></div><div class="kpi"><b>${seq}</b><span>${seq === 1 ? 'dia seguido' : 'dias seguidos'} com a meta</span></div><div class="kpi"><b>${tent ? pct(cert / tent) + '%' : '–'}</b><span>de acerto em ${tent}</span></div></div>`;
   // Progresso: colunas empilhadas (azul = certas, vermelho = erradas); acima, quantas; abaixo, o % de acerto.
@@ -1148,32 +1249,67 @@ function renderStDesempenho() {
     <div class="cols-st" role="img" aria-label="${esc(S.map(x => `${x.nome}: ${x.n} perguntas, ${pc(x)} de acerto`).join('; '))}">${cols}</div>
     <div class="eixo-st" aria-hidden="true">${S.map(x => `<span>${esc(x.rot)}</span>`).join('')}</div>
     <div class="eixo-st pc" aria-hidden="true">${S.map(x => `<span>${x.n ? pc(x) : ''}</span>`).join('')}</div>
-    <p class="nota" style="margin-top:6px">Número em cima: perguntas no período. Embaixo: % de acerto.</p></div>`;
+    <p class="nota" style="margin-top:6px">Número em cima: perguntas no período, de todas as matérias. Embaixo: % de acerto.</p></div>`;
+  // Por matéria
+  const PM = porMateriaSt(), comResp = PM.filter(m => m.tentativas), semResp = PM.filter(m => !m.tentativas);
+  const pmCard = `<div class="card"><b style="font-size:16px">Por matéria</b>${comResp.length ? comResp.sort((a, b) => (a.acerto ?? 1) - (b.acerto ?? 1)).map(m => `<div class="tema-l"><div class="tl"><b style="font-size:15px">${esc(curto(m.slug))}</b><small><b style="color:var(--ink)">${pct(m.acerto)}% de acerto</b> · ${plural(m.tentativas, 'resposta', 'respostas')}${m.dificeis ? ` · ${plural(m.dificeis, 'difícil', 'difíceis')}` : ''}${m.faceis ? ` · ${plural(m.faceis, 'fácil', 'fáceis')}` : ''}${m.revisar ? ` · ${m.revisar} para revisar` : ''}</small><div class="trilho"><i class="c" style="width:${(m.acerto * 100).toFixed(1)}%"></i><i class="e" style="width:${((1 - m.acerto) * 100).toFixed(1)}%"></i></div></div><button class="btn cinza" data-treinar-m="${m.slug}" aria-label="Treinar ${esc(curto(m.slug))}">Treinar</button></div>`).join('') : '<p class="nota" style="margin-top:4px">Responda perguntas para ver o acerto de cada matéria.</p>'}${semResp.length ? `<p class="nota" style="margin-top:8px">Ainda sem respostas: ${esc(juntar(semResp.map(m => curto(m.slug))))}.</p>` : ''}</div>`;
   const votados = nDif + nFac;
   const topDif = [...T].filter(t => t.dificeis).sort((a, b) => b.dificeis - a.dificeis).slice(0, 3);
   const fd = `<div class="card"><b style="font-size:16px">Fácil × Difícil</b><p class="nota" style="margin-top:4px">${votados ? `Você marcou <b style="color:var(--ink)">${plural(nDif, 'pergunta difícil', 'perguntas difíceis')}</b> e <b style="color:var(--ink)">${plural(nFac, 'fácil', 'fáceis')}</b>.` : 'Depois de responder, marque Fácil ou Difícil: aparece aqui e guia o simulado e as próximas perguntas.'}</p>
     ${votados ? `<div class="fd" role="img" aria-label="${nDif} difíceis e ${nFac} fáceis"><i class="d" style="width:${(nDif / votados * 100).toFixed(1)}%"></i><i class="f" style="width:${(nFac / votados * 100).toFixed(1)}%"></i></div><p class="leg2"><span><i style="background:var(--btn-orange)"></i>difícil</span><span><i style="background:var(--sc)"></i>fácil</span></p>` : ''}
-    ${topDif.length ? `<p class="nota">Mais difíceis para você: ${esc(juntar(topDif.map(t => `${t.tema} (${t.dificeis})`)))}.</p>` : ''}</div>`;
-  const ordem = [...T].sort((a, b) => (b.tentativas ? 1 : 0) - (a.tentativas ? 1 : 0) || b.peso - a.peso || (a.acerto ?? 1) - (b.acerto ?? 1) || (a.tema < b.tema ? -1 : 1));
+    ${topDif.length ? `<p class="nota">Mais difíceis para você: ${esc(juntar(topDif.map(t => `${nomeTema(t)}: ${t.dificeis}`)))}.</p>` : ''}</div>`;
+  // Temas de uma matéria
+  const ms = materiasSt(); if (!SD.materia || !ms.includes(SD.materia)) SD.materia = ms.includes(ST.materia) ? ST.materia : (ms[0] || 'portugues');
+  const TM = temasSt(SD.materia);
+  const ordem = [...TM].sort((a, b) => (b.tentativas ? 1 : 0) - (a.tentativas ? 1 : 0) || b.peso - a.peso || (a.acerto ?? 1) - (b.acerto ?? 1) || (a.tema < b.tema ? -1 : 1));
   const linhas = ordem.map(t => {
     const extra = [t.dificeis ? plural(t.dificeis, 'difícil', 'difíceis') : '', t.faceis ? plural(t.faceis, 'fácil', 'fáceis') : '', t.erradas_agora ? `${t.erradas_agora} para revisar` : ''].filter(Boolean).join(' · ');
-    const sub = (t.tentativas ? plural(t.tentativas, 'resposta', 'respostas') : `nenhuma resposta · ${t.total} perguntas`) + (extra ? ' · ' + extra : '');
+    const sub = (t.tentativas ? plural(t.tentativas, 'resposta', 'respostas') : `nenhuma resposta · ${plural(t.total, 'pergunta', 'perguntas')}`) + (extra ? ' · ' + extra : '');
     const trilho = t.tentativas ? `<i class="c" style="width:${(t.certas / t.tentativas * 100).toFixed(1)}%"></i><i class="e" style="width:${(t.erradas / t.tentativas * 100).toFixed(1)}%"></i>` : '';
-    return `<div class="tema-l"><div class="tl" title="${esc(t.tentativas ? `${t.tema}: ${t.certas} certas e ${t.erradas} erradas` : t.tema)}"><b style="font-size:15px">${esc(t.tema)}</b><small>${t.tentativas ? `<b style="color:var(--ink)">${pct(t.acerto)}% de acerto</b> · ` : ''}${esc(sub)}</small><div class="trilho">${trilho}</div></div><button class="btn cinza" data-treinar="${esc(t.tema)}" aria-label="Treinar ${esc(t.tema)}">Treinar</button></div>`;
+    return `<div class="tema-l"><div class="tl" title="${esc(t.tentativas ? `${t.tema}: ${t.certas} certas e ${t.erradas} erradas` : t.tema)}"><b style="font-size:15px">${esc(t.tema)}</b><small>${t.tentativas ? `<b style="color:var(--ink)">${pct(t.acerto)}% de acerto</b> · ` : ''}${esc(sub)}</small><div class="trilho">${trilho}</div></div><button class="btn cinza" data-treinar="${esc(t.tema)}" data-m="${t.materia}" aria-label="Treinar ${esc(t.tema)}">Treinar</button></div>`;
   }).join('');
-  const temasCard = `<div class="card"><b style="font-size:16px">Temas</b><p class="nota" style="margin-top:4px">Os que mais pedem treino primeiro: erros para revisar e votos Difícil.</p><div style="margin-top:6px">${linhas}</div></div>`;
-  const fr = temasFracos(), fs = focoSimulado();
-  const simCard = `<div class="card" style="border:1.5px solid var(--blue)"><b style="font-size:16px">O que vai para o simulado</b>${fr.length ? `<p class="nota" style="margin-top:4px">Seus temas mais fracos aqui: <b style="color:var(--ink)">${esc(juntar(fr.map(t => t.tema)))}</b>. No Português dos simulados, os itens Certo/Errado destes temas entram primeiro:</p><div class="chips-t">${fs.map(t => `<span>${esc(t)}</span>`).join('')}</div><p class="nota" style="margin-top:8px">Eles também guiam o próximo lote de questões quando você usa o Copiar desempenho.</p>` : '<p class="nota" style="margin-top:4px">Quando você errar perguntas ou marcar temas como difíceis, eles passam a ter prioridade no Português dos simulados e no próximo lote de questões.</p>'}</div>`;
+  const temasCard = `<div class="card"><div style="display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap"><b style="font-size:16px">Temas</b><label class="campo" style="flex-direction:row;align-items:center;gap:8px"><span>Matéria</span><select id="sd-materia">${ms.map(s => `<option value="${s}"${SD.materia === s ? ' selected' : ''}>${esc(curto(s))}</option>`).join('')}</select></label></div><p class="nota" style="margin-top:4px">Os que mais pedem treino primeiro: erros para revisar e votos Difícil.</p><div style="margin-top:6px">${linhas}</div></div>`;
+  // O que vai para o simulado
+  const fpm = fracosPorMateria(), fs = focoSimulado();
+  const simCard = `<div class="card" style="border:1.5px solid var(--blue)"><b style="font-size:16px">O que vai para o simulado</b>${Object.keys(fpm).length ? `<p class="nota" style="margin-top:4px">Seus temas mais fracos aqui fazem os itens Certo/Errado ligados a eles entrarem primeiro nos simulados:</p>${Object.entries(fpm).map(([m, ts]) => `<p style="margin:8px 0 0;font-size:15px"><b>${esc(curto(m))}:</b> ${esc(juntar(ts.map(t => t.tema)))}</p><div class="chips-t">${fs.filter(([x]) => x === m).map(([, t]) => `<span>${esc(t)}</span>`).join('')}</div>`).join('')}<p class="nota" style="margin-top:8px">Eles também guiam o próximo lote de questões quando você usa o Copiar desempenho.</p>` : '<p class="nota" style="margin-top:4px">Quando você errar perguntas ou marcar temas como difíceis, eles passam a ter prioridade nos simulados e no próximo lote de questões.</p>'}</div>`;
+  // Reset só da Stamina
+  const reset = `<section class="card" aria-label="Resetar desempenho da Stamina"><button class="btn perigo" id="sd-reset-abrir" aria-expanded="${SD.resetAberto}" aria-controls="sd-reset">Resetar desempenho da Stamina</button>
+    <div id="sd-reset" class="reset-conf"${SD.resetAberto ? '' : ' hidden'} style="margin-top:12px">
+      <p><b>Apagar as respostas da Stamina?</b> O Simulado e o roadmap não mudam. As perguntas continuam. Não dá para desfazer.</p>
+      <label class="campo"><span>De qual matéria</span><select id="sd-reset-m"><option value="">Todas as matérias</option>${ms.map(s => `<option value="${s}">${esc(curto(s))}</option>`).join('')}</select></label>
+      <label class="chk"><input type="checkbox" id="sd-reset-votos"> Apagar também os votos Fácil/Difícil e as marcas de gabarito errado</label>
+      <div class="acts"><button class="btn perigo cheio" id="sd-reset-ok">Apagar</button><button class="btn cinza" id="sd-reset-nao">Cancelar</button></div>
+      <p class="nota" id="sd-reset-msg" role="status"></p>
+    </div></section>`;
   el.innerHTML = bandaSt('stamina-desempenho') + `<div class="pag">
+    ${SD.msg ? `<p class="aviso ok" role="status">${esc(SD.msg)}</p>` : ''}
     <div><h2 style="font-size:22px;line-height:1.2">${esc(titulo)}</h2><p class="nota" style="margin-top:4px">${esc(comp)}</p></div>
-    ${kpis}${prog}${fd}${simCard}${temasCard}
+    ${kpis}${prog}${pmCard}${fd}${simCard}${temasCard}
     <a class="btn laranja" href="#stamina">Treinar agora</a>
+    ${reset}
   </div>`;
+  SD.msg = '';
 }
-$('v-stamina-desempenho').addEventListener('click', ev => {
+$('v-stamina-desempenho').addEventListener('click', async ev => {
   const m = ev.target.closest('[data-modo]'); if (m) { SD.modo = m.dataset.modo; renderStDesempenho(); const n = document.querySelector(`[data-modo="${SD.modo}"]`); if (n) n.focus(); return; }
-  const t = ev.target.closest('[data-treinar]'); if (t) { ST.tema = t.dataset.treinar; ST.iniciado = false; guardar('simulado-prf-ob-tema', ST.tema); irPara('stamina'); }
+  const t = ev.target.closest('[data-treinar]'); if (t) { ST.materia = t.dataset.m; ST.tema = t.dataset.treinar; ST.iniciado = false; guardar('simulado-prf-st-materia', ST.materia); guardar('simulado-prf-ob-tema', ST.tema); irPara('stamina'); return; }
+  const tm = ev.target.closest('[data-treinar-m]'); if (tm) { ST.materia = tm.dataset.treinarM; ST.tema = 'todos'; ST.iniciado = false; guardar('simulado-prf-st-materia', ST.materia); guardar('simulado-prf-ob-tema', 'todos'); irPara('stamina'); return; }
+  if (ev.target.closest('#sd-reset-abrir')) { SD.resetAberto = !SD.resetAberto; renderStDesempenho(); const x = SD.resetAberto ? $('sd-reset-nao') : $('sd-reset-abrir'); if (x) x.focus(); return; }
+  if (ev.target.closest('#sd-reset-nao')) { SD.resetAberto = false; renderStDesempenho(); $('sd-reset-abrir').focus(); return; }
+  const ok = ev.target.closest('#sd-reset-ok');
+  if (ok) {
+    ok.disabled = true; $('sd-reset-msg').textContent = 'Apagando…';
+    const materia = $('sd-reset-m').value || null;
+    try {
+      const r = await dados.resetar({ escopo: 'stamina', votos: $('sd-reset-votos').checked, materia });
+      ST.iniciado = false; SD.resetAberto = false;
+      await atualizarObj();
+      SD.msg = `Stamina zerada${materia ? ` em ${curto(materia)}` : ''}: ${plural(r.respostas_apagadas, 'resposta apagada', 'respostas apagadas')}${r.votos_apagados ? ` e ${plural(r.votos_apagados, 'voto', 'votos')}` : ''}.`;
+      renderStDesempenho(); scrollTo(0, 0);
+    } catch (e) { ok.disabled = false; $('sd-reset-msg').textContent = 'Não consegui apagar: ' + e.message; }
+  }
 });
+$('v-stamina-desempenho').addEventListener('change', ev => { if (ev.target.id === 'sd-materia') { SD.materia = ev.target.value; renderStDesempenho(); const s = $('sd-materia'); if (s) s.focus(); } });
 
 document.addEventListener('keydown', ev => {
   if (ev.ctrlKey || ev.metaKey || ev.altKey || ev.target.closest('input, textarea, select')) return;
@@ -1182,8 +1318,8 @@ document.addEventListener('keydown', ev => {
     const q = ST.fila[ST.pos]; if (!q) return;
     const n = q.alternativas.length; let L = null;
     if (/^[A-E]$/.test(k) && LETRAS.indexOf(k) < n) L = k; else if (/^[1-5]$/.test(k) && Number(k) <= n) L = LETRAS[Number(k) - 1];
-    if (L && !ST.resp[q.id]) { ev.preventDefault(); responderSt(L); }
-    else if ((ev.key === 'Enter' || ev.key === 'ArrowRight') && ST.resp[q.id] && !ev.target.closest('button, a')) { ev.preventDefault(); proximaSt(); }
+    if (L && !ST.resp[kq(q)]) { ev.preventDefault(); responderSt(L); }
+    else if ((ev.key === 'Enter' || ev.key === 'ArrowRight') && ST.resp[kq(q)] && !ev.target.closest('button, a')) { ev.preventDefault(); proximaSt(); }
   } else if (v === 'prova' && PR && !PR.confirmar) {
     if (k === 'C' || k === 'E' || k === 'B') { ev.preventDefault(); marcar(k); }
     else if (ev.key === 'ArrowRight' && PR.pos < PR.itens.length - 1) { ev.preventDefault(); irItem(PR.pos + 1); }
@@ -1199,14 +1335,14 @@ function mostrarView() {
   VIEWS.forEach(n => { $('v-' + n).hidden = n !== v; });
   document.body.dataset.view = v;
   document.querySelectorAll('.nav a').forEach(a => { if (a.dataset.v === ABA_DA_VIEW[v]) a.setAttribute('aria-current', 'page'); else a.removeAttribute('aria-current'); });
-  clearInterval(relogio); relogio = null;
+  clearInterval(relogio); relogio = null; pararCron();
   if (v === 'inicio') renderInicio();
   if (v === 'simulado') renderSimulado();
   if (v === 'roadmap') renderRoadmap();
   if (v === 'desempenho') renderDesempenho();
   if (v === 'resultado') renderResultado();
   if (v === 'prova') { PR && (PR.confirmar = false); renderProva(); relogio = setInterval(tickRelogio, 1000); }
-  if (v === 'stamina') { if (!ST.iniciado) abrirStamina(ST.tema); else renderStamina(); }
+  if (v === 'stamina') { if (!ST.iniciado) abrirStamina(ST.materia, ST.tema); else renderStamina(); }
   if (v === 'stamina-desempenho') { renderStDesempenho(); atualizarObj().then(() => { if (document.body.dataset.view === 'stamina-desempenho') renderStDesempenho(); }); }
 }
 addEventListener('hashchange', () => { mostrarView(); scrollTo(0, 0); });

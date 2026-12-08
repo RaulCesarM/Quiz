@@ -1,0 +1,122 @@
+[
+ {
+  "id": "ole-0001",
+  "tema": "Lei de Drogas",
+  "enunciado": "Pelo art. 28 da Lei 11.343/2006, quem porta droga para consumo pessoal:",
+  "alternativas": [
+   "está sujeito a pena de reclusão",
+   "fica sujeito a advertência, prestação de serviços à comunidade ou medida educativa, sem prisão",
+   "responde por tráfico",
+   "paga apenas multa"
+  ],
+  "gabarito": "B",
+  "explicacao": {
+   "regra": "O art. 28 prevê, para o usuário: advertência sobre os efeitos das drogas, prestação de serviços à comunidade e medida educativa. Não há pena de prisão.",
+   "porque": "Uso pessoal tem só medidas educativas e restritivas, nunca prisão.",
+   "alternativas": {
+    "A": "Reclusão é pena do tráfico (art. 33: 5 a 15 anos).",
+    "C": "Tráfico exige a finalidade de comércio ou entrega a terceiros.",
+    "D": "Multa só aparece para garantir o cumprimento das medidas, não como pena única."
+   },
+   "dica": "Usuário: advertência, serviço, curso. Traficante: reclusão.",
+   "exemplo": "Em 2024, o STF decidiu que portar maconha para uso pessoal não é crime (é ilícito administrativo) e presumiu usuário quem tem até 40 g ou 6 plantas-fêmeas."
+  },
+  "lote": 1
+ },
+ {
+  "id": "ole-0002",
+  "tema": "Crimes hediondos",
+  "enunciado": "Pela Lei 8.072/1990, os crimes hediondos são:",
+  "alternativas": [
+   "inafiançáveis e insuscetíveis de anistia, graça e indulto",
+   "afiançáveis, se o réu for primário",
+   "puníveis só com multa",
+   "prescritíveis em 2 anos"
+  ],
+  "gabarito": "A",
+  "explicacao": {
+   "regra": "Hediondos e equiparados (tortura, tráfico e terrorismo) são insuscetíveis de anistia, graça e indulto e de fiança (art. 2º). A Constituição (art. 5º, XLIII) também os declara inafiançáveis.",
+   "porque": "A lei proíbe fiança e os três perdões: anistia, graça e indulto.",
+   "alternativas": {
+    "B": "Ser primário não torna o crime afiançável.",
+    "C": "São crimes graves, punidos com reclusão.",
+    "D": "A prescrição segue a regra geral do CP pelo tamanho da pena."
+   },
+   "dica": "Hediondo: sem fiança e sem AGI (anistia, graça, indulto).",
+   "exemplo": "Liberdade provisória sem fiança é possível, segundo o STF."
+  },
+  "lote": 1
+ },
+ {
+  "id": "ole-0003",
+  "tema": "Estatuto do Desarmamento",
+  "enunciado": "Na Lei 10.826/2003, a diferença entre posse e porte de arma de fogo é que:",
+  "alternativas": [
+   "são sinônimos",
+   "posse é manter a arma em casa ou no local de trabalho (sendo o titular ou responsável); porte é levá-la consigo fora desses lugares",
+   "porte só existe para armas de uso restrito",
+   "posse é sempre crime"
+  ],
+  "gabarito": "B",
+  "explicacao": {
+   "regra": "Posse (art. 12) = ter a arma dentro de casa ou no local de trabalho de que se é titular ou responsável. Porte (art. 14 e 16) = trazer consigo, transportar, fora desses locais.",
+   "porque": "A diferença é o lugar: dentro de casa ou do próprio trabalho é posse; na rua, no carro, é porte.",
+   "alternativas": {
+    "A": "A lei trata posse (art. 12) e porte (art. 14) como crimes diferentes, com penas diferentes.",
+    "C": "O porte ilegal de arma de uso permitido é o art. 14; o de uso restrito, o art. 16.",
+    "D": "Com registro, a posse é legal; crime é a posse irregular."
+   },
+   "dica": "Posse = em casa. Porte = na rua.",
+   "exemplo": "Arma no porta-luvas do carro, sem porte, configura porte ilegal."
+  },
+  "lote": 1
+ },
+ {
+  "id": "ole-0004",
+  "tema": "Lei Maria da Penha",
+  "enunciado": "Aos crimes praticados com violência doméstica e familiar contra a mulher, pela Lei 11.340/2006:",
+  "alternativas": [
+   "aplica-se a transação penal da Lei 9.099/1995",
+   "pode-se aplicar só pena de cesta básica",
+   "não se aplica a Lei 9.099/1995, qualquer que seja a pena",
+   "só se aplica a lei se houver lesão grave"
+  ],
+  "gabarito": "C",
+  "explicacao": {
+   "regra": "O art. 41 afasta a Lei 9.099/1995 (juizados especiais, transação penal, suspensão condicional do processo), independentemente da pena. O art. 17 proíbe pena de cesta básica ou só de pagamento.",
+   "porque": "O art. 41 diz expressamente que a Lei 9.099 não se aplica, seja qual for a pena.",
+   "alternativas": {
+    "A": "Transação penal é instituto da Lei 9.099, afastada pelo art. 41.",
+    "B": "O art. 17 veda pena de cesta básica ou de prestação pecuniária isolada.",
+    "D": "A lei protege contra qualquer forma de violência doméstica: física, psicológica, sexual, patrimonial e moral."
+   },
+   "dica": "Maria da Penha: sem Juizado, sem transação, sem cesta básica.",
+   "exemplo": "Descumprir medida protetiva de urgência é crime (art. 24-A)."
+  },
+  "lote": 1
+ },
+ {
+  "id": "ole-0005",
+  "tema": "Abuso de autoridade",
+  "enunciado": "Na Lei 13.869/2019, para haver crime de abuso de autoridade, o agente precisa agir com a finalidade específica de:",
+  "alternativas": [
+   "agir com culpa",
+   "divergir na interpretação da lei",
+   "obter apenas vantagem financeira",
+   "prejudicar outrem ou beneficiar a si ou a terceiro, ou por mero capricho ou satisfação pessoal"
+  ],
+  "gabarito": "D",
+  "explicacao": {
+   "regra": "O art. 1º, § 1º, exige dolo com finalidade específica: prejudicar outrem, beneficiar a si ou a terceiro, ou agir por capricho ou satisfação pessoal. O § 2º diz que divergência na interpretação da lei ou na avaliação de fatos e provas não configura abuso.",
+   "porque": "Sem essa finalidade específica, não há crime de abuso de autoridade.",
+   "alternativas": {
+    "A": "Não existe abuso de autoridade culposo.",
+    "B": "Divergência de interpretação é expressamente excluída (§ 2º).",
+    "C": "A finalidade não precisa ser financeira: basta prejudicar, beneficiar ou capricho."
+   },
+   "dica": "Abuso de autoridade = dolo + finalidade especial (prejudicar, beneficiar, capricho).",
+   "exemplo": "O crime da lei alcança qualquer agente público, servidor ou não."
+  },
+  "lote": 1
+ }
+]

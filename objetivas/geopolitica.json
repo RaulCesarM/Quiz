@@ -1,0 +1,122 @@
+[
+ {
+  "id": "oge-0001",
+  "tema": "Transportes",
+  "enunciado": "No Brasil, o principal modal de transporte de cargas é o:",
+  "alternativas": [
+   "ferroviário",
+   "hidroviário",
+   "rodoviário",
+   "aéreo"
+  ],
+  "gabarito": "C",
+  "explicacao": {
+   "regra": "A matriz de transporte de cargas do Brasil é concentrada nas rodovias, que levam mais de 60% da carga; ferrovias e hidrovias têm participação bem menor.",
+   "porque": "O rodoviário domina, herança da opção pelas rodovias a partir dos anos 1950 — e é por isso que a fiscalização da PRF pesa tanto na economia.",
+   "alternativas": {
+    "A": "O ferroviário é o segundo, forte em minério e grãos, mas bem atrás.",
+    "B": "O hidroviário tem grande potencial (bacia amazônica), mas é pouco usado.",
+    "D": "O aéreo leva pouca carga, de alto valor e pouco volume."
+   },
+   "dica": "Brasil sobre rodas: rodoviário primeiro, longe dos outros.",
+   "exemplo": "Para longas distâncias e cargas pesadas, ferrovias e hidrovias seriam mais baratas por tonelada."
+  },
+  "lote": 1
+ },
+ {
+  "id": "oge-0002",
+  "tema": "Fronteiras",
+  "enunciado": "Os países da América do Sul que não fazem fronteira com o Brasil são:",
+  "alternativas": [
+   "Chile e Equador",
+   "Peru e Bolívia",
+   "Uruguai e Paraguai",
+   "Colômbia e Venezuela"
+  ],
+  "gabarito": "A",
+  "explicacao": {
+   "regra": "O Brasil faz fronteira com todos os países sul-americanos, menos Chile e Equador; faz fronteira também com a Guiana Francesa, território da França.",
+   "porque": "Chile e Equador ficam do lado do Pacífico, separados do Brasil por Peru, Bolívia e Colômbia.",
+   "alternativas": {
+    "B": "Peru e Bolívia têm fronteira extensa com o Brasil (Acre, Rondônia, Mato Grosso, Mato Grosso do Sul).",
+    "C": "Uruguai e Paraguai fazem fronteira com o Sul e o Centro-Oeste.",
+    "D": "Colômbia e Venezuela fazem fronteira com a Amazônia brasileira."
+   },
+   "dica": "Os dois do Pacífico ficam de fora: Chile e Equador.",
+   "exemplo": "A maior fronteira terrestre do Brasil é com a Bolívia."
+  },
+  "lote": 1
+ },
+ {
+  "id": "oge-0003",
+  "tema": "Biomas e meio ambiente",
+  "enunciado": "O maior bioma brasileiro em extensão é:",
+  "alternativas": [
+   "Amazônia",
+   "Cerrado",
+   "Mata Atlântica",
+   "Caatinga"
+  ],
+  "gabarito": "A",
+  "explicacao": {
+   "regra": "Pelo IBGE, a Amazônia ocupa quase metade do território (cerca de 49%), seguida pelo Cerrado (cerca de 24%).",
+   "porque": "A Amazônia é o maior bioma do país e cobre a maior parte da Região Norte.",
+   "alternativas": {
+    "B": "O Cerrado é o segundo maior, no Brasil central.",
+    "C": "A Mata Atlântica, no litoral, foi a mais devastada e ocupa área bem menor.",
+    "D": "A Caatinga é o bioma exclusivamente brasileiro, no semiárido, mas menor."
+   },
+   "dica": "Ordem por tamanho: Amazônia, Cerrado, Mata Atlântica, Caatinga, Pampa, Pantanal.",
+   "exemplo": "O Pantanal é o menor bioma brasileiro."
+  },
+  "lote": 1
+ },
+ {
+  "id": "oge-0004",
+  "tema": "Urbanização",
+  "enunciado": "Quando cidades vizinhas crescem até suas áreas urbanas se unirem, ocorre:",
+  "alternativas": [
+   "êxodo rural",
+   "conurbação",
+   "gentrificação",
+   "desertificação"
+  ],
+  "gabarito": "B",
+  "explicacao": {
+   "regra": "Conurbação é a junção física das manchas urbanas de duas ou mais cidades. É comum nas regiões metropolitanas.",
+   "porque": "As cidades crescem uma em direção à outra até virarem uma área urbana contínua: conurbação.",
+   "alternativas": {
+    "A": "Êxodo rural é a migração do campo para a cidade.",
+    "C": "Gentrificação é a valorização de um bairro que expulsa os moradores de menor renda.",
+    "D": "Desertificação é a degradação do solo em áreas secas."
+   },
+   "dica": "Con-urbação = cidades COM cidades, coladas.",
+   "exemplo": "São Paulo e as cidades do ABC formam uma área conurbada."
+  },
+  "lote": 1
+ },
+ {
+  "id": "oge-0005",
+  "tema": "Energia",
+  "enunciado": "A principal fonte de geração de energia elétrica no Brasil é a:",
+  "alternativas": [
+   "térmica a carvão",
+   "nuclear",
+   "solar",
+   "hidrelétrica"
+  ],
+  "gabarito": "D",
+  "explicacao": {
+   "regra": "A matriz elétrica brasileira é majoritariamente renovável, puxada pelas hidrelétricas; eólica e solar crescem rápido.",
+   "porque": "As hidrelétricas ainda geram a maior parte da eletricidade do país.",
+   "alternativas": {
+    "A": "Carvão tem participação pequena na matriz elétrica brasileira.",
+    "B": "A nuclear (Angra 1 e 2) gera pouco no total.",
+    "C": "A solar cresce muito, mas ainda está atrás da hídrica."
+   },
+   "dica": "Eletricidade no Brasil: água primeiro, depois vento e sol.",
+   "exemplo": "Matriz elétrica (só eletricidade) é diferente da matriz energética (inclui petróleo dos transportes)."
+  },
+  "lote": 1
+ }
+]

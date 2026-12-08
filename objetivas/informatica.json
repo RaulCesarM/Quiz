@@ -1,0 +1,122 @@
+[
+ {
+  "id": "oin-0001",
+  "tema": "Malwares",
+  "enunciado": "O malware que criptografa os arquivos da vítima e exige pagamento para liberá-los é o:",
+  "alternativas": [
+   "worm",
+   "ransomware",
+   "spyware",
+   "adware"
+  ],
+  "gabarito": "B",
+  "explicacao": {
+   "regra": "Ransomware sequestra dados (criptografa) e pede resgate; worm se espalha sozinho pela rede; spyware espiona; adware exibe propaganda.",
+   "porque": "Criptografar e cobrar resgate é a definição de ransomware (ransom = resgate).",
+   "alternativas": {
+    "A": "Worm se replica sozinho pela rede, sem precisar de outro arquivo; não sequestra dados.",
+    "C": "Spyware coleta informações do usuário às escondidas.",
+    "D": "Adware mostra anúncios indesejados."
+   },
+   "dica": "Ransom = resgate. Spy = espião. Ad = anúncio. Worm = verme que se espalha.",
+   "exemplo": "A melhor defesa contra ransomware é ter backup atualizado e desconectado da rede."
+  },
+  "lote": 1
+ },
+ {
+  "id": "oin-0002",
+  "tema": "Segurança da informação",
+  "enunciado": "Uma mensagem falsa que imita o banco para levar a vítima a digitar a senha num site falso é:",
+  "alternativas": [
+   "phishing",
+   "firewall",
+   "backup",
+   "cookie"
+  ],
+  "gabarito": "A",
+  "explicacao": {
+   "regra": "Phishing é a fraude que “pesca” dados com mensagens e sites falsos, usando engenharia social.",
+   "porque": "Imitar uma instituição para obter senha é phishing.",
+   "alternativas": {
+    "B": "Firewall é um filtro de tráfego de rede: é proteção, não golpe.",
+    "C": "Backup é cópia de segurança dos dados.",
+    "D": "Cookie é um pequeno arquivo que o site grava no navegador para lembrar preferências e sessões."
+   },
+   "dica": "Phishing = pescaria de senhas com isca falsa.",
+   "exemplo": "Desconfie de link com urgência (“sua conta será bloqueada”) e confira o endereço do site."
+  },
+  "lote": 1
+ },
+ {
+  "id": "oin-0003",
+  "tema": "Planilhas",
+  "enunciado": "Numa planilha (Excel ou Calc), a fórmula =SOMA(A1:A3) soma:",
+  "alternativas": [
+   "apenas A1 e A3",
+   "de A1 até A30",
+   "A1, A2 e A3",
+   "a coluna A inteira"
+  ],
+  "gabarito": "C",
+  "explicacao": {
+   "regra": "Os dois-pontos (:) indicam intervalo, “até”; o ponto e vírgula (;) separa células avulsas, “e”.",
+   "porque": "A1:A3 = de A1 até A3: soma A1, A2 e A3.",
+   "alternativas": {
+    "A": "Para somar só A1 e A3, o certo seria =SOMA(A1;A3).",
+    "B": "O intervalo termina em A3, não em A30.",
+    "D": "A coluna inteira seria =SOMA(A:A)."
+   },
+   "dica": "Dois-pontos = ATÉ. Ponto e vírgula = E.",
+   "exemplo": "=SOMA(B2:B5;D2) soma B2, B3, B4, B5 e D2."
+  },
+  "lote": 1
+ },
+ {
+  "id": "oin-0004",
+  "tema": "Redes",
+  "enunciado": "O “S” de HTTPS indica que a comunicação com o site:",
+  "alternativas": [
+   "é mais rápida",
+   "usa o servidor de e-mail",
+   "dispensa conexão com a internet",
+   "é criptografada"
+  ],
+  "gabarito": "D",
+  "explicacao": {
+   "regra": "HTTPS é o HTTP com TLS: os dados trafegam criptografados entre o navegador e o site, e o certificado digital identifica o servidor.",
+   "porque": "O “S” vem de secure: a conexão é cifrada, o que protege senhas e dados no caminho.",
+   "alternativas": {
+    "A": "A criptografia protege, não acelera a página.",
+    "B": "E-mail usa outros protocolos (SMTP, POP3, IMAP).",
+    "C": "HTTPS é protocolo da web: precisa de conexão."
+   },
+   "dica": "S = Seguro (criptografia com TLS).",
+   "exemplo": "O cadeado mostra que a conexão é cifrada, mas não garante que o site seja honesto: golpistas também usam HTTPS."
+  },
+  "lote": 1
+ },
+ {
+  "id": "oin-0005",
+  "tema": "Computação em nuvem",
+  "enunciado": "O serviço em nuvem que entrega um programa pronto para usar pelo navegador, como um webmail, é:",
+  "alternativas": [
+   "IaaS",
+   "PaaS",
+   "SaaS",
+   "LAN"
+  ],
+  "gabarito": "C",
+  "explicacao": {
+   "regra": "Modelos de nuvem: IaaS (infraestrutura: máquinas virtuais, armazenamento), PaaS (plataforma para desenvolver e hospedar sistemas) e SaaS (software pronto, usado como serviço).",
+   "porque": "Webmail é software pronto que o usuário só usa: SaaS (Software as a Service).",
+   "alternativas": {
+    "A": "IaaS entrega infraestrutura (servidores virtuais) para você montar o que quiser.",
+    "B": "PaaS entrega plataforma para desenvolvedores criarem e rodarem aplicações.",
+    "D": "LAN é rede local, não modelo de nuvem."
+   },
+   "dica": "I = Infra (máquina), P = Plataforma (programar), S = Software (só usar).",
+   "exemplo": "Editores de texto on-line e armazenamento de arquivos pelo navegador também são SaaS."
+  },
+  "lote": 1
+ }
+]

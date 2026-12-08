@@ -11,8 +11,15 @@
   ],
   "gabarito": "C",
   "explicacao": {
-   "porque": "“Tivesse” é o imperfeito do subjuntivo de “ter”; com o particípio, forma o mais-que-perfeito composto do subjuntivo.",
-   "dica": "Auxiliar no imperfeito do subjuntivo + particípio = mais-que-perfeito composto."
+   "regra": "Tempo composto = auxiliar (ter ou haver) + particípio; quem dá o nome é o tempo do auxiliar. Auxiliar no imperfeito do subjuntivo (tivesse) = mais-que-perfeito composto do subjuntivo.",
+   "porque": "“Tivesse” é o imperfeito do subjuntivo de “ter” e “estudado” é particípio. Juntos, indicam uma hipótese sobre algo já concluído no passado (e que não aconteceu): mais-que-perfeito composto do subjuntivo.",
+   "alternativas": {
+    "A": "O perfeito composto do indicativo usa o auxiliar no presente: “tenho estudado”.",
+    "B": "O futuro do pretérito composto usa “teria”: é a outra forma da frase, “teria passado”.",
+    "D": "O imperfeito do subjuntivo é forma simples, sem auxiliar: “estudasse”."
+   },
+   "dica": "Olhe só o auxiliar: tenho → perfeito; tinha → mais-que-perfeito do indicativo; tivesse → mais-que-perfeito do subjuntivo; teria → futuro do pretérito.",
+   "exemplo": "Se a viatura tivesse chegado antes, o acidente teria sido evitado."
   },
   "lote": 1
  },
@@ -28,8 +35,15 @@
   ],
   "gabarito": "C",
   "explicacao": {
-   "porque": "“Vier” é o futuro do subjuntivo de “vir”. “Venha” é presente do subjuntivo; “viesse”, imperfeito do subjuntivo; “virá”, futuro do indicativo.",
-   "dica": "Quando/se + eu vier, eu fizer, eu puser: futuro do subjuntivo."
+   "regra": "Futuro do subjuntivo indica fato futuro e possível e aparece depois de quando, se, enquanto, assim que, logo que, sempre que. Formas: vier, fizer, puser, tiver, estiver.",
+   "porque": "Em “Quando você vier”, a ação ainda vai acontecer e vem depois de “quando”: “vier” é o futuro do subjuntivo de “vir”.",
+   "alternativas": {
+    "A": "“Venha” é presente do subjuntivo (espero que venha): expressa desejo, não futuro com quando/se.",
+    "B": "“Viesse” é imperfeito do subjuntivo: hipótese pouco provável, que pede “ficaria”.",
+    "D": "“Virá” é futuro do presente do indicativo: é uma pergunta direta, não hipótese."
+   },
+   "dica": "Encaixe a forma em “quando eu…”: quando eu vier, quando eu fizer, quando eu puser. Se encaixa, é futuro do subjuntivo.",
+   "exemplo": "Assim que o laudo sair, o delegado será avisado."
   },
   "lote": 1
  },
@@ -45,8 +59,15 @@
   ],
   "gabarito": "B",
   "explicacao": {
-   "porque": "O futuro do subjuntivo de “ver” é “vir” (quando eu vir, se ele vir). “Ver” é o infinitivo.",
-   "dica": "Ver → se eu vir. Vir → se eu vier."
+   "regra": "O futuro do subjuntivo sai do pretérito perfeito: pegue a 3ª pessoa do plural e tire o -ram. Viram → vir; vieram → vier; fizeram → fizer.",
+   "porque": "O verbo é “ver”: eles viram → se ele vir. Por isso “Se o agente vir a placa”.",
+   "alternativas": {
+    "A": "“Ver” é o infinitivo; depois de “se”, com ideia de futuro, o verbo vai para o futuro do subjuntivo.",
+    "C": "“Visse” é imperfeito do subjuntivo e combinaria com “poderia”, não com “poderá”.",
+    "D": "“Verá” é futuro do indicativo e não cabe depois de “se”."
+   },
+   "dica": "Ver → viram → se eu vir. Vir → vieram → se eu vier.",
+   "exemplo": "Quando você vir o sinal vermelho, pare."
   },
   "lote": 1
  },
@@ -62,8 +83,15 @@
   ],
   "gabarito": "B",
   "explicacao": {
-   "porque": "“Intervir” se conjuga como “vir”: ele veio → ele interveio.",
-   "dica": "Derivado de vir segue vir."
+   "regra": "Verbo derivado se conjuga como o verbo de origem: intervir, convir e provir seguem “vir”; manter, deter e conter seguem “ter”.",
+   "porque": "“Vir” no perfeito: ele veio. Então “intervir”: ele interveio.",
+   "alternativas": {
+    "A": "“Interviu” trata “intervir” como se viesse de “ver” (ele viu). É o erro mais comum.",
+    "C": "“Interveu” não existe em nenhum verbo.",
+    "D": "“Intervio” não existe."
+   },
+   "dica": "Ache o verbo de dentro: inter-VIR → como VIR → veio → interveio.",
+   "exemplo": "O agente interveio na briga e deteve o agressor (deter, como ter: teve → deteve)."
   },
   "lote": 1
  },
@@ -79,8 +107,15 @@
   ],
   "gabarito": "C",
   "explicacao": {
-   "porque": "Com “senhor” ou “você”, o imperativo vai para a 3ª pessoa, tirada do presente do subjuntivo (que ele coloque). “Coloca” é a forma de “tu”.",
-   "dica": "Você/senhor no imperativo: forma do subjuntivo."
+   "regra": "Imperativo afirmativo: “tu” e “vós” vêm do presente do indicativo sem o -s; “você”, “senhor”, “nós” e “vocês” vêm do presente do subjuntivo.",
+   "porque": "“Senhor” leva o verbo para a 3ª pessoa, que no imperativo vem do subjuntivo: que ele coloque → coloque.",
+   "alternativas": {
+    "A": "“Coloca” é o imperativo de “tu” (coloca tu); não combina com “senhor”.",
+    "B": "“Colocas” é presente do indicativo (tu colocas): descreve, não ordena.",
+    "D": "“Colocou” é pretérito perfeito: narra o passado."
+   },
+   "dica": "Você/senhor/senhora: use a forma do “que ele…”: que ele coloque → coloque; que ele faça → faça.",
+   "exemplo": "Senhor, apresente a CNH e desligue o motor."
   },
   "lote": 1
  },
@@ -96,8 +131,15 @@
   ],
   "gabarito": "C",
   "explicacao": {
-   "porque": "“Haver” no sentido de existir ou ocorrer é impessoal e fica no singular, e o auxiliar também: deve haver.",
-   "dica": "Haver = existir: sempre singular."
+   "regra": "“Haver” no sentido de existir, ocorrer ou de tempo passado é impessoal: não tem sujeito e fica no singular. O auxiliar que o acompanha também fica no singular.",
+   "porque": "“Muitos veículos” é objeto direto, não sujeito; por isso “havia”, no singular.",
+   "alternativas": {
+    "A": "“Haviam” concorda com “veículos”, mas haver = existir não tem sujeito com que concordar.",
+    "B": "“Houveram problemas” erra pelo mesmo motivo: o certo é “houve problemas”.",
+    "D": "O auxiliar acompanha o impessoal: “deve haver vagas”, no singular."
+   },
+   "dica": "Troque por “existir”: se virar existiam/existem, com “haver” fica no singular (havia/há).",
+   "exemplo": "Houve dois acidentes na BR, e pode haver mais congestionamento à noite."
   },
   "lote": 1
  },
@@ -113,8 +155,15 @@
   ],
   "gabarito": "A",
   "explicacao": {
-   "porque": "Terminações -ado e -ido marcam o particípio, que aqui forma uma oração reduzida de particípio.",
-   "dica": "-ado/-ido: particípio. -ndo: gerúndio. -r: infinitivo."
+   "regra": "Formas nominais do verbo: infinitivo termina em -r, gerúndio em -ndo e particípio em -ado/-ido (e femininos -ada/-ida).",
+   "porque": "“Terminada” termina em -ada: é particípio. Forma uma oração reduzida de particípio com ideia de tempo (depois que a operação terminou).",
+   "alternativas": {
+    "B": "Gerúndio termina em -ndo: “terminando”.",
+    "C": "Infinitivo termina em -r: “terminar”.",
+    "D": "Presente do indicativo seria “termina”; “terminada” não muda de pessoa."
+   },
+   "dica": "-r infinitivo, -ndo gerúndio, -do particípio.",
+   "exemplo": "Concluída a perícia, a pista foi liberada."
   },
   "lote": 1
  },
@@ -130,8 +179,15 @@
   ],
   "gabarito": "B",
   "explicacao": {
-   "porque": "A terminação -ndo marca o gerúndio. A oração “Chegando ao posto” é reduzida de gerúndio, com ideia de tempo.",
-   "dica": "-ndo: gerúndio."
+   "regra": "Gerúndio termina em -ndo. Oração reduzida de gerúndio costuma indicar tempo, causa, condição ou modo.",
+   "porque": "“Chegando” termina em -ndo: é gerúndio. A oração equivale a “Quando chegou ao posto”.",
+   "alternativas": {
+    "A": "O particípio seria “chegado”.",
+    "C": "O infinitivo seria “chegar”.",
+    "D": "O presente do subjuntivo seria “chegue”."
+   },
+   "dica": "Desenvolva a oração: chegando → quando chegou. Se cabe quando/como/se + verbo, é reduzida de gerúndio.",
+   "exemplo": "Respeitando o limite, você evita a multa (= se respeitar o limite)."
   },
   "lote": 1
  },
@@ -147,8 +203,15 @@
   ],
   "gabarito": "A",
   "explicacao": {
-   "porque": "Verbo transitivo direto + “se” com sujeito paciente (drogas foram apreendidas) forma a passiva sintética. A segunda é passiva analítica; a última, reflexiva recíproca.",
-   "dica": "VTD + se + sujeito no plural: passiva sintética, verbo no plural."
+   "regra": "Passiva sintética = verbo transitivo direto + “se” (partícula apassivadora). Quem sofre a ação é o sujeito, e o verbo concorda com ele.",
+   "porque": "“Apreenderam-se drogas” = drogas foram apreendidas: “drogas” é o sujeito paciente, por isso o verbo fica no plural.",
+   "alternativas": {
+    "B": "Aqui o sujeito (os agentes) pratica a ação: voz ativa.",
+    "C": "“Foram apreendidas” é passiva analítica: verbo ser + particípio.",
+    "D": "Em “se cumprimentaram”, um cumprimenta o outro: é reflexiva recíproca, não passiva."
+   },
+   "dica": "Dá para trocar por “foram + particípio”? Então é passiva sintética, e o verbo concorda: vendem-se casas, aluga-se sala.",
+   "exemplo": "Aplicaram-se dez multas na operação (= dez multas foram aplicadas)."
   },
   "lote": 1
  },
@@ -164,8 +227,15 @@
   ],
   "gabarito": "D",
   "explicacao": {
-   "porque": "O sujeito pratica e recebe a ação ao mesmo tempo: olhou a si mesmo.",
-   "dica": "A si mesmo? Reflexiva."
+   "regra": "Voz reflexiva: o sujeito pratica e recebe a ação; o pronome equivale a “a si mesmo”.",
+   "porque": "O motorista olhou a si mesmo no retrovisor: ele faz e sofre a ação.",
+   "alternativas": {
+    "A": "Na ativa simples o sujeito age sobre outro ser: “o motorista olhou a pista”.",
+    "B": "A passiva analítica usa ser + particípio: “foi olhado”.",
+    "C": "A passiva sintética tem sujeito paciente diferente de quem age: “olharam-se os documentos”."
+   },
+   "dica": "Cabe “a si mesmo”? Reflexiva. Cabe “um ao outro”? Reflexiva recíproca.",
+   "exemplo": "O agente feriu-se ao descer da viatura."
   },
   "lote": 1
  },
@@ -181,8 +251,15 @@
   ],
   "gabarito": "B",
   "explicacao": {
-   "porque": "O futuro do pretérito (seria) combina com o imperfeito do subjuntivo (se recusasse).",
-   "dica": "Seria ↔ se fizesse."
+   "regra": "Correlação dos tempos: “se + imperfeito do subjuntivo” (fizesse) pede futuro do pretérito (faria); “se/quando + futuro do subjuntivo” (fizer) pede futuro do presente (fará).",
+   "porque": "A outra oração está em “seria” (futuro do pretérito), que combina com “se recusasse”.",
+   "alternativas": {
+    "A": "“Recusar” (futuro do subjuntivo) combinaria com “será”.",
+    "C": "“Recusa” é presente do indicativo: “se recusa, é autuado”.",
+    "D": "“Recusará” é futuro do indicativo e não cabe depois de “se”."
+   },
+   "dica": "Seria ↔ se fizesse. Será ↔ se fizer.",
+   "exemplo": "Se houvesse radar, o motorista reduziria a velocidade."
   },
   "lote": 1
  },
@@ -198,8 +275,15 @@
   ],
   "gabarito": "A",
   "explicacao": {
-   "porque": "O futuro do presente (será) combina com o futuro do subjuntivo (quando recusar).",
-   "dica": "Será ↔ quando fizer."
+   "regra": "Correlação dos tempos: “quando/se + futuro do subjuntivo” (fizer) pede futuro do presente (fará); “se + imperfeito do subjuntivo” (fizesse) pede futuro do pretérito (faria).",
+   "porque": "“Será” (futuro do presente) combina com o futuro do subjuntivo: quando recusar.",
+   "alternativas": {
+    "B": "“Recusasse” combinaria com “seria”.",
+    "C": "“Recusara” é mais-que-perfeito do indicativo: algo anterior a outro fato passado.",
+    "D": "“Recusava” é imperfeito do indicativo: hábito ou fato em andamento no passado."
+   },
+   "dica": "Quando + futuro do subjuntivo → futuro do presente: quando chegar, verá.",
+   "exemplo": "Quando o laudo ficar pronto, o inquérito será concluído."
   },
   "lote": 1
  },
@@ -215,8 +299,15 @@
   ],
   "gabarito": "C",
   "explicacao": {
-   "porque": "O futuro do subjuntivo de “pôr” é “puser”: se eles puserem. “Pôrem” é infinitivo flexionado (para eles pôrem).",
-   "dica": "Pôr → se eu puser, se eles puserem."
+   "regra": "Futuro do subjuntivo: 3ª pessoa do plural do pretérito perfeito sem o -ram. Puseram → puser, puserem.",
+   "porque": "“Pôr” no perfeito: eles puseram → se eles puserem.",
+   "alternativas": {
+    "A": "“Porem” não é forma de “pôr”.",
+    "B": "“Pôrem” é infinitivo flexionado (para eles pôrem); depois de “se” com ideia de futuro, o certo é “puserem”.",
+    "D": "“Ponharem” não existe: é erro de conjugação."
+   },
+   "dica": "Pôr → puseram → se eu puser, se eles puserem. Repor, compor e supor seguem igual.",
+   "exemplo": "Se os peritos concluírem e propuserem a liberação, a pista abre amanhã."
   },
   "lote": 1
  },
@@ -232,8 +323,15 @@
   ],
   "gabarito": "A",
   "explicacao": {
-   "porque": "“Reaver” segue “haver” nas formas que tem: houve → reouve. É defectivo e não tem “reavo”.",
-   "dica": "Reaver = re + haver: reouve."
+   "regra": "“Reaver” se conjuga como “haver”, mas só nas formas em que aparece o “v”: reouve, reouveram, reaverá, reavendo. Não existem “reavo” nem “reaveja”.",
+   "porque": "“Haver” no perfeito: houve → reaver: reouve.",
+   "alternativas": {
+    "B": "“Reaveu” não existe: o perfeito segue “houve”.",
+    "C": "“Reaviu” também não existe.",
+    "D": "“Reavo” não existe: “reaver” é defectivo no presente (só “nós reavemos” e “vós reaveis”). Diga “recupero”."
+   },
+   "dica": "Reaver = re + haver: houve → reouve; houver → reouver.",
+   "exemplo": "Assim que reouver o carro, o proprietário deve pagar as diárias do pátio."
   },
   "lote": 1
  },
@@ -249,8 +347,15 @@
   ],
   "gabarito": "D",
   "explicacao": {
-   "porque": "“Abolir” não tem a 1ª pessoa do singular do presente do indicativo nem o presente do subjuntivo.",
-   "dica": "Defectivo: falta conjugação (abolir, colorir, reaver, precaver)."
+   "regra": "Verbo defectivo é o que não tem todas as formas. Exemplos: abolir, colorir, falir, reaver, precaver-se.",
+   "porque": "“Abolir” não tem “eu abolo” nem o presente do subjuntivo; nesses casos, usa-se uma locução: “eu vou abolir”.",
+   "alternativas": {
+    "A": "“Andar” é regular e tem todas as formas.",
+    "B": "“Fazer” é irregular, mas completo: irregular não é o mesmo que defectivo.",
+    "C": "“Partir” é regular e completo."
+   },
+   "dica": "Tente dizer “eu ___ agora” no presente. Se soa impossível (eu abolo?), é defectivo.",
+   "exemplo": "“Falir” também é defectivo: “nós falimos” existe; “eu falo”, de falir, não."
   },
   "lote": 1
  },
@@ -266,8 +371,15 @@
   ],
   "gabarito": "B",
   "explicacao": {
-   "porque": "O pretérito perfeito composto (ter no presente + particípio) indica ação repetida ou contínua até agora.",
-   "dica": "Têm feito = vêm fazendo."
+   "regra": "Pretérito perfeito composto (ter ou haver no presente + particípio) indica ação repetida ou contínua do passado até agora.",
+   "porque": "“Têm fiscalizado” = vêm fiscalizando: começaram no passado e continuam.",
+   "alternativas": {
+    "A": "Ação concluída num momento exato é o perfeito simples: “fiscalizaram ontem”.",
+    "C": "Ação futura certa seria “fiscalizarão”.",
+    "D": "Hipótese que não se realizou seria “teriam fiscalizado”."
+   },
+   "dica": "Têm feito = vêm fazendo, até hoje. Fizeram = já acabou.",
+   "exemplo": "Os acidentes têm diminuído desde a instalação dos radares."
   },
   "lote": 1
  },
@@ -283,8 +395,15 @@
   ],
   "gabarito": "D",
   "explicacao": {
-   "porque": "O pretérito imperfeito indica ação durativa, que estava acontecendo quando outra ocorreu.",
-   "dica": "Imperfeito: estava acontecendo."
+   "regra": "Pretérito imperfeito (-ava, -ia) indica ação em andamento, habitual ou de fundo no passado; o perfeito (-ou, -eu) indica ação pontual e concluída.",
+   "porque": "Quando o radar disparou (fato pontual), o carro estava passando: “passava” mostra a ação em andamento.",
+   "alternativas": {
+    "A": "Ação concluída e pontual é o perfeito: “disparou”.",
+    "B": "Ação futura seria “passará”.",
+    "C": "Ordem ou pedido é o imperativo: “passe”."
+   },
+   "dica": "Imperfeito = cena de fundo (estava fazendo). Perfeito = o fato que acontece no meio dela.",
+   "exemplo": "Chovia quando o caminhão tombou."
   },
   "lote": 1
  },
@@ -300,8 +419,15 @@
   ],
   "gabarito": "D",
   "explicacao": {
-   "porque": "“Esteja” é o presente do subjuntivo de “estar”, modo da dúvida, comum depois de “talvez”.",
-   "dica": "Talvez + subjuntivo."
+   "regra": "O subjuntivo expressa dúvida, desejo ou hipótese e aparece depois de talvez, embora, caso e de verbos de desejo (espero que).",
+   "porque": "“Talvez” lança dúvida, e “esteja” é o presente do subjuntivo de “estar” (que ele esteja).",
+   "alternativas": {
+    "A": "O presente do indicativo seria “está”: certeza, que não combina com “talvez” antes do verbo.",
+    "B": "O imperfeito do subjuntivo seria “estivesse”: dúvida sobre o passado.",
+    "C": "O futuro do presente seria “estará”."
+   },
+   "dica": "Talvez + presente do subjuntivo: talvez esteja, talvez saiba, talvez possa.",
+   "exemplo": "Talvez a pista seja interditada à noite."
   },
   "lote": 1
  },
@@ -317,8 +443,15 @@
   ],
   "gabarito": "C",
   "explicacao": {
-   "porque": "“Mas” introduz ideia de oposição.",
-   "dica": "Mas, porém, contudo, todavia, entretanto: adversativas."
+   "regra": "Coordenadas sindéticas: aditivas (e, nem), adversativas (mas, porém, contudo, todavia, entretanto), alternativas (ou… ou, ora… ora), conclusivas (logo, portanto, pois depois do verbo) e explicativas (porque, que, pois antes do verbo).",
+   "porque": "“Mas” liga ideias opostas: acelerou, porém não conseguiu ultrapassar.",
+   "alternativas": {
+    "A": "A conclusiva tiraria uma consequência: “logo, desistiu”.",
+    "B": "A explicativa justificaria: “porque a pista era estreita”.",
+    "D": "Assindética não tem conjunção, e aqui há “mas”."
+   },
+   "dica": "Troque por “porém”. Se o sentido se mantém, é adversativa.",
+   "exemplo": "A pista estava livre; contudo, o motorista reduziu."
   },
   "lote": 1
  },
@@ -334,8 +467,15 @@
   ],
   "gabarito": "D",
   "explicacao": {
-   "porque": "“Pois” antes do verbo, justificando o que se disse, é explicativo.",
-   "dica": "Pois no início da oração: explica."
+   "regra": "“Pois” antes do verbo da sua oração = porque (explicativa). “Pois” depois do verbo, entre vírgulas = portanto (conclusiva).",
+   "porque": "“Pois a prova está próxima” justifica o conselho de estudar: dá para trocar por “porque”.",
+   "alternativas": {
+    "A": "Seria conclusiva com “pois” depois do verbo: “A prova está próxima; estude, pois, todos os dias”.",
+    "B": "A adversativa traria oposição (mas, porém).",
+    "C": "A aditiva somaria ideias (e, nem)."
+   },
+   "dica": "Pois no começo da oração = porque. Pois no meio, entre vírgulas = portanto.",
+   "exemplo": "Reduza a velocidade, pois a pista está molhada."
   },
   "lote": 1
  },
@@ -351,8 +491,15 @@
   ],
   "gabarito": "D",
   "explicacao": {
-   "porque": "“Pois” depois do verbo e entre vírgulas é conclusivo (= portanto).",
-   "dica": "Pois deslocado, entre vírgulas: conclui."
+   "regra": "“Pois” depois do verbo, entre vírgulas = portanto (conclusiva). “Pois” no começo da oração = porque (explicativa).",
+   "porque": "“Deve, pois, ser autuado” = deve, portanto, ser autuado: é a conclusão de ele estar embriagado.",
+   "alternativas": {
+    "A": "Seria explicação com “pois” antes do verbo: “deve ser autuado, pois estava embriagado”.",
+    "B": "Oposição usaria mas, porém, contudo.",
+    "C": "Alternância usaria ou… ou, ora… ora."
+   },
+   "dica": "Pois entre vírgulas, depois do verbo = portanto.",
+   "exemplo": "O teste deu positivo; o condutor será, pois, autuado."
   },
   "lote": 1
  },
@@ -368,8 +515,15 @@
   ],
   "gabarito": "C",
   "explicacao": {
-   "porque": "Assindéticas são as coordenadas sem conjunção, ligadas só pela pontuação.",
-   "dica": "Sem conjunção = assindética."
+   "regra": "Coordenada assindética não tem conjunção: as orações se ligam só por vírgula ou ponto e vírgula. Sindética tem conjunção.",
+   "porque": "“Cheguei, vi, venci” só tem vírgulas entre as orações: três assindéticas.",
+   "alternativas": {
+    "A": "“E” é conjunção: “e vi” é sindética aditiva.",
+    "B": "“Mas” é conjunção: “mas não vi” é sindética adversativa.",
+    "D": "“Ou… ou” é conjunção: são sindéticas alternativas."
+   },
+   "dica": "Síndeto = conjunção. Sem conjunção = assindética.",
+   "exemplo": "O motorista parou, desceu, apresentou os documentos."
   },
   "lote": 1
  },
@@ -385,8 +539,15 @@
   ],
   "gabarito": "C",
   "explicacao": {
-   "porque": "“Ou… ou” indica alternância: uma coisa exclui a outra.",
-   "dica": "Ou… ou, ora… ora, quer… quer: alternativas."
+   "regra": "Coordenadas alternativas: ou… ou, ora… ora, quer… quer, seja… seja. Indicam escolha ou alternância.",
+   "porque": "“Ou estuda, ou desiste”: uma opção exclui a outra.",
+   "alternativas": {
+    "A": "Aditivas somam: “estuda e trabalha”.",
+    "B": "Adversativas opõem: “estuda, mas não passa”.",
+    "D": "Conclusivas concluem: “estuda, logo passa”."
+   },
+   "dica": "Ou, ora, quer repetidos = alternativa.",
+   "exemplo": "Ora chove, ora faz sol na serra."
   },
   "lote": 1
  },
@@ -402,8 +563,15 @@
   ],
   "gabarito": "A",
   "explicacao": {
-   "porque": "“Não só… mas também” soma ações: é aditiva correlativa, apesar do “mas”.",
-   "dica": "Não só… mas também = e."
+   "regra": "Correlativas aditivas: “não só… mas também”, “não apenas… como também”. Elas somam ideias.",
+   "porque": "Ele fiscalizou e também orientou: as ações se somam, apesar da palavra “mas”.",
+   "alternativas": {
+    "B": "Não há oposição: “mas também” não contraria, acrescenta.",
+    "C": "Não há conclusão (logo, portanto).",
+    "D": "Não há justificativa (porque, pois)."
+   },
+   "dica": "Não só X, mas também Y = X e Y.",
+   "exemplo": "A operação não apenas reduziu acidentes, como também diminuiu os roubos de carga."
   },
   "lote": 1
  },
@@ -419,8 +587,15 @@
   ],
   "gabarito": "A",
   "explicacao": {
-   "porque": "“Portanto” e “logo” são conclusivas.",
-   "dica": "Logo, portanto, por isso, então: conclusão."
+   "regra": "Conjunções conclusivas: logo, portanto, por isso, então, assim, pois (depois do verbo).",
+   "porque": "“Logo” também conclui, por isso substitui “portanto” sem mudar o sentido.",
+   "alternativas": {
+    "B": "“Porém” é adversativa: inverte a relação, criando oposição.",
+    "C": "“Porque” explica a causa, não conclui.",
+    "D": "“Embora” é concessiva e ainda pede subjuntivo."
+   },
+   "dica": "“Penso, logo existo”: logo = portanto.",
+   "exemplo": "O pneu estava careca; por isso, o veículo foi retido."
   },
   "lote": 1
  },
@@ -436,8 +611,15 @@
   ],
   "gabarito": "D",
   "explicacao": {
-   "porque": "Aqui “logo” significa “portanto”, não “em seguida”.",
-   "dica": "Troque por “portanto”: se servir, é conclusiva."
+   "regra": "“Logo” pode ser conjunção conclusiva (= portanto) ou advérbio de tempo (= em seguida). Quando liga uma consequência ao que se disse antes, é conclusiva.",
+   "porque": "Choveu muito; portanto, a pista ficou escorregadia: “logo” tira a conclusão, então a oração é coordenada sindética conclusiva.",
+   "alternativas": {
+    "A": "Causal seria a oração da causa (“porque choveu muito”), e aqui “logo” introduz o efeito.",
+    "B": "Explicativa justificaria o que veio antes (pois, porque), não concluiria.",
+    "C": "Temporal seria “logo que” (= assim que), com outra estrutura: “Logo que choveu, a pista ficou escorregadia”."
+   },
+   "dica": "Troque por “portanto”. Se servir, é conclusiva.",
+   "exemplo": "O condutor não tinha CNH; logo, o veículo não pôde seguir com ele ao volante."
   },
   "lote": 1
  },
@@ -453,8 +635,15 @@
   ],
   "gabarito": "D",
   "explicacao": {
-   "porque": "A oração é o sujeito de “é necessário”: isso é necessário.",
-   "dica": "Troque por “isso”: se virar sujeito, é subjetiva."
+   "regra": "Subordinada substantiva subjetiva é o sujeito da oração principal. Aparece muito depois de “é necessário”, “é importante”, “convém”, “parece”, “sabe-se”.",
+   "porque": "Troque a oração por “isso”: “Isso é necessário”. Ela é o sujeito de “é necessário”, então é subjetiva.",
+   "alternativas": {
+    "A": "Objetiva direta completa um verbo transitivo direto (disse que…, pediu que…); aqui não há verbo pedindo objeto.",
+    "B": "Predicativa vem depois de verbo de ligação e caracteriza um sujeito já presente (“O problema é que…”).",
+    "C": "Completiva nominal completa um nome com preposição (“certeza de que…”)."
+   },
+   "dica": "Ponha “isso” no lugar da oração: se “isso” virar o sujeito da frase, é subjetiva.",
+   "exemplo": "Convém que o condutor descanse a cada quatro horas."
   },
   "lote": 1
  },
@@ -470,8 +659,15 @@
   ],
   "gabarito": "D",
   "explicacao": {
-   "porque": "Ela completa “disse” sem preposição: disse isso.",
-   "dica": "Verbo sem preposição + “que” = objetiva direta."
+   "regra": "Subordinada substantiva objetiva direta completa um verbo transitivo direto, sem preposição: disse que, pediu que, sabe que.",
+   "porque": "“Disse” pede um complemento sem preposição: disse isso. A oração “que a pista estava interditada” é esse objeto.",
+   "alternativas": {
+    "A": "Adjetiva começa com pronome relativo e qualifica um nome anterior (“a pista que estava interditada”).",
+    "B": "Causal indicaria motivo (porque, já que).",
+    "C": "Subjetiva seria o sujeito; aqui o sujeito é “o agente”."
+   },
+   "dica": "Troque a oração por “isso”: “disse isso”, sem preposição → objetiva direta.",
+   "exemplo": "O motorista afirmou que não tinha bebido."
   },
   "lote": 1
  },
@@ -487,8 +683,15 @@
   ],
   "gabarito": "D",
   "explicacao": {
-   "porque": "Ela completa o verbo “precisar”, que exige a preposição “de”.",
-   "dica": "Completa verbo com preposição: objetiva indireta."
+   "regra": "Subordinada substantiva objetiva indireta completa um verbo que pede preposição: precisar de, gostar de, lembrar-se de, convencer de.",
+   "porque": "“Precisar” exige “de”: precisava disso. A oração “de que alguém o ajudasse” completa o verbo com preposição.",
+   "alternativas": {
+    "A": "Completiva nominal completa um nome (certeza de, medo de); aqui quem pede o complemento é o verbo “precisar”.",
+    "B": "Objetiva direta não tem preposição; aqui há “de”.",
+    "C": "Predicativa vem depois de verbo de ligação (é, parece)."
+   },
+   "dica": "Quem pede a preposição? Se for um verbo, é objetiva indireta; se for um nome, completiva nominal.",
+   "exemplo": "O agente lembrou-se de que a placa estava adulterada."
   },
   "lote": 1
  },
@@ -504,8 +707,15 @@
   ],
   "gabarito": "A",
   "explicacao": {
-   "porque": "Ela completa o substantivo “certeza”, e não o verbo.",
-   "dica": "Completa nome (certeza, medo, necessidade): completiva nominal."
+   "regra": "Subordinada substantiva completiva nominal completa um nome (substantivo, adjetivo ou advérbio) com preposição: certeza de que, medo de que, necessidade de que.",
+   "porque": "A preposição “de” é exigida pelo substantivo “certeza” (certeza de algo), não pelo verbo “ter”.",
+   "alternativas": {
+    "B": "Seria objetiva indireta se completasse um verbo com preposição (“Duvido de que ele venha”).",
+    "C": "Subjetiva seria o sujeito; aqui o sujeito é “eu” (oculto).",
+    "D": "Apositiva explica um termo, em geral depois de dois-pontos."
+   },
+   "dica": "Tire o nome: “Tenho de que ele virá” não faz sentido. Se a preposição depende do nome, é completiva nominal.",
+   "exemplo": "Havia o receio de que a ponte cedesse."
   },
   "lote": 1
  },
@@ -521,8 +731,15 @@
   ],
   "gabarito": "B",
   "explicacao": {
-   "porque": "Ela vem depois do verbo de ligação “é” e caracteriza o sujeito “o problema”.",
-   "dica": "Depois de verbo de ligação: predicativa."
+   "regra": "Subordinada substantiva predicativa vem depois de verbo de ligação (ser, parecer, estar) e funciona como predicativo do sujeito.",
+   "porque": "O sujeito é “o problema”; depois do verbo de ligação “é”, a oração diz qual é o problema: é predicativa.",
+   "alternativas": {
+    "A": "Subjetiva seria o próprio sujeito, e o sujeito já é “o problema”.",
+    "C": "Apositiva explicaria um termo com pausa, em geral depois de dois-pontos.",
+    "D": "Objetiva direta completa verbo transitivo direto; “ser” é de ligação."
+   },
+   "dica": "Sujeito + é + que… = predicativa. O “é” é a pista.",
+   "exemplo": "A verdade é que o motorista dormiu ao volante."
   },
   "lote": 1
  },
@@ -538,8 +755,15 @@
   ],
   "gabarito": "D",
   "explicacao": {
-   "porque": "Ela explica o termo “uma coisa”, funcionando como aposto.",
-   "dica": "Explica um termo anterior, depois de dois-pontos: apositiva."
+   "regra": "Subordinada substantiva apositiva explica ou especifica um termo anterior, como um aposto; costuma vir depois de dois-pontos.",
+   "porque": "A oração diz qual é “uma coisa”: que você reduza a velocidade. Ela explica o termo, como um aposto.",
+   "alternativas": {
+    "A": "O objeto direto de “peço” é “uma coisa”; a oração só o explica.",
+    "B": "Predicativa vem depois de verbo de ligação.",
+    "C": "Subjetiva seria o sujeito; o sujeito é “eu”."
+   },
+   "dica": "Dois-pontos + que + explicação de um termo = apositiva.",
+   "exemplo": "O laudo trouxe uma conclusão: que o freio havia falhado."
   },
   "lote": 1
  },
@@ -555,8 +779,15 @@
   ],
   "gabarito": "A",
   "explicacao": {
-   "porque": "Sem vírgulas, a oração adjetiva restringe o grupo de motoristas.",
-   "dica": "Sem vírgula: restringe. Com vírgula: explica."
+   "regra": "Oração adjetiva restritiva (sem vírgulas) limita o grupo de que se fala; a explicativa (entre vírgulas) acrescenta informação sobre todo o grupo.",
+   "porque": "Sem vírgulas, “que estavam sem cinto” separa só uma parte dos motoristas: apenas esses foram multados.",
+   "alternativas": {
+    "B": "Para ser explicativa, a oração viria entre vírgulas e diria que todos estavam sem cinto.",
+    "C": "Objetiva direta completa um verbo; aqui a oração qualifica o substantivo “motoristas”.",
+    "D": "Condicional usaria “se” ou “caso”."
+   },
+   "dica": "Sem vírgula: só alguns. Com vírgula: todos.",
+   "exemplo": "Os veículos que estavam no pátio foram leiloados (só os do pátio)."
   },
   "lote": 1
  },
@@ -572,8 +803,15 @@
   ],
   "gabarito": "A",
   "explicacao": {
-   "porque": "Iniciada por pronome relativo e entre vírgulas, acrescenta informação sobre todos os agentes.",
-   "dica": "Relativo + vírgulas = adjetiva explicativa."
+   "regra": "Oração adjetiva explicativa vem entre vírgulas e acrescenta uma informação sobre o grupo inteiro; a restritiva, sem vírgulas, separa só uma parte.",
+   "porque": "Entre vírgulas, “que trabalharam a noite toda” vale para todos os agentes, e todos foram dispensados.",
+   "alternativas": {
+    "B": "Restritiva não teria vírgulas e indicaria só alguns agentes.",
+    "C": "Causal começaria com porque, já que, como; aqui começa com pronome relativo “que”.",
+    "D": "Apositiva é substantiva e explica um termo; esta qualifica “os agentes”, como um adjetivo."
+   },
+   "dica": "Relativo (que, o qual) entre vírgulas = adjetiva explicativa.",
+   "exemplo": "A ponte Rio-Niterói, que liga as duas cidades, foi fechada por uma hora."
   },
   "lote": 1
  },
@@ -589,8 +827,15 @@
   ],
   "gabarito": "B",
   "explicacao": {
-   "porque": "“Como” no início do período, antes da oração principal, equivale a “porque”.",
-   "dica": "Como = já que, porque."
+   "regra": "“Como” no início do período, antes da oração principal, é causal (= porque, já que). Depois da principal, costuma ser comparativo ou conformativo.",
+   "porque": "A pista molhada é o motivo da redução: “Já que a pista estava molhada, reduziu”.",
+   "alternativas": {
+    "A": "Comparação seria “corria como um louco” (= do mesmo modo que).",
+    "C": "Conformidade seria “como manda o CTB” (= conforme).",
+    "D": "Condição usaria se, caso, desde que."
+   },
+   "dica": "Troque “como” por “já que”. Se servir, é causal.",
+   "exemplo": "Como não havia acostamento, a viatura parou no posto mais próximo."
   },
   "lote": 1
  },
@@ -606,8 +851,15 @@
   ],
   "gabarito": "B",
   "explicacao": {
-   "porque": "Ela apresenta um fato contrário que não impede a ação principal.",
-   "dica": "Embora, ainda que, mesmo que: concessão."
+   "regra": "Oração concessiva apresenta um fato contrário que não impede o principal. Conjunções: embora, ainda que, mesmo que, se bem que, conquanto (com subjuntivo).",
+   "porque": "Estar cansado poderia impedir, mas não impediu: ele continuou. Essa “concessão” é a marca da concessiva.",
+   "alternativas": {
+    "A": "Causal daria o motivo do fato principal, não um obstáculo.",
+    "C": "Condicional poria uma hipótese de que o fato depende (se, caso).",
+    "D": "Consecutiva traria o resultado (tão… que)."
+   },
+   "dica": "Concessiva = apesar de. “Embora cansado” = apesar do cansaço.",
+   "exemplo": "Ainda que a pista esteja livre, respeite o limite."
   },
   "lote": 1
  },
@@ -623,8 +875,15 @@
   ],
   "gabarito": "A",
   "explicacao": {
-   "porque": "Depois de “tanto”, o “que” introduz o resultado.",
-   "dica": "Tão/tanto… que: consecutiva."
+   "regra": "Oração consecutiva indica o resultado de algo dito com intensidade: tão… que, tanto… que, tal… que, de modo que.",
+   "porque": "“Chovia tanto” traz a intensidade; “que a rodovia foi interditada” é o resultado: consecutiva.",
+   "alternativas": {
+    "B": "A causa é a chuva forte (oração principal); a oração com “que” é o efeito.",
+    "C": "Finalidade usaria “para que”.",
+    "D": "Proporção usaria “à medida que”."
+   },
+   "dica": "Tão/tanto/tal + … que = consequência.",
+   "exemplo": "O caminhão estava tão carregado que o eixo quebrou."
   },
   "lote": 1
  },
@@ -640,8 +899,15 @@
   ],
   "gabarito": "D",
   "explicacao": {
-   "porque": "“Para que” indica o objetivo da ação.",
-   "dica": "Para que, a fim de que: finalidade."
+   "regra": "Oração final indica objetivo: para que, a fim de que, porque (= para que, raro). Usa subjuntivo.",
+   "porque": "O agente sinalizou com um objetivo: que o motorista parasse. “Para que” marca a finalidade.",
+   "alternativas": {
+    "A": "Causa seria o motivo de sinalizar (porque viu a infração).",
+    "B": "Condição usaria “se”.",
+    "C": "Tempo usaria quando, assim que."
+   },
+   "dica": "Pergunte “para quê?”. A resposta é a oração final.",
+   "exemplo": "A pista foi sinalizada a fim de que ninguém se acidentasse."
   },
   "lote": 1
  },
@@ -657,8 +923,15 @@
   ],
   "gabarito": "B",
   "explicacao": {
-   "porque": "“Caso” equivale a “se”.",
-   "dica": "Caso, se, desde que (com subjuntivo): condição."
+   "regra": "Oração condicional apresenta a hipótese de que depende o fato principal: se, caso, desde que, contanto que (com subjuntivo).",
+   "porque": "“Caso” = “se”: se o motorista se recusar, será autuado.",
+   "alternativas": {
+    "A": "Concessiva traria um fato contrário que não impede (embora, ainda que).",
+    "C": "Causal traria o motivo (porque, já que).",
+    "D": "Temporal traria o momento (quando, assim que)."
+   },
+   "dica": "Troque por “se”. Se servir, é condicional.",
+   "exemplo": "Desde que apresente o licenciamento, o veículo será liberado."
   },
   "lote": 1
  },
@@ -674,8 +947,15 @@
   ],
   "gabarito": "D",
   "explicacao": {
-   "porque": "Uma coisa varia na proporção da outra.",
-   "dica": "À medida que, à proporção que, quanto mais: proporção."
+   "regra": "Oração proporcional mostra que uma coisa varia junto com a outra: à medida que, à proporção que, quanto mais… mais.",
+   "porque": "O movimento diminuía na mesma proporção em que a noite avançava.",
+   "alternativas": {
+    "A": "Temporal só marcaria o momento (quando a noite chegou).",
+    "B": "Causal daria o motivo (porque a noite avançava).",
+    "C": "Consecutiva traria resultado (tão… que)."
+   },
+   "dica": "À medida que = à proporção que = quanto mais. Não confunda com “na medida em que”, que é causal.",
+   "exemplo": "Quanto mais o motorista acelerava, maior ficava o risco."
   },
   "lote": 1
  },
@@ -691,8 +971,15 @@
   ],
   "gabarito": "D",
   "explicacao": {
-   "porque": "O sujeito está depois do verbo, que concorda com ele: chegaram os reforços.",
-   "dica": "Pergunte ao verbo “o que chegou?”."
+   "regra": "Sujeito é o termo com que o verbo concorda. Pode vir depois do verbo (sujeito posposto), muito comum com chegar, surgir, faltar, acontecer.",
+   "porque": "Pergunte ao verbo: “O que chegou?” Os reforços. E o verbo está no plural (chegaram) concordando com eles.",
+   "alternativas": {
+    "A": "Oculto seria um sujeito não escrito, deduzido pela desinência (chegamos = nós); aqui ele está escrito.",
+    "B": "Oração sem sujeito ocorre com verbos impessoais (choveu, há); “chegar” tem sujeito.",
+    "C": "“À base” tem preposição: é adjunto adverbial de lugar, e sujeito não começa com preposição."
+   },
+   "dica": "Pergunte ao verbo “quem/o que?” e veja com quem ele concorda.",
+   "exemplo": "Faltaram três agentes no plantão (sujeito: três agentes)."
   },
   "lote": 1
  },
@@ -708,8 +995,15 @@
   ],
   "gabarito": "C",
   "explicacao": {
-   "porque": "Verbos de fenômeno da natureza são impessoais. Em “Precisa-se” o sujeito é indeterminado; em “Saímos”, oculto (nós).",
-   "dica": "Fenômeno da natureza: sem sujeito."
+   "regra": "Oração sem sujeito: verbos que indicam fenômeno da natureza (chover, ventar), “haver” = existir e “fazer” indicando tempo.",
+   "porque": "“Choveu” é fenômeno da natureza: verbo impessoal, sem sujeito.",
+   "alternativas": {
+    "A": "O sujeito é “as viaturas”, posposto.",
+    "B": "Há sujeito, mas indeterminado: verbo com preposição + “se”.",
+    "D": "O sujeito é oculto (nós), revelado pela terminação -mos."
+   },
+   "dica": "Ninguém chove: fenômeno da natureza não tem sujeito.",
+   "exemplo": "Faz dois anos que a ponte foi reformada (sem sujeito)."
   },
   "lote": 1
  },
@@ -725,8 +1019,15 @@
   ],
   "gabarito": "B",
   "explicacao": {
-   "porque": "Verbo que exige preposição + “se” indica sujeito indeterminado; “de motoristas” é objeto indireto.",
-   "dica": "Verbo com preposição + se: indeterminado."
+   "regra": "Verbo que pede preposição (ou intransitivo, ou de ligação) + “se” = índice de indeterminação do sujeito; o verbo fica no singular. Verbo transitivo direto + “se” = passiva sintética.",
+   "porque": "“Precisar” pede “de”. Com o “se”, não se sabe quem precisa: sujeito indeterminado. “De motoristas” é objeto indireto.",
+   "alternativas": {
+    "A": "“Motoristas” vem com preposição (de), e sujeito não tem preposição.",
+    "C": "Oração sem sujeito é com verbos impessoais (chover, haver); aqui alguém precisa, só não se diz quem.",
+    "D": "Oculto se deduz pela terminação (precisamos = nós); aqui não dá para saber."
+   },
+   "dica": "Verbo + preposição + se → sujeito indeterminado e verbo no singular: precisa-se de agentes.",
+   "exemplo": "Trata-se de casos graves (verbo no singular, sujeito indeterminado)."
   },
   "lote": 1
  },
@@ -742,8 +1043,15 @@
   ],
   "gabarito": "B",
   "explicacao": {
-   "porque": "Entregar algo (objeto direto) a alguém (objeto indireto).",
-   "dica": "Sem preposição completando o verbo: objeto direto."
+   "regra": "Objeto direto completa o verbo sem preposição; objeto indireto completa com preposição. Verbos como entregar, dar e enviar pedem os dois: entregar algo a alguém.",
+   "porque": "O agente entregou o quê? A notificação, sem preposição: objeto direto. “Ao condutor” é o objeto indireto.",
+   "alternativas": {
+    "A": "Objeto indireto tem preposição: é “ao condutor”.",
+    "C": "O sujeito é “o agente”, quem pratica a ação.",
+    "D": "Adjunto adverbial indica circunstância (lugar, tempo, modo), não o que se entrega."
+   },
+   "dica": "Entregar O QUÊ (direto) A QUEM (indireto).",
+   "exemplo": "O inspetor enviou o relatório à chefia."
   },
   "lote": 1
  },
@@ -759,8 +1067,15 @@
   ],
   "gabarito": "B",
   "explicacao": {
-   "porque": "“Obedecer” exige a preposição “a”, e o termo completa o verbo.",
-   "dica": "Completa verbo com preposição: objeto indireto."
+   "regra": "Objeto indireto completa um verbo que exige preposição. “Obedecer” e “desobedecer” pedem “a”.",
+   "porque": "Quem obedece, obedece a algo: “ao sinal” completa o verbo com a preposição exigida.",
+   "alternativas": {
+    "A": "Objeto direto não tem preposição; “obedecer” exige “a”.",
+    "C": "Adjunto adverbial é circunstância que pode ser retirada; “ao sinal” é exigido pelo verbo.",
+    "D": "Complemento nominal completa um nome (obediência ao sinal), não um verbo."
+   },
+   "dica": "Obedecer A, assistir A (ver), aspirar A (desejar): objeto indireto.",
+   "exemplo": "Os condutores desobedeceram à ordem de parada."
   },
   "lote": 1
  },
@@ -776,8 +1091,15 @@
   ],
   "gabarito": "D",
   "explicacao": {
-   "porque": "Completa o substantivo abstrato “respeito”, e as leis são o alvo do respeito.",
-   "dica": "Nome abstrato + preposição + alvo da ação: complemento nominal."
+   "regra": "Complemento nominal completa um nome abstrato (respeito, medo, necessidade) e indica o alvo dele; vem sempre com preposição.",
+   "porque": "As leis são o alvo do respeito (alguém respeita as leis): “às leis” completa o substantivo abstrato “respeito”.",
+   "alternativas": {
+    "A": "Adjunto adnominal indicaria quem pratica ou possui (o respeito dos cidadãos); aqui as leis recebem o respeito.",
+    "B": "Objeto indireto completa verbo; aqui o termo completa o substantivo.",
+    "C": "Adjunto adverbial indica circunstância (lugar, tempo)."
+   },
+   "dica": "Transforme em verbo: respeito às leis → respeitar as leis. Se o termo vira objeto, é complemento nominal.",
+   "exemplo": "A obediência à sinalização evita acidentes."
   },
   "lote": 1
  },
@@ -793,8 +1115,15 @@
   ],
   "gabarito": "C",
   "explicacao": {
-   "porque": "Indica posse e caracteriza o substantivo concreto “viatura”.",
-   "dica": "Posse ou característica de nome concreto: adjunto adnominal."
+   "regra": "Adjunto adnominal caracteriza ou indica posse de um nome; com substantivo concreto, o termo com preposição é sempre adjunto adnominal.",
+   "porque": "“Viatura” é substantivo concreto, e “da polícia” indica a quem ela pertence: adjunto adnominal.",
+   "alternativas": {
+    "A": "Complemento nominal só completa nome abstrato e indica o alvo da ação.",
+    "B": "Objeto indireto completa verbo; aqui o termo está ligado ao substantivo.",
+    "D": "Agente da passiva aparece com verbo na passiva (foi feito por…)."
+   },
+   "dica": "Nome concreto + de… = adjunto adnominal. Sempre.",
+   "exemplo": "A placa do carro estava suja."
   },
   "lote": 1
  },
@@ -810,8 +1139,15 @@
   ],
   "gabarito": "D",
   "explicacao": {
-   "porque": "Vem depois do verbo de ligação “parecer” e atribui estado ao sujeito.",
-   "dica": "Ser, estar, parecer, ficar + característica: predicativo."
+   "regra": "Predicativo do sujeito é a característica ou estado atribuído ao sujeito por um verbo de ligação: ser, estar, parecer, ficar, permanecer, continuar.",
+   "porque": "“Parecer” é verbo de ligação, e “nervoso” atribui um estado ao sujeito “o motorista”.",
+   "alternativas": {
+    "A": "Objeto direto completa verbo transitivo; “parecer” aqui é de ligação.",
+    "B": "Adjunto adnominal fica junto do substantivo (o motorista nervoso); aqui o estado vem pelo verbo.",
+    "C": "Adjunto adverbial indica circunstância; “nervoso” caracteriza o sujeito."
+   },
+   "dica": "Ser, estar, parecer, ficar, continuar + característica = predicativo do sujeito.",
+   "exemplo": "A pista continuava interditada."
   },
   "lote": 1
  },
@@ -827,8 +1163,15 @@
   ],
   "gabarito": "D",
   "explicacao": {
-   "porque": "Na voz passiva, indica quem pratica a ação.",
-   "dica": "Passiva + por/pelo: agente da passiva."
+   "regra": "Agente da passiva indica quem pratica a ação numa frase em voz passiva analítica (ser + particípio); vem com “por/pelo/pela” (às vezes “de”).",
+   "porque": "“Foi apreendido” está na passiva; “pelos agentes” diz quem fez a apreensão.",
+   "alternativas": {
+    "A": "Objeto indireto completa verbo que pede preposição, em voz ativa.",
+    "B": "Lugar responderia “onde?” (no pátio).",
+    "C": "Complemento nominal completa um nome."
+   },
+   "dica": "Passe para a ativa: “Os agentes apreenderam o veículo”. O agente da passiva vira o sujeito.",
+   "exemplo": "A carga foi liberada pela fiscalização."
   },
   "lote": 1
  },
@@ -844,8 +1187,15 @@
   ],
   "gabarito": "B",
   "explicacao": {
-   "porque": "É um chamamento, isolado por vírgula. O sujeito de “apresente” é “você”, implícito.",
-   "dica": "Chamou alguém: vocativo, sempre com vírgula."
+   "regra": "Vocativo é o termo usado para chamar ou interpelar alguém; não faz parte da estrutura da oração e vem sempre separado por vírgula.",
+   "porque": "“Senhor” é um chamamento ao condutor; o sujeito de “apresente” é “você”, subentendido.",
+   "alternativas": {
+    "A": "O sujeito do imperativo é “você” (oculto); “Senhor” só chama.",
+    "C": "Aposto explica um termo da oração (“José, o motorista, …”).",
+    "D": "Objeto direto é “os documentos”."
+   },
+   "dica": "Se dá para tirar e a frase continua inteira, e serve para chamar: vocativo.",
+   "exemplo": "Motorista, desligue o motor."
   },
   "lote": 1
  },
@@ -861,8 +1211,15 @@
   ],
   "gabarito": "B",
   "explicacao": {
-   "porque": "Comparação implícita, sem conectivo: o agente é tratado como rocha (firme, resistente).",
-   "dica": "Sem “como”: metáfora."
+   "regra": "Metáfora é uma comparação implícita: diz que A é B, sem conectivo. Comparação (símile) usa conectivo: como, tal qual, feito, parece.",
+   "porque": "O agente é chamado de “rocha” sem nenhum “como”: transfere-se para ele a firmeza da rocha. É metáfora.",
+   "alternativas": {
+    "A": "Comparação teria conectivo: “é firme como uma rocha”.",
+    "C": "Hipérbole é exagero de quantidade ou intensidade (“chorou rios”).",
+    "D": "Metonímia troca um termo por outro com relação real de proximidade (autor pela obra, marca pelo produto)."
+   },
+   "dica": "Tem “como”? Comparação. Não tem? Metáfora.",
+   "exemplo": "A rodovia era uma serpente de luzes."
   },
   "lote": 1
  },
@@ -878,8 +1235,15 @@
   ],
   "gabarito": "D",
   "explicacao": {
-   "porque": "Há conectivo comparativo explícito: “como”.",
-   "dica": "Com “como”, “tal qual”, “feito”: comparação."
+   "regra": "Comparação (símile) aproxima dois seres com conectivo explícito: como, tal qual, feito, assim como, parecia.",
+   "porque": "O conectivo “como” aparece na frase: “corria como um raio”. É comparação.",
+   "alternativas": {
+    "A": "Metáfora seria sem conectivo: “ele era um raio”.",
+    "B": "Eufemismo suaviza uma ideia ruim (“faltou com a verdade” por mentiu).",
+    "C": "Ironia diz o contrário do que se pensa."
+   },
+   "dica": "Conectivo à vista = comparação.",
+   "exemplo": "O caminhão desceu a serra feito uma pedra rolando."
   },
   "lote": 1
  },
@@ -895,8 +1259,15 @@
   ],
   "gabarito": "B",
   "explicacao": {
-   "porque": "O autor está no lugar da obra.",
-   "dica": "Autor pela obra, marca pelo produto: metonímia."
+   "regra": "Metonímia troca uma palavra por outra que tem relação real com ela: autor pela obra, marca pelo produto, recipiente pelo conteúdo, parte pelo todo.",
+   "porque": "Ninguém leu a pessoa Machado de Assis, e sim a obra dele: o autor está no lugar da obra.",
+   "alternativas": {
+    "A": "Metáfora se baseia em semelhança (“o agente é uma rocha”), não em relação real.",
+    "C": "Hipérbole é exagero.",
+    "D": "Prosopopeia dá ações humanas a seres não humanos."
+   },
+   "dica": "Autor pela obra, marca pelo produto, copo pela bebida: metonímia.",
+   "exemplo": "Bebeu dois copos (o conteúdo) e não pôde dirigir."
   },
   "lote": 1
  },
@@ -912,8 +1283,15 @@
   ],
   "gabarito": "C",
   "explicacao": {
-   "porque": "Exagero intencional para dar ênfase.",
-   "dica": "Exagero: hipérbole."
+   "regra": "Hipérbole é o exagero intencional para dar ênfase.",
+   "porque": "Ninguém falou literalmente um milhão de vezes: o número exagera para enfatizar a repetição.",
+   "alternativas": {
+    "A": "Eufemismo suaviza, e aqui a ideia é intensificada.",
+    "B": "Antítese aproxima ideias opostas (dia e noite).",
+    "D": "Pleonasmo repete a mesma ideia (subir para cima)."
+   },
+   "dica": "Impossível ao pé da letra, para dar ênfase = hipérbole.",
+   "exemplo": "Esperei uma eternidade na fila do pedágio."
   },
   "lote": 1
  },
@@ -929,8 +1307,15 @@
   ],
   "gabarito": "A",
   "explicacao": {
-   "porque": "Suaviza uma ideia desagradável: morrer.",
-   "dica": "Suavizou: eufemismo."
+   "regra": "Eufemismo suaviza uma ideia desagradável ou chocante.",
+   "porque": "“Partiu desta para melhor” é uma forma suave de dizer que a pessoa morreu.",
+   "alternativas": {
+    "B": "Hipérbole exagera; aqui a ideia é amenizada.",
+    "C": "Ironia diz o contrário do que se pensa, com crítica.",
+    "D": "Metáfora compara sem conectivo; aqui o objetivo é suavizar."
+   },
+   "dica": "Suavizou algo ruim = eufemismo. Exagerou = hipérbole.",
+   "exemplo": "O suspeito faltou com a verdade (= mentiu)."
   },
   "lote": 1
  },
@@ -946,8 +1331,15 @@
   ],
   "gabarito": "B",
   "explicacao": {
-   "porque": "Atribui ação humana (sussurrar) a um ser inanimado.",
-   "dica": "Coisa agindo como gente: prosopopeia (personificação)."
+   "regra": "Prosopopeia (personificação) atribui ações, sentimentos ou fala humanos a seres inanimados ou animais.",
+   "porque": "Vento não sussurra: sussurrar é ação humana atribuída ao vento.",
+   "alternativas": {
+    "A": "Metonímia troca termos por relação real (autor pela obra).",
+    "C": "Antítese aproxima opostos.",
+    "D": "Hipérbole exagera."
+   },
+   "dica": "Coisa agindo como gente = prosopopeia.",
+   "exemplo": "A estrada engoliu o caminhão na neblina."
   },
   "lote": 1
  },
@@ -963,8 +1355,15 @@
   ],
   "gabarito": "A",
   "explicacao": {
-   "porque": "Repetição intencional da ideia (ver já é com os olhos) para reforçar.",
-   "dica": "Repetiu a ideia para reforçar: pleonasmo."
+   "regra": "Pleonasmo é a repetição de uma ideia. Quando é intencional, para reforçar, é figura de linguagem; quando é desnecessário, é vício (subir para cima).",
+   "porque": "Ver já é com os olhos; repetir “com meus próprios olhos” reforça a certeza de quem viu.",
+   "alternativas": {
+    "B": "Hipérbole é exagero de quantidade ou intensidade.",
+    "C": "Metonímia troca um termo por outro com relação real.",
+    "D": "Antítese aproxima ideias opostas."
+   },
+   "dica": "Repetiu a ideia de propósito, para reforçar = pleonasmo.",
+   "exemplo": "Ouvi com meus próprios ouvidos a confissão."
   },
   "lote": 1
  },
@@ -980,8 +1379,15 @@
   ],
   "gabarito": "C",
   "explicacao": {
-   "porque": "Aproxima ideias opostas (chegar e partir) sem contradição lógica.",
-   "dica": "Opostos lado a lado: antítese."
+   "regra": "Antítese aproxima ideias opostas sem contradição (chegar × partir). Paradoxo junta ideias opostas que parecem impossíveis ao mesmo tempo (“dor que desatina sem doer”).",
+   "porque": "Chegar e partir são opostos, mas não há contradição: uns fazem uma coisa, outros fazem a outra.",
+   "alternativas": {
+    "A": "Paradoxo seria uma contradição aparente no mesmo ser (“estava só no meio da multidão”).",
+    "B": "Metáfora compara sem conectivo.",
+    "D": "Ironia diz o contrário do que se pensa."
+   },
+   "dica": "Opostos lado a lado, sem absurdo = antítese. Opostos que parecem impossíveis juntos = paradoxo.",
+   "exemplo": "Na rodovia, a pressa de uns é o perigo de todos."
   },
   "lote": 1
  },
@@ -997,8 +1403,15 @@
   ],
   "gabarito": "B",
   "explicacao": {
-   "porque": "Diz-se o contrário do que se pensa, com intenção crítica.",
-   "dica": "Elogio que é crítica: ironia."
+   "regra": "Ironia diz o contrário do que se pensa, normalmente para criticar; o contexto revela a intenção.",
+   "porque": "Chamar de “exemplar” quem furou três sinais vermelhos é elogio falso: na verdade é uma crítica.",
+   "alternativas": {
+    "A": "Eufemismo suavizaria a infração; aqui ela é exposta com crítica.",
+    "C": "Hipérbole exageraria um número ou intensidade.",
+    "D": "Metonímia troca termos por relação real."
+   },
+   "dica": "Elogio que, pelo contexto, é crítica = ironia.",
+   "exemplo": "Que pontualidade: chegou só duas horas atrasado!"
   },
   "lote": 1
  },
@@ -1014,8 +1427,15 @@
   ],
   "gabarito": "A",
   "explicacao": {
-   "porque": "A palavra imita o som do relógio.",
-   "dica": "Imita som: onomatopeia."
+   "regra": "Onomatopeia é a palavra que imita um som. Aliteração é a repetição de sons consonantais em palavras seguidas.",
+   "porque": "“Tique-taque” reproduz o som do relógio.",
+   "alternativas": {
+    "B": "Aliteração repete consoantes em várias palavras (“o rato roeu a roupa do rei”); aqui uma palavra imita um som.",
+    "C": "Metáfora compara sem conectivo.",
+    "D": "Pleonasmo repete uma ideia."
+   },
+   "dica": "A palavra soa como o barulho = onomatopeia.",
+   "exemplo": "O vrum do motor acordou a vizinhança."
   },
   "lote": 1
  },
@@ -1031,8 +1451,15 @@
   ],
   "gabarito": "C",
   "explicacao": {
-   "porque": "Retoma “o carro” e pode ser trocada por “o qual”.",
-   "dica": "Troca por “o qual”? Pronome relativo."
+   "regra": "“Que” é pronome relativo quando retoma um nome anterior e pode ser trocado por “o qual, a qual, os quais, as quais”.",
+   "porque": "O “que” retoma “o carro”: o carro o qual bateu. Por isso é pronome relativo.",
+   "alternativas": {
+    "A": "Integrante inicia oração substantiva e não retoma nada (“sei que ele virá”).",
+    "B": "Consecutiva vem depois de “tão/tanto” e indica resultado.",
+    "D": "Interrogativo faz pergunta (“Que carro bateu?”)."
+   },
+   "dica": "Troque por “o qual”. Se der certo, é pronome relativo.",
+   "exemplo": "A placa que estava suja foi limpa (a placa a qual)."
   },
   "lote": 1
  },
@@ -1048,8 +1475,15 @@
   ],
   "gabarito": "C",
   "explicacao": {
-   "porque": "Inicia oração substantiva (sei isso) e não retoma nenhum termo.",
-   "dica": "Troca por “isso” a oração inteira? Integrante."
+   "regra": "Conjunção integrante (que, se) inicia oração substantiva; não retoma nenhum termo, e a oração inteira pode ser trocada por “isso”.",
+   "porque": "“Sei que ele virá” = sei isso. O “que” só liga a oração ao verbo “sei”.",
+   "alternativas": {
+    "A": "Relativo retoma um nome anterior; aqui não há nome a retomar.",
+    "B": "Preposição liga palavras (de, a, para); “que” aqui introduz oração.",
+    "D": "Advérbio modifica verbo, adjetivo ou outro advérbio."
+   },
+   "dica": "Troque a oração por “isso”. Se funcionar, o “que” é integrante.",
+   "exemplo": "O laudo mostrou que o freio falhou (mostrou isso)."
   },
   "lote": 1
  },
@@ -1065,8 +1499,15 @@
   ],
   "gabarito": "D",
   "explicacao": {
-   "porque": "Introduz uma condição: caso chova.",
-   "dica": "Se = caso: condicional."
+   "regra": "Funções do “se”: conjunção condicional (= caso), conjunção integrante (= se, em pergunta indireta), pronome reflexivo (= a si mesmo), partícula apassivadora (VTD + se) e índice de indeterminação do sujeito (verbo com preposição + se).",
+   "porque": "“Se chover” = caso chova: o “se” introduz a condição para a operação ser adiada.",
+   "alternativas": {
+    "A": "Reflexivo equivale a “a si mesmo” (ele se feriu).",
+    "B": "Apassivadora acompanha verbo transitivo direto com sujeito paciente (vendem-se carros).",
+    "C": "Indeterminação acompanha verbo com preposição (precisa-se de agentes)."
+   },
+   "dica": "Troque por “caso”. Se der certo, é condicional.",
+   "exemplo": "Se houver neblina, a ponte será fechada."
   },
   "lote": 1
  },
@@ -1082,8 +1523,15 @@
   ],
   "gabarito": "D",
   "explicacao": {
-   "porque": "Modifica o verbo “dirige”, indicando modo.",
-   "dica": "Modifica verbo: advérbio."
+   "regra": "Advérbio modifica verbo, adjetivo ou outro advérbio e indica circunstância (modo, tempo, lugar, intensidade). Não varia.",
+   "porque": "“Bem” diz como ele dirige: modifica o verbo “dirige”, indicando modo.",
+   "alternativas": {
+    "A": "Adjetivo caracteriza substantivo e varia (motorista bom, motoristas bons).",
+    "B": "Seria substantivo com artigo: “o bem comum”.",
+    "C": "Interjeição expressa emoção solta (“Bem!”)."
+   },
+   "dica": "Responde “como?” e está ligado a um verbo = advérbio de modo.",
+   "exemplo": "Ele estacionou mal (como estacionou? mal: advérbio)."
   },
   "lote": 1
  },
@@ -1099,8 +1547,15 @@
   ],
   "gabarito": "D",
   "explicacao": {
-   "porque": "Precedida de artigo, a palavra foi substantivada.",
-   "dica": "Artigo na frente transforma em substantivo."
+   "regra": "Qualquer palavra vira substantivo quando é precedida de artigo ou determinante (substantivação).",
+   "porque": "O artigo “o” transforma “não” em substantivo: “o não dele” = a recusa dele.",
+   "alternativas": {
+    "A": "Como advérbio de negação, “não” modificaria um verbo (“não aceitou”); aqui vem com artigo.",
+    "B": "Conjunção liga orações.",
+    "C": "Pronome substitui ou acompanha nome (ele, este)."
+   },
+   "dica": "Artigo na frente transforma em substantivo: o sim, o porquê, o amanhã.",
+   "exemplo": "Ninguém entendeu o porquê da blitz."
   },
   "lote": 1
  },
@@ -1116,8 +1571,15 @@
   ],
   "gabarito": "B",
   "explicacao": {
-   "porque": "“Ir a” exige preposição. Nas outras, o “a” é artigo ou pronome oblíquo.",
-   "dica": "Ligado ao verbo que pede “a”: preposição."
+   "regra": "“A” pode ser artigo (antes de substantivo feminino), pronome oblíquo (= ela, depois de verbo) ou preposição (exigida por um verbo ou nome, antes de palavra que não aceita artigo).",
+   "porque": "“Ir” pede a preposição “a” (vai a algum lugar), e “Brasília” não aceita artigo: o “a” é só preposição.",
+   "alternativas": {
+    "A": "“A viatura”: artigo definido antes do substantivo feminino.",
+    "C": "“Eu a vi” = vi ela: pronome oblíquo.",
+    "D": "“A camisa”: artigo definido."
+   },
+   "dica": "Troque por um nome masculino: “vou a Brasília” → “vou ao Rio” (ao = preposição + artigo). Se o “a” for exigido pelo verbo, é preposição.",
+   "exemplo": "O agente referiu-se a Belém e à BR-316 (preposição; preposição + artigo)."
   },
   "lote": 1
  },
@@ -1133,8 +1595,15 @@
   ],
   "gabarito": "A",
   "explicacao": {
-   "porque": "Refere-se ao substantivo de modo vago e geral.",
-   "dica": "Todo, algum, nenhum, cada: indefinidos."
+   "regra": "Pronomes indefinidos referem-se a seres de modo vago ou geral: todo, algum, nenhum, cada, qualquer, outro, certo, vários.",
+   "porque": "“Todo motorista” fala de qualquer motorista, de forma geral: pronome indefinido.",
+   "alternativas": {
+    "B": "Adjetivo atribui qualidade (motorista atento); “todo” não qualifica.",
+    "C": "Advérbio modifica verbo, adjetivo ou advérbio.",
+    "D": "Numeral indica quantidade exata ou ordem."
+   },
+   "dica": "Indica quantidade vaga ou generalização = indefinido.",
+   "exemplo": "Cada condutor deve portar a CNH."
   },
   "lote": 1
  },
@@ -1150,8 +1619,15 @@
   ],
   "gabarito": "A",
   "explicacao": {
-   "porque": "Indica quantidade exata.",
-   "dica": "Quantidade: cardinal. Ordem (segundo): ordinal."
+   "regra": "Numeral cardinal indica quantidade (um, dois, três); ordinal indica ordem (primeiro, segundo); multiplicativo (dobro); fracionário (metade, um terço).",
+   "porque": "“Dois” indica a quantidade exata de agentes: numeral cardinal.",
+   "alternativas": {
+    "B": "Ordinal indica posição: “o segundo agente”.",
+    "C": "Indefinido indica quantidade vaga (alguns, vários).",
+    "D": "Artigo é o, a, um, uma."
+   },
+   "dica": "Quantos? Cardinal. Em que posição? Ordinal.",
+   "exemplo": "O terceiro veículo da fila tinha dois ocupantes."
   },
   "lote": 1
  },
@@ -1167,8 +1643,15 @@
   ],
   "gabarito": "B",
   "explicacao": {
-   "porque": "“Fazer” indicando tempo decorrido é impessoal, e o auxiliar também fica no singular: vai fazer.",
-   "dica": "Tempo decorrido: faz, fazia, vai fazer."
+   "regra": "“Fazer” indicando tempo decorrido ou clima é impessoal: fica no singular, e o auxiliar que o acompanha também.",
+   "porque": "“Faz dez anos” não tem sujeito; “dez anos” é objeto. Por isso, singular.",
+   "alternativas": {
+    "A": "“Fazem” concorda com “dez anos”, mas o verbo impessoal não tem sujeito.",
+    "C": "O auxiliar também fica no singular: “vai fazer dez anos”.",
+    "D": "No passado é o mesmo: “fazia dez anos”."
+   },
+   "dica": "Tempo decorrido: faz, fazia, vai fazer. Sempre singular, como “há”.",
+   "exemplo": "Fazia dias que a placa estava caída."
   },
   "lote": 1
  },
@@ -1184,8 +1667,15 @@
   ],
   "gabarito": "A",
   "explicacao": {
-   "porque": "Com “mais de um”, o verbo fica, em regra, no singular. “Os Estados Unidos” com artigo pede plural; “testemunhas” pede “bastavam”.",
-   "dica": "Mais de um: singular, em regra."
+   "regra": "Com “mais de um”, o verbo fica, em regra, no singular. Nome próprio no plural com artigo (Os Estados Unidos) leva o verbo ao plural. O verbo concorda com o sujeito mesmo quando ele vem depois.",
+   "porque": "“Mais de um agente participou”: a expressão “mais de um” pede o verbo no singular.",
+   "alternativas": {
+    "B": "O plural com “mais de um” só se usa quando há reciprocidade ou a expressão se repete; aqui a regra é o singular.",
+    "C": "Com artigo plural, o verbo vai ao plural: “Os Estados Unidos são um país grande”.",
+    "D": "O sujeito é “duas testemunhas”, posposto: “bastavam duas testemunhas”."
+   },
+   "dica": "Mais de um → singular. Os Estados Unidos (com artigo) → plural.",
+   "exemplo": "Mais de um motorista foi autuado na blitz."
   },
   "lote": 1
  },
@@ -1201,8 +1691,15 @@
   ],
   "gabarito": "A",
   "explicacao": {
-   "porque": "“Anexo”, “mesmo” e “obrigado” são adjetivos e concordam: anexas, ela mesma, obrigada.",
-   "dica": "Anexo, mesmo, obrigado: variam."
+   "regra": "“Anexo”, “mesmo”, “obrigado”, “incluso” e “quite” são adjetivos e concordam com o nome a que se referem.",
+   "porque": "“As provas seguem anexas”: “anexas” concorda com “provas” (feminino plural).",
+   "alternativas": {
+    "B": "Deveria ser “seguem anexas as provas”: o adjetivo concorda mesmo vindo antes.",
+    "C": "Ela é mulher: “ela mesma assinou”.",
+    "D": "A agente é mulher: “Obrigada”."
+   },
+   "dica": "Anexo, mesmo, obrigado, quite: concordam como qualquer adjetivo.",
+   "exemplo": "Seguem inclusas as notas fiscais."
   },
   "lote": 1
  },
@@ -1218,8 +1715,15 @@
   ],
   "gabarito": "C",
   "explicacao": {
-   "porque": "“Meio” significa “um pouco” e modifica o adjetivo. Advérbio não varia.",
-   "dica": "Meio = um pouco: não varia."
+   "regra": "“Meio” como advérbio (= um pouco) modifica adjetivo e não varia; como numeral ou adjetivo (= metade) concorda com o substantivo.",
+   "porque": "“Meio cansada” = um pouco cansada: “meio” modifica o adjetivo e fica invariável.",
+   "alternativas": {
+    "A": "“Meia” só se for metade de algo: “meia hora”, “meia garrafa”.",
+    "B": "Numeral fracionário seria “metade” de algo concreto.",
+    "D": "Advérbio não concorda; “meio” aqui é advérbio."
+   },
+   "dica": "Troque por “um pouco”. Se servir, não varia: meio cansada, meio nervosas.",
+   "exemplo": "A viatura chegou meio-dia e meia, e a agente estava meio tensa."
   },
   "lote": 1
  },
@@ -1235,8 +1739,15 @@
   ],
   "gabarito": "C",
   "explicacao": {
-   "porque": "Nas horas, “ser” concorda com o número: são duas, era uma. E é “meio-dia e meia” (hora).",
-   "dica": "Horas: verbo concorda com o número."
+   "regra": "Em horas, datas e distâncias, o verbo “ser” é impessoal e concorda com o número que vem depois: é uma hora, são duas horas, é meio-dia.",
+   "porque": "“Duas horas” está no plural, então o verbo vai ao plural: são duas horas.",
+   "alternativas": {
+    "A": "Deveria ser “são duas horas”.",
+    "B": "Deveria ser “eram três horas”.",
+    "D": "Deveria ser “meio-dia e meia”: meia hora (feminino)."
+   },
+   "dica": "O verbo “ser” olha para o número: é uma, são duas, era meio-dia.",
+   "exemplo": "Eram cinco horas quando a pista foi liberada."
   },
   "lote": 1
  },
@@ -1252,8 +1763,15 @@
   ],
   "gabarito": "C",
   "explicacao": {
-   "porque": "Com verbo transitivo direto + “se”, o sujeito é o termo paciente, e o verbo concorda com ele. Com preposição (precisar de), o verbo fica no singular.",
-   "dica": "Vendem-se casas; precisa-se de casas."
+   "regra": "Verbo transitivo direto + “se” = passiva sintética: o termo paciente é o sujeito, e o verbo concorda com ele. Verbo com preposição + “se” = sujeito indeterminado: verbo no singular.",
+   "porque": "“Vender” é transitivo direto: veículos são vendidos. “Veículos” é sujeito, então “vendem-se”.",
+   "alternativas": {
+    "A": "Com sujeito no plural, o verbo vai ao plural: “vendem-se veículos”.",
+    "B": "“Precisar” pede “de”: o sujeito é indeterminado, verbo no singular: “precisa-se de motoristas”.",
+    "D": "“Alugar” é transitivo direto: “alugam-se salas”."
+   },
+   "dica": "Vendem-se casas (são vendidas). Precisa-se de casas (preposição = singular).",
+   "exemplo": "Apreenderam-se três veículos; tratava-se de carros roubados."
   },
   "lote": 1
  },
@@ -1269,8 +1787,15 @@
   ],
   "gabarito": "C",
   "explicacao": {
-   "porque": "“Bastante” varia quando significa “muitos” (adjetivo) e não varia quando intensifica adjetivo ou advérbio.",
-   "dica": "Troque por “muitos”: se couber, varia."
+   "regra": "“Bastante” varia quando acompanha substantivo e significa “muitos/suficientes” (adjetivo); não varia quando intensifica adjetivo ou advérbio (= muito).",
+   "porque": "“Bastantes viaturas” = muitas viaturas: acompanha o substantivo e concorda.",
+   "alternativas": {
+    "A": "Junto de substantivo no plural, deve concordar: “bastantes viaturas”.",
+    "B": "Intensifica o adjetivo “atentos” (= muito atentos): fica invariável, “bastante atentos”.",
+    "D": "Intensifica o advérbio “cedo”: “bastante cedo”."
+   },
+   "dica": "Troque por “muitos/muito”. Se couber “muitos”, varia; se couber “muito”, não varia.",
+   "exemplo": "Havia bastantes provas, e o delegado estava bastante seguro."
   },
   "lote": 1
  },
@@ -1286,8 +1811,15 @@
   ],
   "gabarito": "B",
   "explicacao": {
-   "porque": "Assistir (ver) pede “a”. Preferir é “preferir algo a algo”; namorar é transitivo direto; esquecer sem pronome não leva “de”.",
-   "dica": "Assistir a; preferir A a B; namorar alguém; esquecer algo."
+   "regra": "Regências que a banca cobra: assistir a (= ver), preferir algo a algo (sem “mais” e sem “do que”), namorar alguém (sem “com”), esquecer algo / esquecer-se de algo.",
+   "porque": "“Assistir”, no sentido de ver, pede a preposição “a”: assistiu ao vídeo.",
+   "alternativas": {
+    "A": "“Preferir” já traz a ideia de “mais” e pede “a”: “Prefiro estudar a trabalhar”.",
+    "C": "“Namorar” é transitivo direto: “namora a vizinha”.",
+    "D": "Sem pronome, “esquecer” não leva “de”: “Esqueci o documento” ou “Esqueci-me do documento”."
+   },
+   "dica": "Assistir A, preferir A a B, namorar alguém, esquecer algo (ou esquecer-se DE algo).",
+   "exemplo": "O condutor preferiu pagar a multa a recorrer."
   },
   "lote": 1
  },
@@ -1303,8 +1835,15 @@
   ],
   "gabarito": "B",
   "explicacao": {
-   "porque": "Chegar a (lugar); obedecer a; aspirar a (no sentido de desejar).",
-   "dica": "Chegar a, obedecer a, aspirar a."
+   "regra": "Verbos de movimento (chegar, ir, voltar) pedem “a” para indicar destino, não “em”. Obedecer a algo. Aspirar a algo (= desejar); aspirar algo (= inalar).",
+   "porque": "“Chegar” pede “a”: os agentes chegaram à rodovia (a + a = à).",
+   "alternativas": {
+    "A": "“Chegaram na rodovia” é coloquial; a norma-padrão pede “chegaram à rodovia”.",
+    "C": "“Obedecer” pede “a”: “Obedeça ao limite”.",
+    "D": "No sentido de desejar, “aspirar” pede “a”: “aspira ao cargo”."
+   },
+   "dica": "Chegar A, ir A, obedecer A, aspirar A (desejar).",
+   "exemplo": "A viatura voltou à base e o agente aspirava a uma promoção."
   },
   "lote": 1
  },
@@ -1320,8 +1859,15 @@
   ],
   "gabarito": "A",
   "explicacao": {
-   "porque": "No sentido de acarretar, “implicar” é transitivo direto, sem preposição.",
-   "dica": "Implica algo, sem “em”."
+   "regra": "“Implicar” no sentido de acarretar, ter como consequência, é transitivo direto: implica algo, sem preposição.",
+   "porque": "A infração acarreta a suspensão: “implica suspensão”, sem “em”.",
+   "alternativas": {
+    "B": "“Implica na” é muito comum, mas a norma-padrão não aceita a preposição nesse sentido.",
+    "C": "“Implica em” tem o mesmo problema: sobra preposição.",
+    "D": "“Implicar com” existe, mas no sentido de provocar, antipatizar (“implica com o colega”)."
+   },
+   "dica": "Implica = acarreta. Acarreta algo, sem “em”.",
+   "exemplo": "Dirigir sem habilitação implica multa e retenção do veículo."
   },
   "lote": 1
  },
@@ -1337,8 +1883,15 @@
   ],
   "gabarito": "A",
   "explicacao": {
-   "porque": "“Referir-se a” + “a lei” = à. Não há crase antes de verbo, de pronome pessoal nem de cidade sem determinante.",
-   "dica": "Antes de verbo, pronome pessoal e cidade “pura”: sem crase."
+   "regra": "Crase = preposição “a” + artigo “a”. Só existe se alguém pede a preposição e a palavra seguinte aceita artigo feminino. Não há crase antes de verbo, de pronome pessoal (ele, ela, você) nem de cidade sem determinante.",
+   "porque": "“Referir-se” pede “a”, e “a lei” tem artigo: a + a = à.",
+   "alternativas": {
+    "B": "Verbo não aceita artigo: “começou a estudar”.",
+    "C": "Brasília não usa artigo (vou a Brasília, volto de Brasília): “Fui a Brasília”.",
+    "D": "Pronome pessoal não aceita artigo: “entreguei a ele”."
+   },
+   "dica": "Troque por masculino: “referiu-se ao código” → à lei. Se virar “ao”, tem crase. Volto DA? crase há; volto DE? crase pra quê.",
+   "exemplo": "Assisti à reunião e depois fui a Belém."
   },
   "lote": 1
  },
@@ -1354,8 +1907,15 @@
   ],
   "gabarito": "C",
   "explicacao": {
-   "porque": "Antes de pronome possessivo feminino, o artigo é opcional, e a crase também.",
-   "dica": "Possessivo feminino: crase facultativa."
+   "regra": "Antes de pronome possessivo feminino (minha, sua, nossa), o artigo é opcional, então a crase também é facultativa: à minha chefe ou a minha chefe.",
+   "porque": "“Entreguei o relatório à minha chefe” e “a minha chefe” estão ambas certas: a crase é facultativa.",
+   "alternativas": {
+    "A": "“Ir à praia” tem crase obrigatória: vou a + a praia.",
+    "B": "Hora determinada tem crase obrigatória: às 10 h.",
+    "D": "“Referência à norma” tem crase obrigatória: referência a + a norma."
+   },
+   "dica": "Possessivo feminino, nome de mulher e “até a”: crase facultativa.",
+   "exemplo": "Fiz um pedido a sua equipe (ou à sua equipe)."
   },
   "lote": 1
  },
@@ -1371,8 +1931,15 @@
   ],
   "gabarito": "C",
   "explicacao": {
-   "porque": "Não há crase em expressões com palavras repetidas, antes de palavra masculina (pé) nem em “a respeito”.",
-   "dica": "Palavra repetida e masculino: sem crase."
+   "regra": "Não há crase entre palavras repetidas (frente a frente, cara a cara), antes de palavra masculina (a pé) nem em locuções com palavra masculina (a respeito).",
+   "porque": "“Frente a frente” repete a palavra: o “a” é só preposição, sem artigo.",
+   "alternativas": {
+    "A": "Palavra repetida não leva crase.",
+    "B": "“Pé” é masculino: “andou a pé”.",
+    "D": "“Respeito” é masculino: “a respeito do caso”."
+   },
+   "dica": "Palavra repetida, masculino ou verbo depois: sem crase.",
+   "exemplo": "O suspeito ficou cara a cara com a vítima e foi embora a pé."
   },
   "lote": 1
  },
@@ -1388,8 +1955,15 @@
   ],
   "gabarito": "C",
   "explicacao": {
-   "porque": "“Das… às” correlacionam preposição e artigo: de + as, a + as.",
-   "dica": "Das… às; de… a (sem artigo)."
+   "regra": "Em intervalos, a forma acompanha o começo: “das… às” (com artigo) ou “de… a” (sem artigo). Não se mistura “das… a” nem “de… às”.",
+   "porque": "O intervalo começa com “das 8 h” (de + as), então termina com “às 18 h” (a + as).",
+   "alternativas": {
+    "A": "“As” é só artigo; falta a preposição que fecha o intervalo.",
+    "B": "“A” sem artigo combinaria com “de 8 h a 18 h”.",
+    "D": "“Há” é verbo haver (tempo passado ou existir): “há dois dias”."
+   },
+   "dica": "Das… às. De… a. Mantenha o par.",
+   "exemplo": "O pedágio funciona de segunda a sexta, das 6 h às 22 h."
   },
   "lote": 1
  },
@@ -1405,8 +1979,15 @@
   ],
   "gabarito": "A",
   "explicacao": {
-   "porque": "O termo intercalado vai entre duas vírgulas; não se separa sujeito de verbo nem verbo de complemento.",
-   "dica": "Intercalado: duas vírgulas ou nenhuma."
+   "regra": "Não se separa por vírgula o sujeito do verbo nem o verbo do complemento. Termo intercalado vai entre duas vírgulas (ou nenhuma).",
+   "porque": "“Cansados” está intercalado entre o sujeito e o verbo, isolado pelas duas vírgulas: certo.",
+   "alternativas": {
+    "B": "A vírgula sozinha separa o sujeito (“Os agentes cansados”) do verbo.",
+    "C": "A vírgula separa o sujeito “Os agentes” do verbo “voltaram”.",
+    "D": "A vírgula separa o verbo do adjunto “à base” sem motivo."
+   },
+   "dica": "Vírgula intercalando abre e fecha. Sujeito e verbo nunca são separados por uma vírgula só.",
+   "exemplo": "O motorista, assustado, desligou o motor."
   },
   "lote": 1
  },
@@ -1422,8 +2003,15 @@
   ],
   "gabarito": "C",
   "explicacao": {
-   "porque": "“Capital do país” explica “Brasília”.",
-   "dica": "Explica o termo anterior: aposto entre vírgulas."
+   "regra": "Aposto explicativo é um termo que explica ou identifica outro e vem entre vírgulas (ou depois de dois-pontos ou travessão).",
+   "porque": "“Capital do país” explica quem é Brasília: aposto entre vírgulas.",
+   "alternativas": {
+    "A": "Vocativo chama alguém (“Senhor, …”).",
+    "B": "Adjunto adverbial indica circunstância (ontem, na rodovia).",
+    "D": "Oração adjetiva tem verbo e pronome relativo; restritiva nem tem vírgula."
+   },
+   "dica": "Diz “quem é” o termo anterior? Aposto.",
+   "exemplo": "O inspetor Silva, chefe da equipe, assinou o boletim."
   },
   "lote": 1
  },
@@ -1439,8 +2027,15 @@
   ],
   "gabarito": "A",
   "explicacao": {
-   "porque": "O vocativo é sempre isolado por vírgula. Adjunto adverbial curto deslocado tem vírgula facultativa.",
-   "dica": "Vocativo: vírgula sempre."
+   "regra": "O vocativo é sempre isolado por vírgula. Adjunto adverbial curto deslocado tem vírgula facultativa; termos ligados por “e” e oração objetiva direta não levam vírgula.",
+   "porque": "“Senhor” é vocativo (chamamento): a vírgula é obrigatória.",
+   "alternativas": {
+    "B": "“Ontem à noite” é adjunto adverbial curto no início: a vírgula é opcional.",
+    "C": "Sujeito composto ligado por “e” não leva vírgula.",
+    "D": "“Que viria” é objeto de “disse”: não se separa o verbo do complemento."
+   },
+   "dica": "Chamou alguém = vírgula sempre.",
+   "exemplo": "Condutor, desça do veículo."
   },
   "lote": 1
  },
@@ -1456,8 +2051,15 @@
   ],
   "gabarito": "D",
   "explicacao": {
-   "porque": "Não se separa o verbo do objeto direto por vírgula.",
-   "dica": "Verbo e complemento: juntos."
+   "regra": "Não se separa por vírgula o verbo do seu complemento (objeto direto ou indireto).",
+   "porque": "Em “apresentou, a carteira”, a vírgula corta o verbo do objeto direto: erro.",
+   "alternativas": {
+    "A": "“Nervoso” está intercalado entre duas vírgulas: certo.",
+    "B": "Oração reduzida no início (“Ao chegar”) pode ser separada por vírgula.",
+    "C": "Vírgula antes de “e” é aceita quando os sujeitos são diferentes."
+   },
+   "dica": "Verbo e complemento andam juntos, sem vírgula no meio.",
+   "exemplo": "O agente conferiu os documentos e liberou o veículo."
   },
   "lote": 1
  },
@@ -1473,8 +2075,15 @@
   ],
   "gabarito": "C",
   "explicacao": {
-   "porque": "O ponto e vírgula separa partes coordenadas que já contêm vírgula ou têm estrutura paralela.",
-   "dica": "Ponto e vírgula: entre partes paralelas."
+   "regra": "Ponto e vírgula separa partes coordenadas longas ou que já têm vírgula, sobretudo quando são paralelas, como em enumerações.",
+   "porque": "“Uns fiscalizavam a pista; outros, os documentos”: duas partes paralelas, e a segunda já tem vírgula (no lugar do verbo omitido).",
+   "alternativas": {
+    "A": "Separa o sujeito do verbo: erro.",
+    "B": "Antes de “e” ligando orações curtas, não cabe ponto e vírgula.",
+    "D": "Depois de uma pergunta direta, usa-se ponto de interrogação: “Que horas são? — perguntou ele”."
+   },
+   "dica": "Ponto e vírgula = pausa maior que a vírgula, entre blocos paralelos.",
+   "exemplo": "A equipe A ficou no km 10; a equipe B, no km 25."
   },
   "lote": 1
  },
@@ -1490,8 +2099,15 @@
   ],
   "gabarito": "C",
   "explicacao": {
-   "porque": "Palavra negativa atrai o pronome (próclise). Não se inicia frase com pronome átono nem se usa ênclise ao particípio.",
-   "dica": "Negativa puxa o pronome para antes do verbo."
+   "regra": "Palavra negativa (não, nunca, ninguém, nada) atrai o pronome átono para antes do verbo (próclise). Não se começa frase com pronome átono e não há ênclise a particípio.",
+   "porque": "“Nunca” é negativa e puxa o pronome: “Nunca me esqueço”.",
+   "alternativas": {
+    "A": "Começar a frase com pronome átono não é aceito pela norma-padrão: “Esqueci-me do documento”.",
+    "B": "Com “nunca” antes, a ênclise fica errada: o certo é a próclise.",
+    "D": "Não se põe pronome depois de particípio: “Ele tinha-me dito” ou “Ele me tinha dito”."
+   },
+   "dica": "Negativa puxa o pronome para antes do verbo.",
+   "exemplo": "Não se esqueça do cinto."
   },
   "lote": 1
  },
@@ -1507,8 +2123,15 @@
   ],
   "gabarito": "B",
   "explicacao": {
-   "porque": "Com futuro do presente ou do pretérito, sem palavra atrativa, usa-se a mesóclise. A ênclise ao futuro não é aceita.",
-   "dica": "Futuro sem atrativo: mesóclise (dar-te-ei)."
+   "regra": "Com verbo no futuro do presente ou do pretérito, sem palavra que atraia o pronome, usa-se a mesóclise: dar-te-ei, dir-se-ia. Ênclise ao futuro (darei-te) não é aceita.",
+   "porque": "“Darei” está no futuro e não há palavra atrativa antes: o pronome vai para o meio, “dar-te-ei”.",
+   "alternativas": {
+    "A": "“Darei-te” põe o pronome depois de verbo no futuro, o que a norma não aceita.",
+    "C": "Começar a frase com pronome átono não é aceito pela norma-padrão.",
+    "D": "O pronome não fica depois do objeto: essa posição não existe."
+   },
+   "dica": "Futuro sem atrativo = mesóclise: separe o infinitivo (dar) e pendure o pronome antes da terminação (-ei).",
+   "exemplo": "Informar-lhe-emos o resultado amanhã."
   },
   "lote": 1
  },
@@ -1524,8 +2147,15 @@
   ],
   "gabarito": "B",
   "explicacao": {
-   "porque": "Pronome indefinido negativo (ninguém) atrai o pronome. Nas outras, a posição é facultativa ou é ênclise por início de oração.",
-   "dica": "Ninguém, nada, nunca: próclise."
+   "regra": "Pronomes indefinidos de sentido negativo ou geral (ninguém, nada, nenhum, tudo, todos) atraem o pronome átono: próclise obrigatória.",
+   "porque": "“Ninguém” é atrativo: “Ninguém se feriu”, nunca “Ninguém feriu-se”.",
+   "alternativas": {
+    "A": "O verbo abre a frase: a ênclise é obrigatória (“Feriram-se”), não a próclise.",
+    "C": "Com sujeito expresso e sem atrativo, a posição é facultativa: “feriu-se” ou “se feriu”.",
+    "D": "Sem palavra atrativa, a próclise é facultativa: “se levantou” ou “levantou-se”."
+   },
+   "dica": "Ninguém, nada, nunca, todos, tudo: pronome antes do verbo.",
+   "exemplo": "Tudo se resolveu na delegacia."
   },
   "lote": 1
  },
@@ -1541,8 +2171,15 @@
   ],
   "gabarito": "D",
   "explicacao": {
-   "porque": "Palavras interrogativas atraem o pronome átono.",
-   "dica": "Quem, que, como, onde: próclise."
+   "regra": "Palavras interrogativas (quem, que, como, onde, quando, por que) atraem o pronome átono para antes do verbo.",
+   "porque": "“Quem” é pronome interrogativo e puxa o “te”: “Quem te contou?”.",
+   "alternativas": {
+    "A": "O tempo verbal não decide a posição do pronome (só o futuro pede mesóclise sem atrativo).",
+    "B": "Não há sujeito oculto: o sujeito é “quem”.",
+    "C": "Não há preposição atraindo o pronome."
+   },
+   "dica": "Pergunta com quem, que, como, onde: pronome antes do verbo.",
+   "exemplo": "Como se chama o proprietário do veículo?"
   },
   "lote": 1
  },
@@ -1558,8 +2195,15 @@
   ],
   "gabarito": "D",
   "explicacao": {
-   "porque": "“Comprimento” é extensão; “cumprimento” é saudação ou execução de algo.",
-   "dica": "Comprimento = medida; cumprimento = saudação."
+   "regra": "Parônimos: comprimento (extensão, medida) e cumprimento (saudação ou execução de uma ordem).",
+   "porque": "A frase fala da medida do veículo, que excede o limite: comprimento.",
+   "alternativas": {
+    "A": "“Cumprimento” é saudação ou execução (o cumprimento da lei).",
+    "B": "“Comprimenta” não existe; o verbo de saudar é “cumprimentar”.",
+    "C": "“Cumprimentação” não é forma usada na norma-padrão."
+   },
+   "dica": "ComprIMento = medIda (I com I). CUMprimento = CUMprir, saudar.",
+   "exemplo": "O cumprimento da ordem exigiu medir o comprimento da carga."
   },
   "lote": 1
  },
@@ -1575,8 +2219,15 @@
   ],
   "gabarito": "A",
   "explicacao": {
-   "porque": "“Tráfico” é comércio, em geral ilícito; “tráfego” é o fluxo de veículos.",
-   "dica": "Tráfego de carros; tráfico de drogas."
+   "regra": "Parônimos: tráfico é comércio (em geral ilegal); tráfego é o fluxo, o movimento de veículos.",
+   "porque": "Drogas são comercializadas: tráfico. Veículos circulam: tráfego.",
+   "alternativas": {
+    "B": "Inverte os sentidos: “tráfego de drogas” e “tráfico de veículos” mudariam o significado.",
+    "C": "“Tráfego de drogas” não faz sentido: drogas não circulam como trânsito.",
+    "D": "“Tráfico de veículos” seria comércio ilegal de carros, não o fluxo intenso."
+   },
+   "dica": "TráfICO = comérCIO. TráfEGO = vEículos em fluxo.",
+   "exemplo": "O tráfego ficou lento por causa da blitz contra o tráfico de armas."
   },
   "lote": 1
  },
@@ -1592,8 +2243,15 @@
   ],
   "gabarito": "A",
   "explicacao": {
-   "porque": "“Iminente” é o que está prestes a acontecer; “eminente” é ilustre, elevado.",
-   "dica": "Iminente = prestes. Eminente = importante."
+   "regra": "Parônimos: iminente = prestes a acontecer; eminente = ilustre, elevado; imanente = que faz parte da natureza de algo.",
+   "porque": "O desabamento estava prestes a acontecer: risco iminente.",
+   "alternativas": {
+    "B": "“Eminente” é ilustre (um eminente jurista).",
+    "C": "“Imanente” é o que é inerente a algo, termo filosófico.",
+    "D": "“Iminência” é substantivo (a iminência do desabamento) e não cabe depois de “risco”."
+   },
+   "dica": "Iminente: Imediato. Eminente: Excelente.",
+   "exemplo": "O eminente engenheiro alertou para o colapso iminente."
   },
   "lote": 1
  },
@@ -1609,8 +2267,15 @@
   ],
   "gabarito": "B",
   "explicacao": {
-   "porque": "Dia não tem peso: “pesado” significa cansativo, difícil.",
-   "dica": "Sentido literal: denotação. Figurado: conotação."
+   "regra": "Denotação é o sentido literal, de dicionário; conotação é o sentido figurado, que depende do contexto.",
+   "porque": "Um dia não tem peso: “pesado” aqui significa cansativo, difícil. É sentido figurado.",
+   "alternativas": {
+    "A": "A carga tem peso de verdade: sentido literal.",
+    "C": "O cofre é pesado de fato: sentido literal.",
+    "D": "O caminhão pesado tem peso real: sentido literal."
+   },
+   "dica": "Dá para pesar na balança? Literal. Não dá? Figurado.",
+   "exemplo": "O agente teve uma conversa dura com o motorista (dura = severa, figurado)."
   },
   "lote": 1
  },
@@ -1626,8 +2291,15 @@
   ],
   "gabarito": "C",
   "explicacao": {
-   "porque": "Coibir é impedir, reprimir.",
-   "dica": "Coibir = conter."
+   "regra": "Coibir = reprimir, conter, impedir que continue.",
+   "porque": "A medida quer conter o excesso de velocidade: coibir = reprimir.",
+   "alternativas": {
+    "A": "Incentivar é o oposto: estimular.",
+    "B": "Medir é verificar a quantidade; o radar mede, mas a medida coíbe.",
+    "D": "Permitir é o oposto de coibir."
+   },
+   "dica": "Coibir = cortar o abuso.",
+   "exemplo": "A fiscalização coíbe o transporte irregular de passageiros."
   },
   "lote": 1
  },
@@ -1643,8 +2315,15 @@
   ],
   "gabarito": "B",
   "explicacao": {
-   "porque": "Proparoxítona é sempre acentuada; “saúde” tem hiato; “pôr” manteve o acento diferencial. Pelo Acordo, ideia, heroico, voo, para, pelo e enjoo não têm acento, e juiz e rubrica nunca tiveram.",
-   "dica": "Acordo: caiu acento de ideia, heroico, voo, para e pelo."
+   "regra": "Proparoxítonas são sempre acentuadas; o hiato de i/u tônicos é acentuado (saúde); “pôr” (verbo) manteve o acento diferencial. O Acordo tirou o acento de ideia, heroico, voo, enjoo, para (verbo) e pelo.",
+   "porque": "Ônibus é proparoxítona, saúde tem hiato com u tônico e pôr tem acento diferencial: as três estão certas.",
+   "alternativas": {
+    "A": "Pelo Acordo: ideia, heroico e voo, sem acento.",
+    "C": "Juiz e rubrica não têm acento (oxítona em z; paroxítona em a); só caráter está certa.",
+    "D": "Pelo Acordo: para (verbo), pelo e enjoo, sem acento."
+   },
+   "dica": "Caiu o acento de: ideia, heroico, voo, enjoo, para (verbo), pelo. Ficou em: pôr, pôde, herói, céu.",
+   "exemplo": "Ele pôde pôr a ideia em prática no voo de volta (pôde e pôr têm acento; ideia e voo, não)."
   },
   "lote": 1
  },
@@ -1660,8 +2339,15 @@
   ],
   "gabarito": "A",
   "explicacao": {
-   "porque": "Os ditongos abertos “ei” e “oi” perderam o acento nas paroxítonas (ideia, heroico), mas o mantêm nas oxítonas e monossílabas (herói, céu).",
-   "dica": "Paroxítona com ei/oi: sem acento."
+   "regra": "O Acordo tirou o acento dos ditongos abertos “ei” e “oi” nas paroxítonas (ideia, assembleia, heroico, jiboia), mas manteve nas oxítonas e monossílabas (herói, papéis, céu, dói).",
+   "porque": "“Ideia” é paroxítona com ditongo aberto “ei”: perdeu o acento.",
+   "alternativas": {
+    "B": "“Herói” é oxítona: o ditongo aberto “oi” mantém o acento.",
+    "C": "“Céu” é monossílabo tônico com ditongo aberto “eu”: mantém.",
+    "D": "“Saída” tem hiato com i tônico: mantém o acento."
+   },
+   "dica": "Paroxítona com ei/oi aberto: sem acento (ideia, heroico). Oxítona: com acento (herói, papéis).",
+   "exemplo": "A assembleia aplaudiu o herói da estrada."
   },
   "lote": 1
  },
@@ -1677,8 +2363,15 @@
   ],
   "gabarito": "A",
   "explicacao": {
-   "porque": "Prefixo terminado em vogal se junta a palavra iniciada por vogal diferente (autoescola, antiaéreo) e dobra r ou s (contrarregra).",
-   "dica": "Vogais diferentes: junta. R ou S: dobra."
+   "regra": "Pelo Acordo: prefixo terminado em vogal + palavra iniciada por vogal diferente = junto (autoescola, antiaéreo); + palavra iniciada por r ou s = junto, dobrando a letra (contrarregra, antissocial); + vogal igual = hífen (micro-ondas, anti-inflamatório).",
+   "porque": "“Auto” termina em o e “escola” começa com e, vogal diferente: escreve-se junto, autoescola.",
+   "alternativas": {
+    "B": "Com vogais diferentes não há hífen: autoescola.",
+    "C": "Também vogais diferentes: antiaéreo.",
+    "D": "Antes de r, junta e dobra: contrarregra."
+   },
+   "dica": "Vogais diferentes: junta. Vogais iguais: hífen. R ou S: dobra.",
+   "exemplo": "O carro da autoescola tinha freio antiderrapante e retrovisor extra."
   },
   "lote": 1
  },
@@ -1694,8 +2387,15 @@
   ],
   "gabarito": "D",
   "explicacao": {
-   "porque": "Em pergunta indireta, “por que” separado e sem acento. Resposta: porque. Pergunta direta: por que. Substantivo: o porquê.",
-   "dica": "Pergunta: por que. Resposta: porque. Fim de frase: por quê. Com artigo: porquê."
+   "regra": "Por que: pergunta e “pelo qual”. Porque: resposta, causa. Por quê: em final de frase. Porquê: substantivo, com artigo (o porquê).",
+   "porque": "“Não sei por que ele faltou” é pergunta indireta: por que, separado e sem acento.",
+   "alternativas": {
+    "A": "É explicação de causa: “faltou porque estava doente”.",
+    "B": "Pergunta direta: “Por que você não veio?”.",
+    "C": "Com artigo é substantivo: “o porquê da decisão”."
+   },
+   "dica": "Pergunta: por que. Resposta: porque. Fim de frase: por quê. Com artigo: o porquê.",
+   "exemplo": "Por que parou? Porque o pneu furou. Ninguém soube o porquê, e ele não disse por quê."
   },
   "lote": 1
  }
