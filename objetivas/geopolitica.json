@@ -103,5 +103,2105 @@
    "dica": "Eletricidade no Brasil: água primeiro, depois vento e sol."
   },
   "lote": 1
- }
+ },
+{
+        "id":  "oge-0006",
+        "tema":  "Transportes",
+        "enunciado":  "Sobre Transportes, assinale a afirmativa correta.",
+        "alternativas":  [
+                             "O transporte rodoviário predomina na matriz de transporte de cargas do Brasil.",
+                             "A matriz de transporte de cargas brasileira é equilibrada, com os modais rodoviário, ferroviário e hidroviário respondendo, cada um, por cerca de um terço da carga movimentada.",
+                             "A intermodalidade é plenamente desenvolvida no Brasil, com integração eficiente entre ferrovias, hidrovias e rodovias em todo o território.",
+                             "A cabotagem é a navegação realizada em rios e lagos do interior do país."
+                         ],
+        "gabarito":  "A",
+        "explicacao":  {
+                           "texto":  "A maior parte da carga do país circula por rodovias, apesar de o Brasil ter dimensões continentais e rios navegáveis.",
+                           "exemplos":  [
+                                            "O transporte rodoviário predomina na matriz de transporte de cargas do Brasil.",
+                                            "A matriz de transporte de cargas brasileira é equilibrada, com os modais rodoviário, ferroviário e hidroviário respondendo, cada um, por cerca de um terço da carga movimentada."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Transportes."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "oge-0007",
+        "tema":  "Transportes",
+        "enunciado":  "A respeito de Transportes, marque a opção verdadeira.",
+        "alternativas":  [
+                             "O modal aéreo é o mais indicado para cargas de baixo valor agregado e grande volume.",
+                             "A opção pelo rodoviarismo no Brasil intensificou-se a partir da década de 1950, associada à implantação da indústria automobilística.",
+                             "Os portos de Santos e de Paranaguá têm pouca participação na exportação de produtos agrícolas.",
+                             "A matriz de transporte de cargas brasileira é equilibrada, com os modais rodoviário, ferroviário e hidroviário respondendo, cada um, por cerca de um terço da carga movimentada."
+                         ],
+        "gabarito":  "B",
+        "explicacao":  {
+                           "texto":  "O governo Juscelino Kubitschek (Plano de Metas) atraiu montadoras e priorizou a abertura de rodovias.",
+                           "exemplos":  [
+                                            "A opção pelo rodoviarismo no Brasil intensificou-se a partir da década de 1950, associada à implantação da indústria automobilística.",
+                                            "O modal aéreo é o mais indicado para cargas de baixo valor agregado e grande volume."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Transportes."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "oge-0008",
+        "tema":  "Transportes",
+        "enunciado":  "Qual alternativa apresenta informação correta sobre Transportes?",
+        "alternativas":  [
+                             "A intermodalidade é plenamente desenvolvida no Brasil, com integração eficiente entre ferrovias, hidrovias e rodovias em todo o território.",
+                             "A cabotagem é a navegação realizada em rios e lagos do interior do país.",
+                             "Para cargas pesadas a longas distâncias, os modais ferroviário e hidroviário costumam ter menor custo por tonelada transportada que o rodoviário.",
+                             "O modal aéreo é o mais indicado para cargas de baixo valor agregado e grande volume."
+                         ],
+        "gabarito":  "C",
+        "explicacao":  {
+                           "texto":  "Trens e embarcações transportam grandes volumes com menor consumo de combustível por tonelada.",
+                           "exemplos":  [
+                                            "Para cargas pesadas a longas distâncias, os modais ferroviário e hidroviário costumam ter menor custo por tonelada transportada que o rodoviário.",
+                                            "A intermodalidade é plenamente desenvolvida no Brasil, com integração eficiente entre ferrovias, hidrovias e rodovias em todo o território."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Transportes."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "oge-0009",
+        "tema":  "Transportes",
+        "enunciado":  "Em relação a Transportes, escolha a afirmação correta.",
+        "alternativas":  [
+                             "Os portos de Santos e de Paranaguá têm pouca participação na exportação de produtos agrícolas.",
+                             "A matriz de transporte de cargas brasileira é equilibrada, com os modais rodoviário, ferroviário e hidroviário respondendo, cada um, por cerca de um terço da carga movimentada.",
+                             "A intermodalidade é plenamente desenvolvida no Brasil, com integração eficiente entre ferrovias, hidrovias e rodovias em todo o território.",
+                             "A Ferrovia Norte-Sul foi concebida para integrar o interior do país a portos e a outros eixos ferroviários."
+                         ],
+        "gabarito":  "D",
+        "explicacao":  {
+                           "texto":  "A ferrovia é eixo estruturante para escoar grãos e minérios do interior.",
+                           "exemplos":  [
+                                            "A Ferrovia Norte-Sul foi concebida para integrar o interior do país a portos e a outros eixos ferroviários.",
+                                            "Os portos de Santos e de Paranaguá têm pouca participação na exportação de produtos agrícolas."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Transportes."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "oge-0010",
+        "tema":  "Transportes",
+        "enunciado":  "Acerca de Transportes, assinale o item correto.",
+        "alternativas":  [
+                             "O transporte hidroviário no Brasil é pouco aproveitado em relação ao potencial de seus rios navegáveis.",
+                             "A cabotagem é a navegação realizada em rios e lagos do interior do país.",
+                             "O modal aéreo é o mais indicado para cargas de baixo valor agregado e grande volume.",
+                             "Os portos de Santos e de Paranaguá têm pouca participação na exportação de produtos agrícolas."
+                         ],
+        "gabarito":  "A",
+        "explicacao":  {
+                           "texto":  "Apesar das grandes bacias, a participação das hidrovias no transporte de cargas é pequena.",
+                           "exemplos":  [
+                                            "O transporte hidroviário no Brasil é pouco aproveitado em relação ao potencial de seus rios navegáveis.",
+                                            "A cabotagem é a navegação realizada em rios e lagos do interior do país."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Transportes."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "oge-0011",
+        "tema":  "Transportes",
+        "enunciado":  "Indique a proposição correta sobre Transportes.",
+        "alternativas":  [
+                             "A matriz de transporte de cargas brasileira é equilibrada, com os modais rodoviário, ferroviário e hidroviário respondendo, cada um, por cerca de um terço da carga movimentada.",
+                             "Os portos do Arco Norte ganharam importância no escoamento da produção de grãos do Centro-Oeste.",
+                             "A intermodalidade é plenamente desenvolvida no Brasil, com integração eficiente entre ferrovias, hidrovias e rodovias em todo o território.",
+                             "A cabotagem é a navegação realizada em rios e lagos do interior do país."
+                         ],
+        "gabarito":  "B",
+        "explicacao":  {
+                           "texto":  "A saída pelo Norte encurta o caminho até os mercados externos e reduz a dependência dos portos do Sul e do Sudeste.",
+                           "exemplos":  [
+                                            "Os portos do Arco Norte ganharam importância no escoamento da produção de grãos do Centro-Oeste.",
+                                            "A matriz de transporte de cargas brasileira é equilibrada, com os modais rodoviário, ferroviário e hidroviário respondendo, cada um, por cerca de um terço da carga movimentada."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Transportes."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "oge-0012",
+        "tema":  "Transportes",
+        "enunciado":  "No tema Transportes, qual afirmação está de acordo com a regra?",
+        "alternativas":  [
+                             "O modal aéreo é o mais indicado para cargas de baixo valor agregado e grande volume.",
+                             "Os portos de Santos e de Paranaguá têm pouca participação na exportação de produtos agrícolas.",
+                             "O transporte dutoviário é usado principalmente para petróleo, derivados e gás natural.",
+                             "A matriz de transporte de cargas brasileira é equilibrada, com os modais rodoviário, ferroviário e hidroviário respondendo, cada um, por cerca de um terço da carga movimentada."
+                         ],
+        "gabarito":  "C",
+        "explicacao":  {
+                           "texto":  "Gasodutos, oleodutos e minerodutos são exemplos.",
+                           "exemplos":  [
+                                            "O transporte dutoviário é usado principalmente para petróleo, derivados e gás natural.",
+                                            "O modal aéreo é o mais indicado para cargas de baixo valor agregado e grande volume."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Transportes."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "oge-0013",
+        "tema":  "Transportes",
+        "enunciado":  "Assinale a alternativa verdadeira a respeito de Transportes.",
+        "alternativas":  [
+                             "A intermodalidade é plenamente desenvolvida no Brasil, com integração eficiente entre ferrovias, hidrovias e rodovias em todo o território.",
+                             "A cabotagem é a navegação realizada em rios e lagos do interior do país.",
+                             "O modal aéreo é o mais indicado para cargas de baixo valor agregado e grande volume.",
+                             "O transporte rodoviário predomina na matriz de transporte de cargas do Brasil."
+                         ],
+        "gabarito":  "D",
+        "explicacao":  {
+                           "texto":  "A maior parte da carga do país circula por rodovias, apesar de o Brasil ter dimensões continentais e rios navegáveis.",
+                           "exemplos":  [
+                                            "O transporte rodoviário predomina na matriz de transporte de cargas do Brasil.",
+                                            "A intermodalidade é plenamente desenvolvida no Brasil, com integração eficiente entre ferrovias, hidrovias e rodovias em todo o território."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Transportes."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "oge-0014",
+        "tema":  "Transportes",
+        "enunciado":  "Qual enunciado está correto quanto a Transportes?",
+        "alternativas":  [
+                             "A opção pelo rodoviarismo no Brasil intensificou-se a partir da década de 1950, associada à implantação da indústria automobilística.",
+                             "Os portos de Santos e de Paranaguá têm pouca participação na exportação de produtos agrícolas.",
+                             "A matriz de transporte de cargas brasileira é equilibrada, com os modais rodoviário, ferroviário e hidroviário respondendo, cada um, por cerca de um terço da carga movimentada.",
+                             "A intermodalidade é plenamente desenvolvida no Brasil, com integração eficiente entre ferrovias, hidrovias e rodovias em todo o território."
+                         ],
+        "gabarito":  "A",
+        "explicacao":  {
+                           "texto":  "O governo Juscelino Kubitschek (Plano de Metas) atraiu montadoras e priorizou a abertura de rodovias.",
+                           "exemplos":  [
+                                            "A opção pelo rodoviarismo no Brasil intensificou-se a partir da década de 1950, associada à implantação da indústria automobilística.",
+                                            "Os portos de Santos e de Paranaguá têm pouca participação na exportação de produtos agrícolas."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Transportes."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "oge-0015",
+        "tema":  "Transportes",
+        "enunciado":  "Sobre as regras de Transportes, marque a opção certa.",
+        "alternativas":  [
+                             "A cabotagem é a navegação realizada em rios e lagos do interior do país.",
+                             "Para cargas pesadas a longas distâncias, os modais ferroviário e hidroviário costumam ter menor custo por tonelada transportada que o rodoviário.",
+                             "O modal aéreo é o mais indicado para cargas de baixo valor agregado e grande volume.",
+                             "Os portos de Santos e de Paranaguá têm pouca participação na exportação de produtos agrícolas."
+                         ],
+        "gabarito":  "B",
+        "explicacao":  {
+                           "texto":  "Trens e embarcações transportam grandes volumes com menor consumo de combustível por tonelada.",
+                           "exemplos":  [
+                                            "Para cargas pesadas a longas distâncias, os modais ferroviário e hidroviário costumam ter menor custo por tonelada transportada que o rodoviário.",
+                                            "A cabotagem é a navegação realizada em rios e lagos do interior do país."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Transportes."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "oge-0016",
+        "tema":  "Transportes",
+        "enunciado":  "Em matéria de Transportes, assinale a afirmação correta.",
+        "alternativas":  [
+                             "A matriz de transporte de cargas brasileira é equilibrada, com os modais rodoviário, ferroviário e hidroviário respondendo, cada um, por cerca de um terço da carga movimentada.",
+                             "A intermodalidade é plenamente desenvolvida no Brasil, com integração eficiente entre ferrovias, hidrovias e rodovias em todo o território.",
+                             "A Ferrovia Norte-Sul foi concebida para integrar o interior do país a portos e a outros eixos ferroviários.",
+                             "A cabotagem é a navegação realizada em rios e lagos do interior do país."
+                         ],
+        "gabarito":  "C",
+        "explicacao":  {
+                           "texto":  "A ferrovia é eixo estruturante para escoar grãos e minérios do interior.",
+                           "exemplos":  [
+                                            "A Ferrovia Norte-Sul foi concebida para integrar o interior do país a portos e a outros eixos ferroviários.",
+                                            "A matriz de transporte de cargas brasileira é equilibrada, com os modais rodoviário, ferroviário e hidroviário respondendo, cada um, por cerca de um terço da carga movimentada."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Transportes."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "oge-0017",
+        "tema":  "Transportes",
+        "enunciado":  "Escolha a alternativa que descreve corretamente Transportes.",
+        "alternativas":  [
+                             "O modal aéreo é o mais indicado para cargas de baixo valor agregado e grande volume.",
+                             "Os portos de Santos e de Paranaguá têm pouca participação na exportação de produtos agrícolas.",
+                             "A matriz de transporte de cargas brasileira é equilibrada, com os modais rodoviário, ferroviário e hidroviário respondendo, cada um, por cerca de um terço da carga movimentada.",
+                             "O transporte hidroviário no Brasil é pouco aproveitado em relação ao potencial de seus rios navegáveis."
+                         ],
+        "gabarito":  "D",
+        "explicacao":  {
+                           "texto":  "Apesar das grandes bacias, a participação das hidrovias no transporte de cargas é pequena.",
+                           "exemplos":  [
+                                            "O transporte hidroviário no Brasil é pouco aproveitado em relação ao potencial de seus rios navegáveis.",
+                                            "O modal aéreo é o mais indicado para cargas de baixo valor agregado e grande volume."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Transportes."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "oge-0018",
+        "tema":  "Transportes",
+        "enunciado":  "A única afirmação correta sobre Transportes é:",
+        "alternativas":  [
+                             "Os portos do Arco Norte ganharam importância no escoamento da produção de grãos do Centro-Oeste.",
+                             "A intermodalidade é plenamente desenvolvida no Brasil, com integração eficiente entre ferrovias, hidrovias e rodovias em todo o território.",
+                             "A cabotagem é a navegação realizada em rios e lagos do interior do país.",
+                             "O modal aéreo é o mais indicado para cargas de baixo valor agregado e grande volume."
+                         ],
+        "gabarito":  "A",
+        "explicacao":  {
+                           "texto":  "A saída pelo Norte encurta o caminho até os mercados externos e reduz a dependência dos portos do Sul e do Sudeste.",
+                           "exemplos":  [
+                                            "Os portos do Arco Norte ganharam importância no escoamento da produção de grãos do Centro-Oeste.",
+                                            "A intermodalidade é plenamente desenvolvida no Brasil, com integração eficiente entre ferrovias, hidrovias e rodovias em todo o território."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Transportes."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "oge-0019",
+        "tema":  "Transportes",
+        "enunciado":  "Considerando Transportes, selecione a proposição verdadeira.",
+        "alternativas":  [
+                             "Os portos de Santos e de Paranaguá têm pouca participação na exportação de produtos agrícolas.",
+                             "O transporte dutoviário é usado principalmente para petróleo, derivados e gás natural.",
+                             "A matriz de transporte de cargas brasileira é equilibrada, com os modais rodoviário, ferroviário e hidroviário respondendo, cada um, por cerca de um terço da carga movimentada.",
+                             "A intermodalidade é plenamente desenvolvida no Brasil, com integração eficiente entre ferrovias, hidrovias e rodovias em todo o território."
+                         ],
+        "gabarito":  "B",
+        "explicacao":  {
+                           "texto":  "Gasodutos, oleodutos e minerodutos são exemplos.",
+                           "exemplos":  [
+                                            "O transporte dutoviário é usado principalmente para petróleo, derivados e gás natural.",
+                                            "Os portos de Santos e de Paranaguá têm pouca participação na exportação de produtos agrícolas."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Transportes."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "oge-0020",
+        "tema":  "Transportes",
+        "enunciado":  "Qual opção corresponde corretamente a Transportes?",
+        "alternativas":  [
+                             "A cabotagem é a navegação realizada em rios e lagos do interior do país.",
+                             "O modal aéreo é o mais indicado para cargas de baixo valor agregado e grande volume.",
+                             "O transporte rodoviário predomina na matriz de transporte de cargas do Brasil.",
+                             "Os portos de Santos e de Paranaguá têm pouca participação na exportação de produtos agrícolas."
+                         ],
+        "gabarito":  "C",
+        "explicacao":  {
+                           "texto":  "A maior parte da carga do país circula por rodovias, apesar de o Brasil ter dimensões continentais e rios navegáveis.",
+                           "exemplos":  [
+                                            "O transporte rodoviário predomina na matriz de transporte de cargas do Brasil.",
+                                            "A cabotagem é a navegação realizada em rios e lagos do interior do país."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Transportes."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "oge-0021",
+        "tema":  "Transportes",
+        "enunciado":  "A respeito das normas de Transportes, identifique a alternativa correta.",
+        "alternativas":  [
+                             "A matriz de transporte de cargas brasileira é equilibrada, com os modais rodoviário, ferroviário e hidroviário respondendo, cada um, por cerca de um terço da carga movimentada.",
+                             "A intermodalidade é plenamente desenvolvida no Brasil, com integração eficiente entre ferrovias, hidrovias e rodovias em todo o território.",
+                             "A cabotagem é a navegação realizada em rios e lagos do interior do país.",
+                             "A opção pelo rodoviarismo no Brasil intensificou-se a partir da década de 1950, associada à implantação da indústria automobilística."
+                         ],
+        "gabarito":  "D",
+        "explicacao":  {
+                           "texto":  "O governo Juscelino Kubitschek (Plano de Metas) atraiu montadoras e priorizou a abertura de rodovias.",
+                           "exemplos":  [
+                                            "A opção pelo rodoviarismo no Brasil intensificou-se a partir da década de 1950, associada à implantação da indústria automobilística.",
+                                            "A matriz de transporte de cargas brasileira é equilibrada, com os modais rodoviário, ferroviário e hidroviário respondendo, cada um, por cerca de um terço da carga movimentada."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Transportes."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "oge-0022",
+        "tema":  "Transportes",
+        "enunciado":  "Marque o enunciado correto sobre Transportes.",
+        "alternativas":  [
+                             "Para cargas pesadas a longas distâncias, os modais ferroviário e hidroviário costumam ter menor custo por tonelada transportada que o rodoviário.",
+                             "O modal aéreo é o mais indicado para cargas de baixo valor agregado e grande volume.",
+                             "Os portos de Santos e de Paranaguá têm pouca participação na exportação de produtos agrícolas.",
+                             "A matriz de transporte de cargas brasileira é equilibrada, com os modais rodoviário, ferroviário e hidroviário respondendo, cada um, por cerca de um terço da carga movimentada."
+                         ],
+        "gabarito":  "A",
+        "explicacao":  {
+                           "texto":  "Trens e embarcações transportam grandes volumes com menor consumo de combustível por tonelada.",
+                           "exemplos":  [
+                                            "Para cargas pesadas a longas distâncias, os modais ferroviário e hidroviário costumam ter menor custo por tonelada transportada que o rodoviário.",
+                                            "O modal aéreo é o mais indicado para cargas de baixo valor agregado e grande volume."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Transportes."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "oge-0023",
+        "tema":  "Transportes",
+        "enunciado":  "Sobre o conteúdo de Transportes, escolha a afirmação verdadeira.",
+        "alternativas":  [
+                             "A intermodalidade é plenamente desenvolvida no Brasil, com integração eficiente entre ferrovias, hidrovias e rodovias em todo o território.",
+                             "A Ferrovia Norte-Sul foi concebida para integrar o interior do país a portos e a outros eixos ferroviários.",
+                             "A cabotagem é a navegação realizada em rios e lagos do interior do país.",
+                             "O modal aéreo é o mais indicado para cargas de baixo valor agregado e grande volume."
+                         ],
+        "gabarito":  "B",
+        "explicacao":  {
+                           "texto":  "A ferrovia é eixo estruturante para escoar grãos e minérios do interior.",
+                           "exemplos":  [
+                                            "A Ferrovia Norte-Sul foi concebida para integrar o interior do país a portos e a outros eixos ferroviários.",
+                                            "A intermodalidade é plenamente desenvolvida no Brasil, com integração eficiente entre ferrovias, hidrovias e rodovias em todo o território."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Transportes."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "oge-0024",
+        "tema":  "Transportes",
+        "enunciado":  "Indique qual alternativa está correta em Transportes.",
+        "alternativas":  [
+                             "Os portos de Santos e de Paranaguá têm pouca participação na exportação de produtos agrícolas.",
+                             "A matriz de transporte de cargas brasileira é equilibrada, com os modais rodoviário, ferroviário e hidroviário respondendo, cada um, por cerca de um terço da carga movimentada.",
+                             "O transporte hidroviário no Brasil é pouco aproveitado em relação ao potencial de seus rios navegáveis.",
+                             "A intermodalidade é plenamente desenvolvida no Brasil, com integração eficiente entre ferrovias, hidrovias e rodovias em todo o território."
+                         ],
+        "gabarito":  "C",
+        "explicacao":  {
+                           "texto":  "Apesar das grandes bacias, a participação das hidrovias no transporte de cargas é pequena.",
+                           "exemplos":  [
+                                            "O transporte hidroviário no Brasil é pouco aproveitado em relação ao potencial de seus rios navegáveis.",
+                                            "Os portos de Santos e de Paranaguá têm pouca participação na exportação de produtos agrícolas."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Transportes."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "oge-0025",
+        "tema":  "Transportes",
+        "enunciado":  "Assinale a proposição compatível com Transportes.",
+        "alternativas":  [
+                             "A cabotagem é a navegação realizada em rios e lagos do interior do país.",
+                             "O modal aéreo é o mais indicado para cargas de baixo valor agregado e grande volume.",
+                             "Os portos de Santos e de Paranaguá têm pouca participação na exportação de produtos agrícolas.",
+                             "Os portos do Arco Norte ganharam importância no escoamento da produção de grãos do Centro-Oeste."
+                         ],
+        "gabarito":  "D",
+        "explicacao":  {
+                           "texto":  "A saída pelo Norte encurta o caminho até os mercados externos e reduz a dependência dos portos do Sul e do Sudeste.",
+                           "exemplos":  [
+                                            "Os portos do Arco Norte ganharam importância no escoamento da produção de grãos do Centro-Oeste.",
+                                            "A cabotagem é a navegação realizada em rios e lagos do interior do país."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Transportes."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "oge-0026",
+        "tema":  "Fronteiras",
+        "enunciado":  "A respeito de Fronteiras, marque a opção verdadeira.",
+        "alternativas":  [
+                             "O Brasil faz fronteira com todos os países da América do Sul, exceto Chile e Equador.",
+                             "O Brasil possui fronteira terrestre com o Chile.",
+                             "A faixa de fronteira, considerada fundamental para a defesa do território nacional, tem até 50 km de largura ao longo das fronteiras terrestres.",
+                             "O Paraná faz fronteira com a Bolívia."
+                         ],
+        "gabarito":  "A",
+        "explicacao":  {
+                           "texto":  "São dez países vizinhos, além da Guiana Francesa, território ultramarino da França.",
+                           "exemplos":  [
+                                            "O Brasil faz fronteira com todos os países da América do Sul, exceto Chile e Equador.",
+                                            "O Brasil possui fronteira terrestre com o Chile."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Fronteiras."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "oge-0027",
+        "tema":  "Fronteiras",
+        "enunciado":  "Qual alternativa apresenta informação correta sobre Fronteiras?",
+        "alternativas":  [
+                             "A tríplice fronteira mais citada em temas de segurança pública reúne Brasil, Argentina e Chile.",
+                             "As rodovias federais que cruzam regiões de fronteira são rotas relevantes para o tráfico de drogas e de armas e para o contrabando, o que reforça a importância da fiscalização nessas áreas.",
+                             "O Amapá faz fronteira com a Venezuela.",
+                             "O Brasil possui fronteira terrestre com o Chile."
+                         ],
+        "gabarito":  "B",
+        "explicacao":  {
+                           "texto":  "A extensa fronteira terrestre e a malha rodoviária tornam as rodovias corredores do crime transnacional.",
+                           "exemplos":  [
+                                            "As rodovias federais que cruzam regiões de fronteira são rotas relevantes para o tráfico de drogas e de armas e para o contrabando, o que reforça a importância da fiscalização nessas áreas.",
+                                            "A tríplice fronteira mais citada em temas de segurança pública reúne Brasil, Argentina e Chile."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Fronteiras."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "oge-0028",
+        "tema":  "Fronteiras",
+        "enunciado":  "Em relação a Fronteiras, escolha a afirmação correta.",
+        "alternativas":  [
+                             "A faixa de fronteira, considerada fundamental para a defesa do território nacional, tem até 50 km de largura ao longo das fronteiras terrestres.",
+                             "O Paraná faz fronteira com a Bolívia.",
+                             "Entre os países vizinhos, a Bolívia é o que tem a maior extensão de fronteira com o Brasil.",
+                             "A tríplice fronteira mais citada em temas de segurança pública reúne Brasil, Argentina e Chile."
+                         ],
+        "gabarito":  "C",
+        "explicacao":  {
+                           "texto":  "São mais de 3.400 km de fronteira.",
+                           "exemplos":  [
+                                            "Entre os países vizinhos, a Bolívia é o que tem a maior extensão de fronteira com o Brasil.",
+                                            "A faixa de fronteira, considerada fundamental para a defesa do território nacional, tem até 50 km de largura ao longo das fronteiras terrestres."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Fronteiras."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "oge-0029",
+        "tema":  "Fronteiras",
+        "enunciado":  "Acerca de Fronteiras, assinale o item correto.",
+        "alternativas":  [
+                             "O Amapá faz fronteira com a Venezuela.",
+                             "O Brasil possui fronteira terrestre com o Chile.",
+                             "A faixa de fronteira, considerada fundamental para a defesa do território nacional, tem até 50 km de largura ao longo das fronteiras terrestres.",
+                             "O estado de Mato Grosso do Sul faz fronteira com o Paraguai e com a Bolívia."
+                         ],
+        "gabarito":  "D",
+        "explicacao":  {
+                           "texto":  "É uma das fronteiras com maior atuação policial contra o tráfico.",
+                           "exemplos":  [
+                                            "O estado de Mato Grosso do Sul faz fronteira com o Paraguai e com a Bolívia.",
+                                            "O Amapá faz fronteira com a Venezuela."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Fronteiras."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "oge-0030",
+        "tema":  "Fronteiras",
+        "enunciado":  "Indique a proposição correta sobre Fronteiras.",
+        "alternativas":  [
+                             "O Brasil faz fronteira com todos os países da América do Sul, exceto Chile e Equador.",
+                             "O Paraná faz fronteira com a Bolívia.",
+                             "A tríplice fronteira mais citada em temas de segurança pública reúne Brasil, Argentina e Chile.",
+                             "O Amapá faz fronteira com a Venezuela."
+                         ],
+        "gabarito":  "A",
+        "explicacao":  {
+                           "texto":  "São dez países vizinhos, além da Guiana Francesa, território ultramarino da França.",
+                           "exemplos":  [
+                                            "O Brasil faz fronteira com todos os países da América do Sul, exceto Chile e Equador.",
+                                            "O Paraná faz fronteira com a Bolívia."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Fronteiras."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "oge-0031",
+        "tema":  "Fronteiras",
+        "enunciado":  "No tema Fronteiras, qual afirmação está de acordo com a regra?",
+        "alternativas":  [
+                             "O Brasil possui fronteira terrestre com o Chile.",
+                             "As rodovias federais que cruzam regiões de fronteira são rotas relevantes para o tráfico de drogas e de armas e para o contrabando, o que reforça a importância da fiscalização nessas áreas.",
+                             "A faixa de fronteira, considerada fundamental para a defesa do território nacional, tem até 50 km de largura ao longo das fronteiras terrestres.",
+                             "O Paraná faz fronteira com a Bolívia."
+                         ],
+        "gabarito":  "B",
+        "explicacao":  {
+                           "texto":  "A extensa fronteira terrestre e a malha rodoviária tornam as rodovias corredores do crime transnacional.",
+                           "exemplos":  [
+                                            "As rodovias federais que cruzam regiões de fronteira são rotas relevantes para o tráfico de drogas e de armas e para o contrabando, o que reforça a importância da fiscalização nessas áreas.",
+                                            "O Brasil possui fronteira terrestre com o Chile."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Fronteiras."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "oge-0032",
+        "tema":  "Fronteiras",
+        "enunciado":  "Assinale a alternativa verdadeira a respeito de Fronteiras.",
+        "alternativas":  [
+                             "A tríplice fronteira mais citada em temas de segurança pública reúne Brasil, Argentina e Chile.",
+                             "O Amapá faz fronteira com a Venezuela.",
+                             "Entre os países vizinhos, a Bolívia é o que tem a maior extensão de fronteira com o Brasil.",
+                             "O Brasil possui fronteira terrestre com o Chile."
+                         ],
+        "gabarito":  "C",
+        "explicacao":  {
+                           "texto":  "São mais de 3.400 km de fronteira.",
+                           "exemplos":  [
+                                            "Entre os países vizinhos, a Bolívia é o que tem a maior extensão de fronteira com o Brasil.",
+                                            "A tríplice fronteira mais citada em temas de segurança pública reúne Brasil, Argentina e Chile."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Fronteiras."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "oge-0033",
+        "tema":  "Fronteiras",
+        "enunciado":  "Qual enunciado está correto quanto a Fronteiras?",
+        "alternativas":  [
+                             "A faixa de fronteira, considerada fundamental para a defesa do território nacional, tem até 50 km de largura ao longo das fronteiras terrestres.",
+                             "O Paraná faz fronteira com a Bolívia.",
+                             "A tríplice fronteira mais citada em temas de segurança pública reúne Brasil, Argentina e Chile.",
+                             "O estado de Mato Grosso do Sul faz fronteira com o Paraguai e com a Bolívia."
+                         ],
+        "gabarito":  "D",
+        "explicacao":  {
+                           "texto":  "É uma das fronteiras com maior atuação policial contra o tráfico.",
+                           "exemplos":  [
+                                            "O estado de Mato Grosso do Sul faz fronteira com o Paraguai e com a Bolívia.",
+                                            "A faixa de fronteira, considerada fundamental para a defesa do território nacional, tem até 50 km de largura ao longo das fronteiras terrestres."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Fronteiras."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "oge-0034",
+        "tema":  "Fronteiras",
+        "enunciado":  "Sobre as regras de Fronteiras, marque a opção certa.",
+        "alternativas":  [
+                             "O Brasil faz fronteira com todos os países da América do Sul, exceto Chile e Equador.",
+                             "O Amapá faz fronteira com a Venezuela.",
+                             "O Brasil possui fronteira terrestre com o Chile.",
+                             "A faixa de fronteira, considerada fundamental para a defesa do território nacional, tem até 50 km de largura ao longo das fronteiras terrestres."
+                         ],
+        "gabarito":  "A",
+        "explicacao":  {
+                           "texto":  "São dez países vizinhos, além da Guiana Francesa, território ultramarino da França.",
+                           "exemplos":  [
+                                            "O Brasil faz fronteira com todos os países da América do Sul, exceto Chile e Equador.",
+                                            "O Amapá faz fronteira com a Venezuela."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Fronteiras."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "oge-0035",
+        "tema":  "Fronteiras",
+        "enunciado":  "Em matéria de Fronteiras, assinale a afirmação correta.",
+        "alternativas":  [
+                             "O Paraná faz fronteira com a Bolívia.",
+                             "As rodovias federais que cruzam regiões de fronteira são rotas relevantes para o tráfico de drogas e de armas e para o contrabando, o que reforça a importância da fiscalização nessas áreas.",
+                             "A tríplice fronteira mais citada em temas de segurança pública reúne Brasil, Argentina e Chile.",
+                             "O Amapá faz fronteira com a Venezuela."
+                         ],
+        "gabarito":  "B",
+        "explicacao":  {
+                           "texto":  "A extensa fronteira terrestre e a malha rodoviária tornam as rodovias corredores do crime transnacional.",
+                           "exemplos":  [
+                                            "As rodovias federais que cruzam regiões de fronteira são rotas relevantes para o tráfico de drogas e de armas e para o contrabando, o que reforça a importância da fiscalização nessas áreas.",
+                                            "O Paraná faz fronteira com a Bolívia."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Fronteiras."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "oge-0036",
+        "tema":  "Fronteiras",
+        "enunciado":  "Escolha a alternativa que descreve corretamente Fronteiras.",
+        "alternativas":  [
+                             "O Brasil possui fronteira terrestre com o Chile.",
+                             "A faixa de fronteira, considerada fundamental para a defesa do território nacional, tem até 50 km de largura ao longo das fronteiras terrestres.",
+                             "Entre os países vizinhos, a Bolívia é o que tem a maior extensão de fronteira com o Brasil.",
+                             "O Paraná faz fronteira com a Bolívia."
+                         ],
+        "gabarito":  "C",
+        "explicacao":  {
+                           "texto":  "São mais de 3.400 km de fronteira.",
+                           "exemplos":  [
+                                            "Entre os países vizinhos, a Bolívia é o que tem a maior extensão de fronteira com o Brasil.",
+                                            "O Brasil possui fronteira terrestre com o Chile."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Fronteiras."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "oge-0037",
+        "tema":  "Fronteiras",
+        "enunciado":  "A única afirmação correta sobre Fronteiras é:",
+        "alternativas":  [
+                             "A tríplice fronteira mais citada em temas de segurança pública reúne Brasil, Argentina e Chile.",
+                             "O Amapá faz fronteira com a Venezuela.",
+                             "O Brasil possui fronteira terrestre com o Chile.",
+                             "O estado de Mato Grosso do Sul faz fronteira com o Paraguai e com a Bolívia."
+                         ],
+        "gabarito":  "D",
+        "explicacao":  {
+                           "texto":  "É uma das fronteiras com maior atuação policial contra o tráfico.",
+                           "exemplos":  [
+                                            "O estado de Mato Grosso do Sul faz fronteira com o Paraguai e com a Bolívia.",
+                                            "A tríplice fronteira mais citada em temas de segurança pública reúne Brasil, Argentina e Chile."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Fronteiras."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "oge-0038",
+        "tema":  "Fronteiras",
+        "enunciado":  "Considerando Fronteiras, selecione a proposição verdadeira.",
+        "alternativas":  [
+                             "O Brasil faz fronteira com todos os países da América do Sul, exceto Chile e Equador.",
+                             "A faixa de fronteira, considerada fundamental para a defesa do território nacional, tem até 50 km de largura ao longo das fronteiras terrestres.",
+                             "O Paraná faz fronteira com a Bolívia.",
+                             "A tríplice fronteira mais citada em temas de segurança pública reúne Brasil, Argentina e Chile."
+                         ],
+        "gabarito":  "A",
+        "explicacao":  {
+                           "texto":  "São dez países vizinhos, além da Guiana Francesa, território ultramarino da França.",
+                           "exemplos":  [
+                                            "O Brasil faz fronteira com todos os países da América do Sul, exceto Chile e Equador.",
+                                            "A faixa de fronteira, considerada fundamental para a defesa do território nacional, tem até 50 km de largura ao longo das fronteiras terrestres."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Fronteiras."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "oge-0039",
+        "tema":  "Fronteiras",
+        "enunciado":  "Qual opção corresponde corretamente a Fronteiras?",
+        "alternativas":  [
+                             "O Amapá faz fronteira com a Venezuela.",
+                             "As rodovias federais que cruzam regiões de fronteira são rotas relevantes para o tráfico de drogas e de armas e para o contrabando, o que reforça a importância da fiscalização nessas áreas.",
+                             "O Brasil possui fronteira terrestre com o Chile.",
+                             "A faixa de fronteira, considerada fundamental para a defesa do território nacional, tem até 50 km de largura ao longo das fronteiras terrestres."
+                         ],
+        "gabarito":  "B",
+        "explicacao":  {
+                           "texto":  "A extensa fronteira terrestre e a malha rodoviária tornam as rodovias corredores do crime transnacional.",
+                           "exemplos":  [
+                                            "As rodovias federais que cruzam regiões de fronteira são rotas relevantes para o tráfico de drogas e de armas e para o contrabando, o que reforça a importância da fiscalização nessas áreas.",
+                                            "O Amapá faz fronteira com a Venezuela."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Fronteiras."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "oge-0040",
+        "tema":  "Fronteiras",
+        "enunciado":  "A respeito das normas de Fronteiras, identifique a alternativa correta.",
+        "alternativas":  [
+                             "O Paraná faz fronteira com a Bolívia.",
+                             "A tríplice fronteira mais citada em temas de segurança pública reúne Brasil, Argentina e Chile.",
+                             "Entre os países vizinhos, a Bolívia é o que tem a maior extensão de fronteira com o Brasil.",
+                             "O Amapá faz fronteira com a Venezuela."
+                         ],
+        "gabarito":  "C",
+        "explicacao":  {
+                           "texto":  "São mais de 3.400 km de fronteira.",
+                           "exemplos":  [
+                                            "Entre os países vizinhos, a Bolívia é o que tem a maior extensão de fronteira com o Brasil.",
+                                            "O Paraná faz fronteira com a Bolívia."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Fronteiras."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "oge-0041",
+        "tema":  "Fronteiras",
+        "enunciado":  "Marque o enunciado correto sobre Fronteiras.",
+        "alternativas":  [
+                             "O Brasil possui fronteira terrestre com o Chile.",
+                             "A faixa de fronteira, considerada fundamental para a defesa do território nacional, tem até 50 km de largura ao longo das fronteiras terrestres.",
+                             "O Paraná faz fronteira com a Bolívia.",
+                             "O estado de Mato Grosso do Sul faz fronteira com o Paraguai e com a Bolívia."
+                         ],
+        "gabarito":  "D",
+        "explicacao":  {
+                           "texto":  "É uma das fronteiras com maior atuação policial contra o tráfico.",
+                           "exemplos":  [
+                                            "O estado de Mato Grosso do Sul faz fronteira com o Paraguai e com a Bolívia.",
+                                            "O Brasil possui fronteira terrestre com o Chile."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Fronteiras."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "oge-0042",
+        "tema":  "Fronteiras",
+        "enunciado":  "Sobre o conteúdo de Fronteiras, escolha a afirmação verdadeira.",
+        "alternativas":  [
+                             "O Brasil faz fronteira com todos os países da América do Sul, exceto Chile e Equador.",
+                             "A tríplice fronteira mais citada em temas de segurança pública reúne Brasil, Argentina e Chile.",
+                             "O Amapá faz fronteira com a Venezuela.",
+                             "O Brasil possui fronteira terrestre com o Chile."
+                         ],
+        "gabarito":  "A",
+        "explicacao":  {
+                           "texto":  "São dez países vizinhos, além da Guiana Francesa, território ultramarino da França.",
+                           "exemplos":  [
+                                            "O Brasil faz fronteira com todos os países da América do Sul, exceto Chile e Equador.",
+                                            "A tríplice fronteira mais citada em temas de segurança pública reúne Brasil, Argentina e Chile."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Fronteiras."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "oge-0043",
+        "tema":  "Fronteiras",
+        "enunciado":  "Indique qual alternativa está correta em Fronteiras.",
+        "alternativas":  [
+                             "A faixa de fronteira, considerada fundamental para a defesa do território nacional, tem até 50 km de largura ao longo das fronteiras terrestres.",
+                             "As rodovias federais que cruzam regiões de fronteira são rotas relevantes para o tráfico de drogas e de armas e para o contrabando, o que reforça a importância da fiscalização nessas áreas.",
+                             "O Paraná faz fronteira com a Bolívia.",
+                             "A tríplice fronteira mais citada em temas de segurança pública reúne Brasil, Argentina e Chile."
+                         ],
+        "gabarito":  "B",
+        "explicacao":  {
+                           "texto":  "A extensa fronteira terrestre e a malha rodoviária tornam as rodovias corredores do crime transnacional.",
+                           "exemplos":  [
+                                            "As rodovias federais que cruzam regiões de fronteira são rotas relevantes para o tráfico de drogas e de armas e para o contrabando, o que reforça a importância da fiscalização nessas áreas.",
+                                            "A faixa de fronteira, considerada fundamental para a defesa do território nacional, tem até 50 km de largura ao longo das fronteiras terrestres."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Fronteiras."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "oge-0044",
+        "tema":  "Fronteiras",
+        "enunciado":  "Assinale a proposição compatível com Fronteiras.",
+        "alternativas":  [
+                             "O Amapá faz fronteira com a Venezuela.",
+                             "O Brasil possui fronteira terrestre com o Chile.",
+                             "Entre os países vizinhos, a Bolívia é o que tem a maior extensão de fronteira com o Brasil.",
+                             "A faixa de fronteira, considerada fundamental para a defesa do território nacional, tem até 50 km de largura ao longo das fronteiras terrestres."
+                         ],
+        "gabarito":  "C",
+        "explicacao":  {
+                           "texto":  "São mais de 3.400 km de fronteira.",
+                           "exemplos":  [
+                                            "Entre os países vizinhos, a Bolívia é o que tem a maior extensão de fronteira com o Brasil.",
+                                            "O Amapá faz fronteira com a Venezuela."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Fronteiras."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "oge-0045",
+        "tema":  "Fronteiras",
+        "enunciado":  "Sobre Fronteiras, assinale a afirmativa correta.",
+        "alternativas":  [
+                             "O Paraná faz fronteira com a Bolívia.",
+                             "A tríplice fronteira mais citada em temas de segurança pública reúne Brasil, Argentina e Chile.",
+                             "O Amapá faz fronteira com a Venezuela.",
+                             "O estado de Mato Grosso do Sul faz fronteira com o Paraguai e com a Bolívia."
+                         ],
+        "gabarito":  "D",
+        "explicacao":  {
+                           "texto":  "É uma das fronteiras com maior atuação policial contra o tráfico.",
+                           "exemplos":  [
+                                            "O estado de Mato Grosso do Sul faz fronteira com o Paraguai e com a Bolívia.",
+                                            "O Paraná faz fronteira com a Bolívia."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Fronteiras."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "oge-0046",
+        "tema":  "Biomas e meio ambiente",
+        "enunciado":  "Qual alternativa apresenta informação correta sobre Biomas e meio ambiente?",
+        "alternativas":  [
+                             "O Cerrado é conhecido como berço das águas por abrigar nascentes de importantes bacias hidrográficas do país.",
+                             "A Mata Atlântica é o bioma brasileiro mais preservado, com mais de 80% de sua cobertura original.",
+                             "A Caatinga é um bioma presente em vários países da América do Sul.",
+                             "O Código Florestal dispensa os imóveis rurais da Amazônia Legal de manter reserva legal."
+                         ],
+        "gabarito":  "A",
+        "explicacao":  {
+                           "texto":  "Nele nascem rios das bacias do São Francisco, do Tocantins-Araguaia e do Paraná, entre outras.",
+                           "exemplos":  [
+                                            "O Cerrado é conhecido como berço das águas por abrigar nascentes de importantes bacias hidrográficas do país.",
+                                            "A Mata Atlântica é o bioma brasileiro mais preservado, com mais de 80% de sua cobertura original."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Biomas e meio ambiente."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "oge-0047",
+        "tema":  "Biomas e meio ambiente",
+        "enunciado":  "Em relação a Biomas e meio ambiente, escolha a afirmação correta.",
+        "alternativas":  [
+                             "A Mata Atlântica é o bioma brasileiro mais preservado, com mais de 80% de sua cobertura original.",
+                             "O Pantanal, uma das maiores planícies alagáveis do mundo, localiza-se, no Brasil, nos estados de Mato Grosso e Mato Grosso do Sul.",
+                             "A Caatinga é um bioma presente em vários países da América do Sul.",
+                             "O Código Florestal dispensa os imóveis rurais da Amazônia Legal de manter reserva legal."
+                         ],
+        "gabarito":  "B",
+        "explicacao":  {
+                           "texto":  "O bioma se estende também pela Bolívia e pelo Paraguai.",
+                           "exemplos":  [
+                                            "O Pantanal, uma das maiores planícies alagáveis do mundo, localiza-se, no Brasil, nos estados de Mato Grosso e Mato Grosso do Sul.",
+                                            "A Mata Atlântica é o bioma brasileiro mais preservado, com mais de 80% de sua cobertura original."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Biomas e meio ambiente."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "oge-0048",
+        "tema":  "Biomas e meio ambiente",
+        "enunciado":  "Acerca de Biomas e meio ambiente, assinale o item correto.",
+        "alternativas":  [
+                             "A Mata Atlântica é o bioma brasileiro mais preservado, com mais de 80% de sua cobertura original.",
+                             "A Caatinga é um bioma presente em vários países da América do Sul.",
+                             "O chamado arco do desmatamento concentra-se nas bordas sul e leste da Amazônia Legal.",
+                             "O Código Florestal dispensa os imóveis rurais da Amazônia Legal de manter reserva legal."
+                         ],
+        "gabarito":  "C",
+        "explicacao":  {
+                           "texto":  "É a faixa onde a fronteira agropecuária avança sobre a floresta.",
+                           "exemplos":  [
+                                            "O chamado arco do desmatamento concentra-se nas bordas sul e leste da Amazônia Legal.",
+                                            "A Mata Atlântica é o bioma brasileiro mais preservado, com mais de 80% de sua cobertura original."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Biomas e meio ambiente."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "oge-0049",
+        "tema":  "Biomas e meio ambiente",
+        "enunciado":  "Indique a proposição correta sobre Biomas e meio ambiente.",
+        "alternativas":  [
+                             "A Mata Atlântica é o bioma brasileiro mais preservado, com mais de 80% de sua cobertura original.",
+                             "A Caatinga é um bioma presente em vários países da América do Sul.",
+                             "O Código Florestal dispensa os imóveis rurais da Amazônia Legal de manter reserva legal.",
+                             "Na Amazônia Legal, a reserva legal de imóvel rural situado em área de florestas corresponde a 80% da propriedade."
+                         ],
+        "gabarito":  "D",
+        "explicacao":  {
+                           "texto":  "Em área de cerrado na Amazônia Legal, o percentual é de 35%; nas demais regiões, 20%.",
+                           "exemplos":  [
+                                            "Na Amazônia Legal, a reserva legal de imóvel rural situado em área de florestas corresponde a 80% da propriedade.",
+                                            "A Mata Atlântica é o bioma brasileiro mais preservado, com mais de 80% de sua cobertura original."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Biomas e meio ambiente."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "oge-0050",
+        "tema":  "Biomas e meio ambiente",
+        "enunciado":  "No tema Biomas e meio ambiente, qual afirmação está de acordo com a regra?",
+        "alternativas":  [
+                             "O Cerrado é conhecido como berço das águas por abrigar nascentes de importantes bacias hidrográficas do país.",
+                             "A Mata Atlântica é o bioma brasileiro mais preservado, com mais de 80% de sua cobertura original.",
+                             "A Caatinga é um bioma presente em vários países da América do Sul.",
+                             "O Código Florestal dispensa os imóveis rurais da Amazônia Legal de manter reserva legal."
+                         ],
+        "gabarito":  "A",
+        "explicacao":  {
+                           "texto":  "Nele nascem rios das bacias do São Francisco, do Tocantins-Araguaia e do Paraná, entre outras.",
+                           "exemplos":  [
+                                            "O Cerrado é conhecido como berço das águas por abrigar nascentes de importantes bacias hidrográficas do país.",
+                                            "A Mata Atlântica é o bioma brasileiro mais preservado, com mais de 80% de sua cobertura original."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Biomas e meio ambiente."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "oge-0051",
+        "tema":  "Biomas e meio ambiente",
+        "enunciado":  "Assinale a alternativa verdadeira a respeito de Biomas e meio ambiente.",
+        "alternativas":  [
+                             "A Mata Atlântica é o bioma brasileiro mais preservado, com mais de 80% de sua cobertura original.",
+                             "O Pantanal, uma das maiores planícies alagáveis do mundo, localiza-se, no Brasil, nos estados de Mato Grosso e Mato Grosso do Sul.",
+                             "A Caatinga é um bioma presente em vários países da América do Sul.",
+                             "O Código Florestal dispensa os imóveis rurais da Amazônia Legal de manter reserva legal."
+                         ],
+        "gabarito":  "B",
+        "explicacao":  {
+                           "texto":  "O bioma se estende também pela Bolívia e pelo Paraguai.",
+                           "exemplos":  [
+                                            "O Pantanal, uma das maiores planícies alagáveis do mundo, localiza-se, no Brasil, nos estados de Mato Grosso e Mato Grosso do Sul.",
+                                            "A Mata Atlântica é o bioma brasileiro mais preservado, com mais de 80% de sua cobertura original."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Biomas e meio ambiente."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "oge-0052",
+        "tema":  "Biomas e meio ambiente",
+        "enunciado":  "Qual enunciado está correto quanto a Biomas e meio ambiente?",
+        "alternativas":  [
+                             "A Mata Atlântica é o bioma brasileiro mais preservado, com mais de 80% de sua cobertura original.",
+                             "A Caatinga é um bioma presente em vários países da América do Sul.",
+                             "O chamado arco do desmatamento concentra-se nas bordas sul e leste da Amazônia Legal.",
+                             "O Código Florestal dispensa os imóveis rurais da Amazônia Legal de manter reserva legal."
+                         ],
+        "gabarito":  "C",
+        "explicacao":  {
+                           "texto":  "É a faixa onde a fronteira agropecuária avança sobre a floresta.",
+                           "exemplos":  [
+                                            "O chamado arco do desmatamento concentra-se nas bordas sul e leste da Amazônia Legal.",
+                                            "A Mata Atlântica é o bioma brasileiro mais preservado, com mais de 80% de sua cobertura original."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Biomas e meio ambiente."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "oge-0053",
+        "tema":  "Biomas e meio ambiente",
+        "enunciado":  "Sobre as regras de Biomas e meio ambiente, marque a opção certa.",
+        "alternativas":  [
+                             "A Mata Atlântica é o bioma brasileiro mais preservado, com mais de 80% de sua cobertura original.",
+                             "A Caatinga é um bioma presente em vários países da América do Sul.",
+                             "O Código Florestal dispensa os imóveis rurais da Amazônia Legal de manter reserva legal.",
+                             "Na Amazônia Legal, a reserva legal de imóvel rural situado em área de florestas corresponde a 80% da propriedade."
+                         ],
+        "gabarito":  "D",
+        "explicacao":  {
+                           "texto":  "Em área de cerrado na Amazônia Legal, o percentual é de 35%; nas demais regiões, 20%.",
+                           "exemplos":  [
+                                            "Na Amazônia Legal, a reserva legal de imóvel rural situado em área de florestas corresponde a 80% da propriedade.",
+                                            "A Mata Atlântica é o bioma brasileiro mais preservado, com mais de 80% de sua cobertura original."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Biomas e meio ambiente."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "oge-0054",
+        "tema":  "Biomas e meio ambiente",
+        "enunciado":  "Em matéria de Biomas e meio ambiente, assinale a afirmação correta.",
+        "alternativas":  [
+                             "O Cerrado é conhecido como berço das águas por abrigar nascentes de importantes bacias hidrográficas do país.",
+                             "A Mata Atlântica é o bioma brasileiro mais preservado, com mais de 80% de sua cobertura original.",
+                             "A Caatinga é um bioma presente em vários países da América do Sul.",
+                             "O Código Florestal dispensa os imóveis rurais da Amazônia Legal de manter reserva legal."
+                         ],
+        "gabarito":  "A",
+        "explicacao":  {
+                           "texto":  "Nele nascem rios das bacias do São Francisco, do Tocantins-Araguaia e do Paraná, entre outras.",
+                           "exemplos":  [
+                                            "O Cerrado é conhecido como berço das águas por abrigar nascentes de importantes bacias hidrográficas do país.",
+                                            "A Mata Atlântica é o bioma brasileiro mais preservado, com mais de 80% de sua cobertura original."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Biomas e meio ambiente."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "oge-0055",
+        "tema":  "Biomas e meio ambiente",
+        "enunciado":  "Escolha a alternativa que descreve corretamente Biomas e meio ambiente.",
+        "alternativas":  [
+                             "A Mata Atlântica é o bioma brasileiro mais preservado, com mais de 80% de sua cobertura original.",
+                             "O Pantanal, uma das maiores planícies alagáveis do mundo, localiza-se, no Brasil, nos estados de Mato Grosso e Mato Grosso do Sul.",
+                             "A Caatinga é um bioma presente em vários países da América do Sul.",
+                             "O Código Florestal dispensa os imóveis rurais da Amazônia Legal de manter reserva legal."
+                         ],
+        "gabarito":  "B",
+        "explicacao":  {
+                           "texto":  "O bioma se estende também pela Bolívia e pelo Paraguai.",
+                           "exemplos":  [
+                                            "O Pantanal, uma das maiores planícies alagáveis do mundo, localiza-se, no Brasil, nos estados de Mato Grosso e Mato Grosso do Sul.",
+                                            "A Mata Atlântica é o bioma brasileiro mais preservado, com mais de 80% de sua cobertura original."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Biomas e meio ambiente."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "oge-0056",
+        "tema":  "Biomas e meio ambiente",
+        "enunciado":  "A única afirmação correta sobre Biomas e meio ambiente é:",
+        "alternativas":  [
+                             "A Mata Atlântica é o bioma brasileiro mais preservado, com mais de 80% de sua cobertura original.",
+                             "A Caatinga é um bioma presente em vários países da América do Sul.",
+                             "O chamado arco do desmatamento concentra-se nas bordas sul e leste da Amazônia Legal.",
+                             "O Código Florestal dispensa os imóveis rurais da Amazônia Legal de manter reserva legal."
+                         ],
+        "gabarito":  "C",
+        "explicacao":  {
+                           "texto":  "É a faixa onde a fronteira agropecuária avança sobre a floresta.",
+                           "exemplos":  [
+                                            "O chamado arco do desmatamento concentra-se nas bordas sul e leste da Amazônia Legal.",
+                                            "A Mata Atlântica é o bioma brasileiro mais preservado, com mais de 80% de sua cobertura original."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Biomas e meio ambiente."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "oge-0057",
+        "tema":  "Biomas e meio ambiente",
+        "enunciado":  "Considerando Biomas e meio ambiente, selecione a proposição verdadeira.",
+        "alternativas":  [
+                             "A Mata Atlântica é o bioma brasileiro mais preservado, com mais de 80% de sua cobertura original.",
+                             "A Caatinga é um bioma presente em vários países da América do Sul.",
+                             "O Código Florestal dispensa os imóveis rurais da Amazônia Legal de manter reserva legal.",
+                             "Na Amazônia Legal, a reserva legal de imóvel rural situado em área de florestas corresponde a 80% da propriedade."
+                         ],
+        "gabarito":  "D",
+        "explicacao":  {
+                           "texto":  "Em área de cerrado na Amazônia Legal, o percentual é de 35%; nas demais regiões, 20%.",
+                           "exemplos":  [
+                                            "Na Amazônia Legal, a reserva legal de imóvel rural situado em área de florestas corresponde a 80% da propriedade.",
+                                            "A Mata Atlântica é o bioma brasileiro mais preservado, com mais de 80% de sua cobertura original."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Biomas e meio ambiente."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "oge-0058",
+        "tema":  "Biomas e meio ambiente",
+        "enunciado":  "Qual opção corresponde corretamente a Biomas e meio ambiente?",
+        "alternativas":  [
+                             "O Cerrado é conhecido como berço das águas por abrigar nascentes de importantes bacias hidrográficas do país.",
+                             "A Mata Atlântica é o bioma brasileiro mais preservado, com mais de 80% de sua cobertura original.",
+                             "A Caatinga é um bioma presente em vários países da América do Sul.",
+                             "O Código Florestal dispensa os imóveis rurais da Amazônia Legal de manter reserva legal."
+                         ],
+        "gabarito":  "A",
+        "explicacao":  {
+                           "texto":  "Nele nascem rios das bacias do São Francisco, do Tocantins-Araguaia e do Paraná, entre outras.",
+                           "exemplos":  [
+                                            "O Cerrado é conhecido como berço das águas por abrigar nascentes de importantes bacias hidrográficas do país.",
+                                            "A Mata Atlântica é o bioma brasileiro mais preservado, com mais de 80% de sua cobertura original."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Biomas e meio ambiente."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "oge-0059",
+        "tema":  "Biomas e meio ambiente",
+        "enunciado":  "A respeito das normas de Biomas e meio ambiente, identifique a alternativa correta.",
+        "alternativas":  [
+                             "A Mata Atlântica é o bioma brasileiro mais preservado, com mais de 80% de sua cobertura original.",
+                             "O Pantanal, uma das maiores planícies alagáveis do mundo, localiza-se, no Brasil, nos estados de Mato Grosso e Mato Grosso do Sul.",
+                             "A Caatinga é um bioma presente em vários países da América do Sul.",
+                             "O Código Florestal dispensa os imóveis rurais da Amazônia Legal de manter reserva legal."
+                         ],
+        "gabarito":  "B",
+        "explicacao":  {
+                           "texto":  "O bioma se estende também pela Bolívia e pelo Paraguai.",
+                           "exemplos":  [
+                                            "O Pantanal, uma das maiores planícies alagáveis do mundo, localiza-se, no Brasil, nos estados de Mato Grosso e Mato Grosso do Sul.",
+                                            "A Mata Atlântica é o bioma brasileiro mais preservado, com mais de 80% de sua cobertura original."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Biomas e meio ambiente."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "oge-0060",
+        "tema":  "Biomas e meio ambiente",
+        "enunciado":  "Marque o enunciado correto sobre Biomas e meio ambiente.",
+        "alternativas":  [
+                             "A Mata Atlântica é o bioma brasileiro mais preservado, com mais de 80% de sua cobertura original.",
+                             "A Caatinga é um bioma presente em vários países da América do Sul.",
+                             "O chamado arco do desmatamento concentra-se nas bordas sul e leste da Amazônia Legal.",
+                             "O Código Florestal dispensa os imóveis rurais da Amazônia Legal de manter reserva legal."
+                         ],
+        "gabarito":  "C",
+        "explicacao":  {
+                           "texto":  "É a faixa onde a fronteira agropecuária avança sobre a floresta.",
+                           "exemplos":  [
+                                            "O chamado arco do desmatamento concentra-se nas bordas sul e leste da Amazônia Legal.",
+                                            "A Mata Atlântica é o bioma brasileiro mais preservado, com mais de 80% de sua cobertura original."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Biomas e meio ambiente."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "oge-0061",
+        "tema":  "Biomas e meio ambiente",
+        "enunciado":  "Sobre o conteúdo de Biomas e meio ambiente, escolha a afirmação verdadeira.",
+        "alternativas":  [
+                             "A Mata Atlântica é o bioma brasileiro mais preservado, com mais de 80% de sua cobertura original.",
+                             "A Caatinga é um bioma presente em vários países da América do Sul.",
+                             "O Código Florestal dispensa os imóveis rurais da Amazônia Legal de manter reserva legal.",
+                             "Na Amazônia Legal, a reserva legal de imóvel rural situado em área de florestas corresponde a 80% da propriedade."
+                         ],
+        "gabarito":  "D",
+        "explicacao":  {
+                           "texto":  "Em área de cerrado na Amazônia Legal, o percentual é de 35%; nas demais regiões, 20%.",
+                           "exemplos":  [
+                                            "Na Amazônia Legal, a reserva legal de imóvel rural situado em área de florestas corresponde a 80% da propriedade.",
+                                            "A Mata Atlântica é o bioma brasileiro mais preservado, com mais de 80% de sua cobertura original."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Biomas e meio ambiente."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "oge-0062",
+        "tema":  "Biomas e meio ambiente",
+        "enunciado":  "Indique qual alternativa está correta em Biomas e meio ambiente.",
+        "alternativas":  [
+                             "O Cerrado é conhecido como berço das águas por abrigar nascentes de importantes bacias hidrográficas do país.",
+                             "A Mata Atlântica é o bioma brasileiro mais preservado, com mais de 80% de sua cobertura original.",
+                             "A Caatinga é um bioma presente em vários países da América do Sul.",
+                             "O Código Florestal dispensa os imóveis rurais da Amazônia Legal de manter reserva legal."
+                         ],
+        "gabarito":  "A",
+        "explicacao":  {
+                           "texto":  "Nele nascem rios das bacias do São Francisco, do Tocantins-Araguaia e do Paraná, entre outras.",
+                           "exemplos":  [
+                                            "O Cerrado é conhecido como berço das águas por abrigar nascentes de importantes bacias hidrográficas do país.",
+                                            "A Mata Atlântica é o bioma brasileiro mais preservado, com mais de 80% de sua cobertura original."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Biomas e meio ambiente."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "oge-0063",
+        "tema":  "Biomas e meio ambiente",
+        "enunciado":  "Assinale a proposição compatível com Biomas e meio ambiente.",
+        "alternativas":  [
+                             "A Mata Atlântica é o bioma brasileiro mais preservado, com mais de 80% de sua cobertura original.",
+                             "O Pantanal, uma das maiores planícies alagáveis do mundo, localiza-se, no Brasil, nos estados de Mato Grosso e Mato Grosso do Sul.",
+                             "A Caatinga é um bioma presente em vários países da América do Sul.",
+                             "O Código Florestal dispensa os imóveis rurais da Amazônia Legal de manter reserva legal."
+                         ],
+        "gabarito":  "B",
+        "explicacao":  {
+                           "texto":  "O bioma se estende também pela Bolívia e pelo Paraguai.",
+                           "exemplos":  [
+                                            "O Pantanal, uma das maiores planícies alagáveis do mundo, localiza-se, no Brasil, nos estados de Mato Grosso e Mato Grosso do Sul.",
+                                            "A Mata Atlântica é o bioma brasileiro mais preservado, com mais de 80% de sua cobertura original."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Biomas e meio ambiente."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "oge-0064",
+        "tema":  "Biomas e meio ambiente",
+        "enunciado":  "Sobre Biomas e meio ambiente, assinale a afirmativa correta.",
+        "alternativas":  [
+                             "A Mata Atlântica é o bioma brasileiro mais preservado, com mais de 80% de sua cobertura original.",
+                             "A Caatinga é um bioma presente em vários países da América do Sul.",
+                             "O chamado arco do desmatamento concentra-se nas bordas sul e leste da Amazônia Legal.",
+                             "O Código Florestal dispensa os imóveis rurais da Amazônia Legal de manter reserva legal."
+                         ],
+        "gabarito":  "C",
+        "explicacao":  {
+                           "texto":  "É a faixa onde a fronteira agropecuária avança sobre a floresta.",
+                           "exemplos":  [
+                                            "O chamado arco do desmatamento concentra-se nas bordas sul e leste da Amazônia Legal.",
+                                            "A Mata Atlântica é o bioma brasileiro mais preservado, com mais de 80% de sua cobertura original."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Biomas e meio ambiente."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "oge-0065",
+        "tema":  "Biomas e meio ambiente",
+        "enunciado":  "A respeito de Biomas e meio ambiente, marque a opção verdadeira.",
+        "alternativas":  [
+                             "A Mata Atlântica é o bioma brasileiro mais preservado, com mais de 80% de sua cobertura original.",
+                             "A Caatinga é um bioma presente em vários países da América do Sul.",
+                             "O Código Florestal dispensa os imóveis rurais da Amazônia Legal de manter reserva legal.",
+                             "Na Amazônia Legal, a reserva legal de imóvel rural situado em área de florestas corresponde a 80% da propriedade."
+                         ],
+        "gabarito":  "D",
+        "explicacao":  {
+                           "texto":  "Em área de cerrado na Amazônia Legal, o percentual é de 35%; nas demais regiões, 20%.",
+                           "exemplos":  [
+                                            "Na Amazônia Legal, a reserva legal de imóvel rural situado em área de florestas corresponde a 80% da propriedade.",
+                                            "A Mata Atlântica é o bioma brasileiro mais preservado, com mais de 80% de sua cobertura original."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Biomas e meio ambiente."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "oge-0066",
+        "tema":  "Urbanização",
+        "enunciado":  "Em relação a Urbanização, escolha a afirmação correta.",
+        "alternativas":  [
+                             "A urbanização brasileira foi tardia e acelerada, concentrando-se sobretudo na segunda metade do século XX.",
+                             "Conurbação é o processo de esvaziamento populacional das áreas centrais das metrópoles.",
+                             "Megalópole é sinônimo de metrópole e designa qualquer cidade com mais de um milhão de habitantes.",
+                             "Brasília foi inaugurada na década de 1970, durante o regime militar, como parte da política de interiorização do desenvolvimento."
+                         ],
+        "gabarito":  "A",
+        "explicacao":  {
+                           "texto":  "Em poucas décadas, o país deixou de ser majoritariamente rural, com forte êxodo rural ligado à industrialização.",
+                           "exemplos":  [
+                                            "A urbanização brasileira foi tardia e acelerada, concentrando-se sobretudo na segunda metade do século XX.",
+                                            "Conurbação é o processo de esvaziamento populacional das áreas centrais das metrópoles."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Urbanização."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "oge-0067",
+        "tema":  "Urbanização",
+        "enunciado":  "Acerca de Urbanização, assinale o item correto.",
+        "alternativas":  [
+                             "Macrocefalia urbana designa o crescimento equilibrado das cidades médias em relação à capital.",
+                             "O Censo de 1970 foi o primeiro a registrar a população urbana brasileira superior à rural.",
+                             "Segregação socioespacial é a distribuição homogênea das classes sociais pelo espaço urbano.",
+                             "Conurbação é o processo de esvaziamento populacional das áreas centrais das metrópoles."
+                         ],
+        "gabarito":  "B",
+        "explicacao":  {
+                           "texto":  "Em 1970, a população urbana chegou a cerca de 56% do total.",
+                           "exemplos":  [
+                                            "O Censo de 1970 foi o primeiro a registrar a população urbana brasileira superior à rural.",
+                                            "Macrocefalia urbana designa o crescimento equilibrado das cidades médias em relação à capital."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Urbanização."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "oge-0068",
+        "tema":  "Urbanização",
+        "enunciado":  "Indique a proposição correta sobre Urbanização.",
+        "alternativas":  [
+                             "Megalópole é sinônimo de metrópole e designa qualquer cidade com mais de um milhão de habitantes.",
+                             "Brasília foi inaugurada na década de 1970, durante o regime militar, como parte da política de interiorização do desenvolvimento.",
+                             "A metropolização consiste na concentração de população e de atividades em grandes centros urbanos e em suas áreas de influência.",
+                             "Macrocefalia urbana designa o crescimento equilibrado das cidades médias em relação à capital."
+                         ],
+        "gabarito":  "C",
+        "explicacao":  {
+                           "texto":  "É o processo de formação e crescimento das metrópoles e de suas regiões metropolitanas.",
+                           "exemplos":  [
+                                            "A metropolização consiste na concentração de população e de atividades em grandes centros urbanos e em suas áreas de influência.",
+                                            "Megalópole é sinônimo de metrópole e designa qualquer cidade com mais de um milhão de habitantes."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Urbanização."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "oge-0069",
+        "tema":  "Urbanização",
+        "enunciado":  "No tema Urbanização, qual afirmação está de acordo com a regra?",
+        "alternativas":  [
+                             "Segregação socioespacial é a distribuição homogênea das classes sociais pelo espaço urbano.",
+                             "Conurbação é o processo de esvaziamento populacional das áreas centrais das metrópoles.",
+                             "Megalópole é sinônimo de metrópole e designa qualquer cidade com mais de um milhão de habitantes.",
+                             "Gentrificação é a valorização de áreas urbanas que leva à substituição de moradores de baixa renda por moradores de renda mais alta."
+                         ],
+        "gabarito":  "D",
+        "explicacao":  {
+                           "texto":  "Costuma ocorrer após obras de requalificação e aumento dos aluguéis.",
+                           "exemplos":  [
+                                            "Gentrificação é a valorização de áreas urbanas que leva à substituição de moradores de baixa renda por moradores de renda mais alta.",
+                                            "Segregação socioespacial é a distribuição homogênea das classes sociais pelo espaço urbano."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Urbanização."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "oge-0070",
+        "tema":  "Urbanização",
+        "enunciado":  "Assinale a alternativa verdadeira a respeito de Urbanização.",
+        "alternativas":  [
+                             "As regiões metropolitanas são instituídas por lei complementar estadual.",
+                             "Brasília foi inaugurada na década de 1970, durante o regime militar, como parte da política de interiorização do desenvolvimento.",
+                             "Macrocefalia urbana designa o crescimento equilibrado das cidades médias em relação à capital.",
+                             "Segregação socioespacial é a distribuição homogênea das classes sociais pelo espaço urbano."
+                         ],
+        "gabarito":  "A",
+        "explicacao":  {
+                           "texto":  "A Constituição atribui essa competência aos estados.",
+                           "exemplos":  [
+                                            "As regiões metropolitanas são instituídas por lei complementar estadual.",
+                                            "Brasília foi inaugurada na década de 1970, durante o regime militar, como parte da política de interiorização do desenvolvimento."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Urbanização."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "oge-0071",
+        "tema":  "Urbanização",
+        "enunciado":  "Qual enunciado está correto quanto a Urbanização?",
+        "alternativas":  [
+                             "Conurbação é o processo de esvaziamento populacional das áreas centrais das metrópoles.",
+                             "O termo megacidade é usado para aglomerações urbanas com mais de 10 milhões de habitantes.",
+                             "Megalópole é sinônimo de metrópole e designa qualquer cidade com mais de um milhão de habitantes.",
+                             "Brasília foi inaugurada na década de 1970, durante o regime militar, como parte da política de interiorização do desenvolvimento."
+                         ],
+        "gabarito":  "B",
+        "explicacao":  {
+                           "texto":  "São Paulo e Rio de Janeiro são megacidades por esse critério.",
+                           "exemplos":  [
+                                            "O termo megacidade é usado para aglomerações urbanas com mais de 10 milhões de habitantes.",
+                                            "Conurbação é o processo de esvaziamento populacional das áreas centrais das metrópoles."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Urbanização."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "oge-0072",
+        "tema":  "Urbanização",
+        "enunciado":  "Sobre as regras de Urbanização, marque a opção certa.",
+        "alternativas":  [
+                             "Macrocefalia urbana designa o crescimento equilibrado das cidades médias em relação à capital.",
+                             "Segregação socioespacial é a distribuição homogênea das classes sociais pelo espaço urbano.",
+                             "A urbanização brasileira foi tardia e acelerada, concentrando-se sobretudo na segunda metade do século XX.",
+                             "Conurbação é o processo de esvaziamento populacional das áreas centrais das metrópoles."
+                         ],
+        "gabarito":  "C",
+        "explicacao":  {
+                           "texto":  "Em poucas décadas, o país deixou de ser majoritariamente rural, com forte êxodo rural ligado à industrialização.",
+                           "exemplos":  [
+                                            "A urbanização brasileira foi tardia e acelerada, concentrando-se sobretudo na segunda metade do século XX.",
+                                            "Macrocefalia urbana designa o crescimento equilibrado das cidades médias em relação à capital."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Urbanização."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "oge-0073",
+        "tema":  "Urbanização",
+        "enunciado":  "Em matéria de Urbanização, assinale a afirmação correta.",
+        "alternativas":  [
+                             "Megalópole é sinônimo de metrópole e designa qualquer cidade com mais de um milhão de habitantes.",
+                             "Brasília foi inaugurada na década de 1970, durante o regime militar, como parte da política de interiorização do desenvolvimento.",
+                             "Macrocefalia urbana designa o crescimento equilibrado das cidades médias em relação à capital.",
+                             "O Censo de 1970 foi o primeiro a registrar a população urbana brasileira superior à rural."
+                         ],
+        "gabarito":  "D",
+        "explicacao":  {
+                           "texto":  "Em 1970, a população urbana chegou a cerca de 56% do total.",
+                           "exemplos":  [
+                                            "O Censo de 1970 foi o primeiro a registrar a população urbana brasileira superior à rural.",
+                                            "Megalópole é sinônimo de metrópole e designa qualquer cidade com mais de um milhão de habitantes."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Urbanização."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "oge-0074",
+        "tema":  "Urbanização",
+        "enunciado":  "Escolha a alternativa que descreve corretamente Urbanização.",
+        "alternativas":  [
+                             "A metropolização consiste na concentração de população e de atividades em grandes centros urbanos e em suas áreas de influência.",
+                             "Segregação socioespacial é a distribuição homogênea das classes sociais pelo espaço urbano.",
+                             "Conurbação é o processo de esvaziamento populacional das áreas centrais das metrópoles.",
+                             "Megalópole é sinônimo de metrópole e designa qualquer cidade com mais de um milhão de habitantes."
+                         ],
+        "gabarito":  "A",
+        "explicacao":  {
+                           "texto":  "É o processo de formação e crescimento das metrópoles e de suas regiões metropolitanas.",
+                           "exemplos":  [
+                                            "A metropolização consiste na concentração de população e de atividades em grandes centros urbanos e em suas áreas de influência.",
+                                            "Segregação socioespacial é a distribuição homogênea das classes sociais pelo espaço urbano."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Urbanização."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "oge-0075",
+        "tema":  "Urbanização",
+        "enunciado":  "A única afirmação correta sobre Urbanização é:",
+        "alternativas":  [
+                             "Brasília foi inaugurada na década de 1970, durante o regime militar, como parte da política de interiorização do desenvolvimento.",
+                             "Gentrificação é a valorização de áreas urbanas que leva à substituição de moradores de baixa renda por moradores de renda mais alta.",
+                             "Macrocefalia urbana designa o crescimento equilibrado das cidades médias em relação à capital.",
+                             "Segregação socioespacial é a distribuição homogênea das classes sociais pelo espaço urbano."
+                         ],
+        "gabarito":  "B",
+        "explicacao":  {
+                           "texto":  "Costuma ocorrer após obras de requalificação e aumento dos aluguéis.",
+                           "exemplos":  [
+                                            "Gentrificação é a valorização de áreas urbanas que leva à substituição de moradores de baixa renda por moradores de renda mais alta.",
+                                            "Brasília foi inaugurada na década de 1970, durante o regime militar, como parte da política de interiorização do desenvolvimento."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Urbanização."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "oge-0076",
+        "tema":  "Urbanização",
+        "enunciado":  "Considerando Urbanização, selecione a proposição verdadeira.",
+        "alternativas":  [
+                             "Conurbação é o processo de esvaziamento populacional das áreas centrais das metrópoles.",
+                             "Megalópole é sinônimo de metrópole e designa qualquer cidade com mais de um milhão de habitantes.",
+                             "As regiões metropolitanas são instituídas por lei complementar estadual.",
+                             "Brasília foi inaugurada na década de 1970, durante o regime militar, como parte da política de interiorização do desenvolvimento."
+                         ],
+        "gabarito":  "C",
+        "explicacao":  {
+                           "texto":  "A Constituição atribui essa competência aos estados.",
+                           "exemplos":  [
+                                            "As regiões metropolitanas são instituídas por lei complementar estadual.",
+                                            "Conurbação é o processo de esvaziamento populacional das áreas centrais das metrópoles."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Urbanização."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "oge-0077",
+        "tema":  "Urbanização",
+        "enunciado":  "Qual opção corresponde corretamente a Urbanização?",
+        "alternativas":  [
+                             "Macrocefalia urbana designa o crescimento equilibrado das cidades médias em relação à capital.",
+                             "Segregação socioespacial é a distribuição homogênea das classes sociais pelo espaço urbano.",
+                             "Conurbação é o processo de esvaziamento populacional das áreas centrais das metrópoles.",
+                             "O termo megacidade é usado para aglomerações urbanas com mais de 10 milhões de habitantes."
+                         ],
+        "gabarito":  "D",
+        "explicacao":  {
+                           "texto":  "São Paulo e Rio de Janeiro são megacidades por esse critério.",
+                           "exemplos":  [
+                                            "O termo megacidade é usado para aglomerações urbanas com mais de 10 milhões de habitantes.",
+                                            "Macrocefalia urbana designa o crescimento equilibrado das cidades médias em relação à capital."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Urbanização."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "oge-0078",
+        "tema":  "Urbanização",
+        "enunciado":  "A respeito das normas de Urbanização, identifique a alternativa correta.",
+        "alternativas":  [
+                             "A urbanização brasileira foi tardia e acelerada, concentrando-se sobretudo na segunda metade do século XX.",
+                             "Megalópole é sinônimo de metrópole e designa qualquer cidade com mais de um milhão de habitantes.",
+                             "Brasília foi inaugurada na década de 1970, durante o regime militar, como parte da política de interiorização do desenvolvimento.",
+                             "Macrocefalia urbana designa o crescimento equilibrado das cidades médias em relação à capital."
+                         ],
+        "gabarito":  "A",
+        "explicacao":  {
+                           "texto":  "Em poucas décadas, o país deixou de ser majoritariamente rural, com forte êxodo rural ligado à industrialização.",
+                           "exemplos":  [
+                                            "A urbanização brasileira foi tardia e acelerada, concentrando-se sobretudo na segunda metade do século XX.",
+                                            "Megalópole é sinônimo de metrópole e designa qualquer cidade com mais de um milhão de habitantes."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Urbanização."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "oge-0079",
+        "tema":  "Urbanização",
+        "enunciado":  "Marque o enunciado correto sobre Urbanização.",
+        "alternativas":  [
+                             "Segregação socioespacial é a distribuição homogênea das classes sociais pelo espaço urbano.",
+                             "O Censo de 1970 foi o primeiro a registrar a população urbana brasileira superior à rural.",
+                             "Conurbação é o processo de esvaziamento populacional das áreas centrais das metrópoles.",
+                             "Megalópole é sinônimo de metrópole e designa qualquer cidade com mais de um milhão de habitantes."
+                         ],
+        "gabarito":  "B",
+        "explicacao":  {
+                           "texto":  "Em 1970, a população urbana chegou a cerca de 56% do total.",
+                           "exemplos":  [
+                                            "O Censo de 1970 foi o primeiro a registrar a população urbana brasileira superior à rural.",
+                                            "Segregação socioespacial é a distribuição homogênea das classes sociais pelo espaço urbano."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Urbanização."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "oge-0080",
+        "tema":  "Urbanização",
+        "enunciado":  "Sobre o conteúdo de Urbanização, escolha a afirmação verdadeira.",
+        "alternativas":  [
+                             "Brasília foi inaugurada na década de 1970, durante o regime militar, como parte da política de interiorização do desenvolvimento.",
+                             "Macrocefalia urbana designa o crescimento equilibrado das cidades médias em relação à capital.",
+                             "A metropolização consiste na concentração de população e de atividades em grandes centros urbanos e em suas áreas de influência.",
+                             "Segregação socioespacial é a distribuição homogênea das classes sociais pelo espaço urbano."
+                         ],
+        "gabarito":  "C",
+        "explicacao":  {
+                           "texto":  "É o processo de formação e crescimento das metrópoles e de suas regiões metropolitanas.",
+                           "exemplos":  [
+                                            "A metropolização consiste na concentração de população e de atividades em grandes centros urbanos e em suas áreas de influência.",
+                                            "Brasília foi inaugurada na década de 1970, durante o regime militar, como parte da política de interiorização do desenvolvimento."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Urbanização."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "oge-0081",
+        "tema":  "Urbanização",
+        "enunciado":  "Indique qual alternativa está correta em Urbanização.",
+        "alternativas":  [
+                             "Conurbação é o processo de esvaziamento populacional das áreas centrais das metrópoles.",
+                             "Megalópole é sinônimo de metrópole e designa qualquer cidade com mais de um milhão de habitantes.",
+                             "Brasília foi inaugurada na década de 1970, durante o regime militar, como parte da política de interiorização do desenvolvimento.",
+                             "Gentrificação é a valorização de áreas urbanas que leva à substituição de moradores de baixa renda por moradores de renda mais alta."
+                         ],
+        "gabarito":  "D",
+        "explicacao":  {
+                           "texto":  "Costuma ocorrer após obras de requalificação e aumento dos aluguéis.",
+                           "exemplos":  [
+                                            "Gentrificação é a valorização de áreas urbanas que leva à substituição de moradores de baixa renda por moradores de renda mais alta.",
+                                            "Conurbação é o processo de esvaziamento populacional das áreas centrais das metrópoles."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Urbanização."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "oge-0082",
+        "tema":  "Urbanização",
+        "enunciado":  "Assinale a proposição compatível com Urbanização.",
+        "alternativas":  [
+                             "As regiões metropolitanas são instituídas por lei complementar estadual.",
+                             "Macrocefalia urbana designa o crescimento equilibrado das cidades médias em relação à capital.",
+                             "Segregação socioespacial é a distribuição homogênea das classes sociais pelo espaço urbano.",
+                             "Conurbação é o processo de esvaziamento populacional das áreas centrais das metrópoles."
+                         ],
+        "gabarito":  "A",
+        "explicacao":  {
+                           "texto":  "A Constituição atribui essa competência aos estados.",
+                           "exemplos":  [
+                                            "As regiões metropolitanas são instituídas por lei complementar estadual.",
+                                            "Macrocefalia urbana designa o crescimento equilibrado das cidades médias em relação à capital."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Urbanização."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "oge-0083",
+        "tema":  "Urbanização",
+        "enunciado":  "Sobre Urbanização, assinale a afirmativa correta.",
+        "alternativas":  [
+                             "Megalópole é sinônimo de metrópole e designa qualquer cidade com mais de um milhão de habitantes.",
+                             "O termo megacidade é usado para aglomerações urbanas com mais de 10 milhões de habitantes.",
+                             "Brasília foi inaugurada na década de 1970, durante o regime militar, como parte da política de interiorização do desenvolvimento.",
+                             "Macrocefalia urbana designa o crescimento equilibrado das cidades médias em relação à capital."
+                         ],
+        "gabarito":  "B",
+        "explicacao":  {
+                           "texto":  "São Paulo e Rio de Janeiro são megacidades por esse critério.",
+                           "exemplos":  [
+                                            "O termo megacidade é usado para aglomerações urbanas com mais de 10 milhões de habitantes.",
+                                            "Megalópole é sinônimo de metrópole e designa qualquer cidade com mais de um milhão de habitantes."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Urbanização."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "oge-0084",
+        "tema":  "Urbanização",
+        "enunciado":  "A respeito de Urbanização, marque a opção verdadeira.",
+        "alternativas":  [
+                             "Segregação socioespacial é a distribuição homogênea das classes sociais pelo espaço urbano.",
+                             "Conurbação é o processo de esvaziamento populacional das áreas centrais das metrópoles.",
+                             "A urbanização brasileira foi tardia e acelerada, concentrando-se sobretudo na segunda metade do século XX.",
+                             "Megalópole é sinônimo de metrópole e designa qualquer cidade com mais de um milhão de habitantes."
+                         ],
+        "gabarito":  "C",
+        "explicacao":  {
+                           "texto":  "Em poucas décadas, o país deixou de ser majoritariamente rural, com forte êxodo rural ligado à industrialização.",
+                           "exemplos":  [
+                                            "A urbanização brasileira foi tardia e acelerada, concentrando-se sobretudo na segunda metade do século XX.",
+                                            "Segregação socioespacial é a distribuição homogênea das classes sociais pelo espaço urbano."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Urbanização."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "oge-0085",
+        "tema":  "Urbanização",
+        "enunciado":  "Qual alternativa apresenta informação correta sobre Urbanização?",
+        "alternativas":  [
+                             "Brasília foi inaugurada na década de 1970, durante o regime militar, como parte da política de interiorização do desenvolvimento.",
+                             "Macrocefalia urbana designa o crescimento equilibrado das cidades médias em relação à capital.",
+                             "Segregação socioespacial é a distribuição homogênea das classes sociais pelo espaço urbano.",
+                             "O Censo de 1970 foi o primeiro a registrar a população urbana brasileira superior à rural."
+                         ],
+        "gabarito":  "D",
+        "explicacao":  {
+                           "texto":  "Em 1970, a população urbana chegou a cerca de 56% do total.",
+                           "exemplos":  [
+                                            "O Censo de 1970 foi o primeiro a registrar a população urbana brasileira superior à rural.",
+                                            "Brasília foi inaugurada na década de 1970, durante o regime militar, como parte da política de interiorização do desenvolvimento."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Urbanização."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "oge-0086",
+        "tema":  "Energia",
+        "enunciado":  "Acerca de Energia, assinale o item correto.",
+        "alternativas":  [
+                             "A matriz elétrica brasileira é predominantemente renovável, com destaque para a hidreletricidade.",
+                             "A matriz energética brasileira é composta majoritariamente por carvão mineral.",
+                             "A geração de energia eólica no Brasil concentra-se principalmente na Região Sul.",
+                             "A usina de Itaipu é binacional, compartilhada entre o Brasil e a Argentina."
+                         ],
+        "gabarito":  "A",
+        "explicacao":  {
+                           "texto":  "A maior parte da eletricidade vem de fontes renováveis, sobretudo hidrelétricas, com crescimento de eólica e solar.",
+                           "exemplos":  [
+                                            "A matriz elétrica brasileira é predominantemente renovável, com destaque para a hidreletricidade.",
+                                            "A matriz energética brasileira é composta majoritariamente por carvão mineral."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Energia."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "oge-0087",
+        "tema":  "Energia",
+        "enunciado":  "Indique a proposição correta sobre Energia.",
+        "alternativas":  [
+                             "A matriz energética brasileira é composta majoritariamente por carvão mineral.",
+                             "A participação de fontes renováveis na matriz energética brasileira é superior à média mundial.",
+                             "A geração de energia eólica no Brasil concentra-se principalmente na Região Sul.",
+                             "A usina de Itaipu é binacional, compartilhada entre o Brasil e a Argentina."
+                         ],
+        "gabarito":  "B",
+        "explicacao":  {
+                           "texto":  "O Brasil tem cerca de metade da matriz energética renovável, enquanto a média mundial é bem menor.",
+                           "exemplos":  [
+                                            "A participação de fontes renováveis na matriz energética brasileira é superior à média mundial.",
+                                            "A matriz energética brasileira é composta majoritariamente por carvão mineral."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Energia."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "oge-0088",
+        "tema":  "Energia",
+        "enunciado":  "No tema Energia, qual afirmação está de acordo com a regra?",
+        "alternativas":  [
+                             "A matriz energética brasileira é composta majoritariamente por carvão mineral.",
+                             "A geração de energia eólica no Brasil concentra-se principalmente na Região Sul.",
+                             "As reservas do pré-sal localizam-se em águas ultraprofundas, principalmente nas bacias de Santos e de Campos.",
+                             "A usina de Itaipu é binacional, compartilhada entre o Brasil e a Argentina."
+                         ],
+        "gabarito":  "C",
+        "explicacao":  {
+                           "texto":  "O pré-sal fica abaixo de espessa camada de sal, no litoral do Sudeste.",
+                           "exemplos":  [
+                                            "As reservas do pré-sal localizam-se em águas ultraprofundas, principalmente nas bacias de Santos e de Campos.",
+                                            "A matriz energética brasileira é composta majoritariamente por carvão mineral."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Energia."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "oge-0089",
+        "tema":  "Energia",
+        "enunciado":  "Assinale a alternativa verdadeira a respeito de Energia.",
+        "alternativas":  [
+                             "A matriz energética brasileira é composta majoritariamente por carvão mineral.",
+                             "A geração de energia eólica no Brasil concentra-se principalmente na Região Sul.",
+                             "A usina de Itaipu é binacional, compartilhada entre o Brasil e a Argentina.",
+                             "A energia solar fotovoltaica cresceu rapidamente no Brasil, impulsionada pela geração distribuída, como painéis em telhados."
+                         ],
+        "gabarito":  "D",
+        "explicacao":  {
+                           "texto":  "A geração distribuída permite ao consumidor produzir a própria energia e compensar créditos.",
+                           "exemplos":  [
+                                            "A energia solar fotovoltaica cresceu rapidamente no Brasil, impulsionada pela geração distribuída, como painéis em telhados.",
+                                            "A matriz energética brasileira é composta majoritariamente por carvão mineral."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Energia."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "oge-0090",
+        "tema":  "Energia",
+        "enunciado":  "Qual enunciado está correto quanto a Energia?",
+        "alternativas":  [
+                             "A matriz elétrica brasileira é predominantemente renovável, com destaque para a hidreletricidade.",
+                             "A matriz energética brasileira é composta majoritariamente por carvão mineral.",
+                             "A geração de energia eólica no Brasil concentra-se principalmente na Região Sul.",
+                             "A usina de Itaipu é binacional, compartilhada entre o Brasil e a Argentina."
+                         ],
+        "gabarito":  "A",
+        "explicacao":  {
+                           "texto":  "A maior parte da eletricidade vem de fontes renováveis, sobretudo hidrelétricas, com crescimento de eólica e solar.",
+                           "exemplos":  [
+                                            "A matriz elétrica brasileira é predominantemente renovável, com destaque para a hidreletricidade.",
+                                            "A matriz energética brasileira é composta majoritariamente por carvão mineral."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Energia."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "oge-0091",
+        "tema":  "Energia",
+        "enunciado":  "Sobre as regras de Energia, marque a opção certa.",
+        "alternativas":  [
+                             "A matriz energética brasileira é composta majoritariamente por carvão mineral.",
+                             "A participação de fontes renováveis na matriz energética brasileira é superior à média mundial.",
+                             "A geração de energia eólica no Brasil concentra-se principalmente na Região Sul.",
+                             "A usina de Itaipu é binacional, compartilhada entre o Brasil e a Argentina."
+                         ],
+        "gabarito":  "B",
+        "explicacao":  {
+                           "texto":  "O Brasil tem cerca de metade da matriz energética renovável, enquanto a média mundial é bem menor.",
+                           "exemplos":  [
+                                            "A participação de fontes renováveis na matriz energética brasileira é superior à média mundial.",
+                                            "A matriz energética brasileira é composta majoritariamente por carvão mineral."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Energia."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "oge-0092",
+        "tema":  "Energia",
+        "enunciado":  "Em matéria de Energia, assinale a afirmação correta.",
+        "alternativas":  [
+                             "A matriz energética brasileira é composta majoritariamente por carvão mineral.",
+                             "A geração de energia eólica no Brasil concentra-se principalmente na Região Sul.",
+                             "As reservas do pré-sal localizam-se em águas ultraprofundas, principalmente nas bacias de Santos e de Campos.",
+                             "A usina de Itaipu é binacional, compartilhada entre o Brasil e a Argentina."
+                         ],
+        "gabarito":  "C",
+        "explicacao":  {
+                           "texto":  "O pré-sal fica abaixo de espessa camada de sal, no litoral do Sudeste.",
+                           "exemplos":  [
+                                            "As reservas do pré-sal localizam-se em águas ultraprofundas, principalmente nas bacias de Santos e de Campos.",
+                                            "A matriz energética brasileira é composta majoritariamente por carvão mineral."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Energia."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "oge-0093",
+        "tema":  "Energia",
+        "enunciado":  "Escolha a alternativa que descreve corretamente Energia.",
+        "alternativas":  [
+                             "A matriz energética brasileira é composta majoritariamente por carvão mineral.",
+                             "A geração de energia eólica no Brasil concentra-se principalmente na Região Sul.",
+                             "A usina de Itaipu é binacional, compartilhada entre o Brasil e a Argentina.",
+                             "A energia solar fotovoltaica cresceu rapidamente no Brasil, impulsionada pela geração distribuída, como painéis em telhados."
+                         ],
+        "gabarito":  "D",
+        "explicacao":  {
+                           "texto":  "A geração distribuída permite ao consumidor produzir a própria energia e compensar créditos.",
+                           "exemplos":  [
+                                            "A energia solar fotovoltaica cresceu rapidamente no Brasil, impulsionada pela geração distribuída, como painéis em telhados.",
+                                            "A matriz energética brasileira é composta majoritariamente por carvão mineral."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Energia."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "oge-0094",
+        "tema":  "Energia",
+        "enunciado":  "A única afirmação correta sobre Energia é:",
+        "alternativas":  [
+                             "A matriz elétrica brasileira é predominantemente renovável, com destaque para a hidreletricidade.",
+                             "A matriz energética brasileira é composta majoritariamente por carvão mineral.",
+                             "A geração de energia eólica no Brasil concentra-se principalmente na Região Sul.",
+                             "A usina de Itaipu é binacional, compartilhada entre o Brasil e a Argentina."
+                         ],
+        "gabarito":  "A",
+        "explicacao":  {
+                           "texto":  "A maior parte da eletricidade vem de fontes renováveis, sobretudo hidrelétricas, com crescimento de eólica e solar.",
+                           "exemplos":  [
+                                            "A matriz elétrica brasileira é predominantemente renovável, com destaque para a hidreletricidade.",
+                                            "A matriz energética brasileira é composta majoritariamente por carvão mineral."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Energia."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "oge-0095",
+        "tema":  "Energia",
+        "enunciado":  "Considerando Energia, selecione a proposição verdadeira.",
+        "alternativas":  [
+                             "A matriz energética brasileira é composta majoritariamente por carvão mineral.",
+                             "A participação de fontes renováveis na matriz energética brasileira é superior à média mundial.",
+                             "A geração de energia eólica no Brasil concentra-se principalmente na Região Sul.",
+                             "A usina de Itaipu é binacional, compartilhada entre o Brasil e a Argentina."
+                         ],
+        "gabarito":  "B",
+        "explicacao":  {
+                           "texto":  "O Brasil tem cerca de metade da matriz energética renovável, enquanto a média mundial é bem menor.",
+                           "exemplos":  [
+                                            "A participação de fontes renováveis na matriz energética brasileira é superior à média mundial.",
+                                            "A matriz energética brasileira é composta majoritariamente por carvão mineral."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Energia."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "oge-0096",
+        "tema":  "Energia",
+        "enunciado":  "Qual opção corresponde corretamente a Energia?",
+        "alternativas":  [
+                             "A matriz energética brasileira é composta majoritariamente por carvão mineral.",
+                             "A geração de energia eólica no Brasil concentra-se principalmente na Região Sul.",
+                             "As reservas do pré-sal localizam-se em águas ultraprofundas, principalmente nas bacias de Santos e de Campos.",
+                             "A usina de Itaipu é binacional, compartilhada entre o Brasil e a Argentina."
+                         ],
+        "gabarito":  "C",
+        "explicacao":  {
+                           "texto":  "O pré-sal fica abaixo de espessa camada de sal, no litoral do Sudeste.",
+                           "exemplos":  [
+                                            "As reservas do pré-sal localizam-se em águas ultraprofundas, principalmente nas bacias de Santos e de Campos.",
+                                            "A matriz energética brasileira é composta majoritariamente por carvão mineral."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Energia."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "oge-0097",
+        "tema":  "Energia",
+        "enunciado":  "A respeito das normas de Energia, identifique a alternativa correta.",
+        "alternativas":  [
+                             "A matriz energética brasileira é composta majoritariamente por carvão mineral.",
+                             "A geração de energia eólica no Brasil concentra-se principalmente na Região Sul.",
+                             "A usina de Itaipu é binacional, compartilhada entre o Brasil e a Argentina.",
+                             "A energia solar fotovoltaica cresceu rapidamente no Brasil, impulsionada pela geração distribuída, como painéis em telhados."
+                         ],
+        "gabarito":  "D",
+        "explicacao":  {
+                           "texto":  "A geração distribuída permite ao consumidor produzir a própria energia e compensar créditos.",
+                           "exemplos":  [
+                                            "A energia solar fotovoltaica cresceu rapidamente no Brasil, impulsionada pela geração distribuída, como painéis em telhados.",
+                                            "A matriz energética brasileira é composta majoritariamente por carvão mineral."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Energia."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "oge-0098",
+        "tema":  "Energia",
+        "enunciado":  "Marque o enunciado correto sobre Energia.",
+        "alternativas":  [
+                             "A matriz elétrica brasileira é predominantemente renovável, com destaque para a hidreletricidade.",
+                             "A matriz energética brasileira é composta majoritariamente por carvão mineral.",
+                             "A geração de energia eólica no Brasil concentra-se principalmente na Região Sul.",
+                             "A usina de Itaipu é binacional, compartilhada entre o Brasil e a Argentina."
+                         ],
+        "gabarito":  "A",
+        "explicacao":  {
+                           "texto":  "A maior parte da eletricidade vem de fontes renováveis, sobretudo hidrelétricas, com crescimento de eólica e solar.",
+                           "exemplos":  [
+                                            "A matriz elétrica brasileira é predominantemente renovável, com destaque para a hidreletricidade.",
+                                            "A matriz energética brasileira é composta majoritariamente por carvão mineral."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Energia."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "oge-0099",
+        "tema":  "Energia",
+        "enunciado":  "Sobre o conteúdo de Energia, escolha a afirmação verdadeira.",
+        "alternativas":  [
+                             "A matriz energética brasileira é composta majoritariamente por carvão mineral.",
+                             "A participação de fontes renováveis na matriz energética brasileira é superior à média mundial.",
+                             "A geração de energia eólica no Brasil concentra-se principalmente na Região Sul.",
+                             "A usina de Itaipu é binacional, compartilhada entre o Brasil e a Argentina."
+                         ],
+        "gabarito":  "B",
+        "explicacao":  {
+                           "texto":  "O Brasil tem cerca de metade da matriz energética renovável, enquanto a média mundial é bem menor.",
+                           "exemplos":  [
+                                            "A participação de fontes renováveis na matriz energética brasileira é superior à média mundial.",
+                                            "A matriz energética brasileira é composta majoritariamente por carvão mineral."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Energia."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "oge-0100",
+        "tema":  "Energia",
+        "enunciado":  "Indique qual alternativa está correta em Energia.",
+        "alternativas":  [
+                             "A matriz energética brasileira é composta majoritariamente por carvão mineral.",
+                             "A geração de energia eólica no Brasil concentra-se principalmente na Região Sul.",
+                             "As reservas do pré-sal localizam-se em águas ultraprofundas, principalmente nas bacias de Santos e de Campos.",
+                             "A usina de Itaipu é binacional, compartilhada entre o Brasil e a Argentina."
+                         ],
+        "gabarito":  "C",
+        "explicacao":  {
+                           "texto":  "O pré-sal fica abaixo de espessa camada de sal, no litoral do Sudeste.",
+                           "exemplos":  [
+                                            "As reservas do pré-sal localizam-se em águas ultraprofundas, principalmente nas bacias de Santos e de Campos.",
+                                            "A matriz energética brasileira é composta majoritariamente por carvão mineral."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Energia."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "oge-0101",
+        "tema":  "Energia",
+        "enunciado":  "Assinale a proposição compatível com Energia.",
+        "alternativas":  [
+                             "A matriz energética brasileira é composta majoritariamente por carvão mineral.",
+                             "A geração de energia eólica no Brasil concentra-se principalmente na Região Sul.",
+                             "A usina de Itaipu é binacional, compartilhada entre o Brasil e a Argentina.",
+                             "A energia solar fotovoltaica cresceu rapidamente no Brasil, impulsionada pela geração distribuída, como painéis em telhados."
+                         ],
+        "gabarito":  "D",
+        "explicacao":  {
+                           "texto":  "A geração distribuída permite ao consumidor produzir a própria energia e compensar créditos.",
+                           "exemplos":  [
+                                            "A energia solar fotovoltaica cresceu rapidamente no Brasil, impulsionada pela geração distribuída, como painéis em telhados.",
+                                            "A matriz energética brasileira é composta majoritariamente por carvão mineral."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Energia."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "oge-0102",
+        "tema":  "Energia",
+        "enunciado":  "Sobre Energia, assinale a afirmativa correta.",
+        "alternativas":  [
+                             "A matriz elétrica brasileira é predominantemente renovável, com destaque para a hidreletricidade.",
+                             "A matriz energética brasileira é composta majoritariamente por carvão mineral.",
+                             "A geração de energia eólica no Brasil concentra-se principalmente na Região Sul.",
+                             "A usina de Itaipu é binacional, compartilhada entre o Brasil e a Argentina."
+                         ],
+        "gabarito":  "A",
+        "explicacao":  {
+                           "texto":  "A maior parte da eletricidade vem de fontes renováveis, sobretudo hidrelétricas, com crescimento de eólica e solar.",
+                           "exemplos":  [
+                                            "A matriz elétrica brasileira é predominantemente renovável, com destaque para a hidreletricidade.",
+                                            "A matriz energética brasileira é composta majoritariamente por carvão mineral."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Energia."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "oge-0103",
+        "tema":  "Energia",
+        "enunciado":  "A respeito de Energia, marque a opção verdadeira.",
+        "alternativas":  [
+                             "A matriz energética brasileira é composta majoritariamente por carvão mineral.",
+                             "A participação de fontes renováveis na matriz energética brasileira é superior à média mundial.",
+                             "A geração de energia eólica no Brasil concentra-se principalmente na Região Sul.",
+                             "A usina de Itaipu é binacional, compartilhada entre o Brasil e a Argentina."
+                         ],
+        "gabarito":  "B",
+        "explicacao":  {
+                           "texto":  "O Brasil tem cerca de metade da matriz energética renovável, enquanto a média mundial é bem menor.",
+                           "exemplos":  [
+                                            "A participação de fontes renováveis na matriz energética brasileira é superior à média mundial.",
+                                            "A matriz energética brasileira é composta majoritariamente por carvão mineral."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Energia."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "oge-0104",
+        "tema":  "Energia",
+        "enunciado":  "Qual alternativa apresenta informação correta sobre Energia?",
+        "alternativas":  [
+                             "A matriz energética brasileira é composta majoritariamente por carvão mineral.",
+                             "A geração de energia eólica no Brasil concentra-se principalmente na Região Sul.",
+                             "As reservas do pré-sal localizam-se em águas ultraprofundas, principalmente nas bacias de Santos e de Campos.",
+                             "A usina de Itaipu é binacional, compartilhada entre o Brasil e a Argentina."
+                         ],
+        "gabarito":  "C",
+        "explicacao":  {
+                           "texto":  "O pré-sal fica abaixo de espessa camada de sal, no litoral do Sudeste.",
+                           "exemplos":  [
+                                            "As reservas do pré-sal localizam-se em águas ultraprofundas, principalmente nas bacias de Santos e de Campos.",
+                                            "A matriz energética brasileira é composta majoritariamente por carvão mineral."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Energia."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "oge-0105",
+        "tema":  "Energia",
+        "enunciado":  "Em relação a Energia, escolha a afirmação correta.",
+        "alternativas":  [
+                             "A matriz energética brasileira é composta majoritariamente por carvão mineral.",
+                             "A geração de energia eólica no Brasil concentra-se principalmente na Região Sul.",
+                             "A usina de Itaipu é binacional, compartilhada entre o Brasil e a Argentina.",
+                             "A energia solar fotovoltaica cresceu rapidamente no Brasil, impulsionada pela geração distribuída, como painéis em telhados."
+                         ],
+        "gabarito":  "D",
+        "explicacao":  {
+                           "texto":  "A geração distribuída permite ao consumidor produzir a própria energia e compensar créditos.",
+                           "exemplos":  [
+                                            "A energia solar fotovoltaica cresceu rapidamente no Brasil, impulsionada pela geração distribuída, como painéis em telhados.",
+                                            "A matriz energética brasileira é composta majoritariamente por carvão mineral."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Energia."
+                       },
+        "lote":  4
+    }
 ]

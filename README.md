@@ -45,7 +45,7 @@ O histórico que estiver só no navegador não é copiado para o banco.
 
 ## Stamina diária
 
-Treino rápido em múltipla escolha, fora do padrão Cebraspe: uma questão por tela e correção na hora. Português tem 200 questões, incluindo 50 novas sobre classes de palavras e 50 sobre outros tópicos, com mais peso em verbos e orações, e também figuras de linguagem, termos da oração, classes de palavras, concordância, regência e crase, pontuação, colocação pronominal, semântica e ortografia. As outras 13 matérias começam com 5 questões cada, com os mesmos temas do Certo/Errado delas; os próximos lotes crescem conforme o seu desempenho.
+Treino rápido em múltipla escolha, fora do padrão Cebraspe: uma questão por tela e correção na hora. Português tem 540 questões, cobrindo verbos, orações, figuras de linguagem, termos da oração, classes de palavras, concordância, regência e crase, pontuação, colocação pronominal, semântica e ortografia. As outras matérias também têm questões de múltipla escolha distribuídas pelos temas dos respectivos bancos de Certo/Errado.
 
 - Escolha a **Matéria** (ou **Todas misturadas**) e o **Tema**.
 - **10 segundos por pergunta:** uma barra verde fina enche em 10 segundos; sem resposta, a pergunta é pulada e volta numa próxima rodada (pulada não conta como erro). O tempo só corre com o app aberto na tela da Stamina e pode ser desligado na caixa logo abaixo dos seletores.

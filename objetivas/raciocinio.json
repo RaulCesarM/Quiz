@@ -103,5 +103,2105 @@
    "dica": "Contrapositiva: troca de lugar e nega os dois (vira e nega)."
   },
   "lote": 1
- }
+ },
+{
+        "id":  "orl-0006",
+        "tema":  "Negações",
+        "enunciado":  "Sobre Negações, assinale a afirmativa correta.",
+        "alternativas":  [
+                             "A negação de “O motorista usa cinto e respeita o limite de velocidade” é “O motorista não usa cinto ou não respeita o limite de velocidade”.",
+                             "A negação de “O condutor está habilitado ou o veículo está licenciado” é “O condutor não está habilitado ou o veículo não está licenciado”.",
+                             "A negação de “Todos os agentes estão de plantão” é “Nenhum agente está de plantão”.",
+                             "A negação de “Todo condutor usa cinto de segurança” é “Nenhum condutor usa cinto de segurança”."
+                         ],
+        "gabarito":  "A",
+        "explicacao":  {
+                           "texto":  "Pela lei de De Morgan, nega-se cada parte e troca-se o “e” por “ou”.",
+                           "exemplos":  [
+                                            "A negação de “O motorista usa cinto e respeita o limite de velocidade” é “O motorista não usa cinto ou não respeita o limite de velocidade”.",
+                                            "A negação de “O condutor está habilitado ou o veículo está licenciado” é “O condutor não está habilitado ou o veículo não está licenciado”."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Negações."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "orl-0007",
+        "tema":  "Negações",
+        "enunciado":  "A respeito de Negações, marque a opção verdadeira.",
+        "alternativas":  [
+                             "A negação de “O condutor está habilitado ou o veículo está licenciado” é “O condutor não está habilitado ou o veículo não está licenciado”.",
+                             "A negação de “Algum veículo foi multado” é “Nenhum veículo foi multado”.",
+                             "A negação de “Todos os agentes estão de plantão” é “Nenhum agente está de plantão”.",
+                             "A negação de “Todo condutor usa cinto de segurança” é “Nenhum condutor usa cinto de segurança”."
+                         ],
+        "gabarito":  "B",
+        "explicacao":  {
+                           "texto":  "Se não é verdade que pelo menos um foi multado, então nenhum foi.",
+                           "exemplos":  [
+                                            "A negação de “Algum veículo foi multado” é “Nenhum veículo foi multado”.",
+                                            "A negação de “O condutor está habilitado ou o veículo está licenciado” é “O condutor não está habilitado ou o veículo não está licenciado”."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Negações."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "orl-0008",
+        "tema":  "Negações",
+        "enunciado":  "Qual alternativa apresenta informação correta sobre Negações?",
+        "alternativas":  [
+                             "A negação de “O condutor está habilitado ou o veículo está licenciado” é “O condutor não está habilitado ou o veículo não está licenciado”.",
+                             "A negação de “Todos os agentes estão de plantão” é “Nenhum agente está de plantão”.",
+                             "A negação de “O condutor estava alcoolizado ou em alta velocidade” é “O condutor não estava alcoolizado e não estava em alta velocidade”.",
+                             "A negação de “Todo condutor usa cinto de segurança” é “Nenhum condutor usa cinto de segurança”."
+                         ],
+        "gabarito":  "C",
+        "explicacao":  {
+                           "texto":  "Pela lei de De Morgan, ¬(P ∨ Q) ≡ ¬P ∧ ¬Q.",
+                           "exemplos":  [
+                                            "A negação de “O condutor estava alcoolizado ou em alta velocidade” é “O condutor não estava alcoolizado e não estava em alta velocidade”.",
+                                            "A negação de “O condutor está habilitado ou o veículo está licenciado” é “O condutor não está habilitado ou o veículo não está licenciado”."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Negações."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "orl-0009",
+        "tema":  "Negações",
+        "enunciado":  "Em relação a Negações, escolha a afirmação correta.",
+        "alternativas":  [
+                             "A negação de “O condutor está habilitado ou o veículo está licenciado” é “O condutor não está habilitado ou o veículo não está licenciado”.",
+                             "A negação de “Todos os agentes estão de plantão” é “Nenhum agente está de plantão”.",
+                             "A negação de “Todo condutor usa cinto de segurança” é “Nenhum condutor usa cinto de segurança”.",
+                             "A negação de “O agente fiscalizou e multou” é “O agente não fiscalizou ou não multou”."
+                         ],
+        "gabarito":  "D",
+        "explicacao":  {
+                           "texto":  "Pela lei de De Morgan, ¬(P ∧ Q) ≡ ¬P ∨ ¬Q.",
+                           "exemplos":  [
+                                            "A negação de “O agente fiscalizou e multou” é “O agente não fiscalizou ou não multou”.",
+                                            "A negação de “O condutor está habilitado ou o veículo está licenciado” é “O condutor não está habilitado ou o veículo não está licenciado”."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Negações."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "orl-0010",
+        "tema":  "Negações",
+        "enunciado":  "Acerca de Negações, assinale o item correto.",
+        "alternativas":  [
+                             "A negação de “O motorista usa cinto e respeita o limite de velocidade” é “O motorista não usa cinto ou não respeita o limite de velocidade”.",
+                             "A negação de “O condutor está habilitado ou o veículo está licenciado” é “O condutor não está habilitado ou o veículo não está licenciado”.",
+                             "A negação de “Todos os agentes estão de plantão” é “Nenhum agente está de plantão”.",
+                             "A negação de “Todo condutor usa cinto de segurança” é “Nenhum condutor usa cinto de segurança”."
+                         ],
+        "gabarito":  "A",
+        "explicacao":  {
+                           "texto":  "Pela lei de De Morgan, nega-se cada parte e troca-se o “e” por “ou”.",
+                           "exemplos":  [
+                                            "A negação de “O motorista usa cinto e respeita o limite de velocidade” é “O motorista não usa cinto ou não respeita o limite de velocidade”.",
+                                            "A negação de “O condutor está habilitado ou o veículo está licenciado” é “O condutor não está habilitado ou o veículo não está licenciado”."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Negações."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "orl-0011",
+        "tema":  "Negações",
+        "enunciado":  "Indique a proposição correta sobre Negações.",
+        "alternativas":  [
+                             "A negação de “O condutor está habilitado ou o veículo está licenciado” é “O condutor não está habilitado ou o veículo não está licenciado”.",
+                             "A negação de “Algum veículo foi multado” é “Nenhum veículo foi multado”.",
+                             "A negação de “Todos os agentes estão de plantão” é “Nenhum agente está de plantão”.",
+                             "A negação de “Todo condutor usa cinto de segurança” é “Nenhum condutor usa cinto de segurança”."
+                         ],
+        "gabarito":  "B",
+        "explicacao":  {
+                           "texto":  "Se não é verdade que pelo menos um foi multado, então nenhum foi.",
+                           "exemplos":  [
+                                            "A negação de “Algum veículo foi multado” é “Nenhum veículo foi multado”.",
+                                            "A negação de “O condutor está habilitado ou o veículo está licenciado” é “O condutor não está habilitado ou o veículo não está licenciado”."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Negações."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "orl-0012",
+        "tema":  "Negações",
+        "enunciado":  "No tema Negações, qual afirmação está de acordo com a regra?",
+        "alternativas":  [
+                             "A negação de “O condutor está habilitado ou o veículo está licenciado” é “O condutor não está habilitado ou o veículo não está licenciado”.",
+                             "A negação de “Todos os agentes estão de plantão” é “Nenhum agente está de plantão”.",
+                             "A negação de “O condutor estava alcoolizado ou em alta velocidade” é “O condutor não estava alcoolizado e não estava em alta velocidade”.",
+                             "A negação de “Todo condutor usa cinto de segurança” é “Nenhum condutor usa cinto de segurança”."
+                         ],
+        "gabarito":  "C",
+        "explicacao":  {
+                           "texto":  "Pela lei de De Morgan, ¬(P ∨ Q) ≡ ¬P ∧ ¬Q.",
+                           "exemplos":  [
+                                            "A negação de “O condutor estava alcoolizado ou em alta velocidade” é “O condutor não estava alcoolizado e não estava em alta velocidade”.",
+                                            "A negação de “O condutor está habilitado ou o veículo está licenciado” é “O condutor não está habilitado ou o veículo não está licenciado”."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Negações."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "orl-0013",
+        "tema":  "Negações",
+        "enunciado":  "Assinale a alternativa verdadeira a respeito de Negações.",
+        "alternativas":  [
+                             "A negação de “O condutor está habilitado ou o veículo está licenciado” é “O condutor não está habilitado ou o veículo não está licenciado”.",
+                             "A negação de “Todos os agentes estão de plantão” é “Nenhum agente está de plantão”.",
+                             "A negação de “Todo condutor usa cinto de segurança” é “Nenhum condutor usa cinto de segurança”.",
+                             "A negação de “O agente fiscalizou e multou” é “O agente não fiscalizou ou não multou”."
+                         ],
+        "gabarito":  "D",
+        "explicacao":  {
+                           "texto":  "Pela lei de De Morgan, ¬(P ∧ Q) ≡ ¬P ∨ ¬Q.",
+                           "exemplos":  [
+                                            "A negação de “O agente fiscalizou e multou” é “O agente não fiscalizou ou não multou”.",
+                                            "A negação de “O condutor está habilitado ou o veículo está licenciado” é “O condutor não está habilitado ou o veículo não está licenciado”."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Negações."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "orl-0014",
+        "tema":  "Negações",
+        "enunciado":  "Qual enunciado está correto quanto a Negações?",
+        "alternativas":  [
+                             "A negação de “O motorista usa cinto e respeita o limite de velocidade” é “O motorista não usa cinto ou não respeita o limite de velocidade”.",
+                             "A negação de “O condutor está habilitado ou o veículo está licenciado” é “O condutor não está habilitado ou o veículo não está licenciado”.",
+                             "A negação de “Todos os agentes estão de plantão” é “Nenhum agente está de plantão”.",
+                             "A negação de “Todo condutor usa cinto de segurança” é “Nenhum condutor usa cinto de segurança”."
+                         ],
+        "gabarito":  "A",
+        "explicacao":  {
+                           "texto":  "Pela lei de De Morgan, nega-se cada parte e troca-se o “e” por “ou”.",
+                           "exemplos":  [
+                                            "A negação de “O motorista usa cinto e respeita o limite de velocidade” é “O motorista não usa cinto ou não respeita o limite de velocidade”.",
+                                            "A negação de “O condutor está habilitado ou o veículo está licenciado” é “O condutor não está habilitado ou o veículo não está licenciado”."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Negações."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "orl-0015",
+        "tema":  "Negações",
+        "enunciado":  "Sobre as regras de Negações, marque a opção certa.",
+        "alternativas":  [
+                             "A negação de “O condutor está habilitado ou o veículo está licenciado” é “O condutor não está habilitado ou o veículo não está licenciado”.",
+                             "A negação de “Algum veículo foi multado” é “Nenhum veículo foi multado”.",
+                             "A negação de “Todos os agentes estão de plantão” é “Nenhum agente está de plantão”.",
+                             "A negação de “Todo condutor usa cinto de segurança” é “Nenhum condutor usa cinto de segurança”."
+                         ],
+        "gabarito":  "B",
+        "explicacao":  {
+                           "texto":  "Se não é verdade que pelo menos um foi multado, então nenhum foi.",
+                           "exemplos":  [
+                                            "A negação de “Algum veículo foi multado” é “Nenhum veículo foi multado”.",
+                                            "A negação de “O condutor está habilitado ou o veículo está licenciado” é “O condutor não está habilitado ou o veículo não está licenciado”."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Negações."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "orl-0016",
+        "tema":  "Negações",
+        "enunciado":  "Em matéria de Negações, assinale a afirmação correta.",
+        "alternativas":  [
+                             "A negação de “O condutor está habilitado ou o veículo está licenciado” é “O condutor não está habilitado ou o veículo não está licenciado”.",
+                             "A negação de “Todos os agentes estão de plantão” é “Nenhum agente está de plantão”.",
+                             "A negação de “O condutor estava alcoolizado ou em alta velocidade” é “O condutor não estava alcoolizado e não estava em alta velocidade”.",
+                             "A negação de “Todo condutor usa cinto de segurança” é “Nenhum condutor usa cinto de segurança”."
+                         ],
+        "gabarito":  "C",
+        "explicacao":  {
+                           "texto":  "Pela lei de De Morgan, ¬(P ∨ Q) ≡ ¬P ∧ ¬Q.",
+                           "exemplos":  [
+                                            "A negação de “O condutor estava alcoolizado ou em alta velocidade” é “O condutor não estava alcoolizado e não estava em alta velocidade”.",
+                                            "A negação de “O condutor está habilitado ou o veículo está licenciado” é “O condutor não está habilitado ou o veículo não está licenciado”."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Negações."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "orl-0017",
+        "tema":  "Negações",
+        "enunciado":  "Escolha a alternativa que descreve corretamente Negações.",
+        "alternativas":  [
+                             "A negação de “O condutor está habilitado ou o veículo está licenciado” é “O condutor não está habilitado ou o veículo não está licenciado”.",
+                             "A negação de “Todos os agentes estão de plantão” é “Nenhum agente está de plantão”.",
+                             "A negação de “Todo condutor usa cinto de segurança” é “Nenhum condutor usa cinto de segurança”.",
+                             "A negação de “O agente fiscalizou e multou” é “O agente não fiscalizou ou não multou”."
+                         ],
+        "gabarito":  "D",
+        "explicacao":  {
+                           "texto":  "Pela lei de De Morgan, ¬(P ∧ Q) ≡ ¬P ∨ ¬Q.",
+                           "exemplos":  [
+                                            "A negação de “O agente fiscalizou e multou” é “O agente não fiscalizou ou não multou”.",
+                                            "A negação de “O condutor está habilitado ou o veículo está licenciado” é “O condutor não está habilitado ou o veículo não está licenciado”."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Negações."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "orl-0018",
+        "tema":  "Negações",
+        "enunciado":  "A única afirmação correta sobre Negações é:",
+        "alternativas":  [
+                             "A negação de “O motorista usa cinto e respeita o limite de velocidade” é “O motorista não usa cinto ou não respeita o limite de velocidade”.",
+                             "A negação de “O condutor está habilitado ou o veículo está licenciado” é “O condutor não está habilitado ou o veículo não está licenciado”.",
+                             "A negação de “Todos os agentes estão de plantão” é “Nenhum agente está de plantão”.",
+                             "A negação de “Todo condutor usa cinto de segurança” é “Nenhum condutor usa cinto de segurança”."
+                         ],
+        "gabarito":  "A",
+        "explicacao":  {
+                           "texto":  "Pela lei de De Morgan, nega-se cada parte e troca-se o “e” por “ou”.",
+                           "exemplos":  [
+                                            "A negação de “O motorista usa cinto e respeita o limite de velocidade” é “O motorista não usa cinto ou não respeita o limite de velocidade”.",
+                                            "A negação de “O condutor está habilitado ou o veículo está licenciado” é “O condutor não está habilitado ou o veículo não está licenciado”."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Negações."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "orl-0019",
+        "tema":  "Negações",
+        "enunciado":  "Considerando Negações, selecione a proposição verdadeira.",
+        "alternativas":  [
+                             "A negação de “O condutor está habilitado ou o veículo está licenciado” é “O condutor não está habilitado ou o veículo não está licenciado”.",
+                             "A negação de “Algum veículo foi multado” é “Nenhum veículo foi multado”.",
+                             "A negação de “Todos os agentes estão de plantão” é “Nenhum agente está de plantão”.",
+                             "A negação de “Todo condutor usa cinto de segurança” é “Nenhum condutor usa cinto de segurança”."
+                         ],
+        "gabarito":  "B",
+        "explicacao":  {
+                           "texto":  "Se não é verdade que pelo menos um foi multado, então nenhum foi.",
+                           "exemplos":  [
+                                            "A negação de “Algum veículo foi multado” é “Nenhum veículo foi multado”.",
+                                            "A negação de “O condutor está habilitado ou o veículo está licenciado” é “O condutor não está habilitado ou o veículo não está licenciado”."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Negações."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "orl-0020",
+        "tema":  "Negações",
+        "enunciado":  "Qual opção corresponde corretamente a Negações?",
+        "alternativas":  [
+                             "A negação de “O condutor está habilitado ou o veículo está licenciado” é “O condutor não está habilitado ou o veículo não está licenciado”.",
+                             "A negação de “Todos os agentes estão de plantão” é “Nenhum agente está de plantão”.",
+                             "A negação de “O condutor estava alcoolizado ou em alta velocidade” é “O condutor não estava alcoolizado e não estava em alta velocidade”.",
+                             "A negação de “Todo condutor usa cinto de segurança” é “Nenhum condutor usa cinto de segurança”."
+                         ],
+        "gabarito":  "C",
+        "explicacao":  {
+                           "texto":  "Pela lei de De Morgan, ¬(P ∨ Q) ≡ ¬P ∧ ¬Q.",
+                           "exemplos":  [
+                                            "A negação de “O condutor estava alcoolizado ou em alta velocidade” é “O condutor não estava alcoolizado e não estava em alta velocidade”.",
+                                            "A negação de “O condutor está habilitado ou o veículo está licenciado” é “O condutor não está habilitado ou o veículo não está licenciado”."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Negações."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "orl-0021",
+        "tema":  "Negações",
+        "enunciado":  "A respeito das normas de Negações, identifique a alternativa correta.",
+        "alternativas":  [
+                             "A negação de “O condutor está habilitado ou o veículo está licenciado” é “O condutor não está habilitado ou o veículo não está licenciado”.",
+                             "A negação de “Todos os agentes estão de plantão” é “Nenhum agente está de plantão”.",
+                             "A negação de “Todo condutor usa cinto de segurança” é “Nenhum condutor usa cinto de segurança”.",
+                             "A negação de “O agente fiscalizou e multou” é “O agente não fiscalizou ou não multou”."
+                         ],
+        "gabarito":  "D",
+        "explicacao":  {
+                           "texto":  "Pela lei de De Morgan, ¬(P ∧ Q) ≡ ¬P ∨ ¬Q.",
+                           "exemplos":  [
+                                            "A negação de “O agente fiscalizou e multou” é “O agente não fiscalizou ou não multou”.",
+                                            "A negação de “O condutor está habilitado ou o veículo está licenciado” é “O condutor não está habilitado ou o veículo não está licenciado”."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Negações."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "orl-0022",
+        "tema":  "Negações",
+        "enunciado":  "Marque o enunciado correto sobre Negações.",
+        "alternativas":  [
+                             "A negação de “O motorista usa cinto e respeita o limite de velocidade” é “O motorista não usa cinto ou não respeita o limite de velocidade”.",
+                             "A negação de “O condutor está habilitado ou o veículo está licenciado” é “O condutor não está habilitado ou o veículo não está licenciado”.",
+                             "A negação de “Todos os agentes estão de plantão” é “Nenhum agente está de plantão”.",
+                             "A negação de “Todo condutor usa cinto de segurança” é “Nenhum condutor usa cinto de segurança”."
+                         ],
+        "gabarito":  "A",
+        "explicacao":  {
+                           "texto":  "Pela lei de De Morgan, nega-se cada parte e troca-se o “e” por “ou”.",
+                           "exemplos":  [
+                                            "A negação de “O motorista usa cinto e respeita o limite de velocidade” é “O motorista não usa cinto ou não respeita o limite de velocidade”.",
+                                            "A negação de “O condutor está habilitado ou o veículo está licenciado” é “O condutor não está habilitado ou o veículo não está licenciado”."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Negações."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "orl-0023",
+        "tema":  "Negações",
+        "enunciado":  "Sobre o conteúdo de Negações, escolha a afirmação verdadeira.",
+        "alternativas":  [
+                             "A negação de “O condutor está habilitado ou o veículo está licenciado” é “O condutor não está habilitado ou o veículo não está licenciado”.",
+                             "A negação de “Algum veículo foi multado” é “Nenhum veículo foi multado”.",
+                             "A negação de “Todos os agentes estão de plantão” é “Nenhum agente está de plantão”.",
+                             "A negação de “Todo condutor usa cinto de segurança” é “Nenhum condutor usa cinto de segurança”."
+                         ],
+        "gabarito":  "B",
+        "explicacao":  {
+                           "texto":  "Se não é verdade que pelo menos um foi multado, então nenhum foi.",
+                           "exemplos":  [
+                                            "A negação de “Algum veículo foi multado” é “Nenhum veículo foi multado”.",
+                                            "A negação de “O condutor está habilitado ou o veículo está licenciado” é “O condutor não está habilitado ou o veículo não está licenciado”."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Negações."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "orl-0024",
+        "tema":  "Negações",
+        "enunciado":  "Indique qual alternativa está correta em Negações.",
+        "alternativas":  [
+                             "A negação de “O condutor está habilitado ou o veículo está licenciado” é “O condutor não está habilitado ou o veículo não está licenciado”.",
+                             "A negação de “Todos os agentes estão de plantão” é “Nenhum agente está de plantão”.",
+                             "A negação de “O condutor estava alcoolizado ou em alta velocidade” é “O condutor não estava alcoolizado e não estava em alta velocidade”.",
+                             "A negação de “Todo condutor usa cinto de segurança” é “Nenhum condutor usa cinto de segurança”."
+                         ],
+        "gabarito":  "C",
+        "explicacao":  {
+                           "texto":  "Pela lei de De Morgan, ¬(P ∨ Q) ≡ ¬P ∧ ¬Q.",
+                           "exemplos":  [
+                                            "A negação de “O condutor estava alcoolizado ou em alta velocidade” é “O condutor não estava alcoolizado e não estava em alta velocidade”.",
+                                            "A negação de “O condutor está habilitado ou o veículo está licenciado” é “O condutor não está habilitado ou o veículo não está licenciado”."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Negações."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "orl-0025",
+        "tema":  "Negações",
+        "enunciado":  "Assinale a proposição compatível com Negações.",
+        "alternativas":  [
+                             "A negação de “O condutor está habilitado ou o veículo está licenciado” é “O condutor não está habilitado ou o veículo não está licenciado”.",
+                             "A negação de “Todos os agentes estão de plantão” é “Nenhum agente está de plantão”.",
+                             "A negação de “Todo condutor usa cinto de segurança” é “Nenhum condutor usa cinto de segurança”.",
+                             "A negação de “O agente fiscalizou e multou” é “O agente não fiscalizou ou não multou”."
+                         ],
+        "gabarito":  "D",
+        "explicacao":  {
+                           "texto":  "Pela lei de De Morgan, ¬(P ∧ Q) ≡ ¬P ∨ ¬Q.",
+                           "exemplos":  [
+                                            "A negação de “O agente fiscalizou e multou” é “O agente não fiscalizou ou não multou”.",
+                                            "A negação de “O condutor está habilitado ou o veículo está licenciado” é “O condutor não está habilitado ou o veículo não está licenciado”."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Negações."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "orl-0026",
+        "tema":  "Lógica proposicional",
+        "enunciado":  "A respeito de Lógica proposicional, marque a opção verdadeira.",
+        "alternativas":  [
+                             "A proposição “Se chove, então a rua fica molhada” é logicamente equivalente a “Se a rua não fica molhada, então não chove”.",
+                             "A negação da proposição “Se o servidor estuda, então ele é aprovado” é “Se o servidor não estuda, então ele não é aprovado”.",
+                             "A tabela-verdade de uma proposição composta por cinco proposições simples distintas tem 10 linhas.",
+                             "A frase “Feche a porta da viatura!” é uma proposição lógica."
+                         ],
+        "gabarito":  "A",
+        "explicacao":  {
+                           "texto":  "É a contrapositiva: inverte-se a ordem e negam-se as duas partes. Ela tem sempre o mesmo valor lógico da condicional original.",
+                           "exemplos":  [
+                                            "A proposição “Se chove, então a rua fica molhada” é logicamente equivalente a “Se a rua não fica molhada, então não chove”.",
+                                            "A negação da proposição “Se o servidor estuda, então ele é aprovado” é “Se o servidor não estuda, então ele não é aprovado”."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Lógica proposicional."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "orl-0027",
+        "tema":  "Lógica proposicional",
+        "enunciado":  "Qual alternativa apresenta informação correta sobre Lógica proposicional?",
+        "alternativas":  [
+                             "A disjunção P ∨ Q é verdadeira somente quando P e Q são ambas verdadeiras.",
+                             "Uma proposição composta por quatro proposições simples distintas tem tabela-verdade com 16 linhas.",
+                             "A bicondicional P ↔ Q é verdadeira quando P e Q têm valores lógicos diferentes.",
+                             "A proposição P ∧ ~P é uma tautologia."
+                         ],
+        "gabarito":  "B",
+        "explicacao":  {
+                           "texto":  "O número de linhas é 2 elevado ao número de proposições simples: 2⁴ = 16.",
+                           "exemplos":  [
+                                            "Uma proposição composta por quatro proposições simples distintas tem tabela-verdade com 16 linhas.",
+                                            "A disjunção P ∨ Q é verdadeira somente quando P e Q são ambas verdadeiras."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Lógica proposicional."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "orl-0028",
+        "tema":  "Lógica proposicional",
+        "enunciado":  "Em relação a Lógica proposicional, escolha a afirmação correta.",
+        "alternativas":  [
+                             "A condicional P → Q é falsa quando P é falsa e Q é verdadeira.",
+                             "A proposição (P ∧ Q) → P é uma contradição.",
+                             "A conjunção P ∧ Q é verdadeira somente quando P e Q são ambas verdadeiras.",
+                             "A negação da proposição “Se o servidor estuda, então ele é aprovado” é “Se o servidor não estuda, então ele não é aprovado”."
+                         ],
+        "gabarito":  "C",
+        "explicacao":  {
+                           "texto":  "O “e” exige as duas partes verdadeiras.",
+                           "exemplos":  [
+                                            "A conjunção P ∧ Q é verdadeira somente quando P e Q são ambas verdadeiras.",
+                                            "A condicional P → Q é falsa quando P é falsa e Q é verdadeira."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Lógica proposicional."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "orl-0029",
+        "tema":  "Lógica proposicional",
+        "enunciado":  "Acerca de Lógica proposicional, assinale o item correto.",
+        "alternativas":  [
+                             "A tabela-verdade de uma proposição composta por cinco proposições simples distintas tem 10 linhas.",
+                             "A frase “Feche a porta da viatura!” é uma proposição lógica.",
+                             "A disjunção P ∨ Q é verdadeira somente quando P e Q são ambas verdadeiras.",
+                             "A proposição P ∨ ~P é uma tautologia."
+                         ],
+        "gabarito":  "D",
+        "explicacao":  {
+                           "texto":  "Uma das duas partes é sempre verdadeira, então a disjunção é verdadeira em todas as linhas.",
+                           "exemplos":  [
+                                            "A proposição P ∨ ~P é uma tautologia.",
+                                            "A tabela-verdade de uma proposição composta por cinco proposições simples distintas tem 10 linhas."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Lógica proposicional."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "orl-0030",
+        "tema":  "Lógica proposicional",
+        "enunciado":  "Indique a proposição correta sobre Lógica proposicional.",
+        "alternativas":  [
+                             "Se P é falsa, a condicional P → Q é verdadeira, qualquer que seja o valor lógico de Q.",
+                             "A bicondicional P ↔ Q é verdadeira quando P e Q têm valores lógicos diferentes.",
+                             "A proposição P ∧ ~P é uma tautologia.",
+                             "A condicional P → Q é falsa quando P é falsa e Q é verdadeira."
+                         ],
+        "gabarito":  "A",
+        "explicacao":  {
+                           "texto":  "A condicional só é falsa com antecedente verdadeiro e consequente falso. Com antecedente falso, ela é sempre verdadeira.",
+                           "exemplos":  [
+                                            "Se P é falsa, a condicional P → Q é verdadeira, qualquer que seja o valor lógico de Q.",
+                                            "A bicondicional P ↔ Q é verdadeira quando P e Q têm valores lógicos diferentes."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Lógica proposicional."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "orl-0031",
+        "tema":  "Lógica proposicional",
+        "enunciado":  "No tema Lógica proposicional, qual afirmação está de acordo com a regra?",
+        "alternativas":  [
+                             "A proposição (P ∧ Q) → P é uma contradição.",
+                             "A proposição P → Q é uma contingência.",
+                             "A negação da proposição “Se o servidor estuda, então ele é aprovado” é “Se o servidor não estuda, então ele não é aprovado”.",
+                             "A tabela-verdade de uma proposição composta por cinco proposições simples distintas tem 10 linhas."
+                         ],
+        "gabarito":  "B",
+        "explicacao":  {
+                           "texto":  "Ela pode ser verdadeira ou falsa, conforme os valores de P e Q.",
+                           "exemplos":  [
+                                            "A proposição P → Q é uma contingência.",
+                                            "A proposição (P ∧ Q) → P é uma contradição."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Lógica proposicional."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "orl-0032",
+        "tema":  "Lógica proposicional",
+        "enunciado":  "Assinale a alternativa verdadeira a respeito de Lógica proposicional.",
+        "alternativas":  [
+                             "A frase “Feche a porta da viatura!” é uma proposição lógica.",
+                             "A disjunção P ∨ Q é verdadeira somente quando P e Q são ambas verdadeiras.",
+                             "A disjunção exclusiva “ou P ou Q” é verdadeira somente quando P e Q têm valores lógicos diferentes.",
+                             "A bicondicional P ↔ Q é verdadeira quando P e Q têm valores lógicos diferentes."
+                         ],
+        "gabarito":  "C",
+        "explicacao":  {
+                           "texto":  "Se os dois forem verdadeiros ou os dois falsos, a disjunção exclusiva é falsa.",
+                           "exemplos":  [
+                                            "A disjunção exclusiva “ou P ou Q” é verdadeira somente quando P e Q têm valores lógicos diferentes.",
+                                            "A frase “Feche a porta da viatura!” é uma proposição lógica."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Lógica proposicional."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "orl-0033",
+        "tema":  "Lógica proposicional",
+        "enunciado":  "Qual enunciado está correto quanto a Lógica proposicional?",
+        "alternativas":  [
+                             "A proposição P ∧ ~P é uma tautologia.",
+                             "A condicional P → Q é falsa quando P é falsa e Q é verdadeira.",
+                             "A proposição (P ∧ Q) → P é uma contradição.",
+                             "Se P é verdadeira, Q é falsa e R é verdadeira, então a proposição (P ∧ Q) → R é verdadeira."
+                         ],
+        "gabarito":  "D",
+        "explicacao":  {
+                           "texto":  "P ∧ Q = V ∧ F = F. Com antecedente falso, a condicional é verdadeira (e, aqui, R também é V).",
+                           "exemplos":  [
+                                            "Se P é verdadeira, Q é falsa e R é verdadeira, então a proposição (P ∧ Q) → R é verdadeira.",
+                                            "A proposição P ∧ ~P é uma tautologia."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Lógica proposicional."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "orl-0034",
+        "tema":  "Lógica proposicional",
+        "enunciado":  "Sobre as regras de Lógica proposicional, marque a opção certa.",
+        "alternativas":  [
+                             "A proposição “Se chove, então a rua fica molhada” é logicamente equivalente a “Se a rua não fica molhada, então não chove”.",
+                             "A negação da proposição “Se o servidor estuda, então ele é aprovado” é “Se o servidor não estuda, então ele não é aprovado”.",
+                             "A tabela-verdade de uma proposição composta por cinco proposições simples distintas tem 10 linhas.",
+                             "A frase “Feche a porta da viatura!” é uma proposição lógica."
+                         ],
+        "gabarito":  "A",
+        "explicacao":  {
+                           "texto":  "É a contrapositiva: inverte-se a ordem e negam-se as duas partes. Ela tem sempre o mesmo valor lógico da condicional original.",
+                           "exemplos":  [
+                                            "A proposição “Se chove, então a rua fica molhada” é logicamente equivalente a “Se a rua não fica molhada, então não chove”.",
+                                            "A negação da proposição “Se o servidor estuda, então ele é aprovado” é “Se o servidor não estuda, então ele não é aprovado”."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Lógica proposicional."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "orl-0035",
+        "tema":  "Lógica proposicional",
+        "enunciado":  "Em matéria de Lógica proposicional, assinale a afirmação correta.",
+        "alternativas":  [
+                             "A disjunção P ∨ Q é verdadeira somente quando P e Q são ambas verdadeiras.",
+                             "Uma proposição composta por quatro proposições simples distintas tem tabela-verdade com 16 linhas.",
+                             "A bicondicional P ↔ Q é verdadeira quando P e Q têm valores lógicos diferentes.",
+                             "A proposição P ∧ ~P é uma tautologia."
+                         ],
+        "gabarito":  "B",
+        "explicacao":  {
+                           "texto":  "O número de linhas é 2 elevado ao número de proposições simples: 2⁴ = 16.",
+                           "exemplos":  [
+                                            "Uma proposição composta por quatro proposições simples distintas tem tabela-verdade com 16 linhas.",
+                                            "A disjunção P ∨ Q é verdadeira somente quando P e Q são ambas verdadeiras."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Lógica proposicional."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "orl-0036",
+        "tema":  "Lógica proposicional",
+        "enunciado":  "Escolha a alternativa que descreve corretamente Lógica proposicional.",
+        "alternativas":  [
+                             "A condicional P → Q é falsa quando P é falsa e Q é verdadeira.",
+                             "A proposição (P ∧ Q) → P é uma contradição.",
+                             "A conjunção P ∧ Q é verdadeira somente quando P e Q são ambas verdadeiras.",
+                             "A negação da proposição “Se o servidor estuda, então ele é aprovado” é “Se o servidor não estuda, então ele não é aprovado”."
+                         ],
+        "gabarito":  "C",
+        "explicacao":  {
+                           "texto":  "O “e” exige as duas partes verdadeiras.",
+                           "exemplos":  [
+                                            "A conjunção P ∧ Q é verdadeira somente quando P e Q são ambas verdadeiras.",
+                                            "A condicional P → Q é falsa quando P é falsa e Q é verdadeira."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Lógica proposicional."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "orl-0037",
+        "tema":  "Lógica proposicional",
+        "enunciado":  "A única afirmação correta sobre Lógica proposicional é:",
+        "alternativas":  [
+                             "A tabela-verdade de uma proposição composta por cinco proposições simples distintas tem 10 linhas.",
+                             "A frase “Feche a porta da viatura!” é uma proposição lógica.",
+                             "A disjunção P ∨ Q é verdadeira somente quando P e Q são ambas verdadeiras.",
+                             "A proposição P ∨ ~P é uma tautologia."
+                         ],
+        "gabarito":  "D",
+        "explicacao":  {
+                           "texto":  "Uma das duas partes é sempre verdadeira, então a disjunção é verdadeira em todas as linhas.",
+                           "exemplos":  [
+                                            "A proposição P ∨ ~P é uma tautologia.",
+                                            "A tabela-verdade de uma proposição composta por cinco proposições simples distintas tem 10 linhas."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Lógica proposicional."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "orl-0038",
+        "tema":  "Lógica proposicional",
+        "enunciado":  "Considerando Lógica proposicional, selecione a proposição verdadeira.",
+        "alternativas":  [
+                             "Se P é falsa, a condicional P → Q é verdadeira, qualquer que seja o valor lógico de Q.",
+                             "A bicondicional P ↔ Q é verdadeira quando P e Q têm valores lógicos diferentes.",
+                             "A proposição P ∧ ~P é uma tautologia.",
+                             "A condicional P → Q é falsa quando P é falsa e Q é verdadeira."
+                         ],
+        "gabarito":  "A",
+        "explicacao":  {
+                           "texto":  "A condicional só é falsa com antecedente verdadeiro e consequente falso. Com antecedente falso, ela é sempre verdadeira.",
+                           "exemplos":  [
+                                            "Se P é falsa, a condicional P → Q é verdadeira, qualquer que seja o valor lógico de Q.",
+                                            "A bicondicional P ↔ Q é verdadeira quando P e Q têm valores lógicos diferentes."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Lógica proposicional."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "orl-0039",
+        "tema":  "Lógica proposicional",
+        "enunciado":  "Qual opção corresponde corretamente a Lógica proposicional?",
+        "alternativas":  [
+                             "A proposição (P ∧ Q) → P é uma contradição.",
+                             "A proposição P → Q é uma contingência.",
+                             "A negação da proposição “Se o servidor estuda, então ele é aprovado” é “Se o servidor não estuda, então ele não é aprovado”.",
+                             "A tabela-verdade de uma proposição composta por cinco proposições simples distintas tem 10 linhas."
+                         ],
+        "gabarito":  "B",
+        "explicacao":  {
+                           "texto":  "Ela pode ser verdadeira ou falsa, conforme os valores de P e Q.",
+                           "exemplos":  [
+                                            "A proposição P → Q é uma contingência.",
+                                            "A proposição (P ∧ Q) → P é uma contradição."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Lógica proposicional."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "orl-0040",
+        "tema":  "Lógica proposicional",
+        "enunciado":  "A respeito das normas de Lógica proposicional, identifique a alternativa correta.",
+        "alternativas":  [
+                             "A frase “Feche a porta da viatura!” é uma proposição lógica.",
+                             "A disjunção P ∨ Q é verdadeira somente quando P e Q são ambas verdadeiras.",
+                             "A disjunção exclusiva “ou P ou Q” é verdadeira somente quando P e Q têm valores lógicos diferentes.",
+                             "A bicondicional P ↔ Q é verdadeira quando P e Q têm valores lógicos diferentes."
+                         ],
+        "gabarito":  "C",
+        "explicacao":  {
+                           "texto":  "Se os dois forem verdadeiros ou os dois falsos, a disjunção exclusiva é falsa.",
+                           "exemplos":  [
+                                            "A disjunção exclusiva “ou P ou Q” é verdadeira somente quando P e Q têm valores lógicos diferentes.",
+                                            "A frase “Feche a porta da viatura!” é uma proposição lógica."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Lógica proposicional."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "orl-0041",
+        "tema":  "Lógica proposicional",
+        "enunciado":  "Marque o enunciado correto sobre Lógica proposicional.",
+        "alternativas":  [
+                             "A proposição P ∧ ~P é uma tautologia.",
+                             "A condicional P → Q é falsa quando P é falsa e Q é verdadeira.",
+                             "A proposição (P ∧ Q) → P é uma contradição.",
+                             "Se P é verdadeira, Q é falsa e R é verdadeira, então a proposição (P ∧ Q) → R é verdadeira."
+                         ],
+        "gabarito":  "D",
+        "explicacao":  {
+                           "texto":  "P ∧ Q = V ∧ F = F. Com antecedente falso, a condicional é verdadeira (e, aqui, R também é V).",
+                           "exemplos":  [
+                                            "Se P é verdadeira, Q é falsa e R é verdadeira, então a proposição (P ∧ Q) → R é verdadeira.",
+                                            "A proposição P ∧ ~P é uma tautologia."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Lógica proposicional."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "orl-0042",
+        "tema":  "Lógica proposicional",
+        "enunciado":  "Sobre o conteúdo de Lógica proposicional, escolha a afirmação verdadeira.",
+        "alternativas":  [
+                             "A proposição “Se chove, então a rua fica molhada” é logicamente equivalente a “Se a rua não fica molhada, então não chove”.",
+                             "A negação da proposição “Se o servidor estuda, então ele é aprovado” é “Se o servidor não estuda, então ele não é aprovado”.",
+                             "A tabela-verdade de uma proposição composta por cinco proposições simples distintas tem 10 linhas.",
+                             "A frase “Feche a porta da viatura!” é uma proposição lógica."
+                         ],
+        "gabarito":  "A",
+        "explicacao":  {
+                           "texto":  "É a contrapositiva: inverte-se a ordem e negam-se as duas partes. Ela tem sempre o mesmo valor lógico da condicional original.",
+                           "exemplos":  [
+                                            "A proposição “Se chove, então a rua fica molhada” é logicamente equivalente a “Se a rua não fica molhada, então não chove”.",
+                                            "A negação da proposição “Se o servidor estuda, então ele é aprovado” é “Se o servidor não estuda, então ele não é aprovado”."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Lógica proposicional."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "orl-0043",
+        "tema":  "Lógica proposicional",
+        "enunciado":  "Indique qual alternativa está correta em Lógica proposicional.",
+        "alternativas":  [
+                             "A disjunção P ∨ Q é verdadeira somente quando P e Q são ambas verdadeiras.",
+                             "Uma proposição composta por quatro proposições simples distintas tem tabela-verdade com 16 linhas.",
+                             "A bicondicional P ↔ Q é verdadeira quando P e Q têm valores lógicos diferentes.",
+                             "A proposição P ∧ ~P é uma tautologia."
+                         ],
+        "gabarito":  "B",
+        "explicacao":  {
+                           "texto":  "O número de linhas é 2 elevado ao número de proposições simples: 2⁴ = 16.",
+                           "exemplos":  [
+                                            "Uma proposição composta por quatro proposições simples distintas tem tabela-verdade com 16 linhas.",
+                                            "A disjunção P ∨ Q é verdadeira somente quando P e Q são ambas verdadeiras."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Lógica proposicional."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "orl-0044",
+        "tema":  "Lógica proposicional",
+        "enunciado":  "Assinale a proposição compatível com Lógica proposicional.",
+        "alternativas":  [
+                             "A condicional P → Q é falsa quando P é falsa e Q é verdadeira.",
+                             "A proposição (P ∧ Q) → P é uma contradição.",
+                             "A conjunção P ∧ Q é verdadeira somente quando P e Q são ambas verdadeiras.",
+                             "A negação da proposição “Se o servidor estuda, então ele é aprovado” é “Se o servidor não estuda, então ele não é aprovado”."
+                         ],
+        "gabarito":  "C",
+        "explicacao":  {
+                           "texto":  "O “e” exige as duas partes verdadeiras.",
+                           "exemplos":  [
+                                            "A conjunção P ∧ Q é verdadeira somente quando P e Q são ambas verdadeiras.",
+                                            "A condicional P → Q é falsa quando P é falsa e Q é verdadeira."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Lógica proposicional."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "orl-0045",
+        "tema":  "Lógica proposicional",
+        "enunciado":  "Sobre Lógica proposicional, assinale a afirmativa correta.",
+        "alternativas":  [
+                             "A tabela-verdade de uma proposição composta por cinco proposições simples distintas tem 10 linhas.",
+                             "A frase “Feche a porta da viatura!” é uma proposição lógica.",
+                             "A disjunção P ∨ Q é verdadeira somente quando P e Q são ambas verdadeiras.",
+                             "A proposição P ∨ ~P é uma tautologia."
+                         ],
+        "gabarito":  "D",
+        "explicacao":  {
+                           "texto":  "Uma das duas partes é sempre verdadeira, então a disjunção é verdadeira em todas as linhas.",
+                           "exemplos":  [
+                                            "A proposição P ∨ ~P é uma tautologia.",
+                                            "A tabela-verdade de uma proposição composta por cinco proposições simples distintas tem 10 linhas."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Lógica proposicional."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "orl-0046",
+        "tema":  "Porcentagem",
+        "enunciado":  "Qual alternativa apresenta informação correta sobre Porcentagem?",
+        "alternativas":  [
+                             "Se uma multa de R$ 200,00 for paga com desconto de 40%, o valor pago será de R$ 120,00.",
+                             "Se o número de acidentes em um trecho caiu de 250 para 200, a redução foi de 25%.",
+                             "Um aumento de 20% seguido de um desconto de 20% sobre o novo valor resulta no valor original.",
+                             "Se 3 em cada 8 condutores abordados estavam sem documentos, mais de 40% dos abordados estavam nessa situação."
+                         ],
+        "gabarito":  "A",
+        "explicacao":  {
+                           "texto":  "200 × 0,60 = 120.",
+                           "exemplos":  [
+                                            "Se uma multa de R$ 200,00 for paga com desconto de 40%, o valor pago será de R$ 120,00.",
+                                            "Se o número de acidentes em um trecho caiu de 250 para 200, a redução foi de 25%."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Porcentagem."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "orl-0047",
+        "tema":  "Porcentagem",
+        "enunciado":  "Em relação a Porcentagem, escolha a afirmação correta.",
+        "alternativas":  [
+                             "Dois aumentos sucessivos de 10% equivalem a um aumento único de 20%.",
+                             "Uma multa de R$ 293,47 paga com desconto de 20% fica abaixo de R$ 235,00.",
+                             "Um salário de R$ 5.000,00 reajustado em 8% passa a ser de R$ 5.800,00.",
+                             "Se o número de acidentes em um trecho caiu de 250 para 200, a redução foi de 25%."
+                         ],
+        "gabarito":  "B",
+        "explicacao":  {
+                           "texto":  "0,8 × 293,47 = 234,776, ou seja, cerca de R$ 234,78.",
+                           "exemplos":  [
+                                            "Uma multa de R$ 293,47 paga com desconto de 20% fica abaixo de R$ 235,00.",
+                                            "Dois aumentos sucessivos de 10% equivalem a um aumento único de 20%."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Porcentagem."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "orl-0048",
+        "tema":  "Porcentagem",
+        "enunciado":  "Acerca de Porcentagem, assinale o item correto.",
+        "alternativas":  [
+                             "Um aumento de 20% seguido de um desconto de 20% sobre o novo valor resulta no valor original.",
+                             "Se 3 em cada 8 condutores abordados estavam sem documentos, mais de 40% dos abordados estavam nessa situação.",
+                             "Um desconto de 20% seguido de um aumento de 20% resulta em valor final 4% menor que o inicial.",
+                             "Dois aumentos sucessivos de 10% equivalem a um aumento único de 20%."
+                         ],
+        "gabarito":  "C",
+        "explicacao":  {
+                           "texto":  "0,8 × 1,2 = 0,96: queda de 4%.",
+                           "exemplos":  [
+                                            "Um desconto de 20% seguido de um aumento de 20% resulta em valor final 4% menor que o inicial.",
+                                            "Um aumento de 20% seguido de um desconto de 20% sobre o novo valor resulta no valor original."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Porcentagem."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "orl-0049",
+        "tema":  "Porcentagem",
+        "enunciado":  "Indique a proposição correta sobre Porcentagem.",
+        "alternativas":  [
+                             "Um salário de R$ 5.000,00 reajustado em 8% passa a ser de R$ 5.800,00.",
+                             "Se o número de acidentes em um trecho caiu de 250 para 200, a redução foi de 25%.",
+                             "Um aumento de 20% seguido de um desconto de 20% sobre o novo valor resulta no valor original.",
+                             "Se 30% de um efetivo de 240 agentes está de férias, 168 agentes estão em serviço."
+                         ],
+        "gabarito":  "D",
+        "explicacao":  {
+                           "texto":  "Em serviço: 70% de 240 = 168.",
+                           "exemplos":  [
+                                            "Se 30% de um efetivo de 240 agentes está de férias, 168 agentes estão em serviço.",
+                                            "Um salário de R$ 5.000,00 reajustado em 8% passa a ser de R$ 5.800,00."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Porcentagem."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "orl-0050",
+        "tema":  "Porcentagem",
+        "enunciado":  "No tema Porcentagem, qual afirmação está de acordo com a regra?",
+        "alternativas":  [
+                             "Se uma multa de R$ 200,00 for paga com desconto de 40%, o valor pago será de R$ 120,00.",
+                             "Se 3 em cada 8 condutores abordados estavam sem documentos, mais de 40% dos abordados estavam nessa situação.",
+                             "Dois aumentos sucessivos de 10% equivalem a um aumento único de 20%.",
+                             "Um salário de R$ 5.000,00 reajustado em 8% passa a ser de R$ 5.800,00."
+                         ],
+        "gabarito":  "A",
+        "explicacao":  {
+                           "texto":  "200 × 0,60 = 120.",
+                           "exemplos":  [
+                                            "Se uma multa de R$ 200,00 for paga com desconto de 40%, o valor pago será de R$ 120,00.",
+                                            "Se 3 em cada 8 condutores abordados estavam sem documentos, mais de 40% dos abordados estavam nessa situação."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Porcentagem."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "orl-0051",
+        "tema":  "Porcentagem",
+        "enunciado":  "Assinale a alternativa verdadeira a respeito de Porcentagem.",
+        "alternativas":  [
+                             "Se o número de acidentes em um trecho caiu de 250 para 200, a redução foi de 25%.",
+                             "Uma multa de R$ 293,47 paga com desconto de 20% fica abaixo de R$ 235,00.",
+                             "Um aumento de 20% seguido de um desconto de 20% sobre o novo valor resulta no valor original.",
+                             "Se 3 em cada 8 condutores abordados estavam sem documentos, mais de 40% dos abordados estavam nessa situação."
+                         ],
+        "gabarito":  "B",
+        "explicacao":  {
+                           "texto":  "0,8 × 293,47 = 234,776, ou seja, cerca de R$ 234,78.",
+                           "exemplos":  [
+                                            "Uma multa de R$ 293,47 paga com desconto de 20% fica abaixo de R$ 235,00.",
+                                            "Se o número de acidentes em um trecho caiu de 250 para 200, a redução foi de 25%."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Porcentagem."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "orl-0052",
+        "tema":  "Porcentagem",
+        "enunciado":  "Qual enunciado está correto quanto a Porcentagem?",
+        "alternativas":  [
+                             "Dois aumentos sucessivos de 10% equivalem a um aumento único de 20%.",
+                             "Um salário de R$ 5.000,00 reajustado em 8% passa a ser de R$ 5.800,00.",
+                             "Um desconto de 20% seguido de um aumento de 20% resulta em valor final 4% menor que o inicial.",
+                             "Se o número de acidentes em um trecho caiu de 250 para 200, a redução foi de 25%."
+                         ],
+        "gabarito":  "C",
+        "explicacao":  {
+                           "texto":  "0,8 × 1,2 = 0,96: queda de 4%.",
+                           "exemplos":  [
+                                            "Um desconto de 20% seguido de um aumento de 20% resulta em valor final 4% menor que o inicial.",
+                                            "Dois aumentos sucessivos de 10% equivalem a um aumento único de 20%."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Porcentagem."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "orl-0053",
+        "tema":  "Porcentagem",
+        "enunciado":  "Sobre as regras de Porcentagem, marque a opção certa.",
+        "alternativas":  [
+                             "Um aumento de 20% seguido de um desconto de 20% sobre o novo valor resulta no valor original.",
+                             "Se 3 em cada 8 condutores abordados estavam sem documentos, mais de 40% dos abordados estavam nessa situação.",
+                             "Dois aumentos sucessivos de 10% equivalem a um aumento único de 20%.",
+                             "Se 30% de um efetivo de 240 agentes está de férias, 168 agentes estão em serviço."
+                         ],
+        "gabarito":  "D",
+        "explicacao":  {
+                           "texto":  "Em serviço: 70% de 240 = 168.",
+                           "exemplos":  [
+                                            "Se 30% de um efetivo de 240 agentes está de férias, 168 agentes estão em serviço.",
+                                            "Um aumento de 20% seguido de um desconto de 20% sobre o novo valor resulta no valor original."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Porcentagem."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "orl-0054",
+        "tema":  "Porcentagem",
+        "enunciado":  "Em matéria de Porcentagem, assinale a afirmação correta.",
+        "alternativas":  [
+                             "Se uma multa de R$ 200,00 for paga com desconto de 40%, o valor pago será de R$ 120,00.",
+                             "Um salário de R$ 5.000,00 reajustado em 8% passa a ser de R$ 5.800,00.",
+                             "Se o número de acidentes em um trecho caiu de 250 para 200, a redução foi de 25%.",
+                             "Um aumento de 20% seguido de um desconto de 20% sobre o novo valor resulta no valor original."
+                         ],
+        "gabarito":  "A",
+        "explicacao":  {
+                           "texto":  "200 × 0,60 = 120.",
+                           "exemplos":  [
+                                            "Se uma multa de R$ 200,00 for paga com desconto de 40%, o valor pago será de R$ 120,00.",
+                                            "Um salário de R$ 5.000,00 reajustado em 8% passa a ser de R$ 5.800,00."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Porcentagem."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "orl-0055",
+        "tema":  "Porcentagem",
+        "enunciado":  "Escolha a alternativa que descreve corretamente Porcentagem.",
+        "alternativas":  [
+                             "Se 3 em cada 8 condutores abordados estavam sem documentos, mais de 40% dos abordados estavam nessa situação.",
+                             "Uma multa de R$ 293,47 paga com desconto de 20% fica abaixo de R$ 235,00.",
+                             "Dois aumentos sucessivos de 10% equivalem a um aumento único de 20%.",
+                             "Um salário de R$ 5.000,00 reajustado em 8% passa a ser de R$ 5.800,00."
+                         ],
+        "gabarito":  "B",
+        "explicacao":  {
+                           "texto":  "0,8 × 293,47 = 234,776, ou seja, cerca de R$ 234,78.",
+                           "exemplos":  [
+                                            "Uma multa de R$ 293,47 paga com desconto de 20% fica abaixo de R$ 235,00.",
+                                            "Se 3 em cada 8 condutores abordados estavam sem documentos, mais de 40% dos abordados estavam nessa situação."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Porcentagem."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "orl-0056",
+        "tema":  "Porcentagem",
+        "enunciado":  "A única afirmação correta sobre Porcentagem é:",
+        "alternativas":  [
+                             "Se o número de acidentes em um trecho caiu de 250 para 200, a redução foi de 25%.",
+                             "Um aumento de 20% seguido de um desconto de 20% sobre o novo valor resulta no valor original.",
+                             "Um desconto de 20% seguido de um aumento de 20% resulta em valor final 4% menor que o inicial.",
+                             "Se 3 em cada 8 condutores abordados estavam sem documentos, mais de 40% dos abordados estavam nessa situação."
+                         ],
+        "gabarito":  "C",
+        "explicacao":  {
+                           "texto":  "0,8 × 1,2 = 0,96: queda de 4%.",
+                           "exemplos":  [
+                                            "Um desconto de 20% seguido de um aumento de 20% resulta em valor final 4% menor que o inicial.",
+                                            "Se o número de acidentes em um trecho caiu de 250 para 200, a redução foi de 25%."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Porcentagem."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "orl-0057",
+        "tema":  "Porcentagem",
+        "enunciado":  "Considerando Porcentagem, selecione a proposição verdadeira.",
+        "alternativas":  [
+                             "Dois aumentos sucessivos de 10% equivalem a um aumento único de 20%.",
+                             "Um salário de R$ 5.000,00 reajustado em 8% passa a ser de R$ 5.800,00.",
+                             "Se o número de acidentes em um trecho caiu de 250 para 200, a redução foi de 25%.",
+                             "Se 30% de um efetivo de 240 agentes está de férias, 168 agentes estão em serviço."
+                         ],
+        "gabarito":  "D",
+        "explicacao":  {
+                           "texto":  "Em serviço: 70% de 240 = 168.",
+                           "exemplos":  [
+                                            "Se 30% de um efetivo de 240 agentes está de férias, 168 agentes estão em serviço.",
+                                            "Dois aumentos sucessivos de 10% equivalem a um aumento único de 20%."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Porcentagem."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "orl-0058",
+        "tema":  "Porcentagem",
+        "enunciado":  "Qual opção corresponde corretamente a Porcentagem?",
+        "alternativas":  [
+                             "Se uma multa de R$ 200,00 for paga com desconto de 40%, o valor pago será de R$ 120,00.",
+                             "Um aumento de 20% seguido de um desconto de 20% sobre o novo valor resulta no valor original.",
+                             "Se 3 em cada 8 condutores abordados estavam sem documentos, mais de 40% dos abordados estavam nessa situação.",
+                             "Dois aumentos sucessivos de 10% equivalem a um aumento único de 20%."
+                         ],
+        "gabarito":  "A",
+        "explicacao":  {
+                           "texto":  "200 × 0,60 = 120.",
+                           "exemplos":  [
+                                            "Se uma multa de R$ 200,00 for paga com desconto de 40%, o valor pago será de R$ 120,00.",
+                                            "Um aumento de 20% seguido de um desconto de 20% sobre o novo valor resulta no valor original."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Porcentagem."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "orl-0059",
+        "tema":  "Porcentagem",
+        "enunciado":  "A respeito das normas de Porcentagem, identifique a alternativa correta.",
+        "alternativas":  [
+                             "Um salário de R$ 5.000,00 reajustado em 8% passa a ser de R$ 5.800,00.",
+                             "Uma multa de R$ 293,47 paga com desconto de 20% fica abaixo de R$ 235,00.",
+                             "Se o número de acidentes em um trecho caiu de 250 para 200, a redução foi de 25%.",
+                             "Um aumento de 20% seguido de um desconto de 20% sobre o novo valor resulta no valor original."
+                         ],
+        "gabarito":  "B",
+        "explicacao":  {
+                           "texto":  "0,8 × 293,47 = 234,776, ou seja, cerca de R$ 234,78.",
+                           "exemplos":  [
+                                            "Uma multa de R$ 293,47 paga com desconto de 20% fica abaixo de R$ 235,00.",
+                                            "Um salário de R$ 5.000,00 reajustado em 8% passa a ser de R$ 5.800,00."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Porcentagem."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "orl-0060",
+        "tema":  "Porcentagem",
+        "enunciado":  "Marque o enunciado correto sobre Porcentagem.",
+        "alternativas":  [
+                             "Se 3 em cada 8 condutores abordados estavam sem documentos, mais de 40% dos abordados estavam nessa situação.",
+                             "Dois aumentos sucessivos de 10% equivalem a um aumento único de 20%.",
+                             "Um desconto de 20% seguido de um aumento de 20% resulta em valor final 4% menor que o inicial.",
+                             "Um salário de R$ 5.000,00 reajustado em 8% passa a ser de R$ 5.800,00."
+                         ],
+        "gabarito":  "C",
+        "explicacao":  {
+                           "texto":  "0,8 × 1,2 = 0,96: queda de 4%.",
+                           "exemplos":  [
+                                            "Um desconto de 20% seguido de um aumento de 20% resulta em valor final 4% menor que o inicial.",
+                                            "Se 3 em cada 8 condutores abordados estavam sem documentos, mais de 40% dos abordados estavam nessa situação."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Porcentagem."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "orl-0061",
+        "tema":  "Porcentagem",
+        "enunciado":  "Sobre o conteúdo de Porcentagem, escolha a afirmação verdadeira.",
+        "alternativas":  [
+                             "Se o número de acidentes em um trecho caiu de 250 para 200, a redução foi de 25%.",
+                             "Um aumento de 20% seguido de um desconto de 20% sobre o novo valor resulta no valor original.",
+                             "Se 3 em cada 8 condutores abordados estavam sem documentos, mais de 40% dos abordados estavam nessa situação.",
+                             "Se 30% de um efetivo de 240 agentes está de férias, 168 agentes estão em serviço."
+                         ],
+        "gabarito":  "D",
+        "explicacao":  {
+                           "texto":  "Em serviço: 70% de 240 = 168.",
+                           "exemplos":  [
+                                            "Se 30% de um efetivo de 240 agentes está de férias, 168 agentes estão em serviço.",
+                                            "Se o número de acidentes em um trecho caiu de 250 para 200, a redução foi de 25%."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Porcentagem."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "orl-0062",
+        "tema":  "Porcentagem",
+        "enunciado":  "Indique qual alternativa está correta em Porcentagem.",
+        "alternativas":  [
+                             "Se uma multa de R$ 200,00 for paga com desconto de 40%, o valor pago será de R$ 120,00.",
+                             "Dois aumentos sucessivos de 10% equivalem a um aumento único de 20%.",
+                             "Um salário de R$ 5.000,00 reajustado em 8% passa a ser de R$ 5.800,00.",
+                             "Se o número de acidentes em um trecho caiu de 250 para 200, a redução foi de 25%."
+                         ],
+        "gabarito":  "A",
+        "explicacao":  {
+                           "texto":  "200 × 0,60 = 120.",
+                           "exemplos":  [
+                                            "Se uma multa de R$ 200,00 for paga com desconto de 40%, o valor pago será de R$ 120,00.",
+                                            "Dois aumentos sucessivos de 10% equivalem a um aumento único de 20%."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Porcentagem."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "orl-0063",
+        "tema":  "Porcentagem",
+        "enunciado":  "Assinale a proposição compatível com Porcentagem.",
+        "alternativas":  [
+                             "Um aumento de 20% seguido de um desconto de 20% sobre o novo valor resulta no valor original.",
+                             "Uma multa de R$ 293,47 paga com desconto de 20% fica abaixo de R$ 235,00.",
+                             "Se 3 em cada 8 condutores abordados estavam sem documentos, mais de 40% dos abordados estavam nessa situação.",
+                             "Dois aumentos sucessivos de 10% equivalem a um aumento único de 20%."
+                         ],
+        "gabarito":  "B",
+        "explicacao":  {
+                           "texto":  "0,8 × 293,47 = 234,776, ou seja, cerca de R$ 234,78.",
+                           "exemplos":  [
+                                            "Uma multa de R$ 293,47 paga com desconto de 20% fica abaixo de R$ 235,00.",
+                                            "Um aumento de 20% seguido de um desconto de 20% sobre o novo valor resulta no valor original."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Porcentagem."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "orl-0064",
+        "tema":  "Porcentagem",
+        "enunciado":  "Sobre Porcentagem, assinale a afirmativa correta.",
+        "alternativas":  [
+                             "Um salário de R$ 5.000,00 reajustado em 8% passa a ser de R$ 5.800,00.",
+                             "Se o número de acidentes em um trecho caiu de 250 para 200, a redução foi de 25%.",
+                             "Um desconto de 20% seguido de um aumento de 20% resulta em valor final 4% menor que o inicial.",
+                             "Um aumento de 20% seguido de um desconto de 20% sobre o novo valor resulta no valor original."
+                         ],
+        "gabarito":  "C",
+        "explicacao":  {
+                           "texto":  "0,8 × 1,2 = 0,96: queda de 4%.",
+                           "exemplos":  [
+                                            "Um desconto de 20% seguido de um aumento de 20% resulta em valor final 4% menor que o inicial.",
+                                            "Um salário de R$ 5.000,00 reajustado em 8% passa a ser de R$ 5.800,00."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Porcentagem."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "orl-0065",
+        "tema":  "Porcentagem",
+        "enunciado":  "A respeito de Porcentagem, marque a opção verdadeira.",
+        "alternativas":  [
+                             "Se 3 em cada 8 condutores abordados estavam sem documentos, mais de 40% dos abordados estavam nessa situação.",
+                             "Dois aumentos sucessivos de 10% equivalem a um aumento único de 20%.",
+                             "Um salário de R$ 5.000,00 reajustado em 8% passa a ser de R$ 5.800,00.",
+                             "Se 30% de um efetivo de 240 agentes está de férias, 168 agentes estão em serviço."
+                         ],
+        "gabarito":  "D",
+        "explicacao":  {
+                           "texto":  "Em serviço: 70% de 240 = 168.",
+                           "exemplos":  [
+                                            "Se 30% de um efetivo de 240 agentes está de férias, 168 agentes estão em serviço.",
+                                            "Se 3 em cada 8 condutores abordados estavam sem documentos, mais de 40% dos abordados estavam nessa situação."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Porcentagem."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "orl-0066",
+        "tema":  "Probabilidade",
+        "enunciado":  "Em relação a Probabilidade, escolha a afirmação correta.",
+        "alternativas":  [
+                             "Ao lançar um dado honesto de seis faces, a probabilidade de obter um número par é de 50%.",
+                             "Ao lançar duas moedas honestas, a probabilidade de obter duas caras é de 50%.",
+                             "A probabilidade de a primeira bola ser vermelha e a segunda ser azul é de 24%.",
+                             "Ao sortear uma carta de um baralho comum de 52 cartas, a probabilidade de sair um ás é 1/4."
+                         ],
+        "gabarito":  "A",
+        "explicacao":  {
+                           "texto":  "Há 3 pares (2, 4, 6) em 6 resultados: 3 ÷ 6 = 50%.",
+                           "exemplos":  [
+                                            "Ao lançar um dado honesto de seis faces, a probabilidade de obter um número par é de 50%.",
+                                            "Ao lançar duas moedas honestas, a probabilidade de obter duas caras é de 50%."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Probabilidade."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "orl-0067",
+        "tema":  "Probabilidade",
+        "enunciado":  "Acerca de Probabilidade, assinale o item correto.",
+        "alternativas":  [
+                             "Se a probabilidade de um veículo ser parado em uma blitz é 0,15, a probabilidade de não ser parado é 0,75.",
+                             "A probabilidade de as duas bolas retiradas serem vermelhas é inferior a 15%.",
+                             "Ao lançar duas moedas honestas, a probabilidade de obter duas caras é de 50%.",
+                             "A probabilidade de a primeira bola ser vermelha e a segunda ser azul é de 24%."
+                         ],
+        "gabarito":  "B",
+        "explicacao":  {
+                           "texto":  "P = 4/10 × 3/9 = 12/90 ≈ 13,3%, abaixo de 15%.",
+                           "exemplos":  [
+                                            "A probabilidade de as duas bolas retiradas serem vermelhas é inferior a 15%.",
+                                            "Se a probabilidade de um veículo ser parado em uma blitz é 0,15, a probabilidade de não ser parado é 0,75."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Probabilidade."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "orl-0068",
+        "tema":  "Probabilidade",
+        "enunciado":  "Indique a proposição correta sobre Probabilidade.",
+        "alternativas":  [
+                             "Ao sortear uma carta de um baralho comum de 52 cartas, a probabilidade de sair um ás é 1/4.",
+                             "Se a probabilidade de um veículo ser parado em uma blitz é 0,15, a probabilidade de não ser parado é 0,75.",
+                             "Ao lançar um dado honesto, a probabilidade de sair um número maior que 4 é 1/3.",
+                             "Ao lançar duas moedas honestas, a probabilidade de obter duas caras é de 50%."
+                         ],
+        "gabarito":  "C",
+        "explicacao":  {
+                           "texto":  "Casos favoráveis: 5 e 6. Probabilidade = 2/6 = 1/3.",
+                           "exemplos":  [
+                                            "Ao lançar um dado honesto, a probabilidade de sair um número maior que 4 é 1/3.",
+                                            "Ao sortear uma carta de um baralho comum de 52 cartas, a probabilidade de sair um ás é 1/4."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Probabilidade."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "orl-0069",
+        "tema":  "Probabilidade",
+        "enunciado":  "No tema Probabilidade, qual afirmação está de acordo com a regra?",
+        "alternativas":  [
+                             "A probabilidade de a primeira bola ser vermelha e a segunda ser azul é de 24%.",
+                             "Ao sortear uma carta de um baralho comum de 52 cartas, a probabilidade de sair um ás é 1/4.",
+                             "Se a probabilidade de um veículo ser parado em uma blitz é 0,15, a probabilidade de não ser parado é 0,75.",
+                             "De uma urna com 5 bolas vermelhas e 3 azuis, retiram-se duas bolas, sem reposição. A probabilidade de as duas serem vermelhas é 5/14."
+                         ],
+        "gabarito":  "D",
+        "explicacao":  {
+                           "texto":  "5/8 × 4/7 = 20/56 = 5/14.",
+                           "exemplos":  [
+                                            "De uma urna com 5 bolas vermelhas e 3 azuis, retiram-se duas bolas, sem reposição. A probabilidade de as duas serem vermelhas é 5/14.",
+                                            "A probabilidade de a primeira bola ser vermelha e a segunda ser azul é de 24%."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Probabilidade."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "orl-0070",
+        "tema":  "Probabilidade",
+        "enunciado":  "Assinale a alternativa verdadeira a respeito de Probabilidade.",
+        "alternativas":  [
+                             "Se A e B são eventos independentes, com P(A) = 0,4 e P(B) = 0,5, então a probabilidade de ocorrerem ambos é 0,2.",
+                             "Ao lançar duas moedas honestas, a probabilidade de obter duas caras é de 50%.",
+                             "A probabilidade de a primeira bola ser vermelha e a segunda ser azul é de 24%.",
+                             "Ao sortear uma carta de um baralho comum de 52 cartas, a probabilidade de sair um ás é 1/4."
+                         ],
+        "gabarito":  "A",
+        "explicacao":  {
+                           "texto":  "P(A ∩ B) = 0,4 × 0,5 = 0,2.",
+                           "exemplos":  [
+                                            "Se A e B são eventos independentes, com P(A) = 0,4 e P(B) = 0,5, então a probabilidade de ocorrerem ambos é 0,2.",
+                                            "Ao lançar duas moedas honestas, a probabilidade de obter duas caras é de 50%."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Probabilidade."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "orl-0071",
+        "tema":  "Probabilidade",
+        "enunciado":  "Qual enunciado está correto quanto a Probabilidade?",
+        "alternativas":  [
+                             "Se a probabilidade de um veículo ser parado em uma blitz é 0,15, a probabilidade de não ser parado é 0,75.",
+                             "Ao lançar um dado honesto de seis faces, a probabilidade de obter um número par é de 50%.",
+                             "Ao lançar duas moedas honestas, a probabilidade de obter duas caras é de 50%.",
+                             "A probabilidade de a primeira bola ser vermelha e a segunda ser azul é de 24%."
+                         ],
+        "gabarito":  "B",
+        "explicacao":  {
+                           "texto":  "Há 3 pares (2, 4, 6) em 6 resultados: 3 ÷ 6 = 50%.",
+                           "exemplos":  [
+                                            "Ao lançar um dado honesto de seis faces, a probabilidade de obter um número par é de 50%.",
+                                            "Se a probabilidade de um veículo ser parado em uma blitz é 0,15, a probabilidade de não ser parado é 0,75."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Probabilidade."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "orl-0072",
+        "tema":  "Probabilidade",
+        "enunciado":  "Sobre as regras de Probabilidade, marque a opção certa.",
+        "alternativas":  [
+                             "Ao sortear uma carta de um baralho comum de 52 cartas, a probabilidade de sair um ás é 1/4.",
+                             "Se a probabilidade de um veículo ser parado em uma blitz é 0,15, a probabilidade de não ser parado é 0,75.",
+                             "A probabilidade de as duas bolas retiradas serem vermelhas é inferior a 15%.",
+                             "Ao lançar duas moedas honestas, a probabilidade de obter duas caras é de 50%."
+                         ],
+        "gabarito":  "C",
+        "explicacao":  {
+                           "texto":  "P = 4/10 × 3/9 = 12/90 ≈ 13,3%, abaixo de 15%.",
+                           "exemplos":  [
+                                            "A probabilidade de as duas bolas retiradas serem vermelhas é inferior a 15%.",
+                                            "Ao sortear uma carta de um baralho comum de 52 cartas, a probabilidade de sair um ás é 1/4."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Probabilidade."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "orl-0073",
+        "tema":  "Probabilidade",
+        "enunciado":  "Em matéria de Probabilidade, assinale a afirmação correta.",
+        "alternativas":  [
+                             "A probabilidade de a primeira bola ser vermelha e a segunda ser azul é de 24%.",
+                             "Ao sortear uma carta de um baralho comum de 52 cartas, a probabilidade de sair um ás é 1/4.",
+                             "Se a probabilidade de um veículo ser parado em uma blitz é 0,15, a probabilidade de não ser parado é 0,75.",
+                             "Ao lançar um dado honesto, a probabilidade de sair um número maior que 4 é 1/3."
+                         ],
+        "gabarito":  "D",
+        "explicacao":  {
+                           "texto":  "Casos favoráveis: 5 e 6. Probabilidade = 2/6 = 1/3.",
+                           "exemplos":  [
+                                            "Ao lançar um dado honesto, a probabilidade de sair um número maior que 4 é 1/3.",
+                                            "A probabilidade de a primeira bola ser vermelha e a segunda ser azul é de 24%."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Probabilidade."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "orl-0074",
+        "tema":  "Probabilidade",
+        "enunciado":  "Escolha a alternativa que descreve corretamente Probabilidade.",
+        "alternativas":  [
+                             "De uma urna com 5 bolas vermelhas e 3 azuis, retiram-se duas bolas, sem reposição. A probabilidade de as duas serem vermelhas é 5/14.",
+                             "Ao lançar duas moedas honestas, a probabilidade de obter duas caras é de 50%.",
+                             "A probabilidade de a primeira bola ser vermelha e a segunda ser azul é de 24%.",
+                             "Ao sortear uma carta de um baralho comum de 52 cartas, a probabilidade de sair um ás é 1/4."
+                         ],
+        "gabarito":  "A",
+        "explicacao":  {
+                           "texto":  "5/8 × 4/7 = 20/56 = 5/14.",
+                           "exemplos":  [
+                                            "De uma urna com 5 bolas vermelhas e 3 azuis, retiram-se duas bolas, sem reposição. A probabilidade de as duas serem vermelhas é 5/14.",
+                                            "Ao lançar duas moedas honestas, a probabilidade de obter duas caras é de 50%."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Probabilidade."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "orl-0075",
+        "tema":  "Probabilidade",
+        "enunciado":  "A única afirmação correta sobre Probabilidade é:",
+        "alternativas":  [
+                             "Se a probabilidade de um veículo ser parado em uma blitz é 0,15, a probabilidade de não ser parado é 0,75.",
+                             "Se A e B são eventos independentes, com P(A) = 0,4 e P(B) = 0,5, então a probabilidade de ocorrerem ambos é 0,2.",
+                             "Ao lançar duas moedas honestas, a probabilidade de obter duas caras é de 50%.",
+                             "A probabilidade de a primeira bola ser vermelha e a segunda ser azul é de 24%."
+                         ],
+        "gabarito":  "B",
+        "explicacao":  {
+                           "texto":  "P(A ∩ B) = 0,4 × 0,5 = 0,2.",
+                           "exemplos":  [
+                                            "Se A e B são eventos independentes, com P(A) = 0,4 e P(B) = 0,5, então a probabilidade de ocorrerem ambos é 0,2.",
+                                            "Se a probabilidade de um veículo ser parado em uma blitz é 0,15, a probabilidade de não ser parado é 0,75."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Probabilidade."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "orl-0076",
+        "tema":  "Probabilidade",
+        "enunciado":  "Considerando Probabilidade, selecione a proposição verdadeira.",
+        "alternativas":  [
+                             "Ao sortear uma carta de um baralho comum de 52 cartas, a probabilidade de sair um ás é 1/4.",
+                             "Se a probabilidade de um veículo ser parado em uma blitz é 0,15, a probabilidade de não ser parado é 0,75.",
+                             "Ao lançar um dado honesto de seis faces, a probabilidade de obter um número par é de 50%.",
+                             "Ao lançar duas moedas honestas, a probabilidade de obter duas caras é de 50%."
+                         ],
+        "gabarito":  "C",
+        "explicacao":  {
+                           "texto":  "Há 3 pares (2, 4, 6) em 6 resultados: 3 ÷ 6 = 50%.",
+                           "exemplos":  [
+                                            "Ao lançar um dado honesto de seis faces, a probabilidade de obter um número par é de 50%.",
+                                            "Ao sortear uma carta de um baralho comum de 52 cartas, a probabilidade de sair um ás é 1/4."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Probabilidade."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "orl-0077",
+        "tema":  "Probabilidade",
+        "enunciado":  "Qual opção corresponde corretamente a Probabilidade?",
+        "alternativas":  [
+                             "A probabilidade de a primeira bola ser vermelha e a segunda ser azul é de 24%.",
+                             "Ao sortear uma carta de um baralho comum de 52 cartas, a probabilidade de sair um ás é 1/4.",
+                             "Se a probabilidade de um veículo ser parado em uma blitz é 0,15, a probabilidade de não ser parado é 0,75.",
+                             "A probabilidade de as duas bolas retiradas serem vermelhas é inferior a 15%."
+                         ],
+        "gabarito":  "D",
+        "explicacao":  {
+                           "texto":  "P = 4/10 × 3/9 = 12/90 ≈ 13,3%, abaixo de 15%.",
+                           "exemplos":  [
+                                            "A probabilidade de as duas bolas retiradas serem vermelhas é inferior a 15%.",
+                                            "A probabilidade de a primeira bola ser vermelha e a segunda ser azul é de 24%."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Probabilidade."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "orl-0078",
+        "tema":  "Probabilidade",
+        "enunciado":  "A respeito das normas de Probabilidade, identifique a alternativa correta.",
+        "alternativas":  [
+                             "Ao lançar um dado honesto, a probabilidade de sair um número maior que 4 é 1/3.",
+                             "Ao lançar duas moedas honestas, a probabilidade de obter duas caras é de 50%.",
+                             "A probabilidade de a primeira bola ser vermelha e a segunda ser azul é de 24%.",
+                             "Ao sortear uma carta de um baralho comum de 52 cartas, a probabilidade de sair um ás é 1/4."
+                         ],
+        "gabarito":  "A",
+        "explicacao":  {
+                           "texto":  "Casos favoráveis: 5 e 6. Probabilidade = 2/6 = 1/3.",
+                           "exemplos":  [
+                                            "Ao lançar um dado honesto, a probabilidade de sair um número maior que 4 é 1/3.",
+                                            "Ao lançar duas moedas honestas, a probabilidade de obter duas caras é de 50%."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Probabilidade."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "orl-0079",
+        "tema":  "Probabilidade",
+        "enunciado":  "Marque o enunciado correto sobre Probabilidade.",
+        "alternativas":  [
+                             "Se a probabilidade de um veículo ser parado em uma blitz é 0,15, a probabilidade de não ser parado é 0,75.",
+                             "De uma urna com 5 bolas vermelhas e 3 azuis, retiram-se duas bolas, sem reposição. A probabilidade de as duas serem vermelhas é 5/14.",
+                             "Ao lançar duas moedas honestas, a probabilidade de obter duas caras é de 50%.",
+                             "A probabilidade de a primeira bola ser vermelha e a segunda ser azul é de 24%."
+                         ],
+        "gabarito":  "B",
+        "explicacao":  {
+                           "texto":  "5/8 × 4/7 = 20/56 = 5/14.",
+                           "exemplos":  [
+                                            "De uma urna com 5 bolas vermelhas e 3 azuis, retiram-se duas bolas, sem reposição. A probabilidade de as duas serem vermelhas é 5/14.",
+                                            "Se a probabilidade de um veículo ser parado em uma blitz é 0,15, a probabilidade de não ser parado é 0,75."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Probabilidade."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "orl-0080",
+        "tema":  "Probabilidade",
+        "enunciado":  "Sobre o conteúdo de Probabilidade, escolha a afirmação verdadeira.",
+        "alternativas":  [
+                             "Ao sortear uma carta de um baralho comum de 52 cartas, a probabilidade de sair um ás é 1/4.",
+                             "Se a probabilidade de um veículo ser parado em uma blitz é 0,15, a probabilidade de não ser parado é 0,75.",
+                             "Se A e B são eventos independentes, com P(A) = 0,4 e P(B) = 0,5, então a probabilidade de ocorrerem ambos é 0,2.",
+                             "Ao lançar duas moedas honestas, a probabilidade de obter duas caras é de 50%."
+                         ],
+        "gabarito":  "C",
+        "explicacao":  {
+                           "texto":  "P(A ∩ B) = 0,4 × 0,5 = 0,2.",
+                           "exemplos":  [
+                                            "Se A e B são eventos independentes, com P(A) = 0,4 e P(B) = 0,5, então a probabilidade de ocorrerem ambos é 0,2.",
+                                            "Ao sortear uma carta de um baralho comum de 52 cartas, a probabilidade de sair um ás é 1/4."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Probabilidade."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "orl-0081",
+        "tema":  "Probabilidade",
+        "enunciado":  "Indique qual alternativa está correta em Probabilidade.",
+        "alternativas":  [
+                             "A probabilidade de a primeira bola ser vermelha e a segunda ser azul é de 24%.",
+                             "Ao sortear uma carta de um baralho comum de 52 cartas, a probabilidade de sair um ás é 1/4.",
+                             "Se a probabilidade de um veículo ser parado em uma blitz é 0,15, a probabilidade de não ser parado é 0,75.",
+                             "Ao lançar um dado honesto de seis faces, a probabilidade de obter um número par é de 50%."
+                         ],
+        "gabarito":  "D",
+        "explicacao":  {
+                           "texto":  "Há 3 pares (2, 4, 6) em 6 resultados: 3 ÷ 6 = 50%.",
+                           "exemplos":  [
+                                            "Ao lançar um dado honesto de seis faces, a probabilidade de obter um número par é de 50%.",
+                                            "A probabilidade de a primeira bola ser vermelha e a segunda ser azul é de 24%."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Probabilidade."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "orl-0082",
+        "tema":  "Probabilidade",
+        "enunciado":  "Assinale a proposição compatível com Probabilidade.",
+        "alternativas":  [
+                             "A probabilidade de as duas bolas retiradas serem vermelhas é inferior a 15%.",
+                             "Ao lançar duas moedas honestas, a probabilidade de obter duas caras é de 50%.",
+                             "A probabilidade de a primeira bola ser vermelha e a segunda ser azul é de 24%.",
+                             "Ao sortear uma carta de um baralho comum de 52 cartas, a probabilidade de sair um ás é 1/4."
+                         ],
+        "gabarito":  "A",
+        "explicacao":  {
+                           "texto":  "P = 4/10 × 3/9 = 12/90 ≈ 13,3%, abaixo de 15%.",
+                           "exemplos":  [
+                                            "A probabilidade de as duas bolas retiradas serem vermelhas é inferior a 15%.",
+                                            "Ao lançar duas moedas honestas, a probabilidade de obter duas caras é de 50%."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Probabilidade."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "orl-0083",
+        "tema":  "Probabilidade",
+        "enunciado":  "Sobre Probabilidade, assinale a afirmativa correta.",
+        "alternativas":  [
+                             "Se a probabilidade de um veículo ser parado em uma blitz é 0,15, a probabilidade de não ser parado é 0,75.",
+                             "Ao lançar um dado honesto, a probabilidade de sair um número maior que 4 é 1/3.",
+                             "Ao lançar duas moedas honestas, a probabilidade de obter duas caras é de 50%.",
+                             "A probabilidade de a primeira bola ser vermelha e a segunda ser azul é de 24%."
+                         ],
+        "gabarito":  "B",
+        "explicacao":  {
+                           "texto":  "Casos favoráveis: 5 e 6. Probabilidade = 2/6 = 1/3.",
+                           "exemplos":  [
+                                            "Ao lançar um dado honesto, a probabilidade de sair um número maior que 4 é 1/3.",
+                                            "Se a probabilidade de um veículo ser parado em uma blitz é 0,15, a probabilidade de não ser parado é 0,75."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Probabilidade."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "orl-0084",
+        "tema":  "Probabilidade",
+        "enunciado":  "A respeito de Probabilidade, marque a opção verdadeira.",
+        "alternativas":  [
+                             "Ao sortear uma carta de um baralho comum de 52 cartas, a probabilidade de sair um ás é 1/4.",
+                             "Se a probabilidade de um veículo ser parado em uma blitz é 0,15, a probabilidade de não ser parado é 0,75.",
+                             "De uma urna com 5 bolas vermelhas e 3 azuis, retiram-se duas bolas, sem reposição. A probabilidade de as duas serem vermelhas é 5/14.",
+                             "Ao lançar duas moedas honestas, a probabilidade de obter duas caras é de 50%."
+                         ],
+        "gabarito":  "C",
+        "explicacao":  {
+                           "texto":  "5/8 × 4/7 = 20/56 = 5/14.",
+                           "exemplos":  [
+                                            "De uma urna com 5 bolas vermelhas e 3 azuis, retiram-se duas bolas, sem reposição. A probabilidade de as duas serem vermelhas é 5/14.",
+                                            "Ao sortear uma carta de um baralho comum de 52 cartas, a probabilidade de sair um ás é 1/4."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Probabilidade."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "orl-0085",
+        "tema":  "Probabilidade",
+        "enunciado":  "Qual alternativa apresenta informação correta sobre Probabilidade?",
+        "alternativas":  [
+                             "A probabilidade de a primeira bola ser vermelha e a segunda ser azul é de 24%.",
+                             "Ao sortear uma carta de um baralho comum de 52 cartas, a probabilidade de sair um ás é 1/4.",
+                             "Se a probabilidade de um veículo ser parado em uma blitz é 0,15, a probabilidade de não ser parado é 0,75.",
+                             "Se A e B são eventos independentes, com P(A) = 0,4 e P(B) = 0,5, então a probabilidade de ocorrerem ambos é 0,2."
+                         ],
+        "gabarito":  "D",
+        "explicacao":  {
+                           "texto":  "P(A ∩ B) = 0,4 × 0,5 = 0,2.",
+                           "exemplos":  [
+                                            "Se A e B são eventos independentes, com P(A) = 0,4 e P(B) = 0,5, então a probabilidade de ocorrerem ambos é 0,2.",
+                                            "A probabilidade de a primeira bola ser vermelha e a segunda ser azul é de 24%."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Probabilidade."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "orl-0086",
+        "tema":  "Equivalências",
+        "enunciado":  "Acerca de Equivalências, assinale o item correto.",
+        "alternativas":  [
+                             "A proposição “Se o motorista bebeu, então não pode dirigir” é equivalente a “O motorista não bebeu ou não pode dirigir”.",
+                             "A proposição P ↔ Q é equivalente a (P → Q) ∨ (Q → P).",
+                             "A negação da proposição “Se o servidor estuda, então ele é aprovado” é “Se o servidor não estuda, então ele não é aprovado”.",
+                             "A tabela-verdade de uma proposição composta por cinco proposições simples distintas tem 10 linhas."
+                         ],
+        "gabarito":  "A",
+        "explicacao":  {
+                           "texto":  "A condicional P → Q equivale a ~P ∨ Q. Aqui, P = bebeu e Q = não pode dirigir.",
+                           "exemplos":  [
+                                            "A proposição “Se o motorista bebeu, então não pode dirigir” é equivalente a “O motorista não bebeu ou não pode dirigir”.",
+                                            "A proposição P ↔ Q é equivalente a (P → Q) ∨ (Q → P)."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Equivalências."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "orl-0087",
+        "tema":  "Equivalências",
+        "enunciado":  "Indique a proposição correta sobre Equivalências.",
+        "alternativas":  [
+                             "A frase “Feche a porta da viatura!” é uma proposição lógica.",
+                             "A proposição “O motorista para no acostamento ou recebe multa” é equivalente a “Se o motorista não para no acostamento, então recebe multa”.",
+                             "A disjunção P ∨ Q é verdadeira somente quando P e Q são ambas verdadeiras.",
+                             "A bicondicional P ↔ Q é verdadeira quando P e Q têm valores lógicos diferentes."
+                         ],
+        "gabarito":  "B",
+        "explicacao":  {
+                           "texto":  "P ∨ Q equivale a ¬P → Q.",
+                           "exemplos":  [
+                                            "A proposição “O motorista para no acostamento ou recebe multa” é equivalente a “Se o motorista não para no acostamento, então recebe multa”.",
+                                            "A frase “Feche a porta da viatura!” é uma proposição lógica."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Equivalências."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "orl-0088",
+        "tema":  "Equivalências",
+        "enunciado":  "No tema Equivalências, qual afirmação está de acordo com a regra?",
+        "alternativas":  [
+                             "A negação de “O condutor está habilitado ou o veículo está licenciado” é “O condutor não está habilitado ou o veículo não está licenciado”.",
+                             "A negação de “Todos os agentes estão de plantão” é “Nenhum agente está de plantão”.",
+                             "A proposição “Se o motorista bebeu, então não pode dirigir” é equivalente a “O motorista não bebeu ou não pode dirigir”.",
+                             "A proposição P ∧ ~P é uma tautologia."
+                         ],
+        "gabarito":  "C",
+        "explicacao":  {
+                           "texto":  "A condicional P → Q equivale a ~P ∨ Q. Aqui, P = bebeu e Q = não pode dirigir.",
+                           "exemplos":  [
+                                            "A proposição “Se o motorista bebeu, então não pode dirigir” é equivalente a “O motorista não bebeu ou não pode dirigir”.",
+                                            "A negação de “O condutor está habilitado ou o veículo está licenciado” é “O condutor não está habilitado ou o veículo não está licenciado”."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Equivalências."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "orl-0089",
+        "tema":  "Equivalências",
+        "enunciado":  "Assinale a alternativa verdadeira a respeito de Equivalências.",
+        "alternativas":  [
+                             "O argumento “Se chove, a pista fica escorregadia. A pista está escorregadia. Logo, choveu.” é válido.",
+                             "Mais de 30 condutores não cometeram nenhuma das duas infrações.",
+                             "Se o número de acidentes em um trecho caiu de 250 para 200, a redução foi de 25%.",
+                             "A proposição “O motorista para no acostamento ou recebe multa” é equivalente a “Se o motorista não para no acostamento, então recebe multa”."
+                         ],
+        "gabarito":  "D",
+        "explicacao":  {
+                           "texto":  "P ∨ Q equivale a ¬P → Q.",
+                           "exemplos":  [
+                                            "A proposição “O motorista para no acostamento ou recebe multa” é equivalente a “Se o motorista não para no acostamento, então recebe multa”.",
+                                            "O argumento “Se chove, a pista fica escorregadia. A pista está escorregadia. Logo, choveu.” é válido."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Equivalências."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "orl-0090",
+        "tema":  "Equivalências",
+        "enunciado":  "Qual enunciado está correto quanto a Equivalências?",
+        "alternativas":  [
+                             "A proposição “Se o motorista bebeu, então não pode dirigir” é equivalente a “O motorista não bebeu ou não pode dirigir”.",
+                             "Um aumento de 20% seguido de um desconto de 20% sobre o novo valor resulta no valor original.",
+                             "Um capital de R$ 1.000,00 aplicado a juros compostos de 10% ao mês, durante 2 meses, resulta em montante de R$ 1.200,00.",
+                             "Um veículo a 90 km/h percorre 30 metros por segundo."
+                         ],
+        "gabarito":  "A",
+        "explicacao":  {
+                           "texto":  "A condicional P → Q equivale a ~P ∨ Q. Aqui, P = bebeu e Q = não pode dirigir.",
+                           "exemplos":  [
+                                            "A proposição “Se o motorista bebeu, então não pode dirigir” é equivalente a “O motorista não bebeu ou não pode dirigir”.",
+                                            "Um aumento de 20% seguido de um desconto de 20% sobre o novo valor resulta no valor original."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Equivalências."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "orl-0091",
+        "tema":  "Equivalências",
+        "enunciado":  "Sobre as regras de Equivalências, marque a opção certa.",
+        "alternativas":  [
+                             "Ao final das 10 primeiras horas, o total de veículos fiscalizados foi superior a 350.",
+                             "A proposição “O motorista para no acostamento ou recebe multa” é equivalente a “Se o motorista não para no acostamento, então recebe multa”.",
+                             "As quantidades de veículos fiscalizados em cada hora formam uma progressão geométrica.",
+                             "O número de maneiras de escolher 3 agentes, entre 8, para compor uma equipe, sem distinção de funções, é 336."
+                         ],
+        "gabarito":  "B",
+        "explicacao":  {
+                           "texto":  "P ∨ Q equivale a ¬P → Q.",
+                           "exemplos":  [
+                                            "A proposição “O motorista para no acostamento ou recebe multa” é equivalente a “Se o motorista não para no acostamento, então recebe multa”.",
+                                            "Ao final das 10 primeiras horas, o total de veículos fiscalizados foi superior a 350."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Equivalências."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "orl-0092",
+        "tema":  "Equivalências",
+        "enunciado":  "Em matéria de Equivalências, assinale a afirmação correta.",
+        "alternativas":  [
+                             "O número de anagramas da palavra BLITZ é 60.",
+                             "Ao lançar duas moedas honestas, a probabilidade de obter duas caras é de 50%.",
+                             "A proposição “Se o motorista bebeu, então não pode dirigir” é equivalente a “O motorista não bebeu ou não pode dirigir”.",
+                             "A probabilidade de a primeira bola ser vermelha e a segunda ser azul é de 24%."
+                         ],
+        "gabarito":  "C",
+        "explicacao":  {
+                           "texto":  "A condicional P → Q equivale a ~P ∨ Q. Aqui, P = bebeu e Q = não pode dirigir.",
+                           "exemplos":  [
+                                            "A proposição “Se o motorista bebeu, então não pode dirigir” é equivalente a “O motorista não bebeu ou não pode dirigir”.",
+                                            "O número de anagramas da palavra BLITZ é 60."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Equivalências."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "orl-0093",
+        "tema":  "Equivalências",
+        "enunciado":  "Escolha a alternativa que descreve corretamente Equivalências.",
+        "alternativas":  [
+                             "O gráfico da função f(x) = 2x + 3 intercepta o eixo y no ponto (0, 2).",
+                             "A função f(x) = x² − 6x + 5 é crescente em todo o seu domínio.",
+                             "A mediana do conjunto de dados {3, 9, 4, 7, 5} é 4.",
+                             "A proposição “O motorista para no acostamento ou recebe multa” é equivalente a “Se o motorista não para no acostamento, então recebe multa”."
+                         ],
+        "gabarito":  "D",
+        "explicacao":  {
+                           "texto":  "P ∨ Q equivale a ¬P → Q.",
+                           "exemplos":  [
+                                            "A proposição “O motorista para no acostamento ou recebe multa” é equivalente a “Se o motorista não para no acostamento, então recebe multa”.",
+                                            "O gráfico da função f(x) = 2x + 3 intercepta o eixo y no ponto (0, 2)."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Equivalências."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "orl-0094",
+        "tema":  "Equivalências",
+        "enunciado":  "A única afirmação correta sobre Equivalências é:",
+        "alternativas":  [
+                             "A proposição “Se o motorista bebeu, então não pode dirigir” é equivalente a “O motorista não bebeu ou não pode dirigir”.",
+                             "Se cada valor de um conjunto de dados for multiplicado por 2, o desvio padrão permanecerá inalterado.",
+                             "Se 3 em cada 8 condutores abordados estavam sem documentos, mais de 40% dos abordados estavam nessa situação.",
+                             "A negação de “Todo condutor usa cinto de segurança” é “Nenhum condutor usa cinto de segurança”."
+                         ],
+        "gabarito":  "A",
+        "explicacao":  {
+                           "texto":  "A condicional P → Q equivale a ~P ∨ Q. Aqui, P = bebeu e Q = não pode dirigir.",
+                           "exemplos":  [
+                                            "A proposição “Se o motorista bebeu, então não pode dirigir” é equivalente a “O motorista não bebeu ou não pode dirigir”.",
+                                            "Se cada valor de um conjunto de dados for multiplicado por 2, o desvio padrão permanecerá inalterado."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Equivalências."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "orl-0095",
+        "tema":  "Equivalências",
+        "enunciado":  "Considerando Equivalências, selecione a proposição verdadeira.",
+        "alternativas":  [
+                             "A condicional P → Q é falsa quando P é falsa e Q é verdadeira.",
+                             "A proposição “O motorista para no acostamento ou recebe multa” é equivalente a “Se o motorista não para no acostamento, então recebe multa”.",
+                             "A proposição (P ∧ Q) → P é uma contradição.",
+                             "O argumento “Se o veículo está sem licenciamento, ele é removido. O veículo foi removido. Logo, ele estava sem licenciamento” é válido."
+                         ],
+        "gabarito":  "B",
+        "explicacao":  {
+                           "texto":  "P ∨ Q equivale a ¬P → Q.",
+                           "exemplos":  [
+                                            "A proposição “O motorista para no acostamento ou recebe multa” é equivalente a “Se o motorista não para no acostamento, então recebe multa”.",
+                                            "A condicional P → Q é falsa quando P é falsa e Q é verdadeira."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Equivalências."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "orl-0096",
+        "tema":  "Equivalências",
+        "enunciado":  "Qual opção corresponde corretamente a Equivalências?",
+        "alternativas":  [
+                             "O argumento “Todos os policiais são servidores. Alguns servidores são atletas. Logo, alguns policiais são atletas” é válido.",
+                             "Mais de 20 agentes fizeram apenas o curso de primeiros socorros.",
+                             "A proposição “Se o motorista bebeu, então não pode dirigir” é equivalente a “O motorista não bebeu ou não pode dirigir”.",
+                             "Exatamente 55 agentes fizeram pelo menos um dos dois cursos."
+                         ],
+        "gabarito":  "C",
+        "explicacao":  {
+                           "texto":  "A condicional P → Q equivale a ~P ∨ Q. Aqui, P = bebeu e Q = não pode dirigir.",
+                           "exemplos":  [
+                                            "A proposição “Se o motorista bebeu, então não pode dirigir” é equivalente a “O motorista não bebeu ou não pode dirigir”.",
+                                            "O argumento “Todos os policiais são servidores. Alguns servidores são atletas. Logo, alguns policiais são atletas” é válido."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Equivalências."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "orl-0097",
+        "tema":  "Equivalências",
+        "enunciado":  "A respeito das normas de Equivalências, identifique a alternativa correta.",
+        "alternativas":  [
+                             "Dois aumentos sucessivos de 10% equivalem a um aumento único de 20%.",
+                             "Um salário de R$ 5.000,00 reajustado em 8% passa a ser de R$ 5.800,00.",
+                             "A função f(x) = x² − 6x + 8 tem valor mínimo igual a 1.",
+                             "A proposição “O motorista para no acostamento ou recebe multa” é equivalente a “Se o motorista não para no acostamento, então recebe multa”."
+                         ],
+        "gabarito":  "D",
+        "explicacao":  {
+                           "texto":  "P ∨ Q equivale a ¬P → Q.",
+                           "exemplos":  [
+                                            "A proposição “O motorista para no acostamento ou recebe multa” é equivalente a “Se o motorista não para no acostamento, então recebe multa”.",
+                                            "Dois aumentos sucessivos de 10% equivalem a um aumento único de 20%."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Equivalências."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "orl-0098",
+        "tema":  "Equivalências",
+        "enunciado":  "Marque o enunciado correto sobre Equivalências.",
+        "alternativas":  [
+                             "A proposição “Se o motorista bebeu, então não pode dirigir” é equivalente a “O motorista não bebeu ou não pode dirigir”.",
+                             "A função f(x) = −3x + 5 é crescente.",
+                             "Se o custo de uma viagem é dado por C(x) = 50 + 2x reais, em que x é a distância em quilômetros, uma viagem de 100 km custa R$ 200,00.",
+                             "Na progressão aritmética 3, 7, 11, …, a soma dos 10 primeiros termos é 200."
+                         ],
+        "gabarito":  "A",
+        "explicacao":  {
+                           "texto":  "A condicional P → Q equivale a ~P ∨ Q. Aqui, P = bebeu e Q = não pode dirigir.",
+                           "exemplos":  [
+                                            "A proposição “Se o motorista bebeu, então não pode dirigir” é equivalente a “O motorista não bebeu ou não pode dirigir”.",
+                                            "A função f(x) = −3x + 5 é crescente."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Equivalências."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "orl-0099",
+        "tema":  "Equivalências",
+        "enunciado":  "Sobre o conteúdo de Equivalências, escolha a afirmação verdadeira.",
+        "alternativas":  [
+                             "O próximo termo da sequência 1, 4, 9, 16, 25 é 35.",
+                             "A proposição “O motorista para no acostamento ou recebe multa” é equivalente a “Se o motorista não para no acostamento, então recebe multa”.",
+                             "O número de senhas de quatro algarismos, permitida a repetição, é 5.040.",
+                             "Há 15 maneiras de escolher, entre 6 agentes, um motorista e um navegador."
+                         ],
+        "gabarito":  "B",
+        "explicacao":  {
+                           "texto":  "P ∨ Q equivale a ¬P → Q.",
+                           "exemplos":  [
+                                            "A proposição “O motorista para no acostamento ou recebe multa” é equivalente a “Se o motorista não para no acostamento, então recebe multa”.",
+                                            "O próximo termo da sequência 1, 4, 9, 16, 25 é 35."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Equivalências."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "orl-0100",
+        "tema":  "Equivalências",
+        "enunciado":  "Indique qual alternativa está correta em Equivalências.",
+        "alternativas":  [
+                             "Ao sortear uma carta de um baralho comum de 52 cartas, a probabilidade de sair um ás é 1/4.",
+                             "Se a probabilidade de um veículo ser parado em uma blitz é 0,15, a probabilidade de não ser parado é 0,75.",
+                             "A proposição “Se o motorista bebeu, então não pode dirigir” é equivalente a “O motorista não bebeu ou não pode dirigir”.",
+                             "A mediana dos valores 3, 5, 9 e 11 é 5."
+                         ],
+        "gabarito":  "C",
+        "explicacao":  {
+                           "texto":  "A condicional P → Q equivale a ~P ∨ Q. Aqui, P = bebeu e Q = não pode dirigir.",
+                           "exemplos":  [
+                                            "A proposição “Se o motorista bebeu, então não pode dirigir” é equivalente a “O motorista não bebeu ou não pode dirigir”.",
+                                            "Ao sortear uma carta de um baralho comum de 52 cartas, a probabilidade de sair um ás é 1/4."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Equivalências."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "orl-0101",
+        "tema":  "Equivalências",
+        "enunciado":  "Assinale a proposição compatível com Equivalências.",
+        "alternativas":  [
+                             "A amplitude dos valores 4, 6, 6, 8 e 11 é 6.",
+                             "Se todos os valores de um conjunto forem multiplicados por 2, a média também será multiplicada por 2, e o desvio padrão permanecerá o mesmo.",
+                             "R$ 2.000,00 aplicados a juros compostos de 5% ao mês, durante 2 meses, geram montante de R$ 2.200,00.",
+                             "A proposição “O motorista para no acostamento ou recebe multa” é equivalente a “Se o motorista não para no acostamento, então recebe multa”."
+                         ],
+        "gabarito":  "D",
+        "explicacao":  {
+                           "texto":  "P ∨ Q equivale a ¬P → Q.",
+                           "exemplos":  [
+                                            "A proposição “O motorista para no acostamento ou recebe multa” é equivalente a “Se o motorista não para no acostamento, então recebe multa”.",
+                                            "A amplitude dos valores 4, 6, 6, 8 e 11 é 6."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Equivalências."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "orl-0102",
+        "tema":  "Equivalências",
+        "enunciado":  "Sobre Equivalências, assinale a afirmativa correta.",
+        "alternativas":  [
+                             "A proposição “Se o motorista bebeu, então não pode dirigir” é equivalente a “O motorista não bebeu ou não pode dirigir”.",
+                             "A proposição P ↔ Q é equivalente a (P → Q) ∨ (Q → P).",
+                             "A negação da proposição “Se o servidor estuda, então ele é aprovado” é “Se o servidor não estuda, então ele não é aprovado”.",
+                             "A tabela-verdade de uma proposição composta por cinco proposições simples distintas tem 10 linhas."
+                         ],
+        "gabarito":  "A",
+        "explicacao":  {
+                           "texto":  "A condicional P → Q equivale a ~P ∨ Q. Aqui, P = bebeu e Q = não pode dirigir.",
+                           "exemplos":  [
+                                            "A proposição “Se o motorista bebeu, então não pode dirigir” é equivalente a “O motorista não bebeu ou não pode dirigir”.",
+                                            "A proposição P ↔ Q é equivalente a (P → Q) ∨ (Q → P)."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Equivalências."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "orl-0103",
+        "tema":  "Equivalências",
+        "enunciado":  "A respeito de Equivalências, marque a opção verdadeira.",
+        "alternativas":  [
+                             "A frase “Feche a porta da viatura!” é uma proposição lógica.",
+                             "A proposição “O motorista para no acostamento ou recebe multa” é equivalente a “Se o motorista não para no acostamento, então recebe multa”.",
+                             "A disjunção P ∨ Q é verdadeira somente quando P e Q são ambas verdadeiras.",
+                             "A bicondicional P ↔ Q é verdadeira quando P e Q têm valores lógicos diferentes."
+                         ],
+        "gabarito":  "B",
+        "explicacao":  {
+                           "texto":  "P ∨ Q equivale a ¬P → Q.",
+                           "exemplos":  [
+                                            "A proposição “O motorista para no acostamento ou recebe multa” é equivalente a “Se o motorista não para no acostamento, então recebe multa”.",
+                                            "A frase “Feche a porta da viatura!” é uma proposição lógica."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Equivalências."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "orl-0104",
+        "tema":  "Equivalências",
+        "enunciado":  "Qual alternativa apresenta informação correta sobre Equivalências?",
+        "alternativas":  [
+                             "A negação de “O condutor está habilitado ou o veículo está licenciado” é “O condutor não está habilitado ou o veículo não está licenciado”.",
+                             "A negação de “Todos os agentes estão de plantão” é “Nenhum agente está de plantão”.",
+                             "A proposição “Se o motorista bebeu, então não pode dirigir” é equivalente a “O motorista não bebeu ou não pode dirigir”.",
+                             "A proposição P ∧ ~P é uma tautologia."
+                         ],
+        "gabarito":  "C",
+        "explicacao":  {
+                           "texto":  "A condicional P → Q equivale a ~P ∨ Q. Aqui, P = bebeu e Q = não pode dirigir.",
+                           "exemplos":  [
+                                            "A proposição “Se o motorista bebeu, então não pode dirigir” é equivalente a “O motorista não bebeu ou não pode dirigir”.",
+                                            "A negação de “O condutor está habilitado ou o veículo está licenciado” é “O condutor não está habilitado ou o veículo não está licenciado”."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Equivalências."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "orl-0105",
+        "tema":  "Equivalências",
+        "enunciado":  "Em relação a Equivalências, escolha a afirmação correta.",
+        "alternativas":  [
+                             "O argumento “Se chove, a pista fica escorregadia. A pista está escorregadia. Logo, choveu.” é válido.",
+                             "Mais de 30 condutores não cometeram nenhuma das duas infrações.",
+                             "Se o número de acidentes em um trecho caiu de 250 para 200, a redução foi de 25%.",
+                             "A proposição “O motorista para no acostamento ou recebe multa” é equivalente a “Se o motorista não para no acostamento, então recebe multa”."
+                         ],
+        "gabarito":  "D",
+        "explicacao":  {
+                           "texto":  "P ∨ Q equivale a ¬P → Q.",
+                           "exemplos":  [
+                                            "A proposição “O motorista para no acostamento ou recebe multa” é equivalente a “Se o motorista não para no acostamento, então recebe multa”.",
+                                            "O argumento “Se chove, a pista fica escorregadia. A pista está escorregadia. Logo, choveu.” é válido."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Equivalências."
+                       },
+        "lote":  4
+    }
 ]

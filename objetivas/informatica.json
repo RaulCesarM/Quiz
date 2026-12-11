@@ -103,5 +103,2105 @@
    "dica": "I = Infra (máquina), P = Plataforma (programar), S = Software (só usar)."
   },
   "lote": 1
- }
+ },
+{
+        "id":  "oin-0006",
+        "tema":  "Malwares",
+        "enunciado":  "Sobre Malwares, assinale a afirmativa correta.",
+        "alternativas":  [
+                             "Um worm se propaga automaticamente pelas redes, explorando vulnerabilidades, sem necessidade de se anexar a outros arquivos ou programas.",
+                             "O vírus de computador propaga-se de forma autônoma, sem depender da execução do arquivo ou programa hospedeiro.",
+                             "Keylogger é o código malicioso que criptografa os arquivos do usuário e exige pagamento para liberá-los.",
+                             "Os computadores que integram uma botnet são, em regra, controlados por seus próprios usuários, que autorizam conscientemente o uso remoto."
+                         ],
+        "gabarito":  "A",
+        "explicacao":  {
+                           "texto":  "O worm é autônomo: envia cópias de si mesmo de computador para computador, sem depender de um hospedeiro.",
+                           "exemplos":  [
+                                            "Um worm se propaga automaticamente pelas redes, explorando vulnerabilidades, sem necessidade de se anexar a outros arquivos ou programas.",
+                                            "O vírus de computador propaga-se de forma autônoma, sem depender da execução do arquivo ou programa hospedeiro."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Malwares."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "oin-0007",
+        "tema":  "Malwares",
+        "enunciado":  "A respeito de Malwares, marque a opção verdadeira.",
+        "alternativas":  [
+                             "O vírus de computador propaga-se de forma autônoma, sem depender da execução do arquivo ou programa hospedeiro.",
+                             "Ransomware é um tipo de código malicioso que torna inacessíveis os dados armazenados em um equipamento, geralmente por criptografia, e exige pagamento de resgate para restabelecer o acesso.",
+                             "Keylogger é o código malicioso que criptografa os arquivos do usuário e exige pagamento para liberá-los.",
+                             "Os computadores que integram uma botnet são, em regra, controlados por seus próprios usuários, que autorizam conscientemente o uso remoto."
+                         ],
+        "gabarito":  "B",
+        "explicacao":  {
+                           "texto":  "É a definição de ransomware: sequestro de dados mediante criptografia e cobrança de resgate.",
+                           "exemplos":  [
+                                            "Ransomware é um tipo de código malicioso que torna inacessíveis os dados armazenados em um equipamento, geralmente por criptografia, e exige pagamento de resgate para restabelecer o acesso.",
+                                            "O vírus de computador propaga-se de forma autônoma, sem depender da execução do arquivo ou programa hospedeiro."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Malwares."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "oin-0008",
+        "tema":  "Malwares",
+        "enunciado":  "Qual alternativa apresenta informação correta sobre Malwares?",
+        "alternativas":  [
+                             "O vírus de computador propaga-se de forma autônoma, sem depender da execução do arquivo ou programa hospedeiro.",
+                             "Keylogger é o código malicioso que criptografa os arquivos do usuário e exige pagamento para liberá-los.",
+                             "Spyware é um programa projetado para monitorar as atividades de um sistema e enviar as informações coletadas a terceiros.",
+                             "Os computadores que integram uma botnet são, em regra, controlados por seus próprios usuários, que autorizam conscientemente o uso remoto."
+                         ],
+        "gabarito":  "C",
+        "explicacao":  {
+                           "texto":  "Spyware espiona: coleta e envia dados. Keylogger, screenlogger e adware são espécies de spyware.",
+                           "exemplos":  [
+                                            "Spyware é um programa projetado para monitorar as atividades de um sistema e enviar as informações coletadas a terceiros.",
+                                            "O vírus de computador propaga-se de forma autônoma, sem depender da execução do arquivo ou programa hospedeiro."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Malwares."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "oin-0009",
+        "tema":  "Malwares",
+        "enunciado":  "Em relação a Malwares, escolha a afirmação correta.",
+        "alternativas":  [
+                             "O vírus de computador propaga-se de forma autônoma, sem depender da execução do arquivo ou programa hospedeiro.",
+                             "Keylogger é o código malicioso que criptografa os arquivos do usuário e exige pagamento para liberá-los.",
+                             "Os computadores que integram uma botnet são, em regra, controlados por seus próprios usuários, que autorizam conscientemente o uso remoto.",
+                             "Cavalo de Troia é um programa que, além de executar as funções para as quais foi aparentemente projetado, executa outras funções, normalmente maliciosas, sem o conhecimento do usuário."
+                         ],
+        "gabarito":  "D",
+        "explicacao":  {
+                           "texto":  "O trojan se disfarça de programa útil e esconde a ação maliciosa.",
+                           "exemplos":  [
+                                            "Cavalo de Troia é um programa que, além de executar as funções para as quais foi aparentemente projetado, executa outras funções, normalmente maliciosas, sem o conhecimento do usuário.",
+                                            "O vírus de computador propaga-se de forma autônoma, sem depender da execução do arquivo ou programa hospedeiro."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Malwares."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "oin-0010",
+        "tema":  "Malwares",
+        "enunciado":  "Acerca de Malwares, assinale o item correto.",
+        "alternativas":  [
+                             "Um worm se propaga automaticamente pelas redes, explorando vulnerabilidades, sem necessidade de se anexar a outros arquivos ou programas.",
+                             "O vírus de computador propaga-se de forma autônoma, sem depender da execução do arquivo ou programa hospedeiro.",
+                             "Keylogger é o código malicioso que criptografa os arquivos do usuário e exige pagamento para liberá-los.",
+                             "Os computadores que integram uma botnet são, em regra, controlados por seus próprios usuários, que autorizam conscientemente o uso remoto."
+                         ],
+        "gabarito":  "A",
+        "explicacao":  {
+                           "texto":  "O worm é autônomo: envia cópias de si mesmo de computador para computador, sem depender de um hospedeiro.",
+                           "exemplos":  [
+                                            "Um worm se propaga automaticamente pelas redes, explorando vulnerabilidades, sem necessidade de se anexar a outros arquivos ou programas.",
+                                            "O vírus de computador propaga-se de forma autônoma, sem depender da execução do arquivo ou programa hospedeiro."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Malwares."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "oin-0011",
+        "tema":  "Malwares",
+        "enunciado":  "Indique a proposição correta sobre Malwares.",
+        "alternativas":  [
+                             "O vírus de computador propaga-se de forma autônoma, sem depender da execução do arquivo ou programa hospedeiro.",
+                             "Ransomware é um tipo de código malicioso que torna inacessíveis os dados armazenados em um equipamento, geralmente por criptografia, e exige pagamento de resgate para restabelecer o acesso.",
+                             "Keylogger é o código malicioso que criptografa os arquivos do usuário e exige pagamento para liberá-los.",
+                             "Os computadores que integram uma botnet são, em regra, controlados por seus próprios usuários, que autorizam conscientemente o uso remoto."
+                         ],
+        "gabarito":  "B",
+        "explicacao":  {
+                           "texto":  "É a definição de ransomware: sequestro de dados mediante criptografia e cobrança de resgate.",
+                           "exemplos":  [
+                                            "Ransomware é um tipo de código malicioso que torna inacessíveis os dados armazenados em um equipamento, geralmente por criptografia, e exige pagamento de resgate para restabelecer o acesso.",
+                                            "O vírus de computador propaga-se de forma autônoma, sem depender da execução do arquivo ou programa hospedeiro."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Malwares."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "oin-0012",
+        "tema":  "Malwares",
+        "enunciado":  "No tema Malwares, qual afirmação está de acordo com a regra?",
+        "alternativas":  [
+                             "O vírus de computador propaga-se de forma autônoma, sem depender da execução do arquivo ou programa hospedeiro.",
+                             "Keylogger é o código malicioso que criptografa os arquivos do usuário e exige pagamento para liberá-los.",
+                             "Spyware é um programa projetado para monitorar as atividades de um sistema e enviar as informações coletadas a terceiros.",
+                             "Os computadores que integram uma botnet são, em regra, controlados por seus próprios usuários, que autorizam conscientemente o uso remoto."
+                         ],
+        "gabarito":  "C",
+        "explicacao":  {
+                           "texto":  "Spyware espiona: coleta e envia dados. Keylogger, screenlogger e adware são espécies de spyware.",
+                           "exemplos":  [
+                                            "Spyware é um programa projetado para monitorar as atividades de um sistema e enviar as informações coletadas a terceiros.",
+                                            "O vírus de computador propaga-se de forma autônoma, sem depender da execução do arquivo ou programa hospedeiro."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Malwares."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "oin-0013",
+        "tema":  "Malwares",
+        "enunciado":  "Assinale a alternativa verdadeira a respeito de Malwares.",
+        "alternativas":  [
+                             "O vírus de computador propaga-se de forma autônoma, sem depender da execução do arquivo ou programa hospedeiro.",
+                             "Keylogger é o código malicioso que criptografa os arquivos do usuário e exige pagamento para liberá-los.",
+                             "Os computadores que integram uma botnet são, em regra, controlados por seus próprios usuários, que autorizam conscientemente o uso remoto.",
+                             "Cavalo de Troia é um programa que, além de executar as funções para as quais foi aparentemente projetado, executa outras funções, normalmente maliciosas, sem o conhecimento do usuário."
+                         ],
+        "gabarito":  "D",
+        "explicacao":  {
+                           "texto":  "O trojan se disfarça de programa útil e esconde a ação maliciosa.",
+                           "exemplos":  [
+                                            "Cavalo de Troia é um programa que, além de executar as funções para as quais foi aparentemente projetado, executa outras funções, normalmente maliciosas, sem o conhecimento do usuário.",
+                                            "O vírus de computador propaga-se de forma autônoma, sem depender da execução do arquivo ou programa hospedeiro."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Malwares."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "oin-0014",
+        "tema":  "Malwares",
+        "enunciado":  "Qual enunciado está correto quanto a Malwares?",
+        "alternativas":  [
+                             "Um worm se propaga automaticamente pelas redes, explorando vulnerabilidades, sem necessidade de se anexar a outros arquivos ou programas.",
+                             "O vírus de computador propaga-se de forma autônoma, sem depender da execução do arquivo ou programa hospedeiro.",
+                             "Keylogger é o código malicioso que criptografa os arquivos do usuário e exige pagamento para liberá-los.",
+                             "Os computadores que integram uma botnet são, em regra, controlados por seus próprios usuários, que autorizam conscientemente o uso remoto."
+                         ],
+        "gabarito":  "A",
+        "explicacao":  {
+                           "texto":  "O worm é autônomo: envia cópias de si mesmo de computador para computador, sem depender de um hospedeiro.",
+                           "exemplos":  [
+                                            "Um worm se propaga automaticamente pelas redes, explorando vulnerabilidades, sem necessidade de se anexar a outros arquivos ou programas.",
+                                            "O vírus de computador propaga-se de forma autônoma, sem depender da execução do arquivo ou programa hospedeiro."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Malwares."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "oin-0015",
+        "tema":  "Malwares",
+        "enunciado":  "Sobre as regras de Malwares, marque a opção certa.",
+        "alternativas":  [
+                             "O vírus de computador propaga-se de forma autônoma, sem depender da execução do arquivo ou programa hospedeiro.",
+                             "Ransomware é um tipo de código malicioso que torna inacessíveis os dados armazenados em um equipamento, geralmente por criptografia, e exige pagamento de resgate para restabelecer o acesso.",
+                             "Keylogger é o código malicioso que criptografa os arquivos do usuário e exige pagamento para liberá-los.",
+                             "Os computadores que integram uma botnet são, em regra, controlados por seus próprios usuários, que autorizam conscientemente o uso remoto."
+                         ],
+        "gabarito":  "B",
+        "explicacao":  {
+                           "texto":  "É a definição de ransomware: sequestro de dados mediante criptografia e cobrança de resgate.",
+                           "exemplos":  [
+                                            "Ransomware é um tipo de código malicioso que torna inacessíveis os dados armazenados em um equipamento, geralmente por criptografia, e exige pagamento de resgate para restabelecer o acesso.",
+                                            "O vírus de computador propaga-se de forma autônoma, sem depender da execução do arquivo ou programa hospedeiro."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Malwares."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "oin-0016",
+        "tema":  "Malwares",
+        "enunciado":  "Em matéria de Malwares, assinale a afirmação correta.",
+        "alternativas":  [
+                             "O vírus de computador propaga-se de forma autônoma, sem depender da execução do arquivo ou programa hospedeiro.",
+                             "Keylogger é o código malicioso que criptografa os arquivos do usuário e exige pagamento para liberá-los.",
+                             "Spyware é um programa projetado para monitorar as atividades de um sistema e enviar as informações coletadas a terceiros.",
+                             "Os computadores que integram uma botnet são, em regra, controlados por seus próprios usuários, que autorizam conscientemente o uso remoto."
+                         ],
+        "gabarito":  "C",
+        "explicacao":  {
+                           "texto":  "Spyware espiona: coleta e envia dados. Keylogger, screenlogger e adware são espécies de spyware.",
+                           "exemplos":  [
+                                            "Spyware é um programa projetado para monitorar as atividades de um sistema e enviar as informações coletadas a terceiros.",
+                                            "O vírus de computador propaga-se de forma autônoma, sem depender da execução do arquivo ou programa hospedeiro."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Malwares."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "oin-0017",
+        "tema":  "Malwares",
+        "enunciado":  "Escolha a alternativa que descreve corretamente Malwares.",
+        "alternativas":  [
+                             "O vírus de computador propaga-se de forma autônoma, sem depender da execução do arquivo ou programa hospedeiro.",
+                             "Keylogger é o código malicioso que criptografa os arquivos do usuário e exige pagamento para liberá-los.",
+                             "Os computadores que integram uma botnet são, em regra, controlados por seus próprios usuários, que autorizam conscientemente o uso remoto.",
+                             "Cavalo de Troia é um programa que, além de executar as funções para as quais foi aparentemente projetado, executa outras funções, normalmente maliciosas, sem o conhecimento do usuário."
+                         ],
+        "gabarito":  "D",
+        "explicacao":  {
+                           "texto":  "O trojan se disfarça de programa útil e esconde a ação maliciosa.",
+                           "exemplos":  [
+                                            "Cavalo de Troia é um programa que, além de executar as funções para as quais foi aparentemente projetado, executa outras funções, normalmente maliciosas, sem o conhecimento do usuário.",
+                                            "O vírus de computador propaga-se de forma autônoma, sem depender da execução do arquivo ou programa hospedeiro."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Malwares."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "oin-0018",
+        "tema":  "Malwares",
+        "enunciado":  "A única afirmação correta sobre Malwares é:",
+        "alternativas":  [
+                             "Um worm se propaga automaticamente pelas redes, explorando vulnerabilidades, sem necessidade de se anexar a outros arquivos ou programas.",
+                             "O vírus de computador propaga-se de forma autônoma, sem depender da execução do arquivo ou programa hospedeiro.",
+                             "Keylogger é o código malicioso que criptografa os arquivos do usuário e exige pagamento para liberá-los.",
+                             "Os computadores que integram uma botnet são, em regra, controlados por seus próprios usuários, que autorizam conscientemente o uso remoto."
+                         ],
+        "gabarito":  "A",
+        "explicacao":  {
+                           "texto":  "O worm é autônomo: envia cópias de si mesmo de computador para computador, sem depender de um hospedeiro.",
+                           "exemplos":  [
+                                            "Um worm se propaga automaticamente pelas redes, explorando vulnerabilidades, sem necessidade de se anexar a outros arquivos ou programas.",
+                                            "O vírus de computador propaga-se de forma autônoma, sem depender da execução do arquivo ou programa hospedeiro."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Malwares."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "oin-0019",
+        "tema":  "Malwares",
+        "enunciado":  "Considerando Malwares, selecione a proposição verdadeira.",
+        "alternativas":  [
+                             "O vírus de computador propaga-se de forma autônoma, sem depender da execução do arquivo ou programa hospedeiro.",
+                             "Ransomware é um tipo de código malicioso que torna inacessíveis os dados armazenados em um equipamento, geralmente por criptografia, e exige pagamento de resgate para restabelecer o acesso.",
+                             "Keylogger é o código malicioso que criptografa os arquivos do usuário e exige pagamento para liberá-los.",
+                             "Os computadores que integram uma botnet são, em regra, controlados por seus próprios usuários, que autorizam conscientemente o uso remoto."
+                         ],
+        "gabarito":  "B",
+        "explicacao":  {
+                           "texto":  "É a definição de ransomware: sequestro de dados mediante criptografia e cobrança de resgate.",
+                           "exemplos":  [
+                                            "Ransomware é um tipo de código malicioso que torna inacessíveis os dados armazenados em um equipamento, geralmente por criptografia, e exige pagamento de resgate para restabelecer o acesso.",
+                                            "O vírus de computador propaga-se de forma autônoma, sem depender da execução do arquivo ou programa hospedeiro."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Malwares."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "oin-0020",
+        "tema":  "Malwares",
+        "enunciado":  "Qual opção corresponde corretamente a Malwares?",
+        "alternativas":  [
+                             "O vírus de computador propaga-se de forma autônoma, sem depender da execução do arquivo ou programa hospedeiro.",
+                             "Keylogger é o código malicioso que criptografa os arquivos do usuário e exige pagamento para liberá-los.",
+                             "Spyware é um programa projetado para monitorar as atividades de um sistema e enviar as informações coletadas a terceiros.",
+                             "Os computadores que integram uma botnet são, em regra, controlados por seus próprios usuários, que autorizam conscientemente o uso remoto."
+                         ],
+        "gabarito":  "C",
+        "explicacao":  {
+                           "texto":  "Spyware espiona: coleta e envia dados. Keylogger, screenlogger e adware são espécies de spyware.",
+                           "exemplos":  [
+                                            "Spyware é um programa projetado para monitorar as atividades de um sistema e enviar as informações coletadas a terceiros.",
+                                            "O vírus de computador propaga-se de forma autônoma, sem depender da execução do arquivo ou programa hospedeiro."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Malwares."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "oin-0021",
+        "tema":  "Malwares",
+        "enunciado":  "A respeito das normas de Malwares, identifique a alternativa correta.",
+        "alternativas":  [
+                             "O vírus de computador propaga-se de forma autônoma, sem depender da execução do arquivo ou programa hospedeiro.",
+                             "Keylogger é o código malicioso que criptografa os arquivos do usuário e exige pagamento para liberá-los.",
+                             "Os computadores que integram uma botnet são, em regra, controlados por seus próprios usuários, que autorizam conscientemente o uso remoto.",
+                             "Cavalo de Troia é um programa que, além de executar as funções para as quais foi aparentemente projetado, executa outras funções, normalmente maliciosas, sem o conhecimento do usuário."
+                         ],
+        "gabarito":  "D",
+        "explicacao":  {
+                           "texto":  "O trojan se disfarça de programa útil e esconde a ação maliciosa.",
+                           "exemplos":  [
+                                            "Cavalo de Troia é um programa que, além de executar as funções para as quais foi aparentemente projetado, executa outras funções, normalmente maliciosas, sem o conhecimento do usuário.",
+                                            "O vírus de computador propaga-se de forma autônoma, sem depender da execução do arquivo ou programa hospedeiro."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Malwares."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "oin-0022",
+        "tema":  "Malwares",
+        "enunciado":  "Marque o enunciado correto sobre Malwares.",
+        "alternativas":  [
+                             "Um worm se propaga automaticamente pelas redes, explorando vulnerabilidades, sem necessidade de se anexar a outros arquivos ou programas.",
+                             "O vírus de computador propaga-se de forma autônoma, sem depender da execução do arquivo ou programa hospedeiro.",
+                             "Keylogger é o código malicioso que criptografa os arquivos do usuário e exige pagamento para liberá-los.",
+                             "Os computadores que integram uma botnet são, em regra, controlados por seus próprios usuários, que autorizam conscientemente o uso remoto."
+                         ],
+        "gabarito":  "A",
+        "explicacao":  {
+                           "texto":  "O worm é autônomo: envia cópias de si mesmo de computador para computador, sem depender de um hospedeiro.",
+                           "exemplos":  [
+                                            "Um worm se propaga automaticamente pelas redes, explorando vulnerabilidades, sem necessidade de se anexar a outros arquivos ou programas.",
+                                            "O vírus de computador propaga-se de forma autônoma, sem depender da execução do arquivo ou programa hospedeiro."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Malwares."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "oin-0023",
+        "tema":  "Malwares",
+        "enunciado":  "Sobre o conteúdo de Malwares, escolha a afirmação verdadeira.",
+        "alternativas":  [
+                             "O vírus de computador propaga-se de forma autônoma, sem depender da execução do arquivo ou programa hospedeiro.",
+                             "Ransomware é um tipo de código malicioso que torna inacessíveis os dados armazenados em um equipamento, geralmente por criptografia, e exige pagamento de resgate para restabelecer o acesso.",
+                             "Keylogger é o código malicioso que criptografa os arquivos do usuário e exige pagamento para liberá-los.",
+                             "Os computadores que integram uma botnet são, em regra, controlados por seus próprios usuários, que autorizam conscientemente o uso remoto."
+                         ],
+        "gabarito":  "B",
+        "explicacao":  {
+                           "texto":  "É a definição de ransomware: sequestro de dados mediante criptografia e cobrança de resgate.",
+                           "exemplos":  [
+                                            "Ransomware é um tipo de código malicioso que torna inacessíveis os dados armazenados em um equipamento, geralmente por criptografia, e exige pagamento de resgate para restabelecer o acesso.",
+                                            "O vírus de computador propaga-se de forma autônoma, sem depender da execução do arquivo ou programa hospedeiro."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Malwares."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "oin-0024",
+        "tema":  "Malwares",
+        "enunciado":  "Indique qual alternativa está correta em Malwares.",
+        "alternativas":  [
+                             "O vírus de computador propaga-se de forma autônoma, sem depender da execução do arquivo ou programa hospedeiro.",
+                             "Keylogger é o código malicioso que criptografa os arquivos do usuário e exige pagamento para liberá-los.",
+                             "Spyware é um programa projetado para monitorar as atividades de um sistema e enviar as informações coletadas a terceiros.",
+                             "Os computadores que integram uma botnet são, em regra, controlados por seus próprios usuários, que autorizam conscientemente o uso remoto."
+                         ],
+        "gabarito":  "C",
+        "explicacao":  {
+                           "texto":  "Spyware espiona: coleta e envia dados. Keylogger, screenlogger e adware são espécies de spyware.",
+                           "exemplos":  [
+                                            "Spyware é um programa projetado para monitorar as atividades de um sistema e enviar as informações coletadas a terceiros.",
+                                            "O vírus de computador propaga-se de forma autônoma, sem depender da execução do arquivo ou programa hospedeiro."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Malwares."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "oin-0025",
+        "tema":  "Malwares",
+        "enunciado":  "Assinale a proposição compatível com Malwares.",
+        "alternativas":  [
+                             "O vírus de computador propaga-se de forma autônoma, sem depender da execução do arquivo ou programa hospedeiro.",
+                             "Keylogger é o código malicioso que criptografa os arquivos do usuário e exige pagamento para liberá-los.",
+                             "Os computadores que integram uma botnet são, em regra, controlados por seus próprios usuários, que autorizam conscientemente o uso remoto.",
+                             "Cavalo de Troia é um programa que, além de executar as funções para as quais foi aparentemente projetado, executa outras funções, normalmente maliciosas, sem o conhecimento do usuário."
+                         ],
+        "gabarito":  "D",
+        "explicacao":  {
+                           "texto":  "O trojan se disfarça de programa útil e esconde a ação maliciosa.",
+                           "exemplos":  [
+                                            "Cavalo de Troia é um programa que, além de executar as funções para as quais foi aparentemente projetado, executa outras funções, normalmente maliciosas, sem o conhecimento do usuário.",
+                                            "O vírus de computador propaga-se de forma autônoma, sem depender da execução do arquivo ou programa hospedeiro."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Malwares."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "oin-0026",
+        "tema":  "Segurança da informação",
+        "enunciado":  "A respeito de Segurança da informação, marque a opção verdadeira.",
+        "alternativas":  [
+                             "Phishing é uma técnica de engenharia social em que o golpista se passa por pessoa ou instituição confiável para induzir a vítima a fornecer dados sensíveis, como senhas e números de cartão.",
+                             "O firewall é um dispositivo ou programa que impede, de forma absoluta, a entrada de qualquer malware no computador.",
+                             "O backup diferencial copia apenas os arquivos alterados desde o último backup incremental.",
+                             "Engenharia social é a técnica que explora vulnerabilidades técnicas de softwares desatualizados para invadir sistemas."
+                         ],
+        "gabarito":  "A",
+        "explicacao":  {
+                           "texto":  "É a definição clássica. O golpe explora a confiança e a distração do usuário, e não uma falha técnica do sistema.",
+                           "exemplos":  [
+                                            "Phishing é uma técnica de engenharia social em que o golpista se passa por pessoa ou instituição confiável para induzir a vítima a fornecer dados sensíveis, como senhas e números de cartão.",
+                                            "O firewall é um dispositivo ou programa que impede, de forma absoluta, a entrada de qualquer malware no computador."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Segurança da informação."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "oin-0027",
+        "tema":  "Segurança da informação",
+        "enunciado":  "Qual alternativa apresenta informação correta sobre Segurança da informação?",
+        "alternativas":  [
+                             "Anexos de e-mail são sempre seguros quando o remetente parece conhecido, porque o endereço do remetente não pode ser falsificado.",
+                             "O backup incremental copia apenas os arquivos criados ou alterados desde o último backup, seja ele completo ou incremental.",
+                             "Usados juntos, senha e PIN configuram autenticação de dois fatores, por serem dois segredos distintos.",
+                             "Phishing é um tipo de vírus que se replica anexando-se a arquivos executáveis."
+                         ],
+        "gabarito":  "B",
+        "explicacao":  {
+                           "texto":  "O incremental é o mais rápido, mas a restauração exige o completo e todos os incrementais seguintes.",
+                           "exemplos":  [
+                                            "O backup incremental copia apenas os arquivos criados ou alterados desde o último backup, seja ele completo ou incremental.",
+                                            "Anexos de e-mail são sempre seguros quando o remetente parece conhecido, porque o endereço do remetente não pode ser falsificado."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Segurança da informação."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "oin-0028",
+        "tema":  "Segurança da informação",
+        "enunciado":  "Em relação a Segurança da informação, escolha a afirmação correta.",
+        "alternativas":  [
+                             "O firewall é um dispositivo ou programa que impede, de forma absoluta, a entrada de qualquer malware no computador.",
+                             "O backup diferencial copia apenas os arquivos alterados desde o último backup incremental.",
+                             "A autenticação em dois fatores combina fatores de categorias diferentes, como algo que o usuário sabe e algo que ele possui.",
+                             "Engenharia social é a técnica que explora vulnerabilidades técnicas de softwares desatualizados para invadir sistemas."
+                         ],
+        "gabarito":  "C",
+        "explicacao":  {
+                           "texto":  "As categorias são conhecimento, posse e característica física.",
+                           "exemplos":  [
+                                            "A autenticação em dois fatores combina fatores de categorias diferentes, como algo que o usuário sabe e algo que ele possui.",
+                                            "O firewall é um dispositivo ou programa que impede, de forma absoluta, a entrada de qualquer malware no computador."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Segurança da informação."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "oin-0029",
+        "tema":  "Segurança da informação",
+        "enunciado":  "Acerca de Segurança da informação, assinale o item correto.",
+        "alternativas":  [
+                             "Anexos de e-mail são sempre seguros quando o remetente parece conhecido, porque o endereço do remetente não pode ser falsificado.",
+                             "Usados juntos, senha e PIN configuram autenticação de dois fatores, por serem dois segredos distintos.",
+                             "Phishing é um tipo de vírus que se replica anexando-se a arquivos executáveis.",
+                             "O firewall controla o tráfego de rede com base em regras, mas não substitui o antivírus na detecção de arquivos maliciosos."
+                         ],
+        "gabarito":  "D",
+        "explicacao":  {
+                           "texto":  "Firewall e antivírus têm funções complementares.",
+                           "exemplos":  [
+                                            "O firewall controla o tráfego de rede com base em regras, mas não substitui o antivírus na detecção de arquivos maliciosos.",
+                                            "Anexos de e-mail são sempre seguros quando o remetente parece conhecido, porque o endereço do remetente não pode ser falsificado."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Segurança da informação."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "oin-0030",
+        "tema":  "Segurança da informação",
+        "enunciado":  "Indique a proposição correta sobre Segurança da informação.",
+        "alternativas":  [
+                             "A engenharia social explora a confiança e o descuido das pessoas para obter informações, sem depender necessariamente de falhas técnicas do sistema.",
+                             "O firewall é um dispositivo ou programa que impede, de forma absoluta, a entrada de qualquer malware no computador.",
+                             "O backup diferencial copia apenas os arquivos alterados desde o último backup incremental.",
+                             "Engenharia social é a técnica que explora vulnerabilidades técnicas de softwares desatualizados para invadir sistemas."
+                         ],
+        "gabarito":  "A",
+        "explicacao":  {
+                           "texto":  "O alvo é a pessoa, não o software.",
+                           "exemplos":  [
+                                            "A engenharia social explora a confiança e o descuido das pessoas para obter informações, sem depender necessariamente de falhas técnicas do sistema.",
+                                            "O firewall é um dispositivo ou programa que impede, de forma absoluta, a entrada de qualquer malware no computador."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Segurança da informação."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "oin-0031",
+        "tema":  "Segurança da informação",
+        "enunciado":  "No tema Segurança da informação, qual afirmação está de acordo com a regra?",
+        "alternativas":  [
+                             "Anexos de e-mail são sempre seguros quando o remetente parece conhecido, porque o endereço do remetente não pode ser falsificado.",
+                             "Phishing é uma técnica de engenharia social em que o golpista se passa por pessoa ou instituição confiável para induzir a vítima a fornecer dados sensíveis, como senhas e números de cartão.",
+                             "Usados juntos, senha e PIN configuram autenticação de dois fatores, por serem dois segredos distintos.",
+                             "Phishing é um tipo de vírus que se replica anexando-se a arquivos executáveis."
+                         ],
+        "gabarito":  "B",
+        "explicacao":  {
+                           "texto":  "É a definição clássica. O golpe explora a confiança e a distração do usuário, e não uma falha técnica do sistema.",
+                           "exemplos":  [
+                                            "Phishing é uma técnica de engenharia social em que o golpista se passa por pessoa ou instituição confiável para induzir a vítima a fornecer dados sensíveis, como senhas e números de cartão.",
+                                            "Anexos de e-mail são sempre seguros quando o remetente parece conhecido, porque o endereço do remetente não pode ser falsificado."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Segurança da informação."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "oin-0032",
+        "tema":  "Segurança da informação",
+        "enunciado":  "Assinale a alternativa verdadeira a respeito de Segurança da informação.",
+        "alternativas":  [
+                             "O firewall é um dispositivo ou programa que impede, de forma absoluta, a entrada de qualquer malware no computador.",
+                             "O backup diferencial copia apenas os arquivos alterados desde o último backup incremental.",
+                             "O backup incremental copia apenas os arquivos criados ou alterados desde o último backup, seja ele completo ou incremental.",
+                             "Engenharia social é a técnica que explora vulnerabilidades técnicas de softwares desatualizados para invadir sistemas."
+                         ],
+        "gabarito":  "C",
+        "explicacao":  {
+                           "texto":  "O incremental é o mais rápido, mas a restauração exige o completo e todos os incrementais seguintes.",
+                           "exemplos":  [
+                                            "O backup incremental copia apenas os arquivos criados ou alterados desde o último backup, seja ele completo ou incremental.",
+                                            "O firewall é um dispositivo ou programa que impede, de forma absoluta, a entrada de qualquer malware no computador."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Segurança da informação."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "oin-0033",
+        "tema":  "Segurança da informação",
+        "enunciado":  "Qual enunciado está correto quanto a Segurança da informação?",
+        "alternativas":  [
+                             "Anexos de e-mail são sempre seguros quando o remetente parece conhecido, porque o endereço do remetente não pode ser falsificado.",
+                             "Usados juntos, senha e PIN configuram autenticação de dois fatores, por serem dois segredos distintos.",
+                             "Phishing é um tipo de vírus que se replica anexando-se a arquivos executáveis.",
+                             "A autenticação em dois fatores combina fatores de categorias diferentes, como algo que o usuário sabe e algo que ele possui."
+                         ],
+        "gabarito":  "D",
+        "explicacao":  {
+                           "texto":  "As categorias são conhecimento, posse e característica física.",
+                           "exemplos":  [
+                                            "A autenticação em dois fatores combina fatores de categorias diferentes, como algo que o usuário sabe e algo que ele possui.",
+                                            "Anexos de e-mail são sempre seguros quando o remetente parece conhecido, porque o endereço do remetente não pode ser falsificado."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Segurança da informação."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "oin-0034",
+        "tema":  "Segurança da informação",
+        "enunciado":  "Sobre as regras de Segurança da informação, marque a opção certa.",
+        "alternativas":  [
+                             "O firewall controla o tráfego de rede com base em regras, mas não substitui o antivírus na detecção de arquivos maliciosos.",
+                             "O firewall é um dispositivo ou programa que impede, de forma absoluta, a entrada de qualquer malware no computador.",
+                             "O backup diferencial copia apenas os arquivos alterados desde o último backup incremental.",
+                             "Engenharia social é a técnica que explora vulnerabilidades técnicas de softwares desatualizados para invadir sistemas."
+                         ],
+        "gabarito":  "A",
+        "explicacao":  {
+                           "texto":  "Firewall e antivírus têm funções complementares.",
+                           "exemplos":  [
+                                            "O firewall controla o tráfego de rede com base em regras, mas não substitui o antivírus na detecção de arquivos maliciosos.",
+                                            "O firewall é um dispositivo ou programa que impede, de forma absoluta, a entrada de qualquer malware no computador."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Segurança da informação."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "oin-0035",
+        "tema":  "Segurança da informação",
+        "enunciado":  "Em matéria de Segurança da informação, assinale a afirmação correta.",
+        "alternativas":  [
+                             "Anexos de e-mail são sempre seguros quando o remetente parece conhecido, porque o endereço do remetente não pode ser falsificado.",
+                             "A engenharia social explora a confiança e o descuido das pessoas para obter informações, sem depender necessariamente de falhas técnicas do sistema.",
+                             "Usados juntos, senha e PIN configuram autenticação de dois fatores, por serem dois segredos distintos.",
+                             "Phishing é um tipo de vírus que se replica anexando-se a arquivos executáveis."
+                         ],
+        "gabarito":  "B",
+        "explicacao":  {
+                           "texto":  "O alvo é a pessoa, não o software.",
+                           "exemplos":  [
+                                            "A engenharia social explora a confiança e o descuido das pessoas para obter informações, sem depender necessariamente de falhas técnicas do sistema.",
+                                            "Anexos de e-mail são sempre seguros quando o remetente parece conhecido, porque o endereço do remetente não pode ser falsificado."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Segurança da informação."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "oin-0036",
+        "tema":  "Segurança da informação",
+        "enunciado":  "Escolha a alternativa que descreve corretamente Segurança da informação.",
+        "alternativas":  [
+                             "O firewall é um dispositivo ou programa que impede, de forma absoluta, a entrada de qualquer malware no computador.",
+                             "O backup diferencial copia apenas os arquivos alterados desde o último backup incremental.",
+                             "Phishing é uma técnica de engenharia social em que o golpista se passa por pessoa ou instituição confiável para induzir a vítima a fornecer dados sensíveis, como senhas e números de cartão.",
+                             "Engenharia social é a técnica que explora vulnerabilidades técnicas de softwares desatualizados para invadir sistemas."
+                         ],
+        "gabarito":  "C",
+        "explicacao":  {
+                           "texto":  "É a definição clássica. O golpe explora a confiança e a distração do usuário, e não uma falha técnica do sistema.",
+                           "exemplos":  [
+                                            "Phishing é uma técnica de engenharia social em que o golpista se passa por pessoa ou instituição confiável para induzir a vítima a fornecer dados sensíveis, como senhas e números de cartão.",
+                                            "O firewall é um dispositivo ou programa que impede, de forma absoluta, a entrada de qualquer malware no computador."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Segurança da informação."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "oin-0037",
+        "tema":  "Segurança da informação",
+        "enunciado":  "A única afirmação correta sobre Segurança da informação é:",
+        "alternativas":  [
+                             "Anexos de e-mail são sempre seguros quando o remetente parece conhecido, porque o endereço do remetente não pode ser falsificado.",
+                             "Usados juntos, senha e PIN configuram autenticação de dois fatores, por serem dois segredos distintos.",
+                             "Phishing é um tipo de vírus que se replica anexando-se a arquivos executáveis.",
+                             "O backup incremental copia apenas os arquivos criados ou alterados desde o último backup, seja ele completo ou incremental."
+                         ],
+        "gabarito":  "D",
+        "explicacao":  {
+                           "texto":  "O incremental é o mais rápido, mas a restauração exige o completo e todos os incrementais seguintes.",
+                           "exemplos":  [
+                                            "O backup incremental copia apenas os arquivos criados ou alterados desde o último backup, seja ele completo ou incremental.",
+                                            "Anexos de e-mail são sempre seguros quando o remetente parece conhecido, porque o endereço do remetente não pode ser falsificado."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Segurança da informação."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "oin-0038",
+        "tema":  "Segurança da informação",
+        "enunciado":  "Considerando Segurança da informação, selecione a proposição verdadeira.",
+        "alternativas":  [
+                             "A autenticação em dois fatores combina fatores de categorias diferentes, como algo que o usuário sabe e algo que ele possui.",
+                             "O firewall é um dispositivo ou programa que impede, de forma absoluta, a entrada de qualquer malware no computador.",
+                             "O backup diferencial copia apenas os arquivos alterados desde o último backup incremental.",
+                             "Engenharia social é a técnica que explora vulnerabilidades técnicas de softwares desatualizados para invadir sistemas."
+                         ],
+        "gabarito":  "A",
+        "explicacao":  {
+                           "texto":  "As categorias são conhecimento, posse e característica física.",
+                           "exemplos":  [
+                                            "A autenticação em dois fatores combina fatores de categorias diferentes, como algo que o usuário sabe e algo que ele possui.",
+                                            "O firewall é um dispositivo ou programa que impede, de forma absoluta, a entrada de qualquer malware no computador."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Segurança da informação."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "oin-0039",
+        "tema":  "Segurança da informação",
+        "enunciado":  "Qual opção corresponde corretamente a Segurança da informação?",
+        "alternativas":  [
+                             "Anexos de e-mail são sempre seguros quando o remetente parece conhecido, porque o endereço do remetente não pode ser falsificado.",
+                             "O firewall controla o tráfego de rede com base em regras, mas não substitui o antivírus na detecção de arquivos maliciosos.",
+                             "Usados juntos, senha e PIN configuram autenticação de dois fatores, por serem dois segredos distintos.",
+                             "Phishing é um tipo de vírus que se replica anexando-se a arquivos executáveis."
+                         ],
+        "gabarito":  "B",
+        "explicacao":  {
+                           "texto":  "Firewall e antivírus têm funções complementares.",
+                           "exemplos":  [
+                                            "O firewall controla o tráfego de rede com base em regras, mas não substitui o antivírus na detecção de arquivos maliciosos.",
+                                            "Anexos de e-mail são sempre seguros quando o remetente parece conhecido, porque o endereço do remetente não pode ser falsificado."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Segurança da informação."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "oin-0040",
+        "tema":  "Segurança da informação",
+        "enunciado":  "A respeito das normas de Segurança da informação, identifique a alternativa correta.",
+        "alternativas":  [
+                             "O firewall é um dispositivo ou programa que impede, de forma absoluta, a entrada de qualquer malware no computador.",
+                             "O backup diferencial copia apenas os arquivos alterados desde o último backup incremental.",
+                             "A engenharia social explora a confiança e o descuido das pessoas para obter informações, sem depender necessariamente de falhas técnicas do sistema.",
+                             "Engenharia social é a técnica que explora vulnerabilidades técnicas de softwares desatualizados para invadir sistemas."
+                         ],
+        "gabarito":  "C",
+        "explicacao":  {
+                           "texto":  "O alvo é a pessoa, não o software.",
+                           "exemplos":  [
+                                            "A engenharia social explora a confiança e o descuido das pessoas para obter informações, sem depender necessariamente de falhas técnicas do sistema.",
+                                            "O firewall é um dispositivo ou programa que impede, de forma absoluta, a entrada de qualquer malware no computador."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Segurança da informação."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "oin-0041",
+        "tema":  "Segurança da informação",
+        "enunciado":  "Marque o enunciado correto sobre Segurança da informação.",
+        "alternativas":  [
+                             "Anexos de e-mail são sempre seguros quando o remetente parece conhecido, porque o endereço do remetente não pode ser falsificado.",
+                             "Usados juntos, senha e PIN configuram autenticação de dois fatores, por serem dois segredos distintos.",
+                             "Phishing é um tipo de vírus que se replica anexando-se a arquivos executáveis.",
+                             "Phishing é uma técnica de engenharia social em que o golpista se passa por pessoa ou instituição confiável para induzir a vítima a fornecer dados sensíveis, como senhas e números de cartão."
+                         ],
+        "gabarito":  "D",
+        "explicacao":  {
+                           "texto":  "É a definição clássica. O golpe explora a confiança e a distração do usuário, e não uma falha técnica do sistema.",
+                           "exemplos":  [
+                                            "Phishing é uma técnica de engenharia social em que o golpista se passa por pessoa ou instituição confiável para induzir a vítima a fornecer dados sensíveis, como senhas e números de cartão.",
+                                            "Anexos de e-mail são sempre seguros quando o remetente parece conhecido, porque o endereço do remetente não pode ser falsificado."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Segurança da informação."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "oin-0042",
+        "tema":  "Segurança da informação",
+        "enunciado":  "Sobre o conteúdo de Segurança da informação, escolha a afirmação verdadeira.",
+        "alternativas":  [
+                             "O backup incremental copia apenas os arquivos criados ou alterados desde o último backup, seja ele completo ou incremental.",
+                             "O firewall é um dispositivo ou programa que impede, de forma absoluta, a entrada de qualquer malware no computador.",
+                             "O backup diferencial copia apenas os arquivos alterados desde o último backup incremental.",
+                             "Engenharia social é a técnica que explora vulnerabilidades técnicas de softwares desatualizados para invadir sistemas."
+                         ],
+        "gabarito":  "A",
+        "explicacao":  {
+                           "texto":  "O incremental é o mais rápido, mas a restauração exige o completo e todos os incrementais seguintes.",
+                           "exemplos":  [
+                                            "O backup incremental copia apenas os arquivos criados ou alterados desde o último backup, seja ele completo ou incremental.",
+                                            "O firewall é um dispositivo ou programa que impede, de forma absoluta, a entrada de qualquer malware no computador."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Segurança da informação."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "oin-0043",
+        "tema":  "Segurança da informação",
+        "enunciado":  "Indique qual alternativa está correta em Segurança da informação.",
+        "alternativas":  [
+                             "Anexos de e-mail são sempre seguros quando o remetente parece conhecido, porque o endereço do remetente não pode ser falsificado.",
+                             "A autenticação em dois fatores combina fatores de categorias diferentes, como algo que o usuário sabe e algo que ele possui.",
+                             "Usados juntos, senha e PIN configuram autenticação de dois fatores, por serem dois segredos distintos.",
+                             "Phishing é um tipo de vírus que se replica anexando-se a arquivos executáveis."
+                         ],
+        "gabarito":  "B",
+        "explicacao":  {
+                           "texto":  "As categorias são conhecimento, posse e característica física.",
+                           "exemplos":  [
+                                            "A autenticação em dois fatores combina fatores de categorias diferentes, como algo que o usuário sabe e algo que ele possui.",
+                                            "Anexos de e-mail são sempre seguros quando o remetente parece conhecido, porque o endereço do remetente não pode ser falsificado."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Segurança da informação."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "oin-0044",
+        "tema":  "Segurança da informação",
+        "enunciado":  "Assinale a proposição compatível com Segurança da informação.",
+        "alternativas":  [
+                             "O firewall é um dispositivo ou programa que impede, de forma absoluta, a entrada de qualquer malware no computador.",
+                             "O backup diferencial copia apenas os arquivos alterados desde o último backup incremental.",
+                             "O firewall controla o tráfego de rede com base em regras, mas não substitui o antivírus na detecção de arquivos maliciosos.",
+                             "Engenharia social é a técnica que explora vulnerabilidades técnicas de softwares desatualizados para invadir sistemas."
+                         ],
+        "gabarito":  "C",
+        "explicacao":  {
+                           "texto":  "Firewall e antivírus têm funções complementares.",
+                           "exemplos":  [
+                                            "O firewall controla o tráfego de rede com base em regras, mas não substitui o antivírus na detecção de arquivos maliciosos.",
+                                            "O firewall é um dispositivo ou programa que impede, de forma absoluta, a entrada de qualquer malware no computador."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Segurança da informação."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "oin-0045",
+        "tema":  "Segurança da informação",
+        "enunciado":  "Sobre Segurança da informação, assinale a afirmativa correta.",
+        "alternativas":  [
+                             "Anexos de e-mail são sempre seguros quando o remetente parece conhecido, porque o endereço do remetente não pode ser falsificado.",
+                             "Usados juntos, senha e PIN configuram autenticação de dois fatores, por serem dois segredos distintos.",
+                             "Phishing é um tipo de vírus que se replica anexando-se a arquivos executáveis.",
+                             "A engenharia social explora a confiança e o descuido das pessoas para obter informações, sem depender necessariamente de falhas técnicas do sistema."
+                         ],
+        "gabarito":  "D",
+        "explicacao":  {
+                           "texto":  "O alvo é a pessoa, não o software.",
+                           "exemplos":  [
+                                            "A engenharia social explora a confiança e o descuido das pessoas para obter informações, sem depender necessariamente de falhas técnicas do sistema.",
+                                            "Anexos de e-mail são sempre seguros quando o remetente parece conhecido, porque o endereço do remetente não pode ser falsificado."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Segurança da informação."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "oin-0046",
+        "tema":  "Planilhas",
+        "enunciado":  "Qual alternativa apresenta informação correta sobre Planilhas?",
+        "alternativas":  [
+                             "No Excel em português, a fórmula =SE(A1\u003e=7;\"Aprovado\";\"Reprovado\") retorna Aprovado quando o valor de A1 for igual a 7.",
+                             "Em uma planilha do Microsoft Excel em português, a fórmula =SOMA(A1:A4) soma apenas os valores das células A1 e A4.",
+                             "No Excel, ao copiar a fórmula =A1+B1 da célula C1 para a célula D2, ela permanecerá =A1+B1.",
+                             "Se a célula A1 contiver o valor 7, a fórmula =SE(A1\u003e7;\"Aprovado\";\"Reprovado\") retornará Aprovado."
+                         ],
+        "gabarito":  "A",
+        "explicacao":  {
+                           "texto":  "O operador \u003e= inclui o próprio 7, então o teste é verdadeiro e retorna o primeiro valor.",
+                           "exemplos":  [
+                                            "No Excel em português, a fórmula =SE(A1\u003e=7;\"Aprovado\";\"Reprovado\") retorna Aprovado quando o valor de A1 for igual a 7.",
+                                            "Em uma planilha do Microsoft Excel em português, a fórmula =SOMA(A1:A4) soma apenas os valores das células A1 e A4."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Planilhas."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "oin-0047",
+        "tema":  "Planilhas",
+        "enunciado":  "Em relação a Planilhas, escolha a afirmação correta.",
+        "alternativas":  [
+                             "A função PROCV procura um valor na primeira linha de uma tabela e retorna um valor da mesma coluna.",
+                             "No Excel, ao copiar a fórmula =$A$1*B1 da célula C1 para a célula C2, ela se torna =$A$1*B2.",
+                             "No LibreOffice Calc, as fórmulas devem começar obrigatoriamente com o sinal @.",
+                             "Em uma planilha do Microsoft Excel em português, a fórmula =SOMA(A1:A4) soma apenas os valores das células A1 e A4."
+                         ],
+        "gabarito":  "B",
+        "explicacao":  {
+                           "texto":  "O cifrão fixa linha e coluna de $A$1; a referência relativa B1 avança uma linha.",
+                           "exemplos":  [
+                                            "No Excel, ao copiar a fórmula =$A$1*B1 da célula C1 para a célula C2, ela se torna =$A$1*B2.",
+                                            "A função PROCV procura um valor na primeira linha de uma tabela e retorna um valor da mesma coluna."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Planilhas."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "oin-0048",
+        "tema":  "Planilhas",
+        "enunciado":  "Acerca de Planilhas, assinale o item correto.",
+        "alternativas":  [
+                             "No Excel, ao copiar a fórmula =A1+B1 da célula C1 para a célula D2, ela permanecerá =A1+B1.",
+                             "Se a célula A1 contiver o valor 7, a fórmula =SE(A1\u003e7;\"Aprovado\";\"Reprovado\") retornará Aprovado.",
+                             "No Excel, a função =MÉDIA(A1:A4) ignora as células vazias do intervalo no cálculo.",
+                             "A função PROCV procura um valor na primeira linha de uma tabela e retorna um valor da mesma coluna."
+                         ],
+        "gabarito":  "C",
+        "explicacao":  {
+                           "texto":  "Células vazias e com texto são ignoradas; células com zero entram na média.",
+                           "exemplos":  [
+                                            "No Excel, a função =MÉDIA(A1:A4) ignora as células vazias do intervalo no cálculo.",
+                                            "No Excel, ao copiar a fórmula =A1+B1 da célula C1 para a célula D2, ela permanecerá =A1+B1."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Planilhas."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "oin-0049",
+        "tema":  "Planilhas",
+        "enunciado":  "Indique a proposição correta sobre Planilhas.",
+        "alternativas":  [
+                             "No LibreOffice Calc, as fórmulas devem começar obrigatoriamente com o sinal @.",
+                             "Em uma planilha do Microsoft Excel em português, a fórmula =SOMA(A1:A4) soma apenas os valores das células A1 e A4.",
+                             "No Excel, ao copiar a fórmula =A1+B1 da célula C1 para a célula D2, ela permanecerá =A1+B1.",
+                             "A fórmula =CONT.SE(A1:A10;\"\u003e5\") conta as células do intervalo cujo valor é maior que 5."
+                         ],
+        "gabarito":  "D",
+        "explicacao":  {
+                           "texto":  "CONT.SE conta as células que atendem ao critério.",
+                           "exemplos":  [
+                                            "A fórmula =CONT.SE(A1:A10;\"\u003e5\") conta as células do intervalo cujo valor é maior que 5.",
+                                            "No LibreOffice Calc, as fórmulas devem começar obrigatoriamente com o sinal @."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Planilhas."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "oin-0050",
+        "tema":  "Planilhas",
+        "enunciado":  "No tema Planilhas, qual afirmação está de acordo com a regra?",
+        "alternativas":  [
+                             "No Excel, a divisão de um número por zero gera o erro #DIV/0!.",
+                             "Se a célula A1 contiver o valor 7, a fórmula =SE(A1\u003e7;\"Aprovado\";\"Reprovado\") retornará Aprovado.",
+                             "A função PROCV procura um valor na primeira linha de uma tabela e retorna um valor da mesma coluna.",
+                             "No LibreOffice Calc, as fórmulas devem começar obrigatoriamente com o sinal @."
+                         ],
+        "gabarito":  "A",
+        "explicacao":  {
+                           "texto":  "É a mensagem padrão para divisão por zero ou por célula vazia.",
+                           "exemplos":  [
+                                            "No Excel, a divisão de um número por zero gera o erro #DIV/0!.",
+                                            "Se a célula A1 contiver o valor 7, a fórmula =SE(A1\u003e7;\"Aprovado\";\"Reprovado\") retornará Aprovado."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Planilhas."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "oin-0051",
+        "tema":  "Planilhas",
+        "enunciado":  "Assinale a alternativa verdadeira a respeito de Planilhas.",
+        "alternativas":  [
+                             "Em uma planilha do Microsoft Excel em português, a fórmula =SOMA(A1:A4) soma apenas os valores das células A1 e A4.",
+                             "No Excel em português, a fórmula =SE(A1\u003e=7;\"Aprovado\";\"Reprovado\") retorna Aprovado quando o valor de A1 for igual a 7.",
+                             "No Excel, ao copiar a fórmula =A1+B1 da célula C1 para a célula D2, ela permanecerá =A1+B1.",
+                             "Se a célula A1 contiver o valor 7, a fórmula =SE(A1\u003e7;\"Aprovado\";\"Reprovado\") retornará Aprovado."
+                         ],
+        "gabarito":  "B",
+        "explicacao":  {
+                           "texto":  "O operador \u003e= inclui o próprio 7, então o teste é verdadeiro e retorna o primeiro valor.",
+                           "exemplos":  [
+                                            "No Excel em português, a fórmula =SE(A1\u003e=7;\"Aprovado\";\"Reprovado\") retorna Aprovado quando o valor de A1 for igual a 7.",
+                                            "Em uma planilha do Microsoft Excel em português, a fórmula =SOMA(A1:A4) soma apenas os valores das células A1 e A4."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Planilhas."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "oin-0052",
+        "tema":  "Planilhas",
+        "enunciado":  "Qual enunciado está correto quanto a Planilhas?",
+        "alternativas":  [
+                             "A função PROCV procura um valor na primeira linha de uma tabela e retorna um valor da mesma coluna.",
+                             "No LibreOffice Calc, as fórmulas devem começar obrigatoriamente com o sinal @.",
+                             "No Excel, ao copiar a fórmula =$A$1*B1 da célula C1 para a célula C2, ela se torna =$A$1*B2.",
+                             "Em uma planilha do Microsoft Excel em português, a fórmula =SOMA(A1:A4) soma apenas os valores das células A1 e A4."
+                         ],
+        "gabarito":  "C",
+        "explicacao":  {
+                           "texto":  "O cifrão fixa linha e coluna de $A$1; a referência relativa B1 avança uma linha.",
+                           "exemplos":  [
+                                            "No Excel, ao copiar a fórmula =$A$1*B1 da célula C1 para a célula C2, ela se torna =$A$1*B2.",
+                                            "A função PROCV procura um valor na primeira linha de uma tabela e retorna um valor da mesma coluna."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Planilhas."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "oin-0053",
+        "tema":  "Planilhas",
+        "enunciado":  "Sobre as regras de Planilhas, marque a opção certa.",
+        "alternativas":  [
+                             "No Excel, ao copiar a fórmula =A1+B1 da célula C1 para a célula D2, ela permanecerá =A1+B1.",
+                             "Se a célula A1 contiver o valor 7, a fórmula =SE(A1\u003e7;\"Aprovado\";\"Reprovado\") retornará Aprovado.",
+                             "A função PROCV procura um valor na primeira linha de uma tabela e retorna um valor da mesma coluna.",
+                             "No Excel, a função =MÉDIA(A1:A4) ignora as células vazias do intervalo no cálculo."
+                         ],
+        "gabarito":  "D",
+        "explicacao":  {
+                           "texto":  "Células vazias e com texto são ignoradas; células com zero entram na média.",
+                           "exemplos":  [
+                                            "No Excel, a função =MÉDIA(A1:A4) ignora as células vazias do intervalo no cálculo.",
+                                            "No Excel, ao copiar a fórmula =A1+B1 da célula C1 para a célula D2, ela permanecerá =A1+B1."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Planilhas."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "oin-0054",
+        "tema":  "Planilhas",
+        "enunciado":  "Em matéria de Planilhas, assinale a afirmação correta.",
+        "alternativas":  [
+                             "A fórmula =CONT.SE(A1:A10;\"\u003e5\") conta as células do intervalo cujo valor é maior que 5.",
+                             "No LibreOffice Calc, as fórmulas devem começar obrigatoriamente com o sinal @.",
+                             "Em uma planilha do Microsoft Excel em português, a fórmula =SOMA(A1:A4) soma apenas os valores das células A1 e A4.",
+                             "No Excel, ao copiar a fórmula =A1+B1 da célula C1 para a célula D2, ela permanecerá =A1+B1."
+                         ],
+        "gabarito":  "A",
+        "explicacao":  {
+                           "texto":  "CONT.SE conta as células que atendem ao critério.",
+                           "exemplos":  [
+                                            "A fórmula =CONT.SE(A1:A10;\"\u003e5\") conta as células do intervalo cujo valor é maior que 5.",
+                                            "No LibreOffice Calc, as fórmulas devem começar obrigatoriamente com o sinal @."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Planilhas."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "oin-0055",
+        "tema":  "Planilhas",
+        "enunciado":  "Escolha a alternativa que descreve corretamente Planilhas.",
+        "alternativas":  [
+                             "Se a célula A1 contiver o valor 7, a fórmula =SE(A1\u003e7;\"Aprovado\";\"Reprovado\") retornará Aprovado.",
+                             "No Excel, a divisão de um número por zero gera o erro #DIV/0!.",
+                             "A função PROCV procura um valor na primeira linha de uma tabela e retorna um valor da mesma coluna.",
+                             "No LibreOffice Calc, as fórmulas devem começar obrigatoriamente com o sinal @."
+                         ],
+        "gabarito":  "B",
+        "explicacao":  {
+                           "texto":  "É a mensagem padrão para divisão por zero ou por célula vazia.",
+                           "exemplos":  [
+                                            "No Excel, a divisão de um número por zero gera o erro #DIV/0!.",
+                                            "Se a célula A1 contiver o valor 7, a fórmula =SE(A1\u003e7;\"Aprovado\";\"Reprovado\") retornará Aprovado."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Planilhas."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "oin-0056",
+        "tema":  "Planilhas",
+        "enunciado":  "A única afirmação correta sobre Planilhas é:",
+        "alternativas":  [
+                             "Em uma planilha do Microsoft Excel em português, a fórmula =SOMA(A1:A4) soma apenas os valores das células A1 e A4.",
+                             "No Excel, ao copiar a fórmula =A1+B1 da célula C1 para a célula D2, ela permanecerá =A1+B1.",
+                             "No Excel em português, a fórmula =SE(A1\u003e=7;\"Aprovado\";\"Reprovado\") retorna Aprovado quando o valor de A1 for igual a 7.",
+                             "Se a célula A1 contiver o valor 7, a fórmula =SE(A1\u003e7;\"Aprovado\";\"Reprovado\") retornará Aprovado."
+                         ],
+        "gabarito":  "C",
+        "explicacao":  {
+                           "texto":  "O operador \u003e= inclui o próprio 7, então o teste é verdadeiro e retorna o primeiro valor.",
+                           "exemplos":  [
+                                            "No Excel em português, a fórmula =SE(A1\u003e=7;\"Aprovado\";\"Reprovado\") retorna Aprovado quando o valor de A1 for igual a 7.",
+                                            "Em uma planilha do Microsoft Excel em português, a fórmula =SOMA(A1:A4) soma apenas os valores das células A1 e A4."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Planilhas."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "oin-0057",
+        "tema":  "Planilhas",
+        "enunciado":  "Considerando Planilhas, selecione a proposição verdadeira.",
+        "alternativas":  [
+                             "A função PROCV procura um valor na primeira linha de uma tabela e retorna um valor da mesma coluna.",
+                             "No LibreOffice Calc, as fórmulas devem começar obrigatoriamente com o sinal @.",
+                             "Em uma planilha do Microsoft Excel em português, a fórmula =SOMA(A1:A4) soma apenas os valores das células A1 e A4.",
+                             "No Excel, ao copiar a fórmula =$A$1*B1 da célula C1 para a célula C2, ela se torna =$A$1*B2."
+                         ],
+        "gabarito":  "D",
+        "explicacao":  {
+                           "texto":  "O cifrão fixa linha e coluna de $A$1; a referência relativa B1 avança uma linha.",
+                           "exemplos":  [
+                                            "No Excel, ao copiar a fórmula =$A$1*B1 da célula C1 para a célula C2, ela se torna =$A$1*B2.",
+                                            "A função PROCV procura um valor na primeira linha de uma tabela e retorna um valor da mesma coluna."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Planilhas."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "oin-0058",
+        "tema":  "Planilhas",
+        "enunciado":  "Qual opção corresponde corretamente a Planilhas?",
+        "alternativas":  [
+                             "No Excel, a função =MÉDIA(A1:A4) ignora as células vazias do intervalo no cálculo.",
+                             "No Excel, ao copiar a fórmula =A1+B1 da célula C1 para a célula D2, ela permanecerá =A1+B1.",
+                             "Se a célula A1 contiver o valor 7, a fórmula =SE(A1\u003e7;\"Aprovado\";\"Reprovado\") retornará Aprovado.",
+                             "A função PROCV procura um valor na primeira linha de uma tabela e retorna um valor da mesma coluna."
+                         ],
+        "gabarito":  "A",
+        "explicacao":  {
+                           "texto":  "Células vazias e com texto são ignoradas; células com zero entram na média.",
+                           "exemplos":  [
+                                            "No Excel, a função =MÉDIA(A1:A4) ignora as células vazias do intervalo no cálculo.",
+                                            "No Excel, ao copiar a fórmula =A1+B1 da célula C1 para a célula D2, ela permanecerá =A1+B1."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Planilhas."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "oin-0059",
+        "tema":  "Planilhas",
+        "enunciado":  "A respeito das normas de Planilhas, identifique a alternativa correta.",
+        "alternativas":  [
+                             "No LibreOffice Calc, as fórmulas devem começar obrigatoriamente com o sinal @.",
+                             "A fórmula =CONT.SE(A1:A10;\"\u003e5\") conta as células do intervalo cujo valor é maior que 5.",
+                             "Em uma planilha do Microsoft Excel em português, a fórmula =SOMA(A1:A4) soma apenas os valores das células A1 e A4.",
+                             "No Excel, ao copiar a fórmula =A1+B1 da célula C1 para a célula D2, ela permanecerá =A1+B1."
+                         ],
+        "gabarito":  "B",
+        "explicacao":  {
+                           "texto":  "CONT.SE conta as células que atendem ao critério.",
+                           "exemplos":  [
+                                            "A fórmula =CONT.SE(A1:A10;\"\u003e5\") conta as células do intervalo cujo valor é maior que 5.",
+                                            "No LibreOffice Calc, as fórmulas devem começar obrigatoriamente com o sinal @."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Planilhas."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "oin-0060",
+        "tema":  "Planilhas",
+        "enunciado":  "Marque o enunciado correto sobre Planilhas.",
+        "alternativas":  [
+                             "Se a célula A1 contiver o valor 7, a fórmula =SE(A1\u003e7;\"Aprovado\";\"Reprovado\") retornará Aprovado.",
+                             "A função PROCV procura um valor na primeira linha de uma tabela e retorna um valor da mesma coluna.",
+                             "No Excel, a divisão de um número por zero gera o erro #DIV/0!.",
+                             "No LibreOffice Calc, as fórmulas devem começar obrigatoriamente com o sinal @."
+                         ],
+        "gabarito":  "C",
+        "explicacao":  {
+                           "texto":  "É a mensagem padrão para divisão por zero ou por célula vazia.",
+                           "exemplos":  [
+                                            "No Excel, a divisão de um número por zero gera o erro #DIV/0!.",
+                                            "Se a célula A1 contiver o valor 7, a fórmula =SE(A1\u003e7;\"Aprovado\";\"Reprovado\") retornará Aprovado."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Planilhas."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "oin-0061",
+        "tema":  "Planilhas",
+        "enunciado":  "Sobre o conteúdo de Planilhas, escolha a afirmação verdadeira.",
+        "alternativas":  [
+                             "Em uma planilha do Microsoft Excel em português, a fórmula =SOMA(A1:A4) soma apenas os valores das células A1 e A4.",
+                             "No Excel, ao copiar a fórmula =A1+B1 da célula C1 para a célula D2, ela permanecerá =A1+B1.",
+                             "Se a célula A1 contiver o valor 7, a fórmula =SE(A1\u003e7;\"Aprovado\";\"Reprovado\") retornará Aprovado.",
+                             "No Excel em português, a fórmula =SE(A1\u003e=7;\"Aprovado\";\"Reprovado\") retorna Aprovado quando o valor de A1 for igual a 7."
+                         ],
+        "gabarito":  "D",
+        "explicacao":  {
+                           "texto":  "O operador \u003e= inclui o próprio 7, então o teste é verdadeiro e retorna o primeiro valor.",
+                           "exemplos":  [
+                                            "No Excel em português, a fórmula =SE(A1\u003e=7;\"Aprovado\";\"Reprovado\") retorna Aprovado quando o valor de A1 for igual a 7.",
+                                            "Em uma planilha do Microsoft Excel em português, a fórmula =SOMA(A1:A4) soma apenas os valores das células A1 e A4."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Planilhas."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "oin-0062",
+        "tema":  "Planilhas",
+        "enunciado":  "Indique qual alternativa está correta em Planilhas.",
+        "alternativas":  [
+                             "No Excel, ao copiar a fórmula =$A$1*B1 da célula C1 para a célula C2, ela se torna =$A$1*B2.",
+                             "A função PROCV procura um valor na primeira linha de uma tabela e retorna um valor da mesma coluna.",
+                             "No LibreOffice Calc, as fórmulas devem começar obrigatoriamente com o sinal @.",
+                             "Em uma planilha do Microsoft Excel em português, a fórmula =SOMA(A1:A4) soma apenas os valores das células A1 e A4."
+                         ],
+        "gabarito":  "A",
+        "explicacao":  {
+                           "texto":  "O cifrão fixa linha e coluna de $A$1; a referência relativa B1 avança uma linha.",
+                           "exemplos":  [
+                                            "No Excel, ao copiar a fórmula =$A$1*B1 da célula C1 para a célula C2, ela se torna =$A$1*B2.",
+                                            "A função PROCV procura um valor na primeira linha de uma tabela e retorna um valor da mesma coluna."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Planilhas."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "oin-0063",
+        "tema":  "Planilhas",
+        "enunciado":  "Assinale a proposição compatível com Planilhas.",
+        "alternativas":  [
+                             "No Excel, ao copiar a fórmula =A1+B1 da célula C1 para a célula D2, ela permanecerá =A1+B1.",
+                             "No Excel, a função =MÉDIA(A1:A4) ignora as células vazias do intervalo no cálculo.",
+                             "Se a célula A1 contiver o valor 7, a fórmula =SE(A1\u003e7;\"Aprovado\";\"Reprovado\") retornará Aprovado.",
+                             "A função PROCV procura um valor na primeira linha de uma tabela e retorna um valor da mesma coluna."
+                         ],
+        "gabarito":  "B",
+        "explicacao":  {
+                           "texto":  "Células vazias e com texto são ignoradas; células com zero entram na média.",
+                           "exemplos":  [
+                                            "No Excel, a função =MÉDIA(A1:A4) ignora as células vazias do intervalo no cálculo.",
+                                            "No Excel, ao copiar a fórmula =A1+B1 da célula C1 para a célula D2, ela permanecerá =A1+B1."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Planilhas."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "oin-0064",
+        "tema":  "Planilhas",
+        "enunciado":  "Sobre Planilhas, assinale a afirmativa correta.",
+        "alternativas":  [
+                             "No LibreOffice Calc, as fórmulas devem começar obrigatoriamente com o sinal @.",
+                             "Em uma planilha do Microsoft Excel em português, a fórmula =SOMA(A1:A4) soma apenas os valores das células A1 e A4.",
+                             "A fórmula =CONT.SE(A1:A10;\"\u003e5\") conta as células do intervalo cujo valor é maior que 5.",
+                             "No Excel, ao copiar a fórmula =A1+B1 da célula C1 para a célula D2, ela permanecerá =A1+B1."
+                         ],
+        "gabarito":  "C",
+        "explicacao":  {
+                           "texto":  "CONT.SE conta as células que atendem ao critério.",
+                           "exemplos":  [
+                                            "A fórmula =CONT.SE(A1:A10;\"\u003e5\") conta as células do intervalo cujo valor é maior que 5.",
+                                            "No LibreOffice Calc, as fórmulas devem começar obrigatoriamente com o sinal @."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Planilhas."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "oin-0065",
+        "tema":  "Planilhas",
+        "enunciado":  "A respeito de Planilhas, marque a opção verdadeira.",
+        "alternativas":  [
+                             "Se a célula A1 contiver o valor 7, a fórmula =SE(A1\u003e7;\"Aprovado\";\"Reprovado\") retornará Aprovado.",
+                             "A função PROCV procura um valor na primeira linha de uma tabela e retorna um valor da mesma coluna.",
+                             "No LibreOffice Calc, as fórmulas devem começar obrigatoriamente com o sinal @.",
+                             "No Excel, a divisão de um número por zero gera o erro #DIV/0!."
+                         ],
+        "gabarito":  "D",
+        "explicacao":  {
+                           "texto":  "É a mensagem padrão para divisão por zero ou por célula vazia.",
+                           "exemplos":  [
+                                            "No Excel, a divisão de um número por zero gera o erro #DIV/0!.",
+                                            "Se a célula A1 contiver o valor 7, a fórmula =SE(A1\u003e7;\"Aprovado\";\"Reprovado\") retornará Aprovado."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Planilhas."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "oin-0066",
+        "tema":  "Redes",
+        "enunciado":  "Em relação a Redes, escolha a afirmação correta.",
+        "alternativas":  [
+                             "O DNS é o serviço responsável por traduzir nomes de domínio, como www.gov.br, em endereços IP.",
+                             "O protocolo SMTP é utilizado para o recebimento de mensagens de e-mail pelo cliente, enquanto o POP3 é usado para o envio.",
+                             "Por ser rede privada, a intranet não pode ser acessada remotamente, fora das instalações da organização, em nenhuma hipótese.",
+                             "O IPv6 utiliza endereços de 64 bits, o dobro dos 32 bits do IPv4."
+                         ],
+        "gabarito":  "A",
+        "explicacao":  {
+                           "texto":  "O DNS funciona como uma lista telefônica da internet.",
+                           "exemplos":  [
+                                            "O DNS é o serviço responsável por traduzir nomes de domínio, como www.gov.br, em endereços IP.",
+                                            "O protocolo SMTP é utilizado para o recebimento de mensagens de e-mail pelo cliente, enquanto o POP3 é usado para o envio."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Redes."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "oin-0067",
+        "tema":  "Redes",
+        "enunciado":  "Acerca de Redes, assinale o item correto.",
+        "alternativas":  [
+                             "O protocolo HTTPS usa, por padrão, a porta 80.",
+                             "O IMAP permite acessar as mensagens mantendo-as no servidor, o que facilita a leitura em vários dispositivos.",
+                             "O IPv4 usa endereços de 64 bits.",
+                             "Por criar uma rede privada própria, a VPN dispensa a conexão com o provedor de internet."
+                         ],
+        "gabarito":  "B",
+        "explicacao":  {
+                           "texto":  "Com IMAP, as mensagens ficam sincronizadas no servidor. O POP3, por padrão, baixa e pode remover do servidor.",
+                           "exemplos":  [
+                                            "O IMAP permite acessar as mensagens mantendo-as no servidor, o que facilita a leitura em vários dispositivos.",
+                                            "O protocolo HTTPS usa, por padrão, a porta 80."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Redes."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "oin-0068",
+        "tema":  "Redes",
+        "enunciado":  "Indique a proposição correta sobre Redes.",
+        "alternativas":  [
+                             "O protocolo SMTP é utilizado para o recebimento de mensagens de e-mail pelo cliente, enquanto o POP3 é usado para o envio.",
+                             "Por ser rede privada, a intranet não pode ser acessada remotamente, fora das instalações da organização, em nenhuma hipótese.",
+                             "A intranet é uma rede privada que utiliza as mesmas tecnologias e protocolos da internet, como o TCP/IP.",
+                             "O IPv6 utiliza endereços de 64 bits, o dobro dos 32 bits do IPv4."
+                         ],
+        "gabarito":  "C",
+        "explicacao":  {
+                           "texto":  "A intranet é privada no acesso, mas usa a tecnologia da internet.",
+                           "exemplos":  [
+                                            "A intranet é uma rede privada que utiliza as mesmas tecnologias e protocolos da internet, como o TCP/IP.",
+                                            "O protocolo SMTP é utilizado para o recebimento de mensagens de e-mail pelo cliente, enquanto o POP3 é usado para o envio."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Redes."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "oin-0069",
+        "tema":  "Redes",
+        "enunciado":  "No tema Redes, qual afirmação está de acordo com a regra?",
+        "alternativas":  [
+                             "O protocolo HTTPS usa, por padrão, a porta 80.",
+                             "O IPv4 usa endereços de 64 bits.",
+                             "Por criar uma rede privada própria, a VPN dispensa a conexão com o provedor de internet.",
+                             "Uma VPN cria um túnel criptografado sobre uma rede pública, permitindo comunicação segura entre pontos remotos."
+                         ],
+        "gabarito":  "D",
+        "explicacao":  {
+                           "texto":  "A rede virtual privada usa a internet como meio, protegendo os dados por criptografia.",
+                           "exemplos":  [
+                                            "Uma VPN cria um túnel criptografado sobre uma rede pública, permitindo comunicação segura entre pontos remotos.",
+                                            "O protocolo HTTPS usa, por padrão, a porta 80."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Redes."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "oin-0070",
+        "tema":  "Redes",
+        "enunciado":  "Assinale a alternativa verdadeira a respeito de Redes.",
+        "alternativas":  [
+                             "O protocolo DHCP atribui automaticamente endereços IP aos dispositivos de uma rede.",
+                             "O protocolo SMTP é utilizado para o recebimento de mensagens de e-mail pelo cliente, enquanto o POP3 é usado para o envio.",
+                             "Por ser rede privada, a intranet não pode ser acessada remotamente, fora das instalações da organização, em nenhuma hipótese.",
+                             "O IPv6 utiliza endereços de 64 bits, o dobro dos 32 bits do IPv4."
+                         ],
+        "gabarito":  "A",
+        "explicacao":  {
+                           "texto":  "O DHCP também informa máscara, gateway e servidores DNS.",
+                           "exemplos":  [
+                                            "O protocolo DHCP atribui automaticamente endereços IP aos dispositivos de uma rede.",
+                                            "O protocolo SMTP é utilizado para o recebimento de mensagens de e-mail pelo cliente, enquanto o POP3 é usado para o envio."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Redes."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "oin-0071",
+        "tema":  "Redes",
+        "enunciado":  "Qual enunciado está correto quanto a Redes?",
+        "alternativas":  [
+                             "O protocolo HTTPS usa, por padrão, a porta 80.",
+                             "O IPv6 usa endereços de 128 bits.",
+                             "O IPv4 usa endereços de 64 bits.",
+                             "Por criar uma rede privada própria, a VPN dispensa a conexão com o provedor de internet."
+                         ],
+        "gabarito":  "B",
+        "explicacao":  {
+                           "texto":  "O aumento resolve o esgotamento de endereços do IPv4.",
+                           "exemplos":  [
+                                            "O IPv6 usa endereços de 128 bits.",
+                                            "O protocolo HTTPS usa, por padrão, a porta 80."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Redes."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "oin-0072",
+        "tema":  "Redes",
+        "enunciado":  "Sobre as regras de Redes, marque a opção certa.",
+        "alternativas":  [
+                             "O protocolo SMTP é utilizado para o recebimento de mensagens de e-mail pelo cliente, enquanto o POP3 é usado para o envio.",
+                             "Por ser rede privada, a intranet não pode ser acessada remotamente, fora das instalações da organização, em nenhuma hipótese.",
+                             "Extranet é a extensão da intranet que permite o acesso controlado de usuários externos autorizados, como parceiros e fornecedores.",
+                             "O IPv6 utiliza endereços de 64 bits, o dobro dos 32 bits do IPv4."
+                         ],
+        "gabarito":  "C",
+        "explicacao":  {
+                           "texto":  "O acesso continua restrito, mas não só aos funcionários.",
+                           "exemplos":  [
+                                            "Extranet é a extensão da intranet que permite o acesso controlado de usuários externos autorizados, como parceiros e fornecedores.",
+                                            "O protocolo SMTP é utilizado para o recebimento de mensagens de e-mail pelo cliente, enquanto o POP3 é usado para o envio."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Redes."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "oin-0073",
+        "tema":  "Redes",
+        "enunciado":  "Em matéria de Redes, assinale a afirmação correta.",
+        "alternativas":  [
+                             "O protocolo HTTPS usa, por padrão, a porta 80.",
+                             "O IPv4 usa endereços de 64 bits.",
+                             "Por criar uma rede privada própria, a VPN dispensa a conexão com o provedor de internet.",
+                             "Na topologia em estrela, os dispositivos ligam-se a um ponto central, e a falha de um dispositivo não derruba os demais."
+                         ],
+        "gabarito":  "D",
+        "explicacao":  {
+                           "texto":  "A falha crítica nessa topologia é a do equipamento central.",
+                           "exemplos":  [
+                                            "Na topologia em estrela, os dispositivos ligam-se a um ponto central, e a falha de um dispositivo não derruba os demais.",
+                                            "O protocolo HTTPS usa, por padrão, a porta 80."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Redes."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "oin-0074",
+        "tema":  "Redes",
+        "enunciado":  "Escolha a alternativa que descreve corretamente Redes.",
+        "alternativas":  [
+                             "O DNS é o serviço responsável por traduzir nomes de domínio, como www.gov.br, em endereços IP.",
+                             "O protocolo SMTP é utilizado para o recebimento de mensagens de e-mail pelo cliente, enquanto o POP3 é usado para o envio.",
+                             "Por ser rede privada, a intranet não pode ser acessada remotamente, fora das instalações da organização, em nenhuma hipótese.",
+                             "O IPv6 utiliza endereços de 64 bits, o dobro dos 32 bits do IPv4."
+                         ],
+        "gabarito":  "A",
+        "explicacao":  {
+                           "texto":  "O DNS funciona como uma lista telefônica da internet.",
+                           "exemplos":  [
+                                            "O DNS é o serviço responsável por traduzir nomes de domínio, como www.gov.br, em endereços IP.",
+                                            "O protocolo SMTP é utilizado para o recebimento de mensagens de e-mail pelo cliente, enquanto o POP3 é usado para o envio."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Redes."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "oin-0075",
+        "tema":  "Redes",
+        "enunciado":  "A única afirmação correta sobre Redes é:",
+        "alternativas":  [
+                             "O protocolo HTTPS usa, por padrão, a porta 80.",
+                             "O IMAP permite acessar as mensagens mantendo-as no servidor, o que facilita a leitura em vários dispositivos.",
+                             "O IPv4 usa endereços de 64 bits.",
+                             "Por criar uma rede privada própria, a VPN dispensa a conexão com o provedor de internet."
+                         ],
+        "gabarito":  "B",
+        "explicacao":  {
+                           "texto":  "Com IMAP, as mensagens ficam sincronizadas no servidor. O POP3, por padrão, baixa e pode remover do servidor.",
+                           "exemplos":  [
+                                            "O IMAP permite acessar as mensagens mantendo-as no servidor, o que facilita a leitura em vários dispositivos.",
+                                            "O protocolo HTTPS usa, por padrão, a porta 80."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Redes."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "oin-0076",
+        "tema":  "Redes",
+        "enunciado":  "Considerando Redes, selecione a proposição verdadeira.",
+        "alternativas":  [
+                             "O protocolo SMTP é utilizado para o recebimento de mensagens de e-mail pelo cliente, enquanto o POP3 é usado para o envio.",
+                             "Por ser rede privada, a intranet não pode ser acessada remotamente, fora das instalações da organização, em nenhuma hipótese.",
+                             "A intranet é uma rede privada que utiliza as mesmas tecnologias e protocolos da internet, como o TCP/IP.",
+                             "O IPv6 utiliza endereços de 64 bits, o dobro dos 32 bits do IPv4."
+                         ],
+        "gabarito":  "C",
+        "explicacao":  {
+                           "texto":  "A intranet é privada no acesso, mas usa a tecnologia da internet.",
+                           "exemplos":  [
+                                            "A intranet é uma rede privada que utiliza as mesmas tecnologias e protocolos da internet, como o TCP/IP.",
+                                            "O protocolo SMTP é utilizado para o recebimento de mensagens de e-mail pelo cliente, enquanto o POP3 é usado para o envio."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Redes."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "oin-0077",
+        "tema":  "Redes",
+        "enunciado":  "Qual opção corresponde corretamente a Redes?",
+        "alternativas":  [
+                             "O protocolo HTTPS usa, por padrão, a porta 80.",
+                             "O IPv4 usa endereços de 64 bits.",
+                             "Por criar uma rede privada própria, a VPN dispensa a conexão com o provedor de internet.",
+                             "Uma VPN cria um túnel criptografado sobre uma rede pública, permitindo comunicação segura entre pontos remotos."
+                         ],
+        "gabarito":  "D",
+        "explicacao":  {
+                           "texto":  "A rede virtual privada usa a internet como meio, protegendo os dados por criptografia.",
+                           "exemplos":  [
+                                            "Uma VPN cria um túnel criptografado sobre uma rede pública, permitindo comunicação segura entre pontos remotos.",
+                                            "O protocolo HTTPS usa, por padrão, a porta 80."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Redes."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "oin-0078",
+        "tema":  "Redes",
+        "enunciado":  "A respeito das normas de Redes, identifique a alternativa correta.",
+        "alternativas":  [
+                             "O protocolo DHCP atribui automaticamente endereços IP aos dispositivos de uma rede.",
+                             "O protocolo SMTP é utilizado para o recebimento de mensagens de e-mail pelo cliente, enquanto o POP3 é usado para o envio.",
+                             "Por ser rede privada, a intranet não pode ser acessada remotamente, fora das instalações da organização, em nenhuma hipótese.",
+                             "O IPv6 utiliza endereços de 64 bits, o dobro dos 32 bits do IPv4."
+                         ],
+        "gabarito":  "A",
+        "explicacao":  {
+                           "texto":  "O DHCP também informa máscara, gateway e servidores DNS.",
+                           "exemplos":  [
+                                            "O protocolo DHCP atribui automaticamente endereços IP aos dispositivos de uma rede.",
+                                            "O protocolo SMTP é utilizado para o recebimento de mensagens de e-mail pelo cliente, enquanto o POP3 é usado para o envio."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Redes."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "oin-0079",
+        "tema":  "Redes",
+        "enunciado":  "Marque o enunciado correto sobre Redes.",
+        "alternativas":  [
+                             "O protocolo HTTPS usa, por padrão, a porta 80.",
+                             "O IPv6 usa endereços de 128 bits.",
+                             "O IPv4 usa endereços de 64 bits.",
+                             "Por criar uma rede privada própria, a VPN dispensa a conexão com o provedor de internet."
+                         ],
+        "gabarito":  "B",
+        "explicacao":  {
+                           "texto":  "O aumento resolve o esgotamento de endereços do IPv4.",
+                           "exemplos":  [
+                                            "O IPv6 usa endereços de 128 bits.",
+                                            "O protocolo HTTPS usa, por padrão, a porta 80."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Redes."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "oin-0080",
+        "tema":  "Redes",
+        "enunciado":  "Sobre o conteúdo de Redes, escolha a afirmação verdadeira.",
+        "alternativas":  [
+                             "O protocolo SMTP é utilizado para o recebimento de mensagens de e-mail pelo cliente, enquanto o POP3 é usado para o envio.",
+                             "Por ser rede privada, a intranet não pode ser acessada remotamente, fora das instalações da organização, em nenhuma hipótese.",
+                             "Extranet é a extensão da intranet que permite o acesso controlado de usuários externos autorizados, como parceiros e fornecedores.",
+                             "O IPv6 utiliza endereços de 64 bits, o dobro dos 32 bits do IPv4."
+                         ],
+        "gabarito":  "C",
+        "explicacao":  {
+                           "texto":  "O acesso continua restrito, mas não só aos funcionários.",
+                           "exemplos":  [
+                                            "Extranet é a extensão da intranet que permite o acesso controlado de usuários externos autorizados, como parceiros e fornecedores.",
+                                            "O protocolo SMTP é utilizado para o recebimento de mensagens de e-mail pelo cliente, enquanto o POP3 é usado para o envio."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Redes."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "oin-0081",
+        "tema":  "Redes",
+        "enunciado":  "Indique qual alternativa está correta em Redes.",
+        "alternativas":  [
+                             "O protocolo HTTPS usa, por padrão, a porta 80.",
+                             "O IPv4 usa endereços de 64 bits.",
+                             "Por criar uma rede privada própria, a VPN dispensa a conexão com o provedor de internet.",
+                             "Na topologia em estrela, os dispositivos ligam-se a um ponto central, e a falha de um dispositivo não derruba os demais."
+                         ],
+        "gabarito":  "D",
+        "explicacao":  {
+                           "texto":  "A falha crítica nessa topologia é a do equipamento central.",
+                           "exemplos":  [
+                                            "Na topologia em estrela, os dispositivos ligam-se a um ponto central, e a falha de um dispositivo não derruba os demais.",
+                                            "O protocolo HTTPS usa, por padrão, a porta 80."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Redes."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "oin-0082",
+        "tema":  "Redes",
+        "enunciado":  "Assinale a proposição compatível com Redes.",
+        "alternativas":  [
+                             "O DNS é o serviço responsável por traduzir nomes de domínio, como www.gov.br, em endereços IP.",
+                             "O protocolo SMTP é utilizado para o recebimento de mensagens de e-mail pelo cliente, enquanto o POP3 é usado para o envio.",
+                             "Por ser rede privada, a intranet não pode ser acessada remotamente, fora das instalações da organização, em nenhuma hipótese.",
+                             "O IPv6 utiliza endereços de 64 bits, o dobro dos 32 bits do IPv4."
+                         ],
+        "gabarito":  "A",
+        "explicacao":  {
+                           "texto":  "O DNS funciona como uma lista telefônica da internet.",
+                           "exemplos":  [
+                                            "O DNS é o serviço responsável por traduzir nomes de domínio, como www.gov.br, em endereços IP.",
+                                            "O protocolo SMTP é utilizado para o recebimento de mensagens de e-mail pelo cliente, enquanto o POP3 é usado para o envio."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Redes."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "oin-0083",
+        "tema":  "Redes",
+        "enunciado":  "Sobre Redes, assinale a afirmativa correta.",
+        "alternativas":  [
+                             "O protocolo HTTPS usa, por padrão, a porta 80.",
+                             "O IMAP permite acessar as mensagens mantendo-as no servidor, o que facilita a leitura em vários dispositivos.",
+                             "O IPv4 usa endereços de 64 bits.",
+                             "Por criar uma rede privada própria, a VPN dispensa a conexão com o provedor de internet."
+                         ],
+        "gabarito":  "B",
+        "explicacao":  {
+                           "texto":  "Com IMAP, as mensagens ficam sincronizadas no servidor. O POP3, por padrão, baixa e pode remover do servidor.",
+                           "exemplos":  [
+                                            "O IMAP permite acessar as mensagens mantendo-as no servidor, o que facilita a leitura em vários dispositivos.",
+                                            "O protocolo HTTPS usa, por padrão, a porta 80."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Redes."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "oin-0084",
+        "tema":  "Redes",
+        "enunciado":  "A respeito de Redes, marque a opção verdadeira.",
+        "alternativas":  [
+                             "O protocolo SMTP é utilizado para o recebimento de mensagens de e-mail pelo cliente, enquanto o POP3 é usado para o envio.",
+                             "Por ser rede privada, a intranet não pode ser acessada remotamente, fora das instalações da organização, em nenhuma hipótese.",
+                             "A intranet é uma rede privada que utiliza as mesmas tecnologias e protocolos da internet, como o TCP/IP.",
+                             "O IPv6 utiliza endereços de 64 bits, o dobro dos 32 bits do IPv4."
+                         ],
+        "gabarito":  "C",
+        "explicacao":  {
+                           "texto":  "A intranet é privada no acesso, mas usa a tecnologia da internet.",
+                           "exemplos":  [
+                                            "A intranet é uma rede privada que utiliza as mesmas tecnologias e protocolos da internet, como o TCP/IP.",
+                                            "O protocolo SMTP é utilizado para o recebimento de mensagens de e-mail pelo cliente, enquanto o POP3 é usado para o envio."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Redes."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "oin-0085",
+        "tema":  "Redes",
+        "enunciado":  "Qual alternativa apresenta informação correta sobre Redes?",
+        "alternativas":  [
+                             "O protocolo HTTPS usa, por padrão, a porta 80.",
+                             "O IPv4 usa endereços de 64 bits.",
+                             "Por criar uma rede privada própria, a VPN dispensa a conexão com o provedor de internet.",
+                             "Uma VPN cria um túnel criptografado sobre uma rede pública, permitindo comunicação segura entre pontos remotos."
+                         ],
+        "gabarito":  "D",
+        "explicacao":  {
+                           "texto":  "A rede virtual privada usa a internet como meio, protegendo os dados por criptografia.",
+                           "exemplos":  [
+                                            "Uma VPN cria um túnel criptografado sobre uma rede pública, permitindo comunicação segura entre pontos remotos.",
+                                            "O protocolo HTTPS usa, por padrão, a porta 80."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Redes."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "oin-0086",
+        "tema":  "Computação em nuvem",
+        "enunciado":  "Acerca de Computação em nuvem, assinale o item correto.",
+        "alternativas":  [
+                             "No modelo SaaS, o usuário utiliza um software pronto, disponibilizado pela internet, sem se preocupar com a infraestrutura nem com a plataforma de desenvolvimento.",
+                             "No modelo IaaS, o provedor entrega ao cliente aplicativos prontos para uso final, como serviços de e-mail via navegador.",
+                             "A nuvem híbrida é aquela utilizada exclusivamente por uma única organização, sem qualquer integração com nuvens públicas.",
+                             "Na nuvem privada, a infraestrutura é compartilhada por várias organizações sem relação entre si, como na nuvem pública."
+                         ],
+        "gabarito":  "A",
+        "explicacao":  {
+                           "texto":  "Software como serviço: o cliente só usa o aplicativo, como um webmail ou um editor on-line.",
+                           "exemplos":  [
+                                            "No modelo SaaS, o usuário utiliza um software pronto, disponibilizado pela internet, sem se preocupar com a infraestrutura nem com a plataforma de desenvolvimento.",
+                                            "No modelo IaaS, o provedor entrega ao cliente aplicativos prontos para uso final, como serviços de e-mail via navegador."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Computação em nuvem."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "oin-0087",
+        "tema":  "Computação em nuvem",
+        "enunciado":  "Indique a proposição correta sobre Computação em nuvem.",
+        "alternativas":  [
+                             "Elasticidade, na computação em nuvem, é a impossibilidade de alterar os recursos contratados durante a vigência do contrato.",
+                             "O PaaS oferece um ambiente para desenvolvimento, teste e implantação de aplicações, sem que o cliente gerencie a infraestrutura subjacente.",
+                             "No modelo IaaS, o provedor entrega ao cliente aplicativos prontos para uso final, como serviços de e-mail via navegador.",
+                             "A nuvem híbrida é aquela utilizada exclusivamente por uma única organização, sem qualquer integração com nuvens públicas."
+                         ],
+        "gabarito":  "B",
+        "explicacao":  {
+                           "texto":  "Plataforma como serviço: o cliente desenvolve e implanta, e o provedor cuida de servidores e sistemas.",
+                           "exemplos":  [
+                                            "O PaaS oferece um ambiente para desenvolvimento, teste e implantação de aplicações, sem que o cliente gerencie a infraestrutura subjacente.",
+                                            "Elasticidade, na computação em nuvem, é a impossibilidade de alterar os recursos contratados durante a vigência do contrato."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Computação em nuvem."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "oin-0088",
+        "tema":  "Computação em nuvem",
+        "enunciado":  "No tema Computação em nuvem, qual afirmação está de acordo com a regra?",
+        "alternativas":  [
+                             "Na nuvem privada, a infraestrutura é compartilhada por várias organizações sem relação entre si, como na nuvem pública.",
+                             "Elasticidade, na computação em nuvem, é a impossibilidade de alterar os recursos contratados durante a vigência do contrato.",
+                             "A nuvem híbrida combina infraestrutura de nuvem privada com serviços de nuvem pública.",
+                             "No modelo IaaS, o provedor entrega ao cliente aplicativos prontos para uso final, como serviços de e-mail via navegador."
+                         ],
+        "gabarito":  "C",
+        "explicacao":  {
+                           "texto":  "Permite manter dados sensíveis na privada e usar a pública para demanda variável.",
+                           "exemplos":  [
+                                            "A nuvem híbrida combina infraestrutura de nuvem privada com serviços de nuvem pública.",
+                                            "Na nuvem privada, a infraestrutura é compartilhada por várias organizações sem relação entre si, como na nuvem pública."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Computação em nuvem."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "oin-0089",
+        "tema":  "Computação em nuvem",
+        "enunciado":  "Assinale a alternativa verdadeira a respeito de Computação em nuvem.",
+        "alternativas":  [
+                             "A nuvem híbrida é aquela utilizada exclusivamente por uma única organização, sem qualquer integração com nuvens públicas.",
+                             "Na nuvem privada, a infraestrutura é compartilhada por várias organizações sem relação entre si, como na nuvem pública.",
+                             "Elasticidade, na computação em nuvem, é a impossibilidade de alterar os recursos contratados durante a vigência do contrato.",
+                             "No modelo SaaS, o usuário utiliza um software pronto, disponibilizado pela internet, sem se preocupar com a infraestrutura nem com a plataforma de desenvolvimento."
+                         ],
+        "gabarito":  "D",
+        "explicacao":  {
+                           "texto":  "Software como serviço: o cliente só usa o aplicativo, como um webmail ou um editor on-line.",
+                           "exemplos":  [
+                                            "No modelo SaaS, o usuário utiliza um software pronto, disponibilizado pela internet, sem se preocupar com a infraestrutura nem com a plataforma de desenvolvimento.",
+                                            "A nuvem híbrida é aquela utilizada exclusivamente por uma única organização, sem qualquer integração com nuvens públicas."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Computação em nuvem."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "oin-0090",
+        "tema":  "Computação em nuvem",
+        "enunciado":  "Qual enunciado está correto quanto a Computação em nuvem?",
+        "alternativas":  [
+                             "O PaaS oferece um ambiente para desenvolvimento, teste e implantação de aplicações, sem que o cliente gerencie a infraestrutura subjacente.",
+                             "No modelo IaaS, o provedor entrega ao cliente aplicativos prontos para uso final, como serviços de e-mail via navegador.",
+                             "A nuvem híbrida é aquela utilizada exclusivamente por uma única organização, sem qualquer integração com nuvens públicas.",
+                             "Na nuvem privada, a infraestrutura é compartilhada por várias organizações sem relação entre si, como na nuvem pública."
+                         ],
+        "gabarito":  "A",
+        "explicacao":  {
+                           "texto":  "Plataforma como serviço: o cliente desenvolve e implanta, e o provedor cuida de servidores e sistemas.",
+                           "exemplos":  [
+                                            "O PaaS oferece um ambiente para desenvolvimento, teste e implantação de aplicações, sem que o cliente gerencie a infraestrutura subjacente.",
+                                            "No modelo IaaS, o provedor entrega ao cliente aplicativos prontos para uso final, como serviços de e-mail via navegador."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Computação em nuvem."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "oin-0091",
+        "tema":  "Computação em nuvem",
+        "enunciado":  "Sobre as regras de Computação em nuvem, marque a opção certa.",
+        "alternativas":  [
+                             "Elasticidade, na computação em nuvem, é a impossibilidade de alterar os recursos contratados durante a vigência do contrato.",
+                             "A nuvem híbrida combina infraestrutura de nuvem privada com serviços de nuvem pública.",
+                             "No modelo IaaS, o provedor entrega ao cliente aplicativos prontos para uso final, como serviços de e-mail via navegador.",
+                             "A nuvem híbrida é aquela utilizada exclusivamente por uma única organização, sem qualquer integração com nuvens públicas."
+                         ],
+        "gabarito":  "B",
+        "explicacao":  {
+                           "texto":  "Permite manter dados sensíveis na privada e usar a pública para demanda variável.",
+                           "exemplos":  [
+                                            "A nuvem híbrida combina infraestrutura de nuvem privada com serviços de nuvem pública.",
+                                            "Elasticidade, na computação em nuvem, é a impossibilidade de alterar os recursos contratados durante a vigência do contrato."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Computação em nuvem."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "oin-0092",
+        "tema":  "Computação em nuvem",
+        "enunciado":  "Em matéria de Computação em nuvem, assinale a afirmação correta.",
+        "alternativas":  [
+                             "Na nuvem privada, a infraestrutura é compartilhada por várias organizações sem relação entre si, como na nuvem pública.",
+                             "Elasticidade, na computação em nuvem, é a impossibilidade de alterar os recursos contratados durante a vigência do contrato.",
+                             "No modelo SaaS, o usuário utiliza um software pronto, disponibilizado pela internet, sem se preocupar com a infraestrutura nem com a plataforma de desenvolvimento.",
+                             "No modelo IaaS, o provedor entrega ao cliente aplicativos prontos para uso final, como serviços de e-mail via navegador."
+                         ],
+        "gabarito":  "C",
+        "explicacao":  {
+                           "texto":  "Software como serviço: o cliente só usa o aplicativo, como um webmail ou um editor on-line.",
+                           "exemplos":  [
+                                            "No modelo SaaS, o usuário utiliza um software pronto, disponibilizado pela internet, sem se preocupar com a infraestrutura nem com a plataforma de desenvolvimento.",
+                                            "Na nuvem privada, a infraestrutura é compartilhada por várias organizações sem relação entre si, como na nuvem pública."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Computação em nuvem."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "oin-0093",
+        "tema":  "Computação em nuvem",
+        "enunciado":  "Escolha a alternativa que descreve corretamente Computação em nuvem.",
+        "alternativas":  [
+                             "A nuvem híbrida é aquela utilizada exclusivamente por uma única organização, sem qualquer integração com nuvens públicas.",
+                             "Na nuvem privada, a infraestrutura é compartilhada por várias organizações sem relação entre si, como na nuvem pública.",
+                             "Elasticidade, na computação em nuvem, é a impossibilidade de alterar os recursos contratados durante a vigência do contrato.",
+                             "O PaaS oferece um ambiente para desenvolvimento, teste e implantação de aplicações, sem que o cliente gerencie a infraestrutura subjacente."
+                         ],
+        "gabarito":  "D",
+        "explicacao":  {
+                           "texto":  "Plataforma como serviço: o cliente desenvolve e implanta, e o provedor cuida de servidores e sistemas.",
+                           "exemplos":  [
+                                            "O PaaS oferece um ambiente para desenvolvimento, teste e implantação de aplicações, sem que o cliente gerencie a infraestrutura subjacente.",
+                                            "A nuvem híbrida é aquela utilizada exclusivamente por uma única organização, sem qualquer integração com nuvens públicas."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Computação em nuvem."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "oin-0094",
+        "tema":  "Computação em nuvem",
+        "enunciado":  "A única afirmação correta sobre Computação em nuvem é:",
+        "alternativas":  [
+                             "A nuvem híbrida combina infraestrutura de nuvem privada com serviços de nuvem pública.",
+                             "No modelo IaaS, o provedor entrega ao cliente aplicativos prontos para uso final, como serviços de e-mail via navegador.",
+                             "A nuvem híbrida é aquela utilizada exclusivamente por uma única organização, sem qualquer integração com nuvens públicas.",
+                             "Na nuvem privada, a infraestrutura é compartilhada por várias organizações sem relação entre si, como na nuvem pública."
+                         ],
+        "gabarito":  "A",
+        "explicacao":  {
+                           "texto":  "Permite manter dados sensíveis na privada e usar a pública para demanda variável.",
+                           "exemplos":  [
+                                            "A nuvem híbrida combina infraestrutura de nuvem privada com serviços de nuvem pública.",
+                                            "No modelo IaaS, o provedor entrega ao cliente aplicativos prontos para uso final, como serviços de e-mail via navegador."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Computação em nuvem."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "oin-0095",
+        "tema":  "Computação em nuvem",
+        "enunciado":  "Considerando Computação em nuvem, selecione a proposição verdadeira.",
+        "alternativas":  [
+                             "Elasticidade, na computação em nuvem, é a impossibilidade de alterar os recursos contratados durante a vigência do contrato.",
+                             "No modelo SaaS, o usuário utiliza um software pronto, disponibilizado pela internet, sem se preocupar com a infraestrutura nem com a plataforma de desenvolvimento.",
+                             "No modelo IaaS, o provedor entrega ao cliente aplicativos prontos para uso final, como serviços de e-mail via navegador.",
+                             "A nuvem híbrida é aquela utilizada exclusivamente por uma única organização, sem qualquer integração com nuvens públicas."
+                         ],
+        "gabarito":  "B",
+        "explicacao":  {
+                           "texto":  "Software como serviço: o cliente só usa o aplicativo, como um webmail ou um editor on-line.",
+                           "exemplos":  [
+                                            "No modelo SaaS, o usuário utiliza um software pronto, disponibilizado pela internet, sem se preocupar com a infraestrutura nem com a plataforma de desenvolvimento.",
+                                            "Elasticidade, na computação em nuvem, é a impossibilidade de alterar os recursos contratados durante a vigência do contrato."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Computação em nuvem."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "oin-0096",
+        "tema":  "Computação em nuvem",
+        "enunciado":  "Qual opção corresponde corretamente a Computação em nuvem?",
+        "alternativas":  [
+                             "Na nuvem privada, a infraestrutura é compartilhada por várias organizações sem relação entre si, como na nuvem pública.",
+                             "Elasticidade, na computação em nuvem, é a impossibilidade de alterar os recursos contratados durante a vigência do contrato.",
+                             "O PaaS oferece um ambiente para desenvolvimento, teste e implantação de aplicações, sem que o cliente gerencie a infraestrutura subjacente.",
+                             "No modelo IaaS, o provedor entrega ao cliente aplicativos prontos para uso final, como serviços de e-mail via navegador."
+                         ],
+        "gabarito":  "C",
+        "explicacao":  {
+                           "texto":  "Plataforma como serviço: o cliente desenvolve e implanta, e o provedor cuida de servidores e sistemas.",
+                           "exemplos":  [
+                                            "O PaaS oferece um ambiente para desenvolvimento, teste e implantação de aplicações, sem que o cliente gerencie a infraestrutura subjacente.",
+                                            "Na nuvem privada, a infraestrutura é compartilhada por várias organizações sem relação entre si, como na nuvem pública."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Computação em nuvem."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "oin-0097",
+        "tema":  "Computação em nuvem",
+        "enunciado":  "A respeito das normas de Computação em nuvem, identifique a alternativa correta.",
+        "alternativas":  [
+                             "A nuvem híbrida é aquela utilizada exclusivamente por uma única organização, sem qualquer integração com nuvens públicas.",
+                             "Na nuvem privada, a infraestrutura é compartilhada por várias organizações sem relação entre si, como na nuvem pública.",
+                             "Elasticidade, na computação em nuvem, é a impossibilidade de alterar os recursos contratados durante a vigência do contrato.",
+                             "A nuvem híbrida combina infraestrutura de nuvem privada com serviços de nuvem pública."
+                         ],
+        "gabarito":  "D",
+        "explicacao":  {
+                           "texto":  "Permite manter dados sensíveis na privada e usar a pública para demanda variável.",
+                           "exemplos":  [
+                                            "A nuvem híbrida combina infraestrutura de nuvem privada com serviços de nuvem pública.",
+                                            "A nuvem híbrida é aquela utilizada exclusivamente por uma única organização, sem qualquer integração com nuvens públicas."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Computação em nuvem."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "oin-0098",
+        "tema":  "Computação em nuvem",
+        "enunciado":  "Marque o enunciado correto sobre Computação em nuvem.",
+        "alternativas":  [
+                             "No modelo SaaS, o usuário utiliza um software pronto, disponibilizado pela internet, sem se preocupar com a infraestrutura nem com a plataforma de desenvolvimento.",
+                             "No modelo IaaS, o provedor entrega ao cliente aplicativos prontos para uso final, como serviços de e-mail via navegador.",
+                             "A nuvem híbrida é aquela utilizada exclusivamente por uma única organização, sem qualquer integração com nuvens públicas.",
+                             "Na nuvem privada, a infraestrutura é compartilhada por várias organizações sem relação entre si, como na nuvem pública."
+                         ],
+        "gabarito":  "A",
+        "explicacao":  {
+                           "texto":  "Software como serviço: o cliente só usa o aplicativo, como um webmail ou um editor on-line.",
+                           "exemplos":  [
+                                            "No modelo SaaS, o usuário utiliza um software pronto, disponibilizado pela internet, sem se preocupar com a infraestrutura nem com a plataforma de desenvolvimento.",
+                                            "No modelo IaaS, o provedor entrega ao cliente aplicativos prontos para uso final, como serviços de e-mail via navegador."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Computação em nuvem."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "oin-0099",
+        "tema":  "Computação em nuvem",
+        "enunciado":  "Sobre o conteúdo de Computação em nuvem, escolha a afirmação verdadeira.",
+        "alternativas":  [
+                             "Elasticidade, na computação em nuvem, é a impossibilidade de alterar os recursos contratados durante a vigência do contrato.",
+                             "O PaaS oferece um ambiente para desenvolvimento, teste e implantação de aplicações, sem que o cliente gerencie a infraestrutura subjacente.",
+                             "No modelo IaaS, o provedor entrega ao cliente aplicativos prontos para uso final, como serviços de e-mail via navegador.",
+                             "A nuvem híbrida é aquela utilizada exclusivamente por uma única organização, sem qualquer integração com nuvens públicas."
+                         ],
+        "gabarito":  "B",
+        "explicacao":  {
+                           "texto":  "Plataforma como serviço: o cliente desenvolve e implanta, e o provedor cuida de servidores e sistemas.",
+                           "exemplos":  [
+                                            "O PaaS oferece um ambiente para desenvolvimento, teste e implantação de aplicações, sem que o cliente gerencie a infraestrutura subjacente.",
+                                            "Elasticidade, na computação em nuvem, é a impossibilidade de alterar os recursos contratados durante a vigência do contrato."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Computação em nuvem."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "oin-0100",
+        "tema":  "Computação em nuvem",
+        "enunciado":  "Indique qual alternativa está correta em Computação em nuvem.",
+        "alternativas":  [
+                             "Na nuvem privada, a infraestrutura é compartilhada por várias organizações sem relação entre si, como na nuvem pública.",
+                             "Elasticidade, na computação em nuvem, é a impossibilidade de alterar os recursos contratados durante a vigência do contrato.",
+                             "A nuvem híbrida combina infraestrutura de nuvem privada com serviços de nuvem pública.",
+                             "No modelo IaaS, o provedor entrega ao cliente aplicativos prontos para uso final, como serviços de e-mail via navegador."
+                         ],
+        "gabarito":  "C",
+        "explicacao":  {
+                           "texto":  "Permite manter dados sensíveis na privada e usar a pública para demanda variável.",
+                           "exemplos":  [
+                                            "A nuvem híbrida combina infraestrutura de nuvem privada com serviços de nuvem pública.",
+                                            "Na nuvem privada, a infraestrutura é compartilhada por várias organizações sem relação entre si, como na nuvem pública."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Computação em nuvem."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "oin-0101",
+        "tema":  "Computação em nuvem",
+        "enunciado":  "Assinale a proposição compatível com Computação em nuvem.",
+        "alternativas":  [
+                             "A nuvem híbrida é aquela utilizada exclusivamente por uma única organização, sem qualquer integração com nuvens públicas.",
+                             "Na nuvem privada, a infraestrutura é compartilhada por várias organizações sem relação entre si, como na nuvem pública.",
+                             "Elasticidade, na computação em nuvem, é a impossibilidade de alterar os recursos contratados durante a vigência do contrato.",
+                             "No modelo SaaS, o usuário utiliza um software pronto, disponibilizado pela internet, sem se preocupar com a infraestrutura nem com a plataforma de desenvolvimento."
+                         ],
+        "gabarito":  "D",
+        "explicacao":  {
+                           "texto":  "Software como serviço: o cliente só usa o aplicativo, como um webmail ou um editor on-line.",
+                           "exemplos":  [
+                                            "No modelo SaaS, o usuário utiliza um software pronto, disponibilizado pela internet, sem se preocupar com a infraestrutura nem com a plataforma de desenvolvimento.",
+                                            "A nuvem híbrida é aquela utilizada exclusivamente por uma única organização, sem qualquer integração com nuvens públicas."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Computação em nuvem."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "oin-0102",
+        "tema":  "Computação em nuvem",
+        "enunciado":  "Sobre Computação em nuvem, assinale a afirmativa correta.",
+        "alternativas":  [
+                             "O PaaS oferece um ambiente para desenvolvimento, teste e implantação de aplicações, sem que o cliente gerencie a infraestrutura subjacente.",
+                             "No modelo IaaS, o provedor entrega ao cliente aplicativos prontos para uso final, como serviços de e-mail via navegador.",
+                             "A nuvem híbrida é aquela utilizada exclusivamente por uma única organização, sem qualquer integração com nuvens públicas.",
+                             "Na nuvem privada, a infraestrutura é compartilhada por várias organizações sem relação entre si, como na nuvem pública."
+                         ],
+        "gabarito":  "A",
+        "explicacao":  {
+                           "texto":  "Plataforma como serviço: o cliente desenvolve e implanta, e o provedor cuida de servidores e sistemas.",
+                           "exemplos":  [
+                                            "O PaaS oferece um ambiente para desenvolvimento, teste e implantação de aplicações, sem que o cliente gerencie a infraestrutura subjacente.",
+                                            "No modelo IaaS, o provedor entrega ao cliente aplicativos prontos para uso final, como serviços de e-mail via navegador."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Computação em nuvem."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "oin-0103",
+        "tema":  "Computação em nuvem",
+        "enunciado":  "A respeito de Computação em nuvem, marque a opção verdadeira.",
+        "alternativas":  [
+                             "Elasticidade, na computação em nuvem, é a impossibilidade de alterar os recursos contratados durante a vigência do contrato.",
+                             "A nuvem híbrida combina infraestrutura de nuvem privada com serviços de nuvem pública.",
+                             "No modelo IaaS, o provedor entrega ao cliente aplicativos prontos para uso final, como serviços de e-mail via navegador.",
+                             "A nuvem híbrida é aquela utilizada exclusivamente por uma única organização, sem qualquer integração com nuvens públicas."
+                         ],
+        "gabarito":  "B",
+        "explicacao":  {
+                           "texto":  "Permite manter dados sensíveis na privada e usar a pública para demanda variável.",
+                           "exemplos":  [
+                                            "A nuvem híbrida combina infraestrutura de nuvem privada com serviços de nuvem pública.",
+                                            "Elasticidade, na computação em nuvem, é a impossibilidade de alterar os recursos contratados durante a vigência do contrato."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Computação em nuvem."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "oin-0104",
+        "tema":  "Computação em nuvem",
+        "enunciado":  "Qual alternativa apresenta informação correta sobre Computação em nuvem?",
+        "alternativas":  [
+                             "Na nuvem privada, a infraestrutura é compartilhada por várias organizações sem relação entre si, como na nuvem pública.",
+                             "Elasticidade, na computação em nuvem, é a impossibilidade de alterar os recursos contratados durante a vigência do contrato.",
+                             "No modelo SaaS, o usuário utiliza um software pronto, disponibilizado pela internet, sem se preocupar com a infraestrutura nem com a plataforma de desenvolvimento.",
+                             "No modelo IaaS, o provedor entrega ao cliente aplicativos prontos para uso final, como serviços de e-mail via navegador."
+                         ],
+        "gabarito":  "C",
+        "explicacao":  {
+                           "texto":  "Software como serviço: o cliente só usa o aplicativo, como um webmail ou um editor on-line.",
+                           "exemplos":  [
+                                            "No modelo SaaS, o usuário utiliza um software pronto, disponibilizado pela internet, sem se preocupar com a infraestrutura nem com a plataforma de desenvolvimento.",
+                                            "Na nuvem privada, a infraestrutura é compartilhada por várias organizações sem relação entre si, como na nuvem pública."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Computação em nuvem."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "oin-0105",
+        "tema":  "Computação em nuvem",
+        "enunciado":  "Em relação a Computação em nuvem, escolha a afirmação correta.",
+        "alternativas":  [
+                             "A nuvem híbrida é aquela utilizada exclusivamente por uma única organização, sem qualquer integração com nuvens públicas.",
+                             "Na nuvem privada, a infraestrutura é compartilhada por várias organizações sem relação entre si, como na nuvem pública.",
+                             "Elasticidade, na computação em nuvem, é a impossibilidade de alterar os recursos contratados durante a vigência do contrato.",
+                             "O PaaS oferece um ambiente para desenvolvimento, teste e implantação de aplicações, sem que o cliente gerencie a infraestrutura subjacente."
+                         ],
+        "gabarito":  "D",
+        "explicacao":  {
+                           "texto":  "Plataforma como serviço: o cliente desenvolve e implanta, e o provedor cuida de servidores e sistemas.",
+                           "exemplos":  [
+                                            "O PaaS oferece um ambiente para desenvolvimento, teste e implantação de aplicações, sem que o cliente gerencie a infraestrutura subjacente.",
+                                            "A nuvem híbrida é aquela utilizada exclusivamente por uma única organização, sem qualquer integração com nuvens públicas."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Computação em nuvem."
+                       },
+        "lote":  4
+    }
 ]

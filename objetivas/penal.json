@@ -103,5 +103,1685 @@
    "dica": "Sem lei anterior, não há crime nem pena."
   },
   "lote": 1
- }
+ },
+{
+        "id":  "ope-0006",
+        "tema":  "Crimes contra o patrimônio",
+        "enunciado":  "Sobre Crimes contra o patrimônio, assinale a afirmativa correta.",
+        "alternativas":  [
+                             "Qualifica-se o furto se a subtração for de veículo automotor que venha a ser transportado para outro estado ou para o exterior.",
+                             "Subtrair, para si ou para outrem, coisa alheia móvel mediante grave ameaça configura o crime de furto.",
+                             "Adquirir, em proveito próprio, coisa que sabe ser produto de crime configura o crime de favorecimento real.",
+                             "Quem se apropria de coisa alheia móvel de que já tinha a posse ou a detenção comete furto."
+                         ],
+        "gabarito":  "A",
+        "explicacao":  {
+                           "texto":  "É uma qualificadora específica, com pena de reclusão de três a oito anos.",
+                           "exemplos":  [
+                                            "Qualifica-se o furto se a subtração for de veículo automotor que venha a ser transportado para outro estado ou para o exterior.",
+                                            "Subtrair, para si ou para outrem, coisa alheia móvel mediante grave ameaça configura o crime de furto."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Crimes contra o patrimônio."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "ope-0007",
+        "tema":  "Crimes contra o patrimônio",
+        "enunciado":  "A respeito de Crimes contra o patrimônio, marque a opção verdadeira.",
+        "alternativas":  [
+                             "Configura receptação adquirir coisa que se sabe ser produto de contravenção penal.",
+                             "No roubo impróprio, a violência ou a grave ameaça é empregada logo depois de subtraída a coisa, para assegurar a impunidade do crime ou a detenção da coisa.",
+                             "Subtrair, para si ou para outrem, coisa alheia móvel mediante grave ameaça configura o crime de furto.",
+                             "Adquirir, em proveito próprio, coisa que sabe ser produto de crime configura o crime de favorecimento real."
+                         ],
+        "gabarito":  "B",
+        "explicacao":  {
+                           "texto":  "No roubo próprio, a violência vem antes ou durante a subtração; no impróprio, logo depois.",
+                           "exemplos":  [
+                                            "No roubo impróprio, a violência ou a grave ameaça é empregada logo depois de subtraída a coisa, para assegurar a impunidade do crime ou a detenção da coisa.",
+                                            "Configura receptação adquirir coisa que se sabe ser produto de contravenção penal."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Crimes contra o patrimônio."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "ope-0008",
+        "tema":  "Crimes contra o patrimônio",
+        "enunciado":  "Qual alternativa apresenta informação correta sobre Crimes contra o patrimônio?",
+        "alternativas":  [
+                             "Quem se apropria de coisa alheia móvel de que já tinha a posse ou a detenção comete furto.",
+                             "Configura receptação adquirir coisa que se sabe ser produto de contravenção penal.",
+                             "Há crime de latrocínio quando o homicídio se consuma, ainda que não realize o agente a subtração de bens da vítima.",
+                             "Subtrair, para si ou para outrem, coisa alheia móvel mediante grave ameaça configura o crime de furto."
+                         ],
+        "gabarito":  "C",
+        "explicacao":  {
+                           "texto":  "Para o STF, a consumação do latrocínio depende da morte, não da subtração.",
+                           "exemplos":  [
+                                            "Há crime de latrocínio quando o homicídio se consuma, ainda que não realize o agente a subtração de bens da vítima.",
+                                            "Quem se apropria de coisa alheia móvel de que já tinha a posse ou a detenção comete furto."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Crimes contra o patrimônio."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "ope-0009",
+        "tema":  "Crimes contra o patrimônio",
+        "enunciado":  "Em relação a Crimes contra o patrimônio, escolha a afirmação correta.",
+        "alternativas":  [
+                             "Adquirir, em proveito próprio, coisa que sabe ser produto de crime configura o crime de favorecimento real.",
+                             "Quem se apropria de coisa alheia móvel de que já tinha a posse ou a detenção comete furto.",
+                             "Configura receptação adquirir coisa que se sabe ser produto de contravenção penal.",
+                             "Após o Pacote Anticrime, o estelionato passou a ser, em regra, crime de ação penal pública condicionada à representação."
+                         ],
+        "gabarito":  "D",
+        "explicacao":  {
+                           "texto":  "A Lei 13.964/2019 tornou a ação condicionada, salvo quando a vítima for a administração pública, criança ou adolescente, pessoa com deficiência mental, maior de 70 anos ou incapaz.",
+                           "exemplos":  [
+                                            "Após o Pacote Anticrime, o estelionato passou a ser, em regra, crime de ação penal pública condicionada à representação.",
+                                            "Adquirir, em proveito próprio, coisa que sabe ser produto de crime configura o crime de favorecimento real."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Crimes contra o patrimônio."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "ope-0010",
+        "tema":  "Crimes contra o patrimônio",
+        "enunciado":  "Acerca de Crimes contra o patrimônio, assinale o item correto.",
+        "alternativas":  [
+                             "Equipara-se à coisa móvel, para fins de furto, a energia elétrica ou qualquer outra que tenha valor econômico.",
+                             "Subtrair, para si ou para outrem, coisa alheia móvel mediante grave ameaça configura o crime de furto.",
+                             "Adquirir, em proveito próprio, coisa que sabe ser produto de crime configura o crime de favorecimento real.",
+                             "Quem se apropria de coisa alheia móvel de que já tinha a posse ou a detenção comete furto."
+                         ],
+        "gabarito":  "A",
+        "explicacao":  {
+                           "texto":  "O item reproduz o § 3º do art. 155.",
+                           "exemplos":  [
+                                            "Equipara-se à coisa móvel, para fins de furto, a energia elétrica ou qualquer outra que tenha valor econômico.",
+                                            "Subtrair, para si ou para outrem, coisa alheia móvel mediante grave ameaça configura o crime de furto."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Crimes contra o patrimônio."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "ope-0011",
+        "tema":  "Crimes contra o patrimônio",
+        "enunciado":  "Indique a proposição correta sobre Crimes contra o patrimônio.",
+        "alternativas":  [
+                             "Configura receptação adquirir coisa que se sabe ser produto de contravenção penal.",
+                             "O estelionato, em regra, depende de representação, salvo se a vítima for a Administração Pública, criança ou adolescente, pessoa com deficiência mental, maior de 70 anos ou incapaz.",
+                             "Subtrair, para si ou para outrem, coisa alheia móvel mediante grave ameaça configura o crime de furto.",
+                             "Adquirir, em proveito próprio, coisa que sabe ser produto de crime configura o crime de favorecimento real."
+                         ],
+        "gabarito":  "B",
+        "explicacao":  {
+                           "texto":  "A regra foi incluída pela Lei 13.964/2019.",
+                           "exemplos":  [
+                                            "O estelionato, em regra, depende de representação, salvo se a vítima for a Administração Pública, criança ou adolescente, pessoa com deficiência mental, maior de 70 anos ou incapaz.",
+                                            "Configura receptação adquirir coisa que se sabe ser produto de contravenção penal."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Crimes contra o patrimônio."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "ope-0012",
+        "tema":  "Crimes contra o patrimônio",
+        "enunciado":  "No tema Crimes contra o patrimônio, qual afirmação está de acordo com a regra?",
+        "alternativas":  [
+                             "Quem se apropria de coisa alheia móvel de que já tinha a posse ou a detenção comete furto.",
+                             "Configura receptação adquirir coisa que se sabe ser produto de contravenção penal.",
+                             "A isenção de pena do filho que furta bens do pai não se aplica se o pai tiver 60 anos ou mais.",
+                             "Subtrair, para si ou para outrem, coisa alheia móvel mediante grave ameaça configura o crime de furto."
+                         ],
+        "gabarito":  "C",
+        "explicacao":  {
+                           "texto":  "A imunidade do art. 181 é afastada quando a vítima tem 60 anos ou mais.",
+                           "exemplos":  [
+                                            "A isenção de pena do filho que furta bens do pai não se aplica se o pai tiver 60 anos ou mais.",
+                                            "Quem se apropria de coisa alheia móvel de que já tinha a posse ou a detenção comete furto."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Crimes contra o patrimônio."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "ope-0013",
+        "tema":  "Crimes contra o patrimônio",
+        "enunciado":  "Assinale a alternativa verdadeira a respeito de Crimes contra o patrimônio.",
+        "alternativas":  [
+                             "Adquirir, em proveito próprio, coisa que sabe ser produto de crime configura o crime de favorecimento real.",
+                             "Quem se apropria de coisa alheia móvel de que já tinha a posse ou a detenção comete furto.",
+                             "Configura receptação adquirir coisa que se sabe ser produto de contravenção penal.",
+                             "Qualifica-se o furto se a subtração for de veículo automotor que venha a ser transportado para outro estado ou para o exterior."
+                         ],
+        "gabarito":  "D",
+        "explicacao":  {
+                           "texto":  "É uma qualificadora específica, com pena de reclusão de três a oito anos.",
+                           "exemplos":  [
+                                            "Qualifica-se o furto se a subtração for de veículo automotor que venha a ser transportado para outro estado ou para o exterior.",
+                                            "Adquirir, em proveito próprio, coisa que sabe ser produto de crime configura o crime de favorecimento real."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Crimes contra o patrimônio."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "ope-0014",
+        "tema":  "Crimes contra o patrimônio",
+        "enunciado":  "Qual enunciado está correto quanto a Crimes contra o patrimônio?",
+        "alternativas":  [
+                             "No roubo impróprio, a violência ou a grave ameaça é empregada logo depois de subtraída a coisa, para assegurar a impunidade do crime ou a detenção da coisa.",
+                             "Subtrair, para si ou para outrem, coisa alheia móvel mediante grave ameaça configura o crime de furto.",
+                             "Adquirir, em proveito próprio, coisa que sabe ser produto de crime configura o crime de favorecimento real.",
+                             "Quem se apropria de coisa alheia móvel de que já tinha a posse ou a detenção comete furto."
+                         ],
+        "gabarito":  "A",
+        "explicacao":  {
+                           "texto":  "No roubo próprio, a violência vem antes ou durante a subtração; no impróprio, logo depois.",
+                           "exemplos":  [
+                                            "No roubo impróprio, a violência ou a grave ameaça é empregada logo depois de subtraída a coisa, para assegurar a impunidade do crime ou a detenção da coisa.",
+                                            "Subtrair, para si ou para outrem, coisa alheia móvel mediante grave ameaça configura o crime de furto."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Crimes contra o patrimônio."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "ope-0015",
+        "tema":  "Crimes contra o patrimônio",
+        "enunciado":  "Sobre as regras de Crimes contra o patrimônio, marque a opção certa.",
+        "alternativas":  [
+                             "Configura receptação adquirir coisa que se sabe ser produto de contravenção penal.",
+                             "Há crime de latrocínio quando o homicídio se consuma, ainda que não realize o agente a subtração de bens da vítima.",
+                             "Subtrair, para si ou para outrem, coisa alheia móvel mediante grave ameaça configura o crime de furto.",
+                             "Adquirir, em proveito próprio, coisa que sabe ser produto de crime configura o crime de favorecimento real."
+                         ],
+        "gabarito":  "B",
+        "explicacao":  {
+                           "texto":  "Para o STF, a consumação do latrocínio depende da morte, não da subtração.",
+                           "exemplos":  [
+                                            "Há crime de latrocínio quando o homicídio se consuma, ainda que não realize o agente a subtração de bens da vítima.",
+                                            "Configura receptação adquirir coisa que se sabe ser produto de contravenção penal."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Crimes contra o patrimônio."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "ope-0016",
+        "tema":  "Crimes contra o patrimônio",
+        "enunciado":  "Em matéria de Crimes contra o patrimônio, assinale a afirmação correta.",
+        "alternativas":  [
+                             "Quem se apropria de coisa alheia móvel de que já tinha a posse ou a detenção comete furto.",
+                             "Configura receptação adquirir coisa que se sabe ser produto de contravenção penal.",
+                             "Após o Pacote Anticrime, o estelionato passou a ser, em regra, crime de ação penal pública condicionada à representação.",
+                             "Subtrair, para si ou para outrem, coisa alheia móvel mediante grave ameaça configura o crime de furto."
+                         ],
+        "gabarito":  "C",
+        "explicacao":  {
+                           "texto":  "A Lei 13.964/2019 tornou a ação condicionada, salvo quando a vítima for a administração pública, criança ou adolescente, pessoa com deficiência mental, maior de 70 anos ou incapaz.",
+                           "exemplos":  [
+                                            "Após o Pacote Anticrime, o estelionato passou a ser, em regra, crime de ação penal pública condicionada à representação.",
+                                            "Quem se apropria de coisa alheia móvel de que já tinha a posse ou a detenção comete furto."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Crimes contra o patrimônio."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "ope-0017",
+        "tema":  "Crimes contra o patrimônio",
+        "enunciado":  "Escolha a alternativa que descreve corretamente Crimes contra o patrimônio.",
+        "alternativas":  [
+                             "Adquirir, em proveito próprio, coisa que sabe ser produto de crime configura o crime de favorecimento real.",
+                             "Quem se apropria de coisa alheia móvel de que já tinha a posse ou a detenção comete furto.",
+                             "Configura receptação adquirir coisa que se sabe ser produto de contravenção penal.",
+                             "Equipara-se à coisa móvel, para fins de furto, a energia elétrica ou qualquer outra que tenha valor econômico."
+                         ],
+        "gabarito":  "D",
+        "explicacao":  {
+                           "texto":  "O item reproduz o § 3º do art. 155.",
+                           "exemplos":  [
+                                            "Equipara-se à coisa móvel, para fins de furto, a energia elétrica ou qualquer outra que tenha valor econômico.",
+                                            "Adquirir, em proveito próprio, coisa que sabe ser produto de crime configura o crime de favorecimento real."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Crimes contra o patrimônio."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "ope-0018",
+        "tema":  "Crimes contra o patrimônio",
+        "enunciado":  "A única afirmação correta sobre Crimes contra o patrimônio é:",
+        "alternativas":  [
+                             "O estelionato, em regra, depende de representação, salvo se a vítima for a Administração Pública, criança ou adolescente, pessoa com deficiência mental, maior de 70 anos ou incapaz.",
+                             "Subtrair, para si ou para outrem, coisa alheia móvel mediante grave ameaça configura o crime de furto.",
+                             "Adquirir, em proveito próprio, coisa que sabe ser produto de crime configura o crime de favorecimento real.",
+                             "Quem se apropria de coisa alheia móvel de que já tinha a posse ou a detenção comete furto."
+                         ],
+        "gabarito":  "A",
+        "explicacao":  {
+                           "texto":  "A regra foi incluída pela Lei 13.964/2019.",
+                           "exemplos":  [
+                                            "O estelionato, em regra, depende de representação, salvo se a vítima for a Administração Pública, criança ou adolescente, pessoa com deficiência mental, maior de 70 anos ou incapaz.",
+                                            "Subtrair, para si ou para outrem, coisa alheia móvel mediante grave ameaça configura o crime de furto."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Crimes contra o patrimônio."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "ope-0019",
+        "tema":  "Crimes contra o patrimônio",
+        "enunciado":  "Considerando Crimes contra o patrimônio, selecione a proposição verdadeira.",
+        "alternativas":  [
+                             "Configura receptação adquirir coisa que se sabe ser produto de contravenção penal.",
+                             "A isenção de pena do filho que furta bens do pai não se aplica se o pai tiver 60 anos ou mais.",
+                             "Subtrair, para si ou para outrem, coisa alheia móvel mediante grave ameaça configura o crime de furto.",
+                             "Adquirir, em proveito próprio, coisa que sabe ser produto de crime configura o crime de favorecimento real."
+                         ],
+        "gabarito":  "B",
+        "explicacao":  {
+                           "texto":  "A imunidade do art. 181 é afastada quando a vítima tem 60 anos ou mais.",
+                           "exemplos":  [
+                                            "A isenção de pena do filho que furta bens do pai não se aplica se o pai tiver 60 anos ou mais.",
+                                            "Configura receptação adquirir coisa que se sabe ser produto de contravenção penal."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Crimes contra o patrimônio."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "ope-0020",
+        "tema":  "Crimes contra o patrimônio",
+        "enunciado":  "Qual opção corresponde corretamente a Crimes contra o patrimônio?",
+        "alternativas":  [
+                             "Quem se apropria de coisa alheia móvel de que já tinha a posse ou a detenção comete furto.",
+                             "Configura receptação adquirir coisa que se sabe ser produto de contravenção penal.",
+                             "Qualifica-se o furto se a subtração for de veículo automotor que venha a ser transportado para outro estado ou para o exterior.",
+                             "Subtrair, para si ou para outrem, coisa alheia móvel mediante grave ameaça configura o crime de furto."
+                         ],
+        "gabarito":  "C",
+        "explicacao":  {
+                           "texto":  "É uma qualificadora específica, com pena de reclusão de três a oito anos.",
+                           "exemplos":  [
+                                            "Qualifica-se o furto se a subtração for de veículo automotor que venha a ser transportado para outro estado ou para o exterior.",
+                                            "Quem se apropria de coisa alheia móvel de que já tinha a posse ou a detenção comete furto."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Crimes contra o patrimônio."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "ope-0021",
+        "tema":  "Crimes contra o patrimônio",
+        "enunciado":  "A respeito das normas de Crimes contra o patrimônio, identifique a alternativa correta.",
+        "alternativas":  [
+                             "Adquirir, em proveito próprio, coisa que sabe ser produto de crime configura o crime de favorecimento real.",
+                             "Quem se apropria de coisa alheia móvel de que já tinha a posse ou a detenção comete furto.",
+                             "Configura receptação adquirir coisa que se sabe ser produto de contravenção penal.",
+                             "No roubo impróprio, a violência ou a grave ameaça é empregada logo depois de subtraída a coisa, para assegurar a impunidade do crime ou a detenção da coisa."
+                         ],
+        "gabarito":  "D",
+        "explicacao":  {
+                           "texto":  "No roubo próprio, a violência vem antes ou durante a subtração; no impróprio, logo depois.",
+                           "exemplos":  [
+                                            "No roubo impróprio, a violência ou a grave ameaça é empregada logo depois de subtraída a coisa, para assegurar a impunidade do crime ou a detenção da coisa.",
+                                            "Adquirir, em proveito próprio, coisa que sabe ser produto de crime configura o crime de favorecimento real."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Crimes contra o patrimônio."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "ope-0022",
+        "tema":  "Crimes contra o patrimônio",
+        "enunciado":  "Marque o enunciado correto sobre Crimes contra o patrimônio.",
+        "alternativas":  [
+                             "Há crime de latrocínio quando o homicídio se consuma, ainda que não realize o agente a subtração de bens da vítima.",
+                             "Subtrair, para si ou para outrem, coisa alheia móvel mediante grave ameaça configura o crime de furto.",
+                             "Adquirir, em proveito próprio, coisa que sabe ser produto de crime configura o crime de favorecimento real.",
+                             "Quem se apropria de coisa alheia móvel de que já tinha a posse ou a detenção comete furto."
+                         ],
+        "gabarito":  "A",
+        "explicacao":  {
+                           "texto":  "Para o STF, a consumação do latrocínio depende da morte, não da subtração.",
+                           "exemplos":  [
+                                            "Há crime de latrocínio quando o homicídio se consuma, ainda que não realize o agente a subtração de bens da vítima.",
+                                            "Subtrair, para si ou para outrem, coisa alheia móvel mediante grave ameaça configura o crime de furto."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Crimes contra o patrimônio."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "ope-0023",
+        "tema":  "Crimes contra o patrimônio",
+        "enunciado":  "Sobre o conteúdo de Crimes contra o patrimônio, escolha a afirmação verdadeira.",
+        "alternativas":  [
+                             "Configura receptação adquirir coisa que se sabe ser produto de contravenção penal.",
+                             "Após o Pacote Anticrime, o estelionato passou a ser, em regra, crime de ação penal pública condicionada à representação.",
+                             "Subtrair, para si ou para outrem, coisa alheia móvel mediante grave ameaça configura o crime de furto.",
+                             "Adquirir, em proveito próprio, coisa que sabe ser produto de crime configura o crime de favorecimento real."
+                         ],
+        "gabarito":  "B",
+        "explicacao":  {
+                           "texto":  "A Lei 13.964/2019 tornou a ação condicionada, salvo quando a vítima for a administração pública, criança ou adolescente, pessoa com deficiência mental, maior de 70 anos ou incapaz.",
+                           "exemplos":  [
+                                            "Após o Pacote Anticrime, o estelionato passou a ser, em regra, crime de ação penal pública condicionada à representação.",
+                                            "Configura receptação adquirir coisa que se sabe ser produto de contravenção penal."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Crimes contra o patrimônio."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "ope-0024",
+        "tema":  "Crimes contra o patrimônio",
+        "enunciado":  "Indique qual alternativa está correta em Crimes contra o patrimônio.",
+        "alternativas":  [
+                             "Quem se apropria de coisa alheia móvel de que já tinha a posse ou a detenção comete furto.",
+                             "Configura receptação adquirir coisa que se sabe ser produto de contravenção penal.",
+                             "Equipara-se à coisa móvel, para fins de furto, a energia elétrica ou qualquer outra que tenha valor econômico.",
+                             "Subtrair, para si ou para outrem, coisa alheia móvel mediante grave ameaça configura o crime de furto."
+                         ],
+        "gabarito":  "C",
+        "explicacao":  {
+                           "texto":  "O item reproduz o § 3º do art. 155.",
+                           "exemplos":  [
+                                            "Equipara-se à coisa móvel, para fins de furto, a energia elétrica ou qualquer outra que tenha valor econômico.",
+                                            "Quem se apropria de coisa alheia móvel de que já tinha a posse ou a detenção comete furto."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Crimes contra o patrimônio."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "ope-0025",
+        "tema":  "Crimes contra o patrimônio",
+        "enunciado":  "Assinale a proposição compatível com Crimes contra o patrimônio.",
+        "alternativas":  [
+                             "Adquirir, em proveito próprio, coisa que sabe ser produto de crime configura o crime de favorecimento real.",
+                             "Quem se apropria de coisa alheia móvel de que já tinha a posse ou a detenção comete furto.",
+                             "Configura receptação adquirir coisa que se sabe ser produto de contravenção penal.",
+                             "O estelionato, em regra, depende de representação, salvo se a vítima for a Administração Pública, criança ou adolescente, pessoa com deficiência mental, maior de 70 anos ou incapaz."
+                         ],
+        "gabarito":  "D",
+        "explicacao":  {
+                           "texto":  "A regra foi incluída pela Lei 13.964/2019.",
+                           "exemplos":  [
+                                            "O estelionato, em regra, depende de representação, salvo se a vítima for a Administração Pública, criança ou adolescente, pessoa com deficiência mental, maior de 70 anos ou incapaz.",
+                                            "Adquirir, em proveito próprio, coisa que sabe ser produto de crime configura o crime de favorecimento real."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Crimes contra o patrimônio."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "ope-0026",
+        "tema":  "Crimes contra a administração pública",
+        "enunciado":  "A respeito de Crimes contra a administração pública, marque a opção verdadeira.",
+        "alternativas":  [
+                             "O funcionário público que se apropria de dinheiro de que tem a posse em razão do cargo comete o crime de peculato.",
+                             "No peculato culposo, a reparação do dano após a sentença irrecorrível extingue a punibilidade.",
+                             "Exigir, para si ou para outrem, vantagem indevida, em razão da função, configura o crime de corrupção passiva.",
+                             "Retardar ou deixar de praticar, indevidamente, ato de ofício para satisfazer interesse ou sentimento pessoal configura corrupção passiva privilegiada."
+                         ],
+        "gabarito":  "A",
+        "explicacao":  {
+                           "texto":  "É o peculato-apropriação, previsto no caput do art. 312.",
+                           "exemplos":  [
+                                            "O funcionário público que se apropria de dinheiro de que tem a posse em razão do cargo comete o crime de peculato.",
+                                            "No peculato culposo, a reparação do dano após a sentença irrecorrível extingue a punibilidade."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Crimes contra a administração pública."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "ope-0027",
+        "tema":  "Crimes contra a administração pública",
+        "enunciado":  "Qual alternativa apresenta informação correta sobre Crimes contra a administração pública?",
+        "alternativas":  [
+                             "Opor-se à execução de ato legal, mediante violência ou ameaça a funcionário competente para executá-lo, configura o crime de desobediência.",
+                             "A corrupção passiva consuma-se com a mera solicitação da vantagem indevida, ainda que ela não venha a ser recebida.",
+                             "Comete prevaricação o funcionário que, por indulgência, deixa de responsabilizar subordinado que cometeu infração no exercício do cargo.",
+                             "O funcionário que solicita vantagem indevida em razão da função comete concussão."
+                         ],
+        "gabarito":  "B",
+        "explicacao":  {
+                           "texto":  "É crime formal: na modalidade solicitar, consuma-se com o pedido.",
+                           "exemplos":  [
+                                            "A corrupção passiva consuma-se com a mera solicitação da vantagem indevida, ainda que ela não venha a ser recebida.",
+                                            "Opor-se à execução de ato legal, mediante violência ou ameaça a funcionário competente para executá-lo, configura o crime de desobediência."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Crimes contra a administração pública."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "ope-0028",
+        "tema":  "Crimes contra a administração pública",
+        "enunciado":  "Em relação a Crimes contra a administração pública, escolha a afirmação correta.",
+        "alternativas":  [
+                             "Configura resistência a simples oposição passiva, sem violência ou ameaça, à execução de ato legal por funcionário competente.",
+                             "No peculato culposo, a reparação do dano após a sentença irrecorrível extingue a punibilidade.",
+                             "Segundo o STF, o crime de desacato foi recepcionado pela Constituição de 1988.",
+                             "Exigir, para si ou para outrem, vantagem indevida, em razão da função, configura o crime de corrupção passiva."
+                         ],
+        "gabarito":  "C",
+        "explicacao":  {
+                           "texto":  "Na ADPF 496, o STF entendeu que o desacato é compatível com a Constituição e com a Convenção Americana de Direitos Humanos.",
+                           "exemplos":  [
+                                            "Segundo o STF, o crime de desacato foi recepcionado pela Constituição de 1988.",
+                                            "Configura resistência a simples oposição passiva, sem violência ou ameaça, à execução de ato legal por funcionário competente."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Crimes contra a administração pública."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "ope-0029",
+        "tema":  "Crimes contra a administração pública",
+        "enunciado":  "Acerca de Crimes contra a administração pública, assinale o item correto.",
+        "alternativas":  [
+                             "Retardar ou deixar de praticar, indevidamente, ato de ofício para satisfazer interesse ou sentimento pessoal configura corrupção passiva privilegiada.",
+                             "Opor-se à execução de ato legal, mediante violência ou ameaça a funcionário competente para executá-lo, configura o crime de desobediência.",
+                             "Comete prevaricação o funcionário que, por indulgência, deixa de responsabilizar subordinado que cometeu infração no exercício do cargo.",
+                             "Oferecer ou prometer vantagem indevida a funcionário público para determiná-lo a praticar, omitir ou retardar ato de ofício configura corrupção ativa."
+                         ],
+        "gabarito":  "D",
+        "explicacao":  {
+                           "texto":  "É o crime do particular que corrompe, previsto no art. 333.",
+                           "exemplos":  [
+                                            "Oferecer ou prometer vantagem indevida a funcionário público para determiná-lo a praticar, omitir ou retardar ato de ofício configura corrupção ativa.",
+                                            "Retardar ou deixar de praticar, indevidamente, ato de ofício para satisfazer interesse ou sentimento pessoal configura corrupção passiva privilegiada."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Crimes contra a administração pública."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "ope-0030",
+        "tema":  "Crimes contra a administração pública",
+        "enunciado":  "Indique a proposição correta sobre Crimes contra a administração pública.",
+        "alternativas":  [
+                             "Equipara-se a funcionário público, para os efeitos penais, quem exerce cargo, emprego ou função em entidade paraestatal.",
+                             "O funcionário que solicita vantagem indevida em razão da função comete concussão.",
+                             "Configura resistência a simples oposição passiva, sem violência ou ameaça, à execução de ato legal por funcionário competente.",
+                             "No peculato culposo, a reparação do dano após a sentença irrecorrível extingue a punibilidade."
+                         ],
+        "gabarito":  "A",
+        "explicacao":  {
+                           "texto":  "O conceito penal de funcionário público é amplo e inclui quem trabalha em paraestatal ou em empresa contratada para executar atividade típica da administração.",
+                           "exemplos":  [
+                                            "Equipara-se a funcionário público, para os efeitos penais, quem exerce cargo, emprego ou função em entidade paraestatal.",
+                                            "O funcionário que solicita vantagem indevida em razão da função comete concussão."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Crimes contra a administração pública."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "ope-0031",
+        "tema":  "Crimes contra a administração pública",
+        "enunciado":  "No tema Crimes contra a administração pública, qual afirmação está de acordo com a regra?",
+        "alternativas":  [
+                             "Exigir, para si ou para outrem, vantagem indevida, em razão da função, configura o crime de corrupção passiva.",
+                             "Comete prevaricação o funcionário que retarda ou deixa de praticar, indevidamente, ato de ofício, ou o pratica contra disposição expressa de lei, para satisfazer interesse ou sentimento pessoal.",
+                             "Retardar ou deixar de praticar, indevidamente, ato de ofício para satisfazer interesse ou sentimento pessoal configura corrupção passiva privilegiada.",
+                             "Opor-se à execução de ato legal, mediante violência ou ameaça a funcionário competente para executá-lo, configura o crime de desobediência."
+                         ],
+        "gabarito":  "B",
+        "explicacao":  {
+                           "texto":  "O elemento “interesse ou sentimento pessoal” diferencia a prevaricação.",
+                           "exemplos":  [
+                                            "Comete prevaricação o funcionário que retarda ou deixa de praticar, indevidamente, ato de ofício, ou o pratica contra disposição expressa de lei, para satisfazer interesse ou sentimento pessoal.",
+                                            "Exigir, para si ou para outrem, vantagem indevida, em razão da função, configura o crime de corrupção passiva."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Crimes contra a administração pública."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "ope-0032",
+        "tema":  "Crimes contra a administração pública",
+        "enunciado":  "Assinale a alternativa verdadeira a respeito de Crimes contra a administração pública.",
+        "alternativas":  [
+                             "Comete prevaricação o funcionário que, por indulgência, deixa de responsabilizar subordinado que cometeu infração no exercício do cargo.",
+                             "O funcionário que solicita vantagem indevida em razão da função comete concussão.",
+                             "No peculato culposo, a reparação do dano antes da sentença irrecorrível extingue a punibilidade; se posterior, reduz de metade a pena imposta.",
+                             "Configura resistência a simples oposição passiva, sem violência ou ameaça, à execução de ato legal por funcionário competente."
+                         ],
+        "gabarito":  "C",
+        "explicacao":  {
+                           "texto":  "O item reproduz o § 3º do art. 312.",
+                           "exemplos":  [
+                                            "No peculato culposo, a reparação do dano antes da sentença irrecorrível extingue a punibilidade; se posterior, reduz de metade a pena imposta.",
+                                            "Comete prevaricação o funcionário que, por indulgência, deixa de responsabilizar subordinado que cometeu infração no exercício do cargo."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Crimes contra a administração pública."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "ope-0033",
+        "tema":  "Crimes contra a administração pública",
+        "enunciado":  "Qual enunciado está correto quanto a Crimes contra a administração pública?",
+        "alternativas":  [
+                             "No peculato culposo, a reparação do dano após a sentença irrecorrível extingue a punibilidade.",
+                             "Exigir, para si ou para outrem, vantagem indevida, em razão da função, configura o crime de corrupção passiva.",
+                             "Retardar ou deixar de praticar, indevidamente, ato de ofício para satisfazer interesse ou sentimento pessoal configura corrupção passiva privilegiada.",
+                             "Comete concussão o funcionário público que exige vantagem indevida em razão da função, ainda que fora dela ou antes de assumi-la."
+                         ],
+        "gabarito":  "D",
+        "explicacao":  {
+                           "texto":  "O item reproduz o núcleo e as circunstâncias do tipo.",
+                           "exemplos":  [
+                                            "Comete concussão o funcionário público que exige vantagem indevida em razão da função, ainda que fora dela ou antes de assumi-la.",
+                                            "No peculato culposo, a reparação do dano após a sentença irrecorrível extingue a punibilidade."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Crimes contra a administração pública."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "ope-0034",
+        "tema":  "Crimes contra a administração pública",
+        "enunciado":  "Sobre as regras de Crimes contra a administração pública, marque a opção certa.",
+        "alternativas":  [
+                             "Equipara-se a funcionário público, para fins penais, quem trabalha para empresa prestadora de serviço contratada ou conveniada para executar atividade típica da Administração Pública.",
+                             "Opor-se à execução de ato legal, mediante violência ou ameaça a funcionário competente para executá-lo, configura o crime de desobediência.",
+                             "Comete prevaricação o funcionário que, por indulgência, deixa de responsabilizar subordinado que cometeu infração no exercício do cargo.",
+                             "O funcionário que solicita vantagem indevida em razão da função comete concussão."
+                         ],
+        "gabarito":  "A",
+        "explicacao":  {
+                           "texto":  "O item reproduz a segunda parte do § 1º do art. 327.",
+                           "exemplos":  [
+                                            "Equipara-se a funcionário público, para fins penais, quem trabalha para empresa prestadora de serviço contratada ou conveniada para executar atividade típica da Administração Pública.",
+                                            "Opor-se à execução de ato legal, mediante violência ou ameaça a funcionário competente para executá-lo, configura o crime de desobediência."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Crimes contra a administração pública."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "ope-0035",
+        "tema":  "Crimes contra a administração pública",
+        "enunciado":  "Em matéria de Crimes contra a administração pública, assinale a afirmação correta.",
+        "alternativas":  [
+                             "Configura resistência a simples oposição passiva, sem violência ou ameaça, à execução de ato legal por funcionário competente.",
+                             "Importar ou exportar mercadoria proibida configura contrabando; iludir o pagamento de imposto devido pela entrada de mercadoria permitida configura descaminho.",
+                             "No peculato culposo, a reparação do dano após a sentença irrecorrível extingue a punibilidade.",
+                             "Exigir, para si ou para outrem, vantagem indevida, em razão da função, configura o crime de corrupção passiva."
+                         ],
+        "gabarito":  "B",
+        "explicacao":  {
+                           "texto":  "Os dois crimes são frequentes na fiscalização das rodovias federais.",
+                           "exemplos":  [
+                                            "Importar ou exportar mercadoria proibida configura contrabando; iludir o pagamento de imposto devido pela entrada de mercadoria permitida configura descaminho.",
+                                            "Configura resistência a simples oposição passiva, sem violência ou ameaça, à execução de ato legal por funcionário competente."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Crimes contra a administração pública."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "ope-0036",
+        "tema":  "Crimes contra a administração pública",
+        "enunciado":  "Escolha a alternativa que descreve corretamente Crimes contra a administração pública.",
+        "alternativas":  [
+                             "Retardar ou deixar de praticar, indevidamente, ato de ofício para satisfazer interesse ou sentimento pessoal configura corrupção passiva privilegiada.",
+                             "Opor-se à execução de ato legal, mediante violência ou ameaça a funcionário competente para executá-lo, configura o crime de desobediência.",
+                             "O funcionário público que se apropria de dinheiro de que tem a posse em razão do cargo comete o crime de peculato.",
+                             "Comete prevaricação o funcionário que, por indulgência, deixa de responsabilizar subordinado que cometeu infração no exercício do cargo."
+                         ],
+        "gabarito":  "C",
+        "explicacao":  {
+                           "texto":  "É o peculato-apropriação, previsto no caput do art. 312.",
+                           "exemplos":  [
+                                            "O funcionário público que se apropria de dinheiro de que tem a posse em razão do cargo comete o crime de peculato.",
+                                            "Retardar ou deixar de praticar, indevidamente, ato de ofício para satisfazer interesse ou sentimento pessoal configura corrupção passiva privilegiada."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Crimes contra a administração pública."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "ope-0037",
+        "tema":  "Crimes contra a administração pública",
+        "enunciado":  "A única afirmação correta sobre Crimes contra a administração pública é:",
+        "alternativas":  [
+                             "O funcionário que solicita vantagem indevida em razão da função comete concussão.",
+                             "Configura resistência a simples oposição passiva, sem violência ou ameaça, à execução de ato legal por funcionário competente.",
+                             "No peculato culposo, a reparação do dano após a sentença irrecorrível extingue a punibilidade.",
+                             "A corrupção passiva consuma-se com a mera solicitação da vantagem indevida, ainda que ela não venha a ser recebida."
+                         ],
+        "gabarito":  "D",
+        "explicacao":  {
+                           "texto":  "É crime formal: na modalidade solicitar, consuma-se com o pedido.",
+                           "exemplos":  [
+                                            "A corrupção passiva consuma-se com a mera solicitação da vantagem indevida, ainda que ela não venha a ser recebida.",
+                                            "O funcionário que solicita vantagem indevida em razão da função comete concussão."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Crimes contra a administração pública."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "ope-0038",
+        "tema":  "Crimes contra a administração pública",
+        "enunciado":  "Considerando Crimes contra a administração pública, selecione a proposição verdadeira.",
+        "alternativas":  [
+                             "Segundo o STF, o crime de desacato foi recepcionado pela Constituição de 1988.",
+                             "Exigir, para si ou para outrem, vantagem indevida, em razão da função, configura o crime de corrupção passiva.",
+                             "Retardar ou deixar de praticar, indevidamente, ato de ofício para satisfazer interesse ou sentimento pessoal configura corrupção passiva privilegiada.",
+                             "Opor-se à execução de ato legal, mediante violência ou ameaça a funcionário competente para executá-lo, configura o crime de desobediência."
+                         ],
+        "gabarito":  "A",
+        "explicacao":  {
+                           "texto":  "Na ADPF 496, o STF entendeu que o desacato é compatível com a Constituição e com a Convenção Americana de Direitos Humanos.",
+                           "exemplos":  [
+                                            "Segundo o STF, o crime de desacato foi recepcionado pela Constituição de 1988.",
+                                            "Exigir, para si ou para outrem, vantagem indevida, em razão da função, configura o crime de corrupção passiva."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Crimes contra a administração pública."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "ope-0039",
+        "tema":  "Crimes contra a administração pública",
+        "enunciado":  "Qual opção corresponde corretamente a Crimes contra a administração pública?",
+        "alternativas":  [
+                             "Comete prevaricação o funcionário que, por indulgência, deixa de responsabilizar subordinado que cometeu infração no exercício do cargo.",
+                             "Oferecer ou prometer vantagem indevida a funcionário público para determiná-lo a praticar, omitir ou retardar ato de ofício configura corrupção ativa.",
+                             "O funcionário que solicita vantagem indevida em razão da função comete concussão.",
+                             "Configura resistência a simples oposição passiva, sem violência ou ameaça, à execução de ato legal por funcionário competente."
+                         ],
+        "gabarito":  "B",
+        "explicacao":  {
+                           "texto":  "É o crime do particular que corrompe, previsto no art. 333.",
+                           "exemplos":  [
+                                            "Oferecer ou prometer vantagem indevida a funcionário público para determiná-lo a praticar, omitir ou retardar ato de ofício configura corrupção ativa.",
+                                            "Comete prevaricação o funcionário que, por indulgência, deixa de responsabilizar subordinado que cometeu infração no exercício do cargo."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Crimes contra a administração pública."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "ope-0040",
+        "tema":  "Crimes contra a administração pública",
+        "enunciado":  "A respeito das normas de Crimes contra a administração pública, identifique a alternativa correta.",
+        "alternativas":  [
+                             "No peculato culposo, a reparação do dano após a sentença irrecorrível extingue a punibilidade.",
+                             "Exigir, para si ou para outrem, vantagem indevida, em razão da função, configura o crime de corrupção passiva.",
+                             "Equipara-se a funcionário público, para os efeitos penais, quem exerce cargo, emprego ou função em entidade paraestatal.",
+                             "Retardar ou deixar de praticar, indevidamente, ato de ofício para satisfazer interesse ou sentimento pessoal configura corrupção passiva privilegiada."
+                         ],
+        "gabarito":  "C",
+        "explicacao":  {
+                           "texto":  "O conceito penal de funcionário público é amplo e inclui quem trabalha em paraestatal ou em empresa contratada para executar atividade típica da administração.",
+                           "exemplos":  [
+                                            "Equipara-se a funcionário público, para os efeitos penais, quem exerce cargo, emprego ou função em entidade paraestatal.",
+                                            "No peculato culposo, a reparação do dano após a sentença irrecorrível extingue a punibilidade."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Crimes contra a administração pública."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "ope-0041",
+        "tema":  "Crimes contra a administração pública",
+        "enunciado":  "Marque o enunciado correto sobre Crimes contra a administração pública.",
+        "alternativas":  [
+                             "Opor-se à execução de ato legal, mediante violência ou ameaça a funcionário competente para executá-lo, configura o crime de desobediência.",
+                             "Comete prevaricação o funcionário que, por indulgência, deixa de responsabilizar subordinado que cometeu infração no exercício do cargo.",
+                             "O funcionário que solicita vantagem indevida em razão da função comete concussão.",
+                             "Comete prevaricação o funcionário que retarda ou deixa de praticar, indevidamente, ato de ofício, ou o pratica contra disposição expressa de lei, para satisfazer interesse ou sentimento pessoal."
+                         ],
+        "gabarito":  "D",
+        "explicacao":  {
+                           "texto":  "O elemento “interesse ou sentimento pessoal” diferencia a prevaricação.",
+                           "exemplos":  [
+                                            "Comete prevaricação o funcionário que retarda ou deixa de praticar, indevidamente, ato de ofício, ou o pratica contra disposição expressa de lei, para satisfazer interesse ou sentimento pessoal.",
+                                            "Opor-se à execução de ato legal, mediante violência ou ameaça a funcionário competente para executá-lo, configura o crime de desobediência."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Crimes contra a administração pública."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "ope-0042",
+        "tema":  "Crimes contra a administração pública",
+        "enunciado":  "Sobre o conteúdo de Crimes contra a administração pública, escolha a afirmação verdadeira.",
+        "alternativas":  [
+                             "No peculato culposo, a reparação do dano antes da sentença irrecorrível extingue a punibilidade; se posterior, reduz de metade a pena imposta.",
+                             "Configura resistência a simples oposição passiva, sem violência ou ameaça, à execução de ato legal por funcionário competente.",
+                             "No peculato culposo, a reparação do dano após a sentença irrecorrível extingue a punibilidade.",
+                             "Exigir, para si ou para outrem, vantagem indevida, em razão da função, configura o crime de corrupção passiva."
+                         ],
+        "gabarito":  "A",
+        "explicacao":  {
+                           "texto":  "O item reproduz o § 3º do art. 312.",
+                           "exemplos":  [
+                                            "No peculato culposo, a reparação do dano antes da sentença irrecorrível extingue a punibilidade; se posterior, reduz de metade a pena imposta.",
+                                            "Configura resistência a simples oposição passiva, sem violência ou ameaça, à execução de ato legal por funcionário competente."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Crimes contra a administração pública."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "ope-0043",
+        "tema":  "Crimes contra a administração pública",
+        "enunciado":  "Indique qual alternativa está correta em Crimes contra a administração pública.",
+        "alternativas":  [
+                             "Retardar ou deixar de praticar, indevidamente, ato de ofício para satisfazer interesse ou sentimento pessoal configura corrupção passiva privilegiada.",
+                             "Comete concussão o funcionário público que exige vantagem indevida em razão da função, ainda que fora dela ou antes de assumi-la.",
+                             "Opor-se à execução de ato legal, mediante violência ou ameaça a funcionário competente para executá-lo, configura o crime de desobediência.",
+                             "Comete prevaricação o funcionário que, por indulgência, deixa de responsabilizar subordinado que cometeu infração no exercício do cargo."
+                         ],
+        "gabarito":  "B",
+        "explicacao":  {
+                           "texto":  "O item reproduz o núcleo e as circunstâncias do tipo.",
+                           "exemplos":  [
+                                            "Comete concussão o funcionário público que exige vantagem indevida em razão da função, ainda que fora dela ou antes de assumi-la.",
+                                            "Retardar ou deixar de praticar, indevidamente, ato de ofício para satisfazer interesse ou sentimento pessoal configura corrupção passiva privilegiada."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Crimes contra a administração pública."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "ope-0044",
+        "tema":  "Crimes contra a administração pública",
+        "enunciado":  "Assinale a proposição compatível com Crimes contra a administração pública.",
+        "alternativas":  [
+                             "O funcionário que solicita vantagem indevida em razão da função comete concussão.",
+                             "Configura resistência a simples oposição passiva, sem violência ou ameaça, à execução de ato legal por funcionário competente.",
+                             "Equipara-se a funcionário público, para fins penais, quem trabalha para empresa prestadora de serviço contratada ou conveniada para executar atividade típica da Administração Pública.",
+                             "No peculato culposo, a reparação do dano após a sentença irrecorrível extingue a punibilidade."
+                         ],
+        "gabarito":  "C",
+        "explicacao":  {
+                           "texto":  "O item reproduz a segunda parte do § 1º do art. 327.",
+                           "exemplos":  [
+                                            "Equipara-se a funcionário público, para fins penais, quem trabalha para empresa prestadora de serviço contratada ou conveniada para executar atividade típica da Administração Pública.",
+                                            "O funcionário que solicita vantagem indevida em razão da função comete concussão."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Crimes contra a administração pública."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "ope-0045",
+        "tema":  "Crimes contra a administração pública",
+        "enunciado":  "Sobre Crimes contra a administração pública, assinale a afirmativa correta.",
+        "alternativas":  [
+                             "Exigir, para si ou para outrem, vantagem indevida, em razão da função, configura o crime de corrupção passiva.",
+                             "Retardar ou deixar de praticar, indevidamente, ato de ofício para satisfazer interesse ou sentimento pessoal configura corrupção passiva privilegiada.",
+                             "Opor-se à execução de ato legal, mediante violência ou ameaça a funcionário competente para executá-lo, configura o crime de desobediência.",
+                             "Importar ou exportar mercadoria proibida configura contrabando; iludir o pagamento de imposto devido pela entrada de mercadoria permitida configura descaminho."
+                         ],
+        "gabarito":  "D",
+        "explicacao":  {
+                           "texto":  "Os dois crimes são frequentes na fiscalização das rodovias federais.",
+                           "exemplos":  [
+                                            "Importar ou exportar mercadoria proibida configura contrabando; iludir o pagamento de imposto devido pela entrada de mercadoria permitida configura descaminho.",
+                                            "Exigir, para si ou para outrem, vantagem indevida, em razão da função, configura o crime de corrupção passiva."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Crimes contra a administração pública."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "ope-0046",
+        "tema":  "Excludentes de ilicitude",
+        "enunciado":  "Qual alternativa apresenta informação correta sobre Excludentes de ilicitude?",
+        "alternativas":  [
+                             "Não há crime quando o agente pratica o fato em estado de necessidade, em legítima defesa, em estrito cumprimento de dever legal ou no exercício regular de direito.",
+                             "A legítima defesa pode ser invocada contra agressão futura, desde que provável.",
+                             "Ninguém pode ser punido por fato que lei posterior deixa de considerar crime, cessando em virtude dela a execução e os efeitos civis da sentença condenatória.",
+                             "A lei posterior que de qualquer modo favorecer o agente aplica-se aos fatos anteriores, salvo se já decididos por sentença condenatória transitada em julgado."
+                         ],
+        "gabarito":  "A",
+        "explicacao":  {
+                           "texto":  "São as quatro excludentes de ilicitude previstas no Código Penal.",
+                           "exemplos":  [
+                                            "Não há crime quando o agente pratica o fato em estado de necessidade, em legítima defesa, em estrito cumprimento de dever legal ou no exercício regular de direito.",
+                                            "A legítima defesa pode ser invocada contra agressão futura, desde que provável."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Excludentes de ilicitude."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "ope-0047",
+        "tema":  "Excludentes de ilicitude",
+        "enunciado":  "Em relação a Excludentes de ilicitude, escolha a afirmação correta.",
+        "alternativas":  [
+                             "Considera-se praticado o crime no momento do resultado, ainda que outro seja o momento da ação ou omissão.",
+                             "Considera-se em legítima defesa o agente de segurança pública que repele agressão ou risco de agressão a vítima mantida refém durante a prática de crimes.",
+                             "Quanto ao lugar do crime, o Código Penal adotou a teoria da atividade, considerando apenas o local da ação ou omissão.",
+                             "No crime doloso, o agente quis o resultado, não abrangendo o dolo a hipótese em que ele apenas assume o risco de produzi-lo."
+                         ],
+        "gabarito":  "B",
+        "explicacao":  {
+                           "texto":  "A regra foi incluída pelo Pacote Anticrime, observados os requisitos do caput.",
+                           "exemplos":  [
+                                            "Considera-se em legítima defesa o agente de segurança pública que repele agressão ou risco de agressão a vítima mantida refém durante a prática de crimes.",
+                                            "Considera-se praticado o crime no momento do resultado, ainda que outro seja o momento da ação ou omissão."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Excludentes de ilicitude."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "ope-0048",
+        "tema":  "Excludentes de ilicitude",
+        "enunciado":  "Acerca de Excludentes de ilicitude, assinale o item correto.",
+        "alternativas":  [
+                             "Admite-se a punição de fato a título de culpa ainda que a lei não preveja expressamente a modalidade culposa do crime.",
+                             "Na desistência voluntária, o agente responde pela tentativa do crime que pretendia praticar.",
+                             "Em qualquer das hipóteses de exclusão de ilicitude, o agente responderá pelo excesso doloso ou culposo.",
+                             "O arrependimento posterior pode ser reconhecido no crime de roubo, desde que a coisa seja restituída antes do recebimento da denúncia."
+                         ],
+        "gabarito":  "C",
+        "explicacao":  {
+                           "texto":  "Quem ultrapassa os limites da excludente responde pelo excesso, a título de dolo ou culpa.",
+                           "exemplos":  [
+                                            "Em qualquer das hipóteses de exclusão de ilicitude, o agente responderá pelo excesso doloso ou culposo.",
+                                            "Admite-se a punição de fato a título de culpa ainda que a lei não preveja expressamente a modalidade culposa do crime."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Excludentes de ilicitude."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "ope-0049",
+        "tema":  "Excludentes de ilicitude",
+        "enunciado":  "Indique a proposição correta sobre Excludentes de ilicitude.",
+        "alternativas":  [
+                             "A embriaguez voluntária ou culposa, pelo álcool ou substância de efeitos análogos, exclui a imputabilidade penal.",
+                             "O erro sobre a ilicitude do fato, se inevitável, apenas diminui a pena.",
+                             "Se a participação no crime for de menor importância, a pena poderá ser diminuída de metade.",
+                             "Não há crime quando o agente pratica o fato em estado de necessidade, em legítima defesa, em estrito cumprimento de dever legal ou no exercício regular de direito."
+                         ],
+        "gabarito":  "D",
+        "explicacao":  {
+                           "texto":  "São as quatro excludentes de ilicitude previstas no Código Penal.",
+                           "exemplos":  [
+                                            "Não há crime quando o agente pratica o fato em estado de necessidade, em legítima defesa, em estrito cumprimento de dever legal ou no exercício regular de direito.",
+                                            "A embriaguez voluntária ou culposa, pelo álcool ou substância de efeitos análogos, exclui a imputabilidade penal."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Excludentes de ilicitude."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "ope-0050",
+        "tema":  "Excludentes de ilicitude",
+        "enunciado":  "No tema Excludentes de ilicitude, qual afirmação está de acordo com a regra?",
+        "alternativas":  [
+                             "Considera-se em legítima defesa o agente de segurança pública que repele agressão ou risco de agressão a vítima mantida refém durante a prática de crimes.",
+                             "As circunstâncias e as condições de caráter pessoal comunicam-se aos coautores e partícipes em qualquer hipótese.",
+                             "O regime inicial fechado pode ser fixado tanto para a pena de reclusão quanto para a de detenção.",
+                             "A lesão corporal que resulta perigo de vida é classificada como lesão corporal gravíssima."
+                         ],
+        "gabarito":  "A",
+        "explicacao":  {
+                           "texto":  "A regra foi incluída pelo Pacote Anticrime, observados os requisitos do caput.",
+                           "exemplos":  [
+                                            "Considera-se em legítima defesa o agente de segurança pública que repele agressão ou risco de agressão a vítima mantida refém durante a prática de crimes.",
+                                            "As circunstâncias e as condições de caráter pessoal comunicam-se aos coautores e partícipes em qualquer hipótese."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Excludentes de ilicitude."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "ope-0051",
+        "tema":  "Excludentes de ilicitude",
+        "enunciado":  "Assinale a alternativa verdadeira a respeito de Excludentes de ilicitude.",
+        "alternativas":  [
+                             "Subtrair, para si ou para outrem, coisa alheia móvel mediante grave ameaça configura o crime de furto.",
+                             "Em qualquer das hipóteses de exclusão de ilicitude, o agente responderá pelo excesso doloso ou culposo.",
+                             "Adquirir, em proveito próprio, coisa que sabe ser produto de crime configura o crime de favorecimento real.",
+                             "No peculato culposo, a reparação do dano após a sentença irrecorrível extingue a punibilidade."
+                         ],
+        "gabarito":  "B",
+        "explicacao":  {
+                           "texto":  "Quem ultrapassa os limites da excludente responde pelo excesso, a título de dolo ou culpa.",
+                           "exemplos":  [
+                                            "Em qualquer das hipóteses de exclusão de ilicitude, o agente responderá pelo excesso doloso ou culposo.",
+                                            "Subtrair, para si ou para outrem, coisa alheia móvel mediante grave ameaça configura o crime de furto."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Excludentes de ilicitude."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "ope-0052",
+        "tema":  "Excludentes de ilicitude",
+        "enunciado":  "Qual enunciado está correto quanto a Excludentes de ilicitude?",
+        "alternativas":  [
+                             "Exigir, para si ou para outrem, vantagem indevida, em razão da função, configura o crime de corrupção passiva.",
+                             "Retardar ou deixar de praticar, indevidamente, ato de ofício para satisfazer interesse ou sentimento pessoal configura corrupção passiva privilegiada.",
+                             "Não há crime quando o agente pratica o fato em estado de necessidade, em legítima defesa, em estrito cumprimento de dever legal ou no exercício regular de direito.",
+                             "Opor-se à execução de ato legal, mediante violência ou ameaça a funcionário competente para executá-lo, configura o crime de desobediência."
+                         ],
+        "gabarito":  "C",
+        "explicacao":  {
+                           "texto":  "São as quatro excludentes de ilicitude previstas no Código Penal.",
+                           "exemplos":  [
+                                            "Não há crime quando o agente pratica o fato em estado de necessidade, em legítima defesa, em estrito cumprimento de dever legal ou no exercício regular de direito.",
+                                            "Exigir, para si ou para outrem, vantagem indevida, em razão da função, configura o crime de corrupção passiva."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Excludentes de ilicitude."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "ope-0053",
+        "tema":  "Excludentes de ilicitude",
+        "enunciado":  "Sobre as regras de Excludentes de ilicitude, marque a opção certa.",
+        "alternativas":  [
+                             "Inserir declaração falsa em documento público materialmente verdadeiro configura falsificação de documento público.",
+                             "A retratação do agente extingue a punibilidade em qualquer crime.",
+                             "Segundo o STJ, o princípio da insignificância aplica-se aos crimes contra a administração pública quando o prejuízo for inferior a um salário mínimo.",
+                             "Considera-se em legítima defesa o agente de segurança pública que repele agressão ou risco de agressão a vítima mantida refém durante a prática de crimes."
+                         ],
+        "gabarito":  "D",
+        "explicacao":  {
+                           "texto":  "A regra foi incluída pelo Pacote Anticrime, observados os requisitos do caput.",
+                           "exemplos":  [
+                                            "Considera-se em legítima defesa o agente de segurança pública que repele agressão ou risco de agressão a vítima mantida refém durante a prática de crimes.",
+                                            "Inserir declaração falsa em documento público materialmente verdadeiro configura falsificação de documento público."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Excludentes de ilicitude."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "ope-0054",
+        "tema":  "Excludentes de ilicitude",
+        "enunciado":  "Em matéria de Excludentes de ilicitude, assinale a afirmação correta.",
+        "alternativas":  [
+                             "Em qualquer das hipóteses de exclusão de ilicitude, o agente responderá pelo excesso doloso ou culposo.",
+                             "Verifica-se a reincidência quando o agente comete novo crime depois de ser denunciado por crime anterior, ainda sem condenação.",
+                             "O arrependimento posterior reduz a pena quando a reparação do dano ocorre até a sentença de primeiro grau.",
+                             "O perdão judicial é cabível no homicídio doloso simples quando as consequências do crime atingirem o próprio agente de forma tão grave que a pena se torne desnecessária."
+                         ],
+        "gabarito":  "A",
+        "explicacao":  {
+                           "texto":  "Quem ultrapassa os limites da excludente responde pelo excesso, a título de dolo ou culpa.",
+                           "exemplos":  [
+                                            "Em qualquer das hipóteses de exclusão de ilicitude, o agente responderá pelo excesso doloso ou culposo.",
+                                            "Verifica-se a reincidência quando o agente comete novo crime depois de ser denunciado por crime anterior, ainda sem condenação."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Excludentes de ilicitude."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "ope-0055",
+        "tema":  "Excludentes de ilicitude",
+        "enunciado":  "Escolha a alternativa que descreve corretamente Excludentes de ilicitude.",
+        "alternativas":  [
+                             "Na omissão de socorro, a pena é duplicada se da omissão resulta a morte.",
+                             "Não há crime quando o agente pratica o fato em estado de necessidade, em legítima defesa, em estrito cumprimento de dever legal ou no exercício regular de direito.",
+                             "A lesão corporal que resulta em debilidade permanente de membro é classificada como gravíssima.",
+                             "A pena de detenção pode ser cumprida em regime inicial fechado."
+                         ],
+        "gabarito":  "B",
+        "explicacao":  {
+                           "texto":  "São as quatro excludentes de ilicitude previstas no Código Penal.",
+                           "exemplos":  [
+                                            "Não há crime quando o agente pratica o fato em estado de necessidade, em legítima defesa, em estrito cumprimento de dever legal ou no exercício regular de direito.",
+                                            "Na omissão de socorro, a pena é duplicada se da omissão resulta a morte."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Excludentes de ilicitude."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "ope-0056",
+        "tema":  "Excludentes de ilicitude",
+        "enunciado":  "A única afirmação correta sobre Excludentes de ilicitude é:",
+        "alternativas":  [
+                             "A pena privativa de liberdade pode ser substituída por restritiva de direitos em crime doloso cometido com grave ameaça à pessoa, desde que a pena não supere quatro anos.",
+                             "O tempo máximo de cumprimento de pena privativa de liberdade no Brasil é de 30 anos.",
+                             "Considera-se em legítima defesa o agente de segurança pública que repele agressão ou risco de agressão a vítima mantida refém durante a prática de crimes.",
+                             "Os prazos de prescrição são reduzidos de metade quando o criminoso era, na data da sentença, maior de 60 anos."
+                         ],
+        "gabarito":  "C",
+        "explicacao":  {
+                           "texto":  "A regra foi incluída pelo Pacote Anticrime, observados os requisitos do caput.",
+                           "exemplos":  [
+                                            "Considera-se em legítima defesa o agente de segurança pública que repele agressão ou risco de agressão a vítima mantida refém durante a prática de crimes.",
+                                            "A pena privativa de liberdade pode ser substituída por restritiva de direitos em crime doloso cometido com grave ameaça à pessoa, desde que a pena não supere quatro anos."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Excludentes de ilicitude."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "ope-0057",
+        "tema":  "Excludentes de ilicitude",
+        "enunciado":  "Considerando Excludentes de ilicitude, selecione a proposição verdadeira.",
+        "alternativas":  [
+                             "Prescreve em dois anos o crime cujo máximo de pena seja inferior a um ano.",
+                             "A decadência é causa de extinção da punibilidade aplicável à ação penal pública incondicionada.",
+                             "No concurso formal, ainda que a ação seja dolosa e os crimes resultem de desígnios autônomos, aplica-se sempre a pena mais grave aumentada de um sexto até metade.",
+                             "Em qualquer das hipóteses de exclusão de ilicitude, o agente responderá pelo excesso doloso ou culposo."
+                         ],
+        "gabarito":  "D",
+        "explicacao":  {
+                           "texto":  "Quem ultrapassa os limites da excludente responde pelo excesso, a título de dolo ou culpa.",
+                           "exemplos":  [
+                                            "Em qualquer das hipóteses de exclusão de ilicitude, o agente responderá pelo excesso doloso ou culposo.",
+                                            "Prescreve em dois anos o crime cujo máximo de pena seja inferior a um ano."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Excludentes de ilicitude."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "ope-0058",
+        "tema":  "Excludentes de ilicitude",
+        "enunciado":  "Qual opção corresponde corretamente a Excludentes de ilicitude?",
+        "alternativas":  [
+                             "Não há crime quando o agente pratica o fato em estado de necessidade, em legítima defesa, em estrito cumprimento de dever legal ou no exercício regular de direito.",
+                             "No concurso material, aplica-se a pena mais grave aumentada de um sexto até a metade.",
+                             "A paixão exclui a imputabilidade penal quando comprovada sua intensidade.",
+                             "A embriaguez voluntária completa isenta o agente de pena, porque retira sua capacidade de entendimento."
+                         ],
+        "gabarito":  "A",
+        "explicacao":  {
+                           "texto":  "São as quatro excludentes de ilicitude previstas no Código Penal.",
+                           "exemplos":  [
+                                            "Não há crime quando o agente pratica o fato em estado de necessidade, em legítima defesa, em estrito cumprimento de dever legal ou no exercício regular de direito.",
+                                            "No concurso material, aplica-se a pena mais grave aumentada de um sexto até a metade."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Excludentes de ilicitude."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "ope-0059",
+        "tema":  "Excludentes de ilicitude",
+        "enunciado":  "A respeito das normas de Excludentes de ilicitude, identifique a alternativa correta.",
+        "alternativas":  [
+                             "Quem se apropria de coisa alheia móvel de que já tinha a posse ou a detenção comete furto.",
+                             "Considera-se em legítima defesa o agente de segurança pública que repele agressão ou risco de agressão a vítima mantida refém durante a prática de crimes.",
+                             "Configura receptação adquirir coisa que se sabe ser produto de contravenção penal.",
+                             "Comete prevaricação o funcionário que, por indulgência, deixa de responsabilizar subordinado que cometeu infração no exercício do cargo."
+                         ],
+        "gabarito":  "B",
+        "explicacao":  {
+                           "texto":  "A regra foi incluída pelo Pacote Anticrime, observados os requisitos do caput.",
+                           "exemplos":  [
+                                            "Considera-se em legítima defesa o agente de segurança pública que repele agressão ou risco de agressão a vítima mantida refém durante a prática de crimes.",
+                                            "Quem se apropria de coisa alheia móvel de que já tinha a posse ou a detenção comete furto."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Excludentes de ilicitude."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "ope-0060",
+        "tema":  "Excludentes de ilicitude",
+        "enunciado":  "Marque o enunciado correto sobre Excludentes de ilicitude.",
+        "alternativas":  [
+                             "O funcionário que solicita vantagem indevida em razão da função comete concussão.",
+                             "Configura resistência a simples oposição passiva, sem violência ou ameaça, à execução de ato legal por funcionário competente.",
+                             "Em qualquer das hipóteses de exclusão de ilicitude, o agente responderá pelo excesso doloso ou culposo.",
+                             "O uso de documento falso tem pena própria, inferior à da falsificação, por ser conduta menos grave."
+                         ],
+        "gabarito":  "C",
+        "explicacao":  {
+                           "texto":  "Quem ultrapassa os limites da excludente responde pelo excesso, a título de dolo ou culpa.",
+                           "exemplos":  [
+                                            "Em qualquer das hipóteses de exclusão de ilicitude, o agente responderá pelo excesso doloso ou culposo.",
+                                            "O funcionário que solicita vantagem indevida em razão da função comete concussão."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Excludentes de ilicitude."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "ope-0061",
+        "tema":  "Excludentes de ilicitude",
+        "enunciado":  "Sobre o conteúdo de Excludentes de ilicitude, escolha a afirmação verdadeira.",
+        "alternativas":  [
+                             "A associação criminosa exige a reunião de pelo menos quatro pessoas.",
+                             "Segundo o STJ, o princípio da insignificância é amplamente aplicável aos crimes contra a administração pública.",
+                             "A legítima defesa pode ser invocada contra agressão futura, desde que provável.",
+                             "Não há crime quando o agente pratica o fato em estado de necessidade, em legítima defesa, em estrito cumprimento de dever legal ou no exercício regular de direito."
+                         ],
+        "gabarito":  "D",
+        "explicacao":  {
+                           "texto":  "São as quatro excludentes de ilicitude previstas no Código Penal.",
+                           "exemplos":  [
+                                            "Não há crime quando o agente pratica o fato em estado de necessidade, em legítima defesa, em estrito cumprimento de dever legal ou no exercício regular de direito.",
+                                            "A associação criminosa exige a reunião de pelo menos quatro pessoas."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Excludentes de ilicitude."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "ope-0062",
+        "tema":  "Excludentes de ilicitude",
+        "enunciado":  "Indique qual alternativa está correta em Excludentes de ilicitude.",
+        "alternativas":  [
+                             "Considera-se em legítima defesa o agente de segurança pública que repele agressão ou risco de agressão a vítima mantida refém durante a prática de crimes.",
+                             "Ninguém pode ser punido por fato que lei posterior deixa de considerar crime, cessando em virtude dela a execução e os efeitos civis da sentença condenatória.",
+                             "A lei posterior que de qualquer modo favorecer o agente aplica-se aos fatos anteriores, salvo se já decididos por sentença condenatória transitada em julgado.",
+                             "Considera-se praticado o crime no momento do resultado, ainda que outro seja o momento da ação ou omissão."
+                         ],
+        "gabarito":  "A",
+        "explicacao":  {
+                           "texto":  "A regra foi incluída pelo Pacote Anticrime, observados os requisitos do caput.",
+                           "exemplos":  [
+                                            "Considera-se em legítima defesa o agente de segurança pública que repele agressão ou risco de agressão a vítima mantida refém durante a prática de crimes.",
+                                            "Ninguém pode ser punido por fato que lei posterior deixa de considerar crime, cessando em virtude dela a execução e os efeitos civis da sentença condenatória."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Excludentes de ilicitude."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "ope-0063",
+        "tema":  "Excludentes de ilicitude",
+        "enunciado":  "Assinale a proposição compatível com Excludentes de ilicitude.",
+        "alternativas":  [
+                             "Quanto ao lugar do crime, o Código Penal adotou a teoria da atividade, considerando apenas o local da ação ou omissão.",
+                             "Em qualquer das hipóteses de exclusão de ilicitude, o agente responderá pelo excesso doloso ou culposo.",
+                             "No crime doloso, o agente quis o resultado, não abrangendo o dolo a hipótese em que ele apenas assume o risco de produzi-lo.",
+                             "Admite-se a punição de fato a título de culpa ainda que a lei não preveja expressamente a modalidade culposa do crime."
+                         ],
+        "gabarito":  "B",
+        "explicacao":  {
+                           "texto":  "Quem ultrapassa os limites da excludente responde pelo excesso, a título de dolo ou culpa.",
+                           "exemplos":  [
+                                            "Em qualquer das hipóteses de exclusão de ilicitude, o agente responderá pelo excesso doloso ou culposo.",
+                                            "Quanto ao lugar do crime, o Código Penal adotou a teoria da atividade, considerando apenas o local da ação ou omissão."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Excludentes de ilicitude."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "ope-0064",
+        "tema":  "Excludentes de ilicitude",
+        "enunciado":  "Sobre Excludentes de ilicitude, assinale a afirmativa correta.",
+        "alternativas":  [
+                             "Na desistência voluntária, o agente responde pela tentativa do crime que pretendia praticar.",
+                             "O arrependimento posterior pode ser reconhecido no crime de roubo, desde que a coisa seja restituída antes do recebimento da denúncia.",
+                             "Não há crime quando o agente pratica o fato em estado de necessidade, em legítima defesa, em estrito cumprimento de dever legal ou no exercício regular de direito.",
+                             "A embriaguez voluntária ou culposa, pelo álcool ou substância de efeitos análogos, exclui a imputabilidade penal."
+                         ],
+        "gabarito":  "C",
+        "explicacao":  {
+                           "texto":  "São as quatro excludentes de ilicitude previstas no Código Penal.",
+                           "exemplos":  [
+                                            "Não há crime quando o agente pratica o fato em estado de necessidade, em legítima defesa, em estrito cumprimento de dever legal ou no exercício regular de direito.",
+                                            "Na desistência voluntária, o agente responde pela tentativa do crime que pretendia praticar."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Excludentes de ilicitude."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "ope-0065",
+        "tema":  "Excludentes de ilicitude",
+        "enunciado":  "A respeito de Excludentes de ilicitude, marque a opção verdadeira.",
+        "alternativas":  [
+                             "O erro sobre a ilicitude do fato, se inevitável, apenas diminui a pena.",
+                             "Se a participação no crime for de menor importância, a pena poderá ser diminuída de metade.",
+                             "As circunstâncias e as condições de caráter pessoal comunicam-se aos coautores e partícipes em qualquer hipótese.",
+                             "Considera-se em legítima defesa o agente de segurança pública que repele agressão ou risco de agressão a vítima mantida refém durante a prática de crimes."
+                         ],
+        "gabarito":  "D",
+        "explicacao":  {
+                           "texto":  "A regra foi incluída pelo Pacote Anticrime, observados os requisitos do caput.",
+                           "exemplos":  [
+                                            "Considera-se em legítima defesa o agente de segurança pública que repele agressão ou risco de agressão a vítima mantida refém durante a prática de crimes.",
+                                            "O erro sobre a ilicitude do fato, se inevitável, apenas diminui a pena."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Excludentes de ilicitude."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "ope-0066",
+        "tema":  "Aplicação da lei penal",
+        "enunciado":  "Em relação a Aplicação da lei penal, escolha a afirmação correta.",
+        "alternativas":  [
+                             "Não há crime sem lei anterior que o defina, nem pena sem prévia cominação legal.",
+                             "Ninguém pode ser punido por fato que lei posterior deixa de considerar crime, cessando em virtude dela a execução e os efeitos civis da sentença condenatória.",
+                             "A lei posterior que de qualquer modo favorecer o agente aplica-se aos fatos anteriores, salvo se já decididos por sentença condenatória transitada em julgado.",
+                             "Considera-se praticado o crime no momento do resultado, ainda que outro seja o momento da ação ou omissão."
+                         ],
+        "gabarito":  "A",
+        "explicacao":  {
+                           "texto":  "É o princípio da legalidade penal, com a anterioridade.",
+                           "exemplos":  [
+                                            "Não há crime sem lei anterior que o defina, nem pena sem prévia cominação legal.",
+                                            "Ninguém pode ser punido por fato que lei posterior deixa de considerar crime, cessando em virtude dela a execução e os efeitos civis da sentença condenatória."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Aplicação da lei penal."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "ope-0067",
+        "tema":  "Aplicação da lei penal",
+        "enunciado":  "Acerca de Aplicação da lei penal, assinale o item correto.",
+        "alternativas":  [
+                             "Quanto ao lugar do crime, o Código Penal adotou a teoria da atividade, considerando apenas o local da ação ou omissão.",
+                             "A lei excepcional ou temporária, embora decorrido o período de sua duração ou cessadas as circunstâncias que a determinaram, aplica-se ao fato praticado durante sua vigência.",
+                             "Ninguém pode ser punido por fato que lei posterior deixa de considerar crime, cessando em virtude dela a execução e os efeitos civis da sentença condenatória.",
+                             "A lei posterior que de qualquer modo favorecer o agente aplica-se aos fatos anteriores, salvo se já decididos por sentença condenatória transitada em julgado."
+                         ],
+        "gabarito":  "B",
+        "explicacao":  {
+                           "texto":  "É a ultra-atividade das leis excepcionais e temporárias.",
+                           "exemplos":  [
+                                            "A lei excepcional ou temporária, embora decorrido o período de sua duração ou cessadas as circunstâncias que a determinaram, aplica-se ao fato praticado durante sua vigência.",
+                                            "Quanto ao lugar do crime, o Código Penal adotou a teoria da atividade, considerando apenas o local da ação ou omissão."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Aplicação da lei penal."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "ope-0068",
+        "tema":  "Aplicação da lei penal",
+        "enunciado":  "Indique a proposição correta sobre Aplicação da lei penal.",
+        "alternativas":  [
+                             "Considera-se praticado o crime no momento do resultado, ainda que outro seja o momento da ação ou omissão.",
+                             "Quanto ao lugar do crime, o Código Penal adotou a teoria da atividade, considerando apenas o local da ação ou omissão.",
+                             "Ficam sujeitos à lei brasileira, embora cometidos no estrangeiro, os crimes contra a administração pública praticados por quem está a seu serviço.",
+                             "Ninguém pode ser punido por fato que lei posterior deixa de considerar crime, cessando em virtude dela a execução e os efeitos civis da sentença condenatória."
+                         ],
+        "gabarito":  "C",
+        "explicacao":  {
+                           "texto":  "É hipótese de extraterritorialidade incondicionada.",
+                           "exemplos":  [
+                                            "Ficam sujeitos à lei brasileira, embora cometidos no estrangeiro, os crimes contra a administração pública praticados por quem está a seu serviço.",
+                                            "Considera-se praticado o crime no momento do resultado, ainda que outro seja o momento da ação ou omissão."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Aplicação da lei penal."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "ope-0069",
+        "tema":  "Aplicação da lei penal",
+        "enunciado":  "No tema Aplicação da lei penal, qual afirmação está de acordo com a regra?",
+        "alternativas":  [
+                             "A lei posterior que de qualquer modo favorecer o agente aplica-se aos fatos anteriores, salvo se já decididos por sentença condenatória transitada em julgado.",
+                             "Considera-se praticado o crime no momento do resultado, ainda que outro seja o momento da ação ou omissão.",
+                             "Quanto ao lugar do crime, o Código Penal adotou a teoria da atividade, considerando apenas o local da ação ou omissão.",
+                             "O dia do começo inclui-se no cômputo do prazo penal."
+                         ],
+        "gabarito":  "D",
+        "explicacao":  {
+                           "texto":  "No processo penal é o contrário: exclui-se o dia do começo.",
+                           "exemplos":  [
+                                            "O dia do começo inclui-se no cômputo do prazo penal.",
+                                            "A lei posterior que de qualquer modo favorecer o agente aplica-se aos fatos anteriores, salvo se já decididos por sentença condenatória transitada em julgado."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Aplicação da lei penal."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "ope-0070",
+        "tema":  "Aplicação da lei penal",
+        "enunciado":  "Assinale a alternativa verdadeira a respeito de Aplicação da lei penal.",
+        "alternativas":  [
+                             "Não há crime sem lei anterior que o defina, nem pena sem prévia cominação legal.",
+                             "Ninguém pode ser punido por fato que lei posterior deixa de considerar crime, cessando em virtude dela a execução e os efeitos civis da sentença condenatória.",
+                             "A lei posterior que de qualquer modo favorecer o agente aplica-se aos fatos anteriores, salvo se já decididos por sentença condenatória transitada em julgado.",
+                             "Considera-se praticado o crime no momento do resultado, ainda que outro seja o momento da ação ou omissão."
+                         ],
+        "gabarito":  "A",
+        "explicacao":  {
+                           "texto":  "É o princípio da legalidade penal, com a anterioridade.",
+                           "exemplos":  [
+                                            "Não há crime sem lei anterior que o defina, nem pena sem prévia cominação legal.",
+                                            "Ninguém pode ser punido por fato que lei posterior deixa de considerar crime, cessando em virtude dela a execução e os efeitos civis da sentença condenatória."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Aplicação da lei penal."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "ope-0071",
+        "tema":  "Aplicação da lei penal",
+        "enunciado":  "Qual enunciado está correto quanto a Aplicação da lei penal?",
+        "alternativas":  [
+                             "Quanto ao lugar do crime, o Código Penal adotou a teoria da atividade, considerando apenas o local da ação ou omissão.",
+                             "A lei excepcional ou temporária, embora decorrido o período de sua duração ou cessadas as circunstâncias que a determinaram, aplica-se ao fato praticado durante sua vigência.",
+                             "Ninguém pode ser punido por fato que lei posterior deixa de considerar crime, cessando em virtude dela a execução e os efeitos civis da sentença condenatória.",
+                             "A lei posterior que de qualquer modo favorecer o agente aplica-se aos fatos anteriores, salvo se já decididos por sentença condenatória transitada em julgado."
+                         ],
+        "gabarito":  "B",
+        "explicacao":  {
+                           "texto":  "É a ultra-atividade das leis excepcionais e temporárias.",
+                           "exemplos":  [
+                                            "A lei excepcional ou temporária, embora decorrido o período de sua duração ou cessadas as circunstâncias que a determinaram, aplica-se ao fato praticado durante sua vigência.",
+                                            "Quanto ao lugar do crime, o Código Penal adotou a teoria da atividade, considerando apenas o local da ação ou omissão."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Aplicação da lei penal."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "ope-0072",
+        "tema":  "Aplicação da lei penal",
+        "enunciado":  "Sobre as regras de Aplicação da lei penal, marque a opção certa.",
+        "alternativas":  [
+                             "Considera-se praticado o crime no momento do resultado, ainda que outro seja o momento da ação ou omissão.",
+                             "Quanto ao lugar do crime, o Código Penal adotou a teoria da atividade, considerando apenas o local da ação ou omissão.",
+                             "Ficam sujeitos à lei brasileira, embora cometidos no estrangeiro, os crimes contra a administração pública praticados por quem está a seu serviço.",
+                             "Ninguém pode ser punido por fato que lei posterior deixa de considerar crime, cessando em virtude dela a execução e os efeitos civis da sentença condenatória."
+                         ],
+        "gabarito":  "C",
+        "explicacao":  {
+                           "texto":  "É hipótese de extraterritorialidade incondicionada.",
+                           "exemplos":  [
+                                            "Ficam sujeitos à lei brasileira, embora cometidos no estrangeiro, os crimes contra a administração pública praticados por quem está a seu serviço.",
+                                            "Considera-se praticado o crime no momento do resultado, ainda que outro seja o momento da ação ou omissão."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Aplicação da lei penal."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "ope-0073",
+        "tema":  "Aplicação da lei penal",
+        "enunciado":  "Em matéria de Aplicação da lei penal, assinale a afirmação correta.",
+        "alternativas":  [
+                             "A lei posterior que de qualquer modo favorecer o agente aplica-se aos fatos anteriores, salvo se já decididos por sentença condenatória transitada em julgado.",
+                             "Considera-se praticado o crime no momento do resultado, ainda que outro seja o momento da ação ou omissão.",
+                             "Quanto ao lugar do crime, o Código Penal adotou a teoria da atividade, considerando apenas o local da ação ou omissão.",
+                             "O dia do começo inclui-se no cômputo do prazo penal."
+                         ],
+        "gabarito":  "D",
+        "explicacao":  {
+                           "texto":  "No processo penal é o contrário: exclui-se o dia do começo.",
+                           "exemplos":  [
+                                            "O dia do começo inclui-se no cômputo do prazo penal.",
+                                            "A lei posterior que de qualquer modo favorecer o agente aplica-se aos fatos anteriores, salvo se já decididos por sentença condenatória transitada em julgado."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Aplicação da lei penal."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "ope-0074",
+        "tema":  "Aplicação da lei penal",
+        "enunciado":  "Escolha a alternativa que descreve corretamente Aplicação da lei penal.",
+        "alternativas":  [
+                             "Não há crime sem lei anterior que o defina, nem pena sem prévia cominação legal.",
+                             "Ninguém pode ser punido por fato que lei posterior deixa de considerar crime, cessando em virtude dela a execução e os efeitos civis da sentença condenatória.",
+                             "A lei posterior que de qualquer modo favorecer o agente aplica-se aos fatos anteriores, salvo se já decididos por sentença condenatória transitada em julgado.",
+                             "Considera-se praticado o crime no momento do resultado, ainda que outro seja o momento da ação ou omissão."
+                         ],
+        "gabarito":  "A",
+        "explicacao":  {
+                           "texto":  "É o princípio da legalidade penal, com a anterioridade.",
+                           "exemplos":  [
+                                            "Não há crime sem lei anterior que o defina, nem pena sem prévia cominação legal.",
+                                            "Ninguém pode ser punido por fato que lei posterior deixa de considerar crime, cessando em virtude dela a execução e os efeitos civis da sentença condenatória."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Aplicação da lei penal."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "ope-0075",
+        "tema":  "Aplicação da lei penal",
+        "enunciado":  "A única afirmação correta sobre Aplicação da lei penal é:",
+        "alternativas":  [
+                             "Quanto ao lugar do crime, o Código Penal adotou a teoria da atividade, considerando apenas o local da ação ou omissão.",
+                             "A lei excepcional ou temporária, embora decorrido o período de sua duração ou cessadas as circunstâncias que a determinaram, aplica-se ao fato praticado durante sua vigência.",
+                             "Ninguém pode ser punido por fato que lei posterior deixa de considerar crime, cessando em virtude dela a execução e os efeitos civis da sentença condenatória.",
+                             "A lei posterior que de qualquer modo favorecer o agente aplica-se aos fatos anteriores, salvo se já decididos por sentença condenatória transitada em julgado."
+                         ],
+        "gabarito":  "B",
+        "explicacao":  {
+                           "texto":  "É a ultra-atividade das leis excepcionais e temporárias.",
+                           "exemplos":  [
+                                            "A lei excepcional ou temporária, embora decorrido o período de sua duração ou cessadas as circunstâncias que a determinaram, aplica-se ao fato praticado durante sua vigência.",
+                                            "Quanto ao lugar do crime, o Código Penal adotou a teoria da atividade, considerando apenas o local da ação ou omissão."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Aplicação da lei penal."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "ope-0076",
+        "tema":  "Aplicação da lei penal",
+        "enunciado":  "Considerando Aplicação da lei penal, selecione a proposição verdadeira.",
+        "alternativas":  [
+                             "Considera-se praticado o crime no momento do resultado, ainda que outro seja o momento da ação ou omissão.",
+                             "Quanto ao lugar do crime, o Código Penal adotou a teoria da atividade, considerando apenas o local da ação ou omissão.",
+                             "Ficam sujeitos à lei brasileira, embora cometidos no estrangeiro, os crimes contra a administração pública praticados por quem está a seu serviço.",
+                             "Ninguém pode ser punido por fato que lei posterior deixa de considerar crime, cessando em virtude dela a execução e os efeitos civis da sentença condenatória."
+                         ],
+        "gabarito":  "C",
+        "explicacao":  {
+                           "texto":  "É hipótese de extraterritorialidade incondicionada.",
+                           "exemplos":  [
+                                            "Ficam sujeitos à lei brasileira, embora cometidos no estrangeiro, os crimes contra a administração pública praticados por quem está a seu serviço.",
+                                            "Considera-se praticado o crime no momento do resultado, ainda que outro seja o momento da ação ou omissão."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Aplicação da lei penal."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "ope-0077",
+        "tema":  "Aplicação da lei penal",
+        "enunciado":  "Qual opção corresponde corretamente a Aplicação da lei penal?",
+        "alternativas":  [
+                             "A lei posterior que de qualquer modo favorecer o agente aplica-se aos fatos anteriores, salvo se já decididos por sentença condenatória transitada em julgado.",
+                             "Considera-se praticado o crime no momento do resultado, ainda que outro seja o momento da ação ou omissão.",
+                             "Quanto ao lugar do crime, o Código Penal adotou a teoria da atividade, considerando apenas o local da ação ou omissão.",
+                             "O dia do começo inclui-se no cômputo do prazo penal."
+                         ],
+        "gabarito":  "D",
+        "explicacao":  {
+                           "texto":  "No processo penal é o contrário: exclui-se o dia do começo.",
+                           "exemplos":  [
+                                            "O dia do começo inclui-se no cômputo do prazo penal.",
+                                            "A lei posterior que de qualquer modo favorecer o agente aplica-se aos fatos anteriores, salvo se já decididos por sentença condenatória transitada em julgado."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Aplicação da lei penal."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "ope-0078",
+        "tema":  "Aplicação da lei penal",
+        "enunciado":  "A respeito das normas de Aplicação da lei penal, identifique a alternativa correta.",
+        "alternativas":  [
+                             "Não há crime sem lei anterior que o defina, nem pena sem prévia cominação legal.",
+                             "Ninguém pode ser punido por fato que lei posterior deixa de considerar crime, cessando em virtude dela a execução e os efeitos civis da sentença condenatória.",
+                             "A lei posterior que de qualquer modo favorecer o agente aplica-se aos fatos anteriores, salvo se já decididos por sentença condenatória transitada em julgado.",
+                             "Considera-se praticado o crime no momento do resultado, ainda que outro seja o momento da ação ou omissão."
+                         ],
+        "gabarito":  "A",
+        "explicacao":  {
+                           "texto":  "É o princípio da legalidade penal, com a anterioridade.",
+                           "exemplos":  [
+                                            "Não há crime sem lei anterior que o defina, nem pena sem prévia cominação legal.",
+                                            "Ninguém pode ser punido por fato que lei posterior deixa de considerar crime, cessando em virtude dela a execução e os efeitos civis da sentença condenatória."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Aplicação da lei penal."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "ope-0079",
+        "tema":  "Aplicação da lei penal",
+        "enunciado":  "Marque o enunciado correto sobre Aplicação da lei penal.",
+        "alternativas":  [
+                             "Quanto ao lugar do crime, o Código Penal adotou a teoria da atividade, considerando apenas o local da ação ou omissão.",
+                             "A lei excepcional ou temporária, embora decorrido o período de sua duração ou cessadas as circunstâncias que a determinaram, aplica-se ao fato praticado durante sua vigência.",
+                             "Ninguém pode ser punido por fato que lei posterior deixa de considerar crime, cessando em virtude dela a execução e os efeitos civis da sentença condenatória.",
+                             "A lei posterior que de qualquer modo favorecer o agente aplica-se aos fatos anteriores, salvo se já decididos por sentença condenatória transitada em julgado."
+                         ],
+        "gabarito":  "B",
+        "explicacao":  {
+                           "texto":  "É a ultra-atividade das leis excepcionais e temporárias.",
+                           "exemplos":  [
+                                            "A lei excepcional ou temporária, embora decorrido o período de sua duração ou cessadas as circunstâncias que a determinaram, aplica-se ao fato praticado durante sua vigência.",
+                                            "Quanto ao lugar do crime, o Código Penal adotou a teoria da atividade, considerando apenas o local da ação ou omissão."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Aplicação da lei penal."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "ope-0080",
+        "tema":  "Aplicação da lei penal",
+        "enunciado":  "Sobre o conteúdo de Aplicação da lei penal, escolha a afirmação verdadeira.",
+        "alternativas":  [
+                             "Considera-se praticado o crime no momento do resultado, ainda que outro seja o momento da ação ou omissão.",
+                             "Quanto ao lugar do crime, o Código Penal adotou a teoria da atividade, considerando apenas o local da ação ou omissão.",
+                             "Ficam sujeitos à lei brasileira, embora cometidos no estrangeiro, os crimes contra a administração pública praticados por quem está a seu serviço.",
+                             "Ninguém pode ser punido por fato que lei posterior deixa de considerar crime, cessando em virtude dela a execução e os efeitos civis da sentença condenatória."
+                         ],
+        "gabarito":  "C",
+        "explicacao":  {
+                           "texto":  "É hipótese de extraterritorialidade incondicionada.",
+                           "exemplos":  [
+                                            "Ficam sujeitos à lei brasileira, embora cometidos no estrangeiro, os crimes contra a administração pública praticados por quem está a seu serviço.",
+                                            "Considera-se praticado o crime no momento do resultado, ainda que outro seja o momento da ação ou omissão."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Aplicação da lei penal."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "ope-0081",
+        "tema":  "Aplicação da lei penal",
+        "enunciado":  "Indique qual alternativa está correta em Aplicação da lei penal.",
+        "alternativas":  [
+                             "A lei posterior que de qualquer modo favorecer o agente aplica-se aos fatos anteriores, salvo se já decididos por sentença condenatória transitada em julgado.",
+                             "Considera-se praticado o crime no momento do resultado, ainda que outro seja o momento da ação ou omissão.",
+                             "Quanto ao lugar do crime, o Código Penal adotou a teoria da atividade, considerando apenas o local da ação ou omissão.",
+                             "O dia do começo inclui-se no cômputo do prazo penal."
+                         ],
+        "gabarito":  "D",
+        "explicacao":  {
+                           "texto":  "No processo penal é o contrário: exclui-se o dia do começo.",
+                           "exemplos":  [
+                                            "O dia do começo inclui-se no cômputo do prazo penal.",
+                                            "A lei posterior que de qualquer modo favorecer o agente aplica-se aos fatos anteriores, salvo se já decididos por sentença condenatória transitada em julgado."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Aplicação da lei penal."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "ope-0082",
+        "tema":  "Aplicação da lei penal",
+        "enunciado":  "Assinale a proposição compatível com Aplicação da lei penal.",
+        "alternativas":  [
+                             "Não há crime sem lei anterior que o defina, nem pena sem prévia cominação legal.",
+                             "Ninguém pode ser punido por fato que lei posterior deixa de considerar crime, cessando em virtude dela a execução e os efeitos civis da sentença condenatória.",
+                             "A lei posterior que de qualquer modo favorecer o agente aplica-se aos fatos anteriores, salvo se já decididos por sentença condenatória transitada em julgado.",
+                             "Considera-se praticado o crime no momento do resultado, ainda que outro seja o momento da ação ou omissão."
+                         ],
+        "gabarito":  "A",
+        "explicacao":  {
+                           "texto":  "É o princípio da legalidade penal, com a anterioridade.",
+                           "exemplos":  [
+                                            "Não há crime sem lei anterior que o defina, nem pena sem prévia cominação legal.",
+                                            "Ninguém pode ser punido por fato que lei posterior deixa de considerar crime, cessando em virtude dela a execução e os efeitos civis da sentença condenatória."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Aplicação da lei penal."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "ope-0083",
+        "tema":  "Aplicação da lei penal",
+        "enunciado":  "Sobre Aplicação da lei penal, assinale a afirmativa correta.",
+        "alternativas":  [
+                             "Quanto ao lugar do crime, o Código Penal adotou a teoria da atividade, considerando apenas o local da ação ou omissão.",
+                             "A lei excepcional ou temporária, embora decorrido o período de sua duração ou cessadas as circunstâncias que a determinaram, aplica-se ao fato praticado durante sua vigência.",
+                             "Ninguém pode ser punido por fato que lei posterior deixa de considerar crime, cessando em virtude dela a execução e os efeitos civis da sentença condenatória.",
+                             "A lei posterior que de qualquer modo favorecer o agente aplica-se aos fatos anteriores, salvo se já decididos por sentença condenatória transitada em julgado."
+                         ],
+        "gabarito":  "B",
+        "explicacao":  {
+                           "texto":  "É a ultra-atividade das leis excepcionais e temporárias.",
+                           "exemplos":  [
+                                            "A lei excepcional ou temporária, embora decorrido o período de sua duração ou cessadas as circunstâncias que a determinaram, aplica-se ao fato praticado durante sua vigência.",
+                                            "Quanto ao lugar do crime, o Código Penal adotou a teoria da atividade, considerando apenas o local da ação ou omissão."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Aplicação da lei penal."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "ope-0084",
+        "tema":  "Aplicação da lei penal",
+        "enunciado":  "A respeito de Aplicação da lei penal, marque a opção verdadeira.",
+        "alternativas":  [
+                             "Considera-se praticado o crime no momento do resultado, ainda que outro seja o momento da ação ou omissão.",
+                             "Quanto ao lugar do crime, o Código Penal adotou a teoria da atividade, considerando apenas o local da ação ou omissão.",
+                             "Ficam sujeitos à lei brasileira, embora cometidos no estrangeiro, os crimes contra a administração pública praticados por quem está a seu serviço.",
+                             "Ninguém pode ser punido por fato que lei posterior deixa de considerar crime, cessando em virtude dela a execução e os efeitos civis da sentença condenatória."
+                         ],
+        "gabarito":  "C",
+        "explicacao":  {
+                           "texto":  "É hipótese de extraterritorialidade incondicionada.",
+                           "exemplos":  [
+                                            "Ficam sujeitos à lei brasileira, embora cometidos no estrangeiro, os crimes contra a administração pública praticados por quem está a seu serviço.",
+                                            "Considera-se praticado o crime no momento do resultado, ainda que outro seja o momento da ação ou omissão."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Aplicação da lei penal."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "ope-0085",
+        "tema":  "Aplicação da lei penal",
+        "enunciado":  "Qual alternativa apresenta informação correta sobre Aplicação da lei penal?",
+        "alternativas":  [
+                             "A lei posterior que de qualquer modo favorecer o agente aplica-se aos fatos anteriores, salvo se já decididos por sentença condenatória transitada em julgado.",
+                             "Considera-se praticado o crime no momento do resultado, ainda que outro seja o momento da ação ou omissão.",
+                             "Quanto ao lugar do crime, o Código Penal adotou a teoria da atividade, considerando apenas o local da ação ou omissão.",
+                             "O dia do começo inclui-se no cômputo do prazo penal."
+                         ],
+        "gabarito":  "D",
+        "explicacao":  {
+                           "texto":  "No processo penal é o contrário: exclui-se o dia do começo.",
+                           "exemplos":  [
+                                            "O dia do começo inclui-se no cômputo do prazo penal.",
+                                            "A lei posterior que de qualquer modo favorecer o agente aplica-se aos fatos anteriores, salvo se já decididos por sentença condenatória transitada em julgado."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Aplicação da lei penal."
+                       },
+        "lote":  4
+    }
 ]

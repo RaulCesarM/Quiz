@@ -103,5 +103,2105 @@
    "dica": "Improbidade hoje = só dolosa."
   },
   "lote": 1
- }
+ },
+{
+        "id":  "oad-0006",
+        "tema":  "Atos administrativos",
+        "enunciado":  "Sobre Atos administrativos, assinale a afirmativa correta.",
+        "alternativas":  [
+                             "São requisitos do ato administrativo a competência, a finalidade, a forma, o motivo e o objeto.",
+                             "A autoexecutoriedade é atributo presente em todos os atos administrativos, de modo que a administração pode sempre executar suas decisões diretamente, sem recorrer ao Poder Judiciário.",
+                             "A competência para a prática de atos administrativos é renunciável, desde que haja motivação.",
+                             "A avocação de competência atribuída a órgão hierarquicamente inferior é a regra no processo administrativo federal, dispensada a justificativa."
+                         ],
+        "gabarito":  "A",
+        "explicacao":  {
+                           "texto":  "São os cinco elementos clássicos do ato administrativo.",
+                           "exemplos":  [
+                                            "São requisitos do ato administrativo a competência, a finalidade, a forma, o motivo e o objeto.",
+                                            "A autoexecutoriedade é atributo presente em todos os atos administrativos, de modo que a administração pode sempre executar suas decisões diretamente, sem recorrer ao Poder Judiciário."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Atos administrativos."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "oad-0007",
+        "tema":  "Atos administrativos",
+        "enunciado":  "A respeito de Atos administrativos, marque a opção verdadeira.",
+        "alternativas":  [
+                             "A imperatividade está presente em todos os atos administrativos, inclusive nos enunciativos, como certidões e atestados.",
+                             "Não podem ser objeto de delegação a edição de atos de caráter normativo, a decisão de recursos administrativos e as matérias de competência exclusiva do órgão ou autoridade.",
+                             "A revogação de ato administrativo ocorre por motivo de ilegalidade e produz efeitos retroativos.",
+                             "O Poder Judiciário pode revogar atos administrativos do Poder Executivo que considere inconvenientes."
+                         ],
+        "gabarito":  "B",
+        "explicacao":  {
+                           "texto":  "São as três vedações à delegação na lei do processo administrativo federal.",
+                           "exemplos":  [
+                                            "Não podem ser objeto de delegação a edição de atos de caráter normativo, a decisão de recursos administrativos e as matérias de competência exclusiva do órgão ou autoridade.",
+                                            "A imperatividade está presente em todos os atos administrativos, inclusive nos enunciativos, como certidões e atestados."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Atos administrativos."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "oad-0008",
+        "tema":  "Atos administrativos",
+        "enunciado":  "Qual alternativa apresenta informação correta sobre Atos administrativos?",
+        "alternativas":  [
+                             "O vício de finalidade admite convalidação.",
+                             "A autoexecutoriedade é atributo presente em todos os atos administrativos, de modo que a administração pode sempre executar suas decisões diretamente, sem recorrer ao Poder Judiciário.",
+                             "Os atos administrativos gozam de presunção de legitimidade, que é relativa e admite prova em contrário.",
+                             "A competência para a prática de atos administrativos é renunciável, desde que haja motivação."
+                         ],
+        "gabarito":  "C",
+        "explicacao":  {
+                           "texto":  "Presume-se que o ato foi editado conforme a lei e que os fatos alegados são verdadeiros, até prova em contrário.",
+                           "exemplos":  [
+                                            "Os atos administrativos gozam de presunção de legitimidade, que é relativa e admite prova em contrário.",
+                                            "O vício de finalidade admite convalidação."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Atos administrativos."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "oad-0009",
+        "tema":  "Atos administrativos",
+        "enunciado":  "Em relação a Atos administrativos, escolha a afirmação correta.",
+        "alternativas":  [
+                             "A avocação de competência atribuída a órgão hierarquicamente inferior é a regra no processo administrativo federal, dispensada a justificativa.",
+                             "A imperatividade está presente em todos os atos administrativos, inclusive nos enunciativos, como certidões e atestados.",
+                             "A revogação de ato administrativo ocorre por motivo de ilegalidade e produz efeitos retroativos.",
+                             "A administração deve anular seus próprios atos quando eivados de vício de legalidade e pode revogá-los por motivo de conveniência ou oportunidade, respeitados os direitos adquiridos."
+                         ],
+        "gabarito":  "D",
+        "explicacao":  {
+                           "texto":  "É a autotutela administrativa: dever de anular o ilegal e faculdade de revogar o inconveniente, respeitados os direitos adquiridos.",
+                           "exemplos":  [
+                                            "A administração deve anular seus próprios atos quando eivados de vício de legalidade e pode revogá-los por motivo de conveniência ou oportunidade, respeitados os direitos adquiridos.",
+                                            "A avocação de competência atribuída a órgão hierarquicamente inferior é a regra no processo administrativo federal, dispensada a justificativa."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Atos administrativos."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "oad-0010",
+        "tema":  "Atos administrativos",
+        "enunciado":  "Acerca de Atos administrativos, assinale o item correto.",
+        "alternativas":  [
+                             "Atos que apresentem defeitos sanáveis poderão ser convalidados pela própria administração, desde que não acarretem lesão ao interesse público nem prejuízo a terceiros.",
+                             "O Poder Judiciário pode revogar atos administrativos do Poder Executivo que considere inconvenientes.",
+                             "O vício de finalidade admite convalidação.",
+                             "A autoexecutoriedade é atributo presente em todos os atos administrativos, de modo que a administração pode sempre executar suas decisões diretamente, sem recorrer ao Poder Judiciário."
+                         ],
+        "gabarito":  "A",
+        "explicacao":  {
+                           "texto":  "É a regra da convalidação na lei federal de processo administrativo.",
+                           "exemplos":  [
+                                            "Atos que apresentem defeitos sanáveis poderão ser convalidados pela própria administração, desde que não acarretem lesão ao interesse público nem prejuízo a terceiros.",
+                                            "O Poder Judiciário pode revogar atos administrativos do Poder Executivo que considere inconvenientes."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Atos administrativos."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "oad-0011",
+        "tema":  "Atos administrativos",
+        "enunciado":  "Indique a proposição correta sobre Atos administrativos.",
+        "alternativas":  [
+                             "A competência para a prática de atos administrativos é renunciável, desde que haja motivação.",
+                             "São requisitos do ato administrativo a competência, a finalidade, a forma, o motivo e o objeto.",
+                             "A avocação de competência atribuída a órgão hierarquicamente inferior é a regra no processo administrativo federal, dispensada a justificativa.",
+                             "A imperatividade está presente em todos os atos administrativos, inclusive nos enunciativos, como certidões e atestados."
+                         ],
+        "gabarito":  "B",
+        "explicacao":  {
+                           "texto":  "São os cinco elementos clássicos do ato administrativo.",
+                           "exemplos":  [
+                                            "São requisitos do ato administrativo a competência, a finalidade, a forma, o motivo e o objeto.",
+                                            "A competência para a prática de atos administrativos é renunciável, desde que haja motivação."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Atos administrativos."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "oad-0012",
+        "tema":  "Atos administrativos",
+        "enunciado":  "No tema Atos administrativos, qual afirmação está de acordo com a regra?",
+        "alternativas":  [
+                             "A revogação de ato administrativo ocorre por motivo de ilegalidade e produz efeitos retroativos.",
+                             "O Poder Judiciário pode revogar atos administrativos do Poder Executivo que considere inconvenientes.",
+                             "Não podem ser objeto de delegação a edição de atos de caráter normativo, a decisão de recursos administrativos e as matérias de competência exclusiva do órgão ou autoridade.",
+                             "O vício de finalidade admite convalidação."
+                         ],
+        "gabarito":  "C",
+        "explicacao":  {
+                           "texto":  "São as três vedações à delegação na lei do processo administrativo federal.",
+                           "exemplos":  [
+                                            "Não podem ser objeto de delegação a edição de atos de caráter normativo, a decisão de recursos administrativos e as matérias de competência exclusiva do órgão ou autoridade.",
+                                            "A revogação de ato administrativo ocorre por motivo de ilegalidade e produz efeitos retroativos."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Atos administrativos."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "oad-0013",
+        "tema":  "Atos administrativos",
+        "enunciado":  "Assinale a alternativa verdadeira a respeito de Atos administrativos.",
+        "alternativas":  [
+                             "A autoexecutoriedade é atributo presente em todos os atos administrativos, de modo que a administração pode sempre executar suas decisões diretamente, sem recorrer ao Poder Judiciário.",
+                             "A competência para a prática de atos administrativos é renunciável, desde que haja motivação.",
+                             "A avocação de competência atribuída a órgão hierarquicamente inferior é a regra no processo administrativo federal, dispensada a justificativa.",
+                             "Os atos administrativos gozam de presunção de legitimidade, que é relativa e admite prova em contrário."
+                         ],
+        "gabarito":  "D",
+        "explicacao":  {
+                           "texto":  "Presume-se que o ato foi editado conforme a lei e que os fatos alegados são verdadeiros, até prova em contrário.",
+                           "exemplos":  [
+                                            "Os atos administrativos gozam de presunção de legitimidade, que é relativa e admite prova em contrário.",
+                                            "A autoexecutoriedade é atributo presente em todos os atos administrativos, de modo que a administração pode sempre executar suas decisões diretamente, sem recorrer ao Poder Judiciário."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Atos administrativos."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "oad-0014",
+        "tema":  "Atos administrativos",
+        "enunciado":  "Qual enunciado está correto quanto a Atos administrativos?",
+        "alternativas":  [
+                             "A administração deve anular seus próprios atos quando eivados de vício de legalidade e pode revogá-los por motivo de conveniência ou oportunidade, respeitados os direitos adquiridos.",
+                             "A imperatividade está presente em todos os atos administrativos, inclusive nos enunciativos, como certidões e atestados.",
+                             "A revogação de ato administrativo ocorre por motivo de ilegalidade e produz efeitos retroativos.",
+                             "O Poder Judiciário pode revogar atos administrativos do Poder Executivo que considere inconvenientes."
+                         ],
+        "gabarito":  "A",
+        "explicacao":  {
+                           "texto":  "É a autotutela administrativa: dever de anular o ilegal e faculdade de revogar o inconveniente, respeitados os direitos adquiridos.",
+                           "exemplos":  [
+                                            "A administração deve anular seus próprios atos quando eivados de vício de legalidade e pode revogá-los por motivo de conveniência ou oportunidade, respeitados os direitos adquiridos.",
+                                            "A imperatividade está presente em todos os atos administrativos, inclusive nos enunciativos, como certidões e atestados."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Atos administrativos."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "oad-0015",
+        "tema":  "Atos administrativos",
+        "enunciado":  "Sobre as regras de Atos administrativos, marque a opção certa.",
+        "alternativas":  [
+                             "O vício de finalidade admite convalidação.",
+                             "Atos que apresentem defeitos sanáveis poderão ser convalidados pela própria administração, desde que não acarretem lesão ao interesse público nem prejuízo a terceiros.",
+                             "A autoexecutoriedade é atributo presente em todos os atos administrativos, de modo que a administração pode sempre executar suas decisões diretamente, sem recorrer ao Poder Judiciário.",
+                             "A competência para a prática de atos administrativos é renunciável, desde que haja motivação."
+                         ],
+        "gabarito":  "B",
+        "explicacao":  {
+                           "texto":  "É a regra da convalidação na lei federal de processo administrativo.",
+                           "exemplos":  [
+                                            "Atos que apresentem defeitos sanáveis poderão ser convalidados pela própria administração, desde que não acarretem lesão ao interesse público nem prejuízo a terceiros.",
+                                            "O vício de finalidade admite convalidação."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Atos administrativos."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "oad-0016",
+        "tema":  "Atos administrativos",
+        "enunciado":  "Em matéria de Atos administrativos, assinale a afirmação correta.",
+        "alternativas":  [
+                             "A avocação de competência atribuída a órgão hierarquicamente inferior é a regra no processo administrativo federal, dispensada a justificativa.",
+                             "A imperatividade está presente em todos os atos administrativos, inclusive nos enunciativos, como certidões e atestados.",
+                             "São requisitos do ato administrativo a competência, a finalidade, a forma, o motivo e o objeto.",
+                             "A revogação de ato administrativo ocorre por motivo de ilegalidade e produz efeitos retroativos."
+                         ],
+        "gabarito":  "C",
+        "explicacao":  {
+                           "texto":  "São os cinco elementos clássicos do ato administrativo.",
+                           "exemplos":  [
+                                            "São requisitos do ato administrativo a competência, a finalidade, a forma, o motivo e o objeto.",
+                                            "A avocação de competência atribuída a órgão hierarquicamente inferior é a regra no processo administrativo federal, dispensada a justificativa."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Atos administrativos."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "oad-0017",
+        "tema":  "Atos administrativos",
+        "enunciado":  "Escolha a alternativa que descreve corretamente Atos administrativos.",
+        "alternativas":  [
+                             "O Poder Judiciário pode revogar atos administrativos do Poder Executivo que considere inconvenientes.",
+                             "O vício de finalidade admite convalidação.",
+                             "A autoexecutoriedade é atributo presente em todos os atos administrativos, de modo que a administração pode sempre executar suas decisões diretamente, sem recorrer ao Poder Judiciário.",
+                             "Não podem ser objeto de delegação a edição de atos de caráter normativo, a decisão de recursos administrativos e as matérias de competência exclusiva do órgão ou autoridade."
+                         ],
+        "gabarito":  "D",
+        "explicacao":  {
+                           "texto":  "São as três vedações à delegação na lei do processo administrativo federal.",
+                           "exemplos":  [
+                                            "Não podem ser objeto de delegação a edição de atos de caráter normativo, a decisão de recursos administrativos e as matérias de competência exclusiva do órgão ou autoridade.",
+                                            "O Poder Judiciário pode revogar atos administrativos do Poder Executivo que considere inconvenientes."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Atos administrativos."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "oad-0018",
+        "tema":  "Atos administrativos",
+        "enunciado":  "A única afirmação correta sobre Atos administrativos é:",
+        "alternativas":  [
+                             "Os atos administrativos gozam de presunção de legitimidade, que é relativa e admite prova em contrário.",
+                             "A competência para a prática de atos administrativos é renunciável, desde que haja motivação.",
+                             "A avocação de competência atribuída a órgão hierarquicamente inferior é a regra no processo administrativo federal, dispensada a justificativa.",
+                             "A imperatividade está presente em todos os atos administrativos, inclusive nos enunciativos, como certidões e atestados."
+                         ],
+        "gabarito":  "A",
+        "explicacao":  {
+                           "texto":  "Presume-se que o ato foi editado conforme a lei e que os fatos alegados são verdadeiros, até prova em contrário.",
+                           "exemplos":  [
+                                            "Os atos administrativos gozam de presunção de legitimidade, que é relativa e admite prova em contrário.",
+                                            "A competência para a prática de atos administrativos é renunciável, desde que haja motivação."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Atos administrativos."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "oad-0019",
+        "tema":  "Atos administrativos",
+        "enunciado":  "Considerando Atos administrativos, selecione a proposição verdadeira.",
+        "alternativas":  [
+                             "A revogação de ato administrativo ocorre por motivo de ilegalidade e produz efeitos retroativos.",
+                             "A administração deve anular seus próprios atos quando eivados de vício de legalidade e pode revogá-los por motivo de conveniência ou oportunidade, respeitados os direitos adquiridos.",
+                             "O Poder Judiciário pode revogar atos administrativos do Poder Executivo que considere inconvenientes.",
+                             "O vício de finalidade admite convalidação."
+                         ],
+        "gabarito":  "B",
+        "explicacao":  {
+                           "texto":  "É a autotutela administrativa: dever de anular o ilegal e faculdade de revogar o inconveniente, respeitados os direitos adquiridos.",
+                           "exemplos":  [
+                                            "A administração deve anular seus próprios atos quando eivados de vício de legalidade e pode revogá-los por motivo de conveniência ou oportunidade, respeitados os direitos adquiridos.",
+                                            "A revogação de ato administrativo ocorre por motivo de ilegalidade e produz efeitos retroativos."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Atos administrativos."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "oad-0020",
+        "tema":  "Atos administrativos",
+        "enunciado":  "Qual opção corresponde corretamente a Atos administrativos?",
+        "alternativas":  [
+                             "A autoexecutoriedade é atributo presente em todos os atos administrativos, de modo que a administração pode sempre executar suas decisões diretamente, sem recorrer ao Poder Judiciário.",
+                             "A competência para a prática de atos administrativos é renunciável, desde que haja motivação.",
+                             "Atos que apresentem defeitos sanáveis poderão ser convalidados pela própria administração, desde que não acarretem lesão ao interesse público nem prejuízo a terceiros.",
+                             "A avocação de competência atribuída a órgão hierarquicamente inferior é a regra no processo administrativo federal, dispensada a justificativa."
+                         ],
+        "gabarito":  "C",
+        "explicacao":  {
+                           "texto":  "É a regra da convalidação na lei federal de processo administrativo.",
+                           "exemplos":  [
+                                            "Atos que apresentem defeitos sanáveis poderão ser convalidados pela própria administração, desde que não acarretem lesão ao interesse público nem prejuízo a terceiros.",
+                                            "A autoexecutoriedade é atributo presente em todos os atos administrativos, de modo que a administração pode sempre executar suas decisões diretamente, sem recorrer ao Poder Judiciário."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Atos administrativos."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "oad-0021",
+        "tema":  "Atos administrativos",
+        "enunciado":  "A respeito das normas de Atos administrativos, identifique a alternativa correta.",
+        "alternativas":  [
+                             "A imperatividade está presente em todos os atos administrativos, inclusive nos enunciativos, como certidões e atestados.",
+                             "A revogação de ato administrativo ocorre por motivo de ilegalidade e produz efeitos retroativos.",
+                             "O Poder Judiciário pode revogar atos administrativos do Poder Executivo que considere inconvenientes.",
+                             "São requisitos do ato administrativo a competência, a finalidade, a forma, o motivo e o objeto."
+                         ],
+        "gabarito":  "D",
+        "explicacao":  {
+                           "texto":  "São os cinco elementos clássicos do ato administrativo.",
+                           "exemplos":  [
+                                            "São requisitos do ato administrativo a competência, a finalidade, a forma, o motivo e o objeto.",
+                                            "A imperatividade está presente em todos os atos administrativos, inclusive nos enunciativos, como certidões e atestados."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Atos administrativos."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "oad-0022",
+        "tema":  "Atos administrativos",
+        "enunciado":  "Marque o enunciado correto sobre Atos administrativos.",
+        "alternativas":  [
+                             "Não podem ser objeto de delegação a edição de atos de caráter normativo, a decisão de recursos administrativos e as matérias de competência exclusiva do órgão ou autoridade.",
+                             "O vício de finalidade admite convalidação.",
+                             "A autoexecutoriedade é atributo presente em todos os atos administrativos, de modo que a administração pode sempre executar suas decisões diretamente, sem recorrer ao Poder Judiciário.",
+                             "A competência para a prática de atos administrativos é renunciável, desde que haja motivação."
+                         ],
+        "gabarito":  "A",
+        "explicacao":  {
+                           "texto":  "São as três vedações à delegação na lei do processo administrativo federal.",
+                           "exemplos":  [
+                                            "Não podem ser objeto de delegação a edição de atos de caráter normativo, a decisão de recursos administrativos e as matérias de competência exclusiva do órgão ou autoridade.",
+                                            "O vício de finalidade admite convalidação."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Atos administrativos."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "oad-0023",
+        "tema":  "Atos administrativos",
+        "enunciado":  "Sobre o conteúdo de Atos administrativos, escolha a afirmação verdadeira.",
+        "alternativas":  [
+                             "A avocação de competência atribuída a órgão hierarquicamente inferior é a regra no processo administrativo federal, dispensada a justificativa.",
+                             "Os atos administrativos gozam de presunção de legitimidade, que é relativa e admite prova em contrário.",
+                             "A imperatividade está presente em todos os atos administrativos, inclusive nos enunciativos, como certidões e atestados.",
+                             "A revogação de ato administrativo ocorre por motivo de ilegalidade e produz efeitos retroativos."
+                         ],
+        "gabarito":  "B",
+        "explicacao":  {
+                           "texto":  "Presume-se que o ato foi editado conforme a lei e que os fatos alegados são verdadeiros, até prova em contrário.",
+                           "exemplos":  [
+                                            "Os atos administrativos gozam de presunção de legitimidade, que é relativa e admite prova em contrário.",
+                                            "A avocação de competência atribuída a órgão hierarquicamente inferior é a regra no processo administrativo federal, dispensada a justificativa."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Atos administrativos."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "oad-0024",
+        "tema":  "Atos administrativos",
+        "enunciado":  "Indique qual alternativa está correta em Atos administrativos.",
+        "alternativas":  [
+                             "O Poder Judiciário pode revogar atos administrativos do Poder Executivo que considere inconvenientes.",
+                             "O vício de finalidade admite convalidação.",
+                             "A administração deve anular seus próprios atos quando eivados de vício de legalidade e pode revogá-los por motivo de conveniência ou oportunidade, respeitados os direitos adquiridos.",
+                             "A autoexecutoriedade é atributo presente em todos os atos administrativos, de modo que a administração pode sempre executar suas decisões diretamente, sem recorrer ao Poder Judiciário."
+                         ],
+        "gabarito":  "C",
+        "explicacao":  {
+                           "texto":  "É a autotutela administrativa: dever de anular o ilegal e faculdade de revogar o inconveniente, respeitados os direitos adquiridos.",
+                           "exemplos":  [
+                                            "A administração deve anular seus próprios atos quando eivados de vício de legalidade e pode revogá-los por motivo de conveniência ou oportunidade, respeitados os direitos adquiridos.",
+                                            "O Poder Judiciário pode revogar atos administrativos do Poder Executivo que considere inconvenientes."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Atos administrativos."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "oad-0025",
+        "tema":  "Atos administrativos",
+        "enunciado":  "Assinale a proposição compatível com Atos administrativos.",
+        "alternativas":  [
+                             "A competência para a prática de atos administrativos é renunciável, desde que haja motivação.",
+                             "A avocação de competência atribuída a órgão hierarquicamente inferior é a regra no processo administrativo federal, dispensada a justificativa.",
+                             "A imperatividade está presente em todos os atos administrativos, inclusive nos enunciativos, como certidões e atestados.",
+                             "Atos que apresentem defeitos sanáveis poderão ser convalidados pela própria administração, desde que não acarretem lesão ao interesse público nem prejuízo a terceiros."
+                         ],
+        "gabarito":  "D",
+        "explicacao":  {
+                           "texto":  "É a regra da convalidação na lei federal de processo administrativo.",
+                           "exemplos":  [
+                                            "Atos que apresentem defeitos sanáveis poderão ser convalidados pela própria administração, desde que não acarretem lesão ao interesse público nem prejuízo a terceiros.",
+                                            "A competência para a prática de atos administrativos é renunciável, desde que haja motivação."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Atos administrativos."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "oad-0026",
+        "tema":  "Poderes administrativos",
+        "enunciado":  "A respeito de Poderes administrativos, marque a opção verdadeira.",
+        "alternativas":  [
+                             "Poder de polícia é a atividade da administração que limita ou disciplina direito, interesse ou liberdade, em razão do interesse público.",
+                             "A aplicação de multa de trânsito por agente da PRF a um motorista é manifestação do poder hierárquico.",
+                             "O desvio de poder ocorre quando o agente público atua fora dos limites de sua competência.",
+                             "A autoexecutoriedade é atributo presente em todos os atos administrativos, de modo que a administração pode sempre executar suas decisões diretamente, sem recorrer ao Poder Judiciário."
+                         ],
+        "gabarito":  "A",
+        "explicacao":  {
+                           "texto":  "É a definição legal de poder de polícia, que regula a prática de ato ou a abstenção de fato em nome do interesse público.",
+                           "exemplos":  [
+                                            "Poder de polícia é a atividade da administração que limita ou disciplina direito, interesse ou liberdade, em razão do interesse público.",
+                                            "A aplicação de multa de trânsito por agente da PRF a um motorista é manifestação do poder hierárquico."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Poderes administrativos."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "oad-0027",
+        "tema":  "Poderes administrativos",
+        "enunciado":  "Qual alternativa apresenta informação correta sobre Poderes administrativos?",
+        "alternativas":  [
+                             "A criação de uma autarquia é exemplo de desconcentração administrativa.",
+                             "Segundo o STF, é constitucional a delegação do poder de polícia, por lei, a pessoas jurídicas de direito privado da administração indireta, de capital majoritariamente público, que prestem exclusivamente serviço público próprio do Estado, em regime não concorrencial.",
+                             "Os órgãos públicos são dotados de personalidade jurídica própria.",
+                             "A empresa pública e a sociedade de economia mista são criadas diretamente por lei específica, dispensando-se o registro de seus atos constitutivos."
+                         ],
+        "gabarito":  "B",
+        "explicacao":  {
+                           "texto":  "No Tema 532 de repercussão geral, o STF admitiu a delegação nessas condições, inclusive da fase de sanção.",
+                           "exemplos":  [
+                                            "Segundo o STF, é constitucional a delegação do poder de polícia, por lei, a pessoas jurídicas de direito privado da administração indireta, de capital majoritariamente público, que prestem exclusivamente serviço público próprio do Estado, em regime não concorrencial.",
+                                            "A criação de uma autarquia é exemplo de desconcentração administrativa."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Poderes administrativos."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "oad-0028",
+        "tema":  "Poderes administrativos",
+        "enunciado":  "Em relação a Poderes administrativos, escolha a afirmação correta.",
+        "alternativas":  [
+                             "A competência para a prática de atos administrativos é renunciável, desde que haja motivação.",
+                             "A avocação de competência atribuída a órgão hierarquicamente inferior é a regra no processo administrativo federal, dispensada a justificativa.",
+                             "O poder disciplinar permite à administração apurar e punir infrações funcionais de seus servidores e das demais pessoas sujeitas à disciplina administrativa, como particulares contratados.",
+                             "A imperatividade está presente em todos os atos administrativos, inclusive nos enunciativos, como certidões e atestados."
+                         ],
+        "gabarito":  "C",
+        "explicacao":  {
+                           "texto":  "O poder disciplinar alcança quem tem vínculo especial com a administração: servidores e também particulares contratados.",
+                           "exemplos":  [
+                                            "O poder disciplinar permite à administração apurar e punir infrações funcionais de seus servidores e das demais pessoas sujeitas à disciplina administrativa, como particulares contratados.",
+                                            "A competência para a prática de atos administrativos é renunciável, desde que haja motivação."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Poderes administrativos."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "oad-0029",
+        "tema":  "Poderes administrativos",
+        "enunciado":  "Acerca de Poderes administrativos, assinale o item correto.",
+        "alternativas":  [
+                             "A revogação de ato administrativo ocorre por motivo de ilegalidade e produz efeitos retroativos.",
+                             "O Poder Judiciário pode revogar atos administrativos do Poder Executivo que considere inconvenientes.",
+                             "O vício de finalidade admite convalidação.",
+                             "O Presidente da República pode, mediante decreto, dispor sobre a organização e o funcionamento da administração federal, quando isso não implicar aumento de despesa nem criação ou extinção de órgãos públicos."
+                         ],
+        "gabarito":  "D",
+        "explicacao":  {
+                           "texto":  "É o decreto autônomo previsto na Constituição, exceção ao decreto meramente regulamentar.",
+                           "exemplos":  [
+                                            "O Presidente da República pode, mediante decreto, dispor sobre a organização e o funcionamento da administração federal, quando isso não implicar aumento de despesa nem criação ou extinção de órgãos públicos.",
+                                            "A revogação de ato administrativo ocorre por motivo de ilegalidade e produz efeitos retroativos."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Poderes administrativos."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "oad-0030",
+        "tema":  "Poderes administrativos",
+        "enunciado":  "Indique a proposição correta sobre Poderes administrativos.",
+        "alternativas":  [
+                             "Poder de polícia é a atividade da administração que limita ou disciplina direito, interesse ou liberdade, em razão do interesse público.",
+                             "A transferência e a ascensão permanecem previstas na Lei 8.112/1990 como formas de provimento de cargo público.",
+                             "O servidor empossado terá trinta dias, contados da data da posse, para entrar em exercício.",
+                             "Recondução é o retorno à atividade do servidor aposentado por invalidez, quando junta médica oficial declarar insubsistentes os motivos da aposentadoria."
+                         ],
+        "gabarito":  "A",
+        "explicacao":  {
+                           "texto":  "É a definição legal de poder de polícia, que regula a prática de ato ou a abstenção de fato em nome do interesse público.",
+                           "exemplos":  [
+                                            "Poder de polícia é a atividade da administração que limita ou disciplina direito, interesse ou liberdade, em razão do interesse público.",
+                                            "A transferência e a ascensão permanecem previstas na Lei 8.112/1990 como formas de provimento de cargo público."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Poderes administrativos."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "oad-0031",
+        "tema":  "Poderes administrativos",
+        "enunciado":  "No tema Poderes administrativos, qual afirmação está de acordo com a regra?",
+        "alternativas":  [
+                             "A penalidade de advertência terá seu registro cancelado após cinco anos de efetivo exercício, se o servidor não houver praticado nova infração disciplinar nesse período.",
+                             "Segundo o STF, é constitucional a delegação do poder de polícia, por lei, a pessoas jurídicas de direito privado da administração indireta, de capital majoritariamente público, que prestem exclusivamente serviço público próprio do Estado, em regime não concorrencial.",
+                             "O prazo para a conclusão do processo administrativo disciplinar não excederá trinta dias, admitida a sua prorrogação por igual prazo.",
+                             "Da sindicância pode resultar a aplicação de penalidade de suspensão de até sessenta dias."
+                         ],
+        "gabarito":  "B",
+        "explicacao":  {
+                           "texto":  "No Tema 532 de repercussão geral, o STF admitiu a delegação nessas condições, inclusive da fase de sanção.",
+                           "exemplos":  [
+                                            "Segundo o STF, é constitucional a delegação do poder de polícia, por lei, a pessoas jurídicas de direito privado da administração indireta, de capital majoritariamente público, que prestem exclusivamente serviço público próprio do Estado, em regime não concorrencial.",
+                                            "A penalidade de advertência terá seu registro cancelado após cinco anos de efetivo exercício, se o servidor não houver praticado nova infração disciplinar nesse período."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Poderes administrativos."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "oad-0032",
+        "tema":  "Poderes administrativos",
+        "enunciado":  "Assinale a alternativa verdadeira a respeito de Poderes administrativos.",
+        "alternativas":  [
+                             "A absolvição criminal por insuficiência de provas afasta a responsabilidade administrativa do servidor.",
+                             "A Lei 14.133/2021 manteve a tomada de preços e o convite como modalidades de licitação.",
+                             "O poder disciplinar permite à administração apurar e punir infrações funcionais de seus servidores e das demais pessoas sujeitas à disciplina administrativa, como particulares contratados.",
+                             "A responsabilidade civil do Estado por danos causados por ação de seus agentes é subjetiva, exigindo a comprovação de culpa."
+                         ],
+        "gabarito":  "C",
+        "explicacao":  {
+                           "texto":  "O poder disciplinar alcança quem tem vínculo especial com a administração: servidores e também particulares contratados.",
+                           "exemplos":  [
+                                            "O poder disciplinar permite à administração apurar e punir infrações funcionais de seus servidores e das demais pessoas sujeitas à disciplina administrativa, como particulares contratados.",
+                                            "A absolvição criminal por insuficiência de provas afasta a responsabilidade administrativa do servidor."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Poderes administrativos."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "oad-0033",
+        "tema":  "Poderes administrativos",
+        "enunciado":  "Qual enunciado está correto quanto a Poderes administrativos?",
+        "alternativas":  [
+                             "Salvo disposição legal em contrário, o recurso administrativo tem efeito suspensivo.",
+                             "No processo administrativo federal, a decisão do recurso não poderá agravar a situação do recorrente em nenhuma hipótese.",
+                             "O ato de improbidade que causa prejuízo ao erário admite a modalidade culposa.",
+                             "O Presidente da República pode, mediante decreto, dispor sobre a organização e o funcionamento da administração federal, quando isso não implicar aumento de despesa nem criação ou extinção de órgãos públicos."
+                         ],
+        "gabarito":  "D",
+        "explicacao":  {
+                           "texto":  "É o decreto autônomo previsto na Constituição, exceção ao decreto meramente regulamentar.",
+                           "exemplos":  [
+                                            "O Presidente da República pode, mediante decreto, dispor sobre a organização e o funcionamento da administração federal, quando isso não implicar aumento de despesa nem criação ou extinção de órgãos públicos.",
+                                            "Salvo disposição legal em contrário, o recurso administrativo tem efeito suspensivo."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Poderes administrativos."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "oad-0034",
+        "tema":  "Poderes administrativos",
+        "enunciado":  "Sobre as regras de Poderes administrativos, marque a opção certa.",
+        "alternativas":  [
+                             "Poder de polícia é a atividade da administração que limita ou disciplina direito, interesse ou liberdade, em razão do interesse público.",
+                             "A ação para aplicação das sanções por improbidade administrativa prescreve em cinco anos, contados do término do mandato ou do exercício do cargo em comissão.",
+                             "A suspensão dos direitos políticos por ato de improbidade se efetiva a partir da sentença condenatória de primeira instância, ainda que haja recurso pendente.",
+                             "A ação de improbidade administrativa segue o procedimento comum do Código de Processo Penal."
+                         ],
+        "gabarito":  "A",
+        "explicacao":  {
+                           "texto":  "É a definição legal de poder de polícia, que regula a prática de ato ou a abstenção de fato em nome do interesse público.",
+                           "exemplos":  [
+                                            "Poder de polícia é a atividade da administração que limita ou disciplina direito, interesse ou liberdade, em razão do interesse público.",
+                                            "A ação para aplicação das sanções por improbidade administrativa prescreve em cinco anos, contados do término do mandato ou do exercício do cargo em comissão."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Poderes administrativos."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "oad-0035",
+        "tema":  "Poderes administrativos",
+        "enunciado":  "Em matéria de Poderes administrativos, assinale a afirmação correta.",
+        "alternativas":  [
+                             "O direito de regresso do Estado contra o agente que causou o dano independe da demonstração de dolo ou culpa.",
+                             "Segundo o STF, é constitucional a delegação do poder de polícia, por lei, a pessoas jurídicas de direito privado da administração indireta, de capital majoritariamente público, que prestem exclusivamente serviço público próprio do Estado, em regime não concorrencial.",
+                             "A responsabilidade objetiva das concessionárias de serviço público alcança apenas os danos causados aos usuários, e não os causados a terceiros não usuários.",
+                             "O pregão pode ser adotado para a contratação de obras de engenharia."
+                         ],
+        "gabarito":  "B",
+        "explicacao":  {
+                           "texto":  "No Tema 532 de repercussão geral, o STF admitiu a delegação nessas condições, inclusive da fase de sanção.",
+                           "exemplos":  [
+                                            "Segundo o STF, é constitucional a delegação do poder de polícia, por lei, a pessoas jurídicas de direito privado da administração indireta, de capital majoritariamente público, que prestem exclusivamente serviço público próprio do Estado, em regime não concorrencial.",
+                                            "O direito de regresso do Estado contra o agente que causou o dano independe da demonstração de dolo ou culpa."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Poderes administrativos."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "oad-0036",
+        "tema":  "Poderes administrativos",
+        "enunciado":  "Escolha a alternativa que descreve corretamente Poderes administrativos.",
+        "alternativas":  [
+                             "Na dispensa de licitação, a competição é inviável; na inexigibilidade, a competição é viável, mas a lei permite que não se licite.",
+                             "O leilão adota o critério de julgamento de menor preço.",
+                             "O poder disciplinar permite à administração apurar e punir infrações funcionais de seus servidores e das demais pessoas sujeitas à disciplina administrativa, como particulares contratados.",
+                             "As cláusulas econômico-financeiras do contrato administrativo podem ser alteradas unilateralmente pela Administração, sem concordância do contratado."
+                         ],
+        "gabarito":  "C",
+        "explicacao":  {
+                           "texto":  "O poder disciplinar alcança quem tem vínculo especial com a administração: servidores e também particulares contratados.",
+                           "exemplos":  [
+                                            "O poder disciplinar permite à administração apurar e punir infrações funcionais de seus servidores e das demais pessoas sujeitas à disciplina administrativa, como particulares contratados.",
+                                            "Na dispensa de licitação, a competição é inviável; na inexigibilidade, a competição é viável, mas a lei permite que não se licite."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Poderes administrativos."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "oad-0037",
+        "tema":  "Poderes administrativos",
+        "enunciado":  "A única afirmação correta sobre Poderes administrativos é:",
+        "alternativas":  [
+                             "A interrupção do serviço por inadimplemento do usuário caracteriza descontinuidade e é vedada em qualquer hipótese.",
+                             "Por ser precária, a permissão de serviço público dispensa licitação.",
+                             "A vedação ao nepotismo na administração pública depende de lei formal que a regulamente em cada ente da Federação.",
+                             "O Presidente da República pode, mediante decreto, dispor sobre a organização e o funcionamento da administração federal, quando isso não implicar aumento de despesa nem criação ou extinção de órgãos públicos."
+                         ],
+        "gabarito":  "D",
+        "explicacao":  {
+                           "texto":  "É o decreto autônomo previsto na Constituição, exceção ao decreto meramente regulamentar.",
+                           "exemplos":  [
+                                            "O Presidente da República pode, mediante decreto, dispor sobre a organização e o funcionamento da administração federal, quando isso não implicar aumento de despesa nem criação ou extinção de órgãos públicos.",
+                                            "A interrupção do serviço por inadimplemento do usuário caracteriza descontinuidade e é vedada em qualquer hipótese."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Poderes administrativos."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "oad-0038",
+        "tema":  "Poderes administrativos",
+        "enunciado":  "Considerando Poderes administrativos, selecione a proposição verdadeira.",
+        "alternativas":  [
+                             "Poder de polícia é a atividade da administração que limita ou disciplina direito, interesse ou liberdade, em razão do interesse público.",
+                             "No controle judicial dos atos discricionários, o juiz pode substituir a avaliação de conveniência e oportunidade do administrador pela sua.",
+                             "As rodovias são bens dominicais, porque não estão afetadas a uma finalidade pública específica.",
+                             "Na desapropriação por necessidade ou utilidade pública, a indenização deve ser justa e prévia, mas pode ser paga em títulos da dívida pública."
+                         ],
+        "gabarito":  "A",
+        "explicacao":  {
+                           "texto":  "É a definição legal de poder de polícia, que regula a prática de ato ou a abstenção de fato em nome do interesse público.",
+                           "exemplos":  [
+                                            "Poder de polícia é a atividade da administração que limita ou disciplina direito, interesse ou liberdade, em razão do interesse público.",
+                                            "No controle judicial dos atos discricionários, o juiz pode substituir a avaliação de conveniência e oportunidade do administrador pela sua."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Poderes administrativos."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "oad-0039",
+        "tema":  "Poderes administrativos",
+        "enunciado":  "Qual opção corresponde corretamente a Poderes administrativos?",
+        "alternativas":  [
+                             "O recurso administrativo é dirigido à autoridade que proferiu a decisão, a qual, se não a reconsiderar em dez dias, o encaminhará à autoridade superior.",
+                             "Segundo o STF, é constitucional a delegação do poder de polícia, por lei, a pessoas jurídicas de direito privado da administração indireta, de capital majoritariamente público, que prestem exclusivamente serviço público próprio do Estado, em regime não concorrencial.",
+                             "Salvo disposição legal específica, é de quinze dias o prazo para interposição de recurso administrativo.",
+                             "É permitida a acumulação remunerada de dois cargos técnicos ou científicos, havendo compatibilidade de horários."
+                         ],
+        "gabarito":  "B",
+        "explicacao":  {
+                           "texto":  "No Tema 532 de repercussão geral, o STF admitiu a delegação nessas condições, inclusive da fase de sanção.",
+                           "exemplos":  [
+                                            "Segundo o STF, é constitucional a delegação do poder de polícia, por lei, a pessoas jurídicas de direito privado da administração indireta, de capital majoritariamente público, que prestem exclusivamente serviço público próprio do Estado, em regime não concorrencial.",
+                                            "O recurso administrativo é dirigido à autoridade que proferiu a decisão, a qual, se não a reconsiderar em dez dias, o encaminhará à autoridade superior."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Poderes administrativos."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "oad-0040",
+        "tema":  "Poderes administrativos",
+        "enunciado":  "A respeito das normas de Poderes administrativos, identifique a alternativa correta.",
+        "alternativas":  [
+                             "Para o primeiro período aquisitivo de férias, exigem-se seis meses de exercício.",
+                             "Recondução é o retorno do servidor estável ao cargo anteriormente ocupado quando invalidada, por decisão judicial, a sua demissão.",
+                             "O poder disciplinar permite à administração apurar e punir infrações funcionais de seus servidores e das demais pessoas sujeitas à disciplina administrativa, como particulares contratados.",
+                             "As agências reguladoras são empresas públicas em regime especial."
+                         ],
+        "gabarito":  "C",
+        "explicacao":  {
+                           "texto":  "O poder disciplinar alcança quem tem vínculo especial com a administração: servidores e também particulares contratados.",
+                           "exemplos":  [
+                                            "O poder disciplinar permite à administração apurar e punir infrações funcionais de seus servidores e das demais pessoas sujeitas à disciplina administrativa, como particulares contratados.",
+                                            "Para o primeiro período aquisitivo de férias, exigem-se seis meses de exercício."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Poderes administrativos."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "oad-0041",
+        "tema":  "Poderes administrativos",
+        "enunciado":  "Marque o enunciado correto sobre Poderes administrativos.",
+        "alternativas":  [
+                             "As empresas públicas e as sociedades de economia mista são criadas diretamente por lei específica.",
+                             "A aplicação de multa de trânsito por agente da PRF a um motorista é manifestação do poder hierárquico.",
+                             "O desvio de poder ocorre quando o agente público atua fora dos limites de sua competência.",
+                             "O Presidente da República pode, mediante decreto, dispor sobre a organização e o funcionamento da administração federal, quando isso não implicar aumento de despesa nem criação ou extinção de órgãos públicos."
+                         ],
+        "gabarito":  "D",
+        "explicacao":  {
+                           "texto":  "É o decreto autônomo previsto na Constituição, exceção ao decreto meramente regulamentar.",
+                           "exemplos":  [
+                                            "O Presidente da República pode, mediante decreto, dispor sobre a organização e o funcionamento da administração federal, quando isso não implicar aumento de despesa nem criação ou extinção de órgãos públicos.",
+                                            "As empresas públicas e as sociedades de economia mista são criadas diretamente por lei específica."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Poderes administrativos."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "oad-0042",
+        "tema":  "Poderes administrativos",
+        "enunciado":  "Sobre o conteúdo de Poderes administrativos, escolha a afirmação verdadeira.",
+        "alternativas":  [
+                             "Poder de polícia é a atividade da administração que limita ou disciplina direito, interesse ou liberdade, em razão do interesse público.",
+                             "A autoexecutoriedade é atributo presente em todos os atos administrativos, de modo que a administração pode sempre executar suas decisões diretamente, sem recorrer ao Poder Judiciário.",
+                             "A criação de uma autarquia é exemplo de desconcentração administrativa.",
+                             "Os órgãos públicos são dotados de personalidade jurídica própria."
+                         ],
+        "gabarito":  "A",
+        "explicacao":  {
+                           "texto":  "É a definição legal de poder de polícia, que regula a prática de ato ou a abstenção de fato em nome do interesse público.",
+                           "exemplos":  [
+                                            "Poder de polícia é a atividade da administração que limita ou disciplina direito, interesse ou liberdade, em razão do interesse público.",
+                                            "A autoexecutoriedade é atributo presente em todos os atos administrativos, de modo que a administração pode sempre executar suas decisões diretamente, sem recorrer ao Poder Judiciário."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Poderes administrativos."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "oad-0043",
+        "tema":  "Poderes administrativos",
+        "enunciado":  "Indique qual alternativa está correta em Poderes administrativos.",
+        "alternativas":  [
+                             "A empresa pública e a sociedade de economia mista são criadas diretamente por lei específica, dispensando-se o registro de seus atos constitutivos.",
+                             "Segundo o STF, é constitucional a delegação do poder de polícia, por lei, a pessoas jurídicas de direito privado da administração indireta, de capital majoritariamente público, que prestem exclusivamente serviço público próprio do Estado, em regime não concorrencial.",
+                             "A competência para a prática de atos administrativos é renunciável, desde que haja motivação.",
+                             "A avocação de competência atribuída a órgão hierarquicamente inferior é a regra no processo administrativo federal, dispensada a justificativa."
+                         ],
+        "gabarito":  "B",
+        "explicacao":  {
+                           "texto":  "No Tema 532 de repercussão geral, o STF admitiu a delegação nessas condições, inclusive da fase de sanção.",
+                           "exemplos":  [
+                                            "Segundo o STF, é constitucional a delegação do poder de polícia, por lei, a pessoas jurídicas de direito privado da administração indireta, de capital majoritariamente público, que prestem exclusivamente serviço público próprio do Estado, em regime não concorrencial.",
+                                            "A empresa pública e a sociedade de economia mista são criadas diretamente por lei específica, dispensando-se o registro de seus atos constitutivos."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Poderes administrativos."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "oad-0044",
+        "tema":  "Poderes administrativos",
+        "enunciado":  "Assinale a proposição compatível com Poderes administrativos.",
+        "alternativas":  [
+                             "A imperatividade está presente em todos os atos administrativos, inclusive nos enunciativos, como certidões e atestados.",
+                             "A revogação de ato administrativo ocorre por motivo de ilegalidade e produz efeitos retroativos.",
+                             "O poder disciplinar permite à administração apurar e punir infrações funcionais de seus servidores e das demais pessoas sujeitas à disciplina administrativa, como particulares contratados.",
+                             "O Poder Judiciário pode revogar atos administrativos do Poder Executivo que considere inconvenientes."
+                         ],
+        "gabarito":  "C",
+        "explicacao":  {
+                           "texto":  "O poder disciplinar alcança quem tem vínculo especial com a administração: servidores e também particulares contratados.",
+                           "exemplos":  [
+                                            "O poder disciplinar permite à administração apurar e punir infrações funcionais de seus servidores e das demais pessoas sujeitas à disciplina administrativa, como particulares contratados.",
+                                            "A imperatividade está presente em todos os atos administrativos, inclusive nos enunciativos, como certidões e atestados."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Poderes administrativos."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "oad-0045",
+        "tema":  "Poderes administrativos",
+        "enunciado":  "Sobre Poderes administrativos, assinale a afirmativa correta.",
+        "alternativas":  [
+                             "O vício de finalidade admite convalidação.",
+                             "A transferência e a ascensão permanecem previstas na Lei 8.112/1990 como formas de provimento de cargo público.",
+                             "O servidor empossado terá trinta dias, contados da data da posse, para entrar em exercício.",
+                             "O Presidente da República pode, mediante decreto, dispor sobre a organização e o funcionamento da administração federal, quando isso não implicar aumento de despesa nem criação ou extinção de órgãos públicos."
+                         ],
+        "gabarito":  "D",
+        "explicacao":  {
+                           "texto":  "É o decreto autônomo previsto na Constituição, exceção ao decreto meramente regulamentar.",
+                           "exemplos":  [
+                                            "O Presidente da República pode, mediante decreto, dispor sobre a organização e o funcionamento da administração federal, quando isso não implicar aumento de despesa nem criação ou extinção de órgãos públicos.",
+                                            "O vício de finalidade admite convalidação."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Poderes administrativos."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "oad-0046",
+        "tema":  "Agentes públicos (Lei 8.112)",
+        "enunciado":  "Qual alternativa apresenta informação correta sobre Agentes públicos (Lei 8.112)?",
+        "alternativas":  [
+                             "Nomeação, promoção, readaptação, reversão, aproveitamento, reintegração e recondução são formas de provimento de cargo público.",
+                             "A transferência e a ascensão permanecem previstas na Lei 8.112/1990 como formas de provimento de cargo público.",
+                             "O servidor empossado terá trinta dias, contados da data da posse, para entrar em exercício.",
+                             "Recondução é o retorno à atividade do servidor aposentado por invalidez, quando junta médica oficial declarar insubsistentes os motivos da aposentadoria."
+                         ],
+        "gabarito":  "A",
+        "explicacao":  {
+                           "texto":  "É o rol atual de formas de provimento da Lei 8.112/1990.",
+                           "exemplos":  [
+                                            "Nomeação, promoção, readaptação, reversão, aproveitamento, reintegração e recondução são formas de provimento de cargo público.",
+                                            "A transferência e a ascensão permanecem previstas na Lei 8.112/1990 como formas de provimento de cargo público."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Agentes públicos (Lei 8.112)."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "oad-0047",
+        "tema":  "Agentes públicos (Lei 8.112)",
+        "enunciado":  "Em relação a Agentes públicos (Lei 8.112), escolha a afirmação correta.",
+        "alternativas":  [
+                             "Para o primeiro período aquisitivo de férias, exigem-se seis meses de exercício.",
+                             "A posse ocorrerá no prazo de trinta dias contados da publicação do ato de provimento.",
+                             "Recondução é o retorno do servidor estável ao cargo anteriormente ocupado quando invalidada, por decisão judicial, a sua demissão.",
+                             "A transferência e a ascensão permanecem previstas na Lei 8.112/1990 como formas de provimento de cargo público."
+                         ],
+        "gabarito":  "B",
+        "explicacao":  {
+                           "texto":  "O prazo para posse é de 30 dias a partir da publicação do ato de provimento.",
+                           "exemplos":  [
+                                            "A posse ocorrerá no prazo de trinta dias contados da publicação do ato de provimento.",
+                                            "Para o primeiro período aquisitivo de férias, exigem-se seis meses de exercício."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Agentes públicos (Lei 8.112)."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "oad-0048",
+        "tema":  "Agentes públicos (Lei 8.112)",
+        "enunciado":  "Acerca de Agentes públicos (Lei 8.112), assinale o item correto.",
+        "alternativas":  [
+                             "O servidor empossado terá trinta dias, contados da data da posse, para entrar em exercício.",
+                             "Recondução é o retorno à atividade do servidor aposentado por invalidez, quando junta médica oficial declarar insubsistentes os motivos da aposentadoria.",
+                             "Reintegração é a reinvestidura do servidor estável no cargo anteriormente ocupado, quando invalidada a sua demissão por decisão administrativa ou judicial, com ressarcimento de todas as vantagens.",
+                             "Para o primeiro período aquisitivo de férias, exigem-se seis meses de exercício."
+                         ],
+        "gabarito":  "C",
+        "explicacao":  {
+                           "texto":  "É a definição legal de reintegração.",
+                           "exemplos":  [
+                                            "Reintegração é a reinvestidura do servidor estável no cargo anteriormente ocupado, quando invalidada a sua demissão por decisão administrativa ou judicial, com ressarcimento de todas as vantagens.",
+                                            "O servidor empossado terá trinta dias, contados da data da posse, para entrar em exercício."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Agentes públicos (Lei 8.112)."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "oad-0049",
+        "tema":  "Agentes públicos (Lei 8.112)",
+        "enunciado":  "Indique a proposição correta sobre Agentes públicos (Lei 8.112).",
+        "alternativas":  [
+                             "Recondução é o retorno do servidor estável ao cargo anteriormente ocupado quando invalidada, por decisão judicial, a sua demissão.",
+                             "A transferência e a ascensão permanecem previstas na Lei 8.112/1990 como formas de provimento de cargo público.",
+                             "O servidor empossado terá trinta dias, contados da data da posse, para entrar em exercício.",
+                             "A posse em outro cargo inacumulável é uma das hipóteses de vacância do cargo público."
+                         ],
+        "gabarito":  "D",
+        "explicacao":  {
+                           "texto":  "A vacância decorre de exoneração, demissão, promoção, readaptação, aposentadoria, posse em outro cargo inacumulável e falecimento.",
+                           "exemplos":  [
+                                            "A posse em outro cargo inacumulável é uma das hipóteses de vacância do cargo público.",
+                                            "Recondução é o retorno do servidor estável ao cargo anteriormente ocupado quando invalidada, por decisão judicial, a sua demissão."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Agentes públicos (Lei 8.112)."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "oad-0050",
+        "tema":  "Agentes públicos (Lei 8.112)",
+        "enunciado":  "No tema Agentes públicos (Lei 8.112), qual afirmação está de acordo com a regra?",
+        "alternativas":  [
+                             "A vacância do cargo público decorre de exoneração, demissão, promoção, readaptação, aposentadoria, posse em outro cargo inacumulável e falecimento.",
+                             "Recondução é o retorno à atividade do servidor aposentado por invalidez, quando junta médica oficial declarar insubsistentes os motivos da aposentadoria.",
+                             "Para o primeiro período aquisitivo de férias, exigem-se seis meses de exercício.",
+                             "Recondução é o retorno do servidor estável ao cargo anteriormente ocupado quando invalidada, por decisão judicial, a sua demissão."
+                         ],
+        "gabarito":  "A",
+        "explicacao":  {
+                           "texto":  "O item reproduz o rol do art. 33.",
+                           "exemplos":  [
+                                            "A vacância do cargo público decorre de exoneração, demissão, promoção, readaptação, aposentadoria, posse em outro cargo inacumulável e falecimento.",
+                                            "Recondução é o retorno à atividade do servidor aposentado por invalidez, quando junta médica oficial declarar insubsistentes os motivos da aposentadoria."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Agentes públicos (Lei 8.112)."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "oad-0051",
+        "tema":  "Agentes públicos (Lei 8.112)",
+        "enunciado":  "Assinale a alternativa verdadeira a respeito de Agentes públicos (Lei 8.112).",
+        "alternativas":  [
+                             "A transferência e a ascensão permanecem previstas na Lei 8.112/1990 como formas de provimento de cargo público.",
+                             "O servidor faz jus a trinta dias de férias, que podem ser acumuladas até o máximo de dois períodos, no caso de necessidade do serviço.",
+                             "O servidor empossado terá trinta dias, contados da data da posse, para entrar em exercício.",
+                             "Recondução é o retorno à atividade do servidor aposentado por invalidez, quando junta médica oficial declarar insubsistentes os motivos da aposentadoria."
+                         ],
+        "gabarito":  "B",
+        "explicacao":  {
+                           "texto":  "O item reproduz a regra das férias e da acumulação.",
+                           "exemplos":  [
+                                            "O servidor faz jus a trinta dias de férias, que podem ser acumuladas até o máximo de dois períodos, no caso de necessidade do serviço.",
+                                            "A transferência e a ascensão permanecem previstas na Lei 8.112/1990 como formas de provimento de cargo público."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Agentes públicos (Lei 8.112)."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "oad-0052",
+        "tema":  "Agentes públicos (Lei 8.112)",
+        "enunciado":  "Qual enunciado está correto quanto a Agentes públicos (Lei 8.112)?",
+        "alternativas":  [
+                             "Para o primeiro período aquisitivo de férias, exigem-se seis meses de exercício.",
+                             "Recondução é o retorno do servidor estável ao cargo anteriormente ocupado quando invalidada, por decisão judicial, a sua demissão.",
+                             "Readaptação é a investidura do servidor em cargo de atribuições e responsabilidades compatíveis com a limitação que tenha sofrido em sua capacidade física ou mental, verificada em inspeção médica.",
+                             "A transferência e a ascensão permanecem previstas na Lei 8.112/1990 como formas de provimento de cargo público."
+                         ],
+        "gabarito":  "C",
+        "explicacao":  {
+                           "texto":  "O item reproduz a definição legal.",
+                           "exemplos":  [
+                                            "Readaptação é a investidura do servidor em cargo de atribuições e responsabilidades compatíveis com a limitação que tenha sofrido em sua capacidade física ou mental, verificada em inspeção médica.",
+                                            "Para o primeiro período aquisitivo de férias, exigem-se seis meses de exercício."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Agentes públicos (Lei 8.112)."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "oad-0053",
+        "tema":  "Agentes públicos (Lei 8.112)",
+        "enunciado":  "Sobre as regras de Agentes públicos (Lei 8.112), marque a opção certa.",
+        "alternativas":  [
+                             "O servidor empossado terá trinta dias, contados da data da posse, para entrar em exercício.",
+                             "Recondução é o retorno à atividade do servidor aposentado por invalidez, quando junta médica oficial declarar insubsistentes os motivos da aposentadoria.",
+                             "Para o primeiro período aquisitivo de férias, exigem-se seis meses de exercício.",
+                             "É proibido ao servidor participar de gerência ou administração de sociedade privada e exercer o comércio, exceto na qualidade de acionista, cotista ou comanditário."
+                         ],
+        "gabarito":  "D",
+        "explicacao":  {
+                           "texto":  "O item reproduz a proibição e sua exceção.",
+                           "exemplos":  [
+                                            "É proibido ao servidor participar de gerência ou administração de sociedade privada e exercer o comércio, exceto na qualidade de acionista, cotista ou comanditário.",
+                                            "O servidor empossado terá trinta dias, contados da data da posse, para entrar em exercício."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Agentes públicos (Lei 8.112)."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "oad-0054",
+        "tema":  "Agentes públicos (Lei 8.112)",
+        "enunciado":  "Em matéria de Agentes públicos (Lei 8.112), assinale a afirmação correta.",
+        "alternativas":  [
+                             "Nomeação, promoção, readaptação, reversão, aproveitamento, reintegração e recondução são formas de provimento de cargo público.",
+                             "Recondução é o retorno do servidor estável ao cargo anteriormente ocupado quando invalidada, por decisão judicial, a sua demissão.",
+                             "A transferência e a ascensão permanecem previstas na Lei 8.112/1990 como formas de provimento de cargo público.",
+                             "O servidor empossado terá trinta dias, contados da data da posse, para entrar em exercício."
+                         ],
+        "gabarito":  "A",
+        "explicacao":  {
+                           "texto":  "É o rol atual de formas de provimento da Lei 8.112/1990.",
+                           "exemplos":  [
+                                            "Nomeação, promoção, readaptação, reversão, aproveitamento, reintegração e recondução são formas de provimento de cargo público.",
+                                            "Recondução é o retorno do servidor estável ao cargo anteriormente ocupado quando invalidada, por decisão judicial, a sua demissão."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Agentes públicos (Lei 8.112)."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "oad-0055",
+        "tema":  "Agentes públicos (Lei 8.112)",
+        "enunciado":  "Escolha a alternativa que descreve corretamente Agentes públicos (Lei 8.112).",
+        "alternativas":  [
+                             "Recondução é o retorno à atividade do servidor aposentado por invalidez, quando junta médica oficial declarar insubsistentes os motivos da aposentadoria.",
+                             "A posse ocorrerá no prazo de trinta dias contados da publicação do ato de provimento.",
+                             "Para o primeiro período aquisitivo de férias, exigem-se seis meses de exercício.",
+                             "Recondução é o retorno do servidor estável ao cargo anteriormente ocupado quando invalidada, por decisão judicial, a sua demissão."
+                         ],
+        "gabarito":  "B",
+        "explicacao":  {
+                           "texto":  "O prazo para posse é de 30 dias a partir da publicação do ato de provimento.",
+                           "exemplos":  [
+                                            "A posse ocorrerá no prazo de trinta dias contados da publicação do ato de provimento.",
+                                            "Recondução é o retorno à atividade do servidor aposentado por invalidez, quando junta médica oficial declarar insubsistentes os motivos da aposentadoria."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Agentes públicos (Lei 8.112)."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "oad-0056",
+        "tema":  "Agentes públicos (Lei 8.112)",
+        "enunciado":  "A única afirmação correta sobre Agentes públicos (Lei 8.112) é:",
+        "alternativas":  [
+                             "A transferência e a ascensão permanecem previstas na Lei 8.112/1990 como formas de provimento de cargo público.",
+                             "O servidor empossado terá trinta dias, contados da data da posse, para entrar em exercício.",
+                             "Reintegração é a reinvestidura do servidor estável no cargo anteriormente ocupado, quando invalidada a sua demissão por decisão administrativa ou judicial, com ressarcimento de todas as vantagens.",
+                             "Recondução é o retorno à atividade do servidor aposentado por invalidez, quando junta médica oficial declarar insubsistentes os motivos da aposentadoria."
+                         ],
+        "gabarito":  "C",
+        "explicacao":  {
+                           "texto":  "É a definição legal de reintegração.",
+                           "exemplos":  [
+                                            "Reintegração é a reinvestidura do servidor estável no cargo anteriormente ocupado, quando invalidada a sua demissão por decisão administrativa ou judicial, com ressarcimento de todas as vantagens.",
+                                            "A transferência e a ascensão permanecem previstas na Lei 8.112/1990 como formas de provimento de cargo público."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Agentes públicos (Lei 8.112)."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "oad-0057",
+        "tema":  "Agentes públicos (Lei 8.112)",
+        "enunciado":  "Considerando Agentes públicos (Lei 8.112), selecione a proposição verdadeira.",
+        "alternativas":  [
+                             "Para o primeiro período aquisitivo de férias, exigem-se seis meses de exercício.",
+                             "Recondução é o retorno do servidor estável ao cargo anteriormente ocupado quando invalidada, por decisão judicial, a sua demissão.",
+                             "A transferência e a ascensão permanecem previstas na Lei 8.112/1990 como formas de provimento de cargo público.",
+                             "A posse em outro cargo inacumulável é uma das hipóteses de vacância do cargo público."
+                         ],
+        "gabarito":  "D",
+        "explicacao":  {
+                           "texto":  "A vacância decorre de exoneração, demissão, promoção, readaptação, aposentadoria, posse em outro cargo inacumulável e falecimento.",
+                           "exemplos":  [
+                                            "A posse em outro cargo inacumulável é uma das hipóteses de vacância do cargo público.",
+                                            "Para o primeiro período aquisitivo de férias, exigem-se seis meses de exercício."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Agentes públicos (Lei 8.112)."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "oad-0058",
+        "tema":  "Agentes públicos (Lei 8.112)",
+        "enunciado":  "Qual opção corresponde corretamente a Agentes públicos (Lei 8.112)?",
+        "alternativas":  [
+                             "A vacância do cargo público decorre de exoneração, demissão, promoção, readaptação, aposentadoria, posse em outro cargo inacumulável e falecimento.",
+                             "O servidor empossado terá trinta dias, contados da data da posse, para entrar em exercício.",
+                             "Recondução é o retorno à atividade do servidor aposentado por invalidez, quando junta médica oficial declarar insubsistentes os motivos da aposentadoria.",
+                             "Para o primeiro período aquisitivo de férias, exigem-se seis meses de exercício."
+                         ],
+        "gabarito":  "A",
+        "explicacao":  {
+                           "texto":  "O item reproduz o rol do art. 33.",
+                           "exemplos":  [
+                                            "A vacância do cargo público decorre de exoneração, demissão, promoção, readaptação, aposentadoria, posse em outro cargo inacumulável e falecimento.",
+                                            "O servidor empossado terá trinta dias, contados da data da posse, para entrar em exercício."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Agentes públicos (Lei 8.112)."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "oad-0059",
+        "tema":  "Agentes públicos (Lei 8.112)",
+        "enunciado":  "A respeito das normas de Agentes públicos (Lei 8.112), identifique a alternativa correta.",
+        "alternativas":  [
+                             "Recondução é o retorno do servidor estável ao cargo anteriormente ocupado quando invalidada, por decisão judicial, a sua demissão.",
+                             "O servidor faz jus a trinta dias de férias, que podem ser acumuladas até o máximo de dois períodos, no caso de necessidade do serviço.",
+                             "A transferência e a ascensão permanecem previstas na Lei 8.112/1990 como formas de provimento de cargo público.",
+                             "O servidor empossado terá trinta dias, contados da data da posse, para entrar em exercício."
+                         ],
+        "gabarito":  "B",
+        "explicacao":  {
+                           "texto":  "O item reproduz a regra das férias e da acumulação.",
+                           "exemplos":  [
+                                            "O servidor faz jus a trinta dias de férias, que podem ser acumuladas até o máximo de dois períodos, no caso de necessidade do serviço.",
+                                            "Recondução é o retorno do servidor estável ao cargo anteriormente ocupado quando invalidada, por decisão judicial, a sua demissão."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Agentes públicos (Lei 8.112)."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "oad-0060",
+        "tema":  "Agentes públicos (Lei 8.112)",
+        "enunciado":  "Marque o enunciado correto sobre Agentes públicos (Lei 8.112).",
+        "alternativas":  [
+                             "Recondução é o retorno à atividade do servidor aposentado por invalidez, quando junta médica oficial declarar insubsistentes os motivos da aposentadoria.",
+                             "Para o primeiro período aquisitivo de férias, exigem-se seis meses de exercício.",
+                             "Readaptação é a investidura do servidor em cargo de atribuições e responsabilidades compatíveis com a limitação que tenha sofrido em sua capacidade física ou mental, verificada em inspeção médica.",
+                             "Recondução é o retorno do servidor estável ao cargo anteriormente ocupado quando invalidada, por decisão judicial, a sua demissão."
+                         ],
+        "gabarito":  "C",
+        "explicacao":  {
+                           "texto":  "O item reproduz a definição legal.",
+                           "exemplos":  [
+                                            "Readaptação é a investidura do servidor em cargo de atribuições e responsabilidades compatíveis com a limitação que tenha sofrido em sua capacidade física ou mental, verificada em inspeção médica.",
+                                            "Recondução é o retorno à atividade do servidor aposentado por invalidez, quando junta médica oficial declarar insubsistentes os motivos da aposentadoria."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Agentes públicos (Lei 8.112)."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "oad-0061",
+        "tema":  "Agentes públicos (Lei 8.112)",
+        "enunciado":  "Sobre o conteúdo de Agentes públicos (Lei 8.112), escolha a afirmação verdadeira.",
+        "alternativas":  [
+                             "A transferência e a ascensão permanecem previstas na Lei 8.112/1990 como formas de provimento de cargo público.",
+                             "O servidor empossado terá trinta dias, contados da data da posse, para entrar em exercício.",
+                             "Recondução é o retorno à atividade do servidor aposentado por invalidez, quando junta médica oficial declarar insubsistentes os motivos da aposentadoria.",
+                             "É proibido ao servidor participar de gerência ou administração de sociedade privada e exercer o comércio, exceto na qualidade de acionista, cotista ou comanditário."
+                         ],
+        "gabarito":  "D",
+        "explicacao":  {
+                           "texto":  "O item reproduz a proibição e sua exceção.",
+                           "exemplos":  [
+                                            "É proibido ao servidor participar de gerência ou administração de sociedade privada e exercer o comércio, exceto na qualidade de acionista, cotista ou comanditário.",
+                                            "A transferência e a ascensão permanecem previstas na Lei 8.112/1990 como formas de provimento de cargo público."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Agentes públicos (Lei 8.112)."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "oad-0062",
+        "tema":  "Agentes públicos (Lei 8.112)",
+        "enunciado":  "Indique qual alternativa está correta em Agentes públicos (Lei 8.112).",
+        "alternativas":  [
+                             "Nomeação, promoção, readaptação, reversão, aproveitamento, reintegração e recondução são formas de provimento de cargo público.",
+                             "Para o primeiro período aquisitivo de férias, exigem-se seis meses de exercício.",
+                             "Recondução é o retorno do servidor estável ao cargo anteriormente ocupado quando invalidada, por decisão judicial, a sua demissão.",
+                             "A transferência e a ascensão permanecem previstas na Lei 8.112/1990 como formas de provimento de cargo público."
+                         ],
+        "gabarito":  "A",
+        "explicacao":  {
+                           "texto":  "É o rol atual de formas de provimento da Lei 8.112/1990.",
+                           "exemplos":  [
+                                            "Nomeação, promoção, readaptação, reversão, aproveitamento, reintegração e recondução são formas de provimento de cargo público.",
+                                            "Para o primeiro período aquisitivo de férias, exigem-se seis meses de exercício."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Agentes públicos (Lei 8.112)."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "oad-0063",
+        "tema":  "Agentes públicos (Lei 8.112)",
+        "enunciado":  "Assinale a proposição compatível com Agentes públicos (Lei 8.112).",
+        "alternativas":  [
+                             "O servidor empossado terá trinta dias, contados da data da posse, para entrar em exercício.",
+                             "A posse ocorrerá no prazo de trinta dias contados da publicação do ato de provimento.",
+                             "Recondução é o retorno à atividade do servidor aposentado por invalidez, quando junta médica oficial declarar insubsistentes os motivos da aposentadoria.",
+                             "Para o primeiro período aquisitivo de férias, exigem-se seis meses de exercício."
+                         ],
+        "gabarito":  "B",
+        "explicacao":  {
+                           "texto":  "O prazo para posse é de 30 dias a partir da publicação do ato de provimento.",
+                           "exemplos":  [
+                                            "A posse ocorrerá no prazo de trinta dias contados da publicação do ato de provimento.",
+                                            "O servidor empossado terá trinta dias, contados da data da posse, para entrar em exercício."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Agentes públicos (Lei 8.112)."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "oad-0064",
+        "tema":  "Agentes públicos (Lei 8.112)",
+        "enunciado":  "Sobre Agentes públicos (Lei 8.112), assinale a afirmativa correta.",
+        "alternativas":  [
+                             "Recondução é o retorno do servidor estável ao cargo anteriormente ocupado quando invalidada, por decisão judicial, a sua demissão.",
+                             "A transferência e a ascensão permanecem previstas na Lei 8.112/1990 como formas de provimento de cargo público.",
+                             "Reintegração é a reinvestidura do servidor estável no cargo anteriormente ocupado, quando invalidada a sua demissão por decisão administrativa ou judicial, com ressarcimento de todas as vantagens.",
+                             "O servidor empossado terá trinta dias, contados da data da posse, para entrar em exercício."
+                         ],
+        "gabarito":  "C",
+        "explicacao":  {
+                           "texto":  "É a definição legal de reintegração.",
+                           "exemplos":  [
+                                            "Reintegração é a reinvestidura do servidor estável no cargo anteriormente ocupado, quando invalidada a sua demissão por decisão administrativa ou judicial, com ressarcimento de todas as vantagens.",
+                                            "Recondução é o retorno do servidor estável ao cargo anteriormente ocupado quando invalidada, por decisão judicial, a sua demissão."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Agentes públicos (Lei 8.112)."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "oad-0065",
+        "tema":  "Agentes públicos (Lei 8.112)",
+        "enunciado":  "A respeito de Agentes públicos (Lei 8.112), marque a opção verdadeira.",
+        "alternativas":  [
+                             "Recondução é o retorno à atividade do servidor aposentado por invalidez, quando junta médica oficial declarar insubsistentes os motivos da aposentadoria.",
+                             "Para o primeiro período aquisitivo de férias, exigem-se seis meses de exercício.",
+                             "Recondução é o retorno do servidor estável ao cargo anteriormente ocupado quando invalidada, por decisão judicial, a sua demissão.",
+                             "A posse em outro cargo inacumulável é uma das hipóteses de vacância do cargo público."
+                         ],
+        "gabarito":  "D",
+        "explicacao":  {
+                           "texto":  "A vacância decorre de exoneração, demissão, promoção, readaptação, aposentadoria, posse em outro cargo inacumulável e falecimento.",
+                           "exemplos":  [
+                                            "A posse em outro cargo inacumulável é uma das hipóteses de vacância do cargo público.",
+                                            "Recondução é o retorno à atividade do servidor aposentado por invalidez, quando junta médica oficial declarar insubsistentes os motivos da aposentadoria."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Agentes públicos (Lei 8.112)."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "oad-0066",
+        "tema":  "Licitações (Lei 14.133)",
+        "enunciado":  "Em relação a Licitações (Lei 14.133), escolha a afirmação correta.",
+        "alternativas":  [
+                             "O diálogo competitivo é modalidade de licitação prevista na Lei 14.133/2021.",
+                             "A Lei 14.133/2021 manteve a tomada de preços e o convite como modalidades de licitação.",
+                             "O pregão pode ser adotado para a contratação de obras de engenharia.",
+                             "Na dispensa de licitação, a competição é inviável; na inexigibilidade, a competição é viável, mas a lei permite que não se licite."
+                         ],
+        "gabarito":  "A",
+        "explicacao":  {
+                           "texto":  "É a modalidade nova, usada para contratações de inovação tecnológica ou técnica em que a administração dialoga com licitantes antes das propostas finais.",
+                           "exemplos":  [
+                                            "O diálogo competitivo é modalidade de licitação prevista na Lei 14.133/2021.",
+                                            "A Lei 14.133/2021 manteve a tomada de preços e o convite como modalidades de licitação."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Licitações (Lei 14.133)."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "oad-0067",
+        "tema":  "Licitações (Lei 14.133)",
+        "enunciado":  "Acerca de Licitações (Lei 14.133), assinale o item correto.",
+        "alternativas":  [
+                             "O leilão adota o critério de julgamento de menor preço.",
+                             "O pregão é a modalidade de licitação obrigatória para a aquisição de bens e serviços comuns.",
+                             "A Lei 14.133/2021 manteve a tomada de preços e o convite como modalidades de licitação.",
+                             "O pregão pode ser adotado para a contratação de obras de engenharia."
+                         ],
+        "gabarito":  "B",
+        "explicacao":  {
+                           "texto":  "A lei define o pregão como modalidade obrigatória para bens e serviços comuns, julgados por menor preço ou maior desconto.",
+                           "exemplos":  [
+                                            "O pregão é a modalidade de licitação obrigatória para a aquisição de bens e serviços comuns.",
+                                            "O leilão adota o critério de julgamento de menor preço."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Licitações (Lei 14.133)."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "oad-0068",
+        "tema":  "Licitações (Lei 14.133)",
+        "enunciado":  "Indique a proposição correta sobre Licitações (Lei 14.133).",
+        "alternativas":  [
+                             "Na dispensa de licitação, a competição é inviável; na inexigibilidade, a competição é viável, mas a lei permite que não se licite.",
+                             "O leilão adota o critério de julgamento de menor preço.",
+                             "São modalidades de licitação na Lei 14.133/2021 o pregão, a concorrência, o concurso, o leilão e o diálogo competitivo.",
+                             "A Lei 14.133/2021 manteve a tomada de preços e o convite como modalidades de licitação."
+                         ],
+        "gabarito":  "C",
+        "explicacao":  {
+                           "texto":  "O item reproduz o rol do art. 28.",
+                           "exemplos":  [
+                                            "São modalidades de licitação na Lei 14.133/2021 o pregão, a concorrência, o concurso, o leilão e o diálogo competitivo.",
+                                            "Na dispensa de licitação, a competição é inviável; na inexigibilidade, a competição é viável, mas a lei permite que não se licite."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Licitações (Lei 14.133)."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "oad-0069",
+        "tema":  "Licitações (Lei 14.133)",
+        "enunciado":  "No tema Licitações (Lei 14.133), qual afirmação está de acordo com a regra?",
+        "alternativas":  [
+                             "O pregão pode ser adotado para a contratação de obras de engenharia.",
+                             "Na dispensa de licitação, a competição é inviável; na inexigibilidade, a competição é viável, mas a lei permite que não se licite.",
+                             "O leilão adota o critério de julgamento de menor preço.",
+                             "É inexigível a licitação para contratar profissional do setor artístico, diretamente ou por meio de empresário exclusivo, desde que consagrado pela crítica especializada ou pela opinião pública."
+                         ],
+        "gabarito":  "D",
+        "explicacao":  {
+                           "texto":  "É hipótese expressa de inexigibilidade, por inviabilidade de competição.",
+                           "exemplos":  [
+                                            "É inexigível a licitação para contratar profissional do setor artístico, diretamente ou por meio de empresário exclusivo, desde que consagrado pela crítica especializada ou pela opinião pública.",
+                                            "O pregão pode ser adotado para a contratação de obras de engenharia."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Licitações (Lei 14.133)."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "oad-0070",
+        "tema":  "Licitações (Lei 14.133)",
+        "enunciado":  "Assinale a alternativa verdadeira a respeito de Licitações (Lei 14.133).",
+        "alternativas":  [
+                             "Na Lei 14.133/2021, como regra, a fase de julgamento das propostas precede a de habilitação.",
+                             "A Lei 14.133/2021 manteve a tomada de preços e o convite como modalidades de licitação.",
+                             "O pregão pode ser adotado para a contratação de obras de engenharia.",
+                             "Na dispensa de licitação, a competição é inviável; na inexigibilidade, a competição é viável, mas a lei permite que não se licite."
+                         ],
+        "gabarito":  "A",
+        "explicacao":  {
+                           "texto":  "A ordem legal é: preparatória, divulgação, propostas e lances, julgamento, habilitação, recursal e homologação. A inversão é exceção motivada.",
+                           "exemplos":  [
+                                            "Na Lei 14.133/2021, como regra, a fase de julgamento das propostas precede a de habilitação.",
+                                            "A Lei 14.133/2021 manteve a tomada de preços e o convite como modalidades de licitação."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Licitações (Lei 14.133)."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "oad-0071",
+        "tema":  "Licitações (Lei 14.133)",
+        "enunciado":  "Qual enunciado está correto quanto a Licitações (Lei 14.133)?",
+        "alternativas":  [
+                             "O leilão adota o critério de julgamento de menor preço.",
+                             "O diálogo competitivo é modalidade de licitação prevista na Lei 14.133/2021.",
+                             "A Lei 14.133/2021 manteve a tomada de preços e o convite como modalidades de licitação.",
+                             "O pregão pode ser adotado para a contratação de obras de engenharia."
+                         ],
+        "gabarito":  "B",
+        "explicacao":  {
+                           "texto":  "É a modalidade nova, usada para contratações de inovação tecnológica ou técnica em que a administração dialoga com licitantes antes das propostas finais.",
+                           "exemplos":  [
+                                            "O diálogo competitivo é modalidade de licitação prevista na Lei 14.133/2021.",
+                                            "O leilão adota o critério de julgamento de menor preço."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Licitações (Lei 14.133)."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "oad-0072",
+        "tema":  "Licitações (Lei 14.133)",
+        "enunciado":  "Sobre as regras de Licitações (Lei 14.133), marque a opção certa.",
+        "alternativas":  [
+                             "Na dispensa de licitação, a competição é inviável; na inexigibilidade, a competição é viável, mas a lei permite que não se licite.",
+                             "O leilão adota o critério de julgamento de menor preço.",
+                             "O pregão é a modalidade de licitação obrigatória para a aquisição de bens e serviços comuns.",
+                             "A Lei 14.133/2021 manteve a tomada de preços e o convite como modalidades de licitação."
+                         ],
+        "gabarito":  "C",
+        "explicacao":  {
+                           "texto":  "A lei define o pregão como modalidade obrigatória para bens e serviços comuns, julgados por menor preço ou maior desconto.",
+                           "exemplos":  [
+                                            "O pregão é a modalidade de licitação obrigatória para a aquisição de bens e serviços comuns.",
+                                            "Na dispensa de licitação, a competição é inviável; na inexigibilidade, a competição é viável, mas a lei permite que não se licite."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Licitações (Lei 14.133)."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "oad-0073",
+        "tema":  "Licitações (Lei 14.133)",
+        "enunciado":  "Em matéria de Licitações (Lei 14.133), assinale a afirmação correta.",
+        "alternativas":  [
+                             "O pregão pode ser adotado para a contratação de obras de engenharia.",
+                             "Na dispensa de licitação, a competição é inviável; na inexigibilidade, a competição é viável, mas a lei permite que não se licite.",
+                             "O leilão adota o critério de julgamento de menor preço.",
+                             "São modalidades de licitação na Lei 14.133/2021 o pregão, a concorrência, o concurso, o leilão e o diálogo competitivo."
+                         ],
+        "gabarito":  "D",
+        "explicacao":  {
+                           "texto":  "O item reproduz o rol do art. 28.",
+                           "exemplos":  [
+                                            "São modalidades de licitação na Lei 14.133/2021 o pregão, a concorrência, o concurso, o leilão e o diálogo competitivo.",
+                                            "O pregão pode ser adotado para a contratação de obras de engenharia."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Licitações (Lei 14.133)."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "oad-0074",
+        "tema":  "Licitações (Lei 14.133)",
+        "enunciado":  "Escolha a alternativa que descreve corretamente Licitações (Lei 14.133).",
+        "alternativas":  [
+                             "É inexigível a licitação para contratar profissional do setor artístico, diretamente ou por meio de empresário exclusivo, desde que consagrado pela crítica especializada ou pela opinião pública.",
+                             "A Lei 14.133/2021 manteve a tomada de preços e o convite como modalidades de licitação.",
+                             "O pregão pode ser adotado para a contratação de obras de engenharia.",
+                             "Na dispensa de licitação, a competição é inviável; na inexigibilidade, a competição é viável, mas a lei permite que não se licite."
+                         ],
+        "gabarito":  "A",
+        "explicacao":  {
+                           "texto":  "É hipótese expressa de inexigibilidade, por inviabilidade de competição.",
+                           "exemplos":  [
+                                            "É inexigível a licitação para contratar profissional do setor artístico, diretamente ou por meio de empresário exclusivo, desde que consagrado pela crítica especializada ou pela opinião pública.",
+                                            "A Lei 14.133/2021 manteve a tomada de preços e o convite como modalidades de licitação."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Licitações (Lei 14.133)."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "oad-0075",
+        "tema":  "Licitações (Lei 14.133)",
+        "enunciado":  "A única afirmação correta sobre Licitações (Lei 14.133) é:",
+        "alternativas":  [
+                             "O leilão adota o critério de julgamento de menor preço.",
+                             "Na Lei 14.133/2021, como regra, a fase de julgamento das propostas precede a de habilitação.",
+                             "A Lei 14.133/2021 manteve a tomada de preços e o convite como modalidades de licitação.",
+                             "O pregão pode ser adotado para a contratação de obras de engenharia."
+                         ],
+        "gabarito":  "B",
+        "explicacao":  {
+                           "texto":  "A ordem legal é: preparatória, divulgação, propostas e lances, julgamento, habilitação, recursal e homologação. A inversão é exceção motivada.",
+                           "exemplos":  [
+                                            "Na Lei 14.133/2021, como regra, a fase de julgamento das propostas precede a de habilitação.",
+                                            "O leilão adota o critério de julgamento de menor preço."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Licitações (Lei 14.133)."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "oad-0076",
+        "tema":  "Licitações (Lei 14.133)",
+        "enunciado":  "Considerando Licitações (Lei 14.133), selecione a proposição verdadeira.",
+        "alternativas":  [
+                             "Na dispensa de licitação, a competição é inviável; na inexigibilidade, a competição é viável, mas a lei permite que não se licite.",
+                             "O leilão adota o critério de julgamento de menor preço.",
+                             "O diálogo competitivo é modalidade de licitação prevista na Lei 14.133/2021.",
+                             "A Lei 14.133/2021 manteve a tomada de preços e o convite como modalidades de licitação."
+                         ],
+        "gabarito":  "C",
+        "explicacao":  {
+                           "texto":  "É a modalidade nova, usada para contratações de inovação tecnológica ou técnica em que a administração dialoga com licitantes antes das propostas finais.",
+                           "exemplos":  [
+                                            "O diálogo competitivo é modalidade de licitação prevista na Lei 14.133/2021.",
+                                            "Na dispensa de licitação, a competição é inviável; na inexigibilidade, a competição é viável, mas a lei permite que não se licite."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Licitações (Lei 14.133)."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "oad-0077",
+        "tema":  "Licitações (Lei 14.133)",
+        "enunciado":  "Qual opção corresponde corretamente a Licitações (Lei 14.133)?",
+        "alternativas":  [
+                             "O pregão pode ser adotado para a contratação de obras de engenharia.",
+                             "Na dispensa de licitação, a competição é inviável; na inexigibilidade, a competição é viável, mas a lei permite que não se licite.",
+                             "O leilão adota o critério de julgamento de menor preço.",
+                             "O pregão é a modalidade de licitação obrigatória para a aquisição de bens e serviços comuns."
+                         ],
+        "gabarito":  "D",
+        "explicacao":  {
+                           "texto":  "A lei define o pregão como modalidade obrigatória para bens e serviços comuns, julgados por menor preço ou maior desconto.",
+                           "exemplos":  [
+                                            "O pregão é a modalidade de licitação obrigatória para a aquisição de bens e serviços comuns.",
+                                            "O pregão pode ser adotado para a contratação de obras de engenharia."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Licitações (Lei 14.133)."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "oad-0078",
+        "tema":  "Licitações (Lei 14.133)",
+        "enunciado":  "A respeito das normas de Licitações (Lei 14.133), identifique a alternativa correta.",
+        "alternativas":  [
+                             "São modalidades de licitação na Lei 14.133/2021 o pregão, a concorrência, o concurso, o leilão e o diálogo competitivo.",
+                             "A Lei 14.133/2021 manteve a tomada de preços e o convite como modalidades de licitação.",
+                             "O pregão pode ser adotado para a contratação de obras de engenharia.",
+                             "Na dispensa de licitação, a competição é inviável; na inexigibilidade, a competição é viável, mas a lei permite que não se licite."
+                         ],
+        "gabarito":  "A",
+        "explicacao":  {
+                           "texto":  "O item reproduz o rol do art. 28.",
+                           "exemplos":  [
+                                            "São modalidades de licitação na Lei 14.133/2021 o pregão, a concorrência, o concurso, o leilão e o diálogo competitivo.",
+                                            "A Lei 14.133/2021 manteve a tomada de preços e o convite como modalidades de licitação."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Licitações (Lei 14.133)."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "oad-0079",
+        "tema":  "Licitações (Lei 14.133)",
+        "enunciado":  "Marque o enunciado correto sobre Licitações (Lei 14.133).",
+        "alternativas":  [
+                             "O leilão adota o critério de julgamento de menor preço.",
+                             "É inexigível a licitação para contratar profissional do setor artístico, diretamente ou por meio de empresário exclusivo, desde que consagrado pela crítica especializada ou pela opinião pública.",
+                             "A Lei 14.133/2021 manteve a tomada de preços e o convite como modalidades de licitação.",
+                             "O pregão pode ser adotado para a contratação de obras de engenharia."
+                         ],
+        "gabarito":  "B",
+        "explicacao":  {
+                           "texto":  "É hipótese expressa de inexigibilidade, por inviabilidade de competição.",
+                           "exemplos":  [
+                                            "É inexigível a licitação para contratar profissional do setor artístico, diretamente ou por meio de empresário exclusivo, desde que consagrado pela crítica especializada ou pela opinião pública.",
+                                            "O leilão adota o critério de julgamento de menor preço."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Licitações (Lei 14.133)."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "oad-0080",
+        "tema":  "Licitações (Lei 14.133)",
+        "enunciado":  "Sobre o conteúdo de Licitações (Lei 14.133), escolha a afirmação verdadeira.",
+        "alternativas":  [
+                             "Na dispensa de licitação, a competição é inviável; na inexigibilidade, a competição é viável, mas a lei permite que não se licite.",
+                             "O leilão adota o critério de julgamento de menor preço.",
+                             "Na Lei 14.133/2021, como regra, a fase de julgamento das propostas precede a de habilitação.",
+                             "A Lei 14.133/2021 manteve a tomada de preços e o convite como modalidades de licitação."
+                         ],
+        "gabarito":  "C",
+        "explicacao":  {
+                           "texto":  "A ordem legal é: preparatória, divulgação, propostas e lances, julgamento, habilitação, recursal e homologação. A inversão é exceção motivada.",
+                           "exemplos":  [
+                                            "Na Lei 14.133/2021, como regra, a fase de julgamento das propostas precede a de habilitação.",
+                                            "Na dispensa de licitação, a competição é inviável; na inexigibilidade, a competição é viável, mas a lei permite que não se licite."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Licitações (Lei 14.133)."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "oad-0081",
+        "tema":  "Licitações (Lei 14.133)",
+        "enunciado":  "Indique qual alternativa está correta em Licitações (Lei 14.133).",
+        "alternativas":  [
+                             "O pregão pode ser adotado para a contratação de obras de engenharia.",
+                             "Na dispensa de licitação, a competição é inviável; na inexigibilidade, a competição é viável, mas a lei permite que não se licite.",
+                             "O leilão adota o critério de julgamento de menor preço.",
+                             "O diálogo competitivo é modalidade de licitação prevista na Lei 14.133/2021."
+                         ],
+        "gabarito":  "D",
+        "explicacao":  {
+                           "texto":  "É a modalidade nova, usada para contratações de inovação tecnológica ou técnica em que a administração dialoga com licitantes antes das propostas finais.",
+                           "exemplos":  [
+                                            "O diálogo competitivo é modalidade de licitação prevista na Lei 14.133/2021.",
+                                            "O pregão pode ser adotado para a contratação de obras de engenharia."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Licitações (Lei 14.133)."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "oad-0082",
+        "tema":  "Licitações (Lei 14.133)",
+        "enunciado":  "Assinale a proposição compatível com Licitações (Lei 14.133).",
+        "alternativas":  [
+                             "O pregão é a modalidade de licitação obrigatória para a aquisição de bens e serviços comuns.",
+                             "A Lei 14.133/2021 manteve a tomada de preços e o convite como modalidades de licitação.",
+                             "O pregão pode ser adotado para a contratação de obras de engenharia.",
+                             "Na dispensa de licitação, a competição é inviável; na inexigibilidade, a competição é viável, mas a lei permite que não se licite."
+                         ],
+        "gabarito":  "A",
+        "explicacao":  {
+                           "texto":  "A lei define o pregão como modalidade obrigatória para bens e serviços comuns, julgados por menor preço ou maior desconto.",
+                           "exemplos":  [
+                                            "O pregão é a modalidade de licitação obrigatória para a aquisição de bens e serviços comuns.",
+                                            "A Lei 14.133/2021 manteve a tomada de preços e o convite como modalidades de licitação."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Licitações (Lei 14.133)."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "oad-0083",
+        "tema":  "Licitações (Lei 14.133)",
+        "enunciado":  "Sobre Licitações (Lei 14.133), assinale a afirmativa correta.",
+        "alternativas":  [
+                             "O leilão adota o critério de julgamento de menor preço.",
+                             "São modalidades de licitação na Lei 14.133/2021 o pregão, a concorrência, o concurso, o leilão e o diálogo competitivo.",
+                             "A Lei 14.133/2021 manteve a tomada de preços e o convite como modalidades de licitação.",
+                             "O pregão pode ser adotado para a contratação de obras de engenharia."
+                         ],
+        "gabarito":  "B",
+        "explicacao":  {
+                           "texto":  "O item reproduz o rol do art. 28.",
+                           "exemplos":  [
+                                            "São modalidades de licitação na Lei 14.133/2021 o pregão, a concorrência, o concurso, o leilão e o diálogo competitivo.",
+                                            "O leilão adota o critério de julgamento de menor preço."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Licitações (Lei 14.133)."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "oad-0084",
+        "tema":  "Licitações (Lei 14.133)",
+        "enunciado":  "A respeito de Licitações (Lei 14.133), marque a opção verdadeira.",
+        "alternativas":  [
+                             "Na dispensa de licitação, a competição é inviável; na inexigibilidade, a competição é viável, mas a lei permite que não se licite.",
+                             "O leilão adota o critério de julgamento de menor preço.",
+                             "É inexigível a licitação para contratar profissional do setor artístico, diretamente ou por meio de empresário exclusivo, desde que consagrado pela crítica especializada ou pela opinião pública.",
+                             "A Lei 14.133/2021 manteve a tomada de preços e o convite como modalidades de licitação."
+                         ],
+        "gabarito":  "C",
+        "explicacao":  {
+                           "texto":  "É hipótese expressa de inexigibilidade, por inviabilidade de competição.",
+                           "exemplos":  [
+                                            "É inexigível a licitação para contratar profissional do setor artístico, diretamente ou por meio de empresário exclusivo, desde que consagrado pela crítica especializada ou pela opinião pública.",
+                                            "Na dispensa de licitação, a competição é inviável; na inexigibilidade, a competição é viável, mas a lei permite que não se licite."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Licitações (Lei 14.133)."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "oad-0085",
+        "tema":  "Licitações (Lei 14.133)",
+        "enunciado":  "Qual alternativa apresenta informação correta sobre Licitações (Lei 14.133)?",
+        "alternativas":  [
+                             "O pregão pode ser adotado para a contratação de obras de engenharia.",
+                             "Na dispensa de licitação, a competição é inviável; na inexigibilidade, a competição é viável, mas a lei permite que não se licite.",
+                             "O leilão adota o critério de julgamento de menor preço.",
+                             "Na Lei 14.133/2021, como regra, a fase de julgamento das propostas precede a de habilitação."
+                         ],
+        "gabarito":  "D",
+        "explicacao":  {
+                           "texto":  "A ordem legal é: preparatória, divulgação, propostas e lances, julgamento, habilitação, recursal e homologação. A inversão é exceção motivada.",
+                           "exemplos":  [
+                                            "Na Lei 14.133/2021, como regra, a fase de julgamento das propostas precede a de habilitação.",
+                                            "O pregão pode ser adotado para a contratação de obras de engenharia."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Licitações (Lei 14.133)."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "oad-0086",
+        "tema":  "Improbidade administrativa",
+        "enunciado":  "Acerca de Improbidade administrativa, assinale o item correto.",
+        "alternativas":  [
+                             "Após a Lei 14.230/2021, os atos de improbidade administrativa exigem dolo, não se admitindo mais a modalidade culposa.",
+                             "O ato de improbidade que causa prejuízo ao erário admite a modalidade culposa.",
+                             "A ação para aplicação das sanções por improbidade administrativa prescreve em cinco anos, contados do término do mandato ou do exercício do cargo em comissão.",
+                             "A suspensão dos direitos políticos por ato de improbidade se efetiva a partir da sentença condenatória de primeira instância, ainda que haja recurso pendente."
+                         ],
+        "gabarito":  "A",
+        "explicacao":  {
+                           "texto":  "A reforma exigiu dolo em todas as espécies de improbidade, inclusive na lesão ao erário.",
+                           "exemplos":  [
+                                            "Após a Lei 14.230/2021, os atos de improbidade administrativa exigem dolo, não se admitindo mais a modalidade culposa.",
+                                            "O ato de improbidade que causa prejuízo ao erário admite a modalidade culposa."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Improbidade administrativa."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "oad-0087",
+        "tema":  "Improbidade administrativa",
+        "enunciado":  "Indique a proposição correta sobre Improbidade administrativa.",
+        "alternativas":  [
+                             "A ação de improbidade administrativa segue o procedimento comum do Código de Processo Penal.",
+                             "Desde a Lei 14.230/2021, somente condutas dolosas configuram ato de improbidade administrativa.",
+                             "O ato de improbidade que causa prejuízo ao erário admite a modalidade culposa.",
+                             "A ação para aplicação das sanções por improbidade administrativa prescreve em cinco anos, contados do término do mandato ou do exercício do cargo em comissão."
+                         ],
+        "gabarito":  "B",
+        "explicacao":  {
+                           "texto":  "A lei passou a considerar improbidade apenas as condutas dolosas tipificadas nos arts. 9º, 10 e 11.",
+                           "exemplos":  [
+                                            "Desde a Lei 14.230/2021, somente condutas dolosas configuram ato de improbidade administrativa.",
+                                            "A ação de improbidade administrativa segue o procedimento comum do Código de Processo Penal."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Improbidade administrativa."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "oad-0088",
+        "tema":  "Improbidade administrativa",
+        "enunciado":  "No tema Improbidade administrativa, qual afirmação está de acordo com a regra?",
+        "alternativas":  [
+                             "A suspensão dos direitos políticos por ato de improbidade se efetiva a partir da sentença condenatória de primeira instância, ainda que haja recurso pendente.",
+                             "A ação de improbidade administrativa segue o procedimento comum do Código de Processo Penal.",
+                             "O mero exercício da função ou desempenho de competências públicas, sem comprovação de ato doloso com fim ilícito, afasta a responsabilidade por improbidade administrativa.",
+                             "O ato de improbidade que causa prejuízo ao erário admite a modalidade culposa."
+                         ],
+        "gabarito":  "C",
+        "explicacao":  {
+                           "texto":  "O item reproduz o § 3º incluído pela Lei 14.230/2021.",
+                           "exemplos":  [
+                                            "O mero exercício da função ou desempenho de competências públicas, sem comprovação de ato doloso com fim ilícito, afasta a responsabilidade por improbidade administrativa.",
+                                            "A suspensão dos direitos políticos por ato de improbidade se efetiva a partir da sentença condenatória de primeira instância, ainda que haja recurso pendente."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Improbidade administrativa."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "oad-0089",
+        "tema":  "Improbidade administrativa",
+        "enunciado":  "Assinale a alternativa verdadeira a respeito de Improbidade administrativa.",
+        "alternativas":  [
+                             "A ação para aplicação das sanções por improbidade administrativa prescreve em cinco anos, contados do término do mandato ou do exercício do cargo em comissão.",
+                             "A suspensão dos direitos políticos por ato de improbidade se efetiva a partir da sentença condenatória de primeira instância, ainda que haja recurso pendente.",
+                             "A ação de improbidade administrativa segue o procedimento comum do Código de Processo Penal.",
+                             "Segundo o STF, a pessoa jurídica interessada também tem legitimidade para propor ação de improbidade administrativa, ao lado do Ministério Público."
+                         ],
+        "gabarito":  "D",
+        "explicacao":  {
+                           "texto":  "O STF declarou inconstitucional a exclusividade do MP criada pela Lei 14.230/2021 e restabeleceu a legitimidade concorrente da pessoa jurídica interessada.",
+                           "exemplos":  [
+                                            "Segundo o STF, a pessoa jurídica interessada também tem legitimidade para propor ação de improbidade administrativa, ao lado do Ministério Público.",
+                                            "A ação para aplicação das sanções por improbidade administrativa prescreve em cinco anos, contados do término do mandato ou do exercício do cargo em comissão."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Improbidade administrativa."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "oad-0090",
+        "tema":  "Improbidade administrativa",
+        "enunciado":  "Qual enunciado está correto quanto a Improbidade administrativa?",
+        "alternativas":  [
+                             "Segundo o STF, a revogação da modalidade culposa de improbidade não alcança as condenações já transitadas em julgado.",
+                             "O ato de improbidade que causa prejuízo ao erário admite a modalidade culposa.",
+                             "A ação para aplicação das sanções por improbidade administrativa prescreve em cinco anos, contados do término do mandato ou do exercício do cargo em comissão.",
+                             "A suspensão dos direitos políticos por ato de improbidade se efetiva a partir da sentença condenatória de primeira instância, ainda que haja recurso pendente."
+                         ],
+        "gabarito":  "A",
+        "explicacao":  {
+                           "texto":  "O STF fixou que a norma benéfica é irretroativa em relação à coisa julgada, mas se aplica aos atos culposos ainda sem condenação definitiva.",
+                           "exemplos":  [
+                                            "Segundo o STF, a revogação da modalidade culposa de improbidade não alcança as condenações já transitadas em julgado.",
+                                            "O ato de improbidade que causa prejuízo ao erário admite a modalidade culposa."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Improbidade administrativa."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "oad-0091",
+        "tema":  "Improbidade administrativa",
+        "enunciado":  "Sobre as regras de Improbidade administrativa, marque a opção certa.",
+        "alternativas":  [
+                             "A ação de improbidade administrativa segue o procedimento comum do Código de Processo Penal.",
+                             "Após a Lei 14.230/2021, os atos de improbidade administrativa exigem dolo, não se admitindo mais a modalidade culposa.",
+                             "O ato de improbidade que causa prejuízo ao erário admite a modalidade culposa.",
+                             "A ação para aplicação das sanções por improbidade administrativa prescreve em cinco anos, contados do término do mandato ou do exercício do cargo em comissão."
+                         ],
+        "gabarito":  "B",
+        "explicacao":  {
+                           "texto":  "A reforma exigiu dolo em todas as espécies de improbidade, inclusive na lesão ao erário.",
+                           "exemplos":  [
+                                            "Após a Lei 14.230/2021, os atos de improbidade administrativa exigem dolo, não se admitindo mais a modalidade culposa.",
+                                            "A ação de improbidade administrativa segue o procedimento comum do Código de Processo Penal."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Improbidade administrativa."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "oad-0092",
+        "tema":  "Improbidade administrativa",
+        "enunciado":  "Em matéria de Improbidade administrativa, assinale a afirmação correta.",
+        "alternativas":  [
+                             "A suspensão dos direitos políticos por ato de improbidade se efetiva a partir da sentença condenatória de primeira instância, ainda que haja recurso pendente.",
+                             "A ação de improbidade administrativa segue o procedimento comum do Código de Processo Penal.",
+                             "Desde a Lei 14.230/2021, somente condutas dolosas configuram ato de improbidade administrativa.",
+                             "O ato de improbidade que causa prejuízo ao erário admite a modalidade culposa."
+                         ],
+        "gabarito":  "C",
+        "explicacao":  {
+                           "texto":  "A lei passou a considerar improbidade apenas as condutas dolosas tipificadas nos arts. 9º, 10 e 11.",
+                           "exemplos":  [
+                                            "Desde a Lei 14.230/2021, somente condutas dolosas configuram ato de improbidade administrativa.",
+                                            "A suspensão dos direitos políticos por ato de improbidade se efetiva a partir da sentença condenatória de primeira instância, ainda que haja recurso pendente."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Improbidade administrativa."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "oad-0093",
+        "tema":  "Improbidade administrativa",
+        "enunciado":  "Escolha a alternativa que descreve corretamente Improbidade administrativa.",
+        "alternativas":  [
+                             "A ação para aplicação das sanções por improbidade administrativa prescreve em cinco anos, contados do término do mandato ou do exercício do cargo em comissão.",
+                             "A suspensão dos direitos políticos por ato de improbidade se efetiva a partir da sentença condenatória de primeira instância, ainda que haja recurso pendente.",
+                             "A ação de improbidade administrativa segue o procedimento comum do Código de Processo Penal.",
+                             "O mero exercício da função ou desempenho de competências públicas, sem comprovação de ato doloso com fim ilícito, afasta a responsabilidade por improbidade administrativa."
+                         ],
+        "gabarito":  "D",
+        "explicacao":  {
+                           "texto":  "O item reproduz o § 3º incluído pela Lei 14.230/2021.",
+                           "exemplos":  [
+                                            "O mero exercício da função ou desempenho de competências públicas, sem comprovação de ato doloso com fim ilícito, afasta a responsabilidade por improbidade administrativa.",
+                                            "A ação para aplicação das sanções por improbidade administrativa prescreve em cinco anos, contados do término do mandato ou do exercício do cargo em comissão."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Improbidade administrativa."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "oad-0094",
+        "tema":  "Improbidade administrativa",
+        "enunciado":  "A única afirmação correta sobre Improbidade administrativa é:",
+        "alternativas":  [
+                             "Segundo o STF, a pessoa jurídica interessada também tem legitimidade para propor ação de improbidade administrativa, ao lado do Ministério Público.",
+                             "O ato de improbidade que causa prejuízo ao erário admite a modalidade culposa.",
+                             "A ação para aplicação das sanções por improbidade administrativa prescreve em cinco anos, contados do término do mandato ou do exercício do cargo em comissão.",
+                             "A suspensão dos direitos políticos por ato de improbidade se efetiva a partir da sentença condenatória de primeira instância, ainda que haja recurso pendente."
+                         ],
+        "gabarito":  "A",
+        "explicacao":  {
+                           "texto":  "O STF declarou inconstitucional a exclusividade do MP criada pela Lei 14.230/2021 e restabeleceu a legitimidade concorrente da pessoa jurídica interessada.",
+                           "exemplos":  [
+                                            "Segundo o STF, a pessoa jurídica interessada também tem legitimidade para propor ação de improbidade administrativa, ao lado do Ministério Público.",
+                                            "O ato de improbidade que causa prejuízo ao erário admite a modalidade culposa."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Improbidade administrativa."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "oad-0095",
+        "tema":  "Improbidade administrativa",
+        "enunciado":  "Considerando Improbidade administrativa, selecione a proposição verdadeira.",
+        "alternativas":  [
+                             "A ação de improbidade administrativa segue o procedimento comum do Código de Processo Penal.",
+                             "Segundo o STF, a revogação da modalidade culposa de improbidade não alcança as condenações já transitadas em julgado.",
+                             "O ato de improbidade que causa prejuízo ao erário admite a modalidade culposa.",
+                             "A ação para aplicação das sanções por improbidade administrativa prescreve em cinco anos, contados do término do mandato ou do exercício do cargo em comissão."
+                         ],
+        "gabarito":  "B",
+        "explicacao":  {
+                           "texto":  "O STF fixou que a norma benéfica é irretroativa em relação à coisa julgada, mas se aplica aos atos culposos ainda sem condenação definitiva.",
+                           "exemplos":  [
+                                            "Segundo o STF, a revogação da modalidade culposa de improbidade não alcança as condenações já transitadas em julgado.",
+                                            "A ação de improbidade administrativa segue o procedimento comum do Código de Processo Penal."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Improbidade administrativa."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "oad-0096",
+        "tema":  "Improbidade administrativa",
+        "enunciado":  "Qual opção corresponde corretamente a Improbidade administrativa?",
+        "alternativas":  [
+                             "A suspensão dos direitos políticos por ato de improbidade se efetiva a partir da sentença condenatória de primeira instância, ainda que haja recurso pendente.",
+                             "A ação de improbidade administrativa segue o procedimento comum do Código de Processo Penal.",
+                             "Após a Lei 14.230/2021, os atos de improbidade administrativa exigem dolo, não se admitindo mais a modalidade culposa.",
+                             "O ato de improbidade que causa prejuízo ao erário admite a modalidade culposa."
+                         ],
+        "gabarito":  "C",
+        "explicacao":  {
+                           "texto":  "A reforma exigiu dolo em todas as espécies de improbidade, inclusive na lesão ao erário.",
+                           "exemplos":  [
+                                            "Após a Lei 14.230/2021, os atos de improbidade administrativa exigem dolo, não se admitindo mais a modalidade culposa.",
+                                            "A suspensão dos direitos políticos por ato de improbidade se efetiva a partir da sentença condenatória de primeira instância, ainda que haja recurso pendente."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Improbidade administrativa."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "oad-0097",
+        "tema":  "Improbidade administrativa",
+        "enunciado":  "A respeito das normas de Improbidade administrativa, identifique a alternativa correta.",
+        "alternativas":  [
+                             "A ação para aplicação das sanções por improbidade administrativa prescreve em cinco anos, contados do término do mandato ou do exercício do cargo em comissão.",
+                             "A suspensão dos direitos políticos por ato de improbidade se efetiva a partir da sentença condenatória de primeira instância, ainda que haja recurso pendente.",
+                             "A ação de improbidade administrativa segue o procedimento comum do Código de Processo Penal.",
+                             "Desde a Lei 14.230/2021, somente condutas dolosas configuram ato de improbidade administrativa."
+                         ],
+        "gabarito":  "D",
+        "explicacao":  {
+                           "texto":  "A lei passou a considerar improbidade apenas as condutas dolosas tipificadas nos arts. 9º, 10 e 11.",
+                           "exemplos":  [
+                                            "Desde a Lei 14.230/2021, somente condutas dolosas configuram ato de improbidade administrativa.",
+                                            "A ação para aplicação das sanções por improbidade administrativa prescreve em cinco anos, contados do término do mandato ou do exercício do cargo em comissão."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Improbidade administrativa."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "oad-0098",
+        "tema":  "Improbidade administrativa",
+        "enunciado":  "Marque o enunciado correto sobre Improbidade administrativa.",
+        "alternativas":  [
+                             "O mero exercício da função ou desempenho de competências públicas, sem comprovação de ato doloso com fim ilícito, afasta a responsabilidade por improbidade administrativa.",
+                             "O ato de improbidade que causa prejuízo ao erário admite a modalidade culposa.",
+                             "A ação para aplicação das sanções por improbidade administrativa prescreve em cinco anos, contados do término do mandato ou do exercício do cargo em comissão.",
+                             "A suspensão dos direitos políticos por ato de improbidade se efetiva a partir da sentença condenatória de primeira instância, ainda que haja recurso pendente."
+                         ],
+        "gabarito":  "A",
+        "explicacao":  {
+                           "texto":  "O item reproduz o § 3º incluído pela Lei 14.230/2021.",
+                           "exemplos":  [
+                                            "O mero exercício da função ou desempenho de competências públicas, sem comprovação de ato doloso com fim ilícito, afasta a responsabilidade por improbidade administrativa.",
+                                            "O ato de improbidade que causa prejuízo ao erário admite a modalidade culposa."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Improbidade administrativa."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "oad-0099",
+        "tema":  "Improbidade administrativa",
+        "enunciado":  "Sobre o conteúdo de Improbidade administrativa, escolha a afirmação verdadeira.",
+        "alternativas":  [
+                             "A ação de improbidade administrativa segue o procedimento comum do Código de Processo Penal.",
+                             "Segundo o STF, a pessoa jurídica interessada também tem legitimidade para propor ação de improbidade administrativa, ao lado do Ministério Público.",
+                             "O ato de improbidade que causa prejuízo ao erário admite a modalidade culposa.",
+                             "A ação para aplicação das sanções por improbidade administrativa prescreve em cinco anos, contados do término do mandato ou do exercício do cargo em comissão."
+                         ],
+        "gabarito":  "B",
+        "explicacao":  {
+                           "texto":  "O STF declarou inconstitucional a exclusividade do MP criada pela Lei 14.230/2021 e restabeleceu a legitimidade concorrente da pessoa jurídica interessada.",
+                           "exemplos":  [
+                                            "Segundo o STF, a pessoa jurídica interessada também tem legitimidade para propor ação de improbidade administrativa, ao lado do Ministério Público.",
+                                            "A ação de improbidade administrativa segue o procedimento comum do Código de Processo Penal."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Improbidade administrativa."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "oad-0100",
+        "tema":  "Improbidade administrativa",
+        "enunciado":  "Indique qual alternativa está correta em Improbidade administrativa.",
+        "alternativas":  [
+                             "A suspensão dos direitos políticos por ato de improbidade se efetiva a partir da sentença condenatória de primeira instância, ainda que haja recurso pendente.",
+                             "A ação de improbidade administrativa segue o procedimento comum do Código de Processo Penal.",
+                             "Segundo o STF, a revogação da modalidade culposa de improbidade não alcança as condenações já transitadas em julgado.",
+                             "O ato de improbidade que causa prejuízo ao erário admite a modalidade culposa."
+                         ],
+        "gabarito":  "C",
+        "explicacao":  {
+                           "texto":  "O STF fixou que a norma benéfica é irretroativa em relação à coisa julgada, mas se aplica aos atos culposos ainda sem condenação definitiva.",
+                           "exemplos":  [
+                                            "Segundo o STF, a revogação da modalidade culposa de improbidade não alcança as condenações já transitadas em julgado.",
+                                            "A suspensão dos direitos políticos por ato de improbidade se efetiva a partir da sentença condenatória de primeira instância, ainda que haja recurso pendente."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Improbidade administrativa."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "oad-0101",
+        "tema":  "Improbidade administrativa",
+        "enunciado":  "Assinale a proposição compatível com Improbidade administrativa.",
+        "alternativas":  [
+                             "A ação para aplicação das sanções por improbidade administrativa prescreve em cinco anos, contados do término do mandato ou do exercício do cargo em comissão.",
+                             "A suspensão dos direitos políticos por ato de improbidade se efetiva a partir da sentença condenatória de primeira instância, ainda que haja recurso pendente.",
+                             "A ação de improbidade administrativa segue o procedimento comum do Código de Processo Penal.",
+                             "Após a Lei 14.230/2021, os atos de improbidade administrativa exigem dolo, não se admitindo mais a modalidade culposa."
+                         ],
+        "gabarito":  "D",
+        "explicacao":  {
+                           "texto":  "A reforma exigiu dolo em todas as espécies de improbidade, inclusive na lesão ao erário.",
+                           "exemplos":  [
+                                            "Após a Lei 14.230/2021, os atos de improbidade administrativa exigem dolo, não se admitindo mais a modalidade culposa.",
+                                            "A ação para aplicação das sanções por improbidade administrativa prescreve em cinco anos, contados do término do mandato ou do exercício do cargo em comissão."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Improbidade administrativa."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "oad-0102",
+        "tema":  "Improbidade administrativa",
+        "enunciado":  "Sobre Improbidade administrativa, assinale a afirmativa correta.",
+        "alternativas":  [
+                             "Desde a Lei 14.230/2021, somente condutas dolosas configuram ato de improbidade administrativa.",
+                             "O ato de improbidade que causa prejuízo ao erário admite a modalidade culposa.",
+                             "A ação para aplicação das sanções por improbidade administrativa prescreve em cinco anos, contados do término do mandato ou do exercício do cargo em comissão.",
+                             "A suspensão dos direitos políticos por ato de improbidade se efetiva a partir da sentença condenatória de primeira instância, ainda que haja recurso pendente."
+                         ],
+        "gabarito":  "A",
+        "explicacao":  {
+                           "texto":  "A lei passou a considerar improbidade apenas as condutas dolosas tipificadas nos arts. 9º, 10 e 11.",
+                           "exemplos":  [
+                                            "Desde a Lei 14.230/2021, somente condutas dolosas configuram ato de improbidade administrativa.",
+                                            "O ato de improbidade que causa prejuízo ao erário admite a modalidade culposa."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Improbidade administrativa."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "oad-0103",
+        "tema":  "Improbidade administrativa",
+        "enunciado":  "A respeito de Improbidade administrativa, marque a opção verdadeira.",
+        "alternativas":  [
+                             "A ação de improbidade administrativa segue o procedimento comum do Código de Processo Penal.",
+                             "O mero exercício da função ou desempenho de competências públicas, sem comprovação de ato doloso com fim ilícito, afasta a responsabilidade por improbidade administrativa.",
+                             "O ato de improbidade que causa prejuízo ao erário admite a modalidade culposa.",
+                             "A ação para aplicação das sanções por improbidade administrativa prescreve em cinco anos, contados do término do mandato ou do exercício do cargo em comissão."
+                         ],
+        "gabarito":  "B",
+        "explicacao":  {
+                           "texto":  "O item reproduz o § 3º incluído pela Lei 14.230/2021.",
+                           "exemplos":  [
+                                            "O mero exercício da função ou desempenho de competências públicas, sem comprovação de ato doloso com fim ilícito, afasta a responsabilidade por improbidade administrativa.",
+                                            "A ação de improbidade administrativa segue o procedimento comum do Código de Processo Penal."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Improbidade administrativa."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "oad-0104",
+        "tema":  "Improbidade administrativa",
+        "enunciado":  "Qual alternativa apresenta informação correta sobre Improbidade administrativa?",
+        "alternativas":  [
+                             "A suspensão dos direitos políticos por ato de improbidade se efetiva a partir da sentença condenatória de primeira instância, ainda que haja recurso pendente.",
+                             "A ação de improbidade administrativa segue o procedimento comum do Código de Processo Penal.",
+                             "Segundo o STF, a pessoa jurídica interessada também tem legitimidade para propor ação de improbidade administrativa, ao lado do Ministério Público.",
+                             "O ato de improbidade que causa prejuízo ao erário admite a modalidade culposa."
+                         ],
+        "gabarito":  "C",
+        "explicacao":  {
+                           "texto":  "O STF declarou inconstitucional a exclusividade do MP criada pela Lei 14.230/2021 e restabeleceu a legitimidade concorrente da pessoa jurídica interessada.",
+                           "exemplos":  [
+                                            "Segundo o STF, a pessoa jurídica interessada também tem legitimidade para propor ação de improbidade administrativa, ao lado do Ministério Público.",
+                                            "A suspensão dos direitos políticos por ato de improbidade se efetiva a partir da sentença condenatória de primeira instância, ainda que haja recurso pendente."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Improbidade administrativa."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "oad-0105",
+        "tema":  "Improbidade administrativa",
+        "enunciado":  "Em relação a Improbidade administrativa, escolha a afirmação correta.",
+        "alternativas":  [
+                             "A ação para aplicação das sanções por improbidade administrativa prescreve em cinco anos, contados do término do mandato ou do exercício do cargo em comissão.",
+                             "A suspensão dos direitos políticos por ato de improbidade se efetiva a partir da sentença condenatória de primeira instância, ainda que haja recurso pendente.",
+                             "A ação de improbidade administrativa segue o procedimento comum do Código de Processo Penal.",
+                             "Segundo o STF, a revogação da modalidade culposa de improbidade não alcança as condenações já transitadas em julgado."
+                         ],
+        "gabarito":  "D",
+        "explicacao":  {
+                           "texto":  "O STF fixou que a norma benéfica é irretroativa em relação à coisa julgada, mas se aplica aos atos culposos ainda sem condenação definitiva.",
+                           "exemplos":  [
+                                            "Segundo o STF, a revogação da modalidade culposa de improbidade não alcança as condenações já transitadas em julgado.",
+                                            "A ação para aplicação das sanções por improbidade administrativa prescreve em cinco anos, contados do término do mandato ou do exercício do cargo em comissão."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Improbidade administrativa."
+                       },
+        "lote":  4
+    }
 ]

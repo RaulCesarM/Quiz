@@ -103,5 +103,1265 @@
    "dica": "F = m·a. Quer a aceleração? Divida a força pela massa."
   },
   "lote": 1
- }
+ },
+{
+        "id":  "ofi-0006",
+        "tema":  "Cinemática escalar",
+        "enunciado":  "Sobre Cinemática escalar, assinale a afirmativa correta.",
+        "alternativas":  [
+                             "O veículo para 5 segundos após o início da frenagem.",
+                             "A distância percorrida desde o início da frenagem até a parada é superior a 80 metros.",
+                             "Se a velocidade inicial fosse o dobro, mantida a mesma desaceleração, a distância de frenagem também dobraria.",
+                             "Em 45 minutos, a viatura percorre 70 km."
+                         ],
+        "gabarito":  "A",
+        "explicacao":  {
+                           "texto":  "v = v₀ − a·t → 0 = 30 − 6t → t = 5 s.",
+                           "exemplos":  [
+                                            "O veículo para 5 segundos após o início da frenagem.",
+                                            "A distância percorrida desde o início da frenagem até a parada é superior a 80 metros."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Cinemática escalar."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "ofi-0007",
+        "tema":  "Cinemática escalar",
+        "enunciado":  "A respeito de Cinemática escalar, marque a opção verdadeira.",
+        "alternativas":  [
+                             "Um corpo que parte do repouso com aceleração constante de 4 m/s² percorre 100 m nos primeiros 5 segundos.",
+                             "Considerando um tempo de reação de 1 segundo antes de o condutor acionar os freios, a distância total percorrida desde que ele avista o obstáculo até a parada é de 105 metros.",
+                             "No movimento retilíneo uniforme, a aceleração é constante e diferente de zero.",
+                             "Um veículo que aumenta sua velocidade de 0 a 108 km/h em 10 segundos tem aceleração média de 10,8 m/s²."
+                         ],
+        "gabarito":  "B",
+        "explicacao":  {
+                           "texto":  "Durante a reação, o veículo anda 30 m/s × 1 s = 30 m. Somados aos 75 m de frenagem, dá 105 m.",
+                           "exemplos":  [
+                                            "Considerando um tempo de reação de 1 segundo antes de o condutor acionar os freios, a distância total percorrida desde que ele avista o obstáculo até a parada é de 105 metros.",
+                                            "Um corpo que parte do repouso com aceleração constante de 4 m/s² percorre 100 m nos primeiros 5 segundos."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Cinemática escalar."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "ofi-0008",
+        "tema":  "Cinemática escalar",
+        "enunciado":  "Qual alternativa apresenta informação correta sobre Cinemática escalar?",
+        "alternativas":  [
+                             "Uma velocidade de 108 km/h corresponde a 25 m/s.",
+                             "Um carro a 20 m/s que freia com desaceleração constante de 5 m/s² leva 5 s para parar.",
+                             "A velocidade da viatura é de 100 km/h.",
+                             "Durante 1 s de tempo de reação, um motorista a 30 m/s percorre 15 m antes de começar a frear."
+                         ],
+        "gabarito":  "C",
+        "explicacao":  {
+                           "texto":  "1 h 30 min = 1,5 h; v = 150 ÷ 1,5 = 100 km/h.",
+                           "exemplos":  [
+                                            "A velocidade da viatura é de 100 km/h.",
+                                            "Uma velocidade de 108 km/h corresponde a 25 m/s."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Cinemática escalar."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "ofi-0009",
+        "tema":  "Cinemática escalar",
+        "enunciado":  "Em relação a Cinemática escalar, escolha a afirmação correta.",
+        "alternativas":  [
+                             "Um carro percorre 60 km a 60 km/h e, em seguida, mais 60 km a 120 km/h. Sua velocidade média no percurso total é de 90 km/h.",
+                             "Um veículo que parte do repouso com aceleração constante de 2 m/s² atinge 72 km/h após 5 s.",
+                             "A distância percorrida desde o início da frenagem até a parada é superior a 80 metros.",
+                             "Partindo do repouso com aceleração constante de 2 m/s², um corpo atinge a velocidade de 20 m/s após percorrer 100 m."
+                         ],
+        "gabarito":  "D",
+        "explicacao":  {
+                           "texto":  "v² = 0 + 2·2·100 = 400 → v = 20 m/s.",
+                           "exemplos":  [
+                                            "Partindo do repouso com aceleração constante de 2 m/s², um corpo atinge a velocidade de 20 m/s após percorrer 100 m.",
+                                            "Um carro percorre 60 km a 60 km/h e, em seguida, mais 60 km a 120 km/h. Sua velocidade média no percurso total é de 90 km/h."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Cinemática escalar."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "ofi-0010",
+        "tema":  "Cinemática escalar",
+        "enunciado":  "Acerca de Cinemática escalar, assinale o item correto.",
+        "alternativas":  [
+                             "Uma velocidade de 72 km/h corresponde a 20 m/s.",
+                             "Se a velocidade inicial fosse o dobro, mantida a mesma desaceleração, a distância de frenagem também dobraria.",
+                             "Em 45 minutos, a viatura percorre 70 km.",
+                             "Um corpo que parte do repouso com aceleração constante de 4 m/s² percorre 100 m nos primeiros 5 segundos."
+                         ],
+        "gabarito":  "A",
+        "explicacao":  {
+                           "texto":  "72 ÷ 3,6 = 20 m/s.",
+                           "exemplos":  [
+                                            "Uma velocidade de 72 km/h corresponde a 20 m/s.",
+                                            "Se a velocidade inicial fosse o dobro, mantida a mesma desaceleração, a distância de frenagem também dobraria."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Cinemática escalar."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "ofi-0011",
+        "tema":  "Cinemática escalar",
+        "enunciado":  "Indique a proposição correta sobre Cinemática escalar.",
+        "alternativas":  [
+                             "No movimento retilíneo uniforme, a aceleração é constante e diferente de zero.",
+                             "Um carro a 20 m/s que freia com desaceleração constante de 5 m/s² percorre 40 m até parar.",
+                             "Um veículo que aumenta sua velocidade de 0 a 108 km/h em 10 segundos tem aceleração média de 10,8 m/s².",
+                             "Uma velocidade de 108 km/h corresponde a 25 m/s."
+                         ],
+        "gabarito":  "B",
+        "explicacao":  {
+                           "texto":  "Torricelli: 0 = 20² − 2 × 5 × d, então d = 400 ÷ 10 = 40 m.",
+                           "exemplos":  [
+                                            "Um carro a 20 m/s que freia com desaceleração constante de 5 m/s² percorre 40 m até parar.",
+                                            "No movimento retilíneo uniforme, a aceleração é constante e diferente de zero."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Cinemática escalar."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "ofi-0012",
+        "tema":  "Cinemática escalar",
+        "enunciado":  "No tema Cinemática escalar, qual afirmação está de acordo com a regra?",
+        "alternativas":  [
+                             "Um carro a 20 m/s que freia com desaceleração constante de 5 m/s² leva 5 s para parar.",
+                             "Durante 1 s de tempo de reação, um motorista a 30 m/s percorre 15 m antes de começar a frear.",
+                             "Mantida a mesma desaceleração, dobrar a velocidade inicial de um veículo quadruplica a distância de frenagem.",
+                             "Um carro percorre 60 km a 60 km/h e, em seguida, mais 60 km a 120 km/h. Sua velocidade média no percurso total é de 90 km/h."
+                         ],
+        "gabarito":  "C",
+        "explicacao":  {
+                           "texto":  "A distância é proporcional ao quadrado da velocidade: d = v² ÷ 2a.",
+                           "exemplos":  [
+                                            "Mantida a mesma desaceleração, dobrar a velocidade inicial de um veículo quadruplica a distância de frenagem.",
+                                            "Um carro a 20 m/s que freia com desaceleração constante de 5 m/s² leva 5 s para parar."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Cinemática escalar."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "ofi-0013",
+        "tema":  "Cinemática escalar",
+        "enunciado":  "Assinale a alternativa verdadeira a respeito de Cinemática escalar.",
+        "alternativas":  [
+                             "Um veículo que parte do repouso com aceleração constante de 2 m/s² atinge 72 km/h após 5 s.",
+                             "A distância percorrida desde o início da frenagem até a parada é superior a 80 metros.",
+                             "Se a velocidade inicial fosse o dobro, mantida a mesma desaceleração, a distância de frenagem também dobraria.",
+                             "Um veículo que percorre 120 km em 1 h 30 min tem velocidade média de 80 km/h."
+                         ],
+        "gabarito":  "D",
+        "explicacao":  {
+                           "texto":  "120 ÷ 1,5 = 80 km/h.",
+                           "exemplos":  [
+                                            "Um veículo que percorre 120 km em 1 h 30 min tem velocidade média de 80 km/h.",
+                                            "Um veículo que parte do repouso com aceleração constante de 2 m/s² atinge 72 km/h após 5 s."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Cinemática escalar."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "ofi-0014",
+        "tema":  "Cinemática escalar",
+        "enunciado":  "Qual enunciado está correto quanto a Cinemática escalar?",
+        "alternativas":  [
+                             "Um veículo que parte do repouso com aceleração constante de 2 m/s² percorre 100 m em 10 s.",
+                             "Em 45 minutos, a viatura percorre 70 km.",
+                             "Um corpo que parte do repouso com aceleração constante de 4 m/s² percorre 100 m nos primeiros 5 segundos.",
+                             "No movimento retilíneo uniforme, a aceleração é constante e diferente de zero."
+                         ],
+        "gabarito":  "A",
+        "explicacao":  {
+                           "texto":  "s = a × t² ÷ 2 = 2 × 100 ÷ 2 = 100 m.",
+                           "exemplos":  [
+                                            "Um veículo que parte do repouso com aceleração constante de 2 m/s² percorre 100 m em 10 s.",
+                                            "Em 45 minutos, a viatura percorre 70 km."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Cinemática escalar."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "ofi-0015",
+        "tema":  "Cinemática escalar",
+        "enunciado":  "Sobre as regras de Cinemática escalar, marque a opção certa.",
+        "alternativas":  [
+                             "Um veículo que aumenta sua velocidade de 0 a 108 km/h em 10 segundos tem aceleração média de 10,8 m/s².",
+                             "O veículo para 5 segundos após o início da frenagem.",
+                             "Uma velocidade de 108 km/h corresponde a 25 m/s.",
+                             "Um carro a 20 m/s que freia com desaceleração constante de 5 m/s² leva 5 s para parar."
+                         ],
+        "gabarito":  "B",
+        "explicacao":  {
+                           "texto":  "v = v₀ − a·t → 0 = 30 − 6t → t = 5 s.",
+                           "exemplos":  [
+                                            "O veículo para 5 segundos após o início da frenagem.",
+                                            "Um veículo que aumenta sua velocidade de 0 a 108 km/h em 10 segundos tem aceleração média de 10,8 m/s²."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Cinemática escalar."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "ofi-0016",
+        "tema":  "Cinemática escalar",
+        "enunciado":  "Em matéria de Cinemática escalar, assinale a afirmação correta.",
+        "alternativas":  [
+                             "Durante 1 s de tempo de reação, um motorista a 30 m/s percorre 15 m antes de começar a frear.",
+                             "Um carro percorre 60 km a 60 km/h e, em seguida, mais 60 km a 120 km/h. Sua velocidade média no percurso total é de 90 km/h.",
+                             "Considerando um tempo de reação de 1 segundo antes de o condutor acionar os freios, a distância total percorrida desde que ele avista o obstáculo até a parada é de 105 metros.",
+                             "Um veículo que parte do repouso com aceleração constante de 2 m/s² atinge 72 km/h após 5 s."
+                         ],
+        "gabarito":  "C",
+        "explicacao":  {
+                           "texto":  "Durante a reação, o veículo anda 30 m/s × 1 s = 30 m. Somados aos 75 m de frenagem, dá 105 m.",
+                           "exemplos":  [
+                                            "Considerando um tempo de reação de 1 segundo antes de o condutor acionar os freios, a distância total percorrida desde que ele avista o obstáculo até a parada é de 105 metros.",
+                                            "Durante 1 s de tempo de reação, um motorista a 30 m/s percorre 15 m antes de começar a frear."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Cinemática escalar."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "ofi-0017",
+        "tema":  "Cinemática escalar",
+        "enunciado":  "Escolha a alternativa que descreve corretamente Cinemática escalar.",
+        "alternativas":  [
+                             "A distância percorrida desde o início da frenagem até a parada é superior a 80 metros.",
+                             "Se a velocidade inicial fosse o dobro, mantida a mesma desaceleração, a distância de frenagem também dobraria.",
+                             "Em 45 minutos, a viatura percorre 70 km.",
+                             "A velocidade da viatura é de 100 km/h."
+                         ],
+        "gabarito":  "D",
+        "explicacao":  {
+                           "texto":  "1 h 30 min = 1,5 h; v = 150 ÷ 1,5 = 100 km/h.",
+                           "exemplos":  [
+                                            "A velocidade da viatura é de 100 km/h.",
+                                            "A distância percorrida desde o início da frenagem até a parada é superior a 80 metros."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Cinemática escalar."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "ofi-0018",
+        "tema":  "Cinemática escalar",
+        "enunciado":  "A única afirmação correta sobre Cinemática escalar é:",
+        "alternativas":  [
+                             "Partindo do repouso com aceleração constante de 2 m/s², um corpo atinge a velocidade de 20 m/s após percorrer 100 m.",
+                             "Um corpo que parte do repouso com aceleração constante de 4 m/s² percorre 100 m nos primeiros 5 segundos.",
+                             "No movimento retilíneo uniforme, a aceleração é constante e diferente de zero.",
+                             "Um veículo que aumenta sua velocidade de 0 a 108 km/h em 10 segundos tem aceleração média de 10,8 m/s²."
+                         ],
+        "gabarito":  "A",
+        "explicacao":  {
+                           "texto":  "v² = 0 + 2·2·100 = 400 → v = 20 m/s.",
+                           "exemplos":  [
+                                            "Partindo do repouso com aceleração constante de 2 m/s², um corpo atinge a velocidade de 20 m/s após percorrer 100 m.",
+                                            "Um corpo que parte do repouso com aceleração constante de 4 m/s² percorre 100 m nos primeiros 5 segundos."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Cinemática escalar."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "ofi-0019",
+        "tema":  "Cinemática escalar",
+        "enunciado":  "Considerando Cinemática escalar, selecione a proposição verdadeira.",
+        "alternativas":  [
+                             "Uma velocidade de 108 km/h corresponde a 25 m/s.",
+                             "Uma velocidade de 72 km/h corresponde a 20 m/s.",
+                             "Um carro a 20 m/s que freia com desaceleração constante de 5 m/s² leva 5 s para parar.",
+                             "Durante 1 s de tempo de reação, um motorista a 30 m/s percorre 15 m antes de começar a frear."
+                         ],
+        "gabarito":  "B",
+        "explicacao":  {
+                           "texto":  "72 ÷ 3,6 = 20 m/s.",
+                           "exemplos":  [
+                                            "Uma velocidade de 72 km/h corresponde a 20 m/s.",
+                                            "Uma velocidade de 108 km/h corresponde a 25 m/s."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Cinemática escalar."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "ofi-0020",
+        "tema":  "Cinemática escalar",
+        "enunciado":  "Qual opção corresponde corretamente a Cinemática escalar?",
+        "alternativas":  [
+                             "Um carro percorre 60 km a 60 km/h e, em seguida, mais 60 km a 120 km/h. Sua velocidade média no percurso total é de 90 km/h.",
+                             "Um veículo que parte do repouso com aceleração constante de 2 m/s² atinge 72 km/h após 5 s.",
+                             "Um carro a 20 m/s que freia com desaceleração constante de 5 m/s² percorre 40 m até parar.",
+                             "A distância percorrida desde o início da frenagem até a parada é superior a 80 metros."
+                         ],
+        "gabarito":  "C",
+        "explicacao":  {
+                           "texto":  "Torricelli: 0 = 20² − 2 × 5 × d, então d = 400 ÷ 10 = 40 m.",
+                           "exemplos":  [
+                                            "Um carro a 20 m/s que freia com desaceleração constante de 5 m/s² percorre 40 m até parar.",
+                                            "Um carro percorre 60 km a 60 km/h e, em seguida, mais 60 km a 120 km/h. Sua velocidade média no percurso total é de 90 km/h."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Cinemática escalar."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "ofi-0021",
+        "tema":  "Cinemática escalar",
+        "enunciado":  "A respeito das normas de Cinemática escalar, identifique a alternativa correta.",
+        "alternativas":  [
+                             "Se a velocidade inicial fosse o dobro, mantida a mesma desaceleração, a distância de frenagem também dobraria.",
+                             "Em 45 minutos, a viatura percorre 70 km.",
+                             "Um corpo que parte do repouso com aceleração constante de 4 m/s² percorre 100 m nos primeiros 5 segundos.",
+                             "Mantida a mesma desaceleração, dobrar a velocidade inicial de um veículo quadruplica a distância de frenagem."
+                         ],
+        "gabarito":  "D",
+        "explicacao":  {
+                           "texto":  "A distância é proporcional ao quadrado da velocidade: d = v² ÷ 2a.",
+                           "exemplos":  [
+                                            "Mantida a mesma desaceleração, dobrar a velocidade inicial de um veículo quadruplica a distância de frenagem.",
+                                            "Se a velocidade inicial fosse o dobro, mantida a mesma desaceleração, a distância de frenagem também dobraria."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Cinemática escalar."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "ofi-0022",
+        "tema":  "Cinemática escalar",
+        "enunciado":  "Marque o enunciado correto sobre Cinemática escalar.",
+        "alternativas":  [
+                             "Um veículo que percorre 120 km em 1 h 30 min tem velocidade média de 80 km/h.",
+                             "No movimento retilíneo uniforme, a aceleração é constante e diferente de zero.",
+                             "Um veículo que aumenta sua velocidade de 0 a 108 km/h em 10 segundos tem aceleração média de 10,8 m/s².",
+                             "Uma velocidade de 108 km/h corresponde a 25 m/s."
+                         ],
+        "gabarito":  "A",
+        "explicacao":  {
+                           "texto":  "120 ÷ 1,5 = 80 km/h.",
+                           "exemplos":  [
+                                            "Um veículo que percorre 120 km em 1 h 30 min tem velocidade média de 80 km/h.",
+                                            "No movimento retilíneo uniforme, a aceleração é constante e diferente de zero."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Cinemática escalar."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "ofi-0023",
+        "tema":  "Cinemática escalar",
+        "enunciado":  "Sobre o conteúdo de Cinemática escalar, escolha a afirmação verdadeira.",
+        "alternativas":  [
+                             "Um carro a 20 m/s que freia com desaceleração constante de 5 m/s² leva 5 s para parar.",
+                             "Um veículo que parte do repouso com aceleração constante de 2 m/s² percorre 100 m em 10 s.",
+                             "Durante 1 s de tempo de reação, um motorista a 30 m/s percorre 15 m antes de começar a frear.",
+                             "Um carro percorre 60 km a 60 km/h e, em seguida, mais 60 km a 120 km/h. Sua velocidade média no percurso total é de 90 km/h."
+                         ],
+        "gabarito":  "B",
+        "explicacao":  {
+                           "texto":  "s = a × t² ÷ 2 = 2 × 100 ÷ 2 = 100 m.",
+                           "exemplos":  [
+                                            "Um veículo que parte do repouso com aceleração constante de 2 m/s² percorre 100 m em 10 s.",
+                                            "Um carro a 20 m/s que freia com desaceleração constante de 5 m/s² leva 5 s para parar."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Cinemática escalar."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "ofi-0024",
+        "tema":  "Cinemática escalar",
+        "enunciado":  "Indique qual alternativa está correta em Cinemática escalar.",
+        "alternativas":  [
+                             "Um veículo que parte do repouso com aceleração constante de 2 m/s² atinge 72 km/h após 5 s.",
+                             "A distância percorrida desde o início da frenagem até a parada é superior a 80 metros.",
+                             "O veículo para 5 segundos após o início da frenagem.",
+                             "Se a velocidade inicial fosse o dobro, mantida a mesma desaceleração, a distância de frenagem também dobraria."
+                         ],
+        "gabarito":  "C",
+        "explicacao":  {
+                           "texto":  "v = v₀ − a·t → 0 = 30 − 6t → t = 5 s.",
+                           "exemplos":  [
+                                            "O veículo para 5 segundos após o início da frenagem.",
+                                            "Um veículo que parte do repouso com aceleração constante de 2 m/s² atinge 72 km/h após 5 s."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Cinemática escalar."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "ofi-0025",
+        "tema":  "Cinemática escalar",
+        "enunciado":  "Assinale a proposição compatível com Cinemática escalar.",
+        "alternativas":  [
+                             "Em 45 minutos, a viatura percorre 70 km.",
+                             "Um corpo que parte do repouso com aceleração constante de 4 m/s² percorre 100 m nos primeiros 5 segundos.",
+                             "No movimento retilíneo uniforme, a aceleração é constante e diferente de zero.",
+                             "Considerando um tempo de reação de 1 segundo antes de o condutor acionar os freios, a distância total percorrida desde que ele avista o obstáculo até a parada é de 105 metros."
+                         ],
+        "gabarito":  "D",
+        "explicacao":  {
+                           "texto":  "Durante a reação, o veículo anda 30 m/s × 1 s = 30 m. Somados aos 75 m de frenagem, dá 105 m.",
+                           "exemplos":  [
+                                            "Considerando um tempo de reação de 1 segundo antes de o condutor acionar os freios, a distância total percorrida desde que ele avista o obstáculo até a parada é de 105 metros.",
+                                            "Em 45 minutos, a viatura percorre 70 km."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Cinemática escalar."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "ofi-0026",
+        "tema":  "Leis de Newton",
+        "enunciado":  "A respeito de Leis de Newton, marque a opção verdadeira.",
+        "alternativas":  [
+                             "Segundo a primeira lei de Newton, um corpo em movimento retilíneo uniforme tende a permanecer nesse estado se a resultante das forças sobre ele for nula.",
+                             "Pela terceira lei de Newton, as forças de ação e reação se anulam, pois atuam sobre o mesmo corpo.",
+                             "Massa e peso são a mesma grandeza física, ambas medidas em quilogramas.",
+                             "Um corpo de massa 80 kg, na superfície da Terra, onde g = 10 m/s², tem peso de 80 N."
+                         ],
+        "gabarito":  "A",
+        "explicacao":  {
+                           "texto":  "É o princípio da inércia: sem força resultante, o corpo mantém repouso ou MRU.",
+                           "exemplos":  [
+                                            "Segundo a primeira lei de Newton, um corpo em movimento retilíneo uniforme tende a permanecer nesse estado se a resultante das forças sobre ele for nula.",
+                                            "Pela terceira lei de Newton, as forças de ação e reação se anulam, pois atuam sobre o mesmo corpo."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Leis de Newton."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "ofi-0027",
+        "tema":  "Leis de Newton",
+        "enunciado":  "Qual alternativa apresenta informação correta sobre Leis de Newton?",
+        "alternativas":  [
+                             "As forças de ação e reação se anulam porque atuam no mesmo corpo.",
+                             "O uso do cinto de segurança é explicado pela primeira lei de Newton, pois, em uma frenagem brusca, os ocupantes tendem a manter o movimento que tinham.",
+                             "Um corpo em movimento retilíneo uniforme tem força resultante não nula na direção do movimento.",
+                             "Uma mola de constante elástica 200 N/m, distendida 0,1 m, exerce força de 2 N."
+                         ],
+        "gabarito":  "B",
+        "explicacao":  {
+                           "texto":  "Quando o carro freia, o corpo do ocupante tende a seguir com a mesma velocidade, por inércia. O cinto aplica a força que o desacelera.",
+                           "exemplos":  [
+                                            "O uso do cinto de segurança é explicado pela primeira lei de Newton, pois, em uma frenagem brusca, os ocupantes tendem a manter o movimento que tinham.",
+                                            "As forças de ação e reação se anulam porque atuam no mesmo corpo."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Leis de Newton."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "ofi-0028",
+        "tema":  "Leis de Newton",
+        "enunciado":  "Em relação a Leis de Newton, escolha a afirmação correta.",
+        "alternativas":  [
+                             "Pela terceira lei de Newton, as forças de ação e reação se anulam, pois atuam sobre o mesmo corpo.",
+                             "Massa e peso são a mesma grandeza física, ambas medidas em quilogramas.",
+                             "Uma força resultante de 2.000 N aplicada a um veículo de 1.000 kg produz aceleração de 2 m/s².",
+                             "Um corpo de massa 80 kg, na superfície da Terra, onde g = 10 m/s², tem peso de 80 N."
+                         ],
+        "gabarito":  "C",
+        "explicacao":  {
+                           "texto":  "a = F ÷ m = 2.000 ÷ 1.000 = 2 m/s².",
+                           "exemplos":  [
+                                            "Uma força resultante de 2.000 N aplicada a um veículo de 1.000 kg produz aceleração de 2 m/s².",
+                                            "Pela terceira lei de Newton, as forças de ação e reação se anulam, pois atuam sobre o mesmo corpo."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Leis de Newton."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "ofi-0029",
+        "tema":  "Leis de Newton",
+        "enunciado":  "Acerca de Leis de Newton, assinale o item correto.",
+        "alternativas":  [
+                             "As forças de ação e reação se anulam porque atuam no mesmo corpo.",
+                             "Um corpo em movimento retilíneo uniforme tem força resultante não nula na direção do movimento.",
+                             "Uma mola de constante elástica 200 N/m, distendida 0,1 m, exerce força de 2 N.",
+                             "Para acelerar um carro de 1.000 kg a 2 m/s², é necessária uma força resultante de 2.000 N."
+                         ],
+        "gabarito":  "D",
+        "explicacao":  {
+                           "texto":  "F = m × a = 1.000 × 2 = 2.000 N.",
+                           "exemplos":  [
+                                            "Para acelerar um carro de 1.000 kg a 2 m/s², é necessária uma força resultante de 2.000 N.",
+                                            "As forças de ação e reação se anulam porque atuam no mesmo corpo."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Leis de Newton."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "ofi-0030",
+        "tema":  "Leis de Newton",
+        "enunciado":  "Indique a proposição correta sobre Leis de Newton.",
+        "alternativas":  [
+                             "Quando o veículo freia bruscamente, o passageiro sem cinto tende a continuar em movimento para a frente, por inércia.",
+                             "Pela terceira lei de Newton, as forças de ação e reação se anulam, pois atuam sobre o mesmo corpo.",
+                             "Massa e peso são a mesma grandeza física, ambas medidas em quilogramas.",
+                             "Um corpo de massa 80 kg, na superfície da Terra, onde g = 10 m/s², tem peso de 80 N."
+                         ],
+        "gabarito":  "A",
+        "explicacao":  {
+                           "texto":  "É a primeira lei de Newton; o cinto aplica a força que muda o estado de movimento do passageiro.",
+                           "exemplos":  [
+                                            "Quando o veículo freia bruscamente, o passageiro sem cinto tende a continuar em movimento para a frente, por inércia.",
+                                            "Pela terceira lei de Newton, as forças de ação e reação se anulam, pois atuam sobre o mesmo corpo."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Leis de Newton."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "ofi-0031",
+        "tema":  "Leis de Newton",
+        "enunciado":  "No tema Leis de Newton, qual afirmação está de acordo com a regra?",
+        "alternativas":  [
+                             "As forças de ação e reação se anulam porque atuam no mesmo corpo.",
+                             "Um agente de 80 kg tem peso de 800 N. Considere g = 10 m/s² e despreze a resistência do ar.",
+                             "Um corpo em movimento retilíneo uniforme tem força resultante não nula na direção do movimento.",
+                             "Uma mola de constante elástica 200 N/m, distendida 0,1 m, exerce força de 2 N."
+                         ],
+        "gabarito":  "B",
+        "explicacao":  {
+                           "texto":  "P = m × g = 80 × 10 = 800 N.",
+                           "exemplos":  [
+                                            "Um agente de 80 kg tem peso de 800 N. Considere g = 10 m/s² e despreze a resistência do ar.",
+                                            "As forças de ação e reação se anulam porque atuam no mesmo corpo."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Leis de Newton."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "ofi-0032",
+        "tema":  "Leis de Newton",
+        "enunciado":  "Assinale a alternativa verdadeira a respeito de Leis de Newton.",
+        "alternativas":  [
+                             "Pela terceira lei de Newton, as forças de ação e reação se anulam, pois atuam sobre o mesmo corpo.",
+                             "Massa e peso são a mesma grandeza física, ambas medidas em quilogramas.",
+                             "Segundo a primeira lei de Newton, um corpo em movimento retilíneo uniforme tende a permanecer nesse estado se a resultante das forças sobre ele for nula.",
+                             "Um corpo de massa 80 kg, na superfície da Terra, onde g = 10 m/s², tem peso de 80 N."
+                         ],
+        "gabarito":  "C",
+        "explicacao":  {
+                           "texto":  "É o princípio da inércia: sem força resultante, o corpo mantém repouso ou MRU.",
+                           "exemplos":  [
+                                            "Segundo a primeira lei de Newton, um corpo em movimento retilíneo uniforme tende a permanecer nesse estado se a resultante das forças sobre ele for nula.",
+                                            "Pela terceira lei de Newton, as forças de ação e reação se anulam, pois atuam sobre o mesmo corpo."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Leis de Newton."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "ofi-0033",
+        "tema":  "Leis de Newton",
+        "enunciado":  "Qual enunciado está correto quanto a Leis de Newton?",
+        "alternativas":  [
+                             "As forças de ação e reação se anulam porque atuam no mesmo corpo.",
+                             "Um corpo em movimento retilíneo uniforme tem força resultante não nula na direção do movimento.",
+                             "Uma mola de constante elástica 200 N/m, distendida 0,1 m, exerce força de 2 N.",
+                             "O uso do cinto de segurança é explicado pela primeira lei de Newton, pois, em uma frenagem brusca, os ocupantes tendem a manter o movimento que tinham."
+                         ],
+        "gabarito":  "D",
+        "explicacao":  {
+                           "texto":  "Quando o carro freia, o corpo do ocupante tende a seguir com a mesma velocidade, por inércia. O cinto aplica a força que o desacelera.",
+                           "exemplos":  [
+                                            "O uso do cinto de segurança é explicado pela primeira lei de Newton, pois, em uma frenagem brusca, os ocupantes tendem a manter o movimento que tinham.",
+                                            "As forças de ação e reação se anulam porque atuam no mesmo corpo."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Leis de Newton."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "ofi-0034",
+        "tema":  "Leis de Newton",
+        "enunciado":  "Sobre as regras de Leis de Newton, marque a opção certa.",
+        "alternativas":  [
+                             "Uma força resultante de 2.000 N aplicada a um veículo de 1.000 kg produz aceleração de 2 m/s².",
+                             "Pela terceira lei de Newton, as forças de ação e reação se anulam, pois atuam sobre o mesmo corpo.",
+                             "Massa e peso são a mesma grandeza física, ambas medidas em quilogramas.",
+                             "Um corpo de massa 80 kg, na superfície da Terra, onde g = 10 m/s², tem peso de 80 N."
+                         ],
+        "gabarito":  "A",
+        "explicacao":  {
+                           "texto":  "a = F ÷ m = 2.000 ÷ 1.000 = 2 m/s².",
+                           "exemplos":  [
+                                            "Uma força resultante de 2.000 N aplicada a um veículo de 1.000 kg produz aceleração de 2 m/s².",
+                                            "Pela terceira lei de Newton, as forças de ação e reação se anulam, pois atuam sobre o mesmo corpo."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Leis de Newton."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "ofi-0035",
+        "tema":  "Leis de Newton",
+        "enunciado":  "Em matéria de Leis de Newton, assinale a afirmação correta.",
+        "alternativas":  [
+                             "As forças de ação e reação se anulam porque atuam no mesmo corpo.",
+                             "Para acelerar um carro de 1.000 kg a 2 m/s², é necessária uma força resultante de 2.000 N.",
+                             "Um corpo em movimento retilíneo uniforme tem força resultante não nula na direção do movimento.",
+                             "Uma mola de constante elástica 200 N/m, distendida 0,1 m, exerce força de 2 N."
+                         ],
+        "gabarito":  "B",
+        "explicacao":  {
+                           "texto":  "F = m × a = 1.000 × 2 = 2.000 N.",
+                           "exemplos":  [
+                                            "Para acelerar um carro de 1.000 kg a 2 m/s², é necessária uma força resultante de 2.000 N.",
+                                            "As forças de ação e reação se anulam porque atuam no mesmo corpo."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Leis de Newton."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "ofi-0036",
+        "tema":  "Leis de Newton",
+        "enunciado":  "Escolha a alternativa que descreve corretamente Leis de Newton.",
+        "alternativas":  [
+                             "Pela terceira lei de Newton, as forças de ação e reação se anulam, pois atuam sobre o mesmo corpo.",
+                             "Massa e peso são a mesma grandeza física, ambas medidas em quilogramas.",
+                             "Quando o veículo freia bruscamente, o passageiro sem cinto tende a continuar em movimento para a frente, por inércia.",
+                             "Um corpo de massa 80 kg, na superfície da Terra, onde g = 10 m/s², tem peso de 80 N."
+                         ],
+        "gabarito":  "C",
+        "explicacao":  {
+                           "texto":  "É a primeira lei de Newton; o cinto aplica a força que muda o estado de movimento do passageiro.",
+                           "exemplos":  [
+                                            "Quando o veículo freia bruscamente, o passageiro sem cinto tende a continuar em movimento para a frente, por inércia.",
+                                            "Pela terceira lei de Newton, as forças de ação e reação se anulam, pois atuam sobre o mesmo corpo."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Leis de Newton."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "ofi-0037",
+        "tema":  "Leis de Newton",
+        "enunciado":  "A única afirmação correta sobre Leis de Newton é:",
+        "alternativas":  [
+                             "As forças de ação e reação se anulam porque atuam no mesmo corpo.",
+                             "Um corpo em movimento retilíneo uniforme tem força resultante não nula na direção do movimento.",
+                             "Uma mola de constante elástica 200 N/m, distendida 0,1 m, exerce força de 2 N.",
+                             "Um agente de 80 kg tem peso de 800 N. Considere g = 10 m/s² e despreze a resistência do ar."
+                         ],
+        "gabarito":  "D",
+        "explicacao":  {
+                           "texto":  "P = m × g = 80 × 10 = 800 N.",
+                           "exemplos":  [
+                                            "Um agente de 80 kg tem peso de 800 N. Considere g = 10 m/s² e despreze a resistência do ar.",
+                                            "As forças de ação e reação se anulam porque atuam no mesmo corpo."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Leis de Newton."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "ofi-0038",
+        "tema":  "Leis de Newton",
+        "enunciado":  "Considerando Leis de Newton, selecione a proposição verdadeira.",
+        "alternativas":  [
+                             "Segundo a primeira lei de Newton, um corpo em movimento retilíneo uniforme tende a permanecer nesse estado se a resultante das forças sobre ele for nula.",
+                             "Pela terceira lei de Newton, as forças de ação e reação se anulam, pois atuam sobre o mesmo corpo.",
+                             "Massa e peso são a mesma grandeza física, ambas medidas em quilogramas.",
+                             "Um corpo de massa 80 kg, na superfície da Terra, onde g = 10 m/s², tem peso de 80 N."
+                         ],
+        "gabarito":  "A",
+        "explicacao":  {
+                           "texto":  "É o princípio da inércia: sem força resultante, o corpo mantém repouso ou MRU.",
+                           "exemplos":  [
+                                            "Segundo a primeira lei de Newton, um corpo em movimento retilíneo uniforme tende a permanecer nesse estado se a resultante das forças sobre ele for nula.",
+                                            "Pela terceira lei de Newton, as forças de ação e reação se anulam, pois atuam sobre o mesmo corpo."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Leis de Newton."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "ofi-0039",
+        "tema":  "Leis de Newton",
+        "enunciado":  "Qual opção corresponde corretamente a Leis de Newton?",
+        "alternativas":  [
+                             "As forças de ação e reação se anulam porque atuam no mesmo corpo.",
+                             "O uso do cinto de segurança é explicado pela primeira lei de Newton, pois, em uma frenagem brusca, os ocupantes tendem a manter o movimento que tinham.",
+                             "Um corpo em movimento retilíneo uniforme tem força resultante não nula na direção do movimento.",
+                             "Uma mola de constante elástica 200 N/m, distendida 0,1 m, exerce força de 2 N."
+                         ],
+        "gabarito":  "B",
+        "explicacao":  {
+                           "texto":  "Quando o carro freia, o corpo do ocupante tende a seguir com a mesma velocidade, por inércia. O cinto aplica a força que o desacelera.",
+                           "exemplos":  [
+                                            "O uso do cinto de segurança é explicado pela primeira lei de Newton, pois, em uma frenagem brusca, os ocupantes tendem a manter o movimento que tinham.",
+                                            "As forças de ação e reação se anulam porque atuam no mesmo corpo."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Leis de Newton."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "ofi-0040",
+        "tema":  "Leis de Newton",
+        "enunciado":  "A respeito das normas de Leis de Newton, identifique a alternativa correta.",
+        "alternativas":  [
+                             "Pela terceira lei de Newton, as forças de ação e reação se anulam, pois atuam sobre o mesmo corpo.",
+                             "Massa e peso são a mesma grandeza física, ambas medidas em quilogramas.",
+                             "Uma força resultante de 2.000 N aplicada a um veículo de 1.000 kg produz aceleração de 2 m/s².",
+                             "Um corpo de massa 80 kg, na superfície da Terra, onde g = 10 m/s², tem peso de 80 N."
+                         ],
+        "gabarito":  "C",
+        "explicacao":  {
+                           "texto":  "a = F ÷ m = 2.000 ÷ 1.000 = 2 m/s².",
+                           "exemplos":  [
+                                            "Uma força resultante de 2.000 N aplicada a um veículo de 1.000 kg produz aceleração de 2 m/s².",
+                                            "Pela terceira lei de Newton, as forças de ação e reação se anulam, pois atuam sobre o mesmo corpo."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Leis de Newton."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "ofi-0041",
+        "tema":  "Leis de Newton",
+        "enunciado":  "Marque o enunciado correto sobre Leis de Newton.",
+        "alternativas":  [
+                             "As forças de ação e reação se anulam porque atuam no mesmo corpo.",
+                             "Um corpo em movimento retilíneo uniforme tem força resultante não nula na direção do movimento.",
+                             "Uma mola de constante elástica 200 N/m, distendida 0,1 m, exerce força de 2 N.",
+                             "Para acelerar um carro de 1.000 kg a 2 m/s², é necessária uma força resultante de 2.000 N."
+                         ],
+        "gabarito":  "D",
+        "explicacao":  {
+                           "texto":  "F = m × a = 1.000 × 2 = 2.000 N.",
+                           "exemplos":  [
+                                            "Para acelerar um carro de 1.000 kg a 2 m/s², é necessária uma força resultante de 2.000 N.",
+                                            "As forças de ação e reação se anulam porque atuam no mesmo corpo."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Leis de Newton."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "ofi-0042",
+        "tema":  "Leis de Newton",
+        "enunciado":  "Sobre o conteúdo de Leis de Newton, escolha a afirmação verdadeira.",
+        "alternativas":  [
+                             "Quando o veículo freia bruscamente, o passageiro sem cinto tende a continuar em movimento para a frente, por inércia.",
+                             "Pela terceira lei de Newton, as forças de ação e reação se anulam, pois atuam sobre o mesmo corpo.",
+                             "Massa e peso são a mesma grandeza física, ambas medidas em quilogramas.",
+                             "Um corpo de massa 80 kg, na superfície da Terra, onde g = 10 m/s², tem peso de 80 N."
+                         ],
+        "gabarito":  "A",
+        "explicacao":  {
+                           "texto":  "É a primeira lei de Newton; o cinto aplica a força que muda o estado de movimento do passageiro.",
+                           "exemplos":  [
+                                            "Quando o veículo freia bruscamente, o passageiro sem cinto tende a continuar em movimento para a frente, por inércia.",
+                                            "Pela terceira lei de Newton, as forças de ação e reação se anulam, pois atuam sobre o mesmo corpo."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Leis de Newton."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "ofi-0043",
+        "tema":  "Leis de Newton",
+        "enunciado":  "Indique qual alternativa está correta em Leis de Newton.",
+        "alternativas":  [
+                             "As forças de ação e reação se anulam porque atuam no mesmo corpo.",
+                             "Um agente de 80 kg tem peso de 800 N. Considere g = 10 m/s² e despreze a resistência do ar.",
+                             "Um corpo em movimento retilíneo uniforme tem força resultante não nula na direção do movimento.",
+                             "Uma mola de constante elástica 200 N/m, distendida 0,1 m, exerce força de 2 N."
+                         ],
+        "gabarito":  "B",
+        "explicacao":  {
+                           "texto":  "P = m × g = 80 × 10 = 800 N.",
+                           "exemplos":  [
+                                            "Um agente de 80 kg tem peso de 800 N. Considere g = 10 m/s² e despreze a resistência do ar.",
+                                            "As forças de ação e reação se anulam porque atuam no mesmo corpo."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Leis de Newton."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "ofi-0044",
+        "tema":  "Leis de Newton",
+        "enunciado":  "Assinale a proposição compatível com Leis de Newton.",
+        "alternativas":  [
+                             "Pela terceira lei de Newton, as forças de ação e reação se anulam, pois atuam sobre o mesmo corpo.",
+                             "Massa e peso são a mesma grandeza física, ambas medidas em quilogramas.",
+                             "Segundo a primeira lei de Newton, um corpo em movimento retilíneo uniforme tende a permanecer nesse estado se a resultante das forças sobre ele for nula.",
+                             "Um corpo de massa 80 kg, na superfície da Terra, onde g = 10 m/s², tem peso de 80 N."
+                         ],
+        "gabarito":  "C",
+        "explicacao":  {
+                           "texto":  "É o princípio da inércia: sem força resultante, o corpo mantém repouso ou MRU.",
+                           "exemplos":  [
+                                            "Segundo a primeira lei de Newton, um corpo em movimento retilíneo uniforme tende a permanecer nesse estado se a resultante das forças sobre ele for nula.",
+                                            "Pela terceira lei de Newton, as forças de ação e reação se anulam, pois atuam sobre o mesmo corpo."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Leis de Newton."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "ofi-0045",
+        "tema":  "Leis de Newton",
+        "enunciado":  "Sobre Leis de Newton, assinale a afirmativa correta.",
+        "alternativas":  [
+                             "As forças de ação e reação se anulam porque atuam no mesmo corpo.",
+                             "Um corpo em movimento retilíneo uniforme tem força resultante não nula na direção do movimento.",
+                             "Uma mola de constante elástica 200 N/m, distendida 0,1 m, exerce força de 2 N.",
+                             "O uso do cinto de segurança é explicado pela primeira lei de Newton, pois, em uma frenagem brusca, os ocupantes tendem a manter o movimento que tinham."
+                         ],
+        "gabarito":  "D",
+        "explicacao":  {
+                           "texto":  "Quando o carro freia, o corpo do ocupante tende a seguir com a mesma velocidade, por inércia. O cinto aplica a força que o desacelera.",
+                           "exemplos":  [
+                                            "O uso do cinto de segurança é explicado pela primeira lei de Newton, pois, em uma frenagem brusca, os ocupantes tendem a manter o movimento que tinham.",
+                                            "As forças de ação e reação se anulam porque atuam no mesmo corpo."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Leis de Newton."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "ofi-0046",
+        "tema":  "Energia",
+        "enunciado":  "Qual alternativa apresenta informação correta sobre Energia?",
+        "alternativas":  [
+                             "A energia cinética de um veículo de 1.000 kg a 20 m/s é de 200.000 J.",
+                             "Se a velocidade de um veículo dobra, sua energia cinética também dobra.",
+                             "Um corpo de 10 kg elevado a 5 m de altura, com g = 10 m/s², adquire energia potencial gravitacional de 50 J.",
+                             "Um objeto solto do repouso de 20 m de altura atinge o solo a 10 m/s. Considere g = 10 m/s² e despreze a resistência do ar."
+                         ],
+        "gabarito":  "A",
+        "explicacao":  {
+                           "texto":  "Ec = m·v² ÷ 2 = 1.000 × 400 ÷ 2 = 200.000 J.",
+                           "exemplos":  [
+                                            "A energia cinética de um veículo de 1.000 kg a 20 m/s é de 200.000 J.",
+                                            "Se a velocidade de um veículo dobra, sua energia cinética também dobra."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Energia."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "ofi-0047",
+        "tema":  "Energia",
+        "enunciado":  "Em relação a Energia, escolha a afirmação correta.",
+        "alternativas":  [
+                             "A energia mecânica de um corpo se conserva mesmo na presença de atrito.",
+                             "Na ausência de forças dissipativas, a energia mecânica de um sistema se conserva.",
+                             "Se a velocidade de um veículo dobra, sua energia cinética também dobra.",
+                             "Um corpo de 10 kg elevado a 5 m de altura, com g = 10 m/s², adquire energia potencial gravitacional de 50 J."
+                         ],
+        "gabarito":  "B",
+        "explicacao":  {
+                           "texto":  "Sem atrito e resistência do ar, a soma de energia cinética e potencial permanece constante.",
+                           "exemplos":  [
+                                            "Na ausência de forças dissipativas, a energia mecânica de um sistema se conserva.",
+                                            "A energia mecânica de um corpo se conserva mesmo na presença de atrito."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Energia."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "ofi-0048",
+        "tema":  "Energia",
+        "enunciado":  "Acerca de Energia, assinale o item correto.",
+        "alternativas":  [
+                             "Um objeto solto do repouso de 20 m de altura atinge o solo a 10 m/s. Considere g = 10 m/s² e despreze a resistência do ar.",
+                             "A energia mecânica de um corpo se conserva mesmo na presença de atrito.",
+                             "Um corpo abandonado a 20 m de altura, sem resistência do ar e com g = 10 m/s², chega ao solo com velocidade de 20 m/s.",
+                             "Se a velocidade de um veículo dobra, sua energia cinética também dobra."
+                         ],
+        "gabarito":  "C",
+        "explicacao":  {
+                           "texto":  "mgh = mv²/2 → v = √(2gh) = √400 = 20 m/s.",
+                           "exemplos":  [
+                                            "Um corpo abandonado a 20 m de altura, sem resistência do ar e com g = 10 m/s², chega ao solo com velocidade de 20 m/s.",
+                                            "Um objeto solto do repouso de 20 m de altura atinge o solo a 10 m/s. Considere g = 10 m/s² e despreze a resistência do ar."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Energia."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "ofi-0049",
+        "tema":  "Energia",
+        "enunciado":  "Indique a proposição correta sobre Energia.",
+        "alternativas":  [
+                             "Um corpo de 10 kg elevado a 5 m de altura, com g = 10 m/s², adquire energia potencial gravitacional de 50 J.",
+                             "Um objeto solto do repouso de 20 m de altura atinge o solo a 10 m/s. Considere g = 10 m/s² e despreze a resistência do ar.",
+                             "A energia mecânica de um corpo se conserva mesmo na presença de atrito.",
+                             "Um corpo de 2 kg a 5 m de altura tem energia potencial gravitacional de 100 J em relação ao solo. Considere g = 10 m/s² e despreze a resistência do ar."
+                         ],
+        "gabarito":  "D",
+        "explicacao":  {
+                           "texto":  "Ep = m × g × h = 2 × 10 × 5 = 100 J.",
+                           "exemplos":  [
+                                            "Um corpo de 2 kg a 5 m de altura tem energia potencial gravitacional de 100 J em relação ao solo. Considere g = 10 m/s² e despreze a resistência do ar.",
+                                            "Um corpo de 10 kg elevado a 5 m de altura, com g = 10 m/s², adquire energia potencial gravitacional de 50 J."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Energia."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "ofi-0050",
+        "tema":  "Energia",
+        "enunciado":  "No tema Energia, qual afirmação está de acordo com a regra?",
+        "alternativas":  [
+                             "Uma mola de constante elástica 200 N/m, comprimida 0,1 m, armazena energia potencial elástica de 1 J.",
+                             "Se a velocidade de um veículo dobra, sua energia cinética também dobra.",
+                             "Um corpo de 10 kg elevado a 5 m de altura, com g = 10 m/s², adquire energia potencial gravitacional de 50 J.",
+                             "Um objeto solto do repouso de 20 m de altura atinge o solo a 10 m/s. Considere g = 10 m/s² e despreze a resistência do ar."
+                         ],
+        "gabarito":  "A",
+        "explicacao":  {
+                           "texto":  "Ee = k × x² ÷ 2 = 200 × 0,01 ÷ 2 = 1 J.",
+                           "exemplos":  [
+                                            "Uma mola de constante elástica 200 N/m, comprimida 0,1 m, armazena energia potencial elástica de 1 J.",
+                                            "Se a velocidade de um veículo dobra, sua energia cinética também dobra."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Energia."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "ofi-0051",
+        "tema":  "Energia",
+        "enunciado":  "Assinale a alternativa verdadeira a respeito de Energia.",
+        "alternativas":  [
+                             "A energia mecânica de um corpo se conserva mesmo na presença de atrito.",
+                             "A energia cinética de um veículo de 1.000 kg a 20 m/s é de 200.000 J.",
+                             "Se a velocidade de um veículo dobra, sua energia cinética também dobra.",
+                             "Um corpo de 10 kg elevado a 5 m de altura, com g = 10 m/s², adquire energia potencial gravitacional de 50 J."
+                         ],
+        "gabarito":  "B",
+        "explicacao":  {
+                           "texto":  "Ec = m·v² ÷ 2 = 1.000 × 400 ÷ 2 = 200.000 J.",
+                           "exemplos":  [
+                                            "A energia cinética de um veículo de 1.000 kg a 20 m/s é de 200.000 J.",
+                                            "A energia mecânica de um corpo se conserva mesmo na presença de atrito."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Energia."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "ofi-0052",
+        "tema":  "Energia",
+        "enunciado":  "Qual enunciado está correto quanto a Energia?",
+        "alternativas":  [
+                             "Um objeto solto do repouso de 20 m de altura atinge o solo a 10 m/s. Considere g = 10 m/s² e despreze a resistência do ar.",
+                             "A energia mecânica de um corpo se conserva mesmo na presença de atrito.",
+                             "Na ausência de forças dissipativas, a energia mecânica de um sistema se conserva.",
+                             "Se a velocidade de um veículo dobra, sua energia cinética também dobra."
+                         ],
+        "gabarito":  "C",
+        "explicacao":  {
+                           "texto":  "Sem atrito e resistência do ar, a soma de energia cinética e potencial permanece constante.",
+                           "exemplos":  [
+                                            "Na ausência de forças dissipativas, a energia mecânica de um sistema se conserva.",
+                                            "Um objeto solto do repouso de 20 m de altura atinge o solo a 10 m/s. Considere g = 10 m/s² e despreze a resistência do ar."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Energia."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "ofi-0053",
+        "tema":  "Energia",
+        "enunciado":  "Sobre as regras de Energia, marque a opção certa.",
+        "alternativas":  [
+                             "Um corpo de 10 kg elevado a 5 m de altura, com g = 10 m/s², adquire energia potencial gravitacional de 50 J.",
+                             "Um objeto solto do repouso de 20 m de altura atinge o solo a 10 m/s. Considere g = 10 m/s² e despreze a resistência do ar.",
+                             "A energia mecânica de um corpo se conserva mesmo na presença de atrito.",
+                             "Um corpo abandonado a 20 m de altura, sem resistência do ar e com g = 10 m/s², chega ao solo com velocidade de 20 m/s."
+                         ],
+        "gabarito":  "D",
+        "explicacao":  {
+                           "texto":  "mgh = mv²/2 → v = √(2gh) = √400 = 20 m/s.",
+                           "exemplos":  [
+                                            "Um corpo abandonado a 20 m de altura, sem resistência do ar e com g = 10 m/s², chega ao solo com velocidade de 20 m/s.",
+                                            "Um corpo de 10 kg elevado a 5 m de altura, com g = 10 m/s², adquire energia potencial gravitacional de 50 J."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Energia."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "ofi-0054",
+        "tema":  "Energia",
+        "enunciado":  "Em matéria de Energia, assinale a afirmação correta.",
+        "alternativas":  [
+                             "Um corpo de 2 kg a 5 m de altura tem energia potencial gravitacional de 100 J em relação ao solo. Considere g = 10 m/s² e despreze a resistência do ar.",
+                             "Se a velocidade de um veículo dobra, sua energia cinética também dobra.",
+                             "Um corpo de 10 kg elevado a 5 m de altura, com g = 10 m/s², adquire energia potencial gravitacional de 50 J.",
+                             "Um objeto solto do repouso de 20 m de altura atinge o solo a 10 m/s. Considere g = 10 m/s² e despreze a resistência do ar."
+                         ],
+        "gabarito":  "A",
+        "explicacao":  {
+                           "texto":  "Ep = m × g × h = 2 × 10 × 5 = 100 J.",
+                           "exemplos":  [
+                                            "Um corpo de 2 kg a 5 m de altura tem energia potencial gravitacional de 100 J em relação ao solo. Considere g = 10 m/s² e despreze a resistência do ar.",
+                                            "Se a velocidade de um veículo dobra, sua energia cinética também dobra."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Energia."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "ofi-0055",
+        "tema":  "Energia",
+        "enunciado":  "Escolha a alternativa que descreve corretamente Energia.",
+        "alternativas":  [
+                             "A energia mecânica de um corpo se conserva mesmo na presença de atrito.",
+                             "Uma mola de constante elástica 200 N/m, comprimida 0,1 m, armazena energia potencial elástica de 1 J.",
+                             "Se a velocidade de um veículo dobra, sua energia cinética também dobra.",
+                             "Um corpo de 10 kg elevado a 5 m de altura, com g = 10 m/s², adquire energia potencial gravitacional de 50 J."
+                         ],
+        "gabarito":  "B",
+        "explicacao":  {
+                           "texto":  "Ee = k × x² ÷ 2 = 200 × 0,01 ÷ 2 = 1 J.",
+                           "exemplos":  [
+                                            "Uma mola de constante elástica 200 N/m, comprimida 0,1 m, armazena energia potencial elástica de 1 J.",
+                                            "A energia mecânica de um corpo se conserva mesmo na presença de atrito."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Energia."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "ofi-0056",
+        "tema":  "Energia",
+        "enunciado":  "A única afirmação correta sobre Energia é:",
+        "alternativas":  [
+                             "Um objeto solto do repouso de 20 m de altura atinge o solo a 10 m/s. Considere g = 10 m/s² e despreze a resistência do ar.",
+                             "A energia mecânica de um corpo se conserva mesmo na presença de atrito.",
+                             "A energia cinética de um veículo de 1.000 kg a 20 m/s é de 200.000 J.",
+                             "Se a velocidade de um veículo dobra, sua energia cinética também dobra."
+                         ],
+        "gabarito":  "C",
+        "explicacao":  {
+                           "texto":  "Ec = m·v² ÷ 2 = 1.000 × 400 ÷ 2 = 200.000 J.",
+                           "exemplos":  [
+                                            "A energia cinética de um veículo de 1.000 kg a 20 m/s é de 200.000 J.",
+                                            "Um objeto solto do repouso de 20 m de altura atinge o solo a 10 m/s. Considere g = 10 m/s² e despreze a resistência do ar."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Energia."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "ofi-0057",
+        "tema":  "Energia",
+        "enunciado":  "Considerando Energia, selecione a proposição verdadeira.",
+        "alternativas":  [
+                             "Um corpo de 10 kg elevado a 5 m de altura, com g = 10 m/s², adquire energia potencial gravitacional de 50 J.",
+                             "Um objeto solto do repouso de 20 m de altura atinge o solo a 10 m/s. Considere g = 10 m/s² e despreze a resistência do ar.",
+                             "A energia mecânica de um corpo se conserva mesmo na presença de atrito.",
+                             "Na ausência de forças dissipativas, a energia mecânica de um sistema se conserva."
+                         ],
+        "gabarito":  "D",
+        "explicacao":  {
+                           "texto":  "Sem atrito e resistência do ar, a soma de energia cinética e potencial permanece constante.",
+                           "exemplos":  [
+                                            "Na ausência de forças dissipativas, a energia mecânica de um sistema se conserva.",
+                                            "Um corpo de 10 kg elevado a 5 m de altura, com g = 10 m/s², adquire energia potencial gravitacional de 50 J."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Energia."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "ofi-0058",
+        "tema":  "Energia",
+        "enunciado":  "Qual opção corresponde corretamente a Energia?",
+        "alternativas":  [
+                             "Um corpo abandonado a 20 m de altura, sem resistência do ar e com g = 10 m/s², chega ao solo com velocidade de 20 m/s.",
+                             "Se a velocidade de um veículo dobra, sua energia cinética também dobra.",
+                             "Um corpo de 10 kg elevado a 5 m de altura, com g = 10 m/s², adquire energia potencial gravitacional de 50 J.",
+                             "Um objeto solto do repouso de 20 m de altura atinge o solo a 10 m/s. Considere g = 10 m/s² e despreze a resistência do ar."
+                         ],
+        "gabarito":  "A",
+        "explicacao":  {
+                           "texto":  "mgh = mv²/2 → v = √(2gh) = √400 = 20 m/s.",
+                           "exemplos":  [
+                                            "Um corpo abandonado a 20 m de altura, sem resistência do ar e com g = 10 m/s², chega ao solo com velocidade de 20 m/s.",
+                                            "Se a velocidade de um veículo dobra, sua energia cinética também dobra."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Energia."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "ofi-0059",
+        "tema":  "Energia",
+        "enunciado":  "A respeito das normas de Energia, identifique a alternativa correta.",
+        "alternativas":  [
+                             "A energia mecânica de um corpo se conserva mesmo na presença de atrito.",
+                             "Um corpo de 2 kg a 5 m de altura tem energia potencial gravitacional de 100 J em relação ao solo. Considere g = 10 m/s² e despreze a resistência do ar.",
+                             "Se a velocidade de um veículo dobra, sua energia cinética também dobra.",
+                             "Um corpo de 10 kg elevado a 5 m de altura, com g = 10 m/s², adquire energia potencial gravitacional de 50 J."
+                         ],
+        "gabarito":  "B",
+        "explicacao":  {
+                           "texto":  "Ep = m × g × h = 2 × 10 × 5 = 100 J.",
+                           "exemplos":  [
+                                            "Um corpo de 2 kg a 5 m de altura tem energia potencial gravitacional de 100 J em relação ao solo. Considere g = 10 m/s² e despreze a resistência do ar.",
+                                            "A energia mecânica de um corpo se conserva mesmo na presença de atrito."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Energia."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "ofi-0060",
+        "tema":  "Energia",
+        "enunciado":  "Marque o enunciado correto sobre Energia.",
+        "alternativas":  [
+                             "Um objeto solto do repouso de 20 m de altura atinge o solo a 10 m/s. Considere g = 10 m/s² e despreze a resistência do ar.",
+                             "A energia mecânica de um corpo se conserva mesmo na presença de atrito.",
+                             "Uma mola de constante elástica 200 N/m, comprimida 0,1 m, armazena energia potencial elástica de 1 J.",
+                             "Se a velocidade de um veículo dobra, sua energia cinética também dobra."
+                         ],
+        "gabarito":  "C",
+        "explicacao":  {
+                           "texto":  "Ee = k × x² ÷ 2 = 200 × 0,01 ÷ 2 = 1 J.",
+                           "exemplos":  [
+                                            "Uma mola de constante elástica 200 N/m, comprimida 0,1 m, armazena energia potencial elástica de 1 J.",
+                                            "Um objeto solto do repouso de 20 m de altura atinge o solo a 10 m/s. Considere g = 10 m/s² e despreze a resistência do ar."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Energia."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "ofi-0061",
+        "tema":  "Energia",
+        "enunciado":  "Sobre o conteúdo de Energia, escolha a afirmação verdadeira.",
+        "alternativas":  [
+                             "Um corpo de 10 kg elevado a 5 m de altura, com g = 10 m/s², adquire energia potencial gravitacional de 50 J.",
+                             "Um objeto solto do repouso de 20 m de altura atinge o solo a 10 m/s. Considere g = 10 m/s² e despreze a resistência do ar.",
+                             "A energia mecânica de um corpo se conserva mesmo na presença de atrito.",
+                             "A energia cinética de um veículo de 1.000 kg a 20 m/s é de 200.000 J."
+                         ],
+        "gabarito":  "D",
+        "explicacao":  {
+                           "texto":  "Ec = m·v² ÷ 2 = 1.000 × 400 ÷ 2 = 200.000 J.",
+                           "exemplos":  [
+                                            "A energia cinética de um veículo de 1.000 kg a 20 m/s é de 200.000 J.",
+                                            "Um corpo de 10 kg elevado a 5 m de altura, com g = 10 m/s², adquire energia potencial gravitacional de 50 J."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Energia."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "ofi-0062",
+        "tema":  "Energia",
+        "enunciado":  "Indique qual alternativa está correta em Energia.",
+        "alternativas":  [
+                             "Na ausência de forças dissipativas, a energia mecânica de um sistema se conserva.",
+                             "Se a velocidade de um veículo dobra, sua energia cinética também dobra.",
+                             "Um corpo de 10 kg elevado a 5 m de altura, com g = 10 m/s², adquire energia potencial gravitacional de 50 J.",
+                             "Um objeto solto do repouso de 20 m de altura atinge o solo a 10 m/s. Considere g = 10 m/s² e despreze a resistência do ar."
+                         ],
+        "gabarito":  "A",
+        "explicacao":  {
+                           "texto":  "Sem atrito e resistência do ar, a soma de energia cinética e potencial permanece constante.",
+                           "exemplos":  [
+                                            "Na ausência de forças dissipativas, a energia mecânica de um sistema se conserva.",
+                                            "Se a velocidade de um veículo dobra, sua energia cinética também dobra."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Energia."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "ofi-0063",
+        "tema":  "Energia",
+        "enunciado":  "Assinale a proposição compatível com Energia.",
+        "alternativas":  [
+                             "A energia mecânica de um corpo se conserva mesmo na presença de atrito.",
+                             "Um corpo abandonado a 20 m de altura, sem resistência do ar e com g = 10 m/s², chega ao solo com velocidade de 20 m/s.",
+                             "Se a velocidade de um veículo dobra, sua energia cinética também dobra.",
+                             "Um corpo de 10 kg elevado a 5 m de altura, com g = 10 m/s², adquire energia potencial gravitacional de 50 J."
+                         ],
+        "gabarito":  "B",
+        "explicacao":  {
+                           "texto":  "mgh = mv²/2 → v = √(2gh) = √400 = 20 m/s.",
+                           "exemplos":  [
+                                            "Um corpo abandonado a 20 m de altura, sem resistência do ar e com g = 10 m/s², chega ao solo com velocidade de 20 m/s.",
+                                            "A energia mecânica de um corpo se conserva mesmo na presença de atrito."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Energia."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "ofi-0064",
+        "tema":  "Energia",
+        "enunciado":  "Sobre Energia, assinale a afirmativa correta.",
+        "alternativas":  [
+                             "Um objeto solto do repouso de 20 m de altura atinge o solo a 10 m/s. Considere g = 10 m/s² e despreze a resistência do ar.",
+                             "A energia mecânica de um corpo se conserva mesmo na presença de atrito.",
+                             "Um corpo de 2 kg a 5 m de altura tem energia potencial gravitacional de 100 J em relação ao solo. Considere g = 10 m/s² e despreze a resistência do ar.",
+                             "Se a velocidade de um veículo dobra, sua energia cinética também dobra."
+                         ],
+        "gabarito":  "C",
+        "explicacao":  {
+                           "texto":  "Ep = m × g × h = 2 × 10 × 5 = 100 J.",
+                           "exemplos":  [
+                                            "Um corpo de 2 kg a 5 m de altura tem energia potencial gravitacional de 100 J em relação ao solo. Considere g = 10 m/s² e despreze a resistência do ar.",
+                                            "Um objeto solto do repouso de 20 m de altura atinge o solo a 10 m/s. Considere g = 10 m/s² e despreze a resistência do ar."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Energia."
+                       },
+        "lote":  4
+    },
+    {
+        "id":  "ofi-0065",
+        "tema":  "Energia",
+        "enunciado":  "A respeito de Energia, marque a opção verdadeira.",
+        "alternativas":  [
+                             "Um corpo de 10 kg elevado a 5 m de altura, com g = 10 m/s², adquire energia potencial gravitacional de 50 J.",
+                             "Um objeto solto do repouso de 20 m de altura atinge o solo a 10 m/s. Considere g = 10 m/s² e despreze a resistência do ar.",
+                             "A energia mecânica de um corpo se conserva mesmo na presença de atrito.",
+                             "Uma mola de constante elástica 200 N/m, comprimida 0,1 m, armazena energia potencial elástica de 1 J."
+                         ],
+        "gabarito":  "D",
+        "explicacao":  {
+                           "texto":  "Ee = k × x² ÷ 2 = 200 × 0,01 ÷ 2 = 1 J.",
+                           "exemplos":  [
+                                            "Uma mola de constante elástica 200 N/m, comprimida 0,1 m, armazena energia potencial elástica de 1 J.",
+                                            "Um corpo de 10 kg elevado a 5 m de altura, com g = 10 m/s², adquire energia potencial gravitacional de 50 J."
+                                        ],
+                           "dica":  "Compare cada afirmação com a regra central de Energia."
+                       },
+        "lote":  4
+    }
 ]
