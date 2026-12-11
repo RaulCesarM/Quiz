@@ -389,6 +389,8 @@ body[data-view=prova] .pv-top{background:rgba(17,26,42,.96);border-bottom:1px so
 .st-sidebar .hint{font-size:11px;color:var(--mute);margin:0 0 12px}
 .st-tree details{margin:0 0 2px}
 .st-tree summary{list-style:none;cursor:pointer;padding:8px;border-radius:9px;color:#dce3ed;font-weight:600;font-size:13px}
+.st-tree summary{display:flex;align-items:center;gap:3px}
+.st-tree .st-count{margin-left:auto;color:var(--mute);font-size:11px;font-weight:400;white-space:nowrap}
 .st-tree summary::-webkit-details-marker{display:none}
 .st-tree summary:before{content:'›';display:inline-block;width:17px;color:#8492a7;font-size:17px;vertical-align:-1px}
 .st-tree details[open]>summary:before{content:'⌄'}
@@ -1418,12 +1420,14 @@ function renderStTree() {
       const rows = temas.filter(t => grupoRoadmap(m.slug, t.tema) === g).map(t => {
         const status = TOPICOS[m.slug + '|' + t.tema];
         const selected = ST.materia === m.slug && ST.tema === t.tema;
-        return '<button class="' + (status && status.dominado ? 'mastered ' : '') + (selected ? 'selected' : '') + '" data-st-materia="' + esc(m.slug) + '" data-st-tema="' + esc(t.tema) + '"><span>' + esc(t.tema) + '</span>' + (status && status.dominado ? '<span class="check" aria-label="Dominado">✓</span>' : '') + '</button>';
+        return '<button class="' + (status && status.dominado ? 'mastered ' : '') + (selected ? 'selected' : '') + '" data-st-materia="' + esc(m.slug) + '" data-st-tema="' + esc(t.tema) + '"><span>' + esc(t.tema) + '</span><small class="st-count">' + Number(t.total || 0) + '</small>' + (status && status.dominado ? '<span class="check" aria-label="Dominado">✓</span>' : '') + '</button>';
       }).join('');
+      const questoesGrupo = temas.filter(t => grupoRoadmap(m.slug, t.tema) === g).reduce((n, t) => n + Number(t.total || 0), 0);
       const open = m.slug === ST.materia && (ST.tema === 'todos' || temas.some(t => t.tema === ST.tema && grupoRoadmap(m.slug, t.tema) === g));
-      return '<details' + (open ? ' open' : '') + '><summary>' + esc(g) + '</summary><div class="children">' + rows + '</div></details>';
+      return '<details' + (open ? ' open' : '') + '><summary>' + esc(g) + '<small class="st-count">' + questoesGrupo + ' questões</small></summary><div class="children">' + rows + '</div></details>';
     }).join('');
-    return '<details' + (m.slug === ST.materia ? ' open' : '') + '><summary>' + esc(m.curto || curto(m.slug)) + '<small style="float:right;color:var(--mute)">' + temas.length + '</small></summary><div class="children">' + body + '</div></details>';
+    const totalQuestoes = temas.reduce((n, t) => n + Number(t.total || 0), 0);
+    return '<details' + (m.slug === ST.materia ? ' open' : '') + '><summary>' + esc(m.curto || curto(m.slug)) + '<small class="st-count">' + totalQuestoes + ' questões</small></summary><div class="children">' + body + '</div></details>';
   }).join('');
 }
 
