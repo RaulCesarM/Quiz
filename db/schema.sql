@@ -131,3 +131,16 @@ create table if not exists simulado_itens (
   primary key (simulado_id, ordem)
 );
 create index if not exists simulado_itens_questao_idx on simulado_itens (questao_id);
+
+-- Roadmap pessoal por assunto. Assuntos padrão vêm dos arquivos; esta tabela guarda
+-- domínio e assuntos acrescentados pela pessoa usuária.
+create table if not exists roadmap_assuntos (
+  materia       text not null references materias(slug),
+  tema          text not null,
+  grupo         text not null default '',
+  dominado      boolean not null default false,
+  personalizado boolean not null default false,
+  atualizado_em timestamptz not null default now(),
+  primary key (materia, tema)
+);
+create index if not exists roadmap_assuntos_materia_idx on roadmap_assuntos (materia, grupo);

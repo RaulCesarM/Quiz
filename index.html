@@ -338,6 +338,124 @@ body[data-view=stamina]{background:light-dark(#fbf8f4,#100f0d)}
 .exp2 .res{font:700 18px/1.3 'IBM Plex Sans Condensed',sans-serif;color:var(--ln)}
 .st-tag{font-size:14px;font-weight:600;color:var(--orange)}
 .st-fim h2{font-size:24px}
+
+/* Modernização dark: navegação superior e superfícies consistentes. */
+:root{color-scheme:dark;--bg:#080b12;--card:#111722;--ink:#f2f5fb;--ink2:#c3ccda;--mute:#8f9caf;--rule:#273241;--blue:#91aaff;--band:#111a2a;--band-mute:#c1cce0;--blue-soft:#1a2844;--orange:#ffad5a;--orange-soft:#2b2016;--btn-blue:#7898ff;--btn-orange:#df8738;--band-st:#171d27;--red:#ff7082;--green:#5bd49b;--paper:#141a23;--sc:#7898ff;--se:#ff7082;--sn:#778398}
+body{background:radial-gradient(ellipse at 50% -25%,#192746 0,transparent 48%),var(--bg)}
+body[data-view=stamina]{background:radial-gradient(ellipse at 50% -25%,#192746 0,transparent 48%),var(--bg)}
+.app{max-width:1440px;padding:62px 28px 48px}
+.nav{position:fixed;left:0;right:0;top:0;z-index:20;background:rgba(12,17,26,.94);backdrop-filter:blur(16px);border-bottom:1px solid #293345;border-top:0;padding:10px 20px;box-shadow:0 8px 28px #0004}
+.nav-in{max-width:1384px;display:flex;align-items:center;gap:8px}
+.nav-brand{margin-right:auto!important;color:#f2f5fb!important;font:700 17px/1 'IBM Plex Sans Condensed',sans-serif!important;letter-spacing:.01em}
+.nav-brand strong{color:var(--blue)}
+.nav a{flex-direction:row;gap:7px;min-height:42px;padding:0 14px;border-radius:12px;color:#a4b0c2;font-size:14px}
+.nav a[aria-current=page]{background:#1b2638;color:#eff3fb}
+.nav a[data-v=stamina][aria-current=page]{background:#382719;color:#ffba73}
+.nav a[data-v=desempenho][aria-current=page],.nav a[data-v=roadmap][aria-current=page]{background:#1c2b4a;color:#c3d2ff}
+.nav a[data-v=simulado][aria-current=page]{background:#1c2b4a;color:#c3d2ff}
+.nav .ico{width:18px;height:18px}
+.pag{max-width:1384px;margin:0 auto;padding:28px 24px 40px;gap:18px}
+.banda{background:transparent;padding:26px 24px 0;color:var(--ink)}
+.banda h1{font-size:28px}
+.banda .l1 span{color:var(--mute)}
+.banda.st{background:transparent}
+.card{background:linear-gradient(145deg,#141c29,#101620);border-color:#293545;box-shadow:0 12px 35px #0002}
+.btn.azul{background:linear-gradient(100deg,#6788ee,#8ba7ff);color:#09111e}
+.btn.laranja{background:linear-gradient(100deg,#d88135,#ffad5a);color:#21150b}
+.btn.cinza{background:#18212e;border-color:#303c4d;color:#e0e6ef}
+.btn.linha{background:#17233a;border-color:#3b527e;color:#c6d5ff}
+.btn.perigo{background:#211820}
+.road{background:linear-gradient(130deg,#243d70,#17243e);border:1px solid #405784}
+.alt{background:#151d28;border-color:#2b3748}
+.tx{background:#141c28}
+.exp,.exp2{background:#141c24;color:#dce6df}
+.ce button,.branco{background:#151e2a;border-color:#2c394b;color:#e3eaf4}
+.ce button[aria-pressed=true]{background:#1d2b4a}
+.banda .abas a[aria-current=page]{border-color:#a9bdff}
+body[data-view=prova] .app{padding:0 24px 36px}
+body[data-view=prova] .pv-top{background:rgba(17,26,42,.96);border-bottom:1px solid #2a3850}
+.st-layout{display:grid;grid-template-columns:290px minmax(0,1fr);gap:18px;align-items:start}
+.st-sidebar{background:#101722;border:1px solid #2b3545;border-radius:18px;padding:16px;max-height:calc(100vh - 115px);overflow:auto;position:sticky;top:76px}
+.st-sidebar h2{font-size:14px;margin:0 0 4px}
+.st-sidebar .hint{font-size:11px;color:var(--mute);margin:0 0 12px}
+.st-tree details{margin:0 0 2px}
+.st-tree summary{list-style:none;cursor:pointer;padding:8px;border-radius:9px;color:#dce3ed;font-weight:600;font-size:13px}
+.st-tree summary::-webkit-details-marker{display:none}
+.st-tree summary:before{content:'›';display:inline-block;width:17px;color:#8492a7;font-size:17px;vertical-align:-1px}
+.st-tree details[open]>summary:before{content:'⌄'}
+.st-tree .children{margin-left:10px;padding-left:9px;border-left:1px solid #293444}
+.st-tree button{width:100%;border:0;background:transparent;color:#aeb9c9;text-align:left;padding:7px 9px 7px 17px;border-radius:8px;font-size:12px;cursor:pointer;display:flex;justify-content:space-between;gap:6px}
+.st-tree button:hover,.st-tree button.selected{background:#202a39;color:#f0f4fa}
+.st-tree button.mastered{color:#82dfa9}
+.st-tree .check{color:#70d99e;font-size:13px}
+.st-main{min-width:0}
+.st-main .pag{padding:0;max-width:none}
+.st-main .sel2{max-width:500px}
+.st-main .st-meta{padding:10px 14px;background:#121a25;border:1px solid #273241;border-radius:12px}
+.st-main .passos i{background:#26303e}
+.st-main .passos i.feito{background:#df8738}
+.mastery{border-color:#316c4b!important;background:#153323!important;color:#8de4b1!important}
+.mastery[aria-pressed=true]{box-shadow:0 0 0 2px #5bd49b55}
+.vt.mastery[aria-pressed=true]{background:#163b2b;color:#83dfa9;border-color:#32835b}
+.roadmap-head{display:flex;flex-wrap:wrap;align-items:end;justify-content:space-between;gap:12px}
+.roadmap-subjects{display:flex;gap:7px;overflow-x:auto;padding:3px 0 8px}
+.roadmap-subjects button{flex:none;padding:9px 13px;border-radius:10px;border:1px solid #2a3545;background:#141c28;color:#abb7c8;font-weight:600;cursor:pointer}
+.roadmap-subjects button[aria-pressed=true]{background:#1d2b4a;color:#c7d6ff;border-color:#455d8c}
+.topic-tree{display:flex;flex-direction:column;gap:8px}
+.topic-group{border:1px solid #293545;background:#121a25;border-radius:14px;overflow:hidden}
+.topic-group>summary{cursor:pointer;list-style:none;display:flex;align-items:center;gap:10px;padding:13px 16px;font-weight:700}
+.topic-group>summary::-webkit-details-marker{display:none}
+.topic-group>summary:before{content:'›';color:#8492a7;font-size:18px}
+.topic-group[open]>summary:before{content:'⌄'}
+.topic-group.done{border-color:#2e704d;background:#122219}
+.topic-group.done>summary{color:#86dfaa}
+.topic-list{padding:0 14px 12px 38px;display:grid;gap:5px}
+.topic-row{display:flex;align-items:center;gap:9px;padding:8px 10px;border-radius:9px;color:#c7d0de;background:#151e2a}
+.topic-row.done{background:#163624;color:#90e3af}
+.topic-row .topic-name{flex:1}
+.topic-row small{color:#91a0b3}
+.topic-toggle{width:30px;height:30px;border-radius:9px;border:1px solid #354153;background:#1c2634;color:#8492a7;cursor:pointer}
+.topic-row.done .topic-toggle{background:#1a5134;border-color:#36845a;color:#85e0aa}
+.topic-toolbar{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}
+.add-topic{display:flex;gap:8px;align-items:end;flex-wrap:wrap}
+.add-topic label{display:flex;flex-direction:column;gap:4px;font-size:11px;color:#9ba8bb}
+.add-topic input,.add-topic select{min-height:42px;border:1px solid #303d4f;border-radius:10px;background:#111925;color:#f2f5fb;padding:0 11px;font:inherit}
+.add-topic input{min-width:220px}
+.roadmap-progress{display:flex;gap:9px;align-items:center;color:#a9b8cd;font-size:12px}
+.roadmap-progress .track{width:180px;height:7px;background:#2a3545;border-radius:6px;overflow:hidden}
+.roadmap-progress .track i{display:block;height:100%;background:#5bd49b}
+.notice-green{color:#83dfa9;background:#13251d;border:1px solid #28573d;border-radius:10px;padding:9px 12px;font-size:12px}
+.result-link{color:#a9bdff}
+.perf-tabs{display:flex;gap:5px;width:max-content;padding:4px;border:1px solid #293545;border-radius:13px;background:#101722}
+.perf-tabs a{display:block;padding:9px 18px;border-radius:9px;color:#aebacc;text-decoration:none;font-size:13px;font-weight:700}
+.perf-tabs a[aria-current=page]{background:#1c2b4a;color:#c5d4ff}
+.sim-hero{padding:24px 26px;background:linear-gradient(130deg,#243d70,#17243e);border-color:#405784;min-height:145px}
+.sim-hero .t{gap:7px}
+.sim-hero .t b{font-size:23px}
+.sim-hero .eyebrow{color:#b4c4ec}
+.sim-hero .btn{min-height:52px}
+.sim-blocks{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:10px}
+.sim-blocks .bloco{min-width:0}
+.sim-subject{display:grid;grid-template-columns:minmax(180px,1fr) minmax(220px,360px) auto;align-items:center;gap:12px}
+.sim-subject p{margin:3px 0 0}
+.sim-subject select{min-height:44px;border:1px solid #303d4f;border-radius:10px;background:#111925;color:#f2f5fb;padding:0 11px;font:inherit}
+.sim-errors{border-style:dashed}
+.exam-layout{max-width:1384px;margin:0 auto;padding:18px 24px 48px;display:grid;grid-template-columns:minmax(0,1fr) 350px;align-items:start;gap:18px}
+.exam-layout .pv-corpo{padding:22px;background:linear-gradient(145deg,#141c29,#101620);border:1px solid #293545;border-radius:18px}
+.pv-side{position:sticky;top:16px;padding:15px;border:1px solid #293545;background:#101722;border-radius:17px;box-shadow:0 12px 34px #0003}
+.pv-side-head{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:10px;font-size:13px}
+.pv-side-head span{font-size:10px;color:var(--mute)}
+.pv-side .pv-cart{grid-template-columns:repeat(5,minmax(0,1fr));gap:5px;max-height:calc(100vh - 280px);padding:2px;overflow:auto}
+.pv-side .pv-cel{min-height:39px;border-color:#344256;background:#182231;color:#c7d2e2}
+.pv-side .pv-cel.feito{background:#263d6a;color:#edf2ff;border-color:#4563a0}
+.pv-side .pv-cel.feito b{color:#cdd9ff}
+.pv-side .pv-cel.atual{box-shadow:0 0 0 2px #9ab2ff}
+.pv-side-note{font-size:10px;color:#8e9caf;margin:10px 2px}
+.pv-side .pv-entregar-top{margin-top:8px}
+.pv-cart-btn{display:none}
+@media(max-width:900px){.sim-blocks{grid-template-columns:1fr}.sim-subject{grid-template-columns:1fr}.exam-layout{grid-template-columns:1fr;padding:12px}.pv-cart-btn{display:block}.pv-side{position:static}.pv-side:not(.open) .pv-cart,.pv-side:not(.open) .pv-side-note,.pv-side:not(.open) .pv-entregar-top{display:none}.pv-side:not(.open){padding:12px}.pv-side:not(.open) .pv-side-head{margin:0}}
+@media(max-width:850px){.app{padding:62px 12px 30px}body[data-view=prova] .app{padding:0 12px 30px}.pag{padding:20px 12px 30px}.st-layout{grid-template-columns:1fr}.st-sidebar{position:static;max-height:350px}.nav{padding:8px 10px}.nav-in{overflow-x:auto;gap:4px}.nav-brand{margin-right:10px!important;white-space:nowrap}.nav a{flex:none;padding:0 10px}.roadmap-subjects{width:100%}.topic-list{padding-left:15px}}
+@media(max-width:540px){.nav-brand{display:none!important}.nav-in{justify-content:space-around}.nav a{font-size:12px;min-height:40px}.nav a .ico{display:none}.kpis{grid-template-columns:repeat(3,minmax(0,1fr))}.kpi{padding:9px}.kpi b{font-size:22px}}
 </style>
 </head>
 <body data-view="inicio">
@@ -353,9 +471,11 @@ body[data-view=stamina]{background:light-dark(#fbf8f4,#100f0d)}
 </div>
 <nav class="nav" aria-label="Principal">
   <div class="nav-in">
-    <a href="#inicio" data-v="inicio"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11 12 4l9 7"/><path d="M5 10v10h14V10"/></svg>Início</a>
+    <a class="nav-brand" href="#inicio"><strong>PRF</strong> / estudo</a>
     <a href="#stamina" data-v="stamina"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M13 2 4 14h7l-1 8 9-12h-7l1-8z"/></svg>Stamina</a>
+    <a href="#stamina-desempenho" data-v="desempenho"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3v18h18"/><path d="m7 14 4-4 3 3 6-7"/></svg>Desempenho</a>
     <a href="#simulado" data-v="simulado"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 4h6v3H9z"/><path d="M9 5H6v16h12V5h-3"/><path d="m9 14 2 2 4-4"/></svg>Simulado</a>
+    <a href="#roadmap" data-v="roadmap"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 19V5m0 14h16"/><path d="m7 15 4-4 3 3 6-7"/></svg>Roadmap</a>
   </div>
 </nav>
 
@@ -421,9 +541,9 @@ const api = {
   async post(rota, corpo) { const r = await fetch('api/' + rota, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(corpo) }); const j = await r.json().catch(() => ({})); if (!r.ok) throw new Error(j.erro || r.status); return j; }
 };
 
-const H_KEY = 'simulado-prf-historico-v1', LOG_KEY = 'simulado-prf-log-v1', HO_KEY = 'simulado-prf-objetivo-v1', HOD_KEY = 'simulado-prf-objetivo-dias-v1', SIM_KEY = 'simulado-prf-simulados-v1';
+const H_KEY = 'simulado-prf-historico-v1', LOG_KEY = 'simulado-prf-log-v1', HO_KEY = 'simulado-prf-objetivo-v1', HOD_KEY = 'simulado-prf-objetivo-dias-v1', SIM_KEY = 'simulado-prf-simulados-v1', RM_KEY = 'simulado-prf-roadmap-v1';
 const local = {
-  ind: null, cache: new Map(), H: ler(H_KEY, {}), LOG: ler(LOG_KEY, []), HO: ler(HO_KEY, {}), HOD: ler(HOD_KEY, {}), SIM: ler(SIM_KEY, { seq: 0, lista: [], itens: [] }), objCache: null, rodadaObj: null,
+  ind: null, cache: new Map(), H: ler(H_KEY, {}), LOG: ler(LOG_KEY, []), HO: ler(HO_KEY, {}), HOD: ler(HOD_KEY, {}), SIM: ler(SIM_KEY, { seq: 0, lista: [], itens: [] }), TOPICOS: ler(RM_KEY, {}), objCache: null, rodadaObj: null,
   async indice() { if (!this.ind) { const r = await fetch('questoes/indice.json', { cache: 'no-cache' }); if (!r.ok) throw new Error('sem índice'); this.ind = await r.json(); } return this.ind; },
   async arquivo(m) {
     if (!this.cache.has(m.slug)) this.cache.set(m.slug, fetch('questoes/' + m.arquivo).then(r => { if (!r.ok) throw new Error(r.status); return r.json(); }).then(a => a.map(q => ({ ...q, materia: m.slug, materia_nome: m.nome }))).catch(e => { this.cache.delete(m.slug); throw e; }));
@@ -526,6 +646,13 @@ const local = {
     h.v = dificuldade || undefined; h.s = suspeito ? 1 : undefined;
     guardar(HO_KEY, this.HO);
   },
+  async roadmap() { return { itens: Object.values(this.TOPICOS) }; },
+  async salvarTopico(item) {
+    const k = item.materia + '|' + item.tema;
+    this.TOPICOS[k] = { ...item };
+    guardar(RM_KEY, this.TOPICOS);
+    return { item: this.TOPICOS[k] };
+  },
   objResumo() {
     const g = new Map(), ent = Object.entries(this.HO);
     for (const [, h] of ent) {
@@ -606,11 +733,14 @@ const banco = {
   responderObj: (q, resposta) => api.post('responder-objetiva', { id: q.id, resposta }),
   votarObj: (q, dificuldade, suspeito) => api.post('votar', { id: q.id, tipo: 'objetiva', dificuldade, suspeito }),
   resetar: o => api.post('resetar', { confirmar: 'APAGAR', escopo: o.escopo, votos: !!o.votos, materia: o.materia || undefined }),
-  desempenho: () => api.get('desempenho')
+  desempenho: () => api.get('desempenho'),
+  roadmap: () => api.get('roadmap'),
+  salvarTopico: item => api.post('roadmap', item)
 };
 
 let dados = local, MODO = 'navegador', MATERIAS = [];
 let HIST = { simulados: [], itens: [] }, ROAD = null, OBJ = { temas: [], dias: [] };
+let TOPICOS = {}, TODOS_TEMAS = [], RM_MATERIA = ler('simulado-prf-roadmap-materia', 'portugues'), RM_ABERTO = ler('simulado-prf-roadmap-aberto', '');
 const PR_KEY = 'simulado-prf-prova-v1', RES_KEY = 'simulado-prf-resultado-v1';
 let PR = ler(PR_KEY, null), RES = ler(RES_KEY, null);
 
@@ -678,6 +808,30 @@ async function atualizarObj() {
   await Promise.allSettled([...PENDENTES]);
   try { const r = await dados.objetivas({ materia: 'todas', tema: 'todos', seed: 'resumo', offset: 0, limite: 1 }); OBJ = { temas: r.temas || [], dias: r.dias || [] }; } catch (e) {}
 }
+async function atualizarRoadmap() {
+  try {
+    const ind = await local.indice();
+    TODOS_TEMAS = ind.materias.flatMap(m => Object.entries(m.temas || {}).map(([tema, total]) => ({ materia: m.slug, tema, total })));
+  } catch (e) { TODOS_TEMAS = []; }
+  try {
+    const r = await dados.roadmap();
+    TOPICOS = Object.fromEntries((r.itens || []).map(x => [x.materia + '|' + x.tema, x]));
+    guardar(RM_KEY, TOPICOS);
+  } catch (e) { TOPICOS = ler(RM_KEY, {}); }
+}
+async function salvarTopico(item) {
+  const k = item.materia + '|' + item.tema;
+  TOPICOS[k] = { grupo: '', dominado: false, personalizado: false, ...item };
+  guardar(RM_KEY, TOPICOS);
+  try {
+    const r = await dados.salvarTopico(TOPICOS[k]);
+    if (r.item) TOPICOS[k] = r.item;
+    guardar(RM_KEY, TOPICOS);
+    return true;
+  } catch (e) {
+    return MODO !== 'banco';
+  }
+}
 
 /* ============ Stamina: meta diária e sequência ============ */
 const hojeStr = () => diaLocal(new Date());
@@ -733,8 +887,7 @@ function renderInicio() {
 /* ============ Simulado: Resolver ============ */
 const SV = { aberto: 'I', msg: '' };
 function banda(ativo) {
-  const a = (v, t) => `<a href="#${v}"${v === ativo ? ' aria-current="page"' : ''}>${t}</a>`;
-  return `<header class="banda"><div class="l1"><h1>Simulado PRF</h1><span>padrão Cebraspe</span></div><nav class="abas" aria-label="Simulado">${a('simulado', 'Resolver')}${a('roadmap', 'Roadmap')}${a('desempenho', 'Desempenho')}</nav></header>`;
+  return '';
 }
 function renderSimulado() {
   const R = ROAD, el = $('v-simulado');
@@ -750,12 +903,14 @@ function renderSimulado() {
     const desc = B.id === 'II' ? `${B.itens} itens · CTB e Contran · mínimo ${B.min}` : `${B.itens} itens na prova · mínimo ${B.min}`;
     return `<div class="card bloco"><button class="bloco-cab" data-bloco="${B.id}" aria-expanded="${aberto}" aria-controls="bc-${B.id}"><span class="t"><b>${B.nome} · ${B.sub}</b><span>${desc}</span></span><span class="p">${b.proj === null ? '—' : sinal(Math.round(b.proj))}<small>de ${B.itens}</small></span>${ICO.seta}</button>${corpo}</div>`;
   }).join('');
+  const opcoesMateria = MATERIAS.map(m => '<option value="' + esc(m.slug) + '">' + esc(m.curto || curto(m.slug)) + ' · ' + PESOS[m.slug] + ' na prova</option>').join('');
   el.innerHTML = banda('simulado') + `<div class="pag">
+    <div><span class="eyebrow">MODO PROVA · CERTO / ERRADO</span><h1 style="font-size:28px;margin-top:5px">Prepare seu próximo simulado.</h1><p class="nota" style="margin-top:4px">A correção e a nota aparecem quando você entregar a prova.</p></div>
     ${rasc}
-    <div class="card completa"><span class="t"><b>Prova completa</b><span class="nota">120 itens nos 3 blocos · 4h30 · nota só no fim</span></span><button class="btn azul" data-prova="completa">Começar</button></div>
-    <span class="eyebrow">OU TREINE POR BLOCO E MATÉRIA</span>
-    ${blocos}
-    ${erros ? `<div class="card completa" style="border-color:var(--rule)"><span class="t"><b>Refazer meus erros</b><span class="nota">${plural(erros, 'item errado', 'itens errados')} da última vez · até ${MAX_ERROS} por simulado</span></span><button class="btn linha" data-prova="erros">Fazer</button></div>` : ''}
+    <div class="card completa sim-hero"><span class="t"><span class="eyebrow">PROVA COMPLETA</span><b>Simulado PRF · 120 itens</b><span class="nota">Todos os blocos · 4h30 · −1 por erro · em branco vale zero</span></span><button class="btn azul" data-prova="completa">Começar prova →</button></div>
+    <div><span class="eyebrow">OU TREINE POR BLOCO E MATÉRIA</span><div class="sim-blocks">${blocos}</div></div>
+    <div class="card sim-subject"><div><b>Treinar uma matéria</b><p class="nota">Até 20 itens no formato de prova.</p></div><select id="sim-materia" aria-label="Matéria do simulado">${opcoesMateria}</select><button class="btn linha" data-prova="materia">Escolher matéria →</button></div>
+    <div class="card completa sim-errors" style="border-color:var(--rule)"><span class="t"><b>Refazer meus erros</b><span class="nota">${erros ? plural(erros, 'item errado', 'itens errados') + ' da última vez · até ' + MAX_ERROS + ' por simulado' : 'Quando houver itens errados, você pode montar uma revisão com até ' + MAX_ERROS + ' questões.'}</span></span><button class="btn linha" data-prova="erros"${erros ? '' : ' disabled'}>${erros ? 'Revisar erros →' : 'Sem erros ainda'}</button></div>
     <p class="nota">Blocos: pontos líquidos projetados para a prova. Matérias: aproveitamento líquido (certas menos erradas, dividido pelos itens) nos seus simulados. Cada matéria sozinha tem ${POR_MATERIA} itens.</p>
   </div>`;
   SV.msg = '';
@@ -766,7 +921,7 @@ $('v-simulado').addEventListener('click', ev => {
 });
 document.addEventListener('click', ev => {
   const b = ev.target.closest('[data-prova]'); if (!b) return;
-  ev.preventDefault(); iniciarProva(b.dataset.prova, b.dataset.alvo || '', b);
+  ev.preventDefault(); const alvo = b.dataset.alvo || (b.dataset.prova === 'materia' && $('sim-materia') ? $('sim-materia').value : ''); iniciarProva(b.dataset.prova, alvo, b);
 });
 
 /* ============ Prova (modo Cebraspe: nota só no fim) ============ */
@@ -800,7 +955,7 @@ function renderProva(foco) {
   const N = PR.itens.length, q = PR.itens[PR.pos], r = PR.resp[q.id];
   const feitos = Object.values(PR.resp).filter(v => v === 'C' || v === 'E').length, brancos = Object.values(PR.resp).filter(v => v === 'B').length;
   const B = BLOCOS.find(b => b.id === q.bloco);
-  const cart = PR.cartao ? `<div class="pv-cart" role="group" aria-label="Cartão-resposta">${PR.itens.map((x, i) => { const v = PR.resp[x.id]; return `<button class="pv-cel${v ? ' feito' : ''}${i === PR.pos ? ' atual' : ''}" data-ir-item="${i}" aria-label="Item ${i + 1}: ${v ? nomeLetra(v) : 'sem resposta'}">${i + 1}<b>${v === 'B' ? '–' : v || ''}</b></button>`; }).join('')}</div><button class="btn laranja pv-entregar-top" data-acao="entregar" style="justify-self:start">Entregar agora</button>` : '';
+  const cart = `<div class="pv-cart" role="group" aria-label="Cartão-resposta">${PR.itens.map((x, i) => { const v = PR.resp[x.id]; return `<button class="pv-cel${v ? ' feito' : ''}${i === PR.pos ? ' atual' : ''}" data-ir-item="${i}" aria-label="Item ${i + 1}: ${v ? nomeLetra(v) : 'sem resposta'}">${i + 1}<b>${v === 'B' ? '–' : v || ''}</b></button>`; }).join('')}</div><button class="btn azul largo pv-entregar-top" data-acao="entregar">Entregar prova</button>`;
   const ant = PR.itens[PR.pos - 1];
   const mostrarTexto = q.texto && (!ant || ant.texto !== q.texto);
   const texto = q.texto ? `<details class="tx"${mostrarTexto ? ' open' : ''}><summary>${mostrarTexto ? 'Texto para os próximos itens' : 'Texto (o mesmo do item anterior)'}</summary>${String(q.texto).split(/\n+/).filter(Boolean).map((p, i) => `<p><b>§${i + 1}</b>${esc(p)}</p>`).join('')}</details>` : '';
@@ -811,9 +966,8 @@ function renderProva(foco) {
         <span class="pv-tit"><b>${esc(PR.titulo)}</b><span>Modo prova · nota só no fim</span></span>
         <span class="pv-rel" id="pv-rel" aria-label="Tempo de prova">${hms((Date.now() - PR.inicio) / 1000)}<small>de ${hm(PR.limite_s)}</small></span></div>
       <div class="pv-l2"><span>Item ${PR.pos + 1} de ${N}</span><span class="pv-barra" aria-hidden="true"><i style="width:${(Object.keys(PR.resp).length / N * 100).toFixed(1)}%"></i></span><button class="pv-cart-btn" data-acao="cartao" aria-expanded="${PR.cartao}">Cartão</button></div>
-      ${cart}
     </div>
-    <div class="pv-corpo">
+    <div class="exam-layout"><div class="pv-corpo">
       ${texto}
       <span class="pv-mat">${esc(q.materia_nome || curto(q.materia))}${B && PR.tipo === 'completa' ? ' · ' + B.nome : ''}</span>
       <div class="pv-item"><span class="n">${PR.pos + 1}</span><p id="pv-en" tabindex="-1">${esc(q.enunciado)}</p></div>
@@ -828,7 +982,7 @@ function renderProva(foco) {
         ${PR.pos > 0 ? `<button class="btn cinza" data-acao="ant">‹ Item ${PR.pos}</button>` : '<span></span>'}
         ${ultimo ? `<button class="btn laranja" data-acao="entregar" id="pv-prox">Entregar</button>` : `<button class="btn azul" data-acao="prox" id="pv-prox">Item ${PR.pos + 2} ›</button>`}
       </div>
-    </div>`;
+    </div><aside class="pv-side${PR.cartao ? ' open' : ''}"><div class="pv-side-head"><b>Cartão-resposta</b><span>${Object.keys(PR.resp).length} / ${N} respondidos</span></div>${cart}<div class="pv-side-note">Clique em um número para ir direto ao item. A correção só aparece depois da entrega.</div></aside></div>`;
   if (foco === 'en') $('pv-en').focus({ preventScroll: true });
   if (foco === 'prox' && $('pv-prox')) $('pv-prox').focus({ preventScroll: true });
   if (foco === 'conf' && $('pv-entregar-sim')) $('pv-entregar-sim').focus();
@@ -917,7 +1071,7 @@ $('v-resultado').addEventListener('click', ev => {
 });
 
 /* ============ Roadmap ============ */
-function renderRoadmap() {
+function renderRoadmapScore() {
   const R = ROAD, el = $('v-roadmap'), P = proximo(R);
   const escada = NIVEIS.map((N, i) => {
     const feito = R.nivel !== null && N.n <= R.nivel, atual = R.nivel === N.n;
@@ -940,8 +1094,86 @@ function renderRoadmap() {
   </div>`;
 }
 
+/* ============ Roadmap pessoal por matéria ============ */
+const GRUPOS_PT = {
+  'Classes de palavras': 'Morfologia', 'Verbos': 'Morfologia', 'Tempos e modos verbais': 'Morfologia', 'Vozes verbais': 'Morfologia',
+  'Acentuação e ortografia': 'Ortografia', 'Acentuação': 'Ortografia',
+  'Orações coordenadas': 'Sintaxe', 'Orações subordinadas': 'Sintaxe', 'Termos da oração': 'Sintaxe', 'Sintaxe': 'Sintaxe',
+  'Concordância': 'Sintaxe', 'Concordância verbal': 'Sintaxe', 'Concordância nominal': 'Sintaxe',
+  'Regência e crase': 'Sintaxe', 'Regência': 'Sintaxe', 'Crase': 'Sintaxe', 'Pontuação': 'Sintaxe', 'Colocação pronominal': 'Sintaxe',
+  'Figuras de linguagem': 'Semântica e texto', 'Semântica': 'Semântica e texto', 'Interpretação de texto': 'Semântica e texto',
+  'Coesão e conectivos': 'Semântica e texto', 'Referenciação': 'Semântica e texto', 'Reescrita': 'Semântica e texto', 'Tipologia textual': 'Semântica e texto',
+  'Funções do “se”': 'Sintaxe', 'Redação oficial': 'Redação oficial'
+};
+function grupoRoadmap(materia, tema) {
+  const salvo = TOPICOS[materia + '|' + tema];
+  if (salvo && salvo.grupo) return salvo.grupo;
+  return materia === 'portugues' ? (GRUPOS_PT[tema] || 'Outros assuntos') : 'Conteúdo';
+}
+function assuntosRoadmap(materia) {
+  const mapa = new Map();
+  TODOS_TEMAS.filter(x => x.materia === materia).forEach(t => {
+    const salvo = TOPICOS[materia + '|' + t.tema] || {};
+    mapa.set(t.tema, { materia, tema: t.tema, grupo: grupoRoadmap(materia, t.tema), dominado: !!salvo.dominado, personalizado: !!salvo.personalizado, total: t.total || 0 });
+  });
+  OBJ.temas.filter(x => x.materia === materia).forEach(t => {
+    const salvo = TOPICOS[materia + '|' + t.tema] || {};
+    mapa.set(t.tema, { materia, tema: t.tema, grupo: grupoRoadmap(materia, t.tema), dominado: !!salvo.dominado, personalizado: !!salvo.personalizado, total: t.total || 0 });
+  });
+  Object.values(TOPICOS).filter(x => x.materia === materia).forEach(x => {
+    const antes = mapa.get(x.tema) || { materia, tema: x.tema, total: 0 };
+    mapa.set(x.tema, { ...antes, ...x, grupo: x.grupo || grupoRoadmap(materia, x.tema) });
+  });
+  return [...mapa.values()].sort((a, b) => a.grupo.localeCompare(b.grupo, 'pt-BR') || a.tema.localeCompare(b.tema, 'pt-BR'));
+}
+function renderRoadmap() {
+  const el = $('v-roadmap'), ms = MATERIAS.length ? MATERIAS : ORDEM.map((slug, i) => ({ slug, curto: curto(slug), ordem: i + 1 }));
+  if (!ms.some(m => m.slug === RM_MATERIA)) RM_MATERIA = ms[0] ? ms[0].slug : 'portugues';
+  const assuntos = assuntosRoadmap(RM_MATERIA), grupos = [...new Set(assuntos.map(x => x.grupo))];
+  if (!grupos.length) grupos.push(RM_MATERIA === 'portugues' ? 'Morfologia' : 'Conteúdo');
+  if (!grupos.includes(RM_ABERTO)) RM_ABERTO = grupos[0];
+  const dominados = assuntos.filter(x => x.dominado).length, total = assuntos.length, pc = total ? Math.round(dominados / total * 100) : 0;
+  const tabs = ms.map(m => '<button data-rm-materia="' + esc(m.slug) + '" aria-pressed="' + (m.slug === RM_MATERIA) + '">' + esc(m.curto || curto(m.slug)) + '</button>').join('');
+  const tree = grupos.map((g, i) => {
+    const xs = assuntos.filter(x => x.grupo === g), done = xs.length > 0 && xs.every(x => x.dominado);
+    const rows = xs.map(x => '<div class="topic-row' + (x.dominado ? ' done' : '') + '"><span class="topic-name">' + esc(x.tema) + '</span>' + (x.personalizado ? '<small>adicionado</small>' : '') + '<button class="topic-toggle" data-rm-toggle="1" data-materia="' + esc(x.materia) + '" data-tema="' + esc(x.tema) + '" aria-label="' + (x.dominado ? 'Desmarcar ' : 'Marcar ') + esc(x.tema) + ' como dominado" aria-pressed="' + x.dominado + '">' + (x.dominado ? '✓' : '○') + '</button></div>').join('');
+    return '<details class="topic-group' + (done ? ' done' : '') + '" data-rm-grupo="' + esc(g) + '"' + (g === RM_ABERTO || i === 0 ? ' open' : '') + '><summary>' + esc(g) + '<small style="margin-left:auto;color:var(--mute);font-weight:500">' + xs.filter(x => x.dominado).length + '/' + xs.length + ' dominados</small></summary><div class="topic-list">' + (rows || '<p class="nota">Adicione o primeiro assunto a esta pasta.</p>') + '<button class="btn cinza" data-rm-add-group="' + esc(g) + '">+ Adicionar assunto nesta pasta</button></div></details>';
+  }).join('');
+  const projection = BLOCOS.map(b => '<span class="pill">' + esc(b.nome) + ': ' + (ROAD.blocos[b.id].proj === null ? '—' : sinal(Math.round(ROAD.blocos[b.id].proj))) + ' / ' + b.itens + ' (meta ' + b.meta + ')</span>').join(' ');
+  const nivel = ROAD.nivel === null ? 'sem nível ainda' : 'Nível ' + ROAD.nivel + ' · ' + (NIVEIS.find(n => n.n === ROAD.nivel) || {}).nome;
+  el.innerHTML = '<div class="pag"><div class="roadmap-head"><div><span class="eyebrow">ROADMAP DE ESTUDOS</span><h1 style="font-size:28px;margin-top:5px">Sua trilha, matéria por matéria.</h1><p class="nota" style="margin-top:4px">Marque o que já domina e acrescente assuntos ao seu plano.</p></div><div class="roadmap-progress"><b>' + dominados + '/' + total + ' dominados</b><span class="track"><i style="width:' + pc + '%"></i></span><span>' + pc + '%</span></div></div><div class="roadmap-subjects" role="group" aria-label="Matérias">' + tabs + '</div><section class="card" style="display:flex;flex-direction:column;gap:14px"><div class="topic-toolbar"><div><b style="font-size:19px">' + esc(curto(RM_MATERIA)) + '</b><p class="nota" style="margin-top:3px">' + total + ' assuntos · dominados ficam verdes também na Stamina</p></div><form id="rm-form" class="add-topic"><label>Assunto novo<input name="tema" maxlength="100" required placeholder="Ex.: Sintaxe"></label><label>Grupo (opcional)<input name="grupo" maxlength="100" placeholder="Ex.: Sintaxe"></label><button class="btn linha" type="submit">+ Adicionar</button></form></div><div class="topic-tree">' + tree + '</div><p id="rm-msg" class="nota" role="status" hidden></p></section><details class="card"><summary style="cursor:pointer;font-weight:700;color:var(--blue);min-height:36px">Projeção da prova · ' + esc(nivel) + ' · ' + (ROAD.total === null ? '—' : sinal(ROAD.total) + ' / 120') + ' pontos líquidos</summary><div style="display:flex;gap:8px;flex-wrap:wrap;margin:10px 0">' + projection + '</div><p class="nota">A projeção continua sendo calculada pelos simulados entregues. Esta trilha acompanha seu domínio por assunto.</p><button class="btn cinza" data-prova="completa">Fazer prova completa</button></details></div>';
+}
+$('v-roadmap').addEventListener('click', async ev => {
+  const mb = ev.target.closest('[data-rm-materia]');
+  if (mb) { RM_MATERIA = mb.dataset.rmMateria; guardar('simulado-prf-roadmap-materia', RM_MATERIA); RM_ABERTO = ''; renderRoadmap(); return; }
+  const ab = ev.target.closest('[data-rm-add-group]');
+  if (ab) { const f = $('rm-form'); if (f) { f.elements.grupo.value = ab.dataset.rmAddGroup; f.elements.tema.focus(); } return; }
+  const tb = ev.target.closest('[data-rm-toggle]');
+  if (!tb) return;
+  const old = TOPICOS[tb.dataset.materia + '|' + tb.dataset.tema] || {};
+  const ok = await salvarTopico({ materia: tb.dataset.materia, tema: tb.dataset.tema, grupo: old.grupo || grupoRoadmap(tb.dataset.materia, tb.dataset.tema), personalizado: !!old.personalizado, dominado: !old.dominado });
+  RM_ABERTO = tb.closest('[data-rm-grupo]')?.dataset.rmGrupo || RM_ABERTO;
+  guardar('simulado-prf-roadmap-aberto', RM_ABERTO); renderRoadmap();
+  if (!ok) { const m = $('rm-msg'); if (m) { m.hidden = false; m.textContent = 'A marcação ficou neste aparelho, mas não sincronizou com o banco.'; } }
+});
+$('v-roadmap').addEventListener('submit', async ev => {
+  if (ev.target.id !== 'rm-form') return;
+  ev.preventDefault();
+  const nome = ev.target.elements.tema.value.trim(), grupo = ev.target.elements.grupo.value.trim() || (RM_MATERIA === 'portugues' && nome.toLocaleLowerCase('pt-BR') === 'sintaxe' ? 'Sintaxe' : 'Outros assuntos');
+  if (!nome) return;
+  if (assuntosRoadmap(RM_MATERIA).some(x => x.tema.toLocaleLowerCase('pt-BR') === nome.toLocaleLowerCase('pt-BR'))) {
+    const m = $('rm-msg'); if (m) { m.hidden = false; m.textContent = 'Esse assunto já existe nesta matéria.'; } return;
+  }
+  const ok = await salvarTopico({ materia: RM_MATERIA, tema: nome, grupo, dominado: false, personalizado: true });
+  RM_ABERTO = grupo; guardar('simulado-prf-roadmap-aberto', grupo); renderRoadmap();
+  const m = $('rm-msg'); if (m && !ok) { m.hidden = false; m.textContent = 'Assunto guardado neste aparelho, mas não foi possível sincronizar com o banco.'; }
+});
+
 /* ============ Desempenho ============ */
 let DES = null;
+function performanceTabs(ativo) {
+  return '<div class="perf-tabs" role="group" aria-label="Tipo de desempenho"><a href="#stamina-desempenho"' + (ativo === 'stamina' ? ' aria-current="page"' : '') + '>Stamina</a><a href="#desempenho"' + (ativo === 'simulado' ? ' aria-current="page"' : '') + '>Simulado</a></div>';
+}
 function barra(rotulo, sub, partes, valor, dica) {
   const t = partes.map(p => `<i class="${p.c}" style="width:${Math.max(0, Math.min(100, p.w)).toFixed(1)}%"></i>`).join('');
   return `<div class="bar" title="${esc(dica)}"><span class="rotulo">${esc(rotulo)}${sub ? `<small>${esc(sub)}</small>` : ''}</span><span class="val">${valor}</span><div class="trilho">${t}</div></div>`;
@@ -970,6 +1202,8 @@ function renderDesempenho() {
   const st = `<a class="st-linha" href="#stamina-desempenho">${ICO.raio}<span>Stamina: ${diasNaSemana()} de 7 dias com a meta${frSt.length ? ` · temas fracos: ${esc(juntar(frSt.map(nomeTema)))}` : ''} ›</span></a>`;
   const tab = `<div class="card"><b style="font-size:16px">Matérias na base do roadmap</b><div class="tabela" style="margin-top:6px"><table><thead><tr><th>Matéria</th><th>Bloco</th><th class="nm">Itens</th><th class="nm">Líquido</th><th class="nm">Na prova</th></tr></thead><tbody>${R.mats.map(m => `<tr><td>${esc(curto(m.slug))}</td><td>${m.bloco}</td><td class="nm">${m.n}</td><td class="nm">${m.taxa === null ? '–' : pct(m.taxa) + '%'}</td><td class="nm">${m.taxa === null ? '–' : (m.taxa * m.peso).toFixed(1)} de ${m.peso}</td></tr>`).join('')}</tbody></table></div></div>`;
   el.innerHTML = banda('desempenho') + `<div class="pag">
+    ${performanceTabs('simulado')}
+    <div><span class="eyebrow">DESEMPENHO · SIMULADO</span><h1 style="font-size:25px;margin-top:4px">Sua evolução na prova.</h1></div>
     <h2 style="font-size:22px;line-height:1.2">${esc(titulo)}</h2>
     ${kpis}${graf}${fr}${st}
     <details class="tudo" id="tudo"><summary>Ver tudo: matérias, temas, copiar e resetar</summary><div class="tudo-corpo">${tab}<div id="tudo-des"><p class="nota">Carregando…</p></div></div></details>
@@ -1050,8 +1284,25 @@ function focoSimulado() {
 }
 const nomeTema = t => `${t.tema} (${curto(t.materia)})`;
 function bandaSt(ativo) {
-  const seq = sequencia(), a = (v, t) => `<a href="#${v}"${v === ativo ? ' aria-current="page"' : ''}>${t}</a>`;
-  return `<header class="banda st"><div class="l1"><h1>Stamina diária</h1>${seq ? `<span class="seq">${ICO.raio}${plural(seq, 'dia seguido', 'dias seguidos')}</span>` : '<span>todas as matérias</span>'}</div><nav class="abas" aria-label="Stamina">${a('stamina', 'Treinar')}${a('stamina-desempenho', 'Desempenho')}</nav></header>`;
+  return '';
+}
+function renderStTree() {
+  const ms = MATERIAS.length ? MATERIAS : ORDEM.map(s => ({ slug: s, curto: curto(s) }));
+  return ms.map(m => {
+    const temas = OBJ.temas.filter(t => t.materia === m.slug);
+    if (!temas.length) return '';
+    const groups = [...new Set(temas.map(t => grupoRoadmap(m.slug, t.tema)))];
+    const body = groups.map(g => {
+      const rows = temas.filter(t => grupoRoadmap(m.slug, t.tema) === g).map(t => {
+        const status = TOPICOS[m.slug + '|' + t.tema];
+        const selected = ST.materia === m.slug && ST.tema === t.tema;
+        return '<button class="' + (status && status.dominado ? 'mastered ' : '') + (selected ? 'selected' : '') + '" data-st-materia="' + esc(m.slug) + '" data-st-tema="' + esc(t.tema) + '"><span>' + esc(t.tema) + '</span>' + (status && status.dominado ? '<span class="check" aria-label="Dominado">✓</span>' : '') + '</button>';
+      }).join('');
+      const open = m.slug === ST.materia && (ST.tema === 'todos' || temas.some(t => t.tema === ST.tema && grupoRoadmap(m.slug, t.tema) === g));
+      return '<details' + (open ? ' open' : '') + '><summary>' + esc(g) + '</summary><div class="children">' + rows + '</div></details>';
+    }).join('');
+    return '<details' + (m.slug === ST.materia ? ' open' : '') + '><summary>' + esc(m.curto || curto(m.slug)) + '<small style="float:right;color:var(--mute)">' + temas.length + '</small></summary><div class="children">' + body + '</div></details>';
+  }).join('');
 }
 
 /* Cronômetro de 10 s: só corre com a pergunta sem resposta, na tela da Stamina e com o app visível. */
@@ -1136,22 +1387,24 @@ function renderStamina(foco) {
       const rotulo = r ? (L === q.gabarito ? ' (correta)' : L === r ? ' (sua resposta)' : '') : '';
       return `<button class="${cls}" data-l="${L}" ${r ? 'disabled' : ''} aria-label="${L}: ${esc(a)}${rotulo}"><span class="lt" aria-hidden="true">${L}</span><span class="at">${esc(a)}</span>${mk}</button>`;
     }).join('');
+    const dominado = !!TOPICOS[q.materia + '|' + q.tema]?.dominado;
     const depois = r ? `${expObj(q, r)}
-      <div class="vote">Para você foi <button class="vt" data-v="f" aria-pressed="${q.dificuldade === 'f'}">Fácil</button><button class="vt" data-v="d" aria-pressed="${q.dificuldade === 'd'}">Difícil</button><button class="vt link" data-s="1" aria-pressed="${!!q.suspeito}">Gabarito errado?</button></div>
+      <div class="vote">Para você foi <button class="vt" data-v="f" aria-pressed="${q.dificuldade === 'f'}">Fácil</button><button class="vt" data-v="d" aria-pressed="${q.dificuldade === 'd'}">Difícil</button><button class="vt mastery" data-dominio="1" aria-pressed="${dominado}">${dominado ? '✓ Dominado' : 'Marcar dominado'}</button><button class="vt link" data-s="1" aria-pressed="${!!q.suspeito}">Gabarito errado?</button></div>
       ${!ok && !q._rev ? (() => { const d = ST.fila.findIndex(x => x._k === q.id + '#rev') - ST.pos - 1; return `<p class="nota">Esta pergunta volta ${d > 0 ? `daqui a ${plural(d, 'pergunta', 'perguntas')}` : 'logo em seguida'}, para você fixar.</p>`; })() : ''}
       <button class="btn laranja largo" id="st-prox" style="min-height:50px">Próxima</button>` : '<p class="nota">Toque na alternativa. A correção aparece na hora. No teclado: A a D e Enter.</p>';
     const tag = `${q._rev ? '<b>Revisão</b> · ' : ''}${ST.materia === 'todas' ? esc(curto(q.materia)) + ' · ' : ''}${esc(q.tema)}`;
     const barra = !r && TEMPO_LIGADO ? '<div class="cron" aria-hidden="true"><i id="st-cron"></i></div>' : '';
     corpo = `<article class="oq" data-id="${esc(q.id)}"><span class="st-tag">${tag}</span>${barra}<p class="en" id="st-en" tabindex="-1">${esc(q.enunciado)}</p><div class="alts" role="group" aria-label="Alternativas">${alts}</div><div aria-live="polite" style="display:flex;flex-direction:column;gap:12px">${depois}</div></article>`;
   }
-  el.innerHTML = bandaSt('stamina') + `<div class="pag" style="gap:12px">
+  const seq = sequencia();
+  el.innerHTML = bandaSt('stamina') + `<div class="pag"><div class="st-layout">
+    <aside class="st-sidebar"><h2>Matérias e pastas</h2><p class="hint">Escolha um tema para começar a treinar.</p><div class="st-tree">${renderStTree()}</div></aside>
+    <main class="st-main"><div class="roadmap-head"><div><span class="eyebrow">STAMINA DIÁRIA</span><h1 style="font-size:25px;margin-top:4px">Treino rápido</h1></div><span class="pill">${seq ? plural(seq, 'dia seguido', 'dias seguidos') : 'meta de 10 por dia'}</span></div>
     <div class="passos" role="img" aria-label="Meta de hoje: ${Math.min(hn, META_STAMINA)} de ${META_STAMINA}">${passos}</div>
     <div class="st-meta"><span>${meta}</span><span>${sessao}</span></div>
-    <div class="sel2">${selM}${selT}</div>
-    ${tempo}
-    <p class="nota" id="st-aviso" role="status"${ST.aviso ? '' : ' hidden'}>${esc(ST.aviso)}</p>
-    ${corpo}
-  </div>`;
+    <div class="sel2">${selM}${selT}</div>${tempo}
+    <p class="nota" id="st-aviso" role="status"${ST.aviso ? '' : ' hidden'}>${esc(ST.aviso)}</p>${corpo}</main>
+  </div></div>`;
   ST.aviso = '';
   if (foco === 'en' && $('st-en')) $('st-en').focus({ preventScroll: true });
   if (foco === 'prox' && $('st-prox')) $('st-prox').focus({ preventScroll: true });
@@ -1177,12 +1430,21 @@ function proximaSt() {
   if (ST.fila.length - ST.pos < 5 && ST.fila.length < ST.total) carregarSt().catch(() => {});
   renderStamina(ST.pos < ST.fila.length ? 'en' : null); scrollTo(0, 0);
 }
-$('v-stamina').addEventListener('click', ev => {
+$('v-stamina').addEventListener('click', async ev => {
+  const pasta = ev.target.closest('[data-st-materia]');
+  if (pasta) { abrirStamina(pasta.dataset.stMateria, pasta.dataset.stTema); return; }
   const b = ev.target.closest('.alt'); if (b && !b.disabled) { responderSt(b.dataset.l); return; }
   if (ev.target.closest('#st-prox')) { proximaSt(); return; }
   const vt = ev.target.closest('.vt');
   if (vt) {
     const q = ST.fila[ST.pos]; if (!q || !ST.resp[kq(q)]) return;
+    if (vt.dataset.dominio) {
+      const key = q.materia + '|' + q.tema, old = TOPICOS[key] || {};
+      const ok = await salvarTopico({ materia: q.materia, tema: q.tema, grupo: old.grupo || grupoRoadmap(q.materia, q.tema), personalizado: !!old.personalizado, dominado: !old.dominado });
+      renderStamina();
+      if (!ok && $('st-aviso')) { const a = $('st-aviso'); a.hidden = false; a.textContent = 'A marcação ficou neste aparelho, mas não sincronizou com o banco.'; }
+      return;
+    }
     const antes = q.dificuldade;
     const dif = vt.dataset.v ? (q.dificuldade === vt.dataset.v ? null : vt.dataset.v) : q.dificuldade, sus = vt.dataset.s ? !q.suspeito : q.suspeito;
     ST.fila.forEach(x => { if (x.id === q.id) { x.dificuldade = dif; x.suspeito = sus; } });
@@ -1282,6 +1544,8 @@ function renderStDesempenho() {
       <p class="nota" id="sd-reset-msg" role="status"></p>
     </div></section>`;
   el.innerHTML = bandaSt('stamina-desempenho') + `<div class="pag">
+    ${performanceTabs('stamina')}
+    <div><span class="eyebrow">DESEMPENHO · STAMINA</span><h1 style="font-size:25px;margin-top:4px">Sua rotina de estudos.</h1></div>
     ${SD.msg ? `<p class="aviso ok" role="status">${esc(SD.msg)}</p>` : ''}
     <div><h2 style="font-size:22px;line-height:1.2">${esc(titulo)}</h2><p class="nota" style="margin-top:4px">${esc(comp)}</p></div>
     ${kpis}${prog}${pmCard}${fd}${simCard}${temasCard}
@@ -1329,7 +1593,7 @@ document.addEventListener('keydown', ev => {
 
 /* ============ Navegação ============ */
 const VIEWS = ['inicio', 'stamina', 'stamina-desempenho', 'simulado', 'prova', 'resultado', 'roadmap', 'desempenho'];
-const ABA_DA_VIEW = { inicio: 'inicio', stamina: 'stamina', 'stamina-desempenho': 'stamina', simulado: 'simulado', prova: 'simulado', resultado: 'simulado', roadmap: 'simulado', desempenho: 'simulado' };
+const ABA_DA_VIEW = { inicio: 'inicio', stamina: 'stamina', 'stamina-desempenho': 'desempenho', simulado: 'simulado', prova: 'simulado', resultado: 'simulado', roadmap: 'roadmap', desempenho: 'desempenho' };
 function mostrarView() {
   const v = VIEWS.includes(location.hash.slice(1)) ? location.hash.slice(1) : 'inicio';
   VIEWS.forEach(n => { $('v-' + n).hidden = n !== v; });
@@ -1355,7 +1619,7 @@ async function iniciar() {
     dados = local; MODO = 'navegador';
     try { MATERIAS = await local.materias(); } catch (e2) { $('v-inicio').innerHTML = '<div class="pag"><p class="aviso">Não consegui ler as questões. Se abriu o index.html direto do computador, publique na Vercel ou use um servidor local.</p></div>'; return; }
   }
-  await Promise.all([atualizarHist(), atualizarObj()]);
+  await Promise.all([atualizarHist(), atualizarObj(), atualizarRoadmap()]);
   mostrarView();
 }
 ROAD = projetar([]);
