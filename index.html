@@ -343,6 +343,7 @@ body[data-view=stamina]{background:light-dark(#fbf8f4,#100f0d)}
 :root{color-scheme:dark;--bg:#080b12;--card:#111722;--ink:#f2f5fb;--ink2:#c3ccda;--mute:#8f9caf;--rule:#273241;--blue:#91aaff;--band:#111a2a;--band-mute:#c1cce0;--blue-soft:#1a2844;--orange:#ffad5a;--orange-soft:#2b2016;--btn-blue:#7898ff;--btn-orange:#df8738;--band-st:#171d27;--red:#ff7082;--green:#5bd49b;--paper:#141a23;--sc:#7898ff;--se:#ff7082;--sn:#778398}
 body{background:var(--bg);display:flex;flex-direction:column;min-height:100vh}
 body[data-view=stamina]{background:var(--bg)}
+.site-shell{display:flex;flex:1 0 auto;flex-direction:column;width:100%;min-height:100vh}
 .app{max-width:1440px;padding:62px 28px 48px}
 .nav{position:fixed;left:0;right:0;top:0;bottom:auto;z-index:20;background:#0c111a;border-bottom:1px solid #293345;border-top:0;padding:10px 20px;box-shadow:0 8px 28px #0004}
 .nav-in{max-width:1384px;display:flex;align-items:center;gap:8px}
@@ -399,6 +400,7 @@ body[data-view=prova] .pv-top{background:rgba(17,26,42,.96);border-bottom:1px so
 .st-main{min-width:0}
 .st-main .pag{padding:0;max-width:none}
 .st-main .sel2{max-width:500px}
+.st-feedback{display:flex;flex-direction:column;gap:12px}
 .st-main .st-meta{padding:10px 14px;background:#121a25;border:1px solid #273241;border-radius:12px}
 .st-main .passos i{background:#26303e}
 .st-main .passos i.feito{background:#df8738}
@@ -462,12 +464,115 @@ body[data-view=prova] .pv-top{background:rgba(17,26,42,.96);border-bottom:1px so
 .pv-side-note{font-size:10px;color:#8e9caf;margin:10px 2px}
 .pv-side .pv-entregar-top{margin-top:8px}
 .pv-cart-btn{display:none}
+@media(min-width:851px){body[data-view=stamina]{height:100vh;overflow:hidden}body[data-view=stamina] .app{min-height:0;flex:1 1 0%;overflow:hidden;padding-top:18px;padding-bottom:18px}body[data-view=stamina] #v-stamina{height:100%;min-height:0}body[data-view=stamina] #v-stamina>.pag{height:100%;min-height:0;overflow:hidden}body[data-view=stamina] .st-layout{height:100%;min-height:0;align-items:stretch}body[data-view=stamina] .st-sidebar{height:100%;min-height:0;max-height:none;overflow-y:auto;overscroll-behavior:contain}body[data-view=stamina] .st-main{min-height:0;overflow-y:auto;scrollbar-width:none}body[data-view=stamina] .st-main::-webkit-scrollbar{display:none}}
+@media(min-width:851px) and (max-height:700px){body[data-view=stamina] .site-header .nav-in{min-height:48px}body[data-view=stamina] .nav a{min-height:34px;padding:0 9px;font-size:12px}body[data-view=stamina] .nav .ico{width:16px;height:16px}body[data-view=stamina] .site-footer-in{padding:9px 20px;font-size:10px}body[data-view=stamina] .app{padding:8px 18px}body[data-view=stamina] #v-stamina>.pag{padding:4px 8px 6px;gap:8px}body[data-view=stamina] .st-layout{grid-template-columns:minmax(190px,15.5vw) minmax(0,1fr);gap:12px}body[data-view=stamina] .st-sidebar{padding:10px}body[data-view=stamina] .st-sidebar h2{font-size:12px}body[data-view=stamina] .st-sidebar .hint{font-size:10px;margin-bottom:6px}body[data-view=stamina] .st-tree summary{padding:5px;font-size:11px}body[data-view=stamina] .st-tree .children{margin-left:7px;padding-left:6px}body[data-view=stamina] .st-tree button{padding:4px 6px 4px 10px;font-size:10px}body[data-view=stamina] .st-main{overflow-y:auto;scrollbar-width:none}body[data-view=stamina] .st-main .roadmap-head h1{font-size:21px!important;margin-top:0!important}body[data-view=stamina] .st-head .eyebrow{font-size:10px}body[data-view=stamina] .st-head .pill{font-size:10px;padding:2px 7px}body[data-view=stamina] .st-progress{gap:3px}body[data-view=stamina] .st-progress i{height:4px}body[data-view=stamina] .st-summary{padding:6px 10px;font-size:11px}body[data-view=stamina] .st-filters{gap:6px}body[data-view=stamina] .st-filters .campo{font-size:10px}body[data-view=stamina] .st-filters .campo select{min-height:34px;padding:0 7px;font-size:12px}body[data-view=stamina] .st-timer{min-height:22px;gap:6px;font-size:11px}body[data-view=stamina] .st-timer input{width:15px;height:15px}body[data-view=stamina] .st-status,body[data-view=stamina] .st-main>.nota{font-size:10px}body[data-view=stamina] .st-question{gap:7px}body[data-view=stamina] .st-question .st-tag{font-size:11px}body[data-view=stamina] .st-question .en{font-size:16px;line-height:1.25}body[data-view=stamina] .st-question .alts{gap:5px}body[data-view=stamina] .st-question .alt{min-height:36px;padding:5px 10px;gap:8px;font-size:13px;line-height:1.2}body[data-view=stamina] .st-question .alt .lt{width:24px;height:24px;font-size:11px}body[data-view=stamina] .st-feedback{gap:7px}body[data-view=stamina] .st-feedback .nota{font-size:10px}body[data-view=stamina] .st-feedback .btn{min-height:36px;padding:0 12px;font-size:12px}body[data-view=stamina] .st-feedback .exp2{gap:6px;padding:9px;font-size:12px;line-height:1.35}}
+@media(min-width:851px) and (min-resolution:1.4dppx) and (max-height:700px){body[data-view=stamina] .app{max-width:920px}body[data-view=stamina] .site-header .nav-in{min-height:48px}body[data-view=stamina] .nav-brand{font-size:11px!important}body[data-view=stamina] .nav a{font-size:10px;padding:0 7px}body[data-view=stamina] .nav .ico{width:14px;height:14px}body[data-view=stamina] .site-footer-in{font-size:9px}body[data-view=stamina] .st-layout{grid-template-columns:minmax(185px,15.5vw) minmax(0,1fr);gap:10px}body[data-view=stamina] .st-sidebar h2{font-size:11px}body[data-view=stamina] .st-sidebar .hint{font-size:9px}body[data-view=stamina] .st-tree summary{font-size:10px;padding:4px}body[data-view=stamina] .st-tree button{font-size:9px;padding:3px 5px 3px 8px}body[data-view=stamina] .st-main .roadmap-head h1{font-size:18px!important}body[data-view=stamina] .st-head .eyebrow{font-size:9px}body[data-view=stamina] .st-head .pill{font-size:9px}body[data-view=stamina] .st-summary{font-size:10px;padding:5px 8px}body[data-view=stamina] .st-filters .campo{font-size:9px}body[data-view=stamina] .st-filters .campo select{min-height:30px;font-size:11px}body[data-view=stamina] .st-timer{min-height:18px;font-size:10px}body[data-view=stamina] .st-question .st-tag{font-size:10px}body[data-view=stamina] .st-question .en{font-size:14px}body[data-view=stamina] .st-question .alt{min-height:34px;padding:4px 8px;font-size:11px}body[data-view=stamina] .st-question .alt .lt{width:21px;height:21px;font-size:10px}body[data-view=stamina] .st-question .nota,body[data-view=stamina] .st-status{font-size:9px}}
 @media(max-width:900px){.sim-blocks{grid-template-columns:1fr}.sim-subject{grid-template-columns:1fr}.exam-layout{grid-template-columns:1fr;padding:12px}.pv-cart-btn{display:block}.pv-side{position:static}.pv-side:not(.open) .pv-cart,.pv-side:not(.open) .pv-side-note,.pv-side:not(.open) .pv-entregar-top{display:none}.pv-side:not(.open){padding:12px}.pv-side:not(.open) .pv-side-head{margin:0}}
 @media(max-width:850px){.site-header{display:contents}.site-header .nav{position:fixed;left:0;right:0;top:auto;bottom:0;z-index:20;background:var(--card);border-top:1px solid var(--rule);border-bottom:0;padding:4px 8px calc(6px + env(safe-area-inset-bottom));box-shadow:none}.site-header .nav-in{width:100%;max-width:680px;min-height:0;margin:0 auto;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;overflow:visible}.nav-brand{display:none!important}.nav a{display:flex;flex-direction:column;flex:none;align-items:center;justify-content:center;gap:2px;min-height:54px;padding:0 4px;border-radius:0;font-size:12px}.nav .ico{width:20px;height:20px}.site-footer{display:none}.app{max-width:680px;min-height:100vh;flex:0 0 auto;padding:12px 12px calc(84px + env(safe-area-inset-bottom))}body[data-view=prova] .app{padding:0 12px 30px}.pag{padding:20px 12px 30px}.st-layout{grid-template-columns:1fr}.st-sidebar{position:static;max-height:350px;overflow:auto}.roadmap-subjects{width:100%}.topic-list{padding-left:15px}}
 @media(max-width:540px){.site-footer-in{flex-direction:column;align-items:flex-start}.nav-in{justify-content:space-around}.nav a{font-size:11px;min-height:52px}.kpis{grid-template-columns:repeat(3,minmax(0,1fr))}.kpi{padding:9px}.kpi b{font-size:22px}}
+@media(min-width:851px){
+  body{overflow-y:auto}
+  .site-shell .site-header .nav a{min-height:34px;padding:0 8px;font-size:12px;border-radius:0}
+  .site-shell .nav-brand{font-size:12px!important}
+  .site-shell .nav .ico{width:15px;height:15px}
+  .site-shell .site-header .nav-in{min-height:52px}
+  .site-shell .site-footer-in{padding:9px 20px;font-size:10px}
+  .site-shell,.site-shell *,.site-shell *::before,.site-shell *::after{border-radius:0!important}
+  .app.web-density{max-width:1800px;min-height:0;overflow:visible;padding:18px 28px 28px;font-size:14px}
+  .web-density .pag{max-width:none;padding:12px 8px 18px;gap:10px}
+  .web-density .eyebrow{font-size:12px}
+  .web-density .nota{font-size:13px}
+  .web-density .pag h1{font-size:24px!important}
+  .web-density .btn{min-height:40px;padding-left:14px;padding-right:14px;font-size:14px}
+  .web-density .card{padding:14px 16px}
+  .web-density .alt{min-height:44px;padding:7px 12px;font-size:14px}
+  .web-density .oq .en{font-size:17px;line-height:1.35}
+  .web-density .sim-hero .t b{font-size:20px}
+  .web-density .bloco-cab .t b{font-size:16px}
+  .web-density .chip-m{min-height:38px;font-size:13px}
+  .web-density .pv-item p{font-size:16px}
+  .web-density .perf-tabs a{padding:8px 14px;font-size:12px}
+  .web-density .kpi b{font-size:24px}
+  .web-density,.web-density *,.web-density *::before,.web-density *::after{border-radius:0!important}
+  .web-density .graf{height:105px;margin-top:6px}
+  .web-density .graf .colunas{right:58px;gap:5px}
+  .web-density .roadmap-subjects{gap:5px;padding:0 0 4px}
+  .web-density .roadmap-subjects button{padding:6px 9px;font-size:12px}
+  .web-density .topic-group{padding:10px}
+  .web-density .topic-row{min-height:38px;padding:5px 8px}
+  .web-density .kpis{gap:6px}
+  .web-density .kpi{padding:8px 10px}
+  .web-density .st-question{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(300px,.85fr);grid-template-areas:"prompt feedback";align-items:start;align-content:start;column-gap:18px;row-gap:8px}
+  .web-density .st-prompt{grid-area:prompt;display:flex;flex-direction:column;gap:8px;min-width:0}
+  .web-density .st-question .st-feedback{grid-area:feedback;min-width:0;min-height:clamp(340px,48vh,480px)}
+  .web-density .st-prompt .alt{min-height:38px;padding:5px 10px}
+  .web-density .st-prompt .alts{gap:6px}
+  .web-density .st-question .exp2{padding:12px;gap:7px;font-size:14px;line-height:1.4}
+  .web-density .st-question .exp2 .res{font-size:16px}
+  .web-density .st-question .vote{display:flex;flex-wrap:wrap;gap:6px}
+  .web-density .st-question .vote .vt{min-height:34px;padding:0 9px;font-size:12px}
+  .web-density .st-question .st-feedback>.btn{min-height:38px}
+  body[data-view=stamina]{height:auto;min-height:100vh;overflow-y:auto}
+  body[data-view=stamina] .app.web-density{max-width:1800px;min-height:0;flex:1 0 auto;overflow:visible;padding:18px 28px 28px}
+  body[data-view=stamina] #v-stamina,
+  body[data-view=stamina] #v-stamina>.pag{height:auto;min-height:0;overflow:visible}
+  body[data-view=stamina] .st-layout{height:auto;min-height:0;align-items:start;grid-template-columns:290px minmax(0,1fr);gap:18px}
+  body[data-view=stamina] .st-layout{margin-top:-18px}
+  body[data-view=stamina] .st-sidebar{height:auto;max-height:calc(100vh - 106px);overflow-y:auto;position:sticky;top:64px}
+  body[data-view=stamina] .st-main{min-height:0;overflow:visible;scrollbar-width:auto}
+  body[data-view=stamina] .st-progress{gap:2px}
+  body[data-view=stamina] .st-progress{width:calc(57.5% - 10.35px)}
+  body[data-view=stamina] .st-progress i{height:3px}
+  body[data-view=stamina] .st-head,
+  body[data-view=stamina] .st-summary{width:calc(57.5% - 10.35px)}
+  body[data-view=stamina] .st-summary{padding:5px 8px;font-size:10px;gap:4px 8px}
+  body[data-view=stamina] .st-head{flex-wrap:nowrap;align-items:baseline;gap:8px}
+  body[data-view=stamina] .st-head>div{min-width:0}
+  body[data-view=stamina] .st-head .pill{flex:none}
+  body[data-view=stamina] .st-question:has(.exp2) .st-feedback{margin-top:-54px}
+  body[data-view=stamina] .st-question .exp2{max-height:min(480px,calc(100vh - 250px));min-height:220px;overflow-y:auto;overscroll-behavior:contain;scrollbar-gutter:stable;scrollbar-width:thin;scrollbar-color:#65748a #111722}
+}
+@media(min-width:851px) and (min-resolution:1.4dppx) and (max-height:700px){
+  .site-shell .site-header .nav a{font-size:10px;padding:0 7px;min-height:32px}
+  .site-shell .nav-brand{font-size:11px!important}
+  .site-shell .site-header .nav-in{min-height:48px}
+  .site-shell .site-footer-in{font-size:9px;padding:7px 20px}
+  .web-density .pag{padding:8px 6px 12px;gap:7px}
+  body[data-view=stamina] .st-progress,
+  body[data-view=stamina] .st-head,
+  body[data-view=stamina] .st-summary{width:calc(57.5% - 4.6px)}
+  .web-density .card,.web-density .kpi{padding:10px}
+  .web-density .kpi span,.web-density .campo,.web-density .roadmap-progress,.web-density .topic-row,.web-density .add-topic{font-size:9px}
+  .web-density .topic-group h2,.web-density .roadmap-head h2,.web-density .card h2{font-size:12px}
+  .web-density .sim-blocks h2{font-size:12px}
+  .web-density .sim-blocks p,.web-density .sim-subject p{font-size:10px}
+  .web-density .sim-subject select,.web-density .campo select{min-height:30px;font-size:11px}
+  .web-density .st-question{grid-template-columns:minmax(0,1.15fr) minmax(260px,.85fr);column-gap:12px;row-gap:6px}
+  body[data-view=stamina] .st-question{column-gap:8px}
+  body[data-view=stamina] .st-prompt{gap:6px}
+  body[data-view=stamina] .st-question:has(.exp2) .st-feedback{margin-top:-132px}
+  .web-density .st-question .st-feedback{min-height:clamp(300px,48vh,420px)}
+  .web-density .st-question .exp2{max-height:min(420px,calc(100vh - 220px));min-height:190px;padding:9px;font-size:11px;line-height:1.35}
+  .web-density .st-question .exp2 .res{font-size:13px}
+  .web-density .st-question .vote .vt{min-height:30px;padding:0 6px;font-size:10px}
+  .web-density .eyebrow,.web-density .nota{font-size:9px}
+  .web-density .pag h1{font-size:18px!important}
+  .web-density .btn{min-height:36px;font-size:12px}
+  .web-density .alt{min-height:34px;padding:4px 8px;font-size:11px}
+  .web-density .oq .en{font-size:14px;line-height:1.25}
+  .web-density .bloco-cab{min-height:46px;padding:8px 10px}
+  .web-density .bloco-cab .t b{font-size:12px}
+  .web-density .bloco-cab .t span{font-size:10px}
+  .web-density .chip-m{min-height:32px;font-size:11px}
+  .web-density .sim-hero{min-height:110px;padding:16px 18px}
+  .web-density .sim-hero .t b{font-size:15px}
+  .web-density .pv-item p{font-size:13px}
+  .web-density .perf-tabs a{padding:6px 10px;font-size:10px}
+}
 </style>
 </head>
 <body data-view="inicio">
+<div class="site-shell">
   <header class="site-header">
     <nav class="nav" aria-label="Principal">
       <div class="nav-in">
@@ -479,7 +584,7 @@ body[data-view=prova] .pv-top{background:rgba(17,26,42,.96);border-bottom:1px so
       </div>
     </nav>
   </header>
-  <div class="app">
+  <div class="app web-density">
   <section id="v-inicio" class="view" aria-label="Início"></section>
   <section id="v-stamina" class="view" aria-label="Stamina diária" hidden></section>
   <section id="v-stamina-desempenho" class="view" aria-label="Desempenho da Stamina" hidden></section>
@@ -492,6 +597,7 @@ body[data-view=prova] .pv-top{background:rgba(17,26,42,.96);border-bottom:1px so
   <footer class="site-footer">
     <div class="site-footer-in"><span><strong>PRF</strong> / estudo</span><span>Stamina | Desempenho | Simulado | Roadmap</span></div>
   </footer>
+</div>
 
 <script>
 {
@@ -1386,7 +1492,7 @@ function renderStamina(foco) {
   const opt = (v, rot, atual) => `<option value="${esc(v)}"${atual === v ? ' selected' : ''}>${esc(rot)}</option>`;
   const selM = `<label class="campo"><span>Matéria</span><select id="st-materia">${ms.map(s => opt(s, `${curto(s)} (${OBJ.temas.filter(t => t.materia === s).reduce((n, t) => n + t.total, 0)})`, ST.materia)).join('')}${opt('todas', 'Todas misturadas', ST.materia)}</select></label>`;
   const selT = `<label class="campo"><span>Tema</span><select id="st-tema">${opt('todos', 'Todos os temas', ST.tema)}${ST.materia === 'todas' ? '' : temas.map(t => opt(t.tema, t.tema, ST.tema)).join('')}${opt('erros', `Meus erros (${nErr})`, ST.tema)}${opt('dificeis', `Difíceis (${nDif})`, ST.tema)}</select></label>`;
-  const tempo = `<label class="chk-mini"><input type="checkbox" id="st-tempo"${TEMPO_LIGADO ? ' checked' : ''}> 10 segundos por pergunta (sem resposta, pula)</label>`;
+  const tempo = `<label class="chk-mini st-timer"><input type="checkbox" id="st-tempo"${TEMPO_LIGADO ? ' checked' : ''}> 10 segundos por pergunta (sem resposta, pula)</label>`;
   let corpo;
   if (foco === 'carregando') corpo = '<p class="aviso">Carregando…</p>';
   else if (ST.erro) corpo = `<p class="aviso">Não consegui carregar as perguntas (${esc(ST.erro)}).</p>`;
@@ -1408,16 +1514,16 @@ function renderStamina(foco) {
       <button class="btn laranja largo" id="st-prox" style="min-height:50px">Próxima</button>` : '<p class="nota">Toque na alternativa. A correção aparece na hora. No teclado: A a D e Enter.</p>';
     const tag = `${q._rev ? '<b>Revisão</b> · ' : ''}${ST.materia === 'todas' ? esc(curto(q.materia)) + ' · ' : ''}${esc(q.tema)}`;
     const barra = !r && TEMPO_LIGADO ? '<div class="cron" aria-hidden="true"><i id="st-cron"></i></div>' : '';
-    corpo = `<article class="oq" data-id="${esc(q.id)}"><span class="st-tag">${tag}</span>${barra}<p class="en" id="st-en" tabindex="-1">${esc(q.enunciado)}</p><div class="alts" role="group" aria-label="Alternativas">${alts}</div><div aria-live="polite" style="display:flex;flex-direction:column;gap:12px">${depois}</div></article>`;
+    corpo = `<article class="oq st-question" data-id="${esc(q.id)}"><div class="st-prompt"><span class="st-tag">${tag}</span>${barra}<p class="en" id="st-en" tabindex="-1">${esc(q.enunciado)}</p><div class="alts" role="group" aria-label="Alternativas">${alts}</div>${r ? '' : '<p class="nota st-instruction">Toque na alternativa. A correção aparece na hora. No teclado: A a D e Enter.</p>'}</div><div class="st-feedback" aria-live="polite">${r ? depois : ''}</div></article>`;
   }
   const seq = sequencia();
   el.innerHTML = bandaSt('stamina') + `<div class="pag"><div class="st-layout">
     <aside class="st-sidebar"><h2>Matérias e pastas</h2><p class="hint">Escolha um tema para começar a treinar.</p><div class="st-tree">${renderStTree()}</div></aside>
-    <main class="st-main"><div class="roadmap-head"><div><span class="eyebrow">STAMINA DIÁRIA</span><h1 style="font-size:25px;margin-top:4px">Treino rápido</h1></div><span class="pill">${seq ? plural(seq, 'dia seguido', 'dias seguidos') : 'meta de 10 por dia'}</span></div>
-    <div class="passos" role="img" aria-label="Meta de hoje: ${Math.min(hn, META_STAMINA)} de ${META_STAMINA}">${passos}</div>
-    <div class="st-meta"><span>${meta}</span><span>${sessao}</span></div>
-    <div class="sel2">${selM}${selT}</div>${tempo}
-    <p class="nota" id="st-aviso" role="status"${ST.aviso ? '' : ' hidden'}>${esc(ST.aviso)}</p>${corpo}</main>
+    <main class="st-main"><div class="roadmap-head st-head"><div><span class="eyebrow">STAMINA DIÁRIA</span><h1 style="font-size:25px;margin-top:4px">Treino rápido</h1></div><span class="pill">${seq ? plural(seq, 'dia seguido', 'dias seguidos') : 'meta de 10 por dia'}</span></div>
+    <div class="passos st-progress" role="img" aria-label="Meta de hoje: ${Math.min(hn, META_STAMINA)} de ${META_STAMINA}">${passos}</div>
+    <div class="st-meta st-summary"><span>${meta}</span><span>${sessao}</span></div>
+    <div class="sel2 st-filters">${selM}${selT}</div>${tempo}
+    <p class="nota st-status" id="st-aviso" role="status"${ST.aviso ? '' : ' hidden'}>${esc(ST.aviso)}</p>${corpo}</main>
   </div></div>`;
   ST.aviso = '';
   if (foco === 'en' && $('st-en')) $('st-en').focus({ preventScroll: true });
@@ -1445,6 +1551,18 @@ function proximaSt() {
   renderStamina(ST.pos < ST.fila.length ? 'en' : null); scrollTo(0, 0);
 }
 $('v-stamina').addEventListener('click', async ev => {
+  const resumo = ev.target.closest('.st-tree details > summary');
+  if (resumo) {
+    const pasta = resumo.parentElement;
+    if (!pasta.open) {
+      for (const irma of pasta.parentElement.children) {
+        if (irma === pasta || !(irma instanceof HTMLDetailsElement)) continue;
+        irma.open = false;
+        irma.querySelectorAll('details[open]').forEach(filha => { filha.open = false; });
+      }
+    }
+    return;
+  }
   const pasta = ev.target.closest('[data-st-materia]');
   if (pasta) { abrirStamina(pasta.dataset.stMateria, pasta.dataset.stTema); return; }
   const b = ev.target.closest('.alt'); if (b && !b.disabled) { responderSt(b.dataset.l); return; }
