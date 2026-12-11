@@ -341,7 +341,7 @@ body[data-view=stamina]{background:light-dark(#fbf8f4,#100f0d)}
 
 /* Modernização dark: navegação superior e superfícies consistentes. */
 :root{color-scheme:dark;--bg:#080b12;--card:#111722;--ink:#f2f5fb;--ink2:#c3ccda;--mute:#8f9caf;--rule:#273241;--blue:#91aaff;--band:#111a2a;--band-mute:#c1cce0;--blue-soft:#1a2844;--orange:#ffad5a;--orange-soft:#2b2016;--btn-blue:#7898ff;--btn-orange:#df8738;--band-st:#171d27;--red:#ff7082;--green:#5bd49b;--paper:#141a23;--sc:#7898ff;--se:#ff7082;--sn:#778398}
-body{background:var(--bg)}
+body{background:var(--bg);display:flex;flex-direction:column;min-height:100vh}
 body[data-view=stamina]{background:var(--bg)}
 .app{max-width:1440px;padding:62px 28px 48px}
 .nav{position:fixed;left:0;right:0;top:0;bottom:auto;z-index:20;background:#0c111a;border-bottom:1px solid #293345;border-top:0;padding:10px 20px;box-shadow:0 8px 28px #0004}
@@ -354,6 +354,14 @@ body[data-view=stamina]{background:var(--bg)}
 .nav a[data-v=desempenho][aria-current=page],.nav a[data-v=roadmap][aria-current=page]{background:#1c2b4a;color:#c3d2ff}
 .nav a[data-v=simulado][aria-current=page]{background:#1c2b4a;color:#c3d2ff}
 .nav .ico{width:18px;height:18px}
+.site-header{width:100%;background:#0c111a;border-bottom:1px solid #293345}
+.site-header .nav{position:static;z-index:auto;background:transparent;border:0;box-shadow:none;padding:0 28px}
+.site-header .nav-in{width:100%;min-height:72px;margin:0 auto}
+.app{width:100%;max-width:1440px;min-height:0;flex:1 0 auto;margin:0 auto;padding:28px 28px 36px}
+.site-footer{width:100%;margin-top:auto;background:#0c111a;border-top:1px solid #293345;color:#8f9caf}
+.site-footer-in{max-width:1440px;margin:0 auto;padding:16px 28px;display:flex;justify-content:space-between;align-items:center;gap:16px;font-size:12px}
+.site-footer-in strong{color:#91aaff}
+body[data-view=prova] .site-header,body[data-view=prova] .site-footer{display:none}
 .pag{max-width:1384px;margin:0 auto;padding:28px 24px 40px;gap:18px}
 .banda{background:transparent;padding:26px 24px 0;color:var(--ink)}
 .banda h1{font-size:28px}
@@ -375,7 +383,7 @@ body[data-view=stamina]{background:var(--bg)}
 body[data-view=prova] .app{padding:0 24px 36px}
 body[data-view=prova] .pv-top{background:rgba(17,26,42,.96);border-bottom:1px solid #2a3850}
 .st-layout{display:grid;grid-template-columns:290px minmax(0,1fr);gap:18px;align-items:start}
-.st-sidebar{background:#101722;border:1px solid #2b3545;border-radius:18px;padding:16px;max-height:calc(100vh - 115px);overflow:auto;position:sticky;top:76px}
+.st-sidebar{background:#101722;border:1px solid #2b3545;border-radius:18px;padding:16px;max-height:none;overflow:visible;position:static}
 .st-sidebar h2{font-size:14px;margin:0 0 4px}
 .st-sidebar .hint{font-size:11px;color:var(--mute);margin:0 0 12px}
 .st-tree details{margin:0 0 2px}
@@ -434,8 +442,9 @@ body[data-view=prova] .pv-top{background:rgba(17,26,42,.96);border-bottom:1px so
 .sim-hero .t b{font-size:23px}
 .sim-hero .eyebrow{color:#b4c4ec}
 .sim-hero .btn{min-height:52px}
-.sim-blocks{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:10px}
-.sim-blocks .bloco{min-width:0}
+.sim-blocks{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));align-items:stretch;gap:12px;margin-top:10px}
+.sim-blocks .bloco{min-width:0;height:100%;display:flex;flex-direction:column}
+.sim-blocks .bloco-corpo{flex:1}
 .sim-subject{display:grid;grid-template-columns:minmax(180px,1fr) minmax(220px,360px) auto;align-items:center;gap:12px}
 .sim-subject p{margin:3px 0 0}
 .sim-subject select{min-height:44px;border:1px solid #303d4f;border-radius:10px;background:#111925;color:#f2f5fb;padding:0 11px;font:inherit}
@@ -454,12 +463,23 @@ body[data-view=prova] .pv-top{background:rgba(17,26,42,.96);border-bottom:1px so
 .pv-side .pv-entregar-top{margin-top:8px}
 .pv-cart-btn{display:none}
 @media(max-width:900px){.sim-blocks{grid-template-columns:1fr}.sim-subject{grid-template-columns:1fr}.exam-layout{grid-template-columns:1fr;padding:12px}.pv-cart-btn{display:block}.pv-side{position:static}.pv-side:not(.open) .pv-cart,.pv-side:not(.open) .pv-side-note,.pv-side:not(.open) .pv-entregar-top{display:none}.pv-side:not(.open){padding:12px}.pv-side:not(.open) .pv-side-head{margin:0}}
-@media(max-width:850px){.app{padding:62px 12px 30px}body[data-view=prova] .app{padding:0 12px 30px}.pag{padding:20px 12px 30px}.st-layout{grid-template-columns:1fr}.st-sidebar{position:static;max-height:350px}.nav{padding:8px 10px}.nav-in{overflow-x:auto;gap:4px}.nav-brand{margin-right:10px!important;white-space:nowrap}.nav a{flex:none;padding:0 10px}.roadmap-subjects{width:100%}.topic-list{padding-left:15px}}
-@media(max-width:540px){.nav-brand{display:none!important}.nav-in{justify-content:space-around}.nav a{font-size:12px;min-height:40px}.nav a .ico{display:none}.kpis{grid-template-columns:repeat(3,minmax(0,1fr))}.kpi{padding:9px}.kpi b{font-size:22px}}
+@media(max-width:850px){.site-header{display:contents}.site-header .nav{position:fixed;left:0;right:0;top:auto;bottom:0;z-index:20;background:var(--card);border-top:1px solid var(--rule);border-bottom:0;padding:4px 8px calc(6px + env(safe-area-inset-bottom));box-shadow:none}.site-header .nav-in{width:100%;max-width:680px;min-height:0;margin:0 auto;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;overflow:visible}.nav-brand{display:none!important}.nav a{display:flex;flex-direction:column;flex:none;align-items:center;justify-content:center;gap:2px;min-height:54px;padding:0 4px;border-radius:0;font-size:12px}.nav .ico{width:20px;height:20px}.site-footer{display:none}.app{max-width:680px;min-height:100vh;flex:0 0 auto;padding:12px 12px calc(84px + env(safe-area-inset-bottom))}body[data-view=prova] .app{padding:0 12px 30px}.pag{padding:20px 12px 30px}.st-layout{grid-template-columns:1fr}.st-sidebar{position:static;max-height:350px;overflow:auto}.roadmap-subjects{width:100%}.topic-list{padding-left:15px}}
+@media(max-width:540px){.site-footer-in{flex-direction:column;align-items:flex-start}.nav-in{justify-content:space-around}.nav a{font-size:11px;min-height:52px}.kpis{grid-template-columns:repeat(3,minmax(0,1fr))}.kpi{padding:9px}.kpi b{font-size:22px}}
 </style>
 </head>
 <body data-view="inicio">
-<div class="app">
+  <header class="site-header">
+    <nav class="nav" aria-label="Principal">
+      <div class="nav-in">
+        <a class="nav-brand" href="#inicio"><strong>PRF</strong> / estudo</a>
+        <a href="#stamina" data-v="stamina"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M13 2 4 14h7l-1 8 9-12h-7l1-8z"/></svg>Stamina</a>
+        <a href="#stamina-desempenho" data-v="desempenho"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3v18h18"/><path d="m7 14 4-4 3 3 6-7"/></svg>Desempenho</a>
+        <a href="#simulado" data-v="simulado"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 4h6v3H9z"/><path d="M9 5H6v16h12V5h-3"/><path d="m9 14 2 2 4-4"/></svg>Simulado</a>
+        <a href="#roadmap" data-v="roadmap"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 19V5m0 14h16"/><path d="m7 15 4-4 3 3 6-7"/></svg>Roadmap</a>
+      </div>
+    </nav>
+  </header>
+  <div class="app">
   <section id="v-inicio" class="view" aria-label="Início"></section>
   <section id="v-stamina" class="view" aria-label="Stamina diária" hidden></section>
   <section id="v-stamina-desempenho" class="view" aria-label="Desempenho da Stamina" hidden></section>
@@ -468,16 +488,10 @@ body[data-view=prova] .pv-top{background:rgba(17,26,42,.96);border-bottom:1px so
   <section id="v-resultado" class="view" aria-label="Resultado do simulado" hidden></section>
   <section id="v-roadmap" class="view" aria-label="Roadmap" hidden></section>
   <section id="v-desempenho" class="view" aria-label="Desempenho" hidden></section>
-</div>
-<nav class="nav" aria-label="Principal">
-  <div class="nav-in">
-    <a class="nav-brand" href="#inicio"><strong>PRF</strong> / estudo</a>
-    <a href="#stamina" data-v="stamina"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M13 2 4 14h7l-1 8 9-12h-7l1-8z"/></svg>Stamina</a>
-    <a href="#stamina-desempenho" data-v="desempenho"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3v18h18"/><path d="m7 14 4-4 3 3 6-7"/></svg>Desempenho</a>
-    <a href="#simulado" data-v="simulado"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 4h6v3H9z"/><path d="M9 5H6v16h12V5h-3"/><path d="m9 14 2 2 4-4"/></svg>Simulado</a>
-    <a href="#roadmap" data-v="roadmap"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 19V5m0 14h16"/><path d="m7 15 4-4 3 3 6-7"/></svg>Roadmap</a>
   </div>
-</nav>
+  <footer class="site-footer">
+    <div class="site-footer-in"><span><strong>PRF</strong> / estudo</span><span>Stamina | Desempenho | Simulado | Roadmap</span></div>
+  </footer>
 
 <script>
 {
@@ -885,7 +899,7 @@ function renderInicio() {
 }
 
 /* ============ Simulado: Resolver ============ */
-const SV = { aberto: 'I', msg: '' };
+const SV = { abertos: new Set(['I', 'II', 'III']), msg: '' };
 function banda(ativo) {
   return '';
 }
@@ -894,7 +908,7 @@ function renderSimulado() {
   const erros = MATERIAS.reduce((s, m) => s + (m.erradas_agora || 0), 0);
   const rasc = PR ? `<div class="card rascunho" id="rascunho"><b>Simulado em andamento: ${esc(PR.titulo)}</b><span class="nota">${Object.keys(PR.resp).length} de ${PR.itens.length} respondidos.${SV.msg ? ' ' + esc(SV.msg) : ''}</span><div class="acts"><a class="btn laranja" href="#prova">Continuar</a><button class="btn cinza" data-acao="descartar">Descartar</button></div></div>` : '';
   const blocos = BLOCOS.map(B => {
-    const b = R.blocos[B.id], aberto = SV.aberto === B.id;
+    const b = R.blocos[B.id], aberto = SV.abertos.has(B.id);
     const ms = R.mats.filter(m => m.bloco === B.id);
     const chips = ms.map(m => { const meta = B.meta / B.itens, t = m.taxa; return `<button class="chip-m" data-prova="materia" data-alvo="${m.slug}"><span>${esc(curto(m.slug))}</span><small class="${t !== null && t < meta - .2 ? 'fraco' : ''}">${t === null ? '—' : pct(t) + '%'}</small></button>`; }).join('');
     const fpm = fracosPorMateria(), focoB = ORDEM.filter(m => BLOCO_DE[m] === B.id && fpm[m]);
@@ -916,7 +930,7 @@ function renderSimulado() {
   SV.msg = '';
 }
 $('v-simulado').addEventListener('click', ev => {
-  const cab = ev.target.closest('[data-bloco]'); if (cab) { SV.aberto = SV.aberto === cab.dataset.bloco ? null : cab.dataset.bloco; renderSimulado(); const n = document.querySelector(`[data-bloco="${cab.dataset.bloco}"]`); if (n) n.focus(); return; }
+  const cab = ev.target.closest('[data-bloco]'); if (cab) { SV.abertos.has(cab.dataset.bloco) ? SV.abertos.delete(cab.dataset.bloco) : SV.abertos.add(cab.dataset.bloco); renderSimulado(); const n = document.querySelector(`[data-bloco="${cab.dataset.bloco}"]`); if (n) n.focus(); return; }
   const d = ev.target.closest('[data-acao=descartar]'); if (d) { PR = null; apagar(PR_KEY); SV.msg = ''; renderSimulado(); return; }
 });
 document.addEventListener('click', ev => {
