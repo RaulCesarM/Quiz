@@ -341,10 +341,10 @@ body[data-view=stamina]{background:light-dark(#fbf8f4,#100f0d)}
 
 /* Modernização dark: navegação superior e superfícies consistentes. */
 :root{color-scheme:dark;--bg:#080b12;--card:#111722;--ink:#f2f5fb;--ink2:#c3ccda;--mute:#8f9caf;--rule:#273241;--blue:#91aaff;--band:#111a2a;--band-mute:#c1cce0;--blue-soft:#1a2844;--orange:#ffad5a;--orange-soft:#2b2016;--btn-blue:#7898ff;--btn-orange:#df8738;--band-st:#171d27;--red:#ff7082;--green:#5bd49b;--paper:#141a23;--sc:#7898ff;--se:#ff7082;--sn:#778398}
-body{background:radial-gradient(ellipse at 50% -25%,#192746 0,transparent 48%),var(--bg)}
-body[data-view=stamina]{background:radial-gradient(ellipse at 50% -25%,#192746 0,transparent 48%),var(--bg)}
+body{background:var(--bg)}
+body[data-view=stamina]{background:var(--bg)}
 .app{max-width:1440px;padding:62px 28px 48px}
-.nav{position:fixed;left:0;right:0;top:0;z-index:20;background:rgba(12,17,26,.94);backdrop-filter:blur(16px);border-bottom:1px solid #293345;border-top:0;padding:10px 20px;box-shadow:0 8px 28px #0004}
+.nav{position:fixed;left:0;right:0;top:0;bottom:auto;z-index:20;background:#0c111a;border-bottom:1px solid #293345;border-top:0;padding:10px 20px;box-shadow:0 8px 28px #0004}
 .nav-in{max-width:1384px;display:flex;align-items:center;gap:8px}
 .nav-brand{margin-right:auto!important;color:#f2f5fb!important;font:700 17px/1 'IBM Plex Sans Condensed',sans-serif!important;letter-spacing:.01em}
 .nav-brand strong{color:var(--blue)}
