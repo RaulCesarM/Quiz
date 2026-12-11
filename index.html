@@ -569,6 +569,8 @@ body[data-view=prova] .pv-top{background:rgba(17,26,42,.96);border-bottom:1px so
   .web-density .pv-item p{font-size:13px}
   .web-density .perf-tabs a{padding:6px 10px;font-size:10px}
 }
+@media(max-width:850px){body[data-view=stamina] .st-sidebar{display:none}body[data-view=stamina] .st-layout{display:block}body[data-view=stamina] .st-subject-nav{display:flex;gap:6px;overflow-x:auto;overscroll-behavior-x:contain;scrollbar-width:none;margin:0 0 12px;padding:2px 0 8px;white-space:nowrap}body[data-view=stamina] .st-subject-nav::-webkit-scrollbar{display:none}body[data-view=stamina] .st-subject-nav button{flex:0 0 auto;min-height:36px;padding:0 12px;border:1px solid #2b3545;border-radius:0;background:#101722;color:#aeb9c9;font-family:inherit;font-size:13px;font-weight:600}body[data-view=stamina] .st-subject-nav button[aria-current=page]{background:#392818;border-color:#8e5522;color:#ffb15d}body[data-view=stamina] .st-filters #st-materia{display:none}body[data-view=stamina] .st-filters .campo:first-child{display:none}}
+@media(min-width:851px){.st-subject-nav{display:none}}
 </style>
 </head>
 <body data-view="inicio">
@@ -1492,6 +1494,7 @@ function renderStamina(foco) {
   const opt = (v, rot, atual) => `<option value="${esc(v)}"${atual === v ? ' selected' : ''}>${esc(rot)}</option>`;
   const selM = `<label class="campo"><span>Matéria</span><select id="st-materia">${ms.map(s => opt(s, `${curto(s)} (${OBJ.temas.filter(t => t.materia === s).reduce((n, t) => n + t.total, 0)})`, ST.materia)).join('')}${opt('todas', 'Todas misturadas', ST.materia)}</select></label>`;
   const selT = `<label class="campo"><span>Tema</span><select id="st-tema">${opt('todos', 'Todos os temas', ST.tema)}${ST.materia === 'todas' ? '' : temas.map(t => opt(t.tema, t.tema, ST.tema)).join('')}${opt('erros', `Meus erros (${nErr})`, ST.tema)}${opt('dificeis', `Difíceis (${nDif})`, ST.tema)}</select></label>`;
+  const menuMaterias = `<nav class="st-subject-nav" aria-label="Matérias da Stamina">${ms.map(s => `<button type="button" data-st-subject="${esc(s)}" aria-current="${ST.materia === s ? 'page' : 'false'}">${esc(curto(s))}</button>`).join('')}</nav>`;
   const tempo = `<label class="chk-mini st-timer"><input type="checkbox" id="st-tempo"${TEMPO_LIGADO ? ' checked' : ''}> 10 segundos por pergunta (sem resposta, pula)</label>`;
   let corpo;
   if (foco === 'carregando') corpo = '<p class="aviso">Carregando…</p>';
@@ -1517,7 +1520,7 @@ function renderStamina(foco) {
     corpo = `<article class="oq st-question" data-id="${esc(q.id)}"><div class="st-prompt"><span class="st-tag">${tag}</span>${barra}<p class="en" id="st-en" tabindex="-1">${esc(q.enunciado)}</p><div class="alts" role="group" aria-label="Alternativas">${alts}</div>${r ? '' : '<p class="nota st-instruction">Toque na alternativa. A correção aparece na hora. No teclado: A a D e Enter.</p>'}</div><div class="st-feedback" aria-live="polite">${r ? depois : ''}</div></article>`;
   }
   const seq = sequencia();
-  el.innerHTML = bandaSt('stamina') + `<div class="pag"><div class="st-layout">
+  el.innerHTML = bandaSt('stamina') + `<div class="pag">${menuMaterias}<div class="st-layout">
     <aside class="st-sidebar"><h2>Matérias e pastas</h2><p class="hint">Escolha um tema para começar a treinar.</p><div class="st-tree">${renderStTree()}</div></aside>
     <main class="st-main"><div class="roadmap-head st-head"><div><span class="eyebrow">STAMINA DIÁRIA</span><h1 style="font-size:25px;margin-top:4px">Treino rápido</h1></div><span class="pill">${seq ? plural(seq, 'dia seguido', 'dias seguidos') : 'meta de 10 por dia'}</span></div>
     <div class="passos st-progress" role="img" aria-label="Meta de hoje: ${Math.min(hn, META_STAMINA)} de ${META_STAMINA}">${passos}</div>
@@ -1551,6 +1554,8 @@ function proximaSt() {
   renderStamina(ST.pos < ST.fila.length ? 'en' : null); scrollTo(0, 0);
 }
 $('v-stamina').addEventListener('click', async ev => {
+  const materiaNav = ev.target.closest('[data-st-subject]');
+  if (materiaNav) { abrirStamina(materiaNav.dataset.stSubject, 'todos'); return; }
   const resumo = ev.target.closest('.st-tree details > summary');
   if (resumo) {
     const pasta = resumo.parentElement;
