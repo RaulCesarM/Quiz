@@ -392,8 +392,8 @@ body[data-view=prova] .pv-top{background:rgba(17,26,42,.96);border-bottom:1px so
 .st-tree summary{display:flex;align-items:center;gap:3px}
 .st-tree .st-count{margin-left:auto;color:var(--mute);font-size:11px;font-weight:400;white-space:nowrap}
 .st-tree summary::-webkit-details-marker{display:none}
-.st-tree summary:before{content:'›';display:inline-block;width:17px;color:#8492a7;font-size:17px;vertical-align:-1px}
-.st-tree details[open]>summary:before{content:'⌄'}
+.st-tree summary:before{content:'📁';display:inline-block;width:17px;flex:0 0 17px;font-size:12px;vertical-align:-1px}
+.st-tree details[open]>summary:before{content:'📂'}
 .st-tree .children{margin-left:10px;padding-left:9px;border-left:1px solid #293444}
 .st-tree button{width:100%;border:0;background:transparent;color:#aeb9c9;text-align:left;padding:7px 9px 7px 17px;border-radius:8px;font-size:12px;cursor:pointer;display:flex;justify-content:space-between;gap:6px}
 .st-tree button:hover,.st-tree button.selected{background:#202a39;color:#f0f4fa}
@@ -417,8 +417,8 @@ body[data-view=prova] .pv-top{background:rgba(17,26,42,.96);border-bottom:1px so
 .topic-group{border:1px solid #293545;background:#121a25;border-radius:14px;overflow:hidden}
 .topic-group>summary{cursor:pointer;list-style:none;display:flex;align-items:center;gap:10px;padding:13px 16px;font-weight:700}
 .topic-group>summary::-webkit-details-marker{display:none}
-.topic-group>summary:before{content:'›';color:#8492a7;font-size:18px}
-.topic-group[open]>summary:before{content:'⌄'}
+.topic-group>summary:before{content:'📁';font-size:13px}
+.topic-group[open]>summary:before{content:'📂'}
 .topic-group.done{border-color:#2e704d;background:#122219}
 .topic-group.done>summary{color:#86dfaa}
 .topic-list{padding:0 14px 12px 38px;display:grid;gap:5px}
@@ -1219,36 +1219,130 @@ function renderRoadmapScore() {
 }
 
 /* ============ Roadmap pessoal por matéria ============ */
-const GRUPOS_PT = {
-  'Classes de palavras': 'Morfologia', 'Verbos': 'Morfologia', 'Tempos e modos verbais': 'Morfologia', 'Vozes verbais': 'Morfologia',
-  'Acentuação e ortografia': 'Ortografia', 'Acentuação': 'Ortografia',
-  'Orações coordenadas': 'Sintaxe', 'Orações subordinadas': 'Sintaxe', 'Termos da oração': 'Sintaxe', 'Sintaxe': 'Sintaxe',
-  'Concordância': 'Sintaxe', 'Concordância verbal': 'Sintaxe', 'Concordância nominal': 'Sintaxe',
-  'Regência e crase': 'Sintaxe', 'Regência': 'Sintaxe', 'Crase': 'Sintaxe', 'Pontuação': 'Sintaxe', 'Colocação pronominal': 'Sintaxe',
-  'Figuras de linguagem': 'Semântica e texto', 'Semântica': 'Semântica e texto', 'Interpretação de texto': 'Semântica e texto',
-  'Coesão e conectivos': 'Semântica e texto', 'Referenciação': 'Semântica e texto', 'Reescrita': 'Semântica e texto', 'Tipologia textual': 'Semântica e texto',
-  'Funções do “se”': 'Sintaxe', 'Redação oficial': 'Redação oficial'
-};
-function grupoRoadmap(materia, tema) {
-  const salvo = TOPICOS[materia + '|' + tema];
-  if (salvo && salvo.grupo) return salvo.grupo;
-  return materia === 'portugues' ? (GRUPOS_PT[tema] || 'Outros assuntos') : 'Conteúdo';
+const TAXONOMIA_PT = [
+  { id: 'pt-fonologia', nome: 'Fonologia', filhos: [
+    { id: 'pt-fonologia-fonemas', nome: 'Fonemas e letras' },
+    { id: 'pt-fonologia-vocalicos', nome: 'Encontros vocálicos' },
+    { id: 'pt-fonologia-consonantais', nome: 'Encontros consonantais e dígrafos' },
+    { id: 'pt-fonologia-silabas', nome: 'Divisão silábica e tonicidade' },
+    { id: 'pt-fonologia-acento', nome: 'Acentuação e ortografia', temas: ['Acentuação e ortografia', 'Ortografia', 'Acentuação'] }
+  ] },
+  { id: 'pt-morfologia', nome: 'Morfologia', filhos: [
+    { id: 'pt-morfologia-estrutura', nome: 'Estrutura das palavras', filhos: [
+      { id: 'pt-morfologia-radical', nome: 'Radical' },
+      { id: 'pt-morfologia-vogal-tematica', nome: 'Vogal temática' },
+      { id: 'pt-morfologia-tema', nome: 'Tema' },
+      { id: 'pt-morfologia-afixos', nome: 'Afixos' },
+      { id: 'pt-morfologia-desinencias', nome: 'Desinências' },
+      { id: 'pt-morfologia-ligacao', nome: 'Vogais e consoantes de ligação' }
+    ] },
+    { id: 'pt-morfologia-formacao', nome: 'Processos de formação', filhos: [
+      { id: 'pt-morfologia-derivacao', nome: 'Derivação', filhos: [
+        { id: 'pt-morfologia-deriv-prefixal', nome: 'Prefixal' },
+        { id: 'pt-morfologia-deriv-sufixal', nome: 'Sufixal' },
+        { id: 'pt-morfologia-deriv-prefixal-sufixal', nome: 'Prefixal e sufixal' },
+        { id: 'pt-morfologia-deriv-parassintetica', nome: 'Parassintética' },
+        { id: 'pt-morfologia-deriv-regressiva', nome: 'Regressiva' },
+        { id: 'pt-morfologia-deriv-impropria', nome: 'Imprópria' }
+      ] },
+      { id: 'pt-morfologia-composicao', nome: 'Composição', filhos: [
+        { id: 'pt-morfologia-justaposicao', nome: 'Justaposição' },
+        { id: 'pt-morfologia-aglutinacao', nome: 'Aglutinação' }
+      ] },
+      { id: 'pt-morfologia-outros-processos', nome: 'Outros Processos', filhos: [
+        { id: 'pt-morfologia-hibridismo', nome: 'Hibridismo' },
+        { id: 'pt-morfologia-reducao', nome: 'Abreviação e redução' },
+        { id: 'pt-morfologia-siglas', nome: 'Siglonimização' },
+        { id: 'pt-morfologia-onomatopeia', nome: 'Onomatopeia' }
+      ] }
+    ] },
+    { id: 'pt-morfologia-classes', nome: 'Classes gramaticais', temas: ['Classes de palavras'], filhos: [
+      { id: 'pt-morfologia-variaveis', nome: 'Palavras variáveis', filhos: [
+        { id: 'pt-classe-substantivo', nome: 'Substantivo', temas: ['Substantivo'] },
+        { id: 'pt-classe-adjetivo', nome: 'Adjetivo', temas: ['Adjetivo'] },
+        { id: 'pt-classe-artigo', nome: 'Artigo', temas: ['Artigo'] },
+        { id: 'pt-classe-numeral', nome: 'Numeral', temas: ['Numeral'] },
+        { id: 'pt-classe-pronome', nome: 'Pronome', temas: ['Pronome'] },
+        { id: 'pt-classe-verbo', nome: 'Verbo', temas: ['Verbo', 'Verbos', 'Tempos e modos verbais', 'Vozes verbais'] }
+      ] },
+      { id: 'pt-morfologia-invariaveis', nome: 'Palavras invariáveis', filhos: [
+        { id: 'pt-classe-adverbio', nome: 'Advérbio', temas: ['Advérbio'] },
+        { id: 'pt-classe-preposicao', nome: 'Preposição', temas: ['Preposição'] },
+        { id: 'pt-classe-conjuncao', nome: 'Conjunção', temas: ['Conjunção'] },
+        { id: 'pt-classe-interjeicao', nome: 'Interjeição', temas: ['Interjeição'] }
+      ] }
+    ] }
+  ] },
+  { id: 'pt-sintaxe', nome: 'Sintaxe', filhos: [
+    { id: 'pt-sintaxe-termos', nome: 'Termos da Oração', temas: ['Termos da oração', 'Sintaxe'], filhos: [
+      { id: 'pt-sintaxe-essenciais', nome: 'Termos essenciais' },
+      { id: 'pt-sintaxe-integrantes', nome: 'Termos integrantes', temas: ['Funções do “se”'] },
+      { id: 'pt-sintaxe-acessorios', nome: 'Termos acessórios' },
+      { id: 'pt-sintaxe-colocacao', nome: 'Colocação pronominal', temas: ['Colocação pronominal'] }
+    ] },
+    { id: 'pt-sintaxe-periodo', nome: 'Período composto', filhos: [
+      { id: 'pt-sintaxe-coordenacao', nome: 'Coordenação', temas: ['Orações coordenadas'] },
+      { id: 'pt-sintaxe-subordinacao', nome: 'Subordinação', temas: ['Orações subordinadas'] }
+    ] },
+    { id: 'pt-sintaxe-concordancia', nome: 'Concordância', temas: ['Concordância', 'Concordância verbal', 'Concordância nominal'] },
+    { id: 'pt-sintaxe-regencia', nome: 'Regência e crase', temas: ['Regência e crase', 'Regência', 'Crase'] },
+    { id: 'pt-sintaxe-pontuacao', nome: 'Pontuação', temas: ['Pontuação'] }
+  ] },
+  { id: 'pt-semantica', nome: 'Semântica', filhos: [
+    { id: 'pt-semantica-relacoes', nome: 'Relações de sentido', temas: ['Semântica'] },
+    { id: 'pt-semantica-denotacao', nome: 'Denotação e conotação' },
+    { id: 'pt-semantica-polissemia', nome: 'Polissemia e ambiguidade' },
+    { id: 'pt-semantica-texto', nome: 'Leitura e Organização do Texto', temas: ['Interpretação', 'Interpretação de texto', 'Coesão e conectivos', 'Referenciação', 'Reescrita', 'Tipologia textual'] },
+    { id: 'pt-semantica-generos', nome: 'Gêneros Textuais e Redação Oficial', temas: ['Redação oficial'] }
+  ] },
+  { id: 'pt-estilistica', nome: 'Estilística', filhos: [
+    { id: 'pt-estilistica-figuras', nome: 'Figuras de linguagem', temas: ['Figuras de linguagem'] },
+    { id: 'pt-estilistica-vicios', nome: 'Vícios de linguagem' },
+    { id: 'pt-estilistica-funcoes', nome: 'Funções da linguagem' }
+  ] }
+];
+function percorrerTaxonomiaPt(nos = TAXONOMIA_PT, caminho = []) {
+  return nos.flatMap(n => {
+    const atual = [...caminho, n.nome];
+    const filhos = n.filhos || [];
+    return [{ ...n, caminho: atual }, ...percorrerTaxonomiaPt(filhos, atual)];
+  });
 }
+const NOS_PT = percorrerTaxonomiaPt();
+const noPtPorId = id => NOS_PT.find(n => n.id === id);
+const noPtPorTema = tema => NOS_PT.find(n => (n.temas || []).includes(tema));
+function caminhoTema(materia, tema) {
+  if (materia === 'portugues') {
+    const no = noPtPorTema(tema) || noPtPorId(tema);
+    if (no) return no.caminho;
+    const salvo = TOPICOS[materia + '|' + tema];
+    return [salvo && salvo.personalizado && salvo.grupo ? salvo.grupo : 'Outros assuntos'];
+  }
+  return ['Conteúdo'];
+}
+function grupoRoadmap(materia, tema) { return caminhoTema(materia, tema)[0]; }
 function assuntosRoadmap(materia) {
   const mapa = new Map();
-  TODOS_TEMAS.filter(x => x.materia === materia).forEach(t => {
+  const inserir = t => {
     const salvo = TOPICOS[materia + '|' + t.tema] || {};
-    mapa.set(t.tema, { materia, tema: t.tema, grupo: grupoRoadmap(materia, t.tema), dominado: !!salvo.dominado, personalizado: !!salvo.personalizado, total: t.total || 0 });
-  });
-  OBJ.temas.filter(x => x.materia === materia).forEach(t => {
-    const salvo = TOPICOS[materia + '|' + t.tema] || {};
-    mapa.set(t.tema, { materia, tema: t.tema, grupo: grupoRoadmap(materia, t.tema), dominado: !!salvo.dominado, personalizado: !!salvo.personalizado, total: t.total || 0 });
-  });
+    const caminho = caminhoTema(materia, t.tema);
+    mapa.set(t.tema, { materia, tema: t.tema, nome: t.nome || t.tema, caminho, grupo: salvo.personalizado && salvo.grupo ? salvo.grupo : caminho[0], dominado: !!salvo.dominado, personalizado: !!salvo.personalizado, total: t.total || 0 });
+  };
+  TODOS_TEMAS.filter(x => x.materia === materia).forEach(inserir);
+  OBJ.temas.filter(x => x.materia === materia).forEach(inserir);
+  if (materia === 'portugues') {
+    for (const n of NOS_PT.filter(x => !(x.filhos || []).length)) {
+      const temas = n.temas || [];
+      if (temas.length) {
+        for (const tema of temas) if (!mapa.has(tema)) inserir({ materia, tema, nome: tema, total: 0 });
+      } else if (!mapa.has(n.id)) inserir({ materia, tema: n.id, nome: n.nome, total: 0 });
+    }
+  }
   Object.values(TOPICOS).filter(x => x.materia === materia).forEach(x => {
-    const antes = mapa.get(x.tema) || { materia, tema: x.tema, total: 0 };
-    mapa.set(x.tema, { ...antes, ...x, grupo: x.grupo || grupoRoadmap(materia, x.tema) });
+    const antes = mapa.get(x.tema) || { materia, tema: x.tema, nome: x.tema, total: 0, caminho: caminhoTema(materia, x.tema) };
+    mapa.set(x.tema, { ...antes, dominado: !!x.dominado, personalizado: !!x.personalizado, grupo: x.personalizado && x.grupo ? x.grupo : antes.grupo });
   });
-  return [...mapa.values()].sort((a, b) => a.grupo.localeCompare(b.grupo, 'pt-BR') || a.tema.localeCompare(b.tema, 'pt-BR'));
+  return [...mapa.values()].sort((a, b) => a.caminho.join('/').localeCompare(b.caminho.join('/'), 'pt-BR') || a.nome.localeCompare(b.nome, 'pt-BR'));
 }
 function renderRoadmap() {
   const el = $('v-roadmap'), ms = MATERIAS.length ? MATERIAS : ORDEM.map((slug, i) => ({ slug, curto: curto(slug), ordem: i + 1 }));
@@ -1258,9 +1352,22 @@ function renderRoadmap() {
   if (!grupos.includes(RM_ABERTO)) RM_ABERTO = grupos[0];
   const dominados = assuntos.filter(x => x.dominado).length, total = assuntos.length, pc = total ? Math.round(dominados / total * 100) : 0;
   const tabs = ms.map(m => '<button data-rm-materia="' + esc(m.slug) + '" aria-pressed="' + (m.slug === RM_MATERIA) + '">' + esc(m.curto || curto(m.slug)) + '</button>').join('');
-  const tree = grupos.map((g, i) => {
+  const renderRows = xs => xs.map(x => '<div class="topic-row' + (x.dominado ? ' done' : '') + '"><span class="topic-name">' + esc(x.nome || x.tema) + '</span>' + (x.personalizado ? '<small>adicionado</small>' : '') + '<button class="topic-toggle" data-rm-toggle="1" data-materia="' + esc(x.materia) + '" data-tema="' + esc(x.tema) + '" aria-label="' + (x.dominado ? 'Desmarcar ' : 'Marcar ') + esc(x.nome || x.tema) + ' como dominado" aria-pressed="' + x.dominado + '">' + (x.dominado ? '✓' : '○') + '</button></div>').join('');
+  const renderPtNode = (n, prefix = []) => {
+    const path = [...prefix, n.nome];
+    const direct = assuntos.filter(x => x.caminho.join('/') === path.join('/'));
+    const descendants = (n.filhos || []).map(c => renderPtNode(c, path)).join('');
+    const count = assuntos.filter(x => x.caminho.join('/').startsWith(path.join('/') + '/')).length + direct.length;
+    const done = count > 0 && assuntos.filter(x => x.caminho.join('/') === path.join('/') || x.caminho.join('/').startsWith(path.join('/') + '/')).every(x => x.dominado);
+    const rows = renderRows(direct);
+    return '<details class="topic-group' + (done ? ' done' : '') + '"><summary>' + esc(n.nome) + '<small style="margin-left:auto;color:var(--mute);font-weight:500">' + assuntos.filter(x => (x.caminho.join('/') === path.join('/') || x.caminho.join('/').startsWith(path.join('/') + '/')) && x.dominado).length + '/' + count + ' dominados</small></summary><div class="topic-list">' + rows + descendants + (n.filhos && n.filhos.length ? '' : '<button class="btn cinza" data-rm-add-group="' + esc(n.nome) + '">+ Adicionar assunto nesta pasta</button>') + '</div></details>';
+  };
+  const tree = RM_MATERIA === 'portugues' ? TAXONOMIA_PT.map(n => renderPtNode(n)).join('') + (() => {
+    const outros = assuntos.filter(x => !noPtPorTema(x.tema) && !noPtPorId(x.tema));
+    return outros.length ? '<details class="topic-group"><summary>Outros assuntos</summary><div class="topic-list">' + renderRows(outros) + '</div></details>' : '';
+  })() : grupos.map((g, i) => {
     const xs = assuntos.filter(x => x.grupo === g), done = xs.length > 0 && xs.every(x => x.dominado);
-    const rows = xs.map(x => '<div class="topic-row' + (x.dominado ? ' done' : '') + '"><span class="topic-name">' + esc(x.tema) + '</span>' + (x.personalizado ? '<small>adicionado</small>' : '') + '<button class="topic-toggle" data-rm-toggle="1" data-materia="' + esc(x.materia) + '" data-tema="' + esc(x.tema) + '" aria-label="' + (x.dominado ? 'Desmarcar ' : 'Marcar ') + esc(x.tema) + ' como dominado" aria-pressed="' + x.dominado + '">' + (x.dominado ? '✓' : '○') + '</button></div>').join('');
+    const rows = renderRows(xs);
     return '<details class="topic-group' + (done ? ' done' : '') + '" data-rm-grupo="' + esc(g) + '"' + (g === RM_ABERTO || i === 0 ? ' open' : '') + '><summary>' + esc(g) + '<small style="margin-left:auto;color:var(--mute);font-weight:500">' + xs.filter(x => x.dominado).length + '/' + xs.length + ' dominados</small></summary><div class="topic-list">' + (rows || '<p class="nota">Adicione o primeiro assunto a esta pasta.</p>') + '<button class="btn cinza" data-rm-add-group="' + esc(g) + '">+ Adicionar assunto nesta pasta</button></div></details>';
   }).join('');
   const projection = BLOCOS.map(b => '<span class="pill">' + esc(b.nome) + ': ' + (ROAD.blocos[b.id].proj === null ? '—' : sinal(Math.round(ROAD.blocos[b.id].proj))) + ' / ' + b.itens + ' (meta ' + b.meta + ')</span>').join(' ');
@@ -1373,7 +1480,7 @@ async function carregarDetalhes() {
 }
 
 /* ============ Stamina diária: todas as matérias, sem limite, 10 s por pergunta, meta diária de 10 ============ */
-const ST = { materia: ler('simulado-prf-st-materia', 'portugues'), tema: ler('simulado-prf-ob-tema', 'todos'), seed: '', instante: null, fila: [], total: 0, pos: 0, resp: {}, feitas: 0, certas: 0, puladas: 0, aviso: '', carregando: null, iniciado: false, erro: '' };
+const ST = { materia: ler('simulado-prf-st-materia', 'portugues'), tema: (() => { const salvo = ler('simulado-prf-ob-tema', 'todos'); return salvo === 'Classes de palavras' ? 'todos' : salvo; })(), seed: '', instante: null, fila: [], total: 0, pos: 0, resp: {}, feitas: 0, certas: 0, puladas: 0, aviso: '', carregando: null, iniciado: false, erro: '' };
 const LETRAS = 'ABCDE', TEMPO_MS = 10000, REVER_DEPOIS = 4;
 let TEMPO_LIGADO = ler('simulado-prf-st-tempo', true);
 const kq = q => q._k || q.id; // a cópia de revisão de uma pergunta tem chave própria
@@ -1385,6 +1492,16 @@ const MAPA_STAMINA = {
   'Termos da oração': ['Sintaxe', 'Regência', 'Concordância verbal'],
   'Figuras de linguagem': ['Semântica', 'Interpretação de texto'],
   'Classes de palavras': ['Referenciação', 'Funções do “se”', 'Sintaxe'],
+  'Substantivo': ['Referenciação', 'Sintaxe'],
+  'Adjetivo': ['Referenciação', 'Sintaxe'],
+  'Artigo': ['Referenciação', 'Sintaxe'],
+  'Numeral': ['Referenciação', 'Sintaxe'],
+  'Pronome': ['Referenciação', 'Funções do “se”', 'Sintaxe'],
+  'Verbo': ['Tempos e modos verbais', 'Vozes verbais', 'Concordância verbal', 'Sintaxe'],
+  'Advérbio': ['Semântica', 'Coesão e conectivos', 'Sintaxe'],
+  'Preposição': ['Regência', 'Sintaxe'],
+  'Conjunção': ['Coesão e conectivos', 'Orações subordinadas', 'Sintaxe'],
+  'Interjeição': ['Interpretação de texto'],
   'Concordância': ['Concordância verbal', 'Concordância nominal'],
   'Regência e crase': ['Regência', 'Crase'],
   'Pontuação': ['Pontuação', 'Reescrita'],
@@ -1415,6 +1532,35 @@ function renderStTree() {
   return ms.map(m => {
     const temas = OBJ.temas.filter(t => t.materia === m.slug);
     if (!temas.length) return '';
+    if (m.slug === 'portugues') {
+      const renderNo = (n, prefix = []) => {
+        const path = [...prefix, n.nome], associados = new Set(n.temas || []);
+        const diretos = temas.filter(t => associados.has(t.tema));
+        const filhos = (n.filhos || []).map(f => renderNo(f, path)).join('');
+        const temFolha = !(n.filhos || []).length;
+        const semMapeados = temFolha && !diretos.length;
+        const botoes = diretos.map(t => {
+          const status = TOPICOS[m.slug + '|' + t.tema], selected = ST.materia === m.slug && ST.tema === t.tema;
+          return '<button class="' + (status && status.dominado ? 'mastered ' : '') + (selected ? 'selected' : '') + '" data-st-materia="' + esc(m.slug) + '" data-st-tema="' + esc(t.tema) + '"><span>' + esc(t.tema) + '</span><small class="st-count">' + Number(t.total || 0) + '</small>' + (status && status.dominado ? '<span class="check" aria-label="Dominado">✓</span>' : '') + '</button>';
+        }).join('');
+        const total = diretos.reduce((sum, t) => sum + Number(t.total || 0), 0) + (n.filhos || []).reduce((sum, f) => sum + contar(f), 0);
+        const selecionado = noPtPorId(ST.tema);
+        const open = ST.materia === m.slug && ((ST.tema === 'todos' && !prefix.length) || diretos.some(t => t.tema === ST.tema) || ST.tema === n.id || (selecionado && path.every((nome, i) => selecionado.caminho[i] === nome)));
+        const vazio = semMapeados ? '<button class="' + (ST.tema === n.id ? 'selected' : '') + '" data-st-materia="' + esc(m.slug) + '" data-st-tema="' + esc(n.id) + '"><span>' + esc(n.nome) + '</span><small class="st-count">0</small></button>' : '';
+        return '<details' + (open ? ' open' : '') + '><summary>' + esc(n.nome) + '<small class="st-count">' + total + ' questões</small></summary><div class="children">' + botoes + vazio + filhos + '</div></details>';
+      };
+      const contar = n => {
+        const nomes = new Set(n.temas || []);
+        return temas.filter(t => nomes.has(t.tema)).reduce((s, t) => s + Number(t.total || 0), 0) + (n.filhos || []).reduce((s, f) => s + contar(f), 0);
+      };
+      const atribuidos = new Set(NOS_PT.flatMap(n => n.temas || []));
+      const outros = temas.filter(t => !atribuidos.has(t.tema));
+      const outrosHtml = outros.length ? '<details><summary>Outros assuntos<small class="st-count">' + outros.reduce((s, t) => s + Number(t.total || 0), 0) + ' questões</small></summary><div class="children">' + outros.map(t => {
+        const status = TOPICOS[m.slug + '|' + t.tema], selected = ST.tema === t.tema;
+        return '<button class="' + (status && status.dominado ? 'mastered ' : '') + (selected ? 'selected' : '') + '" data-st-materia="' + esc(m.slug) + '" data-st-tema="' + esc(t.tema) + '"><span>' + esc(t.tema) + '</span><small class="st-count">' + Number(t.total || 0) + '</small>' + (status && status.dominado ? '<span class="check">✓</span>' : '') + '</button>';
+      }).join('') + '</div></details>' : '';
+      return '<details' + (m.slug === ST.materia ? ' open' : '') + '><summary>' + esc(m.curto || curto(m.slug)) + '<small class="st-count">' + temas.reduce((s, t) => s + Number(t.total || 0), 0) + ' questões</small></summary><div class="children">' + TAXONOMIA_PT.map(n => renderNo(n)).join('') + outrosHtml + '</div></details>';
+    }
     const groups = [...new Set(temas.map(t => grupoRoadmap(m.slug, t.tema)))];
     const body = groups.map(g => {
       const rows = temas.filter(t => grupoRoadmap(m.slug, t.tema) === g).map(t => {
@@ -1476,7 +1622,7 @@ async function abrirStamina(materia, tema) {
   try { await carregarSt(); } catch (e) { if (seed === ST.seed) { ST.erro = e.message; renderStamina(); } return; }
   if (seed !== ST.seed) return;
   if (materia !== 'todas' && !OBJ.temas.some(t => t.materia === materia)) return abrirStamina('portugues', 'todos');
-  if (!ST.total && !['todos', 'erros', 'dificeis'].includes(tema) && !OBJ.temas.some(t => t.materia === materia && t.tema === tema)) return abrirStamina(materia, 'todos');
+  if (!ST.total && !['todos', 'erros', 'dificeis'].includes(tema) && !OBJ.temas.some(t => t.materia === materia && t.tema === tema) && !(materia === 'portugues' && noPtPorId(tema) && !(noPtPorId(tema).filhos || []).length)) return abrirStamina(materia, 'todos');
   renderStamina('en');
 }
 // Explicação da Stamina: a mesma para quem acertou e quem errou; muda só o “Isso!” ou “Errou!” e a cor.
