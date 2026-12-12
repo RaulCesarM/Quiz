@@ -13,6 +13,11 @@ export default async function handler(req, res) {
   if (!sql) return semBanco(res);
   const materia = String(req.query.materia || 'portugues').slice(0, 40);
   const tema = String(req.query.tema || 'todos').slice(0, 60);
+  let temasFiltro = [];
+  try {
+    const recebidos = JSON.parse(String(req.query.temas || '[]'));
+    if (Array.isArray(recebidos)) temasFiltro = [...new Set(recebidos.map(x => String(x).slice(0, 100)).filter(Boolean))].slice(0, 200);
+  } catch { /* Tema simples continua funcionando se o filtro de pasta vier inválido. */ }
   const seed = String(req.query.seed || '0').slice(0, 40);
   const offset = Math.max(0, parseInt(req.query.offset, 10) || 0);
   const limite = Math.min(500, Math.max(1, parseInt(req.query.limite, 10) || 500));
@@ -36,7 +41,8 @@ export default async function handler(req, res) {
           and (${tema}::text = 'todos'
            or (${tema}::text = 'erros' and u.acertou = false)
            or (${tema}::text = 'dificeis' and v.dificuldade = 'd')
-           or o.tema = ${tema}::text)
+           or o.tema = ${tema}::text
+           or (${JSON.stringify(temasFiltro)}::jsonb <> '[]'::jsonb and o.tema in (select jsonb_array_elements_text(${JSON.stringify(temasFiltro)}::jsonb))))
         order by case when u.objetiva_id is null then 0
                       when u.acertou = false then 1
                       when v.dificuldade = 'd' then 2

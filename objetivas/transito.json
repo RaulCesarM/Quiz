@@ -1,7 +1,7 @@
 [
   {
     "id": "otr-0001",
-    "tema": "Infrações",
+    "tema": "Infrações gravíssimas",
     "enunciado": "Dirigir sob a influência de álcool (art. 165 do CTB) é infração:",
     "alternativas": [
       "leve",
@@ -43,7 +43,7 @@
   },
   {
     "id": "otr-0003",
-    "tema": "Habilitação",
+    "tema": "PPD",
     "enunciado": "Aprovado nos exames, o candidato recebe a Permissão para Dirigir, válida por:",
     "alternativas": [
       "1 ano",
@@ -64,7 +64,7 @@
   },
   {
     "id": "otr-0004",
-    "tema": "Penalidades e medidas administrativas",
+    "tema": "Medidas administrativas",
     "enunciado": "Qual destas é medida administrativa, e não penalidade?",
     "alternativas": [
       "multa",
@@ -106,7 +106,7 @@
   },
   {
     "id": "otr-0006",
-    "tema": "Infrações",
+    "tema": "Infrações gravíssimas",
     "enunciado": "Avançar o sinal vermelho do semáforo é infração:",
     "alternativas": [
       "leve",
@@ -127,7 +127,7 @@
   },
   {
     "id": "otr-0007",
-    "tema": "Infrações",
+    "tema": "Infrações gravíssimas",
     "enunciado": "Dirigir utilizando o celular segurado na mão é infração de natureza:",
     "alternativas": [
       "leve",
@@ -148,7 +148,7 @@
   },
   {
     "id": "otr-0008",
-    "tema": "Infrações",
+    "tema": "Infrações gravíssimas",
     "enunciado": "Estacionar o veículo em vaga reservada para pessoa com deficiência, sem credencial, é infração:",
     "alternativas": [
       "leve",
@@ -169,7 +169,7 @@
   },
   {
     "id": "otr-0009",
-    "tema": "Penalidades e medidas administrativas",
+    "tema": "Penalidades",
     "enunciado": "A suspensão do direito de dirigir é aplicada, entre outras hipóteses, quando o condutor atinge:",
     "alternativas": [
       "10 pontos na CNH",
@@ -190,7 +190,7 @@
   },
   {
     "id": "otr-0010",
-    "tema": "Penalidades e medidas administrativas",
+    "tema": "Medidas administrativas",
     "enunciado": "São penalidades previstas no art. 256 do CTB, EXCETO:",
     "alternativas": [
       "advertência por escrito",
@@ -232,7 +232,7 @@
   },
   {
     "id": "otr-0012",
-    "tema": "Habilitação",
+    "tema": "PPD",
     "enunciado": "A Permissão para Dirigir (PPD), concedida ao condutor aprovado em todos os exames, converte-se em Carteira Nacional de Habilitação (CNH) definitiva se o condutor não cometer infração de natureza grave ou gravíssima, nem for reincidente em infração média, no período de:",
     "alternativas": [
       "6 meses",
@@ -253,7 +253,7 @@
   },
   {
     "id": "otr-0013",
-    "tema": "Habilitação",
+    "tema": "Categorias e requisitos",
     "enunciado": "A idade mínima para se habilitar para conduzir motocicleta ou automóvel no Brasil é de:",
     "alternativas": [
       "16 anos",
@@ -526,7 +526,7 @@
   },
   {
     "id": "otr-0026",
-    "tema": "Acidentes",
+    "tema": "Crimes de trânsito",
     "enunciado": "Afastar-se do local do acidente para fugir à responsabilidade penal ou civil que lhe possa ser atribuída, deixando de prestar socorro à vítima, configura:",
     "alternativas": [
       "infração administrativa leve",
@@ -631,7 +631,7 @@
   },
   {
     "id": "otr-0031",
-    "tema": "Registro e licenciamento",
+    "tema": "Licenciamento",
     "enunciado": "O documento que comprova o licenciamento anual do veículo, autorizando sua circulação, é denominado:",
     "alternativas": [
       "CRV - Certificado de Registro de Veículo",
@@ -652,7 +652,7 @@
   },
   {
     "id": "otr-0032",
-    "tema": "Registro e licenciamento",
+    "tema": "Licenciamento",
     "enunciado": "Conduzir veículo com o licenciamento vencido há mais de 30 dias é infração:",
     "alternativas": [
       "leve",
@@ -694,7 +694,7 @@
   },
   {
     "id": "otr-0034",
-    "tema": "Sistema Nacional de Trânsito",
+    "tema": "Órgãos normativos",
     "enunciado": "Compete ao Conselho Nacional de Trânsito (Contran), como órgão máximo normativo e consultivo do SNT:",
     "alternativas": [
       "julgar recursos de multas em última instância administrativa",
@@ -715,7 +715,7 @@
   },
   {
     "id": "otr-0035",
-    "tema": "Processo administrativo",
+    "tema": "Autuação e defesa prévia",
     "enunciado": "O prazo para apresentação de defesa prévia contra a autuação por infração de trânsito é, em regra:",
     "alternativas": [
       "10 dias",
@@ -736,7 +736,7 @@
   },
   {
     "id": "otr-0036",
-    "tema": "Processo administrativo",
+    "tema": "Autuação e defesa prévia",
     "enunciado": "A indicação do real condutor infrator, quando o veículo é conduzido por pessoa diferente do proprietário, deve ser feita no prazo de:",
     "alternativas": [
       "15 dias, contados da notificação da autuação",
@@ -799,7 +799,7 @@
   },
   {
     "id": "otr-0039",
-    "tema": "Infrações",
+    "tema": "Infrações graves",
     "enunciado": "Transitar com o veículo produzindo fumaça excessiva, prejudicando a visibilidade ou a saúde de terceiros, é infração:",
     "alternativas": [
       "leve",
@@ -820,7 +820,7 @@
   },
   {
     "id": "otr-0040",
-    "tema": "Infrações",
+    "tema": "Infrações graves",
     "enunciado": "Fazer ou usar no veículo distintivo, atributo, ou sinal distintivo não autorizado por autoridade competente é infração:",
     "alternativas": [
       "leve",
@@ -841,7 +841,7 @@
   },
   {
     "id": "otr-0041",
-    "tema": "Penalidades e medidas administrativas",
+    "tema": "Penalidades",
     "enunciado": "A cassação do direito de dirigir ocorre, entre outras hipóteses previstas no CTB, quando o condutor:",
     "alternativas": [
       "atinge a pontuação máxima pela primeira vez",
@@ -925,7 +925,7 @@
   },
   {
     "id": "otr-0045",
-    "tema": "Sinalização",
+    "tema": "Sinalização · Anexo II",
     "enunciado": "A placa de regulamentação em formato octogonal, com fundo vermelho e a palavra 'PARE', determina ao condutor que:",
     "alternativas": [
       "reduza a velocidade e prossiga com cautela, se livre",
@@ -946,7 +946,7 @@
   },
   {
     "id": "otr-0046",
-    "tema": "Sinalização",
+    "tema": "Sinalização · Anexo II",
     "enunciado": "O semáforo com luz amarela piscante indica ao condutor que deve:",
     "alternativas": [
       "parar obrigatoriamente, como no vermelho",
@@ -1030,7 +1030,7 @@
   },
   {
     "id": "otr-0050",
-    "tema": "Infrações",
+    "tema": "Infrações médias",
     "enunciado": "Dirigir sem atenção ou sem os cuidados indispensáveis à segurança é infração:",
     "alternativas": [
       "leve",
@@ -1072,7 +1072,7 @@
   },
   {
     "id": "otr-0052",
-    "tema": "Acidentes",
+    "tema": "Perícia de acidentes",
     "enunciado": "A perícia em local de acidente de trânsito com vítima tem por finalidade principal:",
     "alternativas": [
       "aplicar a multa ao condutor culpado",
@@ -1093,7 +1093,7 @@
   },
   {
     "id": "otr-0053",
-    "tema": "Habilitação",
+    "tema": "Categorias e requisitos",
     "enunciado": "O condutor habilitado na categoria B que deseja conduzir veículo de transporte coletivo de passageiros (categoria D) deve, entre outros requisitos, comprovar:",
     "alternativas": [
       "apenas a idade mínima de 18 anos",
@@ -1135,7 +1135,7 @@
   },
   {
     "id": "otr-0055",
-    "tema": "Registro e licenciamento",
+    "tema": "Registro de veículos",
     "enunciado": "A transferência de propriedade de um veículo deve ser comunicada ao órgão executivo de trânsito pelo antigo proprietário no prazo de:",
     "alternativas": [
       "5 dias",
@@ -1156,7 +1156,7 @@
   },
 {
   "id": "otr-0056",
-  "tema": "Infrações",
+  "tema": "Infrações gravíssimas",
   "enunciado": "Sobre Infrações, assinale a afirmativa correta.",
   "alternativas": [
     "Dirigir veículo sem possuir CNH, Permissão para Dirigir ou Autorização para Conduzir Ciclomotor é infração gravíssima, punida com multa multiplicada por três, com retenção do veículo até a apresentação de condutor habilitado.",
@@ -1177,7 +1177,7 @@
 },
     {
   "id": "otr-0057",
-  "tema": "Infrações",
+  "tema": "Infrações gravíssimas",
   "enunciado": "A respeito de Infrações, marque a opção verdadeira.",
   "alternativas": [
     "Estacionar em vaga reservada a pessoa com deficiência sem a devida credencial constitui infração de natureza média.",
@@ -1198,7 +1198,7 @@
 },
     {
   "id": "otr-0058",
-  "tema": "Infrações",
+  "tema": "Infrações gravíssimas",
   "enunciado": "Qual alternativa apresenta informação correta sobre Infrações?",
   "alternativas": [
     "Avançar o sinal vermelho do semáforo é infração de natureza grave.",
@@ -1219,7 +1219,7 @@
 },
     {
   "id": "otr-0059",
-  "tema": "Infrações",
+  "tema": "Infrações gravíssimas",
   "enunciado": "Em relação a Infrações, escolha a afirmação correta.",
   "alternativas": [
     "Disputar corrida em via pública é infração de natureza grave, sujeita a multa multiplicada por dez.",
@@ -1240,7 +1240,7 @@
 },
     {
   "id": "otr-0060",
-  "tema": "Infrações",
+  "tema": "Infrações médias",
   "enunciado": "Acerca de Infrações, assinale o item correto.",
   "alternativas": [
     "Estacionar o veículo nas esquinas e a menos de cinco metros do bordo do alinhamento da via transversal constitui infração de natureza média.",
@@ -1261,7 +1261,7 @@
 },
     {
   "id": "otr-0061",
-  "tema": "Infrações",
+  "tema": "Infrações gravíssimas",
   "enunciado": "Indique a proposição correta sobre Infrações.",
   "alternativas": [
     "Deixar o condutor ou o passageiro de usar o cinto de segurança constitui infração gravíssima.",
@@ -1282,7 +1282,7 @@
 },
     {
   "id": "otr-0062",
-  "tema": "Infrações",
+  "tema": "Infrações gravíssimas",
   "enunciado": "No tema Infrações, qual afirmação está de acordo com a regra?",
   "alternativas": [
     "Utilizar-se de veículo para demonstrar ou exibir manobra perigosa, mediante arrancada brusca, derrapagem ou frenagem com deslizamento ou arrastamento de pneus, é infração grave.",
@@ -1303,7 +1303,7 @@
 },
     {
   "id": "otr-0063",
-  "tema": "Infrações",
+  "tema": "Infrações gravíssimas",
   "enunciado": "Assinale a alternativa verdadeira a respeito de Infrações.",
   "alternativas": [
     "Dirigir sob a influência de álcool sujeita o infrator, entre outras sanções, à suspensão do direito de dirigir por seis meses.",
@@ -1324,7 +1324,7 @@
 },
     {
   "id": "otr-0064",
-  "tema": "Infrações",
+  "tema": "Infrações gravíssimas",
   "enunciado": "Qual enunciado está correto quanto a Infrações?",
   "alternativas": [
     "Ao condutor que se recusa a se submeter ao teste do etilômetro aplicam-se as mesmas penalidades e medidas administrativas previstas para quem dirige sob a influência de álcool.",
@@ -1345,7 +1345,7 @@
 },
     {
   "id": "otr-0065",
-  "tema": "Infrações",
+  "tema": "Infrações gravíssimas",
   "enunciado": "Sobre as regras de Infrações, marque a opção certa.",
   "alternativas": [
     "Avançar o sinal vermelho do semáforo é infração de natureza grave.",
@@ -1366,7 +1366,7 @@
 },
     {
   "id": "otr-0066",
-  "tema": "Infrações",
+  "tema": "Infrações gravíssimas",
   "enunciado": "Em matéria de Infrações, assinale a afirmação correta.",
   "alternativas": [
     "Disputar corrida em via pública é infração de natureza grave, sujeita a multa multiplicada por dez.",
@@ -1387,7 +1387,7 @@
 },
     {
   "id": "otr-0067",
-  "tema": "Infrações",
+  "tema": "Infrações médias",
   "enunciado": "Escolha a alternativa que descreve corretamente Infrações.",
   "alternativas": [
     "Transitar com o veículo sobre a calçada é infração de natureza leve.",
@@ -1408,7 +1408,7 @@
 },
     {
   "id": "otr-0068",
-  "tema": "Infrações",
+  "tema": "Infrações gravíssimas",
   "enunciado": "A única afirmação correta sobre Infrações é:",
   "alternativas": [
     "Transitar com o veículo em calçadas, passeios, ciclovias ou ciclofaixas constitui infração gravíssima, com multa multiplicada por três.",
@@ -1429,7 +1429,7 @@
 },
     {
   "id": "otr-0069",
-  "tema": "Infrações",
+  "tema": "Infrações gravíssimas",
   "enunciado": "Considerando Infrações, selecione a proposição verdadeira.",
   "alternativas": [
     "Utilizar-se de veículo para demonstrar ou exibir manobra perigosa, mediante arrancada brusca, derrapagem ou frenagem com deslizamento ou arrastamento de pneus, é infração grave.",
@@ -1450,7 +1450,7 @@
 },
     {
   "id": "otr-0070",
-  "tema": "Infrações",
+  "tema": "Infrações gravíssimas",
   "enunciado": "Qual opção corresponde corretamente a Infrações?",
   "alternativas": [
     "Dirigir sob a influência de álcool sujeita o infrator, entre outras sanções, à suspensão do direito de dirigir por seis meses.",
@@ -1471,7 +1471,7 @@
 },
     {
   "id": "otr-0071",
-  "tema": "Infrações",
+  "tema": "Infrações gravíssimas",
   "enunciado": "A respeito das normas de Infrações, identifique a alternativa correta.",
   "alternativas": [
     "Estacionar em vaga reservada a pessoa com deficiência sem a devida credencial constitui infração de natureza média.",
@@ -1492,7 +1492,7 @@
 },
     {
   "id": "otr-0072",
-  "tema": "Infrações",
+  "tema": "Infrações gravíssimas",
   "enunciado": "Marque o enunciado correto sobre Infrações.",
   "alternativas": [
     "Dirigir segurando ou manuseando telefone celular caracteriza infração gravíssima.",
@@ -1513,7 +1513,7 @@
 },
     {
   "id": "otr-0073",
-  "tema": "Infrações",
+  "tema": "Infrações gravíssimas",
   "enunciado": "Sobre o conteúdo de Infrações, escolha a afirmação verdadeira.",
   "alternativas": [
     "Disputar corrida em via pública é infração de natureza grave, sujeita a multa multiplicada por dez.",
@@ -1534,7 +1534,7 @@
 },
     {
   "id": "otr-0074",
-  "tema": "Infrações",
+  "tema": "Infrações médias",
   "enunciado": "Indique qual alternativa está correta em Infrações.",
   "alternativas": [
     "Transitar com o veículo sobre a calçada é infração de natureza leve.",
@@ -1555,7 +1555,7 @@
 },
     {
   "id": "otr-0075",
-  "tema": "Infrações",
+  "tema": "Infrações gravíssimas",
   "enunciado": "Assinale a proposição compatível com Infrações.",
   "alternativas": [
     "Deixar o condutor ou o passageiro de usar o cinto de segurança constitui infração gravíssima.",
@@ -1996,7 +1996,7 @@
 },
     {
   "id": "otr-0096",
-  "tema": "Habilitação",
+  "tema": "Categorias e requisitos",
   "enunciado": "Qual alternativa apresenta informação correta sobre Habilitação?",
   "alternativas": [
     "Para habilitar-se na categoria D, o candidato deve ser maior de vinte e um anos.",
@@ -2017,7 +2017,7 @@
 },
     {
   "id": "otr-0097",
-  "tema": "Habilitação",
+  "tema": "PPD",
   "enunciado": "Em relação a Habilitação, escolha a afirmação correta.",
   "alternativas": [
     "O permissionário que cometer uma única infração de natureza média durante o ano de permissão não poderá obter a Carteira Nacional de Habilitação definitiva.",
@@ -2038,7 +2038,7 @@
 },
     {
   "id": "otr-0098",
-  "tema": "Habilitação",
+  "tema": "Categorias e requisitos",
   "enunciado": "Acerca de Habilitação, assinale o item correto.",
   "alternativas": [
     "Decorridos dois anos da cassação da CNH, o infrator pode requerer a reabilitação, dispensado de exames, bastando concluir o curso de reciclagem.",
@@ -2059,7 +2059,7 @@
 },
     {
   "id": "otr-0099",
-  "tema": "Habilitação",
+  "tema": "Renovação da CNH",
   "enunciado": "Indique a proposição correta sobre Habilitação.",
   "alternativas": [
     "Para habilitar-se na categoria E, exige-se que o candidato esteja habilitado há, no mínimo, dois anos na categoria C.",
@@ -2080,7 +2080,7 @@
 },
     {
   "id": "otr-0100",
-  "tema": "Habilitação",
+  "tema": "Categorias e requisitos",
   "enunciado": "No tema Habilitação, qual afirmação está de acordo com a regra?",
   "alternativas": [
     "Para habilitar-se na categoria D, o candidato deve ser maior de vinte e um anos.",
@@ -2101,7 +2101,7 @@
 },
     {
   "id": "otr-0101",
-  "tema": "Habilitação",
+  "tema": "PPD",
   "enunciado": "Assinale a alternativa verdadeira a respeito de Habilitação.",
   "alternativas": [
     "A categoria B habilita o condutor a dirigir veículo de passageiros cuja lotação não exceda doze lugares, excluído o do motorista.",
@@ -2122,7 +2122,7 @@
 },
     {
   "id": "otr-0102",
-  "tema": "Habilitação",
+  "tema": "Categorias e requisitos",
   "enunciado": "Qual enunciado está correto quanto a Habilitação?",
   "alternativas": [
     "O exame de aptidão física e mental do condutor com menos de cinquenta anos de idade será renovado a cada cinco anos.",
@@ -2143,7 +2143,7 @@
 },
     {
   "id": "otr-0103",
-  "tema": "Habilitação",
+  "tema": "Renovação da CNH",
   "enunciado": "Sobre as regras de Habilitação, marque a opção certa.",
   "alternativas": [
     "Para obter a habilitação, o candidato deve, entre outros requisitos, ter concluído o ensino fundamental.",
@@ -2164,7 +2164,7 @@
 },
     {
   "id": "otr-0104",
-  "tema": "Habilitação",
+  "tema": "Categorias e requisitos",
   "enunciado": "Em matéria de Habilitação, assinale a afirmação correta.",
   "alternativas": [
     "Para habilitar-se na categoria D, o candidato deve ser maior de vinte e um anos.",
@@ -2185,7 +2185,7 @@
 },
     {
   "id": "otr-0105",
-  "tema": "Habilitação",
+  "tema": "PPD",
   "enunciado": "Escolha a alternativa que descreve corretamente Habilitação.",
   "alternativas": [
     "Decorridos dois anos da cassação da CNH, o infrator pode requerer a reabilitação, dispensado de exames, bastando concluir o curso de reciclagem.",
@@ -2206,7 +2206,7 @@
 },
     {
   "id": "otr-0106",
-  "tema": "Habilitação",
+  "tema": "Categorias e requisitos",
   "enunciado": "A única afirmação correta sobre Habilitação é:",
   "alternativas": [
     "Para habilitar-se na categoria E, exige-se que o candidato esteja habilitado há, no mínimo, dois anos na categoria C.",
@@ -2227,7 +2227,7 @@
 },
     {
   "id": "otr-0107",
-  "tema": "Habilitação",
+  "tema": "Renovação da CNH",
   "enunciado": "Considerando Habilitação, selecione a proposição verdadeira.",
   "alternativas": [
     "O condutor com Permissão para Dirigir que cometer uma única infração média no período terá negada a CNH definitiva e deverá reiniciar todo o processo de habilitação.",
@@ -2248,7 +2248,7 @@
 },
     {
   "id": "otr-0108",
-  "tema": "Habilitação",
+  "tema": "Categorias e requisitos",
   "enunciado": "Qual opção corresponde corretamente a Habilitação?",
   "alternativas": [
     "Para habilitar-se na categoria D, o candidato deve ser maior de vinte e um anos.",
@@ -2269,7 +2269,7 @@
 },
     {
   "id": "otr-0109",
-  "tema": "Habilitação",
+  "tema": "PPD",
   "enunciado": "A respeito das normas de Habilitação, identifique a alternativa correta.",
   "alternativas": [
     "O exame de aptidão física e mental do condutor com menos de cinquenta anos de idade será renovado a cada cinco anos.",
@@ -2290,7 +2290,7 @@
 },
     {
   "id": "otr-0110",
-  "tema": "Habilitação",
+  "tema": "Categorias e requisitos",
   "enunciado": "Marque o enunciado correto sobre Habilitação.",
   "alternativas": [
     "Para obter a habilitação, o candidato deve, entre outros requisitos, ter concluído o ensino fundamental.",
@@ -2311,7 +2311,7 @@
 },
     {
   "id": "otr-0111",
-  "tema": "Habilitação",
+  "tema": "Renovação da CNH",
   "enunciado": "Sobre o conteúdo de Habilitação, escolha a afirmação verdadeira.",
   "alternativas": [
     "O permissionário que cometer uma única infração de natureza média durante o ano de permissão não poderá obter a Carteira Nacional de Habilitação definitiva.",
@@ -2332,7 +2332,7 @@
 },
     {
   "id": "otr-0112",
-  "tema": "Habilitação",
+  "tema": "Categorias e requisitos",
   "enunciado": "Indique qual alternativa está correta em Habilitação.",
   "alternativas": [
     "Para habilitar-se na categoria D, o candidato deve ser maior de vinte e um anos.",
@@ -2353,7 +2353,7 @@
 },
     {
   "id": "otr-0113",
-  "tema": "Habilitação",
+  "tema": "PPD",
   "enunciado": "Assinale a proposição compatível com Habilitação.",
   "alternativas": [
     "Para habilitar-se na categoria E, exige-se que o candidato esteja habilitado há, no mínimo, dois anos na categoria C.",
@@ -2374,7 +2374,7 @@
 },
     {
   "id": "otr-0114",
-  "tema": "Habilitação",
+  "tema": "Categorias e requisitos",
   "enunciado": "Sobre Habilitação, assinale a afirmativa correta.",
   "alternativas": [
     "O condutor com Permissão para Dirigir que cometer uma única infração média no período terá negada a CNH definitiva e deverá reiniciar todo o processo de habilitação.",
@@ -2395,7 +2395,7 @@
 },
     {
   "id": "otr-0115",
-  "tema": "Habilitação",
+  "tema": "Renovação da CNH",
   "enunciado": "A respeito de Habilitação, marque a opção verdadeira.",
   "alternativas": [
     "A categoria B habilita o condutor a dirigir veículo de passageiros cuja lotação não exceda doze lugares, excluído o do motorista.",
@@ -2416,7 +2416,7 @@
 },
     {
   "id": "otr-0116",
-  "tema": "Penalidades e medidas administrativas",
+  "tema": "Medidas administrativas",
   "enunciado": "Em relação a Penalidades e medidas administrativas, escolha a afirmação correta.",
   "alternativas": [
     "A retenção do veículo e o recolhimento do documento de habilitação são medidas administrativas, e não penalidades.",
@@ -2437,7 +2437,7 @@
 },
     {
   "id": "otr-0117",
-  "tema": "Penalidades e medidas administrativas",
+  "tema": "Penalidades",
   "enunciado": "Acerca de Penalidades e medidas administrativas, assinale o item correto.",
   "alternativas": [
     "A restituição do veículo removido independe do pagamento das despesas com remoção e estada.",
@@ -2458,7 +2458,7 @@
 },
     {
   "id": "otr-0118",
-  "tema": "Penalidades e medidas administrativas",
+  "tema": "Suspensão, cassação e reciclagem",
   "enunciado": "Indique a proposição correta sobre Penalidades e medidas administrativas.",
   "alternativas": [
     "Deverá ser imposta a penalidade de advertência por escrito à infração de natureza grave, passível de multa, caso o infrator não tenha cometido nenhuma outra infração nos últimos doze meses.",
@@ -2479,7 +2479,7 @@
 },
     {
   "id": "otr-0119",
-  "tema": "Penalidades e medidas administrativas",
+  "tema": "Penalidades",
   "enunciado": "No tema Penalidades e medidas administrativas, qual afirmação está de acordo com a regra?",
   "alternativas": [
     "A apreensão do veículo permanece prevista no CTB como uma das penalidades aplicáveis às infrações de trânsito.",
@@ -2500,7 +2500,7 @@
 },
     {
   "id": "otr-0120",
-  "tema": "Penalidades e medidas administrativas",
+  "tema": "Medidas administrativas",
   "enunciado": "Assinale a alternativa verdadeira a respeito de Penalidades e medidas administrativas.",
   "alternativas": [
     "A retenção do veículo e o recolhimento do documento de habilitação são medidas administrativas, e não penalidades.",
@@ -2521,7 +2521,7 @@
 },
     {
   "id": "otr-0121",
-  "tema": "Penalidades e medidas administrativas",
+  "tema": "Penalidades",
   "enunciado": "Qual enunciado está correto quanto a Penalidades e medidas administrativas?",
   "alternativas": [
     "A restituição do veículo removido independe do pagamento das despesas com remoção e estada.",
@@ -2542,7 +2542,7 @@
 },
     {
   "id": "otr-0122",
-  "tema": "Penalidades e medidas administrativas",
+  "tema": "Suspensão, cassação e reciclagem",
   "enunciado": "Sobre as regras de Penalidades e medidas administrativas, marque a opção certa.",
   "alternativas": [
     "Deverá ser imposta a penalidade de advertência por escrito à infração de natureza grave, passível de multa, caso o infrator não tenha cometido nenhuma outra infração nos últimos doze meses.",
@@ -2563,7 +2563,7 @@
 },
     {
   "id": "otr-0123",
-  "tema": "Penalidades e medidas administrativas",
+  "tema": "Penalidades",
   "enunciado": "Em matéria de Penalidades e medidas administrativas, assinale a afirmação correta.",
   "alternativas": [
     "A apreensão do veículo permanece prevista no CTB como uma das penalidades aplicáveis às infrações de trânsito.",
@@ -2584,7 +2584,7 @@
 },
     {
   "id": "otr-0124",
-  "tema": "Penalidades e medidas administrativas",
+  "tema": "Medidas administrativas",
   "enunciado": "Escolha a alternativa que descreve corretamente Penalidades e medidas administrativas.",
   "alternativas": [
     "A retenção do veículo e o recolhimento do documento de habilitação são medidas administrativas, e não penalidades.",
@@ -2605,7 +2605,7 @@
 },
     {
   "id": "otr-0125",
-  "tema": "Penalidades e medidas administrativas",
+  "tema": "Penalidades",
   "enunciado": "A única afirmação correta sobre Penalidades e medidas administrativas é:",
   "alternativas": [
     "A restituição do veículo removido independe do pagamento das despesas com remoção e estada.",
@@ -2626,7 +2626,7 @@
 },
     {
   "id": "otr-0126",
-  "tema": "Penalidades e medidas administrativas",
+  "tema": "Suspensão, cassação e reciclagem",
   "enunciado": "Considerando Penalidades e medidas administrativas, selecione a proposição verdadeira.",
   "alternativas": [
     "Deverá ser imposta a penalidade de advertência por escrito à infração de natureza grave, passível de multa, caso o infrator não tenha cometido nenhuma outra infração nos últimos doze meses.",
@@ -2647,7 +2647,7 @@
 },
     {
   "id": "otr-0127",
-  "tema": "Penalidades e medidas administrativas",
+  "tema": "Penalidades",
   "enunciado": "Qual opção corresponde corretamente a Penalidades e medidas administrativas?",
   "alternativas": [
     "A apreensão do veículo permanece prevista no CTB como uma das penalidades aplicáveis às infrações de trânsito.",
@@ -2668,7 +2668,7 @@
 },
     {
   "id": "otr-0128",
-  "tema": "Penalidades e medidas administrativas",
+  "tema": "Medidas administrativas",
   "enunciado": "A respeito das normas de Penalidades e medidas administrativas, identifique a alternativa correta.",
   "alternativas": [
     "A retenção do veículo e o recolhimento do documento de habilitação são medidas administrativas, e não penalidades.",
@@ -2689,7 +2689,7 @@
 },
     {
   "id": "otr-0129",
-  "tema": "Penalidades e medidas administrativas",
+  "tema": "Penalidades",
   "enunciado": "Marque o enunciado correto sobre Penalidades e medidas administrativas.",
   "alternativas": [
     "A restituição do veículo removido independe do pagamento das despesas com remoção e estada.",
@@ -2710,7 +2710,7 @@
 },
     {
   "id": "otr-0130",
-  "tema": "Penalidades e medidas administrativas",
+  "tema": "Suspensão, cassação e reciclagem",
   "enunciado": "Sobre o conteúdo de Penalidades e medidas administrativas, escolha a afirmação verdadeira.",
   "alternativas": [
     "Deverá ser imposta a penalidade de advertência por escrito à infração de natureza grave, passível de multa, caso o infrator não tenha cometido nenhuma outra infração nos últimos doze meses.",
@@ -2731,7 +2731,7 @@
 },
     {
   "id": "otr-0131",
-  "tema": "Penalidades e medidas administrativas",
+  "tema": "Penalidades",
   "enunciado": "Indique qual alternativa está correta em Penalidades e medidas administrativas.",
   "alternativas": [
     "A apreensão do veículo permanece prevista no CTB como uma das penalidades aplicáveis às infrações de trânsito.",
@@ -2752,7 +2752,7 @@
 },
     {
   "id": "otr-0132",
-  "tema": "Penalidades e medidas administrativas",
+  "tema": "Medidas administrativas",
   "enunciado": "Assinale a proposição compatível com Penalidades e medidas administrativas.",
   "alternativas": [
     "A retenção do veículo e o recolhimento do documento de habilitação são medidas administrativas, e não penalidades.",
@@ -2773,7 +2773,7 @@
 },
     {
   "id": "otr-0133",
-  "tema": "Penalidades e medidas administrativas",
+  "tema": "Penalidades",
   "enunciado": "Sobre Penalidades e medidas administrativas, assinale a afirmativa correta.",
   "alternativas": [
     "A restituição do veículo removido independe do pagamento das despesas com remoção e estada.",
@@ -2794,7 +2794,7 @@
 },
     {
   "id": "otr-0134",
-  "tema": "Penalidades e medidas administrativas",
+  "tema": "Suspensão, cassação e reciclagem",
   "enunciado": "A respeito de Penalidades e medidas administrativas, marque a opção verdadeira.",
   "alternativas": [
     "Deverá ser imposta a penalidade de advertência por escrito à infração de natureza grave, passível de multa, caso o infrator não tenha cometido nenhuma outra infração nos últimos doze meses.",
@@ -2815,7 +2815,7 @@
 },
     {
   "id": "otr-0135",
-  "tema": "Penalidades e medidas administrativas",
+  "tema": "Penalidades",
   "enunciado": "Qual alternativa apresenta informação correta sobre Penalidades e medidas administrativas?",
   "alternativas": [
     "A apreensão do veículo permanece prevista no CTB como uma das penalidades aplicáveis às infrações de trânsito.",
@@ -3676,7 +3676,7 @@
 },
     {
   "id": "otr-0176",
-  "tema": "Veículos",
+  "tema": "Condução de escolares",
   "enunciado": "No tema Veículos, qual afirmação está de acordo com a regra?",
   "alternativas": [
     "O condutor de veículo destinado à condução escolar deve ter idade superior a 21 anos e ser habilitado na categoria D.",
@@ -3697,7 +3697,7 @@
 },
     {
   "id": "otr-0177",
-  "tema": "Veículos",
+  "tema": "Moto-frete",
   "enunciado": "Assinale a alternativa verdadeira a respeito de Veículos.",
   "alternativas": [
     "Compete à Polícia Rodoviária Federal expedir e cassar a Permissão para Dirigir e a Carteira Nacional de Habilitação dos condutores flagrados em rodovias federais.",
@@ -3718,7 +3718,7 @@
 },
     {
   "id": "otr-0178",
-  "tema": "Veículos",
+  "tema": "Condução de escolares",
   "enunciado": "Qual enunciado está correto quanto a Veículos?",
   "alternativas": [
     "Onde não existir sinalização regulamentadora, a velocidade máxima permitida nas vias arteriais é de 80 km/h.",
@@ -3739,7 +3739,7 @@
 },
     {
   "id": "otr-0179",
-  "tema": "Veículos",
+  "tema": "Moto-frete",
   "enunciado": "Sobre as regras de Veículos, marque a opção certa.",
   "alternativas": [
     "Para obter a habilitação, o candidato deve, entre outros requisitos, ter concluído o ensino fundamental.",
@@ -3760,7 +3760,7 @@
 },
     {
   "id": "otr-0180",
-  "tema": "Veículos",
+  "tema": "Condução de escolares",
   "enunciado": "Em matéria de Veículos, assinale a afirmação correta.",
   "alternativas": [
     "O condutor de veículo destinado à condução escolar deve ter idade superior a 21 anos e ser habilitado na categoria D.",
@@ -3781,7 +3781,7 @@
 },
     {
   "id": "otr-0181",
-  "tema": "Veículos",
+  "tema": "Moto-frete",
   "enunciado": "Escolha a alternativa que descreve corretamente Veículos.",
   "alternativas": [
     "Deixar o condutor ou o passageiro de usar o cinto de segurança constitui infração gravíssima.",
@@ -3802,7 +3802,7 @@
 },
     {
   "id": "otr-0182",
-  "tema": "Veículos",
+  "tema": "Condução de escolares",
   "enunciado": "A única afirmação correta sobre Veículos é:",
   "alternativas": [
     "A remoção do veículo está entre as penalidades previstas no Código de Trânsito Brasileiro.",
@@ -3823,7 +3823,7 @@
 },
     {
   "id": "otr-0183",
-  "tema": "Veículos",
+  "tema": "Moto-frete",
   "enunciado": "Considerando Veículos, selecione a proposição verdadeira.",
   "alternativas": [
     "Fica sujeito à suspensão do direito de dirigir o condutor que somar 20 pontos em doze meses, desde que conste ao menos uma infração gravíssima na pontuação.",
@@ -3844,7 +3844,7 @@
 },
     {
   "id": "otr-0184",
-  "tema": "Veículos",
+  "tema": "Condução de escolares",
   "enunciado": "Qual opção corresponde corretamente a Veículos?",
   "alternativas": [
     "O condutor de veículo destinado à condução escolar deve ter idade superior a 21 anos e ser habilitado na categoria D.",
@@ -3865,7 +3865,7 @@
 },
     {
   "id": "otr-0185",
-  "tema": "Veículos",
+  "tema": "Moto-frete",
   "enunciado": "A respeito das normas de Veículos, identifique a alternativa correta.",
   "alternativas": [
     "Se do racha resultar morte, e as circunstâncias demonstrarem que o agente não quis o resultado nem assumiu o risco de produzi-lo, a pena será de reclusão de três a seis anos.",
@@ -3886,7 +3886,7 @@
 },
     {
   "id": "otr-0186",
-  "tema": "Veículos",
+  "tema": "Condução de escolares",
   "enunciado": "Marque o enunciado correto sobre Veículos.",
   "alternativas": [
     "No caso de transferência de propriedade, o novo proprietário tem prazo de sessenta dias para adotar as providências necessárias à expedição do novo Certificado de Registro de Veículo.",
@@ -3907,7 +3907,7 @@
 },
     {
   "id": "otr-0187",
-  "tema": "Veículos",
+  "tema": "Moto-frete",
   "enunciado": "Sobre o conteúdo de Veículos, escolha a afirmação verdadeira.",
   "alternativas": [
     "Crianças com idade inferior a dez anos devem ser transportadas no banco traseiro, ainda que já tenham atingido 1,45 m de altura.",
@@ -3928,7 +3928,7 @@
 },
     {
   "id": "otr-0188",
-  "tema": "Veículos",
+  "tema": "Condução de escolares",
   "enunciado": "Indique qual alternativa está correta em Veículos.",
   "alternativas": [
     "O condutor de veículo destinado à condução escolar deve ter idade superior a 21 anos e ser habilitado na categoria D.",
@@ -3949,7 +3949,7 @@
 },
     {
   "id": "otr-0189",
-  "tema": "Veículos",
+  "tema": "Moto-frete",
   "enunciado": "Assinale a proposição compatível com Veículos.",
   "alternativas": [
     "Obra que possa perturbar a livre circulação de veículos e pedestres pode ser iniciada sem permissão prévia, desde que o órgão de trânsito seja comunicado em até 48 horas.",
@@ -3970,7 +3970,7 @@
 },
     {
   "id": "otr-0190",
-  "tema": "Veículos",
+  "tema": "Condução de escolares",
   "enunciado": "Sobre Veículos, assinale a afirmativa correta.",
   "alternativas": [
     "Ciclofaixa é a pista própria destinada à circulação de ciclos, separada fisicamente do tráfego comum.",
@@ -3991,7 +3991,7 @@
 },
     {
   "id": "otr-0191",
-  "tema": "Veículos",
+  "tema": "Moto-frete",
   "enunciado": "A respeito de Veículos, marque a opção verdadeira.",
   "alternativas": [
     "Nas vias rurais sem acostamento, os pedestres devem circular pelos bordos da pista, em fila única, no mesmo sentido de deslocamento dos veículos.",
@@ -4012,7 +4012,7 @@
 },
     {
   "id": "otr-0192",
-  "tema": "Veículos",
+  "tema": "Condução de escolares",
   "enunciado": "Qual alternativa apresenta informação correta sobre Veículos?",
   "alternativas": [
     "O condutor de veículo destinado à condução escolar deve ter idade superior a 21 anos e ser habilitado na categoria D.",
@@ -4033,7 +4033,7 @@
 },
     {
   "id": "otr-0193",
-  "tema": "Veículos",
+  "tema": "Moto-frete",
   "enunciado": "Em relação a Veículos, escolha a afirmação correta.",
   "alternativas": [
     "Quem opta pelo sistema de notificação eletrônica e abre mão da defesa e do recurso pode pagar a multa por 50% do seu valor.",
@@ -4054,7 +4054,7 @@
 },
     {
   "id": "otr-0194",
-  "tema": "Veículos",
+  "tema": "Condução de escolares",
   "enunciado": "Acerca de Veículos, assinale o item correto.",
   "alternativas": [
     "Transitar com o veículo sobre a calçada é infração de natureza leve.",
@@ -4075,7 +4075,7 @@
 },
     {
   "id": "otr-0195",
-  "tema": "Veículos",
+  "tema": "Moto-frete",
   "enunciado": "Indique a proposição correta sobre Veículos.",
   "alternativas": [
     "O veículo de condução escolar deve passar por inspeção anual para verificação dos equipamentos obrigatórios e de segurança.",
@@ -5776,7 +5776,7 @@
 },
     {
   "id": "otr-0276",
-  "tema": "Acidentes",
+  "tema": "Infrações em acidentes",
   "enunciado": "Escolha a alternativa que descreve corretamente Acidentes.",
   "alternativas": [
     "Deixar o condutor envolvido em acidente com vítima de prestar ou providenciar socorro, podendo fazê-lo, é infração gravíssima, punida com multa multiplicada por cinco e suspensão do direito de dirigir.",
@@ -5797,7 +5797,7 @@
 },
     {
   "id": "otr-0277",
-  "tema": "Acidentes",
+  "tema": "Infrações em acidentes",
   "enunciado": "A única afirmação correta sobre Acidentes é:",
   "alternativas": [
     "Ambulâncias gozam de livre circulação, estacionamento e parada em qualquer situação, ainda que não estejam em serviço de urgência.",
@@ -5818,7 +5818,7 @@
 },
     {
   "id": "otr-0278",
-  "tema": "Acidentes",
+  "tema": "Remoção em acidentes",
   "enunciado": "Considerando Acidentes, selecione a proposição verdadeira.",
   "alternativas": [
     "As indicações do semáforo prevalecem sobre as ordens do agente de trânsito.",
@@ -5839,7 +5839,7 @@
 },
     {
   "id": "otr-0279",
-  "tema": "Acidentes",
+  "tema": "Infrações em acidentes",
   "enunciado": "Qual opção corresponde corretamente a Acidentes?",
   "alternativas": [
     "Para habilitar-se na categoria E, exige-se que o candidato esteja habilitado há, no mínimo, dois anos na categoria C.",
@@ -5860,7 +5860,7 @@
 },
     {
   "id": "otr-0280",
-  "tema": "Acidentes",
+  "tema": "Infrações em acidentes",
   "enunciado": "A respeito das normas de Acidentes, identifique a alternativa correta.",
   "alternativas": [
     "O condutor envolvido em acidente sem vítima que deixa de adotar providências para remover o veículo do local, quando necessário para garantir a segurança e a fluidez do trânsito, comete infração de natureza média.",
@@ -5881,7 +5881,7 @@
 },
     {
   "id": "otr-0281",
-  "tema": "Acidentes",
+  "tema": "Remoção em acidentes",
   "enunciado": "Marque o enunciado correto sobre Acidentes.",
   "alternativas": [
     "Estacionar em vaga reservada a pessoa com deficiência sem a devida credencial constitui infração de natureza média.",
@@ -5902,7 +5902,7 @@
 },
     {
   "id": "otr-0282",
-  "tema": "Acidentes",
+  "tema": "Infrações em acidentes",
   "enunciado": "Sobre o conteúdo de Acidentes, escolha a afirmação verdadeira.",
   "alternativas": [
     "Deverá ser imposta a penalidade de advertência por escrito à infração de natureza grave, passível de multa, caso o infrator não tenha cometido nenhuma outra infração nos últimos doze meses.",
@@ -5923,7 +5923,7 @@
 },
     {
   "id": "otr-0283",
-  "tema": "Acidentes",
+  "tema": "Infrações em acidentes",
   "enunciado": "Indique qual alternativa está correta em Acidentes.",
   "alternativas": [
     "Na lesão corporal culposa na direção de veículo automotor, deixam de ser aplicados os benefícios da Lei 9.099/1995 quando o agente trafega em velocidade superior à máxima permitida em 30 km/h.",
@@ -5944,7 +5944,7 @@
 },
     {
   "id": "otr-0284",
-  "tema": "Acidentes",
+  "tema": "Remoção em acidentes",
   "enunciado": "Assinale a proposição compatível com Acidentes.",
   "alternativas": [
     "Em caso de acidente de trânsito, a autoridade ou o agente policial que primeiro tomar conhecimento do fato poderá autorizar, independentemente de exame do local, a imediata remoção das pessoas que tenham sofrido lesão e dos veículos envolvidos, se estiverem no leito da via e prejudicarem o tráfego.",
@@ -5965,7 +5965,7 @@
 },
     {
   "id": "otr-0285",
-  "tema": "Acidentes",
+  "tema": "Infrações em acidentes",
   "enunciado": "Sobre Acidentes, assinale a afirmativa correta.",
   "alternativas": [
     "A pena de suspensão ou de proibição de se obter a permissão ou a habilitação para dirigir, imposta por crime de trânsito, tem duração de seis meses a três anos.",
@@ -5986,7 +5986,7 @@
 },
     {
   "id": "otr-0286",
-  "tema": "Acidentes",
+  "tema": "Infrações em acidentes",
   "enunciado": "A respeito de Acidentes, marque a opção verdadeira.",
   "alternativas": [
     "Os pedestres que atravessam a via sobre as faixas delimitadas para esse fim têm prioridade de passagem em qualquer local, inclusive onde houver sinalização semafórica que lhes seja desfavorável.",
@@ -6007,7 +6007,7 @@
 },
     {
   "id": "otr-0287",
-  "tema": "Acidentes",
+  "tema": "Remoção em acidentes",
   "enunciado": "Qual alternativa apresenta informação correta sobre Acidentes?",
   "alternativas": [
     "A Junta Administrativa de Recursos de Infrações (Jari) é o órgão máximo executivo de trânsito da União.",
@@ -6028,7 +6028,7 @@
 },
     {
   "id": "otr-0288",
-  "tema": "Acidentes",
+  "tema": "Infrações em acidentes",
   "enunciado": "Em relação a Acidentes, escolha a afirmação correta.",
   "alternativas": [
     "Deixar o condutor envolvido em acidente com vítima de prestar ou providenciar socorro, podendo fazê-lo, é infração gravíssima, punida com multa multiplicada por cinco e suspensão do direito de dirigir.",
@@ -6049,7 +6049,7 @@
 },
     {
   "id": "otr-0289",
-  "tema": "Acidentes",
+  "tema": "Infrações em acidentes",
   "enunciado": "Acerca de Acidentes, assinale o item correto.",
   "alternativas": [
     "O porte do Certificado de Licenciamento Anual é obrigatório mesmo quando o agente consegue verificar o licenciamento no sistema informatizado no momento da fiscalização.",
@@ -6070,7 +6070,7 @@
 },
     {
   "id": "otr-0290",
-  "tema": "Acidentes",
+  "tema": "Remoção em acidentes",
   "enunciado": "Indique a proposição correta sobre Acidentes.",
   "alternativas": [
     "Ciclomotor é o veículo de duas ou três rodas, com motor de combustão interna de até 50 cm³, cuja velocidade máxima de fabricação não exceda 60 km/h.",
@@ -6091,7 +6091,7 @@
 },
     {
   "id": "otr-0291",
-  "tema": "Acidentes",
+  "tema": "Infrações em acidentes",
   "enunciado": "No tema Acidentes, qual afirmação está de acordo com a regra?",
   "alternativas": [
     "Nas interseções e em suas proximidades, a ultrapassagem é permitida desde que o condutor sinalize a manobra com antecedência.",
@@ -6112,7 +6112,7 @@
 },
     {
   "id": "otr-0292",
-  "tema": "Acidentes",
+  "tema": "Infrações em acidentes",
   "enunciado": "Assinale a alternativa verdadeira a respeito de Acidentes.",
   "alternativas": [
     "O condutor envolvido em acidente sem vítima que deixa de adotar providências para remover o veículo do local, quando necessário para garantir a segurança e a fluidez do trânsito, comete infração de natureza média.",
@@ -6133,7 +6133,7 @@
 },
     {
   "id": "otr-0293",
-  "tema": "Acidentes",
+  "tema": "Remoção em acidentes",
   "enunciado": "Qual enunciado está correto quanto a Acidentes?",
   "alternativas": [
     "Quem opta pelo sistema de notificação eletrônica e abre mão da defesa e do recurso pode pagar a multa por 50% do seu valor.",
@@ -6154,7 +6154,7 @@
 },
     {
   "id": "otr-0294",
-  "tema": "Acidentes",
+  "tema": "Infrações em acidentes",
   "enunciado": "Sobre as regras de Acidentes, marque a opção certa.",
   "alternativas": [
     "Transitar com o veículo sobre a calçada é infração de natureza leve.",
@@ -6175,7 +6175,7 @@
 },
     {
   "id": "otr-0295",
-  "tema": "Acidentes",
+  "tema": "Infrações em acidentes",
   "enunciado": "Em matéria de Acidentes, assinale a afirmação correta.",
   "alternativas": [
     "No Sistema Nacional de Trânsito, a função de coordenador do sistema e de órgão máximo normativo e consultivo é exercida pelo órgão máximo executivo de trânsito da União.",
@@ -6616,7 +6616,7 @@
 },
     {
   "id": "otr-0316",
-  "tema": "Registro e licenciamento",
+  "tema": "Licenciamento",
   "enunciado": "Considerando Registro e licenciamento, selecione a proposição verdadeira.",
   "alternativas": [
     "Todo veículo automotor, elétrico, articulado, reboque ou semirreboque, para transitar na via, deverá ser licenciado anualmente pelo órgão executivo de trânsito do estado ou do Distrito Federal onde estiver registrado.",
@@ -6637,7 +6637,7 @@
 },
     {
   "id": "otr-0317",
-  "tema": "Registro e licenciamento",
+  "tema": "Registro de veículos",
   "enunciado": "Qual opção corresponde corretamente a Registro e licenciamento?",
   "alternativas": [
     "No caso de transferência de propriedade, o novo proprietário tem prazo de sessenta dias para adotar as providências necessárias à expedição do novo Certificado de Registro de Veículo.",
@@ -6658,7 +6658,7 @@
 },
     {
   "id": "otr-0318",
-  "tema": "Registro e licenciamento",
+  "tema": "Licenciamento",
   "enunciado": "A respeito das normas de Registro e licenciamento, identifique a alternativa correta.",
   "alternativas": [
     "No caso de transferência de propriedade, o novo proprietário tem prazo de sessenta dias para adotar as providências necessárias à expedição do novo Certificado de Registro de Veículo.",
@@ -6679,7 +6679,7 @@
 },
     {
   "id": "otr-0319",
-  "tema": "Registro e licenciamento",
+  "tema": "Licenciamento",
   "enunciado": "Marque o enunciado correto sobre Registro e licenciamento.",
   "alternativas": [
     "No caso de transferência de propriedade, o novo proprietário tem prazo de sessenta dias para adotar as providências necessárias à expedição do novo Certificado de Registro de Veículo.",
@@ -6700,7 +6700,7 @@
 },
     {
   "id": "otr-0320",
-  "tema": "Registro e licenciamento",
+  "tema": "Registro de veículos",
   "enunciado": "Sobre o conteúdo de Registro e licenciamento, escolha a afirmação verdadeira.",
   "alternativas": [
     "Todo veículo automotor, elétrico, articulado, reboque ou semirreboque deve ser registrado no órgão executivo de trânsito do estado ou do DF, no município de domicílio ou residência do proprietário.",
@@ -6721,7 +6721,7 @@
 },
     {
   "id": "otr-0321",
-  "tema": "Registro e licenciamento",
+  "tema": "Licenciamento",
   "enunciado": "Indique qual alternativa está correta em Registro e licenciamento.",
   "alternativas": [
     "No caso de transferência de propriedade, o novo proprietário tem prazo de sessenta dias para adotar as providências necessárias à expedição do novo Certificado de Registro de Veículo.",
@@ -6742,7 +6742,7 @@
 },
     {
   "id": "otr-0322",
-  "tema": "Registro e licenciamento",
+  "tema": "Licenciamento",
   "enunciado": "Assinale a proposição compatível com Registro e licenciamento.",
   "alternativas": [
     "No caso de transferência de propriedade, o novo proprietário tem prazo de sessenta dias para adotar as providências necessárias à expedição do novo Certificado de Registro de Veículo.",
@@ -6763,7 +6763,7 @@
 },
     {
   "id": "otr-0323",
-  "tema": "Registro e licenciamento",
+  "tema": "Registro de veículos",
   "enunciado": "Sobre Registro e licenciamento, assinale a afirmativa correta.",
   "alternativas": [
     "No caso de transferência de propriedade, o novo proprietário tem prazo de sessenta dias para adotar as providências necessárias à expedição do novo Certificado de Registro de Veículo.",
@@ -6784,7 +6784,7 @@
 },
     {
   "id": "otr-0324",
-  "tema": "Registro e licenciamento",
+  "tema": "Licenciamento",
   "enunciado": "A respeito de Registro e licenciamento, marque a opção verdadeira.",
   "alternativas": [
     "O veículo só é considerado licenciado se estiverem quitados os débitos de tributos, encargos e multas de trânsito e ambientais vinculados a ele.",
@@ -6805,7 +6805,7 @@
 },
     {
   "id": "otr-0325",
-  "tema": "Registro e licenciamento",
+  "tema": "Licenciamento",
   "enunciado": "Qual alternativa apresenta informação correta sobre Registro e licenciamento?",
   "alternativas": [
     "No caso de transferência de propriedade, o novo proprietário tem prazo de sessenta dias para adotar as providências necessárias à expedição do novo Certificado de Registro de Veículo.",
@@ -6826,7 +6826,7 @@
 },
     {
   "id": "otr-0326",
-  "tema": "Registro e licenciamento",
+  "tema": "Registro de veículos",
   "enunciado": "Em relação a Registro e licenciamento, escolha a afirmação correta.",
   "alternativas": [
     "No caso de transferência de propriedade, o novo proprietário tem prazo de sessenta dias para adotar as providências necessárias à expedição do novo Certificado de Registro de Veículo.",
@@ -6847,7 +6847,7 @@
 },
     {
   "id": "otr-0327",
-  "tema": "Registro e licenciamento",
+  "tema": "Licenciamento",
   "enunciado": "Acerca de Registro e licenciamento, assinale o item correto.",
   "alternativas": [
     "No caso de transferência de propriedade, o novo proprietário tem prazo de sessenta dias para adotar as providências necessárias à expedição do novo Certificado de Registro de Veículo.",
@@ -6868,7 +6868,7 @@
 },
     {
   "id": "otr-0328",
-  "tema": "Registro e licenciamento",
+  "tema": "Licenciamento",
   "enunciado": "Indique a proposição correta sobre Registro e licenciamento.",
   "alternativas": [
     "Todo veículo automotor, elétrico, articulado, reboque ou semirreboque, para transitar na via, deverá ser licenciado anualmente pelo órgão executivo de trânsito do estado ou do Distrito Federal onde estiver registrado.",
@@ -6889,7 +6889,7 @@
 },
     {
   "id": "otr-0329",
-  "tema": "Registro e licenciamento",
+  "tema": "Registro de veículos",
   "enunciado": "No tema Registro e licenciamento, qual afirmação está de acordo com a regra?",
   "alternativas": [
     "No caso de transferência de propriedade, o novo proprietário tem prazo de sessenta dias para adotar as providências necessárias à expedição do novo Certificado de Registro de Veículo.",
@@ -6910,7 +6910,7 @@
 },
     {
   "id": "otr-0330",
-  "tema": "Registro e licenciamento",
+  "tema": "Licenciamento",
   "enunciado": "Assinale a alternativa verdadeira a respeito de Registro e licenciamento.",
   "alternativas": [
     "No caso de transferência de propriedade, o novo proprietário tem prazo de sessenta dias para adotar as providências necessárias à expedição do novo Certificado de Registro de Veículo.",
@@ -6931,7 +6931,7 @@
 },
     {
   "id": "otr-0331",
-  "tema": "Registro e licenciamento",
+  "tema": "Licenciamento",
   "enunciado": "Qual enunciado está correto quanto a Registro e licenciamento?",
   "alternativas": [
     "No caso de transferência de propriedade, o novo proprietário tem prazo de sessenta dias para adotar as providências necessárias à expedição do novo Certificado de Registro de Veículo.",
@@ -6952,7 +6952,7 @@
 },
     {
   "id": "otr-0332",
-  "tema": "Registro e licenciamento",
+  "tema": "Registro de veículos",
   "enunciado": "Sobre as regras de Registro e licenciamento, marque a opção certa.",
   "alternativas": [
     "Todo veículo automotor, elétrico, articulado, reboque ou semirreboque deve ser registrado no órgão executivo de trânsito do estado ou do DF, no município de domicílio ou residência do proprietário.",
@@ -6973,7 +6973,7 @@
 },
     {
   "id": "otr-0333",
-  "tema": "Registro e licenciamento",
+  "tema": "Licenciamento",
   "enunciado": "Em matéria de Registro e licenciamento, assinale a afirmação correta.",
   "alternativas": [
     "No caso de transferência de propriedade, o novo proprietário tem prazo de sessenta dias para adotar as providências necessárias à expedição do novo Certificado de Registro de Veículo.",
@@ -6994,7 +6994,7 @@
 },
     {
   "id": "otr-0334",
-  "tema": "Registro e licenciamento",
+  "tema": "Licenciamento",
   "enunciado": "Escolha a alternativa que descreve corretamente Registro e licenciamento.",
   "alternativas": [
     "No caso de transferência de propriedade, o novo proprietário tem prazo de sessenta dias para adotar as providências necessárias à expedição do novo Certificado de Registro de Veículo.",
@@ -7015,7 +7015,7 @@
 },
     {
   "id": "otr-0335",
-  "tema": "Registro e licenciamento",
+  "tema": "Registro de veículos",
   "enunciado": "A única afirmação correta sobre Registro e licenciamento é:",
   "alternativas": [
     "No caso de transferência de propriedade, o novo proprietário tem prazo de sessenta dias para adotar as providências necessárias à expedição do novo Certificado de Registro de Veículo.",
@@ -7036,7 +7036,7 @@
 },
     {
   "id": "otr-0336",
-  "tema": "Sistema Nacional de Trânsito",
+  "tema": "Órgãos normativos",
   "enunciado": "Qual opção corresponde corretamente a Sistema Nacional de Trânsito?",
   "alternativas": [
     "Compete ao Contran estabelecer as normas regulamentares referidas no Código de Trânsito Brasileiro e as diretrizes da Política Nacional de Trânsito.",
@@ -7057,7 +7057,7 @@
 },
     {
   "id": "otr-0337",
-  "tema": "Sistema Nacional de Trânsito",
+  "tema": "Órgãos fiscalizadores e recursais",
   "enunciado": "A respeito das normas de Sistema Nacional de Trânsito, identifique a alternativa correta.",
   "alternativas": [
     "Nas rodovias federais, compete à PRF aplicar e arrecadar as multas por infrações de trânsito, mas as medidas administrativas cabem exclusivamente ao Dnit.",
@@ -7078,7 +7078,7 @@
 },
     {
   "id": "otr-0338",
-  "tema": "Sistema Nacional de Trânsito",
+  "tema": "Órgãos normativos",
   "enunciado": "Marque o enunciado correto sobre Sistema Nacional de Trânsito.",
   "alternativas": [
     "A Junta Administrativa de Recursos de Infrações (Jari) é o órgão máximo executivo de trânsito da União.",
@@ -7099,7 +7099,7 @@
 },
     {
   "id": "otr-0339",
-  "tema": "Sistema Nacional de Trânsito",
+  "tema": "Órgãos executivos",
   "enunciado": "Sobre o conteúdo de Sistema Nacional de Trânsito, escolha a afirmação verdadeira.",
   "alternativas": [
     "Compete à Polícia Rodoviária Federal expedir e cassar a Permissão para Dirigir e a Carteira Nacional de Habilitação dos condutores flagrados em rodovias federais.",
@@ -7120,7 +7120,7 @@
 },
     {
   "id": "otr-0340",
-  "tema": "Sistema Nacional de Trânsito",
+  "tema": "Disposições preliminares",
   "enunciado": "Indique qual alternativa está correta em Sistema Nacional de Trânsito.",
   "alternativas": [
     "Os órgãos do Sistema Nacional de Trânsito respondem objetivamente por danos causados aos cidadãos em razão de ação, omissão ou erro na execução e manutenção de programas e serviços que garantam o trânsito seguro.",
@@ -7141,7 +7141,7 @@
 },
     {
   "id": "otr-0341",
-  "tema": "Sistema Nacional de Trânsito",
+  "tema": "Órgãos normativos",
   "enunciado": "Assinale a proposição compatível com Sistema Nacional de Trânsito.",
   "alternativas": [
     "Nas rodovias federais, compete à PRF aplicar e arrecadar as multas por infrações de trânsito, mas as medidas administrativas cabem exclusivamente ao Dnit.",
@@ -7162,7 +7162,7 @@
 },
     {
   "id": "otr-0342",
-  "tema": "Sistema Nacional de Trânsito",
+  "tema": "Órgãos fiscalizadores e recursais",
   "enunciado": "Sobre Sistema Nacional de Trânsito, assinale a afirmativa correta.",
   "alternativas": [
     "A Junta Administrativa de Recursos de Infrações (Jari) é o órgão máximo executivo de trânsito da União.",
@@ -7183,7 +7183,7 @@
 },
     {
   "id": "otr-0343",
-  "tema": "Sistema Nacional de Trânsito",
+  "tema": "Órgãos normativos",
   "enunciado": "A respeito de Sistema Nacional de Trânsito, marque a opção verdadeira.",
   "alternativas": [
     "Compete à Polícia Rodoviária Federal expedir e cassar a Permissão para Dirigir e a Carteira Nacional de Habilitação dos condutores flagrados em rodovias federais.",
@@ -7204,7 +7204,7 @@
 },
     {
   "id": "otr-0344",
-  "tema": "Sistema Nacional de Trânsito",
+  "tema": "Órgãos executivos",
   "enunciado": "Qual alternativa apresenta informação correta sobre Sistema Nacional de Trânsito?",
   "alternativas": [
     "Para exercer as competências de trânsito previstas no CTB, os municípios devem integrar-se ao Sistema Nacional de Trânsito.",
@@ -7225,7 +7225,7 @@
 },
     {
   "id": "otr-0345",
-  "tema": "Sistema Nacional de Trânsito",
+  "tema": "Disposições preliminares",
   "enunciado": "Em relação a Sistema Nacional de Trânsito, escolha a afirmação correta.",
   "alternativas": [
     "Nas rodovias federais, compete à PRF aplicar e arrecadar as multas por infrações de trânsito, mas as medidas administrativas cabem exclusivamente ao Dnit.",
@@ -7246,7 +7246,7 @@
 },
     {
   "id": "otr-0346",
-  "tema": "Sistema Nacional de Trânsito",
+  "tema": "Órgãos normativos",
   "enunciado": "Acerca de Sistema Nacional de Trânsito, assinale o item correto.",
   "alternativas": [
     "A Junta Administrativa de Recursos de Infrações (Jari) é o órgão máximo executivo de trânsito da União.",
@@ -7267,7 +7267,7 @@
 },
     {
   "id": "otr-0347",
-  "tema": "Sistema Nacional de Trânsito",
+  "tema": "Órgãos fiscalizadores e recursais",
   "enunciado": "Indique a proposição correta sobre Sistema Nacional de Trânsito.",
   "alternativas": [
     "Compete à Polícia Rodoviária Federal expedir e cassar a Permissão para Dirigir e a Carteira Nacional de Habilitação dos condutores flagrados em rodovias federais.",
@@ -7288,7 +7288,7 @@
 },
     {
   "id": "otr-0348",
-  "tema": "Sistema Nacional de Trânsito",
+  "tema": "Órgãos normativos",
   "enunciado": "No tema Sistema Nacional de Trânsito, qual afirmação está de acordo com a regra?",
   "alternativas": [
     "O Contran, coordenador do Sistema Nacional de Trânsito, é o órgão máximo normativo e consultivo do sistema.",
@@ -7309,7 +7309,7 @@
 },
     {
   "id": "otr-0349",
-  "tema": "Sistema Nacional de Trânsito",
+  "tema": "Órgãos executivos",
   "enunciado": "Assinale a alternativa verdadeira a respeito de Sistema Nacional de Trânsito.",
   "alternativas": [
     "Nas rodovias federais, compete à PRF aplicar e arrecadar as multas por infrações de trânsito, mas as medidas administrativas cabem exclusivamente ao Dnit.",
@@ -7330,7 +7330,7 @@
 },
     {
   "id": "otr-0350",
-  "tema": "Sistema Nacional de Trânsito",
+  "tema": "Disposições preliminares",
   "enunciado": "Qual enunciado está correto quanto a Sistema Nacional de Trânsito?",
   "alternativas": [
     "A Junta Administrativa de Recursos de Infrações (Jari) é o órgão máximo executivo de trânsito da União.",
@@ -7351,7 +7351,7 @@
 },
     {
   "id": "otr-0351",
-  "tema": "Sistema Nacional de Trânsito",
+  "tema": "Órgãos normativos",
   "enunciado": "Sobre as regras de Sistema Nacional de Trânsito, marque a opção certa.",
   "alternativas": [
     "Compete à Polícia Rodoviária Federal expedir e cassar a Permissão para Dirigir e a Carteira Nacional de Habilitação dos condutores flagrados em rodovias federais.",
@@ -7372,7 +7372,7 @@
 },
     {
   "id": "otr-0352",
-  "tema": "Sistema Nacional de Trânsito",
+  "tema": "Órgãos fiscalizadores e recursais",
   "enunciado": "Em matéria de Sistema Nacional de Trânsito, assinale a afirmação correta.",
   "alternativas": [
     "No âmbito das rodovias e estradas federais, compete à Polícia Rodoviária Federal executar a fiscalização de trânsito e aplicar as penalidades de advertência por escrito e de multa, além das medidas administrativas cabíveis.",
@@ -7393,7 +7393,7 @@
 },
     {
   "id": "otr-0353",
-  "tema": "Sistema Nacional de Trânsito",
+  "tema": "Órgãos normativos",
   "enunciado": "Escolha a alternativa que descreve corretamente Sistema Nacional de Trânsito.",
   "alternativas": [
     "Nas rodovias federais, compete à PRF aplicar e arrecadar as multas por infrações de trânsito, mas as medidas administrativas cabem exclusivamente ao Dnit.",
@@ -7414,7 +7414,7 @@
 },
     {
   "id": "otr-0354",
-  "tema": "Sistema Nacional de Trânsito",
+  "tema": "Órgãos executivos",
   "enunciado": "A única afirmação correta sobre Sistema Nacional de Trânsito é:",
   "alternativas": [
     "A Junta Administrativa de Recursos de Infrações (Jari) é o órgão máximo executivo de trânsito da União.",
@@ -7435,7 +7435,7 @@
 },
     {
   "id": "otr-0355",
-  "tema": "Sistema Nacional de Trânsito",
+  "tema": "Disposições preliminares",
   "enunciado": "Considerando Sistema Nacional de Trânsito, selecione a proposição verdadeira.",
   "alternativas": [
     "Compete à Polícia Rodoviária Federal expedir e cassar a Permissão para Dirigir e a Carteira Nacional de Habilitação dos condutores flagrados em rodovias federais.",
@@ -7456,7 +7456,7 @@
 },
     {
   "id": "otr-0356",
-  "tema": "Processo administrativo",
+  "tema": "Pagamento de multas",
   "enunciado": "A respeito das normas de Processo administrativo, identifique a alternativa correta.",
   "alternativas": [
     "A multa pode ser paga até a data do vencimento indicada na notificação por 80% do seu valor.",
@@ -7477,7 +7477,7 @@
 },
     {
   "id": "otr-0357",
-  "tema": "Processo administrativo",
+  "tema": "Recursos",
   "enunciado": "Marque o enunciado correto sobre Processo administrativo.",
   "alternativas": [
     "Compete à Polícia Rodoviária Federal expedir e cassar a Permissão para Dirigir e a Carteira Nacional de Habilitação dos condutores flagrados em rodovias federais.",
@@ -7498,7 +7498,7 @@
 },
     {
   "id": "otr-0358",
-  "tema": "Processo administrativo",
+  "tema": "Pagamento de multas",
   "enunciado": "Sobre o conteúdo de Processo administrativo, escolha a afirmação verdadeira.",
   "alternativas": [
     "Onde não existir sinalização regulamentadora, a velocidade máxima permitida nas vias arteriais é de 80 km/h.",
@@ -7519,7 +7519,7 @@
 },
     {
   "id": "otr-0359",
-  "tema": "Processo administrativo",
+  "tema": "Recursos",
   "enunciado": "Indique qual alternativa está correta em Processo administrativo.",
   "alternativas": [
     "Para obter a habilitação, o candidato deve, entre outros requisitos, ter concluído o ensino fundamental.",
@@ -7540,7 +7540,7 @@
 },
     {
   "id": "otr-0360",
-  "tema": "Processo administrativo",
+  "tema": "Pagamento de multas",
   "enunciado": "Assinale a proposição compatível com Processo administrativo.",
   "alternativas": [
     "A multa pode ser paga até a data do vencimento indicada na notificação por 80% do seu valor.",
@@ -7561,7 +7561,7 @@
 },
     {
   "id": "otr-0361",
-  "tema": "Processo administrativo",
+  "tema": "Recursos",
   "enunciado": "Sobre Processo administrativo, assinale a afirmativa correta.",
   "alternativas": [
     "Deixar o condutor ou o passageiro de usar o cinto de segurança constitui infração gravíssima.",
@@ -7582,7 +7582,7 @@
 },
     {
   "id": "otr-0362",
-  "tema": "Processo administrativo",
+  "tema": "Pagamento de multas",
   "enunciado": "A respeito de Processo administrativo, marque a opção verdadeira.",
   "alternativas": [
     "A remoção do veículo está entre as penalidades previstas no Código de Trânsito Brasileiro.",
@@ -7603,7 +7603,7 @@
 },
     {
   "id": "otr-0363",
-  "tema": "Processo administrativo",
+  "tema": "Recursos",
   "enunciado": "Qual alternativa apresenta informação correta sobre Processo administrativo?",
   "alternativas": [
     "Fica sujeito à suspensão do direito de dirigir o condutor que somar 20 pontos em doze meses, desde que conste ao menos uma infração gravíssima na pontuação.",
@@ -7624,7 +7624,7 @@
 },
     {
   "id": "otr-0364",
-  "tema": "Processo administrativo",
+  "tema": "Pagamento de multas",
   "enunciado": "Em relação a Processo administrativo, escolha a afirmação correta.",
   "alternativas": [
     "A multa pode ser paga até a data do vencimento indicada na notificação por 80% do seu valor.",
@@ -7645,7 +7645,7 @@
 },
     {
   "id": "otr-0365",
-  "tema": "Processo administrativo",
+  "tema": "Recursos",
   "enunciado": "Acerca de Processo administrativo, assinale o item correto.",
   "alternativas": [
     "Se do racha resultar morte, e as circunstâncias demonstrarem que o agente não quis o resultado nem assumiu o risco de produzi-lo, a pena será de reclusão de três a seis anos.",
@@ -7666,7 +7666,7 @@
 },
     {
   "id": "otr-0366",
-  "tema": "Processo administrativo",
+  "tema": "Pagamento de multas",
   "enunciado": "Indique a proposição correta sobre Processo administrativo.",
   "alternativas": [
     "No caso de transferência de propriedade, o novo proprietário tem prazo de sessenta dias para adotar as providências necessárias à expedição do novo Certificado de Registro de Veículo.",
@@ -7687,7 +7687,7 @@
 },
     {
   "id": "otr-0367",
-  "tema": "Processo administrativo",
+  "tema": "Recursos",
   "enunciado": "No tema Processo administrativo, qual afirmação está de acordo com a regra?",
   "alternativas": [
     "Crianças com idade inferior a dez anos devem ser transportadas no banco traseiro, ainda que já tenham atingido 1,45 m de altura.",
@@ -7708,7 +7708,7 @@
 },
     {
   "id": "otr-0368",
-  "tema": "Processo administrativo",
+  "tema": "Pagamento de multas",
   "enunciado": "Assinale a alternativa verdadeira a respeito de Processo administrativo.",
   "alternativas": [
     "A multa pode ser paga até a data do vencimento indicada na notificação por 80% do seu valor.",
@@ -7729,7 +7729,7 @@
 },
     {
   "id": "otr-0369",
-  "tema": "Processo administrativo",
+  "tema": "Recursos",
   "enunciado": "Qual enunciado está correto quanto a Processo administrativo?",
   "alternativas": [
     "Obra que possa perturbar a livre circulação de veículos e pedestres pode ser iniciada sem permissão prévia, desde que o órgão de trânsito seja comunicado em até 48 horas.",
@@ -7750,7 +7750,7 @@
 },
     {
   "id": "otr-0370",
-  "tema": "Processo administrativo",
+  "tema": "Pagamento de multas",
   "enunciado": "Sobre as regras de Processo administrativo, marque a opção certa.",
   "alternativas": [
     "Ciclofaixa é a pista própria destinada à circulação de ciclos, separada fisicamente do tráfego comum.",
@@ -7771,7 +7771,7 @@
 },
     {
   "id": "otr-0371",
-  "tema": "Processo administrativo",
+  "tema": "Recursos",
   "enunciado": "Em matéria de Processo administrativo, assinale a afirmação correta.",
   "alternativas": [
     "Nas vias rurais sem acostamento, os pedestres devem circular pelos bordos da pista, em fila única, no mesmo sentido de deslocamento dos veículos.",
@@ -7792,7 +7792,7 @@
 },
     {
   "id": "otr-0372",
-  "tema": "Processo administrativo",
+  "tema": "Pagamento de multas",
   "enunciado": "Escolha a alternativa que descreve corretamente Processo administrativo.",
   "alternativas": [
     "A multa pode ser paga até a data do vencimento indicada na notificação por 80% do seu valor.",
@@ -7813,7 +7813,7 @@
 },
     {
   "id": "otr-0373",
-  "tema": "Processo administrativo",
+  "tema": "Recursos",
   "enunciado": "A única afirmação correta sobre Processo administrativo é:",
   "alternativas": [
     "O veículo de condução escolar deve passar por inspeção anual para verificação dos equipamentos obrigatórios e de segurança.",
@@ -7834,7 +7834,7 @@
 },
     {
   "id": "otr-0374",
-  "tema": "Processo administrativo",
+  "tema": "Pagamento de multas",
   "enunciado": "Considerando Processo administrativo, selecione a proposição verdadeira.",
   "alternativas": [
     "Transitar com o veículo sobre a calçada é infração de natureza leve.",
@@ -7855,7 +7855,7 @@
 },
     {
   "id": "otr-0375",
-  "tema": "Processo administrativo",
+  "tema": "Recursos",
   "enunciado": "Qual opção corresponde corretamente a Processo administrativo?",
   "alternativas": [
     "Quem opta pelo sistema de notificação eletrônica e abre mão da defesa e do recurso pode pagar a multa por 50% do seu valor.",

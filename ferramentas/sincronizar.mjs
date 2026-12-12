@@ -58,7 +58,7 @@ async function main() {
       if (!q || !ID_VALIDO.test(id)) problemas.push(`objetivas/${arquivo}, item ${i}: id inválido`);
       else if (vistos.has(id)) problemas.push(`${id}: id repetido`);
       else if (!q.tema || !q.enunciado) problemas.push(`${id}: falta tema ou enunciado`);
-      else if (!Array.isArray(alts) || alts.length < 4 || alts.length > 5 || alts.some(a => !String(a || '').trim()) || new Set(alts).size !== alts.length) problemas.push(`${id}: precisa de 4 ou 5 alternativas distintas`);
+      else if (!Array.isArray(alts) || alts.length < 3 || alts.length > 5 || alts.some(a => !String(a || '').trim()) || new Set(alts).size !== alts.length) problemas.push(`${id}: precisa de 3 a 5 alternativas distintas`);
       else if (!letras.includes(q.gabarito)) problemas.push(`${id}: gabarito fora das alternativas`);
       else {
         const e = q.explicacao || {}, ex = e.exemplos;
