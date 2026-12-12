@@ -1786,7 +1786,7 @@ function renderStTree() {
         const selecionado = noTaxPorId(m.slug, ST.tema);
         const open = ST.materia === m.slug && ((ST.tema === 'todos' && !prefix.length) || diretos.some(t => t.tema === ST.tema) || ST.tema === n.id || (selecionado && path.every((nome, i) => selecionado.caminho[i] === nome)));
         const vazio = semMapeados && !classePalavras ? '<button class="' + (ST.tema === n.id ? 'selected' : '') + '" data-st-materia="' + esc(m.slug) + '" data-st-tema="' + esc(n.id) + '"><span>' + esc(n.nome) + '</span><small class="st-count">0</small></button>' : '';
-        return '<details' + (open ? ' open' : '') + '><summary>' + esc(n.nome) + '<small class="st-count">' + total + ' questões</small></summary><div class="children">' + botoes + vazio + filhos + '</div></details>';
+        return '<details' + (open ? ' open' : '') + '><summary data-st-materia="' + esc(m.slug) + '" data-st-tema="' + esc(n.id) + '">' + esc(n.nome) + '<small class="st-count">' + total + ' questões</small></summary><div class="children">' + botoes + vazio + filhos + '</div></details>';
       };
       const contar = n => {
         const nomes = new Set(n.temas || []);
