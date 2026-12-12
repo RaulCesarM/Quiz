@@ -384,7 +384,7 @@ body[data-view=prova] .site-header,body[data-view=prova] .site-footer{display:no
 body[data-view=prova] .app{padding:0 24px 36px}
 body[data-view=prova] .pv-top{background:rgba(17,26,42,.96);border-bottom:1px solid #2a3850}
 .st-layout{display:grid;grid-template-columns:290px minmax(0,1fr);gap:18px;align-items:start}
-.st-sidebar{background:#101722;border:1px solid #2b3545;border-radius:18px;padding:16px;max-height:none;overflow:visible;position:static}
+.st-sidebar{background:#101722;border:1px solid #2b3545;border-radius:18px;padding:16px;max-height:none;overflow:visible;position:static;overflow-anchor:none;scrollbar-gutter:stable}
 .st-sidebar h2{font-size:14px;margin:0 0 4px}
 .st-sidebar .hint{font-size:11px;color:var(--mute);margin:0 0 12px}
 .st-tree details{margin:0 0 2px}
@@ -1307,7 +1307,10 @@ const TAXONOMIA_PT = [
           ] },
           { id: 'pt-adj-grau', nome: 'Grau', filhos: [
             { id: 'pt-adj-comparativo', nome: 'Comparativo', temas: ['Adjetivo · Comparativo'] },
-            { id: 'pt-adj-superlativo', nome: 'Superlativo', temas: ['Adjetivo · Superlativo'] }
+          { id: 'pt-adj-superlativo', nome: 'Superlativo', temas: ['Adjetivo · Superlativo'], filhos: [
+            { id: 'pt-adj-superlativo-analitico', nome: 'Analítico', temas: ['Adjetivo · Superlativo analítico'] },
+            { id: 'pt-adj-superlativo-sintetico', nome: 'Sintético', temas: ['Adjetivo · Superlativo sintético'] }
+          ] }
           ] },
           { id: 'pt-adj-locucao', nome: 'Locução adjetiva', temas: ['Adjetivo · Locução adjetiva'] },
           { id: 'pt-adj-posicao', nome: 'Posição e sentido', temas: ['Adjetivo · Posição e sentido'] }
@@ -1511,16 +1514,17 @@ function percorrerTaxonomiaPt(nos = TAXONOMIA_PT, caminho = []) {
 const NOS_PT = percorrerTaxonomiaPt();
 const noPtPorId = id => NOS_PT.find(n => n.id === id);
 const noPtPorTema = tema => NOS_PT.find(n => (n.temas || []).includes(tema));
+const temasDiretosTaxonomia = n => (n.temas || []).length ? n.temas : !(n.filhos || []).length ? [n.id] : [];
+const temasArvoreTaxonomia = n => [...temasDiretosTaxonomia(n), ...(n.filhos || []).flatMap(temasArvoreTaxonomia)];
 function temasDaTaxonomia(materia, id) {
   const no = noTaxPorId(materia, id); if (!no) return [];
-  const coletar = n => [...(n.temas || []), ...(n.filhos || []).flatMap(coletar)];
-  return [...new Set(coletar(no))];
+  return [...new Set(temasArvoreTaxonomia(no))];
 }
 const NOS_CTB = percorrerTaxonomiaPt(TAXONOMIA_CTB);
 const taxonomiaMateria = materia => materia === 'portugues' ? TAXONOMIA_PT : materia === 'transito' ? TAXONOMIA_CTB : null;
 const nosTaxonomia = materia => materia === 'portugues' ? NOS_PT : materia === 'transito' ? NOS_CTB : [];
 const noTaxPorId = (materia, id) => nosTaxonomia(materia).find(n => n.id === id);
-const noTaxPorTema = (materia, tema) => nosTaxonomia(materia).find(n => (n.temas || []).includes(tema));
+const noTaxPorTema = (materia, tema) => nosTaxonomia(materia).find(n => temasDiretosTaxonomia(n).includes(tema));
 function caminhoTema(materia, tema) {
   if (taxonomiaMateria(materia)) {
     const no = noTaxPorTema(materia, tema) || noTaxPorId(materia, tema);
@@ -1772,34 +1776,26 @@ function renderStTree() {
     const taxonomia = taxonomiaMateria(m.slug);
     if (taxonomia) {
       const renderNo = (n, prefix = []) => {
-        const path = [...prefix, n.nome], associados = new Set(n.temas || []);
+        const path = [...prefix, n.nome], associados = new Set(temasDiretosTaxonomia(n));
         const diretos = temas.filter(t => associados.has(t.tema));
         const filhos = (n.filhos || []).map(f => renderNo(f, path)).join('');
-        const temFolha = !(n.filhos || []).length;
-        const semMapeados = temFolha && !diretos.length;
-        const classePalavras = path.includes('Classes gramaticais');
-        const botoes = (classePalavras ? [] : diretos).map(t => {
-          const status = TOPICOS[m.slug + '|' + t.tema], selected = ST.materia === m.slug && ST.tema === t.tema;
-          return '<button class="' + (status && status.dominado ? 'mastered ' : '') + (selected ? 'selected' : '') + '" data-st-materia="' + esc(m.slug) + '" data-st-tema="' + esc(t.tema) + '"><span>' + esc(t.tema) + '</span><small class="st-count">' + Number(t.total || 0) + '</small>' + (status && status.dominado ? '<span class="check" aria-label="Dominado">✓</span>' : '') + '</button>';
-        }).join('');
         const total = diretos.reduce((sum, t) => sum + Number(t.total || 0), 0) + (n.filhos || []).reduce((sum, f) => sum + contar(f), 0);
         const selecionado = noTaxPorId(m.slug, ST.tema);
         const open = ST.materia === m.slug && ((ST.tema === 'todos' && !prefix.length) || diretos.some(t => t.tema === ST.tema) || ST.tema === n.id || (selecionado && path.every((nome, i) => selecionado.caminho[i] === nome)));
-        const vazio = semMapeados && !classePalavras ? '<button class="' + (ST.tema === n.id ? 'selected' : '') + '" data-st-materia="' + esc(m.slug) + '" data-st-tema="' + esc(n.id) + '"><span>' + esc(n.nome) + '</span><small class="st-count">0</small></button>' : '';
-        return '<details' + (open ? ' open' : '') + '><summary data-st-materia="' + esc(m.slug) + '" data-st-tema="' + esc(n.id) + '">' + esc(n.nome) + '<small class="st-count">' + total + ' questões</small></summary><div class="children">' + botoes + vazio + filhos + '</div></details>';
+        return '<details data-st-key="' + esc(m.slug + ':' + n.id) + '"' + (open ? ' open' : '') + '><summary data-st-materia="' + esc(m.slug) + '" data-st-tema="' + esc(n.id) + '">' + esc(n.nome) + '<small class="st-count">' + total + ' questões</small></summary><div class="children">' + filhos + '</div></details>';
       };
       const contar = n => {
-        const nomes = new Set(n.temas || []);
+        const nomes = new Set(temasDiretosTaxonomia(n));
         return temas.filter(t => nomes.has(t.tema)).reduce((s, t) => s + Number(t.total || 0), 0) + (n.filhos || []).reduce((s, f) => s + contar(f), 0);
       };
       const nos = nosTaxonomia(m.slug);
-      const atribuidos = new Set(nos.flatMap(n => n.temas || []));
+      const atribuidos = new Set(nos.flatMap(temasArvoreTaxonomia));
       const outros = temas.filter(t => !atribuidos.has(t.tema));
-      const outrosHtml = outros.length ? '<details><summary>Outros assuntos<small class="st-count">' + outros.reduce((s, t) => s + Number(t.total || 0), 0) + ' questões</small></summary><div class="children">' + outros.map(t => {
+      const outrosHtml = outros.length ? '<details data-st-key="outros:' + esc(m.slug) + '"><summary>Outros assuntos<small class="st-count">' + outros.reduce((s, t) => s + Number(t.total || 0), 0) + ' questões</small></summary><div class="children">' + outros.map(t => {
         const status = TOPICOS[m.slug + '|' + t.tema], selected = ST.tema === t.tema;
         return '<button class="' + (status && status.dominado ? 'mastered ' : '') + (selected ? 'selected' : '') + '" data-st-materia="' + esc(m.slug) + '" data-st-tema="' + esc(t.tema) + '"><span>' + esc(t.tema) + '</span><small class="st-count">' + Number(t.total || 0) + '</small>' + (status && status.dominado ? '<span class="check">✓</span>' : '') + '</button>';
       }).join('') + '</div></details>' : '';
-      return '<details' + (m.slug === ST.materia ? ' open' : '') + '><summary>' + esc(m.curto || curto(m.slug)) + '<small class="st-count">' + temas.reduce((s, t) => s + Number(t.total || 0), 0) + ' questões</small></summary><div class="children">' + taxonomia.map(n => renderNo(n)).join('') + outrosHtml + '</div></details>';
+      return '<details data-st-key="materia:' + esc(m.slug) + '"' + (m.slug === ST.materia ? ' open' : '') + '><summary>' + esc(m.curto || curto(m.slug)) + '<small class="st-count">' + temas.reduce((s, t) => s + Number(t.total || 0), 0) + ' questões</small></summary><div class="children">' + taxonomia.map(n => renderNo(n)).join('') + outrosHtml + '</div></details>';
     }
     const groups = [...new Set(temas.map(t => grupoRoadmap(m.slug, t.tema)))];
     const body = groups.map(g => {
@@ -1810,10 +1806,10 @@ function renderStTree() {
       }).join('');
       const questoesGrupo = temas.filter(t => grupoRoadmap(m.slug, t.tema) === g).reduce((n, t) => n + Number(t.total || 0), 0);
       const open = m.slug === ST.materia && (ST.tema === 'todos' || temas.some(t => t.tema === ST.tema && grupoRoadmap(m.slug, t.tema) === g));
-      return '<details' + (open ? ' open' : '') + '><summary>' + esc(g) + '<small class="st-count">' + questoesGrupo + ' questões</small></summary><div class="children">' + rows + '</div></details>';
+      return '<details data-st-key="grupo:' + esc(m.slug + ':' + g) + '"' + (open ? ' open' : '') + '><summary>' + esc(g) + '<small class="st-count">' + questoesGrupo + ' questões</small></summary><div class="children">' + rows + '</div></details>';
     }).join('');
     const totalQuestoes = temas.reduce((n, t) => n + Number(t.total || 0), 0);
-    return '<details' + (m.slug === ST.materia ? ' open' : '') + '><summary>' + esc(m.curto || curto(m.slug)) + '<small class="st-count">' + totalQuestoes + ' questões</small></summary><div class="children">' + body + '</div></details>';
+    return '<details data-st-key="materia:' + esc(m.slug) + '"' + (m.slug === ST.materia ? ' open' : '') + '><summary>' + esc(m.curto || curto(m.slug)) + '<small class="st-count">' + totalQuestoes + ' questões</small></summary><div class="children">' + body + '</div></details>';
   }).join('');
 }
 
@@ -1879,6 +1875,8 @@ function expObj(q, r) {
 function renderStamina(foco) {
   pararCron();
   const el = $('v-stamina'), hn = hojeN(), q = ST.fila[ST.pos], r = q ? ST.resp[kq(q)] : null;
+  const sidebarAnterior = el.querySelector('.st-sidebar'), scrollSidebar = sidebarAnterior ? sidebarAnterior.scrollTop : null;
+  const pastasAbertas = new Set(sidebarAnterior ? [...sidebarAnterior.querySelectorAll('.st-tree details[open][data-st-key]')].map(d => d.dataset.stKey) : []);
   const passos = Array.from({ length: META_STAMINA }, (_, i) => `<i class="${i < hn ? 'feito' : ''}"></i>`).join('');
   const meta = hn >= META_STAMINA ? `Hoje: <b>${hn}</b> · meta feita, siga quanto quiser` : `Hoje: <b>${hn}</b> de ${META_STAMINA} da meta`;
   const sessao = ST.feitas || ST.puladas ? `Nesta sessão: ${ST.certas} de ${ST.feitas} certas${ST.puladas ? ` · ${plural(ST.puladas, 'pulada', 'puladas')}` : ''}` : '';
@@ -1922,6 +1920,11 @@ function renderStamina(foco) {
     <div class="sel2 st-filters">${selM}${selT}</div>${tempo}
     <p class="nota st-status" id="st-aviso" role="status"${ST.aviso ? '' : ' hidden'}>${esc(ST.aviso)}</p>${corpo}</main>
   </div></div>`;
+  const sidebarAtual = el.querySelector('.st-sidebar');
+  if (sidebarAtual && scrollSidebar !== null) {
+    sidebarAtual.scrollTop = scrollSidebar;
+    sidebarAtual.querySelectorAll('.st-tree details[data-st-key]').forEach(d => { if (pastasAbertas.has(d.dataset.stKey)) d.open = true; });
+  }
   ST.aviso = '';
   if (foco === 'en' && $('st-en')) $('st-en').focus({ preventScroll: true });
   if (foco === 'prox' && $('st-prox')) $('st-prox').focus({ preventScroll: true });
