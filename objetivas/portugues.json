@@ -5880,425 +5880,425 @@
   "lote": 4
 },
     {
-  "id": "pob-0281",
-  "tema": "Orações subordinadas",
-  "enunciado": "Qual alternativa apresenta informação correta sobre Orações subordinadas?",
-  "alternativas": [
-    "Na questão “Em “É necessário que todos usem o cinto”, a oração “que todos usem o cinto” é subordinada substantiva:”, a resposta correta é “subjetiva”.",
-    "No segundo parágrafo, a oração “que funcionam como corredores naturais” tem valor restritivo, indicando que apenas parte dos rios funciona como corredor.",
-    "No trecho “Os candidatos foram submetidos à uma nova etapa de avaliação”, o emprego do sinal indicativo de crase está correto, uma vez que o termo “submetidos” exige a preposição a.",
-    "A frase “Haviam muitos candidatos aguardando o resultado” está de acordo com a norma-padrão, pois o verbo concorda com o sujeito “muitos candidatos”."
-  ],
-  "gabarito": "A",
-  "explicacao": {
-    "texto": "A oração “que todos usem o cinto” é o sujeito de “é necessário”: é ela que “é necessária”. Para conferir, troque a oração inteira por “isso”: “Isso é necessário”. Se “isso” ocupa o lugar do sujeito, a oração é subordinada substantiva subjetiva. Ela costuma vir depois de “é necessário”, “é importante”, “convém”, “parece” e “sabe-se”, expressões que não têm outro sujeito na frase. Não é objetiva direta porque nenhum verbo está pedindo objeto, nem completiva nominal, porque não há preposição.",
-    "exemplos": [
-      "Só havia uma saída: que o trânsito fosse desviado pela marginal.",
-      "Os veículos que estavam no pátio foram leiloados (só os do pátio)."
-    ],
-    "dica": "Compare cada afirmação com a regra central de Orações subordinadas."
-  },
-  "lote": 4
-},
+        "id": "pob-0281",
+        "tema": "Orações subordinadas",
+        "enunciado": "Em “É necessário que todos usem o cinto”, a oração “que todos usem o cinto” é subordinada substantiva:",
+        "alternativas": [
+            "objetiva direta",
+            "predicativa",
+            "completiva nominal",
+            "subjetiva"
+        ],
+        "gabarito": "D",
+        "explicacao": {
+            "texto": "A oração “que todos usem o cinto” é o sujeito de “é necessário”: é ela que “é necessária”. Para conferir, troque a oração inteira por “isso”: “Isso é necessário”. Se “isso” ocupa o lugar do sujeito, a oração é subordinada substantiva subjetiva. Ela costuma vir depois de “é necessário”, “é importante”, “convém”, “parece” e “sabe-se”, expressões que não têm outro sujeito na frase. Não é objetiva direta porque nenhum verbo está pedindo objeto, nem completiva nominal, porque não há preposição.",
+            "exemplos": [
+                "É importante que o motorista respeite a sinalização (“Isso é importante”: subjetiva).",
+                "Convém que o condutor descanse a cada quatro horas (“Isso convém”: subjetiva)."
+            ],
+            "dica": "Troque a oração por “isso”. Se “isso” virar o sujeito da frase, é subjetiva."
+        },
+        "lote": 4
+    },
     {
-  "id": "pob-0282",
-  "tema": "Orações subordinadas",
-  "enunciado": "Em relação a Orações subordinadas, escolha a afirmação correta.",
-  "alternativas": [
-    "A substituição de “Por isso” por “Contudo” preservaria a correção gramatical e o sentido original do texto.",
-    "Na questão “Em “O agente disse que a pista estava interditada”, a oração “que a pista estava interditada” é subordinada:”, a resposta correta é “substantiva objetiva direta”.",
-    "Infere-se do texto que a fiscalização se torna dispensável quando há educação para o trânsito.",
-    "No primeiro parágrafo, a substituição de “embora indispensável” por “porque indispensável” preservaria o sentido original do texto."
-  ],
-  "gabarito": "B",
-  "explicacao": {
-    "texto": "Subordinada substantiva objetiva direta é o objeto de um verbo transitivo direto, sem preposição: disse que, pediu que, sabe que. “Disse” pede um complemento sem preposição (disse isso), e a oração “que a pista estava interditada” é esse complemento. Não é adjetiva, porque não qualifica um nome com pronome relativo; nem subjetiva, porque o sujeito já é “o agente”; nem causal, porque não dá motivo.",
-    "exemplos": [
-      "Os veículos que estavam no pátio foram leiloados (só os do pátio).",
-      "Os condutores, que estavam sem cinto, foram multados (com vírgulas: todos estavam sem cinto)."
-    ],
-    "dica": "Compare cada afirmação com a regra central de Orações subordinadas."
-  },
-  "lote": 4
-},
+        "id": "pob-0282",
+        "tema": "Orações subordinadas",
+        "enunciado": "Em “O agente disse que a pista estava interditada”, a oração “que a pista estava interditada” é subordinada:",
+        "alternativas": [
+            "adjetiva restritiva",
+            "adverbial causal",
+            "substantiva subjetiva",
+            "substantiva objetiva direta"
+        ],
+        "gabarito": "D",
+        "explicacao": {
+            "texto": "Subordinada substantiva objetiva direta é o objeto de um verbo transitivo direto, sem preposição: disse que, pediu que, sabe que. “Disse” pede um complemento sem preposição (disse isso), e a oração “que a pista estava interditada” é esse complemento. Não é adjetiva, porque não qualifica um nome com pronome relativo; nem subjetiva, porque o sujeito já é “o agente”; nem causal, porque não dá motivo.",
+            "exemplos": [
+                "O motorista afirmou que não tinha bebido.",
+                "O agente perguntou se o carro era alugado (= perguntou isso)."
+            ],
+            "dica": "Troque a oração por “isso”: “disse isso”, sem preposição → objetiva direta."
+        },
+        "lote": 4
+    },
     {
-  "id": "pob-0283",
-  "tema": "Orações subordinadas",
-  "enunciado": "Acerca de Orações subordinadas, assinale o item correto.",
-  "alternativas": [
-    "Segundo o texto, os países que mais reduziram as mortes no trânsito priorizaram a educação em detrimento da fiscalização.",
-    "Seria mantida a correção gramatical do texto se, no segundo parágrafo, o trecho “respeita o limite” fosse substituído por “obedece o limite”.",
-    "Na questão “Em “O motorista precisava de que alguém o ajudasse”, a oração “de que alguém o ajudasse” é subordinada substantiva:”, a resposta correta é “objetiva indireta”.",
-    "Segundo o texto, as câmeras corporais protegem apenas o cidadão contra abusos policiais."
-  ],
-  "gabarito": "C",
-  "explicacao": {
-    "texto": "Subordinada substantiva objetiva indireta completa um verbo que pede preposição: precisar de, gostar de, lembrar-se de, convencer de. “Precisar” exige “de” (precisava disso), e a oração “de que alguém o ajudasse” é esse complemento com preposição. Não é objetiva direta, porque há preposição; nem completiva nominal, porque quem pede o “de” é o verbo, não um nome; nem predicativa, porque não há verbo de ligação.",
-    "exemplos": [
-      "Os condutores, que estavam sem cinto, foram multados (com vírgulas: todos estavam sem cinto).",
-      "A ponte Rio-Niterói, que liga as duas cidades, foi fechada por uma hora."
-    ],
-    "dica": "Compare cada afirmação com a regra central de Orações subordinadas."
-  },
-  "lote": 4
-},
+        "id": "pob-0283",
+        "tema": "Orações subordinadas",
+        "enunciado": "Em “O motorista precisava de que alguém o ajudasse”, a oração “de que alguém o ajudasse” é subordinada substantiva:",
+        "alternativas": [
+            "completiva nominal",
+            "objetiva direta",
+            "predicativa",
+            "objetiva indireta"
+        ],
+        "gabarito": "D",
+        "explicacao": {
+            "texto": "Subordinada substantiva objetiva indireta completa um verbo que pede preposição: precisar de, gostar de, lembrar-se de, convencer de. “Precisar” exige “de” (precisava disso), e a oração “de que alguém o ajudasse” é esse complemento com preposição. Não é objetiva direta, porque há preposição; nem completiva nominal, porque quem pede o “de” é o verbo, não um nome; nem predicativa, porque não há verbo de ligação.",
+            "exemplos": [
+                "O agente lembrou-se de que a placa estava adulterada.",
+                "O motorista convenceu o agente de que estava sóbrio (convencer alguém de algo)."
+            ],
+            "dica": "Quem pede a preposição? Se for um verbo, é objetiva indireta; se for um nome, completiva nominal."
+        },
+        "lote": 4
+    },
     {
-  "id": "pob-0284",
-  "tema": "Orações subordinadas",
-  "enunciado": "Indique a proposição correta sobre Orações subordinadas.",
-  "alternativas": [
-    "No segundo parágrafo, a substituição de “Há, contudo, quem veja” por “Existem, contudo, quem veja” manteria a correção gramatical do texto.",
-    "Depreende-se do segundo parágrafo que o autor considera infundado o receio quanto à privacidade de terceiros.",
-    "O texto defende que o uso de câmeras corporais seja suspenso até que haja regulamentação.",
-    "Na questão “Em “Tenho certeza de que ele virá”, a oração “de que ele virá” é subordinada substantiva:”, a resposta correta é “completiva nominal”."
-  ],
-  "gabarito": "D",
-  "explicacao": {
-    "texto": "Subordinada substantiva completiva nominal completa um nome (substantivo, adjetivo ou advérbio) que pede preposição: certeza de que, medo de que, necessidade de que. Aqui o “de” é exigido pelo substantivo “certeza” (certeza de algo), não pelo verbo “ter”. Se a preposição viesse de um verbo (“Duvido de que ele venha”), seria objetiva indireta. Também não é subjetiva, porque o sujeito é “eu”.",
-    "exemplos": [
-      "A ponte Rio-Niterói, que liga as duas cidades, foi fechada por uma hora.",
-      "O motorista, que já tinha sido advertido, foi multado."
-    ],
-    "dica": "Compare cada afirmação com a regra central de Orações subordinadas."
-  },
-  "lote": 4
-},
+        "id": "pob-0284",
+        "tema": "Orações subordinadas",
+        "enunciado": "Em “Tenho certeza de que ele virá”, a oração “de que ele virá” é subordinada substantiva:",
+        "alternativas": [
+            "completiva nominal",
+            "objetiva indireta",
+            "subjetiva",
+            "apositiva"
+        ],
+        "gabarito": "A",
+        "explicacao": {
+            "texto": "Subordinada substantiva completiva nominal completa um nome (substantivo, adjetivo ou advérbio) que pede preposição: certeza de que, medo de que, necessidade de que. Aqui o “de” é exigido pelo substantivo “certeza” (certeza de algo), não pelo verbo “ter”. Se a preposição viesse de um verbo (“Duvido de que ele venha”), seria objetiva indireta. Também não é subjetiva, porque o sujeito é “eu”.",
+            "exemplos": [
+                "Havia o receio de que a ponte cedesse.",
+                "O condutor estava consciente de que errou (consciente de algo: o adjetivo pede o “de”)."
+            ],
+            "dica": "Tire o nome: “Tenho de que ele virá” não faz sentido. Se a preposição depende do nome, é completiva nominal."
+        },
+        "lote": 4
+    },
     {
-  "id": "pob-0285",
-  "tema": "Orações subordinadas",
-  "enunciado": "No tema Orações subordinadas, qual afirmação está de acordo com a regra?",
-  "alternativas": [
-    "Na questão “Em “O problema é que a estrada não tem acostamento”, a oração “que a estrada não tem acostamento” é subordinada substantiva:”, a resposta correta é “predicativa”.",
-    "No primeiro parágrafo, a forma verbal “tem sido defendida” concorda com “câmeras corporais” e, por isso, está no feminino.",
-    "Na frase “O agente passou à fiscalizar os veículos da fila”, o acento grave está corretamente empregado.",
-    "A frase “Fazem dois anos que o último concurso foi realizado” está de acordo com a norma-padrão."
-  ],
-  "gabarito": "A",
-  "explicacao": {
-    "texto": "Subordinada substantiva predicativa vem depois de verbo de ligação (ser, parecer, estar) e funciona como predicativo do sujeito: diz o que o sujeito é. O sujeito é “o problema”, e depois do “é” a oração diz qual é o problema. Não é subjetiva, porque o sujeito já está na frase; não é objetiva direta, porque “ser” é de ligação; e a apositiva viria com pausa, em geral depois de dois-pontos.",
-    "exemplos": [
-      "O motorista, que já tinha sido advertido, foi multado.",
-      "Como não havia acostamento, a viatura parou no posto mais próximo."
-    ],
-    "dica": "Compare cada afirmação com a regra central de Orações subordinadas."
-  },
-  "lote": 4
-},
+        "id": "pob-0285",
+        "tema": "Orações subordinadas",
+        "enunciado": "Em “O problema é que a estrada não tem acostamento”, a oração “que a estrada não tem acostamento” é subordinada substantiva:",
+        "alternativas": [
+            "subjetiva",
+            "predicativa",
+            "apositiva",
+            "objetiva direta"
+        ],
+        "gabarito": "B",
+        "explicacao": {
+            "texto": "Subordinada substantiva predicativa vem depois de verbo de ligação (ser, parecer, estar) e funciona como predicativo do sujeito: diz o que o sujeito é. O sujeito é “o problema”, e depois do “é” a oração diz qual é o problema. Não é subjetiva, porque o sujeito já está na frase; não é objetiva direta, porque “ser” é de ligação; e a apositiva viria com pausa, em geral depois de dois-pontos.",
+            "exemplos": [
+                "A verdade é que o motorista dormiu ao volante.",
+                "O certo é que a ponte precisa de reforma."
+            ],
+            "dica": "Sujeito + é + que… = predicativa. O “é” é a pista."
+        },
+        "lote": 4
+    },
     {
-  "id": "pob-0286",
-  "tema": "Orações subordinadas",
-  "enunciado": "Assinale a alternativa verdadeira a respeito de Orações subordinadas.",
-  "alternativas": [
-    "Em “Seguem anexo as cópias dos documentos solicitados”, o termo “anexo” está empregado de acordo com a norma-padrão.",
-    "Na questão “Em “Só peço uma coisa: que você reduza a velocidade”, a oração depois dos dois-pontos é subordinada substantiva:”, a resposta correta é “apositiva”.",
-    "A frase “A agente ficou meia preocupada com o resultado da perícia” está de acordo com a norma-padrão.",
-    "A frase “É proibido a entrada de pessoas não autorizadas” está de acordo com a norma-padrão."
-  ],
-  "gabarito": "B",
-  "explicacao": {
-    "texto": "Subordinada substantiva apositiva explica ou especifica um termo anterior, como um aposto, e costuma vir depois de dois-pontos. Aqui a oração diz qual é “uma coisa”: que você reduza a velocidade. O objeto direto de “peço” é “uma coisa”; a oração só o explica, por isso não é objetiva direta. Também não há verbo de ligação (predicativa), e a oração não é o sujeito (subjetiva).",
-    "exemplos": [
-      "Como não havia acostamento, a viatura parou no posto mais próximo.",
-      "Ainda que a pista esteja livre, respeite o limite."
-    ],
-    "dica": "Compare cada afirmação com a regra central de Orações subordinadas."
-  },
-  "lote": 4
-},
+        "id": "pob-0286",
+        "tema": "Orações subordinadas",
+        "enunciado": "Em “Só peço uma coisa: que você reduza a velocidade”, a oração depois dos dois-pontos é subordinada substantiva:",
+        "alternativas": [
+            "objetiva direta",
+            "predicativa",
+            "subjetiva",
+            "apositiva"
+        ],
+        "gabarito": "D",
+        "explicacao": {
+            "texto": "Subordinada substantiva apositiva explica ou especifica um termo anterior, como um aposto, e costuma vir depois de dois-pontos. Aqui a oração diz qual é “uma coisa”: que você reduza a velocidade. O objeto direto de “peço” é “uma coisa”; a oração só o explica, por isso não é objetiva direta. Também não há verbo de ligação (predicativa), e a oração não é o sujeito (subjetiva).",
+            "exemplos": [
+                "O laudo trouxe uma conclusão: que o freio havia falhado.",
+                "Só havia uma saída: que o trânsito fosse desviado pela marginal."
+            ],
+            "dica": "Dois-pontos + que + explicação de um termo = apositiva."
+        },
+        "lote": 4
+    },
     {
-  "id": "pob-0287",
-  "tema": "Orações subordinadas",
-  "enunciado": "Qual enunciado está correto quanto a Orações subordinadas?",
-  "alternativas": [
-    "Na frase “Os candidatos assistiram o vídeo de orientação antes da prova”, a regência do verbo assistir está de acordo com a norma-padrão.",
-    "Na norma-padrão, é correta a construção “Prefiro estudar de manhã do que à noite”.",
-    "Na questão “Em “Os motoristas que estavam sem cinto foram multados”, a oração “que estavam sem cinto” é:”, a resposta correta é “adjetiva restritiva, pois só os que estavam sem cinto foram multados”.",
-    "Em “Não esqueça-se de levar o documento de identidade”, a colocação do pronome átono está de acordo com a norma-padrão."
-  ],
-  "gabarito": "C",
-  "explicacao": {
-    "texto": "Oração adjetiva qualifica um nome e começa com pronome relativo (que, o qual). Sem vírgulas, ela é restritiva: separa só uma parte do grupo. Com vírgulas, é explicativa: fala do grupo inteiro. Em “Os motoristas que estavam sem cinto foram multados”, não há vírgulas, então só os que estavam sem cinto foram multados. Não é substantiva, porque qualifica o nome “motoristas”, nem condicional, que usaria “se”.",
-    "exemplos": [
-      "Ainda que a pista esteja livre, respeite o limite.",
-      "Mesmo que o radar esteja desligado, o limite continua valendo."
-    ],
-    "dica": "Compare cada afirmação com a regra central de Orações subordinadas."
-  },
-  "lote": 4
-},
+        "id": "pob-0287",
+        "tema": "Orações subordinadas",
+        "enunciado": "Em “Os motoristas que estavam sem cinto foram multados”, a oração “que estavam sem cinto” é:",
+        "alternativas": [
+            "adjetiva restritiva, pois só os que estavam sem cinto foram multados",
+            "adjetiva explicativa, pois todos estavam sem cinto",
+            "substantiva objetiva direta",
+            "adverbial condicional"
+        ],
+        "gabarito": "A",
+        "explicacao": {
+            "texto": "Oração adjetiva qualifica um nome e começa com pronome relativo (que, o qual). Sem vírgulas, ela é restritiva: separa só uma parte do grupo. Com vírgulas, é explicativa: fala do grupo inteiro. Em “Os motoristas que estavam sem cinto foram multados”, não há vírgulas, então só os que estavam sem cinto foram multados. Não é substantiva, porque qualifica o nome “motoristas”, nem condicional, que usaria “se”.",
+            "exemplos": [
+                "Os veículos que estavam no pátio foram leiloados (só os do pátio).",
+                "Os condutores, que estavam sem cinto, foram multados (com vírgulas: todos estavam sem cinto)."
+            ],
+            "dica": "Sem vírgula: só alguns. Com vírgula: todos."
+        },
+        "lote": 4
+    },
     {
-  "id": "pob-0288",
-  "tema": "Orações subordinadas",
-  "enunciado": "Sobre as regras de Orações subordinadas, marque a opção certa.",
-  "alternativas": [
-    "Em “Os candidatos aprovados na prova objetiva, serão convocados para o exame de aptidão física”, a vírgula está empregada de acordo com a norma-padrão.",
-    "Após o Acordo Ortográfico, a palavra “ideia” deixou de receber acento, regra que se aplica também ao vocábulo “herói”.",
-    "A frase “Se o candidato propor recurso no prazo, ele será analisado pela banca” está de acordo com a norma-padrão.",
-    "Na questão “Em “Os agentes, que trabalharam a noite toda, foram dispensados”, a oração entre vírgulas é:”, a resposta correta é “adjetiva explicativa”."
-  ],
-  "gabarito": "D",
-  "explicacao": {
-    "texto": "Oração adjetiva explicativa vem entre vírgulas e acrescenta uma informação sobre o grupo inteiro; a restritiva, sem vírgulas, separaria só uma parte. Aqui “que trabalharam a noite toda” vale para todos os agentes, e todos foram dispensados. Não é causal, porque começa com o pronome relativo “que”, não com “porque” ou “já que”; nem apositiva, porque qualifica “os agentes” como um adjetivo.",
-    "exemplos": [
-      "Mesmo que o radar esteja desligado, o limite continua valendo.",
-      "O caminhão estava tão carregado que o eixo quebrou."
-    ],
-    "dica": "Compare cada afirmação com a regra central de Orações subordinadas."
-  },
-  "lote": 4
-},
+        "id": "pob-0288",
+        "tema": "Orações subordinadas",
+        "enunciado": "Em “Os agentes, que trabalharam a noite toda, foram dispensados”, a oração entre vírgulas é:",
+        "alternativas": [
+            "adjetiva explicativa",
+            "adjetiva restritiva",
+            "adverbial causal",
+            "substantiva apositiva"
+        ],
+        "gabarito": "A",
+        "explicacao": {
+            "texto": "Oração adjetiva explicativa vem entre vírgulas e acrescenta uma informação sobre o grupo inteiro; a restritiva, sem vírgulas, separaria só uma parte. Aqui “que trabalharam a noite toda” vale para todos os agentes, e todos foram dispensados. Não é causal, porque começa com o pronome relativo “que”, não com “porque” ou “já que”; nem apositiva, porque qualifica “os agentes” como um adjetivo.",
+            "exemplos": [
+                "A ponte Rio-Niterói, que liga as duas cidades, foi fechada por uma hora.",
+                "O motorista, que já tinha sido advertido, foi multado."
+            ],
+            "dica": "Relativo (que, o qual) entre vírgulas = adjetiva explicativa."
+        },
+        "lote": 4
+    },
     {
-  "id": "pob-0289",
-  "tema": "Orações subordinadas",
-  "enunciado": "Em matéria de Orações subordinadas, assinale a afirmação correta.",
-  "alternativas": [
-    "Na questão “Em “Como a pista estava molhada, o motorista reduziu a velocidade”, a oração “Como a pista estava molhada” expressa:”, a resposta correta é “causa”.",
-    "A informatividade figura entre os atributos da redação oficial expressamente listados no Manual de Redação da Presidência da República.",
-    "Em ofício dirigido a um ministro, a construção “Vossa Excelência estais convidado” está correta, pois o pronome de tratamento exige o verbo na segunda pessoa do plural.",
-    "Para autoridades de hierarquia superior à do remetente, inclusive o Presidente da República, o fecho adequado às comunicações oficiais é “Atenciosamente”."
-  ],
-  "gabarito": "A",
-  "explicacao": {
-    "texto": "“Como” no início do período, antes da oração principal, costuma ser causal (= porque, já que); depois da principal, costuma ser comparativo (do mesmo modo que) ou conformativo (conforme). Aqui ele abre o período e traz o motivo: a pista molhada fez o motorista reduzir. Troque por “já que” e o sentido se mantém. A condição usaria “se” ou “caso”.",
-    "exemplos": [
-      "O caminhão estava tão carregado que o eixo quebrou.",
-      "A neblina era tal que não se via a faixa."
-    ],
-    "dica": "Compare cada afirmação com a regra central de Orações subordinadas."
-  },
-  "lote": 4
-},
+        "id": "pob-0289",
+        "tema": "Orações subordinadas",
+        "enunciado": "Em “Como a pista estava molhada, o motorista reduziu a velocidade”, a oração “Como a pista estava molhada” expressa:",
+        "alternativas": [
+            "comparação",
+            "causa",
+            "conformidade",
+            "condição"
+        ],
+        "gabarito": "B",
+        "explicacao": {
+            "texto": "“Como” no início do período, antes da oração principal, costuma ser causal (= porque, já que); depois da principal, costuma ser comparativo (do mesmo modo que) ou conformativo (conforme). Aqui ele abre o período e traz o motivo: a pista molhada fez o motorista reduzir. Troque por “já que” e o sentido se mantém. A condição usaria “se” ou “caso”.",
+            "exemplos": [
+                "A verdade é que o motorista dormiu ao volante.",
+                "O certo é que a ponte precisa de reforma."
+            ],
+            "dica": "Troque “como” por “já que”. Se servir, é causal."
+        },
+        "lote": 4
+    },
     {
-  "id": "pob-0290",
-  "tema": "Orações subordinadas",
-  "enunciado": "Escolha a alternativa que descreve corretamente Orações subordinadas.",
-  "alternativas": [
-    "A mensagem de correio eletrônico tem valor documental, independentemente de certificação digital, desde que enviada de endereço institucional.",
-    "Na questão “Em “Embora estivesse cansado, o agente continuou a fiscalização”, a oração com “embora” é adverbial:”, a resposta correta é “concessiva”.",
-    "O Manual de Redação da Presidência da República recomenda o emprego do tratamento “Digníssimo” nas comunicações dirigidas a autoridades.",
-    "Infere-se do texto que, no modelo de segurança viária como sistema, o erro humano deve ser eliminado por meio de punições mais severas."
-  ],
-  "gabarito": "B",
-  "explicacao": {
-    "texto": "Oração concessiva apresenta um fato que poderia impedir o principal, mas não impede. Usa embora, ainda que, mesmo que, se bem que, conquanto, com o verbo no subjuntivo. O cansaço poderia fazer o agente parar, mas ele continuou: “embora” = apesar de. A causal daria o motivo do fato principal; a condicional poria uma hipótese de que ele depende; a consecutiva traria o resultado (tão… que).",
-    "exemplos": [
-      "A neblina era tal que não se via a faixa.",
-      "A pista foi sinalizada a fim de que ninguém se acidentasse."
-    ],
-    "dica": "Compare cada afirmação com a regra central de Orações subordinadas."
-  },
-  "lote": 4
-},
+        "id": "pob-0290",
+        "tema": "Orações subordinadas",
+        "enunciado": "Em “Embora estivesse cansado, o agente continuou a fiscalização”, a oração com “embora” é adverbial:",
+        "alternativas": [
+            "causal",
+            "concessiva",
+            "condicional",
+            "consecutiva"
+        ],
+        "gabarito": "B",
+        "explicacao": {
+            "texto": "Oração concessiva apresenta um fato que poderia impedir o principal, mas não impede. Usa embora, ainda que, mesmo que, se bem que, conquanto, com o verbo no subjuntivo. O cansaço poderia fazer o agente parar, mas ele continuou: “embora” = apesar de. A causal daria o motivo do fato principal; a condicional poria uma hipótese de que ele depende; a consecutiva traria o resultado (tão… que).",
+            "exemplos": [
+                "Ainda que a pista esteja livre, respeite o limite.",
+                "Mesmo que o radar esteja desligado, o limite continua valendo."
+            ],
+            "dica": "Concessiva = apesar de. “Embora cansado” = apesar do cansaço."
+        },
+        "lote": 4
+    },
     {
-  "id": "pob-0291",
-  "tema": "Orações subordinadas",
-  "enunciado": "A única afirmação correta sobre Orações subordinadas é:",
-  "alternativas": [
-    "No terceiro parágrafo, o pronome “ela”, em “ela busca mudar comportamentos”, refere-se a “segurança viária”.",
-    "No terceiro parágrafo, a expressão “Por isso” introduz uma ideia de oposição ao que foi dito no período anterior.",
-    "Na questão “Em “Chovia tanto que a rodovia foi interditada”, a oração “que a rodovia foi interditada” expressa:”, a resposta correta é “consequência”.",
-    "A substituição de “tendem a ser” por tende a ser, no terceiro parágrafo, manteria a correção gramatical do texto."
-  ],
-  "gabarito": "C",
-  "explicacao": {
-    "texto": "Oração consecutiva indica o resultado de algo dito com intensidade, com tão… que, tanto… que, tal… que, de modo que. “Chovia tanto” traz a intensidade, e “que a rodovia foi interditada” é o resultado dessa chuva forte. A causa é a chuva (oração principal), e a oração com “que” é o efeito. Finalidade usaria “para que”; proporção, “à medida que”.",
-    "exemplos": [
-      "A pista foi sinalizada a fim de que ninguém se acidentasse.",
-      "Os cones foram colocados para que os carros desviassem da obra."
-    ],
-    "dica": "Compare cada afirmação com a regra central de Orações subordinadas."
-  },
-  "lote": 4
-},
+        "id": "pob-0291",
+        "tema": "Orações subordinadas",
+        "enunciado": "Em “Chovia tanto que a rodovia foi interditada”, a oração “que a rodovia foi interditada” expressa:",
+        "alternativas": [
+            "consequência",
+            "causa",
+            "finalidade",
+            "proporção"
+        ],
+        "gabarito": "A",
+        "explicacao": {
+            "texto": "Oração consecutiva indica o resultado de algo dito com intensidade, com tão… que, tanto… que, tal… que, de modo que. “Chovia tanto” traz a intensidade, e “que a rodovia foi interditada” é o resultado dessa chuva forte. A causa é a chuva (oração principal), e a oração com “que” é o efeito. Finalidade usaria “para que”; proporção, “à medida que”.",
+            "exemplos": [
+                "O caminhão estava tão carregado que o eixo quebrou.",
+                "A neblina era tal que não se via a faixa."
+            ],
+            "dica": "Tão/tanto/tal + … que = consequência."
+        },
+        "lote": 4
+    },
     {
-  "id": "pob-0292",
-  "tema": "Orações subordinadas",
-  "enunciado": "Considerando Orações subordinadas, selecione a proposição verdadeira.",
-  "alternativas": [
-    "Segundo o texto, as ações de fiscalização dispersas são ineficazes e devem ser abandonadas.",
-    "Conclui-se do texto que a digitalização dos serviços públicos prejudicou a maioria dos cidadãos.",
-    "Em “Essa convivência” (terceiro parágrafo), o termo “Essa” retoma “a tecnologia”, mencionada no segundo parágrafo.",
-    "Na questão “Em “O agente sinalizou para que o motorista parasse”, a oração “para que o motorista parasse” expressa:”, a resposta correta é “finalidade”."
-  ],
-  "gabarito": "D",
-  "explicacao": {
-    "texto": "Oração final indica o objetivo de uma ação e usa “para que” ou “a fim de que”, com subjuntivo. O agente sinalizou com um objetivo: que o motorista parasse. Pergunte “para quê?” e a resposta é a oração final. A causa seria o motivo de sinalizar (porque viu a infração); a condição usaria “se”; o tempo usaria “quando”.",
-    "exemplos": [
-      "Os cones foram colocados para que os carros desviassem da obra.",
-      "Desde que apresente o licenciamento, o veículo será liberado."
-    ],
-    "dica": "Compare cada afirmação com a regra central de Orações subordinadas."
-  },
-  "lote": 4
-},
+        "id": "pob-0292",
+        "tema": "Orações subordinadas",
+        "enunciado": "Em “O agente sinalizou para que o motorista parasse”, a oração “para que o motorista parasse” expressa:",
+        "alternativas": [
+            "causa",
+            "condição",
+            "tempo",
+            "finalidade"
+        ],
+        "gabarito": "D",
+        "explicacao": {
+            "texto": "Oração final indica o objetivo de uma ação e usa “para que” ou “a fim de que”, com subjuntivo. O agente sinalizou com um objetivo: que o motorista parasse. Pergunte “para quê?” e a resposta é a oração final. A causa seria o motivo de sinalizar (porque viu a infração); a condição usaria “se”; o tempo usaria “quando”.",
+            "exemplos": [
+                "A pista foi sinalizada a fim de que ninguém se acidentasse.",
+                "Os cones foram colocados para que os carros desviassem da obra."
+            ],
+            "dica": "Pergunte “para quê?”. A resposta é a oração final."
+        },
+        "lote": 4
+    },
     {
-  "id": "pob-0293",
-  "tema": "Orações subordinadas",
-  "enunciado": "Qual opção corresponde corretamente a Orações subordinadas?",
-  "alternativas": [
-    "Na questão “Em “Caso o motorista se recuse, será autuado”, a oração com “caso” é adverbial:”, a resposta correta é “condicional”.",
-    "A expressão “ainda que”, no último período, introduz no texto uma ideia de causa.",
-    "A forma verbal “têm mantido” poderia ser substituída por mantiveram sem alteração do sentido do texto.",
-    "Em “Não se trata de recusar a tecnologia”, o “se” é partícula apassivadora."
-  ],
-  "gabarito": "A",
-  "explicacao": {
-    "texto": "Oração condicional apresenta a hipótese de que depende o fato principal e usa se, caso, desde que, contanto que, com subjuntivo. “Caso” equivale a “se”: se o motorista se recusar, será autuado. A concessiva traria um fato contrário que não impede (embora); a causal traria o motivo (porque); a temporal traria o momento (quando).",
-    "exemplos": [
-      "Desde que apresente o licenciamento, o veículo será liberado.",
-      "Se o pneu estiver careca, o veículo será retido."
-    ],
-    "dica": "Compare cada afirmação com a regra central de Orações subordinadas."
-  },
-  "lote": 4
-},
+        "id": "pob-0293",
+        "tema": "Orações subordinadas",
+        "enunciado": "Em “Caso o motorista se recuse, será autuado”, a oração com “caso” é adverbial:",
+        "alternativas": [
+            "concessiva",
+            "condicional",
+            "causal",
+            "temporal"
+        ],
+        "gabarito": "B",
+        "explicacao": {
+            "texto": "Oração condicional apresenta a hipótese de que depende o fato principal e usa se, caso, desde que, contanto que, com subjuntivo. “Caso” equivale a “se”: se o motorista se recusar, será autuado. A concessiva traria um fato contrário que não impede (embora); a causal traria o motivo (porque); a temporal traria o momento (quando).",
+            "exemplos": [
+                "Desde que apresente o licenciamento, o veículo será liberado.",
+                "Se o pneu estiver careca, o veículo será retido."
+            ],
+            "dica": "Troque por “se”. Se servir, é condicional."
+        },
+        "lote": 4
+    },
     {
-  "id": "pob-0294",
-  "tema": "Orações subordinadas",
-  "enunciado": "A respeito das normas de Orações subordinadas, identifique a alternativa correta.",
-  "alternativas": [
-    "O texto afirma que as passagens de fauna eliminam os atropelamentos de animais silvestres nas estradas.",
-    "Na questão “Em “À medida que a noite avançava, o movimento diminuía”, a oração com “à medida que” é adverbial:”, a resposta correta é “proporcional”.",
-    "No primeiro parágrafo, a expressão “já que” poderia ser substituída por embora, sem prejuízo da correção e do sentido do texto.",
-    "De acordo com a 3ª edição do Manual de Redação da Presidência da República, ofício, aviso e memorando continuam sendo documentos com diagramações diferentes."
-  ],
-  "gabarito": "B",
-  "explicacao": {
-    "texto": "Oração proporcional mostra que uma coisa varia junto com a outra: à medida que, à proporção que, quanto mais… mais. O movimento diminuía na mesma proporção em que a noite avançava. A temporal só marcaria o momento (quando a noite chegou), a causal daria o motivo e a consecutiva traria um resultado (tão… que). Cuidado: “na medida em que” é causal (= porque).",
-    "exemplos": [
-      "Se o pneu estiver careca, o veículo será retido.",
-      "Quanto mais o motorista acelerava, maior ficava o risco."
-    ],
-    "dica": "Compare cada afirmação com a regra central de Orações subordinadas."
-  },
-  "lote": 4
-},
+        "id": "pob-0294",
+        "tema": "Orações subordinadas",
+        "enunciado": "Em “À medida que a noite avançava, o movimento diminuía”, a oração com “à medida que” é adverbial:",
+        "alternativas": [
+            "temporal",
+            "causal",
+            "consecutiva",
+            "proporcional"
+        ],
+        "gabarito": "D",
+        "explicacao": {
+            "texto": "Oração proporcional mostra que uma coisa varia junto com a outra: à medida que, à proporção que, quanto mais… mais. O movimento diminuía na mesma proporção em que a noite avançava. A temporal só marcaria o momento (quando a noite chegou), a causal daria o motivo e a consecutiva traria um resultado (tão… que). Cuidado: “na medida em que” é causal (= porque).",
+            "exemplos": [
+                "Quanto mais o motorista acelerava, maior ficava o risco.",
+                "À proporção que o caminhão subia a serra, a velocidade caía."
+            ],
+            "dica": "À medida que = à proporção que = quanto mais. Não confunda com “na medida em que”, que é causal."
+        },
+        "lote": 4
+    },
     {
-  "id": "pob-0295",
-  "tema": "Orações subordinadas",
-  "enunciado": "Marque o enunciado correto sobre Orações subordinadas.",
-  "alternativas": [
-    "Segundo o Manual de Redação da Presidência da República, a mensagem de correio eletrônico tem valor documental em qualquer caso, independentemente de certificação digital.",
-    "Na frase Fazem dois anos que a rodovia foi duplicada, a concordância verbal está de acordo com a norma-padrão.",
-    "Na questão “Em “É necessário que todos usem o cinto”, a oração “que todos usem o cinto” é subordinada substantiva:”, a resposta correta é “subjetiva”.",
-    "A frase Prefiro mais dirigir de dia do que à noite está de acordo com a norma-padrão quanto à regência do verbo preferir."
-  ],
-  "gabarito": "C",
-  "explicacao": {
-    "texto": "A oração “que todos usem o cinto” é o sujeito de “é necessário”: é ela que “é necessária”. Para conferir, troque a oração inteira por “isso”: “Isso é necessário”. Se “isso” ocupa o lugar do sujeito, a oração é subordinada substantiva subjetiva. Ela costuma vir depois de “é necessário”, “é importante”, “convém”, “parece” e “sabe-se”, expressões que não têm outro sujeito na frase. Não é objetiva direta porque nenhum verbo está pedindo objeto, nem completiva nominal, porque não há preposição.",
-    "exemplos": [
-      "Quanto mais o motorista acelerava, maior ficava o risco.",
-      "À proporção que o caminhão subia a serra, a velocidade caía."
-    ],
-    "dica": "Compare cada afirmação com a regra central de Orações subordinadas."
-  },
-  "lote": 4
-},
+        "id": "pob-0295",
+        "tema": "Orações subordinadas",
+        "enunciado": "Em “É necessário que todos usem o cinto”, a oração “que todos usem o cinto” é subordinada substantiva:",
+        "alternativas": [
+            "objetiva direta",
+            "predicativa",
+            "completiva nominal",
+            "subjetiva"
+        ],
+        "gabarito": "D",
+        "explicacao": {
+            "texto": "A oração “que todos usem o cinto” é o sujeito de “é necessário”: é ela que “é necessária”. Para conferir, troque a oração inteira por “isso”: “Isso é necessário”. Se “isso” ocupa o lugar do sujeito, a oração é subordinada substantiva subjetiva. Ela costuma vir depois de “é necessário”, “é importante”, “convém”, “parece” e “sabe-se”, expressões que não têm outro sujeito na frase. Não é objetiva direta porque nenhum verbo está pedindo objeto, nem completiva nominal, porque não há preposição.",
+            "exemplos": [
+                "É importante que o motorista respeite a sinalização (“Isso é importante”: subjetiva).",
+                "Convém que o condutor descanse a cada quatro horas (“Isso convém”: subjetiva)."
+            ],
+            "dica": "Troque a oração por “isso”. Se “isso” virar o sujeito da frase, é subjetiva."
+        },
+        "lote": 4
+    },
     {
-  "id": "pob-0296",
-  "tema": "Orações subordinadas",
-  "enunciado": "Sobre o conteúdo de Orações subordinadas, escolha a afirmação verdadeira.",
-  "alternativas": [
-    "Na frase Seguem anexo os documentos solicitados, a concordância nominal está de acordo com a norma-padrão.",
-    "Na frase A fiscalização começa a partir das 8 h, o “a” antes de “partir” deveria receber o acento grave.",
-    "Na frase Me informaram que a pista foi liberada, a colocação pronominal está de acordo com a norma-padrão.",
-    "Na questão “Em “O agente disse que a pista estava interditada”, a oração “que a pista estava interditada” é subordinada:”, a resposta correta é “substantiva objetiva direta”."
-  ],
-  "gabarito": "D",
-  "explicacao": {
-    "texto": "Subordinada substantiva objetiva direta é o objeto de um verbo transitivo direto, sem preposição: disse que, pediu que, sabe que. “Disse” pede um complemento sem preposição (disse isso), e a oração “que a pista estava interditada” é esse complemento. Não é adjetiva, porque não qualifica um nome com pronome relativo; nem subjetiva, porque o sujeito já é “o agente”; nem causal, porque não dá motivo.",
-    "exemplos": [
-      "À proporção que o caminhão subia a serra, a velocidade caía.",
-      "É importante que o motorista respeite a sinalização (“Isso é importante”: subjetiva)."
-    ],
-    "dica": "Compare cada afirmação com a regra central de Orações subordinadas."
-  },
-  "lote": 4
-},
+        "id": "pob-0296",
+        "tema": "Orações subordinadas",
+        "enunciado": "Em “O agente disse que a pista estava interditada”, a oração “que a pista estava interditada” é subordinada:",
+        "alternativas": [
+            "adjetiva restritiva",
+            "adverbial causal",
+            "substantiva subjetiva",
+            "substantiva objetiva direta"
+        ],
+        "gabarito": "D",
+        "explicacao": {
+            "texto": "Subordinada substantiva objetiva direta é o objeto de um verbo transitivo direto, sem preposição: disse que, pediu que, sabe que. “Disse” pede um complemento sem preposição (disse isso), e a oração “que a pista estava interditada” é esse complemento. Não é adjetiva, porque não qualifica um nome com pronome relativo; nem subjetiva, porque o sujeito já é “o agente”; nem causal, porque não dá motivo.",
+            "exemplos": [
+                "O motorista afirmou que não tinha bebido.",
+                "O agente perguntou se o carro era alugado (= perguntou isso)."
+            ],
+            "dica": "Troque a oração por “isso”: “disse isso”, sem preposição → objetiva direta."
+        },
+        "lote": 4
+    },
     {
-  "id": "pob-0297",
-  "tema": "Orações subordinadas",
-  "enunciado": "Indique qual alternativa está correta em Orações subordinadas.",
-  "alternativas": [
-    "Na questão “Em “O motorista precisava de que alguém o ajudasse”, a oração “de que alguém o ajudasse” é subordinada substantiva:”, a resposta correta é “objetiva indireta”.",
-    "Na frase Os policiais rodoviários federais, fiscalizam as rodovias do país, a vírgula foi empregada corretamente.",
-    "A oração A rodovia foi interditada pelos agentes corresponde, na voz ativa, a Os agentes tinham interditado a rodovia.",
-    "As palavras tráfego e tráfico são sinônimas e podem ser usadas indistintamente para designar o fluxo de veículos nas vias."
-  ],
-  "gabarito": "A",
-  "explicacao": {
-    "texto": "Subordinada substantiva objetiva indireta completa um verbo que pede preposição: precisar de, gostar de, lembrar-se de, convencer de. “Precisar” exige “de” (precisava disso), e a oração “de que alguém o ajudasse” é esse complemento com preposição. Não é objetiva direta, porque há preposição; nem completiva nominal, porque quem pede o “de” é o verbo, não um nome; nem predicativa, porque não há verbo de ligação.",
-    "exemplos": [
-      "É importante que o motorista respeite a sinalização (“Isso é importante”: subjetiva).",
-      "Convém que o condutor descanse a cada quatro horas (“Isso convém”: subjetiva)."
-    ],
-    "dica": "Compare cada afirmação com a regra central de Orações subordinadas."
-  },
-  "lote": 4
-},
+        "id": "pob-0297",
+        "tema": "Orações subordinadas",
+        "enunciado": "Em “O motorista precisava de que alguém o ajudasse”, a oração “de que alguém o ajudasse” é subordinada substantiva:",
+        "alternativas": [
+            "completiva nominal",
+            "objetiva direta",
+            "predicativa",
+            "objetiva indireta"
+        ],
+        "gabarito": "D",
+        "explicacao": {
+            "texto": "Subordinada substantiva objetiva indireta completa um verbo que pede preposição: precisar de, gostar de, lembrar-se de, convencer de. “Precisar” exige “de” (precisava disso), e a oração “de que alguém o ajudasse” é esse complemento com preposição. Não é objetiva direta, porque há preposição; nem completiva nominal, porque quem pede o “de” é o verbo, não um nome; nem predicativa, porque não há verbo de ligação.",
+            "exemplos": [
+                "O agente lembrou-se de que a placa estava adulterada.",
+                "O motorista convenceu o agente de que estava sóbrio (convencer alguém de algo)."
+            ],
+            "dica": "Quem pede a preposição? Se for um verbo, é objetiva indireta; se for um nome, completiva nominal."
+        },
+        "lote": 4
+    },
     {
-  "id": "pob-0298",
-  "tema": "Orações subordinadas",
-  "enunciado": "Assinale a proposição compatível com Orações subordinadas.",
-  "alternativas": [
-    "No segundo parágrafo, a oração “que funcionam como corredores naturais” tem valor restritivo, indicando que apenas parte dos rios funciona como corredor.",
-    "Na questão “Em “Tenho certeza de que ele virá”, a oração “de que ele virá” é subordinada substantiva:”, a resposta correta é “completiva nominal”.",
-    "No trecho “Os candidatos foram submetidos à uma nova etapa de avaliação”, o emprego do sinal indicativo de crase está correto, uma vez que o termo “submetidos” exige a preposição a.",
-    "A frase “Haviam muitos candidatos aguardando o resultado” está de acordo com a norma-padrão, pois o verbo concorda com o sujeito “muitos candidatos”."
-  ],
-  "gabarito": "B",
-  "explicacao": {
-    "texto": "Subordinada substantiva completiva nominal completa um nome (substantivo, adjetivo ou advérbio) que pede preposição: certeza de que, medo de que, necessidade de que. Aqui o “de” é exigido pelo substantivo “certeza” (certeza de algo), não pelo verbo “ter”. Se a preposição viesse de um verbo (“Duvido de que ele venha”), seria objetiva indireta. Também não é subjetiva, porque o sujeito é “eu”.",
-    "exemplos": [
-      "Convém que o condutor descanse a cada quatro horas (“Isso convém”: subjetiva).",
-      "O motorista afirmou que não tinha bebido."
-    ],
-    "dica": "Compare cada afirmação com a regra central de Orações subordinadas."
-  },
-  "lote": 4
-},
+        "id": "pob-0298",
+        "tema": "Orações subordinadas",
+        "enunciado": "Em “Tenho certeza de que ele virá”, a oração “de que ele virá” é subordinada substantiva:",
+        "alternativas": [
+            "completiva nominal",
+            "objetiva indireta",
+            "subjetiva",
+            "apositiva"
+        ],
+        "gabarito": "A",
+        "explicacao": {
+            "texto": "Subordinada substantiva completiva nominal completa um nome (substantivo, adjetivo ou advérbio) que pede preposição: certeza de que, medo de que, necessidade de que. Aqui o “de” é exigido pelo substantivo “certeza” (certeza de algo), não pelo verbo “ter”. Se a preposição viesse de um verbo (“Duvido de que ele venha”), seria objetiva indireta. Também não é subjetiva, porque o sujeito é “eu”.",
+            "exemplos": [
+                "Havia o receio de que a ponte cedesse.",
+                "O condutor estava consciente de que errou (consciente de algo: o adjetivo pede o “de”)."
+            ],
+            "dica": "Tire o nome: “Tenho de que ele virá” não faz sentido. Se a preposição depende do nome, é completiva nominal."
+        },
+        "lote": 4
+    },
     {
-  "id": "pob-0299",
-  "tema": "Orações subordinadas",
-  "enunciado": "Sobre Orações subordinadas, assinale a afirmativa correta.",
-  "alternativas": [
-    "A substituição de “Por isso” por “Contudo” preservaria a correção gramatical e o sentido original do texto.",
-    "Infere-se do texto que a fiscalização se torna dispensável quando há educação para o trânsito.",
-    "Na questão “Em “O problema é que a estrada não tem acostamento”, a oração “que a estrada não tem acostamento” é subordinada substantiva:”, a resposta correta é “predicativa”.",
-    "No primeiro parágrafo, a substituição de “embora indispensável” por “porque indispensável” preservaria o sentido original do texto."
-  ],
-  "gabarito": "C",
-  "explicacao": {
-    "texto": "Subordinada substantiva predicativa vem depois de verbo de ligação (ser, parecer, estar) e funciona como predicativo do sujeito: diz o que o sujeito é. O sujeito é “o problema”, e depois do “é” a oração diz qual é o problema. Não é subjetiva, porque o sujeito já está na frase; não é objetiva direta, porque “ser” é de ligação; e a apositiva viria com pausa, em geral depois de dois-pontos.",
-    "exemplos": [
-      "O motorista afirmou que não tinha bebido.",
-      "O agente perguntou se o carro era alugado (= perguntou isso)."
-    ],
-    "dica": "Compare cada afirmação com a regra central de Orações subordinadas."
-  },
-  "lote": 4
-},
+        "id": "pob-0299",
+        "tema": "Orações subordinadas",
+        "enunciado": "Em “O problema é que a estrada não tem acostamento”, a oração “que a estrada não tem acostamento” é subordinada substantiva:",
+        "alternativas": [
+            "subjetiva",
+            "predicativa",
+            "apositiva",
+            "objetiva direta"
+        ],
+        "gabarito": "B",
+        "explicacao": {
+            "texto": "Subordinada substantiva predicativa vem depois de verbo de ligação (ser, parecer, estar) e funciona como predicativo do sujeito: diz o que o sujeito é. O sujeito é “o problema”, e depois do “é” a oração diz qual é o problema. Não é subjetiva, porque o sujeito já está na frase; não é objetiva direta, porque “ser” é de ligação; e a apositiva viria com pausa, em geral depois de dois-pontos.",
+            "exemplos": [
+                "A verdade é que o motorista dormiu ao volante.",
+                "O certo é que a ponte precisa de reforma."
+            ],
+            "dica": "Sujeito + é + que… = predicativa. O “é” é a pista."
+        },
+        "lote": 4
+    },
     {
-  "id": "pob-0300",
-  "tema": "Orações subordinadas",
-  "enunciado": "A respeito de Orações subordinadas, marque a opção verdadeira.",
-  "alternativas": [
-    "Segundo o texto, os países que mais reduziram as mortes no trânsito priorizaram a educação em detrimento da fiscalização.",
-    "Seria mantida a correção gramatical do texto se, no segundo parágrafo, o trecho “respeita o limite” fosse substituído por “obedece o limite”.",
-    "Segundo o texto, as câmeras corporais protegem apenas o cidadão contra abusos policiais.",
-    "Na questão “Em “Só peço uma coisa: que você reduza a velocidade”, a oração depois dos dois-pontos é subordinada substantiva:”, a resposta correta é “apositiva”."
-  ],
-  "gabarito": "D",
-  "explicacao": {
-    "texto": "Subordinada substantiva apositiva explica ou especifica um termo anterior, como um aposto, e costuma vir depois de dois-pontos. Aqui a oração diz qual é “uma coisa”: que você reduza a velocidade. O objeto direto de “peço” é “uma coisa”; a oração só o explica, por isso não é objetiva direta. Também não há verbo de ligação (predicativa), e a oração não é o sujeito (subjetiva).",
-    "exemplos": [
-      "O agente perguntou se o carro era alugado (= perguntou isso).",
-      "O agente lembrou-se de que a placa estava adulterada."
-    ],
-    "dica": "Compare cada afirmação com a regra central de Orações subordinadas."
-  },
-  "lote": 4
-},
+        "id": "pob-0300",
+        "tema": "Orações subordinadas",
+        "enunciado": "Em “Só peço uma coisa: que você reduza a velocidade”, a oração depois dos dois-pontos é subordinada substantiva:",
+        "alternativas": [
+            "objetiva direta",
+            "predicativa",
+            "subjetiva",
+            "apositiva"
+        ],
+        "gabarito": "D",
+        "explicacao": {
+            "texto": "Subordinada substantiva apositiva explica ou especifica um termo anterior, como um aposto, e costuma vir depois de dois-pontos. Aqui a oração diz qual é “uma coisa”: que você reduza a velocidade. O objeto direto de “peço” é “uma coisa”; a oração só o explica, por isso não é objetiva direta. Também não há verbo de ligação (predicativa), e a oração não é o sujeito (subjetiva).",
+            "exemplos": [
+                "O laudo trouxe uma conclusão: que o freio havia falhado.",
+                "Só havia uma saída: que o trânsito fosse desviado pela marginal."
+            ],
+            "dica": "Dois-pontos + que + explicação de um termo = apositiva."
+        },
+        "lote": 4
+    },
     {
   "id": "pob-0301",
   "tema": "Termos da oração",
@@ -6720,845 +6720,845 @@
   "lote": 4
 },
     {
-  "id": "pob-0321",
-  "tema": "Figuras de linguagem",
-  "enunciado": "Acerca de Figuras de linguagem, assinale o item correto.",
-  "alternativas": [
-    "Na questão “Em “Aquele agente é uma rocha”, há:”, a resposta correta é “metáfora”.",
-    "As palavras tráfego e tráfico são sinônimas e podem ser usadas indistintamente para designar o fluxo de veículos nas vias.",
-    "No trecho “Os candidatos foram submetidos à uma nova etapa de avaliação”, o emprego do sinal indicativo de crase está correto, uma vez que o termo “submetidos” exige a preposição a.",
-    "A frase “Haviam muitos candidatos aguardando o resultado” está de acordo com a norma-padrão, pois o verbo concorda com o sujeito “muitos candidatos”."
-  ],
-  "gabarito": "A",
-  "explicacao": {
-    "texto": "Metáfora é uma comparação implícita: diz que A é B, sem conectivo. Ao chamar o agente de “rocha”, sem nenhum “como”, a frase transfere para ele a firmeza da rocha. Se houvesse conectivo (“firme como uma rocha”), seria comparação. Hipérbole é exagero (“chorou rios”), e metonímia troca termos por uma relação real, como o autor pela obra.",
-    "exemplos": [
-      "Aquela curva é uma armadilha.",
-      "O caminhão desceu a serra feito uma pedra rolando."
-    ],
-    "dica": "Compare cada afirmação com a regra central de Figuras de linguagem."
-  },
-  "lote": 4
-},
+        "id": "pob-0321",
+        "tema": "Figuras de linguagem",
+        "enunciado": "Em “Aquele agente é uma rocha”, há:",
+        "alternativas": [
+            "comparação",
+            "metáfora",
+            "hipérbole",
+            "metonímia"
+        ],
+        "gabarito": "B",
+        "explicacao": {
+            "texto": "Metáfora é uma comparação implícita: diz que A é B, sem conectivo. Ao chamar o agente de “rocha”, sem nenhum “como”, a frase transfere para ele a firmeza da rocha. Se houvesse conectivo (“firme como uma rocha”), seria comparação. Hipérbole é exagero (“chorou rios”), e metonímia troca termos por uma relação real, como o autor pela obra.",
+            "exemplos": [
+                "A rodovia era uma serpente de luzes.",
+                "Aquela curva é uma armadilha."
+            ],
+            "dica": "Tem “como”? Comparação. Não tem? Metáfora."
+        },
+        "lote": 4
+    },
     {
-  "id": "pob-0322",
-  "tema": "Figuras de linguagem",
-  "enunciado": "Indique a proposição correta sobre Figuras de linguagem.",
-  "alternativas": [
-    "A substituição de “Por isso” por “Contudo” preservaria a correção gramatical e o sentido original do texto.",
-    "Na questão “Em “Ele corria como um raio”, a figura é:”, a resposta correta é “comparação”.",
-    "Infere-se do texto que a fiscalização se torna dispensável quando há educação para o trânsito.",
-    "No primeiro parágrafo, a substituição de “embora indispensável” por “porque indispensável” preservaria o sentido original do texto."
-  ],
-  "gabarito": "B",
-  "explicacao": {
-    "texto": "Comparação (ou símile) aproxima dois seres com um conectivo à vista: como, tal qual, feito, assim como, parecia. Em “corria como um raio”, o “como” liga o modo de correr à velocidade do raio. Sem o conectivo (“ele era um raio”), seria metáfora. Eufemismo suaviza uma ideia ruim, e ironia diz o contrário do que se pensa.",
-    "exemplos": [
-      "O caminhão desceu a serra feito uma pedra rolando.",
-      "A fila de carros parecia uma serpente parada."
-    ],
-    "dica": "Compare cada afirmação com a regra central de Figuras de linguagem."
-  },
-  "lote": 4
-},
+        "id": "pob-0322",
+        "tema": "Figuras de linguagem",
+        "enunciado": "Em “Ele corria como um raio”, a figura é:",
+        "alternativas": [
+            "metáfora",
+            "eufemismo",
+            "ironia",
+            "comparação"
+        ],
+        "gabarito": "D",
+        "explicacao": {
+            "texto": "Comparação (ou símile) aproxima dois seres com um conectivo à vista: como, tal qual, feito, assim como, parecia. Em “corria como um raio”, o “como” liga o modo de correr à velocidade do raio. Sem o conectivo (“ele era um raio”), seria metáfora. Eufemismo suaviza uma ideia ruim, e ironia diz o contrário do que se pensa.",
+            "exemplos": [
+                "O caminhão desceu a serra feito uma pedra rolando.",
+                "A fila de carros parecia uma serpente parada."
+            ],
+            "dica": "Conectivo à vista = comparação."
+        },
+        "lote": 4
+    },
     {
-  "id": "pob-0323",
-  "tema": "Figuras de linguagem",
-  "enunciado": "No tema Figuras de linguagem, qual afirmação está de acordo com a regra?",
-  "alternativas": [
-    "Segundo o texto, os países que mais reduziram as mortes no trânsito priorizaram a educação em detrimento da fiscalização.",
-    "Seria mantida a correção gramatical do texto se, no segundo parágrafo, o trecho “respeita o limite” fosse substituído por “obedece o limite”.",
-    "Na questão “Em “Li Machado de Assis nas férias”, a figura é:”, a resposta correta é “metonímia”.",
-    "Segundo o texto, as câmeras corporais protegem apenas o cidadão contra abusos policiais."
-  ],
-  "gabarito": "C",
-  "explicacao": {
-    "texto": "Metonímia troca uma palavra por outra que tem relação real com ela: autor pela obra, marca pelo produto, recipiente pelo conteúdo, parte pelo todo. Ninguém leu a pessoa Machado de Assis, e sim a obra dele: o autor está no lugar dos livros. A metáfora se baseia em semelhança, não em relação real; hipérbole é exagero; prosopopeia dá ações humanas a coisas.",
-    "exemplos": [
-      "A fila de carros parecia uma serpente parada.",
-      "Bebeu dois copos (o conteúdo) e não pôde dirigir."
-    ],
-    "dica": "Compare cada afirmação com a regra central de Figuras de linguagem."
-  },
-  "lote": 4
-},
+        "id": "pob-0323",
+        "tema": "Figuras de linguagem",
+        "enunciado": "Em “Li Machado de Assis nas férias”, a figura é:",
+        "alternativas": [
+            "metáfora",
+            "metonímia",
+            "hipérbole",
+            "prosopopeia"
+        ],
+        "gabarito": "B",
+        "explicacao": {
+            "texto": "Metonímia troca uma palavra por outra que tem relação real com ela: autor pela obra, marca pelo produto, recipiente pelo conteúdo, parte pelo todo. Ninguém leu a pessoa Machado de Assis, e sim a obra dele: o autor está no lugar dos livros. A metáfora se baseia em semelhança, não em relação real; hipérbole é exagero; prosopopeia dá ações humanas a coisas.",
+            "exemplos": [
+                "Bebeu dois copos (o conteúdo) e não pôde dirigir.",
+                "Comprou uma gilete na farmácia (a marca pela lâmina)."
+            ],
+            "dica": "Autor pela obra, marca pelo produto, copo pela bebida: metonímia."
+        },
+        "lote": 4
+    },
     {
-  "id": "pob-0324",
-  "tema": "Figuras de linguagem",
-  "enunciado": "Assinale a alternativa verdadeira a respeito de Figuras de linguagem.",
-  "alternativas": [
-    "No segundo parágrafo, a substituição de “Há, contudo, quem veja” por “Existem, contudo, quem veja” manteria a correção gramatical do texto.",
-    "Depreende-se do segundo parágrafo que o autor considera infundado o receio quanto à privacidade de terceiros.",
-    "O texto defende que o uso de câmeras corporais seja suspenso até que haja regulamentação.",
-    "Na questão “Em “Já te falei um milhão de vezes”, há:”, a resposta correta é “hipérbole”."
-  ],
-  "gabarito": "D",
-  "explicacao": {
-    "texto": "Hipérbole é o exagero intencional, para dar ênfase. Ninguém falou literalmente um milhão de vezes: o número impossível mostra o quanto a repetição incomoda. O eufemismo faria o oposto, suavizar; a antítese aproxima ideias opostas (dia e noite); o pleonasmo repete a mesma ideia (subir para cima).",
-    "exemplos": [
-      "Bebeu dois copos (o conteúdo) e não pôde dirigir.",
-      "Comprou uma gilete na farmácia (a marca pela lâmina)."
-    ],
-    "dica": "Compare cada afirmação com a regra central de Figuras de linguagem."
-  },
-  "lote": 4
-},
+        "id": "pob-0324",
+        "tema": "Figuras de linguagem",
+        "enunciado": "Em “Já te falei um milhão de vezes”, há:",
+        "alternativas": [
+            "eufemismo",
+            "antítese",
+            "hipérbole",
+            "pleonasmo"
+        ],
+        "gabarito": "C",
+        "explicacao": {
+            "texto": "Hipérbole é o exagero intencional, para dar ênfase. Ninguém falou literalmente um milhão de vezes: o número impossível mostra o quanto a repetição incomoda. O eufemismo faria o oposto, suavizar; a antítese aproxima ideias opostas (dia e noite); o pleonasmo repete a mesma ideia (subir para cima).",
+            "exemplos": [
+                "Esperei uma eternidade na fila do pedágio.",
+                "O motorista morreu de vergonha quando foi parado na blitz."
+            ],
+            "dica": "Impossível ao pé da letra, para dar ênfase = hipérbole."
+        },
+        "lote": 4
+    },
     {
-  "id": "pob-0325",
-  "tema": "Figuras de linguagem",
-  "enunciado": "Qual enunciado está correto quanto a Figuras de linguagem?",
-  "alternativas": [
-    "Na questão “Em “Ele partiu desta para melhor”, a figura é:”, a resposta correta é “eufemismo”.",
-    "No primeiro parágrafo, a forma verbal “tem sido defendida” concorda com “câmeras corporais” e, por isso, está no feminino.",
-    "Na frase “O agente passou à fiscalizar os veículos da fila”, o acento grave está corretamente empregado.",
-    "A frase “Fazem dois anos que o último concurso foi realizado” está de acordo com a norma-padrão."
-  ],
-  "gabarito": "A",
-  "explicacao": {
-    "texto": "Eufemismo suaviza uma ideia desagradável ou chocante. “Partiu desta para melhor” é um jeito delicado de dizer que a pessoa morreu. A hipérbole faria o contrário, exageraria; a ironia diria o contrário do que se pensa, com crítica; a metáfora compararia sem conectivo, mas aqui o objetivo é amenizar.",
-    "exemplos": [
-      "Comprou uma gilete na farmácia (a marca pela lâmina).",
-      "Esperei uma eternidade na fila do pedágio."
-    ],
-    "dica": "Compare cada afirmação com a regra central de Figuras de linguagem."
-  },
-  "lote": 4
-},
+        "id": "pob-0325",
+        "tema": "Figuras de linguagem",
+        "enunciado": "Em “Ele partiu desta para melhor”, a figura é:",
+        "alternativas": [
+            "eufemismo",
+            "hipérbole",
+            "ironia",
+            "metáfora"
+        ],
+        "gabarito": "A",
+        "explicacao": {
+            "texto": "Eufemismo suaviza uma ideia desagradável ou chocante. “Partiu desta para melhor” é um jeito delicado de dizer que a pessoa morreu. A hipérbole faria o contrário, exageraria; a ironia diria o contrário do que se pensa, com crítica; a metáfora compararia sem conectivo, mas aqui o objetivo é amenizar.",
+            "exemplos": [
+                "O suspeito faltou com a verdade (= mentiu).",
+                "A empresa passou por dificuldades financeiras (= faliu)."
+            ],
+            "dica": "Suavizou algo ruim = eufemismo. Exagerou = hipérbole."
+        },
+        "lote": 4
+    },
     {
-  "id": "pob-0326",
-  "tema": "Figuras de linguagem",
-  "enunciado": "Sobre as regras de Figuras de linguagem, marque a opção certa.",
-  "alternativas": [
-    "Em “Seguem anexo as cópias dos documentos solicitados”, o termo “anexo” está empregado de acordo com a norma-padrão.",
-    "Na questão “Em “O vento sussurrava nas árvores”, há:”, a resposta correta é “prosopopeia”.",
-    "A frase “A agente ficou meia preocupada com o resultado da perícia” está de acordo com a norma-padrão.",
-    "A frase “É proibido a entrada de pessoas não autorizadas” está de acordo com a norma-padrão."
-  ],
-  "gabarito": "B",
-  "explicacao": {
-    "texto": "Prosopopeia, ou personificação, atribui a coisas ou animais ações, sentimentos ou fala próprios de pessoas. Vento não sussurra: sussurrar é ação humana atribuída a ele. A metonímia troca termos por relação real (autor pela obra), a antítese aproxima opostos e a hipérbole exagera.",
-    "exemplos": [
-      "Esperei uma eternidade na fila do pedágio.",
-      "O motorista morreu de vergonha quando foi parado na blitz."
-    ],
-    "dica": "Compare cada afirmação com a regra central de Figuras de linguagem."
-  },
-  "lote": 4
-},
+        "id": "pob-0326",
+        "tema": "Figuras de linguagem",
+        "enunciado": "Em “O vento sussurrava nas árvores”, há:",
+        "alternativas": [
+            "metonímia",
+            "prosopopeia",
+            "antítese",
+            "hipérbole"
+        ],
+        "gabarito": "B",
+        "explicacao": {
+            "texto": "Prosopopeia, ou personificação, atribui a coisas ou animais ações, sentimentos ou fala próprios de pessoas. Vento não sussurra: sussurrar é ação humana atribuída a ele. A metonímia troca termos por relação real (autor pela obra), a antítese aproxima opostos e a hipérbole exagera.",
+            "exemplos": [
+                "A estrada engoliu o caminhão na neblina.",
+                "A cidade dormia quando a viatura passou."
+            ],
+            "dica": "Coisa agindo como gente = prosopopeia."
+        },
+        "lote": 4
+    },
     {
-  "id": "pob-0327",
-  "tema": "Figuras de linguagem",
-  "enunciado": "Em matéria de Figuras de linguagem, assinale a afirmação correta.",
-  "alternativas": [
-    "Na frase “Os candidatos assistiram o vídeo de orientação antes da prova”, a regência do verbo assistir está de acordo com a norma-padrão.",
-    "Na norma-padrão, é correta a construção “Prefiro estudar de manhã do que à noite”.",
-    "Na questão “Em “Vi com meus próprios olhos”, a figura é:”, a resposta correta é “pleonasmo”.",
-    "Em “Não esqueça-se de levar o documento de identidade”, a colocação do pronome átono está de acordo com a norma-padrão."
-  ],
-  "gabarito": "C",
-  "explicacao": {
-    "texto": "Pleonasmo é a repetição de uma ideia. Quando é intencional, para reforçar, é figura de linguagem; quando é descuido, é vício (subir para cima, entrar para dentro). Ver já é com os olhos; dizer “com meus próprios olhos” reforça a certeza de quem viu. Não é hipérbole (exagero), metonímia (troca por relação real) nem antítese (opostos).",
-    "exemplos": [
-      "O motorista morreu de vergonha quando foi parado na blitz.",
-      "O suspeito faltou com a verdade (= mentiu)."
-    ],
-    "dica": "Compare cada afirmação com a regra central de Figuras de linguagem."
-  },
-  "lote": 4
-},
+        "id": "pob-0327",
+        "tema": "Figuras de linguagem",
+        "enunciado": "Em “Vi com meus próprios olhos”, a figura é:",
+        "alternativas": [
+            "pleonasmo",
+            "hipérbole",
+            "metonímia",
+            "antítese"
+        ],
+        "gabarito": "A",
+        "explicacao": {
+            "texto": "Pleonasmo é a repetição de uma ideia. Quando é intencional, para reforçar, é figura de linguagem; quando é descuido, é vício (subir para cima, entrar para dentro). Ver já é com os olhos; dizer “com meus próprios olhos” reforça a certeza de quem viu. Não é hipérbole (exagero), metonímia (troca por relação real) nem antítese (opostos).",
+            "exemplos": [
+                "Ouvi com meus próprios ouvidos a confissão.",
+                "Sonhei um sonho estranho na véspera da prova."
+            ],
+            "dica": "Repetiu a ideia de propósito, para reforçar = pleonasmo."
+        },
+        "lote": 4
+    },
     {
-  "id": "pob-0328",
-  "tema": "Figuras de linguagem",
-  "enunciado": "Escolha a alternativa que descreve corretamente Figuras de linguagem.",
-  "alternativas": [
-    "Em “Os candidatos aprovados na prova objetiva, serão convocados para o exame de aptidão física”, a vírgula está empregada de acordo com a norma-padrão.",
-    "Após o Acordo Ortográfico, a palavra “ideia” deixou de receber acento, regra que se aplica também ao vocábulo “herói”.",
-    "A frase “Se o candidato propor recurso no prazo, ele será analisado pela banca” está de acordo com a norma-padrão.",
-    "Na questão “Em “Uns chegam, outros partem”, a figura é:”, a resposta correta é “antítese”."
-  ],
-  "gabarito": "D",
-  "explicacao": {
-    "texto": "Antítese aproxima ideias opostas sem criar contradição: chegar e partir são opostos, mas uns fazem uma coisa e outros fazem a outra. O paradoxo seria diferente: junta opostos que parecem impossíveis ao mesmo tempo no mesmo ser (“estava só no meio da multidão”). A metáfora compara sem conectivo, e a ironia diz o contrário do que se pensa.",
-    "exemplos": [
-      "O suspeito faltou com a verdade (= mentiu).",
-      "A empresa passou por dificuldades financeiras (= faliu)."
-    ],
-    "dica": "Compare cada afirmação com a regra central de Figuras de linguagem."
-  },
-  "lote": 4
-},
+        "id": "pob-0328",
+        "tema": "Figuras de linguagem",
+        "enunciado": "Em “Uns chegam, outros partem”, a figura é:",
+        "alternativas": [
+            "paradoxo",
+            "metáfora",
+            "antítese",
+            "ironia"
+        ],
+        "gabarito": "C",
+        "explicacao": {
+            "texto": "Antítese aproxima ideias opostas sem criar contradição: chegar e partir são opostos, mas uns fazem uma coisa e outros fazem a outra. O paradoxo seria diferente: junta opostos que parecem impossíveis ao mesmo tempo no mesmo ser (“estava só no meio da multidão”). A metáfora compara sem conectivo, e a ironia diz o contrário do que se pensa.",
+            "exemplos": [
+                "Na rodovia, a pressa de uns é o perigo de todos.",
+                "O trânsito alterna entre o caos da manhã e a calma da madrugada."
+            ],
+            "dica": "Opostos lado a lado, sem absurdo = antítese. Opostos que parecem impossíveis juntos = paradoxo."
+        },
+        "lote": 4
+    },
     {
-  "id": "pob-0329",
-  "tema": "Figuras de linguagem",
-  "enunciado": "A única afirmação correta sobre Figuras de linguagem é:",
-  "alternativas": [
-    "Na questão “Em “Que motorista exemplar: furou três sinais vermelhos!”, há:”, a resposta correta é “ironia”.",
-    "A informatividade figura entre os atributos da redação oficial expressamente listados no Manual de Redação da Presidência da República.",
-    "Em ofício dirigido a um ministro, a construção “Vossa Excelência estais convidado” está correta, pois o pronome de tratamento exige o verbo na segunda pessoa do plural.",
-    "Para autoridades de hierarquia superior à do remetente, inclusive o Presidente da República, o fecho adequado às comunicações oficiais é “Atenciosamente”."
-  ],
-  "gabarito": "A",
-  "explicacao": {
-    "texto": "Ironia diz o contrário do que se pensa, normalmente para criticar, e é o contexto que revela a intenção. Chamar de “exemplar” quem furou três sinais vermelhos é um elogio falso: na verdade, é crítica. O eufemismo suavizaria a infração, mas ela é exposta; a hipérbole exageraria um número; a metonímia trocaria termos por relação real.",
-    "exemplos": [
-      "A empresa passou por dificuldades financeiras (= faliu).",
-      "A estrada engoliu o caminhão na neblina."
-    ],
-    "dica": "Compare cada afirmação com a regra central de Figuras de linguagem."
-  },
-  "lote": 4
-},
+        "id": "pob-0329",
+        "tema": "Figuras de linguagem",
+        "enunciado": "Em “Que motorista exemplar: furou três sinais vermelhos!”, há:",
+        "alternativas": [
+            "eufemismo",
+            "ironia",
+            "hipérbole",
+            "metonímia"
+        ],
+        "gabarito": "B",
+        "explicacao": {
+            "texto": "Ironia diz o contrário do que se pensa, normalmente para criticar, e é o contexto que revela a intenção. Chamar de “exemplar” quem furou três sinais vermelhos é um elogio falso: na verdade, é crítica. O eufemismo suavizaria a infração, mas ela é exposta; a hipérbole exageraria um número; a metonímia trocaria termos por relação real.",
+            "exemplos": [
+                "Que pontualidade: chegou só duas horas atrasado!",
+                "Parabéns pela gentileza: fechou três carros na mesma curva!"
+            ],
+            "dica": "Elogio que, pelo contexto, é crítica = ironia."
+        },
+        "lote": 4
+    },
     {
-  "id": "pob-0330",
-  "tema": "Figuras de linguagem",
-  "enunciado": "Considerando Figuras de linguagem, selecione a proposição verdadeira.",
-  "alternativas": [
-    "A mensagem de correio eletrônico tem valor documental, independentemente de certificação digital, desde que enviada de endereço institucional.",
-    "Na questão “Em “O tique-taque do relógio me irritava”, a figura é:”, a resposta correta é “onomatopeia”.",
-    "O Manual de Redação da Presidência da República recomenda o emprego do tratamento “Digníssimo” nas comunicações dirigidas a autoridades.",
-    "Infere-se do texto que, no modelo de segurança viária como sistema, o erro humano deve ser eliminado por meio de punições mais severas."
-  ],
-  "gabarito": "B",
-  "explicacao": {
-    "texto": "Onomatopeia é a palavra que imita um som: tique-taque, vrum, toc-toc, au-au. “Tique-taque” reproduz o som do relógio. Não confunda com aliteração, que é a repetição de sons de consoantes em palavras seguidas (“o rato roeu a roupa do rei”). A metáfora compara sem conectivo e o pleonasmo repete uma ideia.",
-    "exemplos": [
-      "A estrada engoliu o caminhão na neblina.",
-      "A cidade dormia quando a viatura passou."
-    ],
-    "dica": "Compare cada afirmação com a regra central de Figuras de linguagem."
-  },
-  "lote": 4
-},
+        "id": "pob-0330",
+        "tema": "Figuras de linguagem",
+        "enunciado": "Em “O tique-taque do relógio me irritava”, a figura é:",
+        "alternativas": [
+            "onomatopeia",
+            "aliteração",
+            "metáfora",
+            "pleonasmo"
+        ],
+        "gabarito": "A",
+        "explicacao": {
+            "texto": "Onomatopeia é a palavra que imita um som: tique-taque, vrum, toc-toc, au-au. “Tique-taque” reproduz o som do relógio. Não confunda com aliteração, que é a repetição de sons de consoantes em palavras seguidas (“o rato roeu a roupa do rei”). A metáfora compara sem conectivo e o pleonasmo repete uma ideia.",
+            "exemplos": [
+                "O vrum do motor acordou a vizinhança.",
+                "Toc, toc: o agente bateu no vidro do carro."
+            ],
+            "dica": "A palavra soa como o barulho = onomatopeia."
+        },
+        "lote": 4
+    },
     {
-  "id": "pob-0331",
-  "tema": "Figuras de linguagem",
-  "enunciado": "Qual opção corresponde corretamente a Figuras de linguagem?",
-  "alternativas": [
-    "No terceiro parágrafo, o pronome “ela”, em “ela busca mudar comportamentos”, refere-se a “segurança viária”.",
-    "No terceiro parágrafo, a expressão “Por isso” introduz uma ideia de oposição ao que foi dito no período anterior.",
-    "Na questão “Em “Aquele agente é uma rocha”, há:”, a resposta correta é “metáfora”.",
-    "A substituição de “tendem a ser” por tende a ser, no terceiro parágrafo, manteria a correção gramatical do texto."
-  ],
-  "gabarito": "C",
-  "explicacao": {
-    "texto": "Metáfora é uma comparação implícita: diz que A é B, sem conectivo. Ao chamar o agente de “rocha”, sem nenhum “como”, a frase transfere para ele a firmeza da rocha. Se houvesse conectivo (“firme como uma rocha”), seria comparação. Hipérbole é exagero (“chorou rios”), e metonímia troca termos por uma relação real, como o autor pela obra.",
-    "exemplos": [
-      "A cidade dormia quando a viatura passou.",
-      "Ouvi com meus próprios ouvidos a confissão."
-    ],
-    "dica": "Compare cada afirmação com a regra central de Figuras de linguagem."
-  },
-  "lote": 4
-},
+        "id": "pob-0331",
+        "tema": "Figuras de linguagem",
+        "enunciado": "Em “Aquele agente é uma rocha”, há:",
+        "alternativas": [
+            "comparação",
+            "metáfora",
+            "hipérbole",
+            "metonímia"
+        ],
+        "gabarito": "B",
+        "explicacao": {
+            "texto": "Metáfora é uma comparação implícita: diz que A é B, sem conectivo. Ao chamar o agente de “rocha”, sem nenhum “como”, a frase transfere para ele a firmeza da rocha. Se houvesse conectivo (“firme como uma rocha”), seria comparação. Hipérbole é exagero (“chorou rios”), e metonímia troca termos por uma relação real, como o autor pela obra.",
+            "exemplos": [
+                "A rodovia era uma serpente de luzes.",
+                "Aquela curva é uma armadilha."
+            ],
+            "dica": "Tem “como”? Comparação. Não tem? Metáfora."
+        },
+        "lote": 4
+    },
     {
-  "id": "pob-0332",
-  "tema": "Figuras de linguagem",
-  "enunciado": "A respeito das normas de Figuras de linguagem, identifique a alternativa correta.",
-  "alternativas": [
-    "Segundo o texto, as ações de fiscalização dispersas são ineficazes e devem ser abandonadas.",
-    "Conclui-se do texto que a digitalização dos serviços públicos prejudicou a maioria dos cidadãos.",
-    "Em “Essa convivência” (terceiro parágrafo), o termo “Essa” retoma “a tecnologia”, mencionada no segundo parágrafo.",
-    "Na questão “Em “Ele corria como um raio”, a figura é:”, a resposta correta é “comparação”."
-  ],
-  "gabarito": "D",
-  "explicacao": {
-    "texto": "Comparação (ou símile) aproxima dois seres com um conectivo à vista: como, tal qual, feito, assim como, parecia. Em “corria como um raio”, o “como” liga o modo de correr à velocidade do raio. Sem o conectivo (“ele era um raio”), seria metáfora. Eufemismo suaviza uma ideia ruim, e ironia diz o contrário do que se pensa.",
-    "exemplos": [
-      "Ouvi com meus próprios ouvidos a confissão.",
-      "Sonhei um sonho estranho na véspera da prova."
-    ],
-    "dica": "Compare cada afirmação com a regra central de Figuras de linguagem."
-  },
-  "lote": 4
-},
+        "id": "pob-0332",
+        "tema": "Figuras de linguagem",
+        "enunciado": "Em “Ele corria como um raio”, a figura é:",
+        "alternativas": [
+            "metáfora",
+            "eufemismo",
+            "ironia",
+            "comparação"
+        ],
+        "gabarito": "D",
+        "explicacao": {
+            "texto": "Comparação (ou símile) aproxima dois seres com um conectivo à vista: como, tal qual, feito, assim como, parecia. Em “corria como um raio”, o “como” liga o modo de correr à velocidade do raio. Sem o conectivo (“ele era um raio”), seria metáfora. Eufemismo suaviza uma ideia ruim, e ironia diz o contrário do que se pensa.",
+            "exemplos": [
+                "O caminhão desceu a serra feito uma pedra rolando.",
+                "A fila de carros parecia uma serpente parada."
+            ],
+            "dica": "Conectivo à vista = comparação."
+        },
+        "lote": 4
+    },
     {
-  "id": "pob-0333",
-  "tema": "Figuras de linguagem",
-  "enunciado": "Marque o enunciado correto sobre Figuras de linguagem.",
-  "alternativas": [
-    "Na questão “Em “Li Machado de Assis nas férias”, a figura é:”, a resposta correta é “metonímia”.",
-    "A expressão “ainda que”, no último período, introduz no texto uma ideia de causa.",
-    "A forma verbal “têm mantido” poderia ser substituída por mantiveram sem alteração do sentido do texto.",
-    "Em “Não se trata de recusar a tecnologia”, o “se” é partícula apassivadora."
-  ],
-  "gabarito": "A",
-  "explicacao": {
-    "texto": "Metonímia troca uma palavra por outra que tem relação real com ela: autor pela obra, marca pelo produto, recipiente pelo conteúdo, parte pelo todo. Ninguém leu a pessoa Machado de Assis, e sim a obra dele: o autor está no lugar dos livros. A metáfora se baseia em semelhança, não em relação real; hipérbole é exagero; prosopopeia dá ações humanas a coisas.",
-    "exemplos": [
-      "Sonhei um sonho estranho na véspera da prova.",
-      "Na rodovia, a pressa de uns é o perigo de todos."
-    ],
-    "dica": "Compare cada afirmação com a regra central de Figuras de linguagem."
-  },
-  "lote": 4
-},
+        "id": "pob-0333",
+        "tema": "Figuras de linguagem",
+        "enunciado": "Em “Li Machado de Assis nas férias”, a figura é:",
+        "alternativas": [
+            "metáfora",
+            "metonímia",
+            "hipérbole",
+            "prosopopeia"
+        ],
+        "gabarito": "B",
+        "explicacao": {
+            "texto": "Metonímia troca uma palavra por outra que tem relação real com ela: autor pela obra, marca pelo produto, recipiente pelo conteúdo, parte pelo todo. Ninguém leu a pessoa Machado de Assis, e sim a obra dele: o autor está no lugar dos livros. A metáfora se baseia em semelhança, não em relação real; hipérbole é exagero; prosopopeia dá ações humanas a coisas.",
+            "exemplos": [
+                "Bebeu dois copos (o conteúdo) e não pôde dirigir.",
+                "Comprou uma gilete na farmácia (a marca pela lâmina)."
+            ],
+            "dica": "Autor pela obra, marca pelo produto, copo pela bebida: metonímia."
+        },
+        "lote": 4
+    },
     {
-  "id": "pob-0334",
-  "tema": "Figuras de linguagem",
-  "enunciado": "Sobre o conteúdo de Figuras de linguagem, escolha a afirmação verdadeira.",
-  "alternativas": [
-    "O texto afirma que as passagens de fauna eliminam os atropelamentos de animais silvestres nas estradas.",
-    "Na questão “Em “Já te falei um milhão de vezes”, há:”, a resposta correta é “hipérbole”.",
-    "No primeiro parágrafo, a expressão “já que” poderia ser substituída por embora, sem prejuízo da correção e do sentido do texto.",
-    "No segundo parágrafo, a oração “que funcionam como corredores naturais” tem valor restritivo, indicando que apenas parte dos rios funciona como corredor."
-  ],
-  "gabarito": "B",
-  "explicacao": {
-    "texto": "Hipérbole é o exagero intencional, para dar ênfase. Ninguém falou literalmente um milhão de vezes: o número impossível mostra o quanto a repetição incomoda. O eufemismo faria o oposto, suavizar; a antítese aproxima ideias opostas (dia e noite); o pleonasmo repete a mesma ideia (subir para cima).",
-    "exemplos": [
-      "Na rodovia, a pressa de uns é o perigo de todos.",
-      "O trânsito alterna entre o caos da manhã e a calma da madrugada."
-    ],
-    "dica": "Compare cada afirmação com a regra central de Figuras de linguagem."
-  },
-  "lote": 4
-},
+        "id": "pob-0334",
+        "tema": "Figuras de linguagem",
+        "enunciado": "Em “Já te falei um milhão de vezes”, há:",
+        "alternativas": [
+            "eufemismo",
+            "antítese",
+            "hipérbole",
+            "pleonasmo"
+        ],
+        "gabarito": "C",
+        "explicacao": {
+            "texto": "Hipérbole é o exagero intencional, para dar ênfase. Ninguém falou literalmente um milhão de vezes: o número impossível mostra o quanto a repetição incomoda. O eufemismo faria o oposto, suavizar; a antítese aproxima ideias opostas (dia e noite); o pleonasmo repete a mesma ideia (subir para cima).",
+            "exemplos": [
+                "Esperei uma eternidade na fila do pedágio.",
+                "O motorista morreu de vergonha quando foi parado na blitz."
+            ],
+            "dica": "Impossível ao pé da letra, para dar ênfase = hipérbole."
+        },
+        "lote": 4
+    },
     {
-  "id": "pob-0335",
-  "tema": "Figuras de linguagem",
-  "enunciado": "Indique qual alternativa está correta em Figuras de linguagem.",
-  "alternativas": [
-    "De acordo com a 3ª edição do Manual de Redação da Presidência da República, ofício, aviso e memorando continuam sendo documentos com diagramações diferentes.",
-    "Segundo o Manual de Redação da Presidência da República, a mensagem de correio eletrônico tem valor documental em qualquer caso, independentemente de certificação digital.",
-    "Na questão “Em “Ele partiu desta para melhor”, a figura é:”, a resposta correta é “eufemismo”.",
-    "Na frase Fazem dois anos que a rodovia foi duplicada, a concordância verbal está de acordo com a norma-padrão."
-  ],
-  "gabarito": "C",
-  "explicacao": {
-    "texto": "Eufemismo suaviza uma ideia desagradável ou chocante. “Partiu desta para melhor” é um jeito delicado de dizer que a pessoa morreu. A hipérbole faria o contrário, exageraria; a ironia diria o contrário do que se pensa, com crítica; a metáfora compararia sem conectivo, mas aqui o objetivo é amenizar.",
-    "exemplos": [
-      "O trânsito alterna entre o caos da manhã e a calma da madrugada.",
-      "Que pontualidade: chegou só duas horas atrasado!"
-    ],
-    "dica": "Compare cada afirmação com a regra central de Figuras de linguagem."
-  },
-  "lote": 4
-},
+        "id": "pob-0335",
+        "tema": "Figuras de linguagem",
+        "enunciado": "Em “Ele partiu desta para melhor”, a figura é:",
+        "alternativas": [
+            "eufemismo",
+            "hipérbole",
+            "ironia",
+            "metáfora"
+        ],
+        "gabarito": "A",
+        "explicacao": {
+            "texto": "Eufemismo suaviza uma ideia desagradável ou chocante. “Partiu desta para melhor” é um jeito delicado de dizer que a pessoa morreu. A hipérbole faria o contrário, exageraria; a ironia diria o contrário do que se pensa, com crítica; a metáfora compararia sem conectivo, mas aqui o objetivo é amenizar.",
+            "exemplos": [
+                "O suspeito faltou com a verdade (= mentiu).",
+                "A empresa passou por dificuldades financeiras (= faliu)."
+            ],
+            "dica": "Suavizou algo ruim = eufemismo. Exagerou = hipérbole."
+        },
+        "lote": 4
+    },
     {
-  "id": "pob-0336",
-  "tema": "Figuras de linguagem",
-  "enunciado": "Assinale a proposição compatível com Figuras de linguagem.",
-  "alternativas": [
-    "A frase Prefiro mais dirigir de dia do que à noite está de acordo com a norma-padrão quanto à regência do verbo preferir.",
-    "Na frase Seguem anexo os documentos solicitados, a concordância nominal está de acordo com a norma-padrão.",
-    "Na frase A fiscalização começa a partir das 8 h, o “a” antes de “partir” deveria receber o acento grave.",
-    "Na questão “Em “O vento sussurrava nas árvores”, há:”, a resposta correta é “prosopopeia”."
-  ],
-  "gabarito": "D",
-  "explicacao": {
-    "texto": "Prosopopeia, ou personificação, atribui a coisas ou animais ações, sentimentos ou fala próprios de pessoas. Vento não sussurra: sussurrar é ação humana atribuída a ele. A metonímia troca termos por relação real (autor pela obra), a antítese aproxima opostos e a hipérbole exagera.",
-    "exemplos": [
-      "Que pontualidade: chegou só duas horas atrasado!",
-      "Parabéns pela gentileza: fechou três carros na mesma curva!"
-    ],
-    "dica": "Compare cada afirmação com a regra central de Figuras de linguagem."
-  },
-  "lote": 4
-},
+        "id": "pob-0336",
+        "tema": "Figuras de linguagem",
+        "enunciado": "Em “O vento sussurrava nas árvores”, há:",
+        "alternativas": [
+            "metonímia",
+            "prosopopeia",
+            "antítese",
+            "hipérbole"
+        ],
+        "gabarito": "B",
+        "explicacao": {
+            "texto": "Prosopopeia, ou personificação, atribui a coisas ou animais ações, sentimentos ou fala próprios de pessoas. Vento não sussurra: sussurrar é ação humana atribuída a ele. A metonímia troca termos por relação real (autor pela obra), a antítese aproxima opostos e a hipérbole exagera.",
+            "exemplos": [
+                "A estrada engoliu o caminhão na neblina.",
+                "A cidade dormia quando a viatura passou."
+            ],
+            "dica": "Coisa agindo como gente = prosopopeia."
+        },
+        "lote": 4
+    },
     {
-  "id": "pob-0337",
-  "tema": "Figuras de linguagem",
-  "enunciado": "Sobre Figuras de linguagem, assinale a afirmativa correta.",
-  "alternativas": [
-    "Na questão “Em “Vi com meus próprios olhos”, a figura é:”, a resposta correta é “pleonasmo”.",
-    "Na frase Me informaram que a pista foi liberada, a colocação pronominal está de acordo com a norma-padrão.",
-    "Na frase Os policiais rodoviários federais, fiscalizam as rodovias do país, a vírgula foi empregada corretamente.",
-    "A oração A rodovia foi interditada pelos agentes corresponde, na voz ativa, a Os agentes tinham interditado a rodovia."
-  ],
-  "gabarito": "A",
-  "explicacao": {
-    "texto": "Pleonasmo é a repetição de uma ideia. Quando é intencional, para reforçar, é figura de linguagem; quando é descuido, é vício (subir para cima, entrar para dentro). Ver já é com os olhos; dizer “com meus próprios olhos” reforça a certeza de quem viu. Não é hipérbole (exagero), metonímia (troca por relação real) nem antítese (opostos).",
-    "exemplos": [
-      "Parabéns pela gentileza: fechou três carros na mesma curva!",
-      "O vrum do motor acordou a vizinhança."
-    ],
-    "dica": "Compare cada afirmação com a regra central de Figuras de linguagem."
-  },
-  "lote": 4
-},
+        "id": "pob-0337",
+        "tema": "Figuras de linguagem",
+        "enunciado": "Em “Vi com meus próprios olhos”, a figura é:",
+        "alternativas": [
+            "pleonasmo",
+            "hipérbole",
+            "metonímia",
+            "antítese"
+        ],
+        "gabarito": "A",
+        "explicacao": {
+            "texto": "Pleonasmo é a repetição de uma ideia. Quando é intencional, para reforçar, é figura de linguagem; quando é descuido, é vício (subir para cima, entrar para dentro). Ver já é com os olhos; dizer “com meus próprios olhos” reforça a certeza de quem viu. Não é hipérbole (exagero), metonímia (troca por relação real) nem antítese (opostos).",
+            "exemplos": [
+                "Ouvi com meus próprios ouvidos a confissão.",
+                "Sonhei um sonho estranho na véspera da prova."
+            ],
+            "dica": "Repetiu a ideia de propósito, para reforçar = pleonasmo."
+        },
+        "lote": 4
+    },
     {
-  "id": "pob-0338",
-  "tema": "Figuras de linguagem",
-  "enunciado": "A respeito de Figuras de linguagem, marque a opção verdadeira.",
-  "alternativas": [
-    "As palavras tráfego e tráfico são sinônimas e podem ser usadas indistintamente para designar o fluxo de veículos nas vias.",
-    "Na questão “Em “Uns chegam, outros partem”, a figura é:”, a resposta correta é “antítese”.",
-    "No trecho “Os candidatos foram submetidos à uma nova etapa de avaliação”, o emprego do sinal indicativo de crase está correto, uma vez que o termo “submetidos” exige a preposição a.",
-    "A frase “Haviam muitos candidatos aguardando o resultado” está de acordo com a norma-padrão, pois o verbo concorda com o sujeito “muitos candidatos”."
-  ],
-  "gabarito": "B",
-  "explicacao": {
-    "texto": "Antítese aproxima ideias opostas sem criar contradição: chegar e partir são opostos, mas uns fazem uma coisa e outros fazem a outra. O paradoxo seria diferente: junta opostos que parecem impossíveis ao mesmo tempo no mesmo ser (“estava só no meio da multidão”). A metáfora compara sem conectivo, e a ironia diz o contrário do que se pensa.",
-    "exemplos": [
-      "O vrum do motor acordou a vizinhança.",
-      "Toc, toc: o agente bateu no vidro do carro."
-    ],
-    "dica": "Compare cada afirmação com a regra central de Figuras de linguagem."
-  },
-  "lote": 4
-},
+        "id": "pob-0338",
+        "tema": "Figuras de linguagem",
+        "enunciado": "Em “Uns chegam, outros partem”, a figura é:",
+        "alternativas": [
+            "paradoxo",
+            "metáfora",
+            "antítese",
+            "ironia"
+        ],
+        "gabarito": "C",
+        "explicacao": {
+            "texto": "Antítese aproxima ideias opostas sem criar contradição: chegar e partir são opostos, mas uns fazem uma coisa e outros fazem a outra. O paradoxo seria diferente: junta opostos que parecem impossíveis ao mesmo tempo no mesmo ser (“estava só no meio da multidão”). A metáfora compara sem conectivo, e a ironia diz o contrário do que se pensa.",
+            "exemplos": [
+                "Na rodovia, a pressa de uns é o perigo de todos.",
+                "O trânsito alterna entre o caos da manhã e a calma da madrugada."
+            ],
+            "dica": "Opostos lado a lado, sem absurdo = antítese. Opostos que parecem impossíveis juntos = paradoxo."
+        },
+        "lote": 4
+    },
     {
-  "id": "pob-0339",
-  "tema": "Figuras de linguagem",
-  "enunciado": "Qual alternativa apresenta informação correta sobre Figuras de linguagem?",
-  "alternativas": [
-    "A substituição de “Por isso” por “Contudo” preservaria a correção gramatical e o sentido original do texto.",
-    "Infere-se do texto que a fiscalização se torna dispensável quando há educação para o trânsito.",
-    "Na questão “Em “Que motorista exemplar: furou três sinais vermelhos!”, há:”, a resposta correta é “ironia”.",
-    "No primeiro parágrafo, a substituição de “embora indispensável” por “porque indispensável” preservaria o sentido original do texto."
-  ],
-  "gabarito": "C",
-  "explicacao": {
-    "texto": "Ironia diz o contrário do que se pensa, normalmente para criticar, e é o contexto que revela a intenção. Chamar de “exemplar” quem furou três sinais vermelhos é um elogio falso: na verdade, é crítica. O eufemismo suavizaria a infração, mas ela é exposta; a hipérbole exageraria um número; a metonímia trocaria termos por relação real.",
-    "exemplos": [
-      "Toc, toc: o agente bateu no vidro do carro.",
-      "A rodovia era uma serpente de luzes."
-    ],
-    "dica": "Compare cada afirmação com a regra central de Figuras de linguagem."
-  },
-  "lote": 4
-},
+        "id": "pob-0339",
+        "tema": "Figuras de linguagem",
+        "enunciado": "Em “Que motorista exemplar: furou três sinais vermelhos!”, há:",
+        "alternativas": [
+            "eufemismo",
+            "ironia",
+            "hipérbole",
+            "metonímia"
+        ],
+        "gabarito": "B",
+        "explicacao": {
+            "texto": "Ironia diz o contrário do que se pensa, normalmente para criticar, e é o contexto que revela a intenção. Chamar de “exemplar” quem furou três sinais vermelhos é um elogio falso: na verdade, é crítica. O eufemismo suavizaria a infração, mas ela é exposta; a hipérbole exageraria um número; a metonímia trocaria termos por relação real.",
+            "exemplos": [
+                "Que pontualidade: chegou só duas horas atrasado!",
+                "Parabéns pela gentileza: fechou três carros na mesma curva!"
+            ],
+            "dica": "Elogio que, pelo contexto, é crítica = ironia."
+        },
+        "lote": 4
+    },
     {
-  "id": "pob-0340",
-  "tema": "Figuras de linguagem",
-  "enunciado": "Em relação a Figuras de linguagem, escolha a afirmação correta.",
-  "alternativas": [
-    "Segundo o texto, os países que mais reduziram as mortes no trânsito priorizaram a educação em detrimento da fiscalização.",
-    "Seria mantida a correção gramatical do texto se, no segundo parágrafo, o trecho “respeita o limite” fosse substituído por “obedece o limite”.",
-    "Segundo o texto, as câmeras corporais protegem apenas o cidadão contra abusos policiais.",
-    "Na questão “Em “O tique-taque do relógio me irritava”, a figura é:”, a resposta correta é “onomatopeia”."
-  ],
-  "gabarito": "D",
-  "explicacao": {
-    "texto": "Onomatopeia é a palavra que imita um som: tique-taque, vrum, toc-toc, au-au. “Tique-taque” reproduz o som do relógio. Não confunda com aliteração, que é a repetição de sons de consoantes em palavras seguidas (“o rato roeu a roupa do rei”). A metáfora compara sem conectivo e o pleonasmo repete uma ideia.",
-    "exemplos": [
-      "A rodovia era uma serpente de luzes.",
-      "Aquela curva é uma armadilha."
-    ],
-    "dica": "Compare cada afirmação com a regra central de Figuras de linguagem."
-  },
-  "lote": 4
-},
+        "id": "pob-0340",
+        "tema": "Figuras de linguagem",
+        "enunciado": "Em “O tique-taque do relógio me irritava”, a figura é:",
+        "alternativas": [
+            "onomatopeia",
+            "aliteração",
+            "metáfora",
+            "pleonasmo"
+        ],
+        "gabarito": "A",
+        "explicacao": {
+            "texto": "Onomatopeia é a palavra que imita um som: tique-taque, vrum, toc-toc, au-au. “Tique-taque” reproduz o som do relógio. Não confunda com aliteração, que é a repetição de sons de consoantes em palavras seguidas (“o rato roeu a roupa do rei”). A metáfora compara sem conectivo e o pleonasmo repete uma ideia.",
+            "exemplos": [
+                "O vrum do motor acordou a vizinhança.",
+                "Toc, toc: o agente bateu no vidro do carro."
+            ],
+            "dica": "A palavra soa como o barulho = onomatopeia."
+        },
+        "lote": 4
+    },
     {
-  "id": "pob-0341",
-  "tema": "Pronome",
-  "enunciado": "Indique a proposição correta sobre Classes de palavras.",
-  "alternativas": [
-    "Na questão “Em “O carro que bateu era roubado”, a palavra “que” é:”, a resposta correta é “pronome relativo”.",
-    "No trecho “Os candidatos foram submetidos à uma nova etapa de avaliação”, o emprego do sinal indicativo de crase está correto, uma vez que o termo “submetidos” exige a preposição a.",
-    "A frase “Haviam muitos candidatos aguardando o resultado” está de acordo com a norma-padrão, pois o verbo concorda com o sujeito “muitos candidatos”.",
-    "A substituição de “Por isso” por “Contudo” preservaria a correção gramatical e o sentido original do texto."
-  ],
-  "gabarito": "A",
-  "explicacao": {
-    "texto": "O “que” é pronome relativo quando retoma um nome dito antes e pode ser trocado por “o qual, a qual, os quais, as quais”. Aqui ele retoma “o carro”: o carro o qual bateu. A conjunção integrante não retoma nada e inicia oração que vira “isso” (“sei que ele virá”); a consecutiva vem depois de “tão” ou “tanto”; o interrogativo faz pergunta (“Que carro bateu?”).",
-    "exemplos": [
-      "A equipe saiu sinalizando a pista",
-      "As cópias foram impressas ontem"
-    ],
-    "dica": "Compare cada afirmação com a regra central de Classes de palavras."
-  },
-  "lote": 4
-},
+        "id": "pob-0341",
+        "tema": "Pronome",
+        "enunciado": "Em “A viatura que chegou primeiro foi identificada”, a palavra “que” é:",
+        "alternativas": [
+            "conjunção condicional",
+            "conjunção integrante",
+            "pronome relativo",
+            "pronome interrogativo"
+        ],
+        "gabarito": "C",
+        "explicacao": {
+            "texto": "O pronome relativo retoma um termo anterior. Aqui, “que” retoma “viatura” e introduz uma informação sobre ela.",
+            "exemplos": [
+                "O veículo que foi apreendido estava sem placa.",
+                "A equipe que chegou primeiro isolou o local."
+            ],
+            "dica": "Para testar, tente substituir “que” por “o qual” ou “a qual”."
+        },
+        "lote": 4
+    },
     {
-  "id": "pob-0342",
-  "tema": "Conjunção",
-  "enunciado": "No tema Classes de palavras, qual afirmação está de acordo com a regra?",
-  "alternativas": [
-    "Infere-se do texto que a fiscalização se torna dispensável quando há educação para o trânsito.",
-    "Na questão “Em “Sei que ele virá”, a palavra “que” é:”, a resposta correta é “conjunção integrante”.",
-    "No primeiro parágrafo, a substituição de “embora indispensável” por “porque indispensável” preservaria o sentido original do texto.",
-    "Segundo o texto, os países que mais reduziram as mortes no trânsito priorizaram a educação em detrimento da fiscalização."
-  ],
-  "gabarito": "B",
-  "explicacao": {
-    "texto": "Conjunção integrante (que, se) inicia uma oração substantiva e não retoma nenhum termo. Teste: troque a oração inteira por “isso”. “Sei que ele virá” = sei isso; o “que” só liga a oração ao verbo “sei”. O pronome relativo retomaria um nome anterior, e aqui não há nome a retomar. Preposição liga palavras (de, a, para), e advérbio modifica verbo ou adjetivo.",
-    "exemplos": [
-      "As cópias foram impressas ontem",
-      "Proteger a testemunha é essencial"
-    ],
-    "dica": "Compare cada afirmação com a regra central de Classes de palavras."
-  },
-  "lote": 4
-},
+        "id": "pob-0342",
+        "tema": "Conjunção",
+        "enunciado": "A chefia confirmou que o trecho estava liberado. Nesse período, “que” é:",
+        "alternativas": [
+            "preposição",
+            "pronome relativo",
+            "conjunção integrante",
+            "conjunção condicional"
+        ],
+        "gabarito": "C",
+        "explicacao": {
+            "texto": "A conjunção integrante inicia uma oração subordinada substantiva e não retoma um termo anterior. A oração “que o trecho estava liberado” completa o verbo “confirmou” (“confirmou isso”).",
+            "exemplos": [
+                "O agente informou que o trânsito seria desviado.",
+                "A equipe verificou se havia risco na pista."
+            ],
+            "dica": "Troque a oração por “isso”: se funcionar, “que” ou “se” pode ser conjunção integrante."
+        },
+        "lote": 4
+    },
     {
-  "id": "pob-0343",
-  "tema": "Conjunção",
-  "enunciado": "Assinale a alternativa verdadeira a respeito de Classes de palavras.",
-  "alternativas": [
-    "Seria mantida a correção gramatical do texto se, no segundo parágrafo, o trecho “respeita o limite” fosse substituído por “obedece o limite”.",
-    "Segundo o texto, as câmeras corporais protegem apenas o cidadão contra abusos policiais.",
-    "Na questão “Em “Se chover, a operação será adiada”, a palavra “se” é:”, a resposta correta é “conjunção condicional”.",
-    "No segundo parágrafo, a substituição de “Há, contudo, quem veja” por “Existem, contudo, quem veja” manteria a correção gramatical do texto."
-  ],
-  "gabarito": "C",
-  "explicacao": {
-    "texto": "O “se” tem várias funções, e a troca certa revela cada uma. Como conjunção condicional, equivale a “caso”: “se chover” = caso chova, e introduz a condição para a operação ser adiada. O reflexivo equivale a “a si mesmo” (ele se feriu); a partícula apassivadora acompanha verbo transitivo direto (vendem-se carros); o índice de indeterminação acompanha verbo com preposição (precisa-se de agentes).",
-    "exemplos": [
-      "Proteger a testemunha é essencial",
-      "A placa que estava suja foi limpa (a placa a qual)."
-    ],
-    "dica": "Compare cada afirmação com a regra central de Classes de palavras."
-  },
-  "lote": 4
-},
+        "id": "pob-0343",
+        "tema": "Conjunção",
+        "enunciado": "Se o radar identificar excesso de velocidade, a equipe receberá um alerta. “Se” expressa:",
+        "alternativas": [
+            "índice de indeterminação do sujeito",
+            "pronome reflexivo",
+            "partícula apassivadora",
+            "conjunção condicional"
+        ],
+        "gabarito": "D",
+        "explicacao": {
+            "texto": "A conjunção condicional apresenta uma hipótese para que o fato principal ocorra. “Se” pode ser substituído por “caso”.",
+            "exemplos": [
+                "Caso chova, a operação será suspensa.",
+                "Se houver congestionamento, o agente sinalizará a via."
+            ],
+            "dica": "Troque “se” por “caso”; se o sentido for mantido, há condição."
+        },
+        "lote": 4
+    },
     {
-  "id": "pob-0344",
-  "tema": "Advérbio",
-  "enunciado": "Qual enunciado está correto quanto a Classes de palavras?",
-  "alternativas": [
-    "Depreende-se do segundo parágrafo que o autor considera infundado o receio quanto à privacidade de terceiros.",
-    "O texto defende que o uso de câmeras corporais seja suspenso até que haja regulamentação.",
-    "No primeiro parágrafo, a forma verbal “tem sido defendida” concorda com “câmeras corporais” e, por isso, está no feminino.",
-    "Na questão “Em “Ele dirige bem”, a palavra “bem” é:”, a resposta correta é “advérbio”."
-  ],
-  "gabarito": "D",
-  "explicacao": {
-    "texto": "Advérbio modifica verbo, adjetivo ou outro advérbio, indica circunstância (modo, tempo, lugar, intensidade) e não varia. “Bem” diz como ele dirige: modifica o verbo “dirige”, indicando modo. O adjetivo caracterizaria um substantivo e variaria (motorista bom, motoristas bons); seria substantivo com artigo (“o bem comum”); e interjeição seria uma exclamação solta (“Bem!”).",
-    "exemplos": [
-      "A placa que estava suja foi limpa (a placa a qual).",
-      "Os motoristas que foram parados mostraram a CNH (os motoristas os quais)."
-    ],
-    "dica": "Compare cada afirmação com a regra central de Classes de palavras."
-  },
-  "lote": 4
-},
+        "id": "pob-0344",
+        "tema": "Advérbio",
+        "enunciado": "O motorista freou bruscamente antes da faixa. A palavra “bruscamente” é:",
+        "alternativas": [
+            "conjunção",
+            "adjetivo",
+            "substantivo",
+            "advérbio de modo"
+        ],
+        "gabarito": "D",
+        "explicacao": {
+            "texto": "Advérbios modificam verbos, adjetivos ou outros advérbios. “Bruscamente” modifica “freou” e indica o modo da ação.",
+            "exemplos": [
+                "O agente respondeu rapidamente ao chamado.",
+                "A viatura avançou lentamente pela rua."
+            ],
+            "dica": "Pergunte “como?”: como freou? Bruscamente."
+        },
+        "lote": 4
+    },
     {
-  "id": "pob-0345",
-  "tema": "Substantivo",
-  "enunciado": "Sobre as regras de Classes de palavras, marque a opção certa.",
-  "alternativas": [
-    "Na questão “Em “O não dele foi decisivo”, a palavra “não” é:”, a resposta correta é “substantivo”.",
-    "Na frase “O agente passou à fiscalizar os veículos da fila”, o acento grave está corretamente empregado.",
-    "A frase “Fazem dois anos que o último concurso foi realizado” está de acordo com a norma-padrão.",
-    "Em “Seguem anexo as cópias dos documentos solicitados”, o termo “anexo” está empregado de acordo com a norma-padrão."
-  ],
-  "gabarito": "A",
-  "explicacao": {
-    "texto": "Qualquer palavra vira substantivo quando vem precedida de artigo ou outro determinante: é a substantivação. O artigo “o” transforma “não” em substantivo: “o não dele” = a recusa dele. Como advérbio de negação, “não” modificaria um verbo (“não aceitou”). Não é conjunção, que liga orações, nem pronome, que substitui ou acompanha nome.",
-    "exemplos": [
-      "Os motoristas que foram parados mostraram a CNH (os motoristas os quais).",
-      "O laudo mostrou que o freio falhou (mostrou isso)."
-    ],
-    "dica": "Compare cada afirmação com a regra central de Classes de palavras."
-  },
-  "lote": 4
-},
+        "id": "pob-0345",
+        "tema": "Substantivo",
+        "enunciado": "Em “O talvez do motorista não convenceu a equipe”, a palavra “talvez” foi empregada como:",
+        "alternativas": [
+            "pronome",
+            "advérbio",
+            "conjunção",
+            "substantivo"
+        ],
+        "gabarito": "D",
+        "explicacao": {
+            "texto": "Uma palavra normalmente invariável pode ser substantivada quando passa a ocupar a função de nome. O artigo “o” transforma “talvez” em substantivo.",
+            "exemplos": [
+                "O não da testemunha foi registrado.",
+                "O amanhã ainda era incerto."
+            ],
+            "dica": "Observe se a palavra vem determinada por artigo e funciona como nome."
+        },
+        "lote": 4
+    },
     {
-  "id": "pob-0346",
-  "tema": "Preposição",
-  "enunciado": "Em matéria de Classes de palavras, assinale a afirmação correta.",
-  "alternativas": [
-    "A frase “A agente ficou meia preocupada com o resultado da perícia” está de acordo com a norma-padrão.",
-    "Na questão “Em qual frase o “a” é preposição?”, a resposta correta é “Vou a Brasília amanhã.”.",
-    "A frase “É proibido a entrada de pessoas não autorizadas” está de acordo com a norma-padrão.",
-    "Na frase “Os candidatos assistiram o vídeo de orientação antes da prova”, a regência do verbo assistir está de acordo com a norma-padrão."
-  ],
-  "gabarito": "B",
-  "explicacao": {
-    "texto": "O “a” pode ser artigo (antes de substantivo feminino: a viatura), pronome oblíquo (= ela, ligado ao verbo: eu a vi) ou preposição (exigida por um verbo ou nome). “Ir” pede a preposição “a” (vai a algum lugar), e “Brasília” não aceita artigo: o “a” é só preposição. Teste trocando por um lugar masculino: “vou ao Rio” (ao = preposição + artigo).",
-    "exemplos": [
-      "O laudo mostrou que o freio falhou (mostrou isso).",
-      "O agente perguntou se o carro era alugado (perguntou isso: “se” integrante)."
-    ],
-    "dica": "Compare cada afirmação com a regra central de Classes de palavras."
-  },
-  "lote": 4
-},
+        "id": "pob-0346",
+        "tema": "Preposição",
+        "enunciado": "Em “Os agentes viajaram a Brasília para uma reunião”, o “a” antes de “Brasília” é:",
+        "alternativas": [
+            "artigo",
+            "preposição",
+            "pronome oblíquo",
+            "conjunção"
+        ],
+        "gabarito": "B",
+        "explicacao": {
+            "texto": "O “a” liga o verbo “viajar” ao destino e é preposição. “Brasília” não costuma vir acompanhada de artigo; compare com “viajaram ao Rio”.",
+            "exemplos": [
+                "A equipe retornou a Curitiba após a vistoria.",
+                "O motorista seguiu para Brasília."
+            ],
+            "dica": "Faça a troca por um destino masculino: “ao Rio” evidencia a preposição."
+        },
+        "lote": 4
+    },
     {
-  "id": "pob-0347",
-  "tema": "Pronome",
-  "enunciado": "Escolha a alternativa que descreve corretamente Classes de palavras.",
-  "alternativas": [
-    "Na norma-padrão, é correta a construção “Prefiro estudar de manhã do que à noite”.",
-    "Em “Não esqueça-se de levar o documento de identidade”, a colocação do pronome átono está de acordo com a norma-padrão.",
-    "Na questão “Em “Todo motorista deve respeitar a sinalização”, a palavra “todo” é:”, a resposta correta é “pronome indefinido”.",
-    "Em “Os candidatos aprovados na prova objetiva, serão convocados para o exame de aptidão física”, a vírgula está empregada de acordo com a norma-padrão."
-  ],
-  "gabarito": "C",
-  "explicacao": {
-    "texto": "Pronomes indefinidos falam de seres de modo vago ou geral: todo, algum, nenhum, cada, qualquer, outro, certo, vários. “Todo motorista” significa qualquer motorista, sem identificar ninguém: pronome indefinido. O adjetivo daria uma qualidade (motorista atento); o advérbio modificaria verbo ou adjetivo; o numeral indicaria quantidade exata ou ordem.",
-    "exemplos": [
-      "O agente perguntou se o carro era alugado (perguntou isso: “se” integrante).",
-      "Se houver neblina, a ponte será fechada."
-    ],
-    "dica": "Compare cada afirmação com a regra central de Classes de palavras."
-  },
-  "lote": 4
-},
+        "id": "pob-0347",
+        "tema": "Pronome",
+        "enunciado": "Em “Qualquer agente pode registrar a ocorrência”, “qualquer” é:",
+        "alternativas": [
+            "pronome indefinido",
+            "adjetivo",
+            "advérbio",
+            "numeral"
+        ],
+        "gabarito": "A",
+        "explicacao": {
+            "texto": "“Qualquer” acompanha o substantivo de modo vago, sem identificar um agente específico; nesse uso, é pronome indefinido.",
+            "exemplos": [
+                "Algum candidato poderá apresentar recurso.",
+                "Cada motorista deve portar os documentos."
+            ],
+            "dica": "Pronomes indefinidos indicam seres ou quantidades de forma imprecisa."
+        },
+        "lote": 4
+    },
     {
-  "id": "pob-0348",
-  "tema": "Numeral",
-  "enunciado": "A única afirmação correta sobre Classes de palavras é:",
-  "alternativas": [
-    "Após o Acordo Ortográfico, a palavra “ideia” deixou de receber acento, regra que se aplica também ao vocábulo “herói”.",
-    "A frase “Se o candidato propor recurso no prazo, ele será analisado pela banca” está de acordo com a norma-padrão.",
-    "A informatividade figura entre os atributos da redação oficial expressamente listados no Manual de Redação da Presidência da República.",
-    "Na questão “Em “Os dois agentes chegaram”, a palavra “dois” é:”, a resposta correta é “numeral cardinal”."
-  ],
-  "gabarito": "D",
-  "explicacao": {
-    "texto": "Numeral cardinal indica quantidade exata (um, dois, três); o ordinal indica posição (primeiro, segundo); o multiplicativo, multiplicação (dobro, triplo); o fracionário, divisão (metade, um terço). “Dois” diz quantos agentes chegaram: cardinal. O pronome indefinido indicaria quantidade vaga (alguns, vários), e artigo é o, a, um, uma.",
-    "exemplos": [
-      "Se houver neblina, a ponte será fechada.",
-      "Se o motorista colaborar, a abordagem será rápida (= caso colabore)."
-    ],
-    "dica": "Compare cada afirmação com a regra central de Classes de palavras."
-  },
-  "lote": 4
-},
+        "id": "pob-0348",
+        "tema": "Numeral",
+        "enunciado": "Quatro viaturas foram deslocadas para o trecho. “Quatro” é numeral:",
+        "alternativas": [
+            "cardinal",
+            "ordinal",
+            "multiplicativo",
+            "fracionário"
+        ],
+        "gabarito": "A",
+        "explicacao": {
+            "texto": "O numeral cardinal indica quantidade exata. “Quatro” informa quantas viaturas foram deslocadas.",
+            "exemplos": [
+                "Dois agentes acompanharam a vistoria.",
+                "Cinco veículos aguardavam no pátio."
+            ],
+            "dica": "Cardinais respondem “quantos?”."
+        },
+        "lote": 4
+    },
     {
-  "id": "pob-0349",
-  "tema": "Substantivo",
-  "enunciado": "Considerando Classes de palavras, selecione a proposição verdadeira.",
-  "alternativas": [
-    "Na questão “Na frase “O guarda registrou a ocorrência.”, a palavra “guarda” pertence a qual classe?”, a resposta correta é “substantivo”.",
-    "Em ofício dirigido a um ministro, a construção “Vossa Excelência estais convidado” está correta, pois o pronome de tratamento exige o verbo na segunda pessoa do plural.",
-    "Para autoridades de hierarquia superior à do remetente, inclusive o Presidente da República, o fecho adequado às comunicações oficiais é “Atenciosamente”.",
-    "A mensagem de correio eletrônico tem valor documental, independentemente de certificação digital, desde que enviada de endereço institucional."
-  ],
-  "gabarito": "A",
-  "explicacao": {
-    "texto": "“guarda” nomeia seres, lugares, ações ou ideias; portanto, a classificação correta é substantivo.",
-    "exemplos": [
-      "Se o motorista colaborar, a abordagem será rápida (= caso colabore).",
-      "Ele estacionou mal (como estacionou? mal: advérbio)."
-    ],
-    "dica": "Compare cada afirmação com a regra central de Classes de palavras."
-  },
-  "lote": 4
-},
+        "id": "pob-0349",
+        "tema": "Substantivo",
+        "enunciado": "Na frase “A fiscalização começou antes do amanhecer”, a palavra “fiscalização” é:",
+        "alternativas": [
+            "substantivo",
+            "adjetivo",
+            "verbo",
+            "advérbio"
+        ],
+        "gabarito": "A",
+        "explicacao": {
+            "texto": "“Fiscalização” nomeia uma atividade; por isso, é substantivo.",
+            "exemplos": [
+                "A vistoria começou cedo.",
+                "A sinalização foi reforçada."
+            ],
+            "dica": "Substantivos nomeiam seres, ações, estados, lugares ou ideias."
+        },
+        "lote": 4
+    },
     {
-  "id": "pob-0350",
-  "tema": "Substantivo",
-  "enunciado": "Qual opção corresponde corretamente a Classes de palavras?",
-  "alternativas": [
-    "O Manual de Redação da Presidência da República recomenda o emprego do tratamento “Digníssimo” nas comunicações dirigidas a autoridades.",
-    "Na questão “Na frase “A pista ficou interditada.”, a palavra “pista” pertence a qual classe?”, a resposta correta é “substantivo”.",
-    "Infere-se do texto que, no modelo de segurança viária como sistema, o erro humano deve ser eliminado por meio de punições mais severas.",
-    "No terceiro parágrafo, o pronome “ela”, em “ela busca mudar comportamentos”, refere-se a “segurança viária”."
-  ],
-  "gabarito": "B",
-  "explicacao": {
-    "texto": "“pista” nomeia seres, lugares, ações ou ideias; portanto, a classificação correta é substantivo.",
-    "exemplos": [
-      "Ele estacionou mal (como estacionou? mal: advérbio).",
-      "Os agentes chegaram cedo (quando? cedo: advérbio de tempo)."
-    ],
-    "dica": "Compare cada afirmação com a regra central de Classes de palavras."
-  },
-  "lote": 4
-},
+        "id": "pob-0350",
+        "tema": "Substantivo",
+        "enunciado": "Em “A decisão surpreendeu os candidatos”, “decisão” pertence à classe dos:",
+        "alternativas": [
+            "adjetivos",
+            "substantivos",
+            "verbos",
+            "advérbios"
+        ],
+        "gabarito": "B",
+        "explicacao": {
+            "texto": "“Decisão” nomeia o resultado de decidir e funciona como substantivo na frase.",
+            "exemplos": [
+                "A autorização foi publicada.",
+                "A escolha do trajeto ficou para depois."
+            ],
+            "dica": "Veja se a palavra nomeia algo; nesse caso, é substantivo."
+        },
+        "lote": 4
+    },
     {
-  "id": "pob-0351",
-  "tema": "Substantivo",
-  "enunciado": "A respeito das normas de Classes de palavras, identifique a alternativa correta.",
-  "alternativas": [
-    "No terceiro parágrafo, a expressão “Por isso” introduz uma ideia de oposição ao que foi dito no período anterior.",
-    "A substituição de “tendem a ser” por tende a ser, no terceiro parágrafo, manteria a correção gramatical do texto.",
-    "Na questão “Na frase “A atenção do condutor evitou o choque.”, a palavra “atenção” pertence a qual classe?”, a resposta correta é “substantivo”.",
-    "Segundo o texto, as ações de fiscalização dispersas são ineficazes e devem ser abandonadas."
-  ],
-  "gabarito": "C",
-  "explicacao": {
-    "texto": "“atenção” nomeia seres, lugares, ações ou ideias; portanto, a classificação correta é substantivo.",
-    "exemplos": [
-      "Os agentes chegaram cedo (quando? cedo: advérbio de tempo).",
-      "Ninguém entendeu o porquê da blitz."
-    ],
-    "dica": "Compare cada afirmação com a regra central de Classes de palavras."
-  },
-  "lote": 4
-},
+        "id": "pob-0351",
+        "tema": "Substantivo",
+        "enunciado": "Na frase “A chegada da equipe encerrou a busca”, “chegada” é:",
+        "alternativas": [
+            "verbo",
+            "adjetivo",
+            "substantivo",
+            "preposição"
+        ],
+        "gabarito": "C",
+        "explicacao": {
+            "texto": "“Chegada” nomeia o ato de chegar; no contexto, é um substantivo.",
+            "exemplos": [
+                "A partida do ônibus foi adiada.",
+                "A vistoria do veículo terminou."
+            ],
+            "dica": "Um verbo no infinitivo pode dar origem a um substantivo: chegar → chegada."
+        },
+        "lote": 4
+    },
     {
-  "id": "pob-0352",
-  "tema": "Substantivo",
-  "enunciado": "Marque o enunciado correto sobre Classes de palavras.",
-  "alternativas": [
-    "Conclui-se do texto que a digitalização dos serviços públicos prejudicou a maioria dos cidadãos.",
-    "Em “Essa convivência” (terceiro parágrafo), o termo “Essa” retoma “a tecnologia”, mencionada no segundo parágrafo.",
-    "A expressão “ainda que”, no último período, introduz no texto uma ideia de causa.",
-    "Na questão “Na frase “A patrulha chegou ao local.”, a palavra “patrulha” pertence a qual classe?”, a resposta correta é “substantivo”."
-  ],
-  "gabarito": "D",
-  "explicacao": {
-    "texto": "“patrulha” nomeia seres, lugares, ações ou ideias; portanto, a classificação correta é substantivo.",
-    "exemplos": [
-      "Ninguém entendeu o porquê da blitz.",
-      "O sim da testemunha encerrou a dúvida."
-    ],
-    "dica": "Compare cada afirmação com a regra central de Classes de palavras."
-  },
-  "lote": 4
-},
+        "id": "pob-0352",
+        "tema": "Substantivo",
+        "enunciado": "Em “O silêncio do motorista chamou a atenção”, a palavra “silêncio” é:",
+        "alternativas": [
+            "conjunção",
+            "advérbio",
+            "adjetivo",
+            "substantivo"
+        ],
+        "gabarito": "D",
+        "explicacao": {
+            "texto": "“Silêncio” nomeia um estado e exerce função de substantivo.",
+            "exemplos": [
+                "A prudência do condutor evitou riscos.",
+                "A atenção dos agentes foi essencial."
+            ],
+            "dica": "Substantivos também nomeiam ideias, sentimentos e estados."
+        },
+        "lote": 4
+    },
     {
-  "id": "pob-0353",
-  "tema": "Substantivo",
-  "enunciado": "Sobre o conteúdo de Classes de palavras, escolha a afirmação verdadeira.",
-  "alternativas": [
-    "Na questão “Na frase “A viagem terminou sem incidentes.”, a palavra “viagem” pertence a qual classe?”, a resposta correta é “substantivo”.",
-    "A forma verbal “têm mantido” poderia ser substituída por mantiveram sem alteração do sentido do texto.",
-    "Em “Não se trata de recusar a tecnologia”, o “se” é partícula apassivadora.",
-    "O texto afirma que as passagens de fauna eliminam os atropelamentos de animais silvestres nas estradas."
-  ],
-  "gabarito": "A",
-  "explicacao": {
-    "texto": "“viagem” nomeia seres, lugares, ações ou ideias; portanto, a classificação correta é substantivo.",
-    "exemplos": [
-      "O sim da testemunha encerrou a dúvida.",
-      "O agente referiu-se a Belém e à BR-316 (preposição; preposição + artigo)."
-    ],
-    "dica": "Compare cada afirmação com a regra central de Classes de palavras."
-  },
-  "lote": 4
-},
+        "id": "pob-0353",
+        "tema": "Substantivo",
+        "enunciado": "Na frase “A testemunha descreveu o acidente”, “testemunha” é:",
+        "alternativas": [
+            "substantivo",
+            "verbo",
+            "adjetivo",
+            "pronome"
+        ],
+        "gabarito": "A",
+        "explicacao": {
+            "texto": "“Testemunha” nomeia uma pessoa; portanto, é substantivo.",
+            "exemplos": [
+                "O perito analisou os vestígios.",
+                "A patrulha chegou ao local."
+            ],
+            "dica": "Identifique se a palavra dá nome a uma pessoa, objeto ou ideia."
+        },
+        "lote": 4
+    },
     {
-  "id": "pob-0354",
-  "tema": "Adjetivo",
-  "enunciado": "Indique qual alternativa está correta em Classes de palavras.",
-  "alternativas": [
-    "No primeiro parágrafo, a expressão “já que” poderia ser substituída por embora, sem prejuízo da correção e do sentido do texto.",
-    "Na questão “Na frase “O condutor prudente reduziu a velocidade.”, a palavra “prudente” pertence a qual classe?”, a resposta correta é “adjetivo”.",
-    "No segundo parágrafo, a oração “que funcionam como corredores naturais” tem valor restritivo, indicando que apenas parte dos rios funciona como corredor.",
-    "De acordo com a 3ª edição do Manual de Redação da Presidência da República, ofício, aviso e memorando continuam sendo documentos com diagramações diferentes."
-  ],
-  "gabarito": "B",
-  "explicacao": {
-    "texto": "“prudente” caracteriza ou atribui estado a um substantivo; portanto, a classificação correta é adjetivo.",
-    "exemplos": [
-      "O agente referiu-se a Belém e à BR-316 (preposição; preposição + artigo).",
-      "O ônibus chegou a Curitiba às 8h (chegar a: preposição; às: preposição + artigo)."
-    ],
-    "dica": "Compare cada afirmação com a regra central de Classes de palavras."
-  },
-  "lote": 4
-},
+        "id": "pob-0354",
+        "tema": "Adjetivo",
+        "enunciado": "O relatório detalhado foi enviado à chefia. “Detalhado” é:",
+        "alternativas": [
+            "substantivo",
+            "adjetivo",
+            "verbo",
+            "advérbio"
+        ],
+        "gabarito": "B",
+        "explicacao": {
+            "texto": "“Detalhado” caracteriza o substantivo “relatório”; por isso, é adjetivo.",
+            "exemplos": [
+                "A pista escorregadia exigiu cuidado.",
+                "O agente cauteloso reduziu a velocidade."
+            ],
+            "dica": "Adjetivos caracterizam ou atribuem estado a substantivos."
+        },
+        "lote": 4
+    },
     {
-  "id": "pob-0355",
-  "tema": "Adjetivo",
-  "enunciado": "Assinale a proposição compatível com Classes de palavras.",
-  "alternativas": [
-    "Segundo o Manual de Redação da Presidência da República, a mensagem de correio eletrônico tem valor documental em qualquer caso, independentemente de certificação digital.",
-    "Na frase Fazem dois anos que a rodovia foi duplicada, a concordância verbal está de acordo com a norma-padrão.",
-    "Na questão “Na frase “A pista segura foi liberada.”, a palavra “segura” pertence a qual classe?”, a resposta correta é “adjetivo”.",
-    "A frase Prefiro mais dirigir de dia do que à noite está de acordo com a norma-padrão quanto à regência do verbo preferir."
-  ],
-  "gabarito": "C",
-  "explicacao": {
-    "texto": "“segura” caracteriza ou atribui estado a um substantivo; portanto, a classificação correta é adjetivo.",
-    "exemplos": [
-      "O ônibus chegou a Curitiba às 8h (chegar a: preposição; às: preposição + artigo).",
-      "Cada condutor deve portar a CNH."
-    ],
-    "dica": "Compare cada afirmação com a regra central de Classes de palavras."
-  },
-  "lote": 4
-},
+        "id": "pob-0355",
+        "tema": "Adjetivo",
+        "enunciado": "Em “A pista escorregadia exigiu atenção redobrada”, “escorregadia” é:",
+        "alternativas": [
+            "advérbio",
+            "substantivo",
+            "adjetivo",
+            "verbo"
+        ],
+        "gabarito": "C",
+        "explicacao": {
+            "texto": "“Escorregadia” caracteriza o substantivo “pista” e é adjetivo.",
+            "exemplos": [
+                "A estrada perigosa foi interditada.",
+                "O trecho movimentado recebeu sinalização."
+            ],
+            "dica": "Pergunte qual característica é atribuída ao substantivo."
+        },
+        "lote": 4
+    },
     {
-  "id": "pob-0356",
-  "tema": "Adjetivo",
-  "enunciado": "Sobre Classes de palavras, assinale a afirmativa correta.",
-  "alternativas": [
-    "Na frase Seguem anexo os documentos solicitados, a concordância nominal está de acordo com a norma-padrão.",
-    "Na frase A fiscalização começa a partir das 8 h, o “a” antes de “partir” deveria receber o acento grave.",
-    "Na frase Me informaram que a pista foi liberada, a colocação pronominal está de acordo com a norma-padrão.",
-    "Na questão “Na frase “O veículo veloz passou pela câmera.”, a palavra “veloz” pertence a qual classe?”, a resposta correta é “adjetivo”."
-  ],
-  "gabarito": "D",
-  "explicacao": {
-    "texto": "“veloz” caracteriza ou atribui estado a um substantivo; portanto, a classificação correta é adjetivo.",
-    "exemplos": [
-      "Cada condutor deve portar a CNH.",
-      "Nenhum veículo pode circular sem placa."
-    ],
-    "dica": "Compare cada afirmação com a regra central de Classes de palavras."
-  },
-  "lote": 4
-},
+        "id": "pob-0356",
+        "tema": "Adjetivo",
+        "enunciado": "O motorista cauteloso manteve distância do veículo à frente. “Cauteloso” é:",
+        "alternativas": [
+            "conjunção",
+            "advérbio",
+            "substantivo",
+            "adjetivo"
+        ],
+        "gabarito": "D",
+        "explicacao": {
+            "texto": "“Cauteloso” caracteriza o substantivo “motorista”; portanto, é adjetivo.",
+            "exemplos": [
+                "A equipe atenta percebeu o risco.",
+                "O condutor prudente reduziu a velocidade."
+            ],
+            "dica": "Adjetivos normalmente concordam com o substantivo que caracterizam."
+        },
+        "lote": 4
+    },
     {
-  "id": "pob-0357",
-  "tema": "Adjetivo",
-  "enunciado": "A respeito de Classes de palavras, marque a opção verdadeira.",
-  "alternativas": [
-    "Na questão “Na frase “A equipe atenta percebeu o risco.”, a palavra “atenta” pertence a qual classe?”, a resposta correta é “adjetivo”.",
-    "Na frase Os policiais rodoviários federais, fiscalizam as rodovias do país, a vírgula foi empregada corretamente.",
-    "A oração A rodovia foi interditada pelos agentes corresponde, na voz ativa, a Os agentes tinham interditado a rodovia.",
-    "As palavras tráfego e tráfico são sinônimas e podem ser usadas indistintamente para designar o fluxo de veículos nas vias."
-  ],
-  "gabarito": "A",
-  "explicacao": {
-    "texto": "“atenta” caracteriza ou atribui estado a um substantivo; portanto, a classificação correta é adjetivo.",
-    "exemplos": [
-      "Nenhum veículo pode circular sem placa.",
-      "O terceiro veículo da fila tinha dois ocupantes."
-    ],
-    "dica": "Compare cada afirmação com a regra central de Classes de palavras."
-  },
-  "lote": 4
-},
+        "id": "pob-0357",
+        "tema": "Adjetivo",
+        "enunciado": "A orientação clara evitou dúvidas durante a operação. “Clara” é:",
+        "alternativas": [
+            "adjetivo",
+            "verbo",
+            "substantivo",
+            "preposição"
+        ],
+        "gabarito": "A",
+        "explicacao": {
+            "texto": "“Clara” atribui uma característica ao substantivo “orientação”; é adjetivo.",
+            "exemplos": [
+                "A instrução objetiva facilitou o trabalho.",
+                "A resposta correta foi registrada."
+            ],
+            "dica": "Encontre o substantivo caracterizado pela palavra."
+        },
+        "lote": 4
+    },
     {
-  "id": "pob-0358",
-  "tema": "Adjetivo",
-  "enunciado": "Qual alternativa apresenta informação correta sobre Classes de palavras?",
-  "alternativas": [
-    "No trecho “Os candidatos foram submetidos à uma nova etapa de avaliação”, o emprego do sinal indicativo de crase está correto, uma vez que o termo “submetidos” exige a preposição a.",
-    "Na questão “Na frase “O documento oficial foi apresentado.”, a palavra “oficial” pertence a qual classe?”, a resposta correta é “adjetivo”.",
-    "A frase “Haviam muitos candidatos aguardando o resultado” está de acordo com a norma-padrão, pois o verbo concorda com o sujeito “muitos candidatos”.",
-    "A substituição de “Por isso” por “Contudo” preservaria a correção gramatical e o sentido original do texto."
-  ],
-  "gabarito": "B",
-  "explicacao": {
-    "texto": "“oficial” caracteriza ou atribui estado a um substantivo; portanto, a classificação correta é adjetivo.",
-    "exemplos": [
-      "O terceiro veículo da fila tinha dois ocupantes.",
-      "Foram aplicadas cinco multas na operação (cinco: cardinal)."
-    ],
-    "dica": "Compare cada afirmação com a regra central de Classes de palavras."
-  },
-  "lote": 4
-},
+        "id": "pob-0358",
+        "tema": "Adjetivo",
+        "enunciado": "Os veículos apreendidos foram levados ao pátio. “Apreendidos” funciona como:",
+        "alternativas": [
+            "advérbio",
+            "adjetivo",
+            "substantivo",
+            "conjunção"
+        ],
+        "gabarito": "B",
+        "explicacao": {
+            "texto": "“Apreendidos” caracteriza “veículos” e concorda com esse substantivo; nesse contexto, funciona como adjetivo.",
+            "exemplos": [
+                "As vias interditadas foram sinalizadas.",
+                "Os documentos conferidos voltaram à pasta."
+            ],
+            "dica": "Particípios podem funcionar como adjetivos quando caracterizam um nome."
+        },
+        "lote": 4
+    },
     {
-  "id": "pob-0359",
-  "tema": "Verbo",
-  "enunciado": "Em relação a Classes de palavras, escolha a afirmação correta.",
-  "alternativas": [
-    "Infere-se do texto que a fiscalização se torna dispensável quando há educação para o trânsito.",
-    "No primeiro parágrafo, a substituição de “embora indispensável” por “porque indispensável” preservaria o sentido original do texto.",
-    "Na questão “Na frase “O agente conduziu a viatura.”, a palavra “conduziu” pertence a qual classe?”, a resposta correta é “verbo”.",
-    "Segundo o texto, os países que mais reduziram as mortes no trânsito priorizaram a educação em detrimento da fiscalização."
-  ],
-  "gabarito": "C",
-  "explicacao": {
-    "texto": "“conduziu” indica ação, estado ou fenômeno; portanto, a classificação correta é verbo.",
-    "exemplos": [
-      "Foram aplicadas cinco multas na operação (cinco: cardinal).",
-      "O guarda registrou a ocorrência."
-    ],
-    "dica": "Compare cada afirmação com a regra central de Classes de palavras."
-  },
-  "lote": 4
-},
+        "id": "pob-0359",
+        "tema": "Verbo",
+        "enunciado": "A equipe isolou o trecho após o acidente. “Isolou” é:",
+        "alternativas": [
+            "adjetivo",
+            "substantivo",
+            "verbo",
+            "advérbio"
+        ],
+        "gabarito": "C",
+        "explicacao": {
+            "texto": "“Isolou” expressa uma ação praticada pela equipe; é verbo.",
+            "exemplos": [
+                "Os agentes fecharam a pista.",
+                "A perita examinou os vestígios."
+            ],
+            "dica": "Verbos indicam ação, estado ou fenômeno e variam em tempo, modo, número e pessoa."
+        },
+        "lote": 4
+    },
     {
-  "id": "pob-0360",
-  "tema": "Verbo",
-  "enunciado": "Acerca de Classes de palavras, assinale o item correto.",
-  "alternativas": [
-    "Seria mantida a correção gramatical do texto se, no segundo parágrafo, o trecho “respeita o limite” fosse substituído por “obedece o limite”.",
-    "Segundo o texto, as câmeras corporais protegem apenas o cidadão contra abusos policiais.",
-    "No segundo parágrafo, a substituição de “Há, contudo, quem veja” por “Existem, contudo, quem veja” manteria a correção gramatical do texto.",
-    "Na questão “Na frase “A perita observou os vestígios.”, a palavra “observou” pertence a qual classe?”, a resposta correta é “verbo”."
-  ],
-  "gabarito": "D",
-  "explicacao": {
-    "texto": "“observou” indica ação, estado ou fenômeno; portanto, a classificação correta é verbo.",
-    "exemplos": [
-      "O guarda registrou a ocorrência.",
-      "A pista ficou interditada."
-    ],
-    "dica": "Compare cada afirmação com a regra central de Classes de palavras."
-  },
-  "lote": 4
-},
+        "id": "pob-0360",
+        "tema": "Verbo",
+        "enunciado": "Os agentes conferiram os documentos antes da liberação. “Conferiram” pertence à classe dos:",
+        "alternativas": [
+            "advérbios",
+            "substantivos",
+            "adjetivos",
+            "verbos"
+        ],
+        "gabarito": "D",
+        "explicacao": {
+            "texto": "“Conferiram” expressa uma ação realizada pelos agentes; é verbo.",
+            "exemplos": [
+                "Os fiscais analisaram os registros.",
+                "A equipe sinalizou a rodovia."
+            ],
+            "dica": "Localize a ação e observe a flexão verbal."
+        },
+        "lote": 4
+    },
     {
   "id": "pob-0361",
   "tema": "Concordância",
@@ -9240,425 +9240,425 @@
   "lote": 4
 },
     {
-  "id": "pob-0441",
-  "tema": "Semântica",
-  "enunciado": "Em matéria de Semântica, assinale a afirmação correta.",
-  "alternativas": [
-    "Na questão “Complete: “O ___ do veículo excede o limite permitido.””, a resposta correta é “comprimento”.",
-    "As palavras tráfego e tráfico são sinônimas e podem ser usadas indistintamente para designar o fluxo de veículos nas vias.",
-    "No trecho “Os candidatos foram submetidos à uma nova etapa de avaliação”, o emprego do sinal indicativo de crase está correto, uma vez que o termo “submetidos” exige a preposição a.",
-    "A frase “Haviam muitos candidatos aguardando o resultado” está de acordo com a norma-padrão, pois o verbo concorda com o sujeito “muitos candidatos”."
-  ],
-  "gabarito": "A",
-  "explicacao": {
-    "texto": "“Comprimento” e “cumprimento” são parônimos: parecem iguais, mas têm sentidos diferentes. Comprimento é extensão, medida (o comprimento da carga). Cumprimento é saudação ou execução de uma ordem (o cumprimento da lei), ligado ao verbo “cumprir”. A frase fala da medida do veículo, que excede o limite: comprimento. “Comprimenta” e “cumprimentação” não são formas da norma-padrão.",
-    "exemplos": [
-      "O agente fez um cumprimento ao motorista antes de pedir os documentos.",
-      "O tráfego ficou lento por causa da blitz contra o tráfico de armas."
-    ],
-    "dica": "Compare cada afirmação com a regra central de Semântica."
-  },
-  "lote": 4
-},
+        "id": "pob-0441",
+        "tema": "Semântica",
+        "enunciado": "Complete: “O ___ do veículo excede o limite permitido.”",
+        "alternativas": [
+            "cumprimento",
+            "comprimenta",
+            "cumprimentação",
+            "comprimento"
+        ],
+        "gabarito": "D",
+        "explicacao": {
+            "texto": "“Comprimento” e “cumprimento” são parônimos: parecem iguais, mas têm sentidos diferentes. Comprimento é extensão, medida (o comprimento da carga). Cumprimento é saudação ou execução de uma ordem (o cumprimento da lei), ligado ao verbo “cumprir”. A frase fala da medida do veículo, que excede o limite: comprimento. “Comprimenta” e “cumprimentação” não são formas da norma-padrão.",
+            "exemplos": [
+                "O cumprimento da ordem exigiu medir o comprimento da carga.",
+                "O agente fez um cumprimento ao motorista antes de pedir os documentos."
+            ],
+            "dica": "ComprIMento = medIda (I com I). CUMprimento = CUMprir, saudar."
+        },
+        "lote": 4
+    },
     {
-  "id": "pob-0442",
-  "tema": "Semântica",
-  "enunciado": "Escolha a alternativa que descreve corretamente Semântica.",
-  "alternativas": [
-    "A substituição de “Por isso” por “Contudo” preservaria a correção gramatical e o sentido original do texto.",
-    "Na questão “Complete: “O ___ de drogas é combatido nas rodovias, onde o ___ de veículos é intenso.””, a resposta correta é “tráfico – tráfego”.",
-    "Infere-se do texto que a fiscalização se torna dispensável quando há educação para o trânsito.",
-    "No primeiro parágrafo, a substituição de “embora indispensável” por “porque indispensável” preservaria o sentido original do texto."
-  ],
-  "gabarito": "B",
-  "explicacao": {
-    "texto": "“Tráfico” e “tráfego” são parônimos. Tráfico é comércio, em geral ilegal (tráfico de drogas, de armas). Tráfego é o fluxo, o movimento de veículos na via. Drogas são comercializadas: tráfico. Veículos circulam: tráfego. Trocar os dois muda o sentido: “tráfico de veículos” seria o comércio ilegal de carros, e “tráfego de drogas” não faz sentido.",
-    "exemplos": [
-      "O tráfego ficou lento por causa da blitz contra o tráfico de armas.",
-      "O tráfego de caminhões aumenta na época da safra."
-    ],
-    "dica": "Compare cada afirmação com a regra central de Semântica."
-  },
-  "lote": 4
-},
+        "id": "pob-0442",
+        "tema": "Semântica",
+        "enunciado": "Complete: “O ___ de drogas é combatido nas rodovias, onde o ___ de veículos é intenso.”",
+        "alternativas": [
+            "tráfico – tráfego",
+            "tráfego – tráfico",
+            "tráfego – tráfego",
+            "tráfico – tráfico"
+        ],
+        "gabarito": "A",
+        "explicacao": {
+            "texto": "“Tráfico” e “tráfego” são parônimos. Tráfico é comércio, em geral ilegal (tráfico de drogas, de armas). Tráfego é o fluxo, o movimento de veículos na via. Drogas são comercializadas: tráfico. Veículos circulam: tráfego. Trocar os dois muda o sentido: “tráfico de veículos” seria o comércio ilegal de carros, e “tráfego de drogas” não faz sentido.",
+            "exemplos": [
+                "O tráfego ficou lento por causa da blitz contra o tráfico de armas.",
+                "O tráfego de caminhões aumenta na época da safra."
+            ],
+            "dica": "TráfICO = comérCIO. TráfEGO = vEículos em fluxo."
+        },
+        "lote": 4
+    },
     {
-  "id": "pob-0443",
-  "tema": "Semântica",
-  "enunciado": "A única afirmação correta sobre Semântica é:",
-  "alternativas": [
-    "Segundo o texto, os países que mais reduziram as mortes no trânsito priorizaram a educação em detrimento da fiscalização.",
-    "Seria mantida a correção gramatical do texto se, no segundo parágrafo, o trecho “respeita o limite” fosse substituído por “obedece o limite”.",
-    "Na questão “Complete: “Havia risco ___ de desabamento da ponte.””, a resposta correta é “iminente”.",
-    "Segundo o texto, as câmeras corporais protegem apenas o cidadão contra abusos policiais."
-  ],
-  "gabarito": "C",
-  "explicacao": {
-    "texto": "“Iminente” e “eminente” são parônimos. Iminente é o que está prestes a acontecer (risco iminente, perigo iminente). Eminente é ilustre, elevado (um eminente jurista). Imanente, palavra rara, é o que faz parte da natureza de algo. O desabamento estava para acontecer: risco iminente. “Iminência” é o substantivo (a iminência do desabamento) e não cabe depois de “risco”.",
-    "exemplos": [
-      "O tráfego de caminhões aumenta na época da safra.",
-      "O eminente engenheiro alertou para o colapso iminente."
-    ],
-    "dica": "Compare cada afirmação com a regra central de Semântica."
-  },
-  "lote": 4
-},
+        "id": "pob-0443",
+        "tema": "Semântica",
+        "enunciado": "Complete: “Havia risco ___ de desabamento da ponte.”",
+        "alternativas": [
+            "iminente",
+            "eminente",
+            "imanente",
+            "iminência"
+        ],
+        "gabarito": "A",
+        "explicacao": {
+            "texto": "“Iminente” e “eminente” são parônimos. Iminente é o que está prestes a acontecer (risco iminente, perigo iminente). Eminente é ilustre, elevado (um eminente jurista). Imanente, palavra rara, é o que faz parte da natureza de algo. O desabamento estava para acontecer: risco iminente. “Iminência” é o substantivo (a iminência do desabamento) e não cabe depois de “risco”.",
+            "exemplos": [
+                "O eminente engenheiro alertou para o colapso iminente.",
+                "Com a chuva forte, era iminente a queda de barreiras."
+            ],
+            "dica": "Iminente: Imediato. Eminente: Excelente."
+        },
+        "lote": 4
+    },
     {
-  "id": "pob-0444",
-  "tema": "Semântica",
-  "enunciado": "Considerando Semântica, selecione a proposição verdadeira.",
-  "alternativas": [
-    "No segundo parágrafo, a substituição de “Há, contudo, quem veja” por “Existem, contudo, quem veja” manteria a correção gramatical do texto.",
-    "Depreende-se do segundo parágrafo que o autor considera infundado o receio quanto à privacidade de terceiros.",
-    "O texto defende que o uso de câmeras corporais seja suspenso até que haja regulamentação.",
-    "Na questão “Em qual frase “pesado” está em sentido figurado (conotativo)?”, a resposta correta é “Foi um dia pesado de trabalho.”."
-  ],
-  "gabarito": "D",
-  "explicacao": {
-    "texto": "Denotação é o sentido literal, de dicionário; conotação é o sentido figurado, que depende do contexto. Um dia não tem peso: em “Foi um dia pesado de trabalho”, “pesado” quer dizer cansativo, difícil. Nas outras frases, a carga, o cofre e o caminhão têm peso de verdade: sentido literal. Pergunte se dá para pôr na balança.",
-    "exemplos": [
-      "O eminente engenheiro alertou para o colapso iminente.",
-      "Com a chuva forte, era iminente a queda de barreiras."
-    ],
-    "dica": "Compare cada afirmação com a regra central de Semântica."
-  },
-  "lote": 4
-},
+        "id": "pob-0444",
+        "tema": "Semântica",
+        "enunciado": "Em qual frase “pesado” está em sentido figurado (conotativo)?",
+        "alternativas": [
+            "A carga do caminhão era pesada.",
+            "Foi um dia pesado de trabalho.",
+            "O pesado cofre caiu da mesa.",
+            "O caminhão pesado subia a serra."
+        ],
+        "gabarito": "B",
+        "explicacao": {
+            "texto": "Denotação é o sentido literal, de dicionário; conotação é o sentido figurado, que depende do contexto. Um dia não tem peso: em “Foi um dia pesado de trabalho”, “pesado” quer dizer cansativo, difícil. Nas outras frases, a carga, o cofre e o caminhão têm peso de verdade: sentido literal. Pergunte se dá para pôr na balança.",
+            "exemplos": [
+                "O agente teve uma conversa dura com o motorista (dura = severa, figurado).",
+                "O clima ficou pesado depois da discussão (pesado = tenso)."
+            ],
+            "dica": "Dá para pesar na balança? Literal. Não dá? Figurado."
+        },
+        "lote": 4
+    },
     {
-  "id": "pob-0445",
-  "tema": "Semântica",
-  "enunciado": "Qual opção corresponde corretamente a Semântica?",
-  "alternativas": [
-    "Na questão “Na frase “A medida visa coibir o excesso de velocidade”, “coibir” significa:”, a resposta correta é “reprimir”.",
-    "No primeiro parágrafo, a forma verbal “tem sido defendida” concorda com “câmeras corporais” e, por isso, está no feminino.",
-    "Na frase “O agente passou à fiscalizar os veículos da fila”, o acento grave está corretamente empregado.",
-    "A frase “Fazem dois anos que o último concurso foi realizado” está de acordo com a norma-padrão."
-  ],
-  "gabarito": "A",
-  "explicacao": {
-    "texto": "“Coibir” significa reprimir, conter, impedir que um abuso continue. A medida quer conter o excesso de velocidade, então coibir = reprimir. “Incentivar” e “permitir” dizem o oposto, e “medir” é só verificar: o radar mede a velocidade, mas é a fiscalização que coíbe o excesso.",
-    "exemplos": [
-      "Com a chuva forte, era iminente a queda de barreiras.",
-      "O agente teve uma conversa dura com o motorista (dura = severa, figurado)."
-    ],
-    "dica": "Compare cada afirmação com a regra central de Semântica."
-  },
-  "lote": 4
-},
+        "id": "pob-0445",
+        "tema": "Semântica",
+        "enunciado": "Na frase “A medida visa coibir o excesso de velocidade”, “coibir” significa:",
+        "alternativas": [
+            "incentivar",
+            "medir",
+            "reprimir",
+            "permitir"
+        ],
+        "gabarito": "C",
+        "explicacao": {
+            "texto": "“Coibir” significa reprimir, conter, impedir que um abuso continue. A medida quer conter o excesso de velocidade, então coibir = reprimir. “Incentivar” e “permitir” dizem o oposto, e “medir” é só verificar: o radar mede a velocidade, mas é a fiscalização que coíbe o excesso.",
+            "exemplos": [
+                "A fiscalização coíbe o transporte irregular de passageiros.",
+                "A blitz coíbe a direção sob efeito de álcool."
+            ],
+            "dica": "Coibir = cortar o abuso."
+        },
+        "lote": 4
+    },
     {
-  "id": "pob-0446",
-  "tema": "Semântica",
-  "enunciado": "A respeito das normas de Semântica, identifique a alternativa correta.",
-  "alternativas": [
-    "Em “Seguem anexo as cópias dos documentos solicitados”, o termo “anexo” está empregado de acordo com a norma-padrão.",
-    "Na questão ““O motorista foi prudente” e “foi cauteloso” têm sentidos:”, a resposta correta é “semelhantes”.",
-    "A frase “A agente ficou meia preocupada com o resultado da perícia” está de acordo com a norma-padrão.",
-    "A frase “É proibido a entrada de pessoas não autorizadas” está de acordo com a norma-padrão."
-  ],
-  "gabarito": "B",
-  "explicacao": {
-    "texto": "“Prudente” e “cauteloso” podem ser sinônimos nesse contexto.",
-    "exemplos": [
-      "O agente teve uma conversa dura com o motorista (dura = severa, figurado).",
-      "O clima ficou pesado depois da discussão (pesado = tenso)."
-    ],
-    "dica": "Compare cada afirmação com a regra central de Semântica."
-  },
-  "lote": 4
-},
+        "id": "pob-0446",
+        "tema": "Semântica",
+        "enunciado": "“O motorista foi prudente” e “foi cauteloso” têm sentidos:",
+        "alternativas": [
+            "opostos",
+            "semelhantes",
+            "sem relação",
+            "literal e figurado obrigatoriamente"
+        ],
+        "gabarito": "B",
+        "explicacao": {
+            "texto": "“Prudente” e “cauteloso” podem ser sinônimos nesse contexto.",
+            "exemplos": [
+                "O tráfego ficou lento por causa da blitz contra o tráfico de armas.",
+                "O tráfego de caminhões aumenta na época da safra."
+            ],
+            "dica": "Analise a regra gramatical aplicada ao enunciado."
+        },
+        "lote": 4
+    },
     {
-  "id": "pob-0447",
-  "tema": "Semântica",
-  "enunciado": "Marque o enunciado correto sobre Semântica.",
-  "alternativas": [
-    "Na frase “Os candidatos assistiram o vídeo de orientação antes da prova”, a regência do verbo assistir está de acordo com a norma-padrão.",
-    "Na norma-padrão, é correta a construção “Prefiro estudar de manhã do que à noite”.",
-    "Na questão “Em “A cidade acordou cedo”, ocorre:”, a resposta correta é “personificação”.",
-    "Em “Não esqueça-se de levar o documento de identidade”, a colocação do pronome átono está de acordo com a norma-padrão."
-  ],
-  "gabarito": "C",
-  "explicacao": {
-    "texto": "Atribui-se à cidade uma ação humana, o que caracteriza personificação.",
-    "exemplos": [
-      "O clima ficou pesado depois da discussão (pesado = tenso).",
-      "A fiscalização coíbe o transporte irregular de passageiros."
-    ],
-    "dica": "Compare cada afirmação com a regra central de Semântica."
-  },
-  "lote": 4
-},
+        "id": "pob-0447",
+        "tema": "Figuras de linguagem",
+        "enunciado": "Em “A cidade acordou cedo”, ocorre:",
+        "alternativas": [
+            "eufemismo",
+            "hipérbole",
+            "personificação",
+            "onomatopeia"
+        ],
+        "gabarito": "C",
+        "explicacao": {
+            "texto": "Atribui-se à cidade uma ação humana, o que caracteriza personificação.",
+            "exemplos": [
+                "O tráfego de caminhões aumenta na época da safra.",
+                "O eminente engenheiro alertou para o colapso iminente."
+            ],
+            "dica": "Analise a regra gramatical aplicada ao enunciado."
+        },
+        "lote": 4
+    },
     {
-  "id": "pob-0448",
-  "tema": "Semântica",
-  "enunciado": "Sobre o conteúdo de Semântica, escolha a afirmação verdadeira.",
-  "alternativas": [
-    "Em “Os candidatos aprovados na prova objetiva, serão convocados para o exame de aptidão física”, a vírgula está empregada de acordo com a norma-padrão.",
-    "Após o Acordo Ortográfico, a palavra “ideia” deixou de receber acento, regra que se aplica também ao vocábulo “herói”.",
-    "A frase “Se o candidato propor recurso no prazo, ele será analisado pela banca” está de acordo com a norma-padrão.",
-    "Na questão “Em “Esperei uma eternidade”, ocorre:”, a resposta correta é “hipérbole”."
-  ],
-  "gabarito": "D",
-  "explicacao": {
-    "texto": "“Uma eternidade” exagera a duração da espera; é hipérbole.",
-    "exemplos": [
-      "A fiscalização coíbe o transporte irregular de passageiros.",
-      "A blitz coíbe a direção sob efeito de álcool."
-    ],
-    "dica": "Compare cada afirmação com a regra central de Semântica."
-  },
-  "lote": 4
-},
+        "id": "pob-0448",
+        "tema": "Figuras de linguagem",
+        "enunciado": "Em “Esperei uma eternidade”, ocorre:",
+        "alternativas": [
+            "comparação",
+            "ironia",
+            "metonímia",
+            "hipérbole"
+        ],
+        "gabarito": "D",
+        "explicacao": {
+            "texto": "“Uma eternidade” exagera a duração da espera; é hipérbole.",
+            "exemplos": [
+                "O eminente engenheiro alertou para o colapso iminente.",
+                "Com a chuva forte, era iminente a queda de barreiras."
+            ],
+            "dica": "Analise a regra gramatical aplicada ao enunciado."
+        },
+        "lote": 4
+    },
     {
-  "id": "pob-0449",
-  "tema": "Semântica",
-  "enunciado": "Indique qual alternativa está correta em Semântica.",
-  "alternativas": [
-    "Na questão ““O réu foi absolvido” é antônimo de “o réu foi”:”, a resposta correta é “condenado”.",
-    "A informatividade figura entre os atributos da redação oficial expressamente listados no Manual de Redação da Presidência da República.",
-    "Em ofício dirigido a um ministro, a construção “Vossa Excelência estais convidado” está correta, pois o pronome de tratamento exige o verbo na segunda pessoa do plural.",
-    "Para autoridades de hierarquia superior à do remetente, inclusive o Presidente da República, o fecho adequado às comunicações oficiais é “Atenciosamente”."
-  ],
-  "gabarito": "A",
-  "explicacao": {
-    "texto": "“Condenado” expressa sentido oposto a “absolvido”.",
-    "exemplos": [
-      "A blitz coíbe a direção sob efeito de álcool.",
-      "O cumprimento da ordem exigiu medir o comprimento da carga."
-    ],
-    "dica": "Compare cada afirmação com a regra central de Semântica."
-  },
-  "lote": 4
-},
+        "id": "pob-0449",
+        "tema": "Semântica",
+        "enunciado": "“O réu foi absolvido” é antônimo de “o réu foi”:",
+        "alternativas": [
+            "condenado",
+            "inocentado",
+            "libertado",
+            "julgado"
+        ],
+        "gabarito": "A",
+        "explicacao": {
+            "texto": "“Condenado” expressa sentido oposto a “absolvido”.",
+            "exemplos": [
+                "Com a chuva forte, era iminente a queda de barreiras.",
+                "O agente teve uma conversa dura com o motorista (dura = severa, figurado)."
+            ],
+            "dica": "Analise a regra gramatical aplicada ao enunciado."
+        },
+        "lote": 4
+    },
     {
-  "id": "pob-0450",
-  "tema": "Semântica",
-  "enunciado": "Assinale a proposição compatível com Semântica.",
-  "alternativas": [
-    "A mensagem de correio eletrônico tem valor documental, independentemente de certificação digital, desde que enviada de endereço institucional.",
-    "Na questão “Em “A notícia caiu como uma bomba”, a expressão está em sentido:”, a resposta correta é “figurado”.",
-    "O Manual de Redação da Presidência da República recomenda o emprego do tratamento “Digníssimo” nas comunicações dirigidas a autoridades.",
-    "Infere-se do texto que, no modelo de segurança viária como sistema, o erro humano deve ser eliminado por meio de punições mais severas."
-  ],
-  "gabarito": "B",
-  "explicacao": {
-    "texto": "A notícia não é uma bomba real; a expressão sugere grande impacto.",
-    "exemplos": [
-      "O cumprimento da ordem exigiu medir o comprimento da carga.",
-      "O agente fez um cumprimento ao motorista antes de pedir os documentos."
-    ],
-    "dica": "Compare cada afirmação com a regra central de Semântica."
-  },
-  "lote": 4
-},
+        "id": "pob-0450",
+        "tema": "Semântica",
+        "enunciado": "Em “A notícia caiu como uma bomba”, a expressão está em sentido:",
+        "alternativas": [
+            "literal",
+            "técnico",
+            "denotativo obrigatório",
+            "figurado"
+        ],
+        "gabarito": "D",
+        "explicacao": {
+            "texto": "A notícia não é uma bomba real; a expressão sugere grande impacto.",
+            "exemplos": [
+                "O cumprimento da ordem exigiu medir o comprimento da carga.",
+                "O agente fez um cumprimento ao motorista antes de pedir os documentos."
+            ],
+            "dica": "Localize a regra específica que o enunciado está cobrando."
+        },
+        "lote": 4
+    },
     {
-  "id": "pob-0451",
-  "tema": "Semântica",
-  "enunciado": "Sobre Semântica, assinale a afirmativa correta.",
-  "alternativas": [
-    "No terceiro parágrafo, o pronome “ela”, em “ela busca mudar comportamentos”, refere-se a “segurança viária”.",
-    "No terceiro parágrafo, a expressão “Por isso” introduz uma ideia de oposição ao que foi dito no período anterior.",
-    "Na questão “Complete: “O ___ do veículo excede o limite permitido.””, a resposta correta é “comprimento”.",
-    "A substituição de “tendem a ser” por tende a ser, no terceiro parágrafo, manteria a correção gramatical do texto."
-  ],
-  "gabarito": "C",
-  "explicacao": {
-    "texto": "“Comprimento” e “cumprimento” são parônimos: parecem iguais, mas têm sentidos diferentes. Comprimento é extensão, medida (o comprimento da carga). Cumprimento é saudação ou execução de uma ordem (o cumprimento da lei), ligado ao verbo “cumprir”. A frase fala da medida do veículo, que excede o limite: comprimento. “Comprimenta” e “cumprimentação” não são formas da norma-padrão.",
-    "exemplos": [
-      "O agente fez um cumprimento ao motorista antes de pedir os documentos.",
-      "O tráfego ficou lento por causa da blitz contra o tráfico de armas."
-    ],
-    "dica": "Compare cada afirmação com a regra central de Semântica."
-  },
-  "lote": 4
-},
+        "id": "pob-0451",
+        "tema": "Semântica",
+        "enunciado": "Complete: “O ___ do veículo excede o limite permitido.”",
+        "alternativas": [
+            "cumprimento",
+            "comprimenta",
+            "cumprimentação",
+            "comprimento"
+        ],
+        "gabarito": "D",
+        "explicacao": {
+            "texto": "“Comprimento” e “cumprimento” são parônimos: parecem iguais, mas têm sentidos diferentes. Comprimento é extensão, medida (o comprimento da carga). Cumprimento é saudação ou execução de uma ordem (o cumprimento da lei), ligado ao verbo “cumprir”. A frase fala da medida do veículo, que excede o limite: comprimento. “Comprimenta” e “cumprimentação” não são formas da norma-padrão.",
+            "exemplos": [
+                "O cumprimento da ordem exigiu medir o comprimento da carga.",
+                "O agente fez um cumprimento ao motorista antes de pedir os documentos."
+            ],
+            "dica": "ComprIMento = medIda (I com I). CUMprimento = CUMprir, saudar."
+        },
+        "lote": 4
+    },
     {
-  "id": "pob-0452",
-  "tema": "Semântica",
-  "enunciado": "A respeito de Semântica, marque a opção verdadeira.",
-  "alternativas": [
-    "Segundo o texto, as ações de fiscalização dispersas são ineficazes e devem ser abandonadas.",
-    "Conclui-se do texto que a digitalização dos serviços públicos prejudicou a maioria dos cidadãos.",
-    "Em “Essa convivência” (terceiro parágrafo), o termo “Essa” retoma “a tecnologia”, mencionada no segundo parágrafo.",
-    "Na questão “Complete: “O ___ de drogas é combatido nas rodovias, onde o ___ de veículos é intenso.””, a resposta correta é “tráfico – tráfego”."
-  ],
-  "gabarito": "D",
-  "explicacao": {
-    "texto": "“Tráfico” e “tráfego” são parônimos. Tráfico é comércio, em geral ilegal (tráfico de drogas, de armas). Tráfego é o fluxo, o movimento de veículos na via. Drogas são comercializadas: tráfico. Veículos circulam: tráfego. Trocar os dois muda o sentido: “tráfico de veículos” seria o comércio ilegal de carros, e “tráfego de drogas” não faz sentido.",
-    "exemplos": [
-      "O tráfego ficou lento por causa da blitz contra o tráfico de armas.",
-      "O tráfego de caminhões aumenta na época da safra."
-    ],
-    "dica": "Compare cada afirmação com a regra central de Semântica."
-  },
-  "lote": 4
-},
+        "id": "pob-0452",
+        "tema": "Semântica",
+        "enunciado": "Complete: “O ___ de drogas é combatido nas rodovias, onde o ___ de veículos é intenso.”",
+        "alternativas": [
+            "tráfico – tráfego",
+            "tráfego – tráfico",
+            "tráfego – tráfego",
+            "tráfico – tráfico"
+        ],
+        "gabarito": "A",
+        "explicacao": {
+            "texto": "“Tráfico” e “tráfego” são parônimos. Tráfico é comércio, em geral ilegal (tráfico de drogas, de armas). Tráfego é o fluxo, o movimento de veículos na via. Drogas são comercializadas: tráfico. Veículos circulam: tráfego. Trocar os dois muda o sentido: “tráfico de veículos” seria o comércio ilegal de carros, e “tráfego de drogas” não faz sentido.",
+            "exemplos": [
+                "O tráfego ficou lento por causa da blitz contra o tráfico de armas.",
+                "O tráfego de caminhões aumenta na época da safra."
+            ],
+            "dica": "TráfICO = comérCIO. TráfEGO = vEículos em fluxo."
+        },
+        "lote": 4
+    },
     {
-  "id": "pob-0453",
-  "tema": "Semântica",
-  "enunciado": "Qual alternativa apresenta informação correta sobre Semântica?",
-  "alternativas": [
-    "Na questão “Complete: “Havia risco ___ de desabamento da ponte.””, a resposta correta é “iminente”.",
-    "A expressão “ainda que”, no último período, introduz no texto uma ideia de causa.",
-    "A forma verbal “têm mantido” poderia ser substituída por mantiveram sem alteração do sentido do texto.",
-    "Em “Não se trata de recusar a tecnologia”, o “se” é partícula apassivadora."
-  ],
-  "gabarito": "A",
-  "explicacao": {
-    "texto": "“Iminente” e “eminente” são parônimos. Iminente é o que está prestes a acontecer (risco iminente, perigo iminente). Eminente é ilustre, elevado (um eminente jurista). Imanente, palavra rara, é o que faz parte da natureza de algo. O desabamento estava para acontecer: risco iminente. “Iminência” é o substantivo (a iminência do desabamento) e não cabe depois de “risco”.",
-    "exemplos": [
-      "O tráfego de caminhões aumenta na época da safra.",
-      "O eminente engenheiro alertou para o colapso iminente."
-    ],
-    "dica": "Compare cada afirmação com a regra central de Semântica."
-  },
-  "lote": 4
-},
+        "id": "pob-0453",
+        "tema": "Semântica",
+        "enunciado": "Complete: “Havia risco ___ de desabamento da ponte.”",
+        "alternativas": [
+            "iminente",
+            "eminente",
+            "imanente",
+            "iminência"
+        ],
+        "gabarito": "A",
+        "explicacao": {
+            "texto": "“Iminente” e “eminente” são parônimos. Iminente é o que está prestes a acontecer (risco iminente, perigo iminente). Eminente é ilustre, elevado (um eminente jurista). Imanente, palavra rara, é o que faz parte da natureza de algo. O desabamento estava para acontecer: risco iminente. “Iminência” é o substantivo (a iminência do desabamento) e não cabe depois de “risco”.",
+            "exemplos": [
+                "O eminente engenheiro alertou para o colapso iminente.",
+                "Com a chuva forte, era iminente a queda de barreiras."
+            ],
+            "dica": "Iminente: Imediato. Eminente: Excelente."
+        },
+        "lote": 4
+    },
     {
-  "id": "pob-0454",
-  "tema": "Semântica",
-  "enunciado": "Em relação a Semântica, escolha a afirmação correta.",
-  "alternativas": [
-    "O texto afirma que as passagens de fauna eliminam os atropelamentos de animais silvestres nas estradas.",
-    "Na questão “Em qual frase “pesado” está em sentido figurado (conotativo)?”, a resposta correta é “Foi um dia pesado de trabalho.”.",
-    "No primeiro parágrafo, a expressão “já que” poderia ser substituída por embora, sem prejuízo da correção e do sentido do texto.",
-    "No segundo parágrafo, a oração “que funcionam como corredores naturais” tem valor restritivo, indicando que apenas parte dos rios funciona como corredor."
-  ],
-  "gabarito": "B",
-  "explicacao": {
-    "texto": "Denotação é o sentido literal, de dicionário; conotação é o sentido figurado, que depende do contexto. Um dia não tem peso: em “Foi um dia pesado de trabalho”, “pesado” quer dizer cansativo, difícil. Nas outras frases, a carga, o cofre e o caminhão têm peso de verdade: sentido literal. Pergunte se dá para pôr na balança.",
-    "exemplos": [
-      "O eminente engenheiro alertou para o colapso iminente.",
-      "Com a chuva forte, era iminente a queda de barreiras."
-    ],
-    "dica": "Compare cada afirmação com a regra central de Semântica."
-  },
-  "lote": 4
-},
+        "id": "pob-0454",
+        "tema": "Semântica",
+        "enunciado": "Em qual frase “pesado” está em sentido figurado (conotativo)?",
+        "alternativas": [
+            "A carga do caminhão era pesada.",
+            "Foi um dia pesado de trabalho.",
+            "O pesado cofre caiu da mesa.",
+            "O caminhão pesado subia a serra."
+        ],
+        "gabarito": "B",
+        "explicacao": {
+            "texto": "Denotação é o sentido literal, de dicionário; conotação é o sentido figurado, que depende do contexto. Um dia não tem peso: em “Foi um dia pesado de trabalho”, “pesado” quer dizer cansativo, difícil. Nas outras frases, a carga, o cofre e o caminhão têm peso de verdade: sentido literal. Pergunte se dá para pôr na balança.",
+            "exemplos": [
+                "O agente teve uma conversa dura com o motorista (dura = severa, figurado).",
+                "O clima ficou pesado depois da discussão (pesado = tenso)."
+            ],
+            "dica": "Dá para pesar na balança? Literal. Não dá? Figurado."
+        },
+        "lote": 4
+    },
     {
-  "id": "pob-0455",
-  "tema": "Semântica",
-  "enunciado": "Acerca de Semântica, assinale o item correto.",
-  "alternativas": [
-    "De acordo com a 3ª edição do Manual de Redação da Presidência da República, ofício, aviso e memorando continuam sendo documentos com diagramações diferentes.",
-    "Segundo o Manual de Redação da Presidência da República, a mensagem de correio eletrônico tem valor documental em qualquer caso, independentemente de certificação digital.",
-    "Na questão “Na frase “A medida visa coibir o excesso de velocidade”, “coibir” significa:”, a resposta correta é “reprimir”.",
-    "Na frase Fazem dois anos que a rodovia foi duplicada, a concordância verbal está de acordo com a norma-padrão."
-  ],
-  "gabarito": "C",
-  "explicacao": {
-    "texto": "“Coibir” significa reprimir, conter, impedir que um abuso continue. A medida quer conter o excesso de velocidade, então coibir = reprimir. “Incentivar” e “permitir” dizem o oposto, e “medir” é só verificar: o radar mede a velocidade, mas é a fiscalização que coíbe o excesso.",
-    "exemplos": [
-      "Com a chuva forte, era iminente a queda de barreiras.",
-      "O agente teve uma conversa dura com o motorista (dura = severa, figurado)."
-    ],
-    "dica": "Compare cada afirmação com a regra central de Semântica."
-  },
-  "lote": 4
-},
+        "id": "pob-0455",
+        "tema": "Semântica",
+        "enunciado": "Na frase “A medida visa coibir o excesso de velocidade”, “coibir” significa:",
+        "alternativas": [
+            "incentivar",
+            "medir",
+            "reprimir",
+            "permitir"
+        ],
+        "gabarito": "C",
+        "explicacao": {
+            "texto": "“Coibir” significa reprimir, conter, impedir que um abuso continue. A medida quer conter o excesso de velocidade, então coibir = reprimir. “Incentivar” e “permitir” dizem o oposto, e “medir” é só verificar: o radar mede a velocidade, mas é a fiscalização que coíbe o excesso.",
+            "exemplos": [
+                "A fiscalização coíbe o transporte irregular de passageiros.",
+                "A blitz coíbe a direção sob efeito de álcool."
+            ],
+            "dica": "Coibir = cortar o abuso."
+        },
+        "lote": 4
+    },
     {
-  "id": "pob-0456",
-  "tema": "Semântica",
-  "enunciado": "Indique a proposição correta sobre Semântica.",
-  "alternativas": [
-    "A frase Prefiro mais dirigir de dia do que à noite está de acordo com a norma-padrão quanto à regência do verbo preferir.",
-    "Na frase Seguem anexo os documentos solicitados, a concordância nominal está de acordo com a norma-padrão.",
-    "Na frase A fiscalização começa a partir das 8 h, o “a” antes de “partir” deveria receber o acento grave.",
-    "Na questão ““O motorista foi prudente” e “foi cauteloso” têm sentidos:”, a resposta correta é “semelhantes”."
-  ],
-  "gabarito": "D",
-  "explicacao": {
-    "texto": "“Prudente” e “cauteloso” podem ser sinônimos nesse contexto.",
-    "exemplos": [
-      "O agente teve uma conversa dura com o motorista (dura = severa, figurado).",
-      "O clima ficou pesado depois da discussão (pesado = tenso)."
-    ],
-    "dica": "Compare cada afirmação com a regra central de Semântica."
-  },
-  "lote": 4
-},
+        "id": "pob-0456",
+        "tema": "Semântica",
+        "enunciado": "“O motorista foi prudente” e “foi cauteloso” têm sentidos:",
+        "alternativas": [
+            "opostos",
+            "semelhantes",
+            "sem relação",
+            "literal e figurado obrigatoriamente"
+        ],
+        "gabarito": "B",
+        "explicacao": {
+            "texto": "“Prudente” e “cauteloso” podem ser sinônimos nesse contexto.",
+            "exemplos": [
+                "O tráfego ficou lento por causa da blitz contra o tráfico de armas.",
+                "O tráfego de caminhões aumenta na época da safra."
+            ],
+            "dica": "Analise a regra gramatical aplicada ao enunciado."
+        },
+        "lote": 4
+    },
     {
-  "id": "pob-0457",
-  "tema": "Semântica",
-  "enunciado": "No tema Semântica, qual afirmação está de acordo com a regra?",
-  "alternativas": [
-    "Na questão “Em “A cidade acordou cedo”, ocorre:”, a resposta correta é “personificação”.",
-    "Na frase Me informaram que a pista foi liberada, a colocação pronominal está de acordo com a norma-padrão.",
-    "Na frase Os policiais rodoviários federais, fiscalizam as rodovias do país, a vírgula foi empregada corretamente.",
-    "A oração A rodovia foi interditada pelos agentes corresponde, na voz ativa, a Os agentes tinham interditado a rodovia."
-  ],
-  "gabarito": "A",
-  "explicacao": {
-    "texto": "Atribui-se à cidade uma ação humana, o que caracteriza personificação.",
-    "exemplos": [
-      "O clima ficou pesado depois da discussão (pesado = tenso).",
-      "A fiscalização coíbe o transporte irregular de passageiros."
-    ],
-    "dica": "Compare cada afirmação com a regra central de Semântica."
-  },
-  "lote": 4
-},
+        "id": "pob-0457",
+        "tema": "Figuras de linguagem",
+        "enunciado": "Em “A cidade acordou cedo”, ocorre:",
+        "alternativas": [
+            "eufemismo",
+            "hipérbole",
+            "personificação",
+            "onomatopeia"
+        ],
+        "gabarito": "C",
+        "explicacao": {
+            "texto": "Atribui-se à cidade uma ação humana, o que caracteriza personificação.",
+            "exemplos": [
+                "O tráfego de caminhões aumenta na época da safra.",
+                "O eminente engenheiro alertou para o colapso iminente."
+            ],
+            "dica": "Analise a regra gramatical aplicada ao enunciado."
+        },
+        "lote": 4
+    },
     {
-  "id": "pob-0458",
-  "tema": "Semântica",
-  "enunciado": "Assinale a alternativa verdadeira a respeito de Semântica.",
-  "alternativas": [
-    "As palavras tráfego e tráfico são sinônimas e podem ser usadas indistintamente para designar o fluxo de veículos nas vias.",
-    "Na questão “Em “Esperei uma eternidade”, ocorre:”, a resposta correta é “hipérbole”.",
-    "No trecho “Os candidatos foram submetidos à uma nova etapa de avaliação”, o emprego do sinal indicativo de crase está correto, uma vez que o termo “submetidos” exige a preposição a.",
-    "A frase “Haviam muitos candidatos aguardando o resultado” está de acordo com a norma-padrão, pois o verbo concorda com o sujeito “muitos candidatos”."
-  ],
-  "gabarito": "B",
-  "explicacao": {
-    "texto": "“Uma eternidade” exagera a duração da espera; é hipérbole.",
-    "exemplos": [
-      "A fiscalização coíbe o transporte irregular de passageiros.",
-      "A blitz coíbe a direção sob efeito de álcool."
-    ],
-    "dica": "Compare cada afirmação com a regra central de Semântica."
-  },
-  "lote": 4
-},
+        "id": "pob-0458",
+        "tema": "Figuras de linguagem",
+        "enunciado": "Em “Esperei uma eternidade”, ocorre:",
+        "alternativas": [
+            "comparação",
+            "ironia",
+            "metonímia",
+            "hipérbole"
+        ],
+        "gabarito": "D",
+        "explicacao": {
+            "texto": "“Uma eternidade” exagera a duração da espera; é hipérbole.",
+            "exemplos": [
+                "O eminente engenheiro alertou para o colapso iminente.",
+                "Com a chuva forte, era iminente a queda de barreiras."
+            ],
+            "dica": "Analise a regra gramatical aplicada ao enunciado."
+        },
+        "lote": 4
+    },
     {
-  "id": "pob-0459",
-  "tema": "Semântica",
-  "enunciado": "Qual enunciado está correto quanto a Semântica?",
-  "alternativas": [
-    "A substituição de “Por isso” por “Contudo” preservaria a correção gramatical e o sentido original do texto.",
-    "Infere-se do texto que a fiscalização se torna dispensável quando há educação para o trânsito.",
-    "Na questão ““O réu foi absolvido” é antônimo de “o réu foi”:”, a resposta correta é “condenado”.",
-    "No primeiro parágrafo, a substituição de “embora indispensável” por “porque indispensável” preservaria o sentido original do texto."
-  ],
-  "gabarito": "C",
-  "explicacao": {
-    "texto": "“Condenado” expressa sentido oposto a “absolvido”.",
-    "exemplos": [
-      "A blitz coíbe a direção sob efeito de álcool.",
-      "O cumprimento da ordem exigiu medir o comprimento da carga."
-    ],
-    "dica": "Compare cada afirmação com a regra central de Semântica."
-  },
-  "lote": 4
-},
+        "id": "pob-0459",
+        "tema": "Semântica",
+        "enunciado": "“O réu foi absolvido” é antônimo de “o réu foi”:",
+        "alternativas": [
+            "condenado",
+            "inocentado",
+            "libertado",
+            "julgado"
+        ],
+        "gabarito": "A",
+        "explicacao": {
+            "texto": "“Condenado” expressa sentido oposto a “absolvido”.",
+            "exemplos": [
+                "Com a chuva forte, era iminente a queda de barreiras.",
+                "O agente teve uma conversa dura com o motorista (dura = severa, figurado)."
+            ],
+            "dica": "Analise a regra gramatical aplicada ao enunciado."
+        },
+        "lote": 4
+    },
     {
-  "id": "pob-0460",
-  "tema": "Semântica",
-  "enunciado": "Sobre as regras de Semântica, marque a opção certa.",
-  "alternativas": [
-    "Segundo o texto, os países que mais reduziram as mortes no trânsito priorizaram a educação em detrimento da fiscalização.",
-    "Seria mantida a correção gramatical do texto se, no segundo parágrafo, o trecho “respeita o limite” fosse substituído por “obedece o limite”.",
-    "Segundo o texto, as câmeras corporais protegem apenas o cidadão contra abusos policiais.",
-    "Na questão “Em “A notícia caiu como uma bomba”, a expressão está em sentido:”, a resposta correta é “figurado”."
-  ],
-  "gabarito": "D",
-  "explicacao": {
-    "texto": "A notícia não é uma bomba real; a expressão sugere grande impacto.",
-    "exemplos": [
-      "O cumprimento da ordem exigiu medir o comprimento da carga.",
-      "O agente fez um cumprimento ao motorista antes de pedir os documentos."
-    ],
-    "dica": "Compare cada afirmação com a regra central de Semântica."
-  },
-  "lote": 4
-},
+        "id": "pob-0460",
+        "tema": "Semântica",
+        "enunciado": "Em “A notícia caiu como uma bomba”, a expressão está em sentido:",
+        "alternativas": [
+            "literal",
+            "técnico",
+            "denotativo obrigatório",
+            "figurado"
+        ],
+        "gabarito": "D",
+        "explicacao": {
+            "texto": "A notícia não é uma bomba real; a expressão sugere grande impacto.",
+            "exemplos": [
+                "O cumprimento da ordem exigiu medir o comprimento da carga.",
+                "O agente fez um cumprimento ao motorista antes de pedir os documentos."
+            ],
+            "dica": "Localize a regra específica que o enunciado está cobrando."
+        },
+        "lote": 4
+    },
     {
   "id": "pob-0461",
   "tema": "Acentuação e ortografia",
