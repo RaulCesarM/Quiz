@@ -392,12 +392,17 @@ body[data-view=prova] .pv-top{background:rgba(17,26,42,.96);border-bottom:1px so
 .st-tree summary{display:flex;align-items:center;gap:3px}
 .st-tree summary:hover,.st-tree summary.selected{background:#202a39;color:#f0f4fa}
 .st-tree .st-count{margin-left:auto;color:var(--mute);font-size:11px;font-weight:400;white-space:nowrap}
+.st-tree .st-count-action{width:auto;flex:0 0 auto;margin-left:auto;padding:0;border:0;border-radius:0;background:transparent;color:var(--mute);font:inherit;white-space:nowrap;cursor:pointer}
+.st-tree .st-count-action:hover{background:transparent;color:var(--ink);text-decoration:underline}
 .st-tree summary::-webkit-details-marker{display:none}
 .st-tree summary:before{content:'📁';display:inline-block;width:17px;flex:0 0 17px;font-size:12px;vertical-align:-1px}
 .st-tree details[open]>summary:before{content:'📂'}
 .st-tree .children{margin-left:10px;padding-left:9px;border-left:1px solid #293444}
 .st-tree button{width:100%;border:0;background:transparent;color:#aeb9c9;text-align:left;padding:7px 9px 7px 17px;border-radius:8px;font-size:12px;cursor:pointer;display:flex;justify-content:space-between;gap:6px}
 .st-tree button:hover,.st-tree button.selected{background:#202a39;color:#f0f4fa}
+.st-tree button.st-file{padding-left:17px;color:#bac5d5}
+.st-tree button.st-file .st-file-name:before{content:'📄';margin-right:7px;font-size:11px}
+.st-tree button.st-file:hover,.st-tree button.st-file.selected{background:#202a39;color:#f0f4fa}
 .st-tree button.mastered{color:#82dfa9}
 .st-tree .check{color:#70d99e;font-size:13px}
 .st-main{min-width:0}
@@ -1779,10 +1784,15 @@ function renderStTree() {
         const path = [...prefix, n.nome], associados = new Set(temasDiretosTaxonomia(n));
         const diretos = temas.filter(t => associados.has(t.tema));
         const filhos = (n.filhos || []).map(f => renderNo(f, path)).join('');
+        const arquivos = diretos.filter(t => Number(t.total || 0) > 0).map(t => {
+          const status = TOPICOS[m.slug + '|' + t.tema], selected = ST.materia === m.slug && ST.tema === t.tema;
+          const nomeArquivo = t.tema === n.id ? `Questões de ${n.nome}` : t.tema === n.nome ? 'Questões gerais' : t.tema;
+          return '<button type="button" class="st-file ' + (status && status.dominado ? 'mastered ' : '') + (selected ? 'selected' : '') + '" data-st-materia="' + esc(m.slug) + '" data-st-tema="' + esc(t.tema) + '" title="Treinar apenas este tema"><span class="st-file-name">' + esc(nomeArquivo) + '</span><small class="st-count">' + Number(t.total || 0) + '</small>' + (status && status.dominado ? '<span class="check" aria-label="Dominado">✓</span>' : '') + '</button>';
+        }).join('');
         const total = diretos.reduce((sum, t) => sum + Number(t.total || 0), 0) + (n.filhos || []).reduce((sum, f) => sum + contar(f), 0);
         const selecionado = noTaxPorId(m.slug, ST.tema);
         const open = ST.materia === m.slug && ((ST.tema === 'todos' && !prefix.length) || diretos.some(t => t.tema === ST.tema) || ST.tema === n.id || (selecionado && path.every((nome, i) => selecionado.caminho[i] === nome)));
-        return '<details data-st-key="' + esc(m.slug + ':' + n.id) + '"' + (open ? ' open' : '') + '><summary data-st-materia="' + esc(m.slug) + '" data-st-tema="' + esc(n.id) + '">' + esc(n.nome) + '<small class="st-count">' + total + ' questões</small></summary><div class="children">' + filhos + '</div></details>';
+        return '<details data-st-key="' + esc(m.slug + ':' + n.id) + '"' + (open ? ' open' : '') + '><summary>' + esc(n.nome) + '<button type="button" class="st-count-action" data-st-train data-st-materia="' + esc(m.slug) + '" data-st-tema="' + esc(n.id) + '" aria-label="Treinar ' + esc(n.nome) + '">' + total + ' questões</button></summary><div class="children">' + arquivos + filhos + '</div></details>';
       };
       const contar = n => {
         const nomes = new Set(temasDiretosTaxonomia(n));
@@ -1953,13 +1963,10 @@ function proximaSt() {
 $('v-stamina').addEventListener('click', async ev => {
   const materiaNav = ev.target.closest('[data-st-subject]');
   if (materiaNav) { abrirStamina(materiaNav.dataset.stSubject, 'todos'); return; }
+  const treinoPasta = ev.target.closest('[data-st-train]');
+  if (treinoPasta) { ev.preventDefault(); ev.stopPropagation(); abrirStamina(treinoPasta.dataset.stMateria, treinoPasta.dataset.stTema); return; }
   const resumo = ev.target.closest('.st-tree details > summary');
   if (resumo) {
-    if (resumo.dataset.stTema) {
-      ev.preventDefault();
-      abrirStamina(resumo.dataset.stMateria, resumo.dataset.stTema);
-      return;
-    }
     const pasta = resumo.parentElement;
     if (!pasta.open) {
       for (const irma of pasta.parentElement.children) {
