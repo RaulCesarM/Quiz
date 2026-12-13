@@ -1,17 +1,12 @@
 # Simulado PRF
 
-Site pessoal de estudo para a PRF, feito para celular e computador. O menu superior tem quatro áreas:
+Site pessoal de estudo para a PRF, feito para celular e computador. O menu principal tem três áreas:
 
-- **Stamina:** questões rápidas de múltipla escolha com uma árvore de matérias e assuntos. Depois de responder, você pode marcar **Fácil**, **Difícil** ou **Dominado**. Os temas dominados ficam verdes na pasta e no Roadmap.
+- **Stamina:** questões rápidas de múltipla escolha com uma árvore de matérias e assuntos. Depois de responder, você pode marcar **Fácil**, **Difícil** ou **Dominado**. Os temas dominados ficam verdes na pasta.
 - **Desempenho:** acompanhamento separado da Stamina e dos simulados.
-- **Simulado:** prova completa (120 itens), por bloco, matéria (20 itens) ou **Refazer meus erros**. O modo prova oferece Certo, Errado ou em branco, cronômetro e cartão-resposta; a correção aparece só no fim.
-- **Roadmap:** trilha por matéria, com opção de acrescentar assuntos e grupos. Os assuntos dominados ficam verdes. A projeção da nota de prova continua disponível nesta tela.
+- **Simulado:** prova completa (120 itens), por bloco, matéria (20 itens) ou **Refazer meus erros**. O modo prova oferece Certo, Errado ou em branco, cronômetro e cartão-resposta; a correção aparece só no fim. A projeção da nota fica no Início e em Desempenho.
 
 As questões nunca são apagadas.
-
-## Roadmap
-
-O Roadmap principal acompanha cada matéria com os temas existentes nos arquivos de questões e da Stamina. Você pode acrescentar assuntos e agrupá-los. Marcar **Dominado** na Stamina ou no Roadmap colore o assunto de verde nos dois lugares. A lista inicial é editável e pode ser complementada conforme seu plano de estudos.
 
 A tela também mantém a projeção da nota na prova (120 itens, pontos líquidos: certas menos erradas), calculada a partir dos últimos itens de simulado de cada matéria, 2,5 vezes o peso dela na prova, até 300 no total. Cada matéria pesa como na PRF 2021: Português 18, Inglês 8, Informática 7, Raciocínio 6, Ética 6, Física 5 e Geopolítica 5 no Bloco I (55); Trânsito 30 no Bloco II; Administrativo 7, Constitucional 7, Leg. Especial 6, Penal 5, Processo Penal 5 e Direitos Humanos 5 no Bloco III (35). Uma matéria sem dados entra com a média das outras do mesmo bloco; um bloco sem nenhum simulado deixa você sem nível.
 
@@ -110,10 +105,10 @@ São dois resets separados, cada um com confirmação. Nenhum apaga questões.
 ## Estrutura
 
 - `index.html`: o site inteiro (HTML, CSS e JS).
-  - `api/`: funções da Vercel (10 de 12 no plano Hobby): `simulados` (monta, entrega e lista os simulados), `materias`, `votar`, `desempenho`, `resetar`, `objetivas`, `responder-objetiva`, `roadmap` (domínio e assuntos pessoais), e `questoes` e `responder` (da tela antiga de questões, sem uso na tela nova).
+  - `api/`: funções da Vercel (10 de 12 no plano Hobby): `simulados` (monta, entrega e lista os simulados), `materias`, `votar`, `desempenho`, `resetar`, `objetivas`, `responder-objetiva`, `roadmap` (sincroniza os temas dominados na Stamina) e `questoes` e `responder` (da tela antiga de questões, sem uso na tela nova).
 - `objetivas/`: as questões da Stamina, um JSON por matéria, com o mesmo nome do arquivo da matéria em `questoes/` (`portugues.json`, `transito.json`…).
 - `vercel.json`: a cada publicação, monta a pasta `public/` (só `index.html`, `questoes/` e `objetivas/`, que é o que fica visível na internet) e roda a sincronização do banco; também faz a API rodar em São Paulo (`gru1`), na mesma região do banco.
-  - `db/schema.sql`: tabelas `materias`, `questoes`, `respostas` e `votos` (Certo/Errado), `simulados` e `simulado_itens` (provas entregues), `objetivas`, `respostas_obj` e `votos_obj` (Stamina), e `roadmap_assuntos` (domínio e assuntos personalizados).
+  - `db/schema.sql`: tabelas `materias`, `questoes`, `respostas` e `votos` (Certo/Errado), `simulados` e `simulado_itens` (provas entregues), `objetivas`, `respostas_obj` e `votos_obj` (Stamina), e `roadmap_assuntos` (temas dominados, sincronizados pela Stamina).
 - `questoes/`: um JSON por matéria e o `indice.json`. É a fonte das questões.
 - `ferramentas/`: `montar-site.mjs` (monta a pasta `public/` na publicação; ela não vai para o Git), `sincronizar.mjs` (atualiza o banco na publicação), `indexar.py` (valida os arquivos e refaz o índice) e `acrescentar.py` (junta um lote novo aos arquivos, sem apagar nada) e `repetidos.py` (aponta itens de um lote novo parecidos demais com os que já existem).
 - `skills/`: as regras do projeto (`simulado-prf`) e os padrões da banca (`padroes-cebraspe`).
