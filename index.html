@@ -1217,7 +1217,7 @@ const TAXONOMIA_PT = [
     { id: 'pt-fonologia-vocalicos', nome: 'Encontros vocálicos' },
     { id: 'pt-fonologia-consonantais', nome: 'Encontros consonantais e dígrafos' },
     { id: 'pt-fonologia-silabas', nome: 'Divisão silábica e tonicidade' },
-    { id: 'pt-fonologia-acento', nome: 'Acentuação e ortografia', temas: ['Acentuação e ortografia', 'Ortografia', 'Acentuação'] }
+    { id: 'pt-fonologia-acento', nome: 'Acentuação e ortografia', temas: ['Acentuação e ortografia', 'Acentuação'] }
   ] },
   { id: 'pt-morfologia', nome: 'Morfologia', filhos: [
     { id: 'pt-morfologia-estrutura', nome: 'Estrutura das palavras', filhos: [
@@ -1252,167 +1252,235 @@ const TAXONOMIA_PT = [
       { id: 'pt-morfologia-variaveis', nome: 'Palavras variáveis', filhos: [
         { id: 'pt-classe-substantivo', nome: 'Substantivo', temas: ['Substantivo'], filhos: [
           { id: 'pt-subst-classificacao', nome: 'Classificação', filhos: [
-            { id: 'pt-subst-comum-proprio', nome: 'Comum e próprio', temas: ['Substantivo · Comum e próprio'] },
-            { id: 'pt-subst-concreto-abstrato', nome: 'Concreto e abstrato', temas: ['Substantivo · Concreto e abstrato'] },
-            { id: 'pt-subst-simples-composto', nome: 'Simples e composto', temas: ['Substantivo · Simples e composto'] },
-            { id: 'pt-subst-primitivo-derivado', nome: 'Primitivo e derivado', temas: ['Substantivo · Primitivo e derivado'] },
-            { id: 'pt-subst-coletivo', nome: 'Coletivos', temas: ['Substantivo · Coletivo'] }
+            { id: 'pt-subst-comum-proprio', nome: 'Comum e próprio' },
+            { id: 'pt-subst-concreto-abstrato', nome: 'Concreto e abstrato' },
+            { id: 'pt-subst-simples-composto', nome: 'Simples e composto' },
+            { id: 'pt-subst-primitivo-derivado', nome: 'Primitivo e derivado' },
+            { id: 'pt-subst-coletivo', nome: 'Coletivos' }
           ] },
           { id: 'pt-subst-genero', nome: 'Gênero', filhos: [
             { id: 'pt-subst-biformes', nome: 'Biformes', filhos: [
-              { id: 'pt-subst-biforme-regular', nome: 'Flexão regular', temas: ['Substantivo · Biforme regular'] },
-              { id: 'pt-subst-heteronimos', nome: 'Heterônimos', temas: ['Substantivo · Heterônimos'] }
+              { id: 'pt-subst-biforme-regular', nome: 'Flexão regular' },
+              { id: 'pt-subst-heteronimos', nome: 'Heterônimos' }
             ] },
             { id: 'pt-subst-uniformes', nome: 'Uniformes', filhos: [
-              { id: 'pt-subst-comum-dois', nome: 'Comum de dois gêneros', temas: ['Substantivo · Comum de dois gêneros'] },
-              { id: 'pt-subst-sobrecomum', nome: 'Sobrecomum', temas: ['Substantivo · Sobrecomum'] },
-              { id: 'pt-subst-epiceno', nome: 'Epiceno', temas: ['Substantivo · Epiceno'] }
+              { id: 'pt-subst-comum-dois', nome: 'Comum de dois gêneros' },
+              { id: 'pt-subst-sobrecomum', nome: 'Sobrecomum' },
+              { id: 'pt-subst-epiceno', nome: 'Epiceno' }
             ] }
           ] },
           { id: 'pt-subst-numero', nome: 'Número', filhos: [
-            { id: 'pt-subst-plural-regular', nome: 'Plural regular e terminações', temas: ['Substantivo · Plural regular'] },
-            { id: 'pt-subst-plural-ao', nome: 'Plurais em -ão', temas: ['Substantivo · Plural em -ão'] },
-            { id: 'pt-subst-plural-composto', nome: 'Plural dos compostos', temas: ['Substantivo · Plural dos compostos'] },
-            { id: 'pt-subst-invariaveis', nome: 'Invariáveis e plural obrigatório', temas: ['Substantivo · Invariáveis e plural obrigatório'] }
+            { id: 'pt-subst-plural-regular', nome: 'Plural regular e terminações' },
+            { id: 'pt-subst-plural-ao', nome: 'Plurais em -ão' },
+            { id: 'pt-subst-plural-composto', nome: 'Plural dos compostos' },
+            { id: 'pt-subst-invariaveis', nome: 'Invariáveis e plural obrigatório' }
           ] },
           { id: 'pt-subst-grau', nome: 'Grau', filhos: [
-            { id: 'pt-subst-aumentativo', nome: 'Aumentativo', temas: ['Substantivo · Aumentativo'] },
-            { id: 'pt-subst-diminutivo', nome: 'Diminutivo', temas: ['Substantivo · Diminutivo'] }
+            { id: 'pt-subst-aumentativo', nome: 'Aumentativo' },
+            { id: 'pt-subst-diminutivo', nome: 'Diminutivo' }
           ] },
-          { id: 'pt-subst-substantivacao', nome: 'Substantivação', temas: ['Substantivo · Substantivação'] }
+          { id: 'pt-subst-substantivacao', nome: 'Substantivação' }
         ] },
         { id: 'pt-classe-adjetivo', nome: 'Adjetivo', temas: ['Adjetivo'], filhos: [
           { id: 'pt-adj-classificacao', nome: 'Classificação', filhos: [
-            { id: 'pt-adj-simples-composto', nome: 'Simples e composto', temas: ['Adjetivo · Simples e composto'] },
-            { id: 'pt-adj-primitivo-derivado', nome: 'Primitivo e derivado', temas: ['Adjetivo · Primitivo e derivado'] },
-            { id: 'pt-adj-patrio', nome: 'Pátrio', temas: ['Adjetivo · Pátrio'] },
-            { id: 'pt-adj-explicativo-restritivo', nome: 'Explicativo e restritivo', temas: ['Adjetivo · Explicativo e restritivo'] }
+            { id: 'pt-adj-simples-composto', nome: 'Simples e composto' },
+            { id: 'pt-adj-primitivo-derivado', nome: 'Primitivo e derivado' },
+            { id: 'pt-adj-patrio', nome: 'Pátrio' },
+            { id: 'pt-adj-explicativo-restritivo', nome: 'Explicativo e restritivo' }
           ] },
           { id: 'pt-adj-genero', nome: 'Gênero', filhos: [
-            { id: 'pt-adj-biforme-uniforme', nome: 'Biformes e uniformes', temas: ['Adjetivo · Biformes e uniformes'] }
+            { id: 'pt-adj-biforme-uniforme', nome: 'Biformes e uniformes' }
           ] },
           { id: 'pt-adj-numero', nome: 'Número', filhos: [
-            { id: 'pt-adj-plural', nome: 'Plural dos adjetivos', temas: ['Adjetivo · Plural'] },
-            { id: 'pt-adj-composto', nome: 'Plural dos adjetivos compostos', temas: ['Adjetivo · Plural composto'] }
+            { id: 'pt-adj-plural', nome: 'Plural dos adjetivos' },
+            { id: 'pt-adj-composto', nome: 'Plural dos adjetivos compostos' }
           ] },
           { id: 'pt-adj-grau', nome: 'Grau', filhos: [
-            { id: 'pt-adj-comparativo', nome: 'Comparativo', temas: ['Adjetivo · Comparativo'] },
-          { id: 'pt-adj-superlativo', nome: 'Superlativo', temas: ['Adjetivo · Superlativo'], filhos: [
-            { id: 'pt-adj-superlativo-analitico', nome: 'Analítico', temas: ['Adjetivo · Superlativo analítico'] },
-            { id: 'pt-adj-superlativo-sintetico', nome: 'Sintético', temas: ['Adjetivo · Superlativo sintético'] }
-          ] }
+            { id: 'pt-adj-comparativo', nome: 'Comparativo' },
+            { id: 'pt-adj-superlativo', nome: 'Superlativo', filhos: [
+              { id: 'pt-adj-superlativo-analitico', nome: 'Analítico' },
+              { id: 'pt-adj-superlativo-sintetico', nome: 'Sintético' }
+            ] }
           ] },
-          { id: 'pt-adj-locucao', nome: 'Locução adjetiva', temas: ['Adjetivo · Locução adjetiva'] },
-          { id: 'pt-adj-posicao', nome: 'Posição e sentido', temas: ['Adjetivo · Posição e sentido'] }
+          { id: 'pt-adj-locucao', nome: 'Locução adjetiva' },
+          { id: 'pt-adj-posicao', nome: 'Posição e sentido' }
         ] },
         { id: 'pt-classe-artigo', nome: 'Artigo', temas: ['Artigo'], filhos: [
-          { id: 'pt-artigo-tipos', nome: 'Definido e indefinido', temas: ['Artigo · Definido e indefinido'] },
-          { id: 'pt-artigo-substantivacao', nome: 'Substantivação', temas: ['Artigo · Substantivação'] },
-          { id: 'pt-artigo-contracoes', nome: 'Combinação e contração', temas: ['Artigo · Combinação e contração'] },
-          { id: 'pt-artigo-emprego', nome: 'Emprego, omissão e mudança de sentido', temas: ['Artigo · Emprego e omissão'] }
+          { id: 'pt-artigo-tipos', nome: 'Definido e indefinido' },
+          { id: 'pt-artigo-substantivacao', nome: 'Substantivação' },
+          { id: 'pt-artigo-contracoes', nome: 'Combinação e contração' },
+          { id: 'pt-artigo-emprego', nome: 'Emprego, omissão e mudança de sentido' }
         ] },
         { id: 'pt-classe-numeral', nome: 'Numeral', temas: ['Numeral'], filhos: [
-          { id: 'pt-numeral-cardinal', nome: 'Cardinal', temas: ['Numeral · Cardinal'] },
-          { id: 'pt-numeral-ordinal', nome: 'Ordinal', temas: ['Numeral · Ordinal'] },
-          { id: 'pt-numeral-multiplicativo', nome: 'Multiplicativo', temas: ['Numeral · Multiplicativo'] },
-          { id: 'pt-numeral-fracionario', nome: 'Fracionário', temas: ['Numeral · Fracionário'] },
-          { id: 'pt-numeral-coletivo', nome: 'Coletivo', temas: ['Numeral · Coletivo'] },
-          { id: 'pt-numeral-flexao', nome: 'Flexão e leitura', temas: ['Numeral · Flexão e leitura'] }
+          { id: 'pt-numeral-cardinal', nome: 'Cardinal' },
+          { id: 'pt-numeral-ordinal', nome: 'Ordinal' },
+          { id: 'pt-numeral-multiplicativo', nome: 'Multiplicativo' },
+          { id: 'pt-numeral-fracionario', nome: 'Fracionário' },
+          { id: 'pt-numeral-coletivo', nome: 'Coletivo' },
+          { id: 'pt-numeral-flexao', nome: 'Flexão e leitura' }
         ] },
         { id: 'pt-classe-pronome', nome: 'Pronome', temas: ['Pronome'], filhos: [
-          { id: 'pt-pronome-pessoal', nome: 'Pessoal', temas: ['Pronome · Pessoal'], filhos: [
-            { id: 'pt-pronome-reto', nome: 'Reto', temas: ['Pronome · Pessoal reto'] },
-            { id: 'pt-pronome-obl-atonos', nome: 'Oblíquo átono', temas: ['Pronome · Oblíquo átono'] },
-            { id: 'pt-pronome-obl-tonicos', nome: 'Oblíquo tônico', temas: ['Pronome · Oblíquo tônico'] },
-            { id: 'pt-pronome-reflexivo', nome: 'Reflexivo', temas: ['Pronome · Reflexivo'] },
-            { id: 'pt-pronome-tratamento', nome: 'Tratamento', temas: ['Pronome · Tratamento'] }
+          { id: 'pt-pronome-pessoal', nome: 'Pessoal', filhos: [
+            { id: 'pt-pronome-reto', nome: 'Reto' },
+            { id: 'pt-pronome-obl-atonos', nome: 'Oblíquo átono' },
+            { id: 'pt-pronome-obl-tonicos', nome: 'Oblíquo tônico' },
+            { id: 'pt-pronome-reflexivo', nome: 'Reflexivo' },
+            { id: 'pt-pronome-tratamento', nome: 'Tratamento' }
           ] },
-          { id: 'pt-pronome-possessivo', nome: 'Possessivo', temas: ['Pronome · Possessivo'] },
-          { id: 'pt-pronome-demonstrativo', nome: 'Demonstrativo', temas: ['Pronome · Demonstrativo'] },
-          { id: 'pt-pronome-indefinido', nome: 'Indefinido', temas: ['Pronome · Indefinido'] },
-          { id: 'pt-pronome-interrogativo', nome: 'Interrogativo', temas: ['Pronome · Interrogativo'] },
-          { id: 'pt-pronome-relativo', nome: 'Relativo', temas: ['Pronome · Relativo'] }
+          { id: 'pt-pronome-possessivo', nome: 'Possessivo' },
+          { id: 'pt-pronome-demonstrativo', nome: 'Demonstrativo' },
+          { id: 'pt-pronome-indefinido', nome: 'Indefinido' },
+          { id: 'pt-pronome-interrogativo', nome: 'Interrogativo' },
+          { id: 'pt-pronome-relativo', nome: 'Relativo' }
         ] },
         { id: 'pt-classe-verbo', nome: 'Verbo', temas: ['Verbo', 'Verbos', 'Tempos e modos verbais', 'Vozes verbais'], filhos: [
-          { id: 'pt-verbo-estrutura', nome: 'Estrutura', temas: ['Verbo · Estrutura'] },
-          { id: 'pt-verbo-classificacao', nome: 'Classificação', temas: ['Verbo · Classificação'] },
-          { id: 'pt-verbo-flexoes', nome: 'Flexões', temas: ['Verbo · Flexões'] },
-          { id: 'pt-verbo-modos', nome: 'Modos', temas: ['Verbo · Modos'] },
-          { id: 'pt-verbo-tempos', nome: 'Tempos', temas: ['Verbo · Tempos'] },
-          { id: 'pt-verbo-formas-nominais', nome: 'Formas nominais', temas: ['Verbo · Formas nominais'] },
-          { id: 'pt-verbo-vozes', nome: 'Vozes', temas: ['Verbo · Vozes'] },
-          { id: 'pt-verbo-locucoes', nome: 'Locuções verbais', temas: ['Verbo · Locuções verbais'] },
-          { id: 'pt-verbo-transitividade', nome: 'Transitividade', temas: ['Verbo · Transitividade'] },
-          { id: 'pt-verbo-especiais', nome: 'Verbos especiais', temas: ['Verbo · Verbos especiais'] },
-          { id: 'pt-verbo-concordancia', nome: 'Sintaxe e concordância', temas: ['Verbo · Sintaxe e concordância'] }
+          { id: 'pt-verbo-estrutura', nome: 'Estrutura' },
+          { id: 'pt-verbo-classificacao', nome: 'Classificação' },
+          { id: 'pt-verbo-flexoes', nome: 'Flexões' },
+          { id: 'pt-verbo-modos', nome: 'Modos' },
+          { id: 'pt-verbo-tempos', nome: 'Tempos' },
+          { id: 'pt-verbo-formas-nominais', nome: 'Formas nominais' },
+          { id: 'pt-verbo-vozes', nome: 'Vozes' },
+          { id: 'pt-verbo-locucoes', nome: 'Locuções verbais' },
+          { id: 'pt-verbo-transitividade', nome: 'Transitividade' },
+          { id: 'pt-verbo-especiais', nome: 'Verbos especiais' },
+          { id: 'pt-verbo-concordancia', nome: 'Sintaxe e concordância' }
         ] }
       ] },
       { id: 'pt-morfologia-invariaveis', nome: 'Palavras invariáveis', filhos: [
         { id: 'pt-classe-adverbio', nome: 'Advérbio', temas: ['Advérbio'], filhos: [
-          { id: 'pt-adverbio-circunstancias', nome: 'Tipos e circunstâncias', temas: ['Advérbio · Tipos'] },
-          { id: 'pt-adverbio-interrogativos', nome: 'Interrogativos', temas: ['Advérbio · Interrogativos'] },
-          { id: 'pt-adverbio-locucao', nome: 'Locução adverbial', temas: ['Advérbio · Locução adverbial'] },
-          { id: 'pt-adverbio-mente', nome: 'Formação em -mente', temas: ['Advérbio · Formação em -mente'] },
-          { id: 'pt-adverbio-grau', nome: 'Grau', temas: ['Advérbio · Grau'] },
-          { id: 'pt-adverbio-distincao', nome: 'Advérbio e palavras variáveis', temas: ['Advérbio · Distinções'] }
+          { id: 'pt-adverbio-circunstancias', nome: 'Tipos e circunstâncias' },
+          { id: 'pt-adverbio-interrogativos', nome: 'Interrogativos' },
+          { id: 'pt-adverbio-locucao', nome: 'Locução adverbial' },
+          { id: 'pt-adverbio-mente', nome: 'Formação em -mente' },
+          { id: 'pt-adverbio-grau', nome: 'Grau' },
+          { id: 'pt-adverbio-distincao', nome: 'Advérbio e palavras variáveis' }
         ] },
         { id: 'pt-classe-preposicao', nome: 'Preposição', temas: ['Preposição'], filhos: [
-          { id: 'pt-preposicao-tipos', nome: 'Essenciais e acidentais', temas: ['Preposição · Tipos'] },
-          { id: 'pt-preposicao-locucao', nome: 'Locução prepositiva', temas: ['Preposição · Locuções'] },
-          { id: 'pt-preposicao-combinacao', nome: 'Combinação e contração', temas: ['Preposição · Combinação e contração'] },
-          { id: 'pt-preposicao-sentidos', nome: 'Relações de sentido', temas: ['Preposição · Relações de sentido'] },
-          { id: 'pt-preposicao-expressoes', nome: 'Expressões que confundem', temas: ['Preposição · Expressões'] }
+          { id: 'pt-preposicao-tipos', nome: 'Essenciais e acidentais' },
+          { id: 'pt-preposicao-locucao', nome: 'Locução prepositiva' },
+          { id: 'pt-preposicao-combinacao', nome: 'Combinação e contração' },
+          { id: 'pt-preposicao-sentidos', nome: 'Relações de sentido' },
+          { id: 'pt-preposicao-expressoes', nome: 'Expressões que confundem' }
         ] },
         { id: 'pt-classe-conjuncao', nome: 'Conjunção', temas: ['Conjunção'], filhos: [
-          { id: 'pt-conjuncao-aditiva', nome: 'Aditiva', temas: ['Conjunção · Aditiva'] },
-          { id: 'pt-conjuncao-adversativa', nome: 'Adversativa', temas: ['Conjunção · Adversativa'] },
-          { id: 'pt-conjuncao-alternativa', nome: 'Alternativa', temas: ['Conjunção · Alternativa'] },
-          { id: 'pt-conjuncao-conclusiva', nome: 'Conclusiva', temas: ['Conjunção · Conclusiva'] },
-          { id: 'pt-conjuncao-explicativa', nome: 'Explicativa', temas: ['Conjunção · Explicativa'] },
-          { id: 'pt-conjuncao-integrante', nome: 'Subordinativa integrante', temas: ['Conjunção · Integrante'] },
-          { id: 'pt-conjuncao-causal', nome: 'Causal', temas: ['Conjunção · Causal'] },
-          { id: 'pt-conjuncao-comparativa', nome: 'Comparativa', temas: ['Conjunção · Comparativa'] },
-          { id: 'pt-conjuncao-concessiva', nome: 'Concessiva', temas: ['Conjunção · Concessiva'] },
-          { id: 'pt-conjuncao-condicional', nome: 'Condicional', temas: ['Conjunção · Condicional'] },
-          { id: 'pt-conjuncao-conformativa', nome: 'Conformativa', temas: ['Conjunção · Conformativa'] },
-          { id: 'pt-conjuncao-consecutiva', nome: 'Consecutiva', temas: ['Conjunção · Consecutiva'] },
-          { id: 'pt-conjuncao-final', nome: 'Final', temas: ['Conjunção · Final'] },
-          { id: 'pt-conjuncao-proporcional', nome: 'Proporcional', temas: ['Conjunção · Proporcional'] },
-          { id: 'pt-conjuncao-temporal', nome: 'Temporal', temas: ['Conjunção · Temporal'] }
+          { id: 'pt-conjuncao-aditiva', nome: 'Aditiva' },
+          { id: 'pt-conjuncao-adversativa', nome: 'Adversativa' },
+          { id: 'pt-conjuncao-alternativa', nome: 'Alternativa' },
+          { id: 'pt-conjuncao-conclusiva', nome: 'Conclusiva' },
+          { id: 'pt-conjuncao-explicativa', nome: 'Explicativa' },
+          { id: 'pt-conjuncao-integrante', nome: 'Subordinativa integrante' },
+          { id: 'pt-conjuncao-causal', nome: 'Causal' },
+          { id: 'pt-conjuncao-comparativa', nome: 'Comparativa' },
+          { id: 'pt-conjuncao-concessiva', nome: 'Concessiva' },
+          { id: 'pt-conjuncao-condicional', nome: 'Condicional' },
+          { id: 'pt-conjuncao-conformativa', nome: 'Conformativa' },
+          { id: 'pt-conjuncao-consecutiva', nome: 'Consecutiva' },
+          { id: 'pt-conjuncao-final', nome: 'Final' },
+          { id: 'pt-conjuncao-proporcional', nome: 'Proporcional' },
+          { id: 'pt-conjuncao-temporal', nome: 'Temporal' }
         ] },
         { id: 'pt-classe-interjeicao', nome: 'Interjeição', temas: ['Interjeição'], filhos: [
-          { id: 'pt-interjeicao-valores', nome: 'Valores e sentidos', temas: ['Interjeição · Valores'] },
-          { id: 'pt-interjeicao-locucao', nome: 'Locução interjetiva', temas: ['Interjeição · Locução'] },
-          { id: 'pt-interjeicao-contexto', nome: 'Uso pelo contexto', temas: ['Interjeição · Contexto'] },
-          { id: 'pt-interjeicao-outras-classes', nome: 'Interjeição e outras classes', temas: ['Interjeição · Outras classes'] }
+          { id: 'pt-interjeicao-valores', nome: 'Valores e sentidos' },
+          { id: 'pt-interjeicao-locucao', nome: 'Locução interjetiva' },
+          { id: 'pt-interjeicao-contexto', nome: 'Uso pelo contexto' },
+          { id: 'pt-interjeicao-outras-classes', nome: 'Interjeição e outras classes' }
         ] }
       ] }
     ] }
   ] },
   { id: 'pt-sintaxe', nome: 'Sintaxe', filhos: [
-    { id: 'pt-sintaxe-termos', nome: 'Termos da Oração', temas: ['Termos da oração', 'Sintaxe'], filhos: [
+    { id: 'pt-sintaxe-termos', nome: 'Termos da oração', temas: ['Termos da oração', 'Sintaxe'], filhos: [
       { id: 'pt-sintaxe-essenciais', nome: 'Termos essenciais' },
-      { id: 'pt-sintaxe-integrantes', nome: 'Termos integrantes', temas: ['Funções do “se”'] },
+      { id: 'pt-sintaxe-integrantes', nome: 'Termos integrantes' },
       { id: 'pt-sintaxe-acessorios', nome: 'Termos acessórios' },
-      { id: 'pt-sintaxe-colocacao', nome: 'Colocação pronominal', temas: ['Colocação pronominal'] }
+      { id: 'pt-sintaxe-funcoes-que-se', nome: 'Funções do “que” e do “se”', temas: ['Funções do “se”'] }
     ] },
     { id: 'pt-sintaxe-periodo', nome: 'Período composto', filhos: [
-      { id: 'pt-sintaxe-coordenacao', nome: 'Coordenação', temas: ['Orações coordenadas'] },
-      { id: 'pt-sintaxe-subordinacao', nome: 'Subordinação', temas: ['Orações subordinadas'] }
+      { id: 'pt-sintaxe-coordenacao', nome: 'Orações coordenadas', temas: ['Orações coordenadas'], filhos: [
+        { id: 'pt-coord-sind-1', nome: 'Sindéticas aditivas, adversativas e alternativas' },
+        { id: 'pt-coord-sind-2', nome: 'Sindéticas conclusivas e explicativas' },
+        { id: 'pt-coord-assindeticas', nome: 'Assindéticas' }
+      ] },
+      { id: 'pt-sintaxe-subordinacao', nome: 'Orações subordinadas', temas: ['Orações subordinadas'], filhos: [
+        { id: 'pt-sub-substantivas', nome: 'Substantivas', filhos: [
+          { id: 'pt-sub-subst-1', nome: 'Subjetiva e objetiva direta' },
+          { id: 'pt-sub-subst-2', nome: 'Objetiva indireta e completiva nominal' },
+          { id: 'pt-sub-subst-3', nome: 'Predicativa e apositiva' }
+        ] },
+        { id: 'pt-sub-adjetivas', nome: 'Adjetivas restritivas e explicativas' },
+        { id: 'pt-sub-adv-1', nome: 'Adverbiais causais, consecutivas e comparativas' },
+        { id: 'pt-sub-adv-2', nome: 'Adverbiais concessivas, condicionais e conformativas' },
+        { id: 'pt-sub-adv-3', nome: 'Adverbiais finais, proporcionais e temporais' },
+        { id: 'pt-sub-reduzidas', nome: 'Reduzidas (infinitivo, gerúndio, particípio)' }
+      ] }
     ] },
-    { id: 'pt-sintaxe-concordancia', nome: 'Concordância', temas: ['Concordância', 'Concordância verbal', 'Concordância nominal'] },
-    { id: 'pt-sintaxe-regencia', nome: 'Regência e crase', temas: ['Regência e crase', 'Regência', 'Crase'] },
-    { id: 'pt-sintaxe-pontuacao', nome: 'Pontuação', temas: ['Pontuação'] }
+    { id: 'pt-sintaxe-concordancia', nome: 'Concordância verbal e nominal', temas: ['Concordância', 'Concordância verbal', 'Concordância nominal'], filhos: [
+      { id: 'pt-conc-verbal-1', nome: 'Concordância verbal · sujeito simples e composto' },
+      { id: 'pt-conc-verbal-2', nome: 'Concordância verbal · sujeitos especiais' },
+      { id: 'pt-conc-nominal-1', nome: 'Concordância nominal · regra geral' },
+      { id: 'pt-conc-nominal-2', nome: 'Concordância nominal · casos especiais' }
+    ] },
+    { id: 'pt-sintaxe-regencia', nome: 'Regência verbal e nominal', temas: ['Regência e crase', 'Regência'], filhos: [
+      { id: 'pt-reg-verbal-1', nome: 'Regência verbal · verbos de regência única' },
+      { id: 'pt-reg-verbal-2', nome: 'Regência verbal · verbos com mais de uma regência' },
+      { id: 'pt-reg-nominal', nome: 'Regência nominal' }
+    ] },
+    { id: 'pt-sintaxe-crase', nome: 'Crase', temas: ['Crase'], filhos: [
+      { id: 'pt-crase-obrigatoria', nome: 'Ocorrência obrigatória' },
+      { id: 'pt-crase-facultativa', nome: 'Casos facultativos' },
+      { id: 'pt-crase-proibida', nome: 'Casos proibidos' },
+      { id: 'pt-crase-pronomes', nome: 'Diante de pronomes, horas e expressões' }
+    ] },
+    { id: 'pt-sintaxe-pontuacao', nome: 'Pontuação', temas: ['Pontuação'], filhos: [
+      { id: 'pt-pont-virgula', nome: 'Vírgula' },
+      { id: 'pt-pont-ponto-virgula', nome: 'Ponto e vírgula e dois-pontos' },
+      { id: 'pt-pont-travessao', nome: 'Travessão e parênteses' }
+    ] },
+    { id: 'pt-sintaxe-colocacao', nome: 'Colocação pronominal', temas: ['Colocação pronominal'], filhos: [
+      { id: 'pt-coloc-proclise', nome: 'Próclise' },
+      { id: 'pt-coloc-mesoclise', nome: 'Mesóclise' },
+      { id: 'pt-coloc-enclise', nome: 'Ênclise' }
+    ] }
   ] },
-  { id: 'pt-semantica', nome: 'Semântica', filhos: [
+  { id: 'pt-semantica', nome: 'Semântica e texto', filhos: [
     { id: 'pt-semantica-relacoes', nome: 'Relações de sentido', temas: ['Semântica'] },
     { id: 'pt-semantica-denotacao', nome: 'Denotação e conotação' },
     { id: 'pt-semantica-polissemia', nome: 'Polissemia e ambiguidade' },
-    { id: 'pt-semantica-texto', nome: 'Leitura e Organização do Texto', temas: ['Interpretação', 'Interpretação de texto', 'Coesão e conectivos', 'Referenciação', 'Reescrita', 'Tipologia textual'] },
-    { id: 'pt-semantica-generos', nome: 'Gêneros Textuais e Redação Oficial', temas: ['Redação oficial'] }
+    { id: 'pt-semantica-figuras', nome: 'Figuras de linguagem', temas: ['Figuras de linguagem'] },
+    { id: 'pt-semantica-interpretacao', nome: 'Interpretação de texto', temas: ['Interpretação', 'Interpretação de texto'], filhos: [
+      { id: 'pt-interp-ideia-central', nome: 'Ideia central e intenção comunicativa' },
+      { id: 'pt-interp-inferencia', nome: 'Inferência' },
+      { id: 'pt-interp-argumentacao', nome: 'Argumentação, tese e opinião do autor' }
+    ] },
+    { id: 'pt-semantica-coesao', nome: 'Coesão e conectivos', temas: ['Coesão e conectivos'], filhos: [
+      { id: 'pt-coesao-conectivos', nome: 'Conectivos e valor semântico' },
+      { id: 'pt-coesao-sequencial', nome: 'Coesão sequencial e progressão textual' }
+    ] },
+    { id: 'pt-semantica-referenciacao', nome: 'Referenciação', temas: ['Referenciação'], filhos: [
+      { id: 'pt-referenc-anafora', nome: 'Anáfora e catáfora' },
+      { id: 'pt-referenc-elipse', nome: 'Elipse' }
+    ] },
+    { id: 'pt-semantica-reescrita', nome: 'Reescrita e equivalência de sentido', temas: ['Reescrita'], filhos: [
+      { id: 'pt-reescrita-manutencao', nome: 'Manutenção de sentido e correção gramatical' },
+      { id: 'pt-reescrita-vozes', nome: 'Conversão de voz ativa e passiva' },
+      { id: 'pt-reescrita-discurso', nome: 'Discurso direto e indireto' },
+      { id: 'pt-reescrita-paralelismo', nome: 'Paralelismo sintático' }
+    ] },
+    { id: 'pt-semantica-tipologia', nome: 'Tipologia e gêneros textuais', temas: ['Tipologia textual'] },
+    { id: 'pt-semantica-redacao', nome: 'Redação oficial', temas: ['Redação oficial'], filhos: [
+      { id: 'pt-redacao-atributos', nome: 'Atributos' },
+      { id: 'pt-redacao-pronomes', nome: 'Pronomes de tratamento e vocativo' },
+      { id: 'pt-redacao-expedientes', nome: 'Expedientes, estrutura e fecho' }
+    ] }
+  ] },
+  { id: 'pt-ortografia', nome: 'Ortografia', temas: ['Ortografia'], filhos: [
+    { id: 'pt-orto-acentuacao', nome: 'Acentuação gráfica' },
+    { id: 'pt-orto-letras', nome: 'Emprego de letras' },
+    { id: 'pt-orto-hifen', nome: 'Hífen' },
+    { id: 'pt-orto-porque', nome: 'Por que, porque, por quê e porquê' }
   ] },
   { id: 'pt-estilistica', nome: 'Estilística', filhos: [
-    { id: 'pt-estilistica-figuras', nome: 'Figuras de linguagem', temas: ['Figuras de linguagem'] },
     { id: 'pt-estilistica-vicios', nome: 'Vícios de linguagem' },
     { id: 'pt-estilistica-funcoes', nome: 'Funções da linguagem' }
   ] }
@@ -1420,78 +1488,176 @@ const TAXONOMIA_PT = [
 const TAXONOMIA_CTB = [{ id: 'ctb-root', nome: 'Código de Trânsito Brasileiro · CTB (Lei 9.503/97)', filhos: [
   { id: 'ctb-base', nome: '1. Base e organização do sistema', filhos: [
     { id: 'ctb-cap1', nome: 'Cap. I · Disposições preliminares (arts. 1º–4º)', temas: ['Disposições preliminares'] },
-    { id: 'ctb-cap2', nome: 'Cap. II · Sistema Nacional de Trânsito (arts. 5º–25)', temas: ['Sistema Nacional de Trânsito'], filhos: [
+    { id: 'ctb-cap2', nome: 'Cap. II · Sistema Nacional de Trânsito (arts. 5º–25-A)', temas: ['Sistema Nacional de Trânsito'], filhos: [
       { id: 'ctb-snt-normativos', nome: 'Órgãos normativos · CONTRAN, CETRAN, CONTRANDIFE', temas: ['Órgãos normativos'] },
       { id: 'ctb-snt-executivos', nome: 'Órgãos executivos · SENATRAN, DETRAN, DNIT, DER e municipais', temas: ['Órgãos executivos'] },
-      { id: 'ctb-snt-fiscalizadores', nome: 'Órgãos fiscalizadores e recursais · PRF, PM, JARI', temas: ['Órgãos fiscalizadores e recursais'] }
+      { id: 'ctb-snt-fiscalizadores', nome: 'Fiscalização e recursos · PRF, polícias e JARI', temas: ['Órgãos fiscalizadores e recursais'] }
     ] }
   ] },
   { id: 'ctb-regras', nome: '2. Regras de circulação, usuários e educação', filhos: [
     { id: 'ctb-cap3', nome: 'Cap. III · Normas gerais de circulação e conduta (arts. 26–67)', temas: ['Normas de circulação'], filhos: [
       { id: 'ctb-preferencia', nome: 'Preferência e cruzamentos' },
       { id: 'ctb-ultrapassagem', nome: 'Ultrapassagem' },
+      { id: 'ctb-mudanca-direcao', nome: 'Mudança de direção, conversões e uso das vias' },
       { id: 'ctb-luzes-buzina', nome: 'Luzes e buzina' },
+      { id: 'ctb-parada-estacionamento', nome: 'Parada e estacionamento' },
       { id: 'ctb-vias-velocidade', nome: 'Classificação das vias' },
       { id: 'ctb-velocidade', nome: 'Velocidade', temas: ['Velocidade'] },
       { id: 'ctb-acidentes', nome: 'Acidentes e deveres dos condutores', temas: ['Acidentes'] }
     ] },
-    { id: 'ctb-cap3a', nome: 'Cap. III-A · Motoristas profissionais (arts. 67-A–67-E)' },
-    { id: 'ctb-cap4', nome: 'Cap. IV · Pedestres e veículos não motorizados (arts. 68–71)', filhos: [
-      { id: 'ctb-pedestres-ciclistas', nome: 'Pedestres e ciclistas', temas: ['Pedestres e ciclistas'] },
-      { id: 'ctb-seguranca-pedestres', nome: 'Segurança e preferência dos pedestres', temas: ['Pedestres e segurança'] }
+    { id: 'ctb-cap3a', nome: 'Cap. III-A · Motoristas profissionais (arts. 67-A–67-E)', filhos: [
+      { id: 'ctb-mp-tempo', nome: 'Tempo de direção' },
+      { id: 'ctb-mp-intervalos', nome: 'Intervalos e períodos de descanso' },
+      { id: 'ctb-mp-controle', nome: 'Controle e fiscalização' }
     ] },
-    { id: 'ctb-cap5', nome: 'Cap. V · Do cidadão (arts. 72–73)' },
+    { id: 'ctb-cap4', nome: 'Cap. IV · Pedestres e veículos não motorizados (arts. 68–71)', filhos: [
+      { id: 'ctb-pedestres-circulacao', nome: 'Circulação de pedestres' },
+      { id: 'ctb-seguranca-pedestres', nome: 'Faixas e preferência de passagem', temas: ['Pedestres e segurança'] },
+      { id: 'ctb-pedestres-ciclistas', nome: 'Bicicletas e veículos não motorizados', temas: ['Pedestres e ciclistas'] }
+    ] },
+    { id: 'ctb-cap5', nome: 'Cap. V · Do cidadão (arts. 72–73)', filhos: [
+      { id: 'ctb-cidadao-informacao', nome: 'Direito à informação sobre trânsito e sinalização' },
+      { id: 'ctb-cidadao-solicitacoes', nome: 'Solicitações aos órgãos e entidades de trânsito' }
+    ] },
     { id: 'ctb-cap6', nome: 'Cap. VI · Educação para o trânsito (arts. 74–79)', temas: ['Educação para o trânsito'] }
   ] },
   { id: 'ctb-sinalizacao', nome: '3. Sinalização e engenharia', filhos: [
-    { id: 'ctb-cap7', nome: 'Cap. VII · Sinalização de trânsito (arts. 80–90)', temas: ['Sinalização'] },
+    { id: 'ctb-cap7', nome: 'Cap. VII · Sinalização de trânsito (arts. 80–90)', temas: ['Sinalização'], filhos: [
+      { id: 'ctb-sinais-dispositivos', nome: 'Sinais e dispositivos de sinalização' },
+      { id: 'ctb-ordem-prevalencia', nome: 'Ordem de prevalência' }
+    ] },
     { id: 'ctb-cap8', nome: 'Cap. VIII · Engenharia, operação, fiscalização e policiamento (arts. 91–95)', filhos: [
-      { id: 'ctb-pericia-acidentes', nome: 'Perícia de acidentes', temas: ['Perícia de acidentes'] }
+      { id: 'ctb-planejamento-viario', nome: 'Planejamento e projetos viários' },
+      { id: 'ctb-operacao-controle', nome: 'Operação e controle do trânsito' },
+      { id: 'ctb-obras-eventos', nome: 'Obras e eventos na via' },
+      { id: 'ctb-pericia-acidentes', nome: 'Fiscalização, policiamento e perícia de sinistros', temas: ['Perícia de acidentes'] }
     ] }
   ] },
   { id: 'ctb-veiculos', nome: '4. Veículos e documentação', temas: ['Registro e licenciamento'], filhos: [
-    { id: 'ctb-cap9', nome: 'Cap. IX · Veículos (arts. 96–117)', filhos: [
-      { id: 'ctb-veiculos-classificacao', nome: 'Classificação, segurança e dimensões', temas: ['Veículos'] }
+    { id: 'ctb-cap9', nome: 'Cap. IX · Veículos (arts. 96–117)', temas: ['Veículos'], filhos: [
+      { id: 'ctb-veic-classificacao', nome: 'Classificação dos veículos' },
+      { id: 'ctb-veic-dimensoes', nome: 'Características, dimensões e pesos' },
+      { id: 'ctb-veic-equipamentos', nome: 'Equipamentos obrigatórios e segurança' },
+      { id: 'ctb-veic-inspecao', nome: 'Alterações e inspeção veicular' },
+      { id: 'ctb-veic-identificacao', nome: 'Identificação e placas' }
     ] },
-    { id: 'ctb-cap10', nome: 'Cap. X · Veículos em circulação internacional (arts. 118–119)' },
-    { id: 'ctb-cap11', nome: 'Cap. XI · Registro de veículos (arts. 120–129-B)', temas: ['Registro de veículos'] },
-    { id: 'ctb-cap12', nome: 'Cap. XII · Licenciamento (arts. 130–135)', temas: ['Licenciamento'] }
+    { id: 'ctb-cap10', nome: 'Cap. X · Veículos em circulação internacional (arts. 118–119)', filhos: [
+      { id: 'ctb-veic-exterior', nome: 'Veículos registrados no exterior' },
+      { id: 'ctb-veic-requisitos-brasil', nome: 'Requisitos para circulação no Brasil' }
+    ] },
+    { id: 'ctb-cap11', nome: 'Cap. XI · Registro de veículos (arts. 120–129-B)', temas: ['Registro de veículos'], filhos: [
+      { id: 'ctb-registro-certificado', nome: 'Registro e Certificado de Registro' },
+      { id: 'ctb-transferencia', nome: 'Transferência de propriedade' },
+      { id: 'ctb-baixa-cadastral', nome: 'Baixa e alterações cadastrais' }
+    ] },
+    { id: 'ctb-cap12', nome: 'Cap. XII · Licenciamento (arts. 130–135)', temas: ['Licenciamento'], filhos: [
+      { id: 'ctb-licenciamento-anual', nome: 'Licenciamento anual' },
+      { id: 'ctb-certificado-licenciamento', nome: 'Certificado de Licenciamento' },
+      { id: 'ctb-comunicacao-venda', nome: 'Comunicação de venda' }
+    ] }
   ] },
   { id: 'ctb-habilitacao', nome: '5. Condução especial e habilitação', filhos: [
-    { id: 'ctb-cap13', nome: 'Cap. XIII · Condução de escolares (arts. 136–139)', temas: ['Condução de escolares'] },
-    { id: 'ctb-cap13a', nome: 'Cap. XIII-A · Moto-frete (arts. 139-A–139-B)', temas: ['Moto-frete'] },
+    { id: 'ctb-cap13', nome: 'Cap. XIII · Condução de escolares (arts. 136–139)', temas: ['Condução de escolares'], filhos: [
+      { id: 'ctb-escolar-veiculo', nome: 'Requisitos do veículo' },
+      { id: 'ctb-escolar-condutor', nome: 'Requisitos do condutor e autorização' }
+    ] },
+    { id: 'ctb-cap13a', nome: 'Cap. XIII-A · Moto-frete (arts. 139-A–139-B)', temas: ['Moto-frete'], filhos: [
+      { id: 'ctb-motofrete-moto', nome: 'Requisitos da motocicleta e dos equipamentos' },
+      { id: 'ctb-motofrete-condutor', nome: 'Requisitos do condutor' }
+    ] },
     { id: 'ctb-cap14', nome: 'Cap. XIV · Habilitação (arts. 140–160)', temas: ['Habilitação'], filhos: [
+      { id: 'ctb-habilitacao-exames', nome: 'Requisitos, exames e formação' },
       { id: 'ctb-categorias', nome: 'Categorias A–E e ACC', temas: ['Categorias e requisitos'] },
       { id: 'ctb-ppd', nome: 'Permissão para Dirigir · PPD', temas: ['PPD'] },
-      { id: 'ctb-renovacao', nome: 'CNH e renovação', temas: ['Renovação da CNH'] }
+      { id: 'ctb-renovacao', nome: 'Renovação e exame toxicológico', temas: ['Renovação da CNH'] },
+      { id: 'ctb-suspensao-cassacao', nome: 'Suspensão, cassação e documentos de habilitação' }
     ] }
   ] },
   { id: 'ctb-fiscalizacao', nome: '6. Fiscalização, infrações e processo administrativo', temas: ['Penalidades e medidas administrativas'], filhos: [
     { id: 'ctb-cap15', nome: 'Cap. XV · Infrações (arts. 161–255)', temas: ['Infrações'], filhos: [
-      { id: 'ctb-infr-leve', nome: 'Leves' },
-      { id: 'ctb-infr-media', nome: 'Médias', temas: ['Infrações médias'] },
-      { id: 'ctb-infr-grave', nome: 'Graves', temas: ['Infrações graves'] },
-      { id: 'ctb-infr-gravissima', nome: 'Gravíssimas', temas: ['Infrações gravíssimas'] },
-      { id: 'ctb-infr-acidentes', nome: 'Infrações em acidentes', temas: ['Infrações em acidentes'] }
+      { id: 'ctb-infr-leve', nome: 'Infrações leves', temas: ['Infrações leves'] },
+      { id: 'ctb-infr-media', nome: 'Infrações médias', temas: ['Infrações médias'] },
+      { id: 'ctb-infr-grave', nome: 'Infrações graves', temas: ['Infrações graves'] },
+      { id: 'ctb-infr-gravissima', nome: 'Infrações gravíssimas', temas: ['Infrações gravíssimas'] },
+      { id: 'ctb-infr-sinistros', nome: 'Infrações relacionadas a sinistros', temas: ['Infrações em acidentes'] }
     ] },
-    { id: 'ctb-cap16', nome: 'Cap. XVI · Penalidades (arts. 256–268)', temas: ['Penalidades', 'Pontuação e suspensão', 'Suspensão, cassação e reciclagem'] },
-    { id: 'ctb-cap17', nome: 'Cap. XVII · Medidas administrativas (arts. 269–279)', temas: ['Medidas administrativas', 'Remoção em acidentes'] },
+    { id: 'ctb-cap16', nome: 'Cap. XVI · Penalidades (arts. 256–268)', temas: ['Penalidades'], filhos: [
+      { id: 'ctb-advertencia-multa', nome: 'Advertência e multa' },
+      { id: 'ctb-pontuacao-suspensao', nome: 'Pontuação e suspensão', temas: ['Pontuação e suspensão'] },
+      { id: 'ctb-cassacao-cnh-ppd', nome: 'Cassação da CNH e da PPD', temas: ['Suspensão, cassação e reciclagem'] },
+      { id: 'ctb-curso-reciclagem', nome: 'Curso de reciclagem' }
+    ] },
+    { id: 'ctb-cap17', nome: 'Cap. XVII · Medidas administrativas (arts. 269–279-A)', temas: ['Medidas administrativas'], filhos: [
+      { id: 'ctb-retencao-remocao', nome: 'Retenção e remoção de veículo', temas: ['Remoção em acidentes'] },
+      { id: 'ctb-recolhimentos', nome: 'Recolhimentos' },
+      { id: 'ctb-medidas-sinistros', nome: 'Medidas em sinistros' }
+    ] },
     { id: 'ctb-cap18', nome: 'Cap. XVIII · Processo administrativo (arts. 280–290)', temas: ['Processo administrativo'], filhos: [
-      { id: 'ctb-autuacao-defesa', nome: 'Autuação e defesa prévia', temas: ['Autuação e defesa prévia'] },
-      { id: 'ctb-pagamento-multa', nome: 'Pagamento de multas', temas: ['Pagamento de multas'] },
-      { id: 'ctb-recursos', nome: 'Recursos · JARI e CETRAN', temas: ['Recursos'] }
+      { id: 'ctb-auto-infracao', nome: 'Auto de infração e notificações' },
+      { id: 'ctb-defesa-autuacao', nome: 'Defesa da autuação', temas: ['Autuação e defesa prévia'] },
+      { id: 'ctb-jari-recursos', nome: 'JARI e recursos', temas: ['Recursos'] },
+      { id: 'ctb-prazos-julgamento', nome: 'Prazos e julgamento' },
+      { id: 'ctb-pagamento-multa', nome: 'Pagamento de multas', temas: ['Pagamento de multas'] }
     ] }
   ] },
   { id: 'ctb-penal', nome: '7. Esfera penal', filhos: [
-  { id: 'ctb-cap19', nome: 'Cap. XIX · Crimes de trânsito (arts. 291–312-B)', filhos: [
+    { id: 'ctb-cap19', nome: 'Cap. XIX · Crimes de trânsito (arts. 291–312-B)', filhos: [
       { id: 'ctb-crimes-gerais', nome: 'Disposições gerais' },
-      { id: 'ctb-crimes-especie', nome: 'Crimes em espécie', temas: ['Crimes de trânsito'] }
+      { id: 'ctb-crimes-especie', nome: 'Crimes em espécie', temas: ['Crimes de trânsito'] },
+      { id: 'ctb-crimes-penas', nome: 'Penas e medidas aplicáveis' },
+      { id: 'ctb-crimes-procedimentos', nome: 'Procedimentos e consequências penais' }
     ] }
   ] },
   { id: 'ctb-encerramento', nome: '8. Encerramento e anexos', filhos: [
-    { id: 'ctb-cap20', nome: 'Cap. XX · Disposições finais e transitórias (arts. 313–341)' },
-    { id: 'ctb-anexo1', nome: 'Anexo I · Conceitos e definições', temas: ['Conceitos do Anexo I'] },
-    { id: 'ctb-anexo2', nome: 'Anexo II · Sinalização de trânsito', temas: ['Sinalização · Anexo II'] }
+    { id: 'ctb-cap20', nome: 'Cap. XX · Disposições finais e transitórias (arts. 313–341)', filhos: [
+      { id: 'ctb-transicao', nome: 'Regras de transição e regulamentação' },
+      { id: 'ctb-destinacao-receitas', nome: 'Destinação de receitas e disposições finais' }
+    ] },
+    { id: 'ctb-anexo1', nome: 'Anexo I · Conceitos e definições', temas: ['Conceitos do Anexo I'], filhos: [
+      { id: 'ctb-anexo1-vias', nome: 'Vias e seus elementos', filhos: [
+        { id: 'ctb-via-pista-faixa', nome: 'Via, pista e faixa de trânsito' },
+        { id: 'ctb-acostamento-canteiro', nome: 'Acostamento, canteiro central e ilha' },
+        { id: 'ctb-faixa-dominio', nome: 'Faixa de domínio e faixa de pedestres' },
+        { id: 'ctb-intersecao-trevo', nome: 'Interseção, trevo e passagem de nível' }
+      ] },
+      { id: 'ctb-anexo1-classificacao-vias', nome: 'Classificação das vias', filhos: [
+        { id: 'ctb-via-urbana-rural', nome: 'Via urbana e via rural' },
+        { id: 'ctb-via-transito-rapido', nome: 'Via de trânsito rápido, arterial, coletora e local' },
+        { id: 'ctb-rodovia-estrada', nome: 'Rodovia e estrada' }
+      ] },
+      { id: 'ctb-anexo1-nao-motorizados', nome: 'Vias e espaços para não motorizados', filhos: [
+        { id: 'ctb-ciclovia-ciclofaixa', nome: 'Ciclovia e ciclofaixa' },
+        { id: 'ctb-calcada-passeio', nome: 'Calçada e passeio' }
+      ] },
+      { id: 'ctb-anexo1-veiculos', nome: 'Veículos', filhos: [
+        { id: 'ctb-veic-automotor-eletrico', nome: 'Veículo automotor, elétrico e de tração animal' },
+        { id: 'ctb-ciclomotor-moto', nome: 'Ciclomotor, motocicleta, motoneta e triciclo' },
+        { id: 'ctb-veic-carga-articulado', nome: 'Veículo de carga, articulado e conjugado' },
+        { id: 'ctb-veic-colecao-competicao', nome: 'Veículo de coleção, competição e de passageiros' }
+      ] },
+      { id: 'ctb-anexo1-pessoas', nome: 'Pessoas no trânsito', filhos: [
+        { id: 'ctb-condutor-pedestre', nome: 'Condutor e pedestre' },
+        { id: 'ctb-passageiro-ciclista', nome: 'Passageiro e operador de bicicleta' }
+      ] },
+      { id: 'ctb-anexo1-manobras', nome: 'Manobras e situações de trânsito', filhos: [
+        { id: 'ctb-parada-imobilizado', nome: 'Parada, estacionamento e imobilizado' },
+        { id: 'ctb-ultrapassagem-canalizacao', nome: 'Ultrapassagem e canalização de tráfego' }
+      ] }
+    ] },
+    { id: 'ctb-anexo2', nome: 'Anexo II · Sinalização de trânsito', temas: ['Sinalização · Anexo II'], filhos: [
+      { id: 'ctb-anexo2-vertical', nome: 'Sinalização vertical', filhos: [
+        { id: 'ctb-placas-regulamentacao', nome: 'Placas de regulamentação' },
+        { id: 'ctb-placas-advertencia', nome: 'Placas de advertência' },
+        { id: 'ctb-placas-indicacao', nome: 'Placas de indicação' }
+      ] },
+      { id: 'ctb-anexo2-horizontal', nome: 'Sinalização horizontal', filhos: [
+        { id: 'ctb-marcas-pavimento', nome: 'Marcas longitudinais, transversais e de canalização' },
+        { id: 'ctb-inscricoes-pavimento', nome: 'Inscrições e símbolos no pavimento' }
+      ] },
+      { id: 'ctb-anexo2-semaforica', nome: 'Sinalização semafórica' },
+      { id: 'ctb-anexo2-gestos', nome: 'Gestos do agente e do condutor' },
+      { id: 'ctb-anexo2-dispositivos', nome: 'Dispositivos auxiliares e luminosos' }
+    ] }
   ] }
 ]}];
 function percorrerTaxonomiaPt(nos = TAXONOMIA_PT, caminho = []) {

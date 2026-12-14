@@ -89,6 +89,7 @@ Aberto direto do disco (`file://`), o navegador bloqueia a leitura dos JSON. Par
 - `mecanica`: código da skill padroes-cebraspe (por exemplo `modal`, `numero`, `conceito`, `literal`).
 - `origem`: `banca` (padrão da banca), `reforco` (tema difícil ou errado), `facil` (tema votado fácil) ou `exemplo`.
 - Tudo é texto puro: nada de HTML dentro do JSON. Use aspas curvas “ ” dentro dos textos.
+- `dica`: mesma regra da Stamina (seção “Formato da questão objetiva”) — havendo macete já consagrado e conhecido (sigla, acrônimo), prefira-o a inventar um novo. Lista em `skills/macetes-consagrados.md`.
 
 | Matéria | slug | prefixo | Bloco |
 |---|---|---|---|
@@ -142,7 +143,7 @@ Aberto direto do disco (`file://`), o navegador bloqueia a leitura dos JSON. Par
 
 - **Arquivo:** `objetivas/<slug>.json`, com o slug de uma matéria do `indice.json`; o sincronizador recusa outro nome e grava a matéria a partir dele.
 - **Ids:** prefixo da tabela abaixo + número de 4 dígitos, na ordem em que foram escritas, nunca reutilizado.
-- **Explicação:** `texto`, `exemplos` (exatamente dois) e `dica` são obrigatórios; o sincronizador recusa o arquivo se faltar algum. O `texto` é um parágrafo só que ensina: a regra geral, a regra aplicada à frase da pergunta e, em uma ou duas frases, por que as alternativas que mais confundem não servem (sem listar letra por letra). Ele serve para quem acertou e para quem errou, então não comece com “Isso” nem com “Errou”: a tela põe essa linha. Os dois exemplos mostram a mesma regra em frases diferentes, de preferência do mundo da PRF, e podem trazer entre parênteses o teste que confirma a regra (“Isso convém”: subjetiva). A `dica` é o macete de uma linha.
+- **Explicação:** `texto`, `exemplos` (exatamente dois) e `dica` são obrigatórios; o sincronizador recusa o arquivo se faltar algum. O `texto` é um parágrafo só que ensina: a regra geral, a regra aplicada à frase da pergunta e, em uma ou duas frases, por que as alternativas que mais confundem não servem (sem listar letra por letra). Ele serve para quem acertou e para quem errou, então não comece com “Isso” nem com “Errou”: a tela põe essa linha. Os dois exemplos mostram a mesma regra em frases diferentes, de preferência do mundo da PRF, e podem trazer entre parênteses o teste que confirma a regra (“Isso convém”: subjetiva). A `dica` é o macete de uma linha. Quando existir um macete já consagrado e conhecido para o assunto (sigla, acrônimo, frase de efeito), use esse em vez de inventar um novo — lista em `skills/macetes-consagrados.md` (SOCIDIVAPLU, MANÉ etc.), que cresce conforme novos macetes forem identificados. Não é regra obrigatória em toda questão (a maioria dos assuntos não tem macete famoso, e forçar uma sigla ruim atrapalha mais do que ajuda); é só: havendo um bom e conhecido, prefira-o a criar um por conta própria.
 - Quatro alternativas distintas (o sincronizador aceita quatro ou cinco), uma só correta, sem “todas as anteriores” nem alternativas que dependam da posição.
 - Distribua o gabarito por igual entre as letras e evite sequências longas da mesma letra.
 - **Temas:** em Português, Verbos, Orações coordenadas, Orações subordinadas, Termos da oração, Figuras de linguagem, Classes de palavras, Concordância, Regência e crase, Pontuação, Colocação pronominal, Semântica, Acentuação e ortografia (tema novo exige atualizar `MAPA_STAMINA`). Nas outras matérias, use **exatamente** os nomes de tema do Certo/Errado da matéria (`questoes/<slug>.json`), para o foco do simulado funcionar sem mapa. Os seletores da tela saem dos temas existentes; um tema novo aparece sozinho.
@@ -165,6 +166,19 @@ Aberto direto do disco (`file://`), o navegador bloqueia a leitura dos JSON. Par
 | Processo Penal | opp |
 | Leg. Especial | ole |
 | Direitos Humanos | odh |
+
+## Gerando itens a partir da hierarquia de pastas
+
+**Histórico (2026-12-14):** usar `skills/hierarquia-pastas/<Matéria>.md` como lista de folhas a cobrir, sem mais cuidado, já produziu 1.520 itens ruins em Português (280 com `tema` igual ao slug da pasta, tipo `pt-morfologia-onomatopeia`, e mais 1.240 com só 3 alternativas e classificação gramatical isolada, nível infantil — ex.: "Qual forma imita um som?" com `cocoricó` × `livraria` × `passatempo`, nenhuma das erradas chegando perto de confundir). Os 1.520 foram apagados de `objetivas/portugues.json` (sobraram 520 válidos). Regras para não repetir:
+
+- **Sempre 4 alternativas (A–D), nunca 3.** É a primeira checagem antes de aceitar qualquer lote: `len(alternativas) == 4`.
+- **O enunciado nunca entrega a classificação.** Errado: "...o termo em destaque **é uma onomatopeia** porque...". Certo: "...o termo em destaque classifica-se, quanto ao processo de formação, como:" — quem não sabe o conceito não ganha a resposta de graça no próprio enunciado.
+- **Todo distrator é uma armadilha real**, não uma palavra qualquer. As 4 alternativas devem disputar a resposta (ex.: onomatopeia / hibridismo / redução / sigla — todas processos de formação de palavra, plausíveis para quem confunde um com o outro), nunca duas delas óbvias e fora do assunto.
+- **Parte de frase ou mini-texto**, não de pergunta solta sobre gramática pura descontextualizada. Mas sem exagerar pro outro lado: a Stamina é treino rápido, 10s por pergunta, e dificuldade alta em toda questão cansa e tira a sensação de progresso em vez de reforçar o aprendizado. Nem “qual destas é verbo?” (decoreba de rótulo, sem contexto) nem um texto-base de vários períodos exigindo comparar três casos ao mesmo tempo (nível de análise, bom pro Certo/Errado, pesado demais aqui). O ponto certo: aplicar a regra numa frase de uma linha, clara, sem truque escondido em outra parte do enunciado.
+- **Enunciado maior, alternativas menores.** O contexto e a informação repetida ficam no enunciado (frase completa); as 4 alternativas ficam curtas, só com o que muda de uma pra outra (uma palavra, uma flexão, uma preposição) — nunca quatro frases inteiras repetindo o mesmo texto. Alternativa comprida é tempo de leitura perdido dentro do cronômetro de 10s, não dificuldade de verdade.
+- **Peso pela incidência real da banca, não 10 iguais por folha.** Crase, concordância, regência, reescrita, interpretação de texto e redação oficial concentram a maior parte da prova (13 dos 18 itens de Português na PRF vêm de texto-base — skill padroes-cebraspe); dê mais questões a essas folhas. Morfologia pura (processos de formação, classificação isolada de substantivo/adjetivo/numeral) pode ficar com 3 a 5 por folha, só para não deixar buraco no edital.
+- **`tema` continua no padrão da seção acima** (`MAPA_STAMINA` em Português, nome do Certo/Errado nas outras matérias), nunca o slug da pasta da árvore. Para saber se uma folha já foi coberta, confira a lista de enunciados existentes contra a árvore na hora de escrever — não existe (nem precisa existir) um campo novo no banco para isso.
+- A explicação (`texto` + 2 `exemplos` + `dica`) segue igual à seção “Formato da questão objetiva” — nenhuma dessas regras dispensa isso.
 
 ## Como gerar a próxima bateria da Stamina
 

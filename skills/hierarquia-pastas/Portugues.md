@@ -72,23 +72,66 @@ Português
 │   │   └── Funções do “que” e do “se”
 │   ├── Período composto
 │   │   ├── Orações coordenadas
+│   │   │   ├── Sindéticas aditivas, adversativas e alternativas
+│   │   │   ├── Sindéticas conclusivas e explicativas
+│   │   │   └── Assindéticas
 │   │   └── Orações subordinadas
+│   │       ├── Substantivas
+│   │       │   ├── Subjetiva e objetiva direta
+│   │       │   ├── Objetiva indireta e completiva nominal
+│   │       │   └── Predicativa e apositiva
+│   │       ├── Adjetivas restritivas e explicativas
+│   │       ├── Adverbiais causais, consecutivas e comparativas
+│   │       ├── Adverbiais concessivas, condicionais e conformativas
+│   │       ├── Adverbiais finais, proporcionais e temporais
+│   │       └── Reduzidas (infinitivo, gerúndio, particípio)
 │   ├── Concordância verbal e nominal
+│   │   ├── Concordância verbal · sujeito simples e composto
+│   │   ├── Concordância verbal · sujeitos especiais (coletivo, partitivo, “que”/“quem”, verbos impessoais, “se”)
+│   │   ├── Concordância nominal · regra geral
+│   │   └── Concordância nominal · casos especiais (“mesmo”/“próprio”, “anexo”/“incluso”, numeral, “bastante”/“meio”)
 │   ├── Regência verbal e nominal
+│   │   ├── Regência verbal · verbos de regência única
+│   │   ├── Regência verbal · verbos com mais de uma regência e mudança de sentido (assistir, aspirar, visar, obedecer, informar, esquecer/lembrar)
+│   │   └── Regência nominal
 │   ├── Crase
+│   │   ├── Ocorrência obrigatória
+│   │   ├── Casos facultativos
+│   │   ├── Casos proibidos
+│   │   └── Diante de pronomes, horas e expressões
 │   ├── Pontuação
+│   │   ├── Vírgula
+│   │   ├── Ponto e vírgula e dois-pontos
+│   │   └── Travessão e parênteses
 │   └── Colocação pronominal
+│       ├── Próclise
+│       ├── Mesóclise
+│       └── Ênclise
 ├── Semântica e texto
 │   ├── Relações de sentido
 │   ├── Denotação e conotação
 │   ├── Polissemia e ambiguidade
 │   ├── Figuras de linguagem
 │   ├── Interpretação de texto
+│   │   ├── Ideia central e intenção comunicativa
+│   │   ├── Inferência
+│   │   └── Argumentação, tese e opinião do autor
 │   ├── Coesão e conectivos
+│   │   ├── Conectivos e valor semântico (causa, consequência, oposição, condição)
+│   │   └── Coesão sequencial e progressão textual
 │   ├── Referenciação
+│   │   ├── Anáfora e catáfora
+│   │   └── Elipse
 │   ├── Reescrita e equivalência de sentido
+│   │   ├── Manutenção de sentido e correção gramatical
+│   │   ├── Conversão de voz ativa e passiva (agente da passiva)
+│   │   ├── Discurso direto e indireto
+│   │   └── Paralelismo sintático
 │   ├── Tipologia e gêneros textuais
 │   └── Redação oficial
+│       ├── Atributos (impessoalidade, formalidade, clareza, concisão, uniformidade)
+│       ├── Pronomes de tratamento e vocativo
+│       └── Expedientes, estrutura e fecho
 ├── Ortografia
 │   ├── Acentuação gráfica
 │   ├── Emprego de letras

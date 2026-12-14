@@ -35,8 +35,7 @@ Trânsito
     ├── 3. Sinalização e engenharia
     │   ├── Cap. VII · Sinalização de trânsito (arts. 80–90)
     │   │   ├── Sinais e dispositivos de sinalização
-    │   │   ├── Ordem de prevalência
-    │   │   └── Anexo II · Sinalização de trânsito
+    │   │   └── Ordem de prevalência
     │   └── Cap. VIII · Engenharia, operação, fiscalização e policiamento (arts. 91–95)
     │       ├── Planejamento e projetos viários
     │       ├── Operação e controle do trânsito
@@ -106,7 +105,40 @@ Trânsito
         │   ├── Regras de transição e regulamentação
         │   └── Destinação de receitas e disposições finais
         ├── Anexo I · Conceitos e definições
+        │   ├── Vias e seus elementos
+        │   │   ├── Via, pista e faixa de trânsito
+        │   │   ├── Acostamento, canteiro central e ilha
+        │   │   ├── Faixa de domínio e faixa de pedestres
+        │   │   └── Interseção, trevo e passagem de nível
+        │   ├── Classificação das vias
+        │   │   ├── Via urbana e via rural
+        │   │   ├── Via de trânsito rápido, arterial, coletora e local
+        │   │   └── Rodovia e estrada
+        │   ├── Vias e espaços para não motorizados
+        │   │   ├── Ciclovia e ciclofaixa
+        │   │   └── Calçada e passeio
+        │   ├── Veículos
+        │   │   ├── Veículo automotor, elétrico e de tração animal
+        │   │   ├── Ciclomotor, motocicleta, motoneta e triciclo
+        │   │   ├── Veículo de carga, articulado e conjugado (reboque, semirreboque)
+        │   │   └── Veículo de coleção, competição e de passageiros
+        │   ├── Pessoas no trânsito
+        │   │   ├── Condutor e pedestre
+        │   │   └── Passageiro e operador de bicicleta
+        │   └── Manobras e situações de trânsito
+        │       ├── Parada, estacionamento e imobilizado
+        │       └── Ultrapassagem e canalização de tráfego
         └── Anexo II · Sinalização de trânsito
+            ├── Sinalização vertical
+            │   ├── Placas de regulamentação
+            │   ├── Placas de advertência
+            │   └── Placas de indicação
+            ├── Sinalização horizontal
+            │   ├── Marcas longitudinais, transversais e de canalização
+            │   └── Inscrições e símbolos no pavimento
+            ├── Sinalização semafórica
+            ├── Gestos do agente e do condutor
+            └── Dispositivos auxiliares e luminosos
 ```
 
 **Critério de cobertura:** os capítulos e anexos devem estar representados na árvore. Quando houver assuntos cobrados no edital ou questões cadastradas, criar subpastas específicas; não deixar um capítulo sem temas apenas por ainda não haver questões. Conferir a legislação vigente antes de criar ou revisar questões de CTB.
