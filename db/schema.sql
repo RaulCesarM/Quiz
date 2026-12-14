@@ -99,13 +99,20 @@ select distinct on (objetiva_id) objetiva_id, acertou, respondida_em
 from respostas_obj
 order by objetiva_id, respondida_em desc;
 
--- Voto Fácil/Difícil e marca de gabarito suspeito das objetivas: um registro por questão.
+-- Voto Fácil/Difícil/Chutei e marca de exclusão das objetivas (Stamina): um registro por questão.
+-- "suspeito" é campo antigo, mantido mas não usado mais (nunca apagamos coluna); use "excluir".
 create table if not exists votos_obj (
   objetiva_id   text primary key references objetivas(id),
   dificuldade   char(1) check (dificuldade in ('f', 'd')),
   suspeito      boolean not null default false,
   atualizado_em timestamptz not null default now()
 );
+-- Migração (2026-12-14): "Chutei" (não entendeu, não aprendeu) e "excluir" (gabarito errado ou
+-- pergunta sem sentido — o Claude usa para apagar o item do arquivo e do banco no próximo lote).
+-- Idempotente: pode rodar de novo sem medo.
+alter table votos_obj add column if not exists excluir boolean not null default false;
+alter table votos_obj drop constraint if exists votos_obj_dificuldade_check;
+alter table votos_obj add constraint votos_obj_dificuldade_check check (dificuldade in ('f', 'd', 'c'));
 
 -- Simulados no modo prova: cada entrega vira um registro, com os itens e a resposta dada (C, E ou B = em branco).
 -- O roadmap e o desempenho saem daqui. As respostas C/E também entram em "respostas", como antes.

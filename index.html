@@ -178,6 +178,8 @@ body[data-view=prova] .nav{display:none}
 .vt.sus{margin-left:auto;border-style:dashed}
 .vt.link{border:0;background:none;color:var(--mute);text-decoration:underline;text-underline-offset:3px;padding:0 4px;margin-left:auto}
 .vt.link[aria-pressed=true]{color:var(--red);background:none}
+.vt.excl{margin-left:auto;border-style:dashed}
+.vt.excl[aria-pressed=true]{border-color:#8a2e2e!important;background:#3a1414!important;color:#ff9b9b!important}
 
 /* Navegação e projeção */
 .escada{list-style:none;margin:0;padding:10px 14px 6px;display:flex;flex-direction:column}
@@ -669,7 +671,7 @@ const META_STAMINA = 10;     // perguntas por dia
 const MIN_POR_ITEM = 2.25;   // 4h30 para 120 itens
 const POR_MATERIA = 20, MAX_ERROS = 30, FRACAO_TEXTO = 0.72; // Português: ~13 de 18 itens vêm de textos, como em 2021
 const REGRA = { dificeis_e_erradas: 0.4, faceis: 0.1, padrao_da_banca: 0.5, observacao: 'Temas com erro ou voto difícil recebem 40% das questões novas; temas votados fácil, 10%; os outros 50% seguem a incidência da banca no edital, priorizando temas ainda não cobertos. Questões novas nunca apagam as existentes.' };
-const REGRA_OBJ = { dificeis_e_erradas: 0.6, faceis: 0.1, outros_temas: 0.3, observacao: 'Treino da Stamina (por matéria): 60% das perguntas novas vão para os temas com mais erros e votos Difícil, retomando o ponto exato das perguntas votadas Difícil; 10% para temas votados Fácil; 30% para os outros temas e assuntos ainda não cobertos. Gabarito suspeito é conferido e corrigido no arquivo. Questões novas nunca apagam as existentes.' };
+const REGRA_OBJ = { dificeis_e_erradas: 0.6, faceis: 0.1, outros_temas: 0.3, observacao: 'Treino da Stamina (por pasta/folha): "dominado" não gera mais pergunta ali; "faceis" pede versão mais difícil e conferir se a folha cobre todo o assunto; "dificeis" (entendeu, mas esquece) e "chutei" (não entendeu, não aprendeu) pesam a favor de mais perguntas novas nesse ponto; itens marcados "excluir" (gabarito errado ou pergunta sem sentido) são apagados do arquivo e do banco ao gerar o próximo lote. Questões novas nunca apagam as existentes, exceto as marcadas excluir.' };
 const curto = slug => (MATERIAS.find(m => m.slug === slug) || {}).curto || CURTO[slug] || slug;
 function tituloProva(tipo, alvo) {
   if (tipo === 'completa') return 'Prova completa';
@@ -754,19 +756,19 @@ const local = {
   async objetivas({ materia, tema, temas: temasJson, seed, offset, limite }) {
     materia = materia || 'portugues';
     let temasFiltro = []; try { const a = JSON.parse(temasJson || '[]'); if (Array.isArray(a)) temasFiltro = a; } catch {}
-    const todas = (await this.objArquivo()).map(q => { const h = this.HO[q.id] || {}; return { ...q, ultimo_acerto: h.u ? h.u === 'c' : null, dificuldade: h.v || null, suspeito: !!h.s }; });
+    const todas = (await this.objArquivo()).map(q => { const h = this.HO[q.id] || {}; return { ...q, ultimo_acerto: h.u ? h.u === 'c' : null, dificuldade: h.v || null, excluir: !!h.s }; }).filter(q => !q.excluir);
     const k = materia + '|' + tema + '|' + temasFiltro.join('|') + '|' + seed;
     if (offset === 0 || !this.rodadaObj || this.rodadaObj.k !== k) {
       // A ordem é calculada uma vez por rodada; responder ou votar no meio dela não embaralha as páginas seguintes.
       const daMateria = materia === 'todas' ? todas : todas.filter(q => q.materia === materia);
-      const pool = tema === 'todos' ? daMateria : tema === 'erros' ? daMateria.filter(q => q.ultimo_acerto === false) : tema === 'dificeis' ? daMateria.filter(q => q.dificuldade === 'd') : temasFiltro.length ? daMateria.filter(q => temasFiltro.includes(q.tema)) : daMateria.filter(q => q.tema === tema);
-      const grupo = q => q.ultimo_acerto === null ? 0 : q.ultimo_acerto === false ? 1 : q.dificuldade === 'd' ? 2 : q.dificuldade === 'f' ? 4 : 3;
+      const pool = tema === 'todos' ? daMateria : tema === 'erros' ? daMateria.filter(q => q.ultimo_acerto === false) : tema === 'dificeis' ? daMateria.filter(q => q.dificuldade === 'd') : tema === 'chutei' ? daMateria.filter(q => q.dificuldade === 'c') : temasFiltro.length ? daMateria.filter(q => temasFiltro.includes(q.tema)) : daMateria.filter(q => q.tema === tema);
+      const grupo = q => q.ultimo_acerto === null ? 0 : q.ultimo_acerto === false ? 1 : q.dificuldade === 'c' ? 2 : q.dificuldade === 'd' ? 3 : q.dificuldade === 'f' ? 5 : 4;
       this.rodadaObj = { k, pool: [...pool].sort((a, b) => grupo(a) - grupo(b) || fnv(a.id + seed) - fnv(b.id + seed)) };
     }
     const temas = [];
     for (const q of todas) {
-      let t = temas.find(x => x.materia === q.materia && x.tema === q.tema); if (!t) temas.push(t = { materia: q.materia, tema: q.tema, total: 0, tentativas: 0, certas: 0, erradas_agora: 0, dificeis: 0, faceis: 0 });
-      const h = this.HO[q.id] || {}; t.total++; t.tentativas += (h.c || 0) + (h.e || 0); t.certas += h.c || 0; if (q.ultimo_acerto === false) t.erradas_agora++; if (q.dificuldade === 'd') t.dificeis++; if (q.dificuldade === 'f') t.faceis++;
+      let t = temas.find(x => x.materia === q.materia && x.tema === q.tema); if (!t) temas.push(t = { materia: q.materia, tema: q.tema, total: 0, tentativas: 0, certas: 0, erradas_agora: 0, dificeis: 0, faceis: 0, chutei: 0 });
+      const h = this.HO[q.id] || {}; t.total++; t.tentativas += (h.c || 0) + (h.e || 0); t.certas += h.c || 0; if (q.ultimo_acerto === false) t.erradas_agora++; if (q.dificuldade === 'd') t.dificeis++; if (q.dificuldade === 'f') t.faceis++; if (q.dificuldade === 'c') t.chutei++;
     }
     const pool = this.rodadaObj.pool;
     // Dias antigos guardavam só a contagem: o acerto deles fica desconhecido (c = null).
@@ -785,10 +787,11 @@ const local = {
     guardar(HO_KEY, this.HO); guardar(HOD_KEY, this.HOD);
     return { acertou: ok };
   },
-  async votarObj(q, dificuldade, suspeito) {
+  async votarObj(q, dificuldade, excluir) {
     const h = this.HO[q.id] || (this.HO[q.id] = { m: q.materia, t: q.tema });
-    h.v = dificuldade || undefined; h.s = suspeito ? 1 : undefined;
+    h.v = dificuldade || undefined; h.s = excluir ? 1 : undefined;
     guardar(HO_KEY, this.HO);
+    this.rodadaObj = null;
   },
   async roadmap() { return { itens: Object.values(this.TOPICOS) }; },
   async salvarTopico(item) {
@@ -801,16 +804,22 @@ const local = {
     const g = new Map(), ent = Object.entries(this.HO);
     for (const [, h] of ent) {
       const m = h.m || 'portugues', k = m + '|' + h.t;
-      if (!g.has(k)) g.set(k, { materia: m, tema: h.t, tentativas: 0, certas: 0, erradas: 0, votos_facil: 0, votos_dificil: 0 });
+      if (!g.has(k)) g.set(k, { materia: m, tema: h.t, tentativas: 0, certas: 0, erradas: 0, votos_facil: 0, votos_dificil: 0, votos_chutei: 0 });
       const t = g.get(k); t.certas += h.c || 0; t.erradas += h.e || 0; t.tentativas += (h.c || 0) + (h.e || 0);
-      if (h.v === 'f') t.votos_facil++; if (h.v === 'd') t.votos_dificil++;
+      if (h.v === 'f') t.votos_facil++; if (h.v === 'd') t.votos_dificil++; if (h.v === 'c') t.votos_chutei++;
     }
-    const por_tema = [...g.values()].filter(t => t.tentativas || t.votos_facil || t.votos_dificil)
-      .map(t => ({ ...t, taxa_erro: t.tentativas ? Math.round(t.erradas / t.tentativas * 100) / 100 : 0, classe: (t.erradas > 0 || t.votos_dificil > t.votos_facil) ? 'dificil' : (t.votos_facil > 0 ? 'facil' : 'neutro') }))
+    for (const item of Object.values(this.TOPICOS)) {
+      if (!item.dominado) continue;
+      const k = item.materia + '|' + item.tema;
+      if (!g.has(k)) g.set(k, { materia: item.materia, tema: item.tema, tentativas: 0, certas: 0, erradas: 0, votos_facil: 0, votos_dificil: 0, votos_chutei: 0 });
+      g.get(k).dominado = true;
+    }
+    const por_tema = [...g.values()].filter(t => t.tentativas || t.votos_facil || t.votos_dificil || t.votos_chutei || t.dominado)
+      .map(t => ({ ...t, dominado: !!t.dominado, taxa_erro: t.tentativas ? Math.round(t.erradas / t.tentativas * 100) / 100 : 0, classe: (t.erradas > 0 || t.votos_dificil > t.votos_facil) ? 'dificil' : (t.votos_facil > 0 ? 'facil' : 'neutro') }))
       .sort((a, b) => (b.erradas + b.votos_dificil) - (a.erradas + a.votos_dificil) || b.erradas - a.erradas || (a.tema < b.tema ? -1 : 1));
     const ids = f => ent.filter(([, h]) => f(h)).map(([id]) => id).sort();
     return { regra_proxima_bateria: REGRA_OBJ, tentativas: por_tema.reduce((s, t) => s + t.tentativas, 0), certas: por_tema.reduce((s, t) => s + t.certas, 0), por_tema,
-      erradas_por_ultimo: ids(h => h.u === 'e'), votos: { faceis: ids(h => h.v === 'f'), dificeis: ids(h => h.v === 'd') }, gabarito_suspeito: ids(h => h.s) };
+      erradas_por_ultimo: ids(h => h.u === 'e'), votos: { faceis: ids(h => h.v === 'f'), dificeis: ids(h => h.v === 'd'), chutei: ids(h => h.v === 'c') }, excluir: ids(h => h.s) };
   },
   async resetar({ escopo, votos, materia }) {
     let r = 0, v = 0, sims = 0;
@@ -875,7 +884,7 @@ const banco = {
   historico: () => api.get('simulados'),
   objetivas: p => api.get('objetivas', p),
   responderObj: (q, resposta) => api.post('responder-objetiva', { id: q.id, resposta }),
-  votarObj: (q, dificuldade, suspeito) => api.post('votar', { id: q.id, tipo: 'objetiva', dificuldade, suspeito }),
+  votarObj: (q, dificuldade, excluir) => api.post('votar', { id: q.id, tipo: 'objetiva', dificuldade, excluir }),
   resetar: o => api.post('resetar', { confirmar: 'APAGAR', escopo: o.escopo, votos: !!o.votos, materia: o.materia || undefined }),
   desempenho: () => api.get('desempenho'),
   roadmap: () => api.get('roadmap'),
@@ -1217,7 +1226,7 @@ const TAXONOMIA_PT = [
     { id: 'pt-fonologia-vocalicos', nome: 'Encontros vocálicos' },
     { id: 'pt-fonologia-consonantais', nome: 'Encontros consonantais e dígrafos' },
     { id: 'pt-fonologia-silabas', nome: 'Divisão silábica e tonicidade' },
-    { id: 'pt-fonologia-acento', nome: 'Acentuação e ortografia', temas: ['Acentuação e ortografia', 'Acentuação'] }
+    { id: 'pt-fonologia-acento', nome: 'Acentuação e ortografia' }
   ] },
   { id: 'pt-morfologia', nome: 'Morfologia', filhos: [
     { id: 'pt-morfologia-estrutura', nome: 'Estrutura das palavras', filhos: [
@@ -1394,7 +1403,7 @@ const TAXONOMIA_PT = [
       { id: 'pt-sintaxe-essenciais', nome: 'Termos essenciais' },
       { id: 'pt-sintaxe-integrantes', nome: 'Termos integrantes' },
       { id: 'pt-sintaxe-acessorios', nome: 'Termos acessórios' },
-      { id: 'pt-sintaxe-funcoes-que-se', nome: 'Funções do “que” e do “se”', temas: ['Funções do “se”'] }
+      { id: 'pt-sintaxe-funcoes-que-se', nome: 'Funções do “que” e do “se”' }
     ] },
     { id: 'pt-sintaxe-periodo', nome: 'Período composto', filhos: [
       { id: 'pt-sintaxe-coordenacao', nome: 'Orações coordenadas', temas: ['Orações coordenadas'], filhos: [
@@ -1444,10 +1453,10 @@ const TAXONOMIA_PT = [
     ] }
   ] },
   { id: 'pt-semantica', nome: 'Semântica e texto', filhos: [
-    { id: 'pt-semantica-relacoes', nome: 'Relações de sentido', temas: ['Semântica'] },
+    { id: 'pt-semantica-relacoes', nome: 'Relações de sentido' },
     { id: 'pt-semantica-denotacao', nome: 'Denotação e conotação' },
     { id: 'pt-semantica-polissemia', nome: 'Polissemia e ambiguidade' },
-    { id: 'pt-semantica-figuras', nome: 'Figuras de linguagem', temas: ['Figuras de linguagem'] },
+    { id: 'pt-semantica-figuras', nome: 'Figuras de linguagem' },
     { id: 'pt-semantica-interpretacao', nome: 'Interpretação de texto', temas: ['Interpretação', 'Interpretação de texto'], filhos: [
       { id: 'pt-interp-ideia-central', nome: 'Ideia central e intenção comunicativa' },
       { id: 'pt-interp-inferencia', nome: 'Inferência' },
@@ -1467,7 +1476,7 @@ const TAXONOMIA_PT = [
       { id: 'pt-reescrita-discurso', nome: 'Discurso direto e indireto' },
       { id: 'pt-reescrita-paralelismo', nome: 'Paralelismo sintático' }
     ] },
-    { id: 'pt-semantica-tipologia', nome: 'Tipologia e gêneros textuais', temas: ['Tipologia textual'] },
+    { id: 'pt-semantica-tipologia', nome: 'Tipologia e gêneros textuais' },
     { id: 'pt-semantica-redacao', nome: 'Redação oficial', temas: ['Redação oficial'], filhos: [
       { id: 'pt-redacao-atributos', nome: 'Atributos' },
       { id: 'pt-redacao-pronomes', nome: 'Pronomes de tratamento e vocativo' },
@@ -1487,11 +1496,11 @@ const TAXONOMIA_PT = [
 ];
 const TAXONOMIA_CTB = [{ id: 'ctb-root', nome: 'Código de Trânsito Brasileiro · CTB (Lei 9.503/97)', filhos: [
   { id: 'ctb-base', nome: '1. Base e organização do sistema', filhos: [
-    { id: 'ctb-cap1', nome: 'Cap. I · Disposições preliminares (arts. 1º–4º)', temas: ['Disposições preliminares'] },
+    { id: 'ctb-cap1', nome: 'Cap. I · Disposições preliminares (arts. 1º–4º)' },
     { id: 'ctb-cap2', nome: 'Cap. II · Sistema Nacional de Trânsito (arts. 5º–25-A)', temas: ['Sistema Nacional de Trânsito'], filhos: [
-      { id: 'ctb-snt-normativos', nome: 'Órgãos normativos · CONTRAN, CETRAN, CONTRANDIFE', temas: ['Órgãos normativos'] },
-      { id: 'ctb-snt-executivos', nome: 'Órgãos executivos · SENATRAN, DETRAN, DNIT, DER e municipais', temas: ['Órgãos executivos'] },
-      { id: 'ctb-snt-fiscalizadores', nome: 'Fiscalização e recursos · PRF, polícias e JARI', temas: ['Órgãos fiscalizadores e recursais'] }
+      { id: 'ctb-snt-normativos', nome: 'Órgãos normativos · CONTRAN, CETRAN, CONTRANDIFE' },
+      { id: 'ctb-snt-executivos', nome: 'Órgãos executivos · SENATRAN, DETRAN, DNIT, DER e municipais' },
+      { id: 'ctb-snt-fiscalizadores', nome: 'Fiscalização e recursos · PRF, polícias e JARI' }
     ] }
   ] },
   { id: 'ctb-regras', nome: '2. Regras de circulação, usuários e educação', filhos: [
@@ -1502,8 +1511,8 @@ const TAXONOMIA_CTB = [{ id: 'ctb-root', nome: 'Código de Trânsito Brasileiro 
       { id: 'ctb-luzes-buzina', nome: 'Luzes e buzina' },
       { id: 'ctb-parada-estacionamento', nome: 'Parada e estacionamento' },
       { id: 'ctb-vias-velocidade', nome: 'Classificação das vias' },
-      { id: 'ctb-velocidade', nome: 'Velocidade', temas: ['Velocidade'] },
-      { id: 'ctb-acidentes', nome: 'Acidentes e deveres dos condutores', temas: ['Acidentes'] }
+      { id: 'ctb-velocidade', nome: 'Velocidade' },
+      { id: 'ctb-acidentes', nome: 'Acidentes e deveres dos condutores' }
     ] },
     { id: 'ctb-cap3a', nome: 'Cap. III-A · Motoristas profissionais (arts. 67-A–67-E)', filhos: [
       { id: 'ctb-mp-tempo', nome: 'Tempo de direção' },
@@ -1512,14 +1521,14 @@ const TAXONOMIA_CTB = [{ id: 'ctb-root', nome: 'Código de Trânsito Brasileiro 
     ] },
     { id: 'ctb-cap4', nome: 'Cap. IV · Pedestres e veículos não motorizados (arts. 68–71)', filhos: [
       { id: 'ctb-pedestres-circulacao', nome: 'Circulação de pedestres' },
-      { id: 'ctb-seguranca-pedestres', nome: 'Faixas e preferência de passagem', temas: ['Pedestres e segurança'] },
-      { id: 'ctb-pedestres-ciclistas', nome: 'Bicicletas e veículos não motorizados', temas: ['Pedestres e ciclistas'] }
+      { id: 'ctb-seguranca-pedestres', nome: 'Faixas e preferência de passagem' },
+      { id: 'ctb-pedestres-ciclistas', nome: 'Bicicletas e veículos não motorizados' }
     ] },
     { id: 'ctb-cap5', nome: 'Cap. V · Do cidadão (arts. 72–73)', filhos: [
       { id: 'ctb-cidadao-informacao', nome: 'Direito à informação sobre trânsito e sinalização' },
       { id: 'ctb-cidadao-solicitacoes', nome: 'Solicitações aos órgãos e entidades de trânsito' }
     ] },
-    { id: 'ctb-cap6', nome: 'Cap. VI · Educação para o trânsito (arts. 74–79)', temas: ['Educação para o trânsito'] }
+    { id: 'ctb-cap6', nome: 'Cap. VI · Educação para o trânsito (arts. 74–79)' }
   ] },
   { id: 'ctb-sinalizacao', nome: '3. Sinalização e engenharia', filhos: [
     { id: 'ctb-cap7', nome: 'Cap. VII · Sinalização de trânsito (arts. 80–90)', temas: ['Sinalização'], filhos: [
@@ -1530,7 +1539,7 @@ const TAXONOMIA_CTB = [{ id: 'ctb-root', nome: 'Código de Trânsito Brasileiro 
       { id: 'ctb-planejamento-viario', nome: 'Planejamento e projetos viários' },
       { id: 'ctb-operacao-controle', nome: 'Operação e controle do trânsito' },
       { id: 'ctb-obras-eventos', nome: 'Obras e eventos na via' },
-      { id: 'ctb-pericia-acidentes', nome: 'Fiscalização, policiamento e perícia de sinistros', temas: ['Perícia de acidentes'] }
+      { id: 'ctb-pericia-acidentes', nome: 'Fiscalização, policiamento e perícia de sinistros' }
     ] }
   ] },
   { id: 'ctb-veiculos', nome: '4. Veículos e documentação', temas: ['Registro e licenciamento'], filhos: [
@@ -1567,43 +1576,43 @@ const TAXONOMIA_CTB = [{ id: 'ctb-root', nome: 'Código de Trânsito Brasileiro 
     ] },
     { id: 'ctb-cap14', nome: 'Cap. XIV · Habilitação (arts. 140–160)', temas: ['Habilitação'], filhos: [
       { id: 'ctb-habilitacao-exames', nome: 'Requisitos, exames e formação' },
-      { id: 'ctb-categorias', nome: 'Categorias A–E e ACC', temas: ['Categorias e requisitos'] },
-      { id: 'ctb-ppd', nome: 'Permissão para Dirigir · PPD', temas: ['PPD'] },
-      { id: 'ctb-renovacao', nome: 'Renovação e exame toxicológico', temas: ['Renovação da CNH'] },
+      { id: 'ctb-categorias', nome: 'Categorias A–E e ACC' },
+      { id: 'ctb-ppd', nome: 'Permissão para Dirigir · PPD' },
+      { id: 'ctb-renovacao', nome: 'Renovação e exame toxicológico' },
       { id: 'ctb-suspensao-cassacao', nome: 'Suspensão, cassação e documentos de habilitação' }
     ] }
   ] },
   { id: 'ctb-fiscalizacao', nome: '6. Fiscalização, infrações e processo administrativo', temas: ['Penalidades e medidas administrativas'], filhos: [
     { id: 'ctb-cap15', nome: 'Cap. XV · Infrações (arts. 161–255)', temas: ['Infrações'], filhos: [
-      { id: 'ctb-infr-leve', nome: 'Infrações leves', temas: ['Infrações leves'] },
-      { id: 'ctb-infr-media', nome: 'Infrações médias', temas: ['Infrações médias'] },
-      { id: 'ctb-infr-grave', nome: 'Infrações graves', temas: ['Infrações graves'] },
-      { id: 'ctb-infr-gravissima', nome: 'Infrações gravíssimas', temas: ['Infrações gravíssimas'] },
-      { id: 'ctb-infr-sinistros', nome: 'Infrações relacionadas a sinistros', temas: ['Infrações em acidentes'] }
+      { id: 'ctb-infr-leve', nome: 'Infrações leves' },
+      { id: 'ctb-infr-media', nome: 'Infrações médias' },
+      { id: 'ctb-infr-grave', nome: 'Infrações graves' },
+      { id: 'ctb-infr-gravissima', nome: 'Infrações gravíssimas' },
+      { id: 'ctb-infr-sinistros', nome: 'Infrações relacionadas a sinistros' }
     ] },
     { id: 'ctb-cap16', nome: 'Cap. XVI · Penalidades (arts. 256–268)', temas: ['Penalidades'], filhos: [
       { id: 'ctb-advertencia-multa', nome: 'Advertência e multa' },
-      { id: 'ctb-pontuacao-suspensao', nome: 'Pontuação e suspensão', temas: ['Pontuação e suspensão'] },
-      { id: 'ctb-cassacao-cnh-ppd', nome: 'Cassação da CNH e da PPD', temas: ['Suspensão, cassação e reciclagem'] },
+      { id: 'ctb-pontuacao-suspensao', nome: 'Pontuação e suspensão' },
+      { id: 'ctb-cassacao-cnh-ppd', nome: 'Cassação da CNH e da PPD' },
       { id: 'ctb-curso-reciclagem', nome: 'Curso de reciclagem' }
     ] },
     { id: 'ctb-cap17', nome: 'Cap. XVII · Medidas administrativas (arts. 269–279-A)', temas: ['Medidas administrativas'], filhos: [
-      { id: 'ctb-retencao-remocao', nome: 'Retenção e remoção de veículo', temas: ['Remoção em acidentes'] },
+      { id: 'ctb-retencao-remocao', nome: 'Retenção e remoção de veículo' },
       { id: 'ctb-recolhimentos', nome: 'Recolhimentos' },
       { id: 'ctb-medidas-sinistros', nome: 'Medidas em sinistros' }
     ] },
     { id: 'ctb-cap18', nome: 'Cap. XVIII · Processo administrativo (arts. 280–290)', temas: ['Processo administrativo'], filhos: [
       { id: 'ctb-auto-infracao', nome: 'Auto de infração e notificações' },
-      { id: 'ctb-defesa-autuacao', nome: 'Defesa da autuação', temas: ['Autuação e defesa prévia'] },
-      { id: 'ctb-jari-recursos', nome: 'JARI e recursos', temas: ['Recursos'] },
+      { id: 'ctb-defesa-autuacao', nome: 'Defesa da autuação' },
+      { id: 'ctb-jari-recursos', nome: 'JARI e recursos' },
       { id: 'ctb-prazos-julgamento', nome: 'Prazos e julgamento' },
-      { id: 'ctb-pagamento-multa', nome: 'Pagamento de multas', temas: ['Pagamento de multas'] }
+      { id: 'ctb-pagamento-multa', nome: 'Pagamento de multas' }
     ] }
   ] },
   { id: 'ctb-penal', nome: '7. Esfera penal', filhos: [
     { id: 'ctb-cap19', nome: 'Cap. XIX · Crimes de trânsito (arts. 291–312-B)', filhos: [
       { id: 'ctb-crimes-gerais', nome: 'Disposições gerais' },
-      { id: 'ctb-crimes-especie', nome: 'Crimes em espécie', temas: ['Crimes de trânsito'] },
+      { id: 'ctb-crimes-especie', nome: 'Crimes em espécie' },
       { id: 'ctb-crimes-penas', nome: 'Penas e medidas aplicáveis' },
       { id: 'ctb-crimes-procedimentos', nome: 'Procedimentos e consequências penais' }
     ] }
@@ -1985,7 +1994,7 @@ function renderStamina(foco) {
     }).join('');
     const dominado = !!TOPICOS[q.materia + '|' + q.tema]?.dominado;
     const depois = r ? `${expObj(q, r)}
-      <div class="vote">Para você foi <button class="vt" data-v="f" aria-pressed="${q.dificuldade === 'f'}">Fácil</button><button class="vt" data-v="d" aria-pressed="${q.dificuldade === 'd'}">Difícil</button><button class="vt mastery" data-dominio="1" aria-pressed="${dominado}">${dominado ? '✓ Dominado' : 'Marcar dominado'}</button><button class="vt link" data-s="1" aria-pressed="${!!q.suspeito}">Gabarito errado?</button></div>
+      <div class="vote">Para você foi <button class="vt mastery" data-dominio="1" aria-pressed="${dominado}" title="Não precisa mais gerar pergunta desta folha">${dominado ? '✓ Dominado' : 'Dominado'}</button><button class="vt" data-v="f" aria-pressed="${q.dificuldade === 'f'}" title="Aumentar a dificuldade e conferir se a folha cobre tudo do assunto">Fácil</button><button class="vt" data-v="d" aria-pressed="${q.dificuldade === 'd'}" title="Entendeu, mas esquece — repetir mais">Difícil</button><button class="vt" data-v="c" aria-pressed="${q.dificuldade === 'c'}" title="Não entendeu, não aprendeu ainda">Chutei</button><button class="vt excl" data-x="1" aria-pressed="${!!q.excluir}" title="Gabarito errado ou pergunta sem sentido — marca para apagar">Excluir</button></div>
       ${!ok && !q._rev ? (() => { const d = ST.fila.findIndex(x => x._k === q.id + '#rev') - ST.pos - 1; return `<p class="nota">Esta pergunta volta ${d > 0 ? `daqui a ${plural(d, 'pergunta', 'perguntas')}` : 'logo em seguida'}, para você fixar.</p>`; })() : ''}
       <button class="btn laranja largo" id="st-prox" style="min-height:50px">Próxima</button>` : '<p class="nota">Toque na alternativa. A correção aparece na hora. No teclado: A a D e Enter.</p>';
     const tag = `${q._rev ? '<b>Revisão</b> · ' : ''}${ST.materia === 'todas' ? esc(curto(q.materia)) + ' · ' : ''}${esc(q.tema)}`;
@@ -2063,14 +2072,18 @@ $('v-stamina').addEventListener('click', async ev => {
       return;
     }
     const antes = q.dificuldade;
-    const dif = vt.dataset.v ? (q.dificuldade === vt.dataset.v ? null : vt.dataset.v) : q.dificuldade, sus = vt.dataset.s ? !q.suspeito : q.suspeito;
-    ST.fila.forEach(x => { if (x.id === q.id) { x.dificuldade = dif; x.suspeito = sus; } });
-    vt.parentElement.querySelectorAll('.vt').forEach(x => x.setAttribute('aria-pressed', String(x.dataset.v ? dif === x.dataset.v : !!sus)));
+    const dif = vt.dataset.v ? (q.dificuldade === vt.dataset.v ? null : vt.dataset.v) : q.dificuldade, excl = vt.dataset.x ? !q.excluir : !!q.excluir;
+    ST.fila.forEach(x => { if (x.id === q.id) { x.dificuldade = dif; x.excluir = excl; } });
+    vt.parentElement.querySelectorAll('.vt').forEach(x => { if (x.dataset.v) x.setAttribute('aria-pressed', String(dif === x.dataset.v)); else if (x.dataset.x) x.setAttribute('aria-pressed', String(excl)); });
     if (antes !== dif) {
       const t = OBJ.temas.find(x => x.materia === q.materia && x.tema === q.tema);
-      if (t) { t.dificeis = Math.max(0, (t.dificeis || 0) + (dif === 'd') - (antes === 'd')); t.faceis = Math.max(0, (t.faceis || 0) + (dif === 'f') - (antes === 'f')); }
+      if (t) {
+        t.dificeis = Math.max(0, (t.dificeis || 0) + (dif === 'd') - (antes === 'd'));
+        t.faceis = Math.max(0, (t.faceis || 0) + (dif === 'f') - (antes === 'f'));
+        t.chutei = Math.max(0, (t.chutei || 0) + (dif === 'c') - (antes === 'c'));
+      }
     }
-    enviar(dados.votarObj(q, dif, sus)).catch(() => { vt.parentElement.insertAdjacentHTML('beforeend', '<span>Não consegui salvar o voto.</span>'); });
+    enviar(dados.votarObj(q, dif, excl)).catch(() => { vt.parentElement.insertAdjacentHTML('beforeend', '<span>Não consegui salvar o voto.</span>'); });
     return;
   }
   const a = ev.target.closest('[data-acao]'); if (a && a.dataset.acao === 'nova') abrirStamina(ST.materia, ST.tema);
@@ -2105,9 +2118,9 @@ function resumoStamina() {
   const ac = x => x.n - x.u ? Math.round(x.c / (x.n - x.u) * 100) / 100 : null, r2 = x => x === null ? null : Math.round(x * 100) / 100;
   return { hoje: hojeN(), meta_diaria: META_STAMINA, sequencia: sequencia(), dias_com_meta_na_semana: diasNaSemana(),
     semanas: serieSt('semanas').map(x => ({ periodo: x.nome, perguntas: x.n, acerto: ac(x) })), meses: serieSt('meses').map(x => ({ periodo: x.nome, perguntas: x.n, acerto: ac(x) })),
-    votos: { dificeis: T.reduce((s, t) => s + t.dificeis, 0), faceis: T.reduce((s, t) => s + t.faceis, 0) },
+    votos: { dificeis: T.reduce((s, t) => s + t.dificeis, 0), faceis: T.reduce((s, t) => s + t.faceis, 0), chutei: T.reduce((s, t) => s + (t.chutei || 0), 0) },
     por_materia: porMateriaSt().map(m => ({ ...m, acerto: r2(m.acerto) })),
-    temas: T.map(t => ({ materia: t.materia, tema: t.tema, perguntas: t.total, respostas: t.tentativas, certas: t.certas, acerto: r2(t.acerto), erros_para_revisar: t.erradas_agora || 0, dificeis: t.dificeis, faceis: t.faceis })),
+    temas: T.map(t => ({ materia: t.materia, tema: t.tema, perguntas: t.total, respostas: t.tentativas, certas: t.certas, acerto: r2(t.acerto), erros_para_revisar: t.erradas_agora || 0, dificeis: t.dificeis, faceis: t.faceis, chutei: t.chutei || 0 })),
     foco_no_simulado: { temas_fracos: Object.fromEntries(Object.entries(fpm).map(([m, ts]) => [m, ts.map(t => t.tema)])), temas_certo_errado: focoSimulado() } };
 }
 function renderStDesempenho() {

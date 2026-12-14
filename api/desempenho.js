@@ -13,14 +13,21 @@ export const REGRA_OBJ = {
   dificeis_e_erradas: 0.6,
   faceis: 0.1,
   outros_temas: 0.3,
-  observacao: 'Treino da Stamina (por matéria): 60% das perguntas novas vão para os temas com mais erros e votos Difícil, retomando o ponto exato das perguntas votadas Difícil; 10% para temas votados Fácil; 30% para os outros temas e assuntos ainda não cobertos. Gabarito suspeito é conferido e corrigido no arquivo. Questões novas nunca apagam as existentes.'
+  observacao: 'Treino da Stamina, por pasta/folha (stamina_detalhe.por_tema): "dominado" = true não gera ' +
+    'mais pergunta ali. "faceis" pede versão mais difícil da(s) próxima(s) pergunta(s) daquela folha e ' +
+    'conferir se a folha cobre todo o assunto (pode faltar sub-tópico). "dificeis" (entendeu, mas esquece) ' +
+    'e "chutei" (não entendeu, não aprendeu ainda) pesam a favor de gerar mais perguntas novas nesse ponto; ' +
+    'para "chutei" a explicação da pergunta nova deve ser mais didática, não só mais repetida. Os ids em ' +
+    '"excluir" (gabarito errado ou pergunta sem sentido) devem ser apagados de objetivas/<matéria>.json ao ' +
+    'gerar o próximo lote — o item some do banco sozinho na próxima publicação (ferramentas/sincronizar.mjs). ' +
+    'Fora isso, questões novas nunca apagam as existentes.'
 };
 
 export default async function handler(req, res) {
   if (!metodo(req, res, 'GET')) return;
   if (!sql) return semBanco(res);
   try {
-    const [totais, porMateria, temas, porDia, erradas, votos, objetivas, votosObj, erradasObj] = await Promise.all([
+    const [totais, porMateria, temas, porDia, erradas, votos, objetivas, votosObj, erradasObj, dominados] = await Promise.all([
       sql`select (select count(*) from questoes)::int                          as questoes_no_banco,
                  (select count(distinct questao_id) from respostas)::int        as questoes_respondidas,
                  count(*)::int                                                   as tentativas,
@@ -73,17 +80,21 @@ export default async function handler(req, res) {
             group by o.materia, o.tema),
           v as (
             select o.materia, o.tema, count(*) filter (where v.dificuldade = 'f')::int as votos_facil,
-                   count(*) filter (where v.dificuldade = 'd')::int as votos_dificil
+                   count(*) filter (where v.dificuldade = 'd')::int as votos_dificil,
+                   count(*) filter (where v.dificuldade = 'c')::int as votos_chutei,
+                   count(*) filter (where v.excluir)::int as votos_excluir
             from votos_obj v join objetivas o on o.id = v.objetiva_id
             group by o.materia, o.tema)
           select coalesce(r.materia, v.materia) as materia, coalesce(r.tema, v.tema) as tema,
                  coalesce(r.tentativas, 0) as tentativas, coalesce(r.certas, 0) as certas, coalesce(r.erradas, 0) as erradas,
-                 coalesce(v.votos_facil, 0) as votos_facil, coalesce(v.votos_dificil, 0) as votos_dificil
+                 coalesce(v.votos_facil, 0) as votos_facil, coalesce(v.votos_dificil, 0) as votos_dificil,
+                 coalesce(v.votos_chutei, 0) as votos_chutei, coalesce(v.votos_excluir, 0) as votos_excluir
           from r full join v on v.materia = r.materia and v.tema = r.tema
-          where coalesce(r.tentativas, 0) > 0 or coalesce(v.votos_facil, 0) + coalesce(v.votos_dificil, 0) > 0
-          order by coalesce(r.erradas, 0) + coalesce(v.votos_dificil, 0) desc, coalesce(r.erradas, 0) desc, 1, 2`,
-      sql`select objetiva_id, dificuldade, suspeito from votos_obj order by objetiva_id`,
-      sql`select objetiva_id from ultimo_obj where acertou = false order by objetiva_id`
+          where coalesce(r.tentativas, 0) > 0 or coalesce(v.votos_facil, 0) + coalesce(v.votos_dificil, 0) + coalesce(v.votos_chutei, 0) + coalesce(v.votos_excluir, 0) > 0
+          order by coalesce(r.erradas, 0) + coalesce(v.votos_dificil, 0) + coalesce(v.votos_chutei, 0) desc, coalesce(r.erradas, 0) desc, 1, 2`,
+      sql`select objetiva_id, dificuldade, excluir from votos_obj order by objetiva_id`,
+      sql`select objetiva_id from ultimo_obj where acertou = false order by objetiva_id`,
+      sql`select materia, tema from roadmap_assuntos where dominado = true order by materia, tema`
     ]);
 
     const temasCalc = temas.map(t => ({
@@ -113,15 +124,18 @@ export default async function handler(req, res) {
         certas: objetivas.reduce((s, t) => s + t.certas, 0),
         por_tema: objetivas.map(t => ({
           ...t,
+          dominado: dominados.some(d => d.materia === t.materia && d.tema === t.tema),
           taxa_erro: t.tentativas ? Math.round(t.erradas / t.tentativas * 100) / 100 : 0,
-          classe: (t.erradas > 0 || t.votos_dificil > t.votos_facil) ? 'dificil' : (t.votos_facil > 0 ? 'facil' : 'neutro')
+          classe: (t.erradas > 0 || t.votos_dificil > t.votos_facil || t.votos_chutei > 0) ? 'dificil' : (t.votos_facil > 0 ? 'facil' : 'neutro')
         })),
+        temas_dominados: dominados.map(d => ({ materia: d.materia, tema: d.tema })),
         erradas_por_ultimo: erradasObj.map(r => r.objetiva_id),
         votos: {
           faceis: votosObj.filter(v => v.dificuldade === 'f').map(v => v.objetiva_id),
-          dificeis: votosObj.filter(v => v.dificuldade === 'd').map(v => v.objetiva_id)
+          dificeis: votosObj.filter(v => v.dificuldade === 'd').map(v => v.objetiva_id),
+          chutei: votosObj.filter(v => v.dificuldade === 'c').map(v => v.objetiva_id)
         },
-        gabarito_suspeito: votosObj.filter(v => v.suspeito).map(v => v.objetiva_id)
+        excluir: votosObj.filter(v => v.excluir).map(v => v.objetiva_id)
       }
     });
   } catch (e) {

@@ -3,7 +3,7 @@
 //   simulado: apaga os simulados entregues e as respostas Certo/Errado (o roadmap recomeça); com "votos",
 //             também os votos Fácil/Difícil e as marcas de gabarito suspeito do Certo/Errado.
 //   stamina:  apaga as respostas da Stamina (de uma matéria, se vier "materia", ou de todas); com "votos",
-//             também os votos e as marcas de gabarito suspeito dessas perguntas.
+//             também os votos (Fácil/Difícil/Chutei) e as marcas de Excluir dessas perguntas.
 // Sem login, por escolha do usuário: quem tiver o endereço do site também consegue chamar esta rota.
 import { sql, json, semBanco, falha, metodo } from './_db.js';
 

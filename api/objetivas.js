@@ -1,7 +1,8 @@
-// GET /api/objetivas?materia=<slug|todas>&tema=<tema|todos|erros|dificeis>&seed=<texto>&offset=0&limite=500&instante=<da primeira página>
+// GET /api/objetivas?materia=<slug|todas>&tema=<tema|todos|erros|dificeis|chutei>&seed=<texto>&offset=0&limite=500&instante=<da primeira página>
 // Perguntas de múltipla escolha da Stamina diária (uma matéria ou todas). Ordem da rodada: nunca respondidas,
-// depois as erradas da última vez, depois as votadas Difícil, depois o resto e, por fim, as votadas Fácil;
-// dentro de cada grupo, embaralhadas pela seed. O site pede a rodada inteira de uma vez.
+// depois as erradas da última vez, depois as votadas Chutei, depois Difícil, depois o resto e, por fim, as
+// votadas Fácil; dentro de cada grupo, embaralhadas pela seed. Itens marcados Excluir não entram na rodada
+// (ficam só no relatório de GET /api/desempenho, para o Claude apagar do arquivo). O site pede a rodada inteira de uma vez.
 // "instante" funciona como em /api/questoes: as páginas seguintes usam só as respostas dadas até ele.
 // Também devolve, por matéria e tema (de todas as matérias), o total de perguntas, as tentativas, os acertos,
 // os erros para revisar e os votos, e, por dia (fuso de São Paulo), quantas perguntas você respondeu e
@@ -32,22 +33,25 @@ export default async function handler(req, res) {
           where respondida_em <= ${agora}::timestamptz
           order by objetiva_id, respondida_em desc)
         select o.id, o.materia, o.tema, o.enunciado, o.alternativas, o.gabarito, o.explicacao,
-               u.acertou as ultimo_acerto, v.dificuldade, coalesce(v.suspeito, false) as suspeito,
+               u.acertou as ultimo_acerto, v.dificuldade, coalesce(v.excluir, false) as excluir,
                count(*) over ()::int as total
         from objetivas o
         left join u on u.objetiva_id = o.id
         left join votos_obj v on v.objetiva_id = o.id
-        where (${materia}::text = 'todas' or o.materia = ${materia}::text)
+        where coalesce(v.excluir, false) = false
+          and (${materia}::text = 'todas' or o.materia = ${materia}::text)
           and (${tema}::text = 'todos'
            or (${tema}::text = 'erros' and u.acertou = false)
            or (${tema}::text = 'dificeis' and v.dificuldade = 'd')
+           or (${tema}::text = 'chutei' and v.dificuldade = 'c')
            or o.tema = ${tema}::text
            or (${JSON.stringify(temasFiltro)}::jsonb <> '[]'::jsonb and o.tema in (select jsonb_array_elements_text(${JSON.stringify(temasFiltro)}::jsonb))))
         order by case when u.objetiva_id is null then 0
                       when u.acertou = false then 1
-                      when v.dificuldade = 'd' then 2
-                      when v.dificuldade = 'f' then 4
-                      else 3 end,
+                      when v.dificuldade = 'c' then 2
+                      when v.dificuldade = 'd' then 3
+                      when v.dificuldade = 'f' then 5
+                      else 4 end,
                  md5(o.id || ${seed}::text)
         offset ${offset}::int limit ${limite}::int`,
       sql`
@@ -56,7 +60,8 @@ export default async function handler(req, res) {
                count(r.id) filter (where r.acertou)::int as certas,
                count(distinct o.id) filter (where u.acertou = false)::int as erradas_agora,
                count(distinct o.id) filter (where v.dificuldade = 'd')::int as dificeis,
-               count(distinct o.id) filter (where v.dificuldade = 'f')::int as faceis
+               count(distinct o.id) filter (where v.dificuldade = 'f')::int as faceis,
+               count(distinct o.id) filter (where v.dificuldade = 'c')::int as chutei
         from objetivas o
         left join respostas_obj r on r.objetiva_id = o.id
         left join ultimo_obj u on u.objetiva_id = o.id

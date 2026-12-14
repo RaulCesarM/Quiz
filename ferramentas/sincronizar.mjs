@@ -5,8 +5,11 @@
 //   1. confere todos os arquivos de questoes/ (se algum item estiver com problema, não grava nada e a publicação falha);
 //   2. cria as tabelas que faltarem (db/schema.sql, que nunca apaga nada);
 //   3. grava as questões novas e atualiza as que foram corrigidas nos arquivos;
-//   4. faz o mesmo com as perguntas da Stamina (pasta objetivas/, um arquivo por matéria: objetivas/<matéria>.json).
-// Nunca apaga questões, respostas nem votos.
+//   4. faz o mesmo com as perguntas da Stamina (pasta objetivas/, um arquivo por matéria: objetivas/<matéria>.json)
+//      e, só para a Stamina, apaga do banco qualquer pergunta que tenha sumido do arquivo da sua matéria
+//      (junto com as respostas e o voto dela) — é assim que o Claude "apaga" um item marcado Excluir no site:
+//      remove do json e, no próximo deploy, o banco acompanha.
+// Certo/Errado (questoes/) nunca apaga nada; a Stamina (objetivas/) apaga só o que sumiu do arquivo.
 //
 // Só mexe no banco na publicação de produção (VERCEL_ENV=production) ou com SINCRONIZAR=1.
 // O endereço do banco vem das variáveis de ambiente da Vercel e nunca aparece no log.
@@ -110,7 +113,7 @@ async function main() {
   }
   console.log(`[banco] Pronto: ${total} questões nos arquivos; ${novas} novas, ${atualizadas} corrigidas, ${total - novas - atualizadas} sem mudança.`);
 
-  // 4. Português objetivo, com a mesma lógica: insere novas e atualiza as corrigidas.
+  // 4. Stamina, com a mesma lógica: insere novas e atualiza as corrigidas.
   if (objetivas.length) {
     const linhas = await sql`
       insert into objetivas as o (id, materia, tema, enunciado, alternativas, gabarito, explicacao, lote)
@@ -126,6 +129,25 @@ async function main() {
       returning (xmax = 0) as nova`;
     const n = linhas.filter(l => l.nova).length;
     console.log(`[banco] Stamina: ${objetivas.length} perguntas em ${arquivosObj.length} matérias; ${n} novas, ${linhas.length - n} corrigidas.`);
+  }
+
+  // 5. Stamina: apaga do banco o que sumiu dos arquivos (só nas matérias que têm objetivas/<matéria>.json).
+  //    É o único lugar do projeto que apaga questão: o item marcado "Excluir" no site, depois de removido
+  //    do arquivo pelo Claude, desaparece do banco aqui (respostas e voto dele somem junto).
+  if (arquivosObj.length) {
+    const materiasComArquivo = arquivosObj.map(a => a.replace(/\.json$/, ''));
+    const idsNosArquivos = objetivas.map(q => q.id);
+    const sumidas = await sql`
+      select id from objetivas
+      where materia in (select jsonb_array_elements_text(${JSON.stringify(materiasComArquivo)}::jsonb))
+        and id not in (select jsonb_array_elements_text(${JSON.stringify(idsNosArquivos)}::jsonb))`;
+    if (sumidas.length) {
+      const idsSumidas = JSON.stringify(sumidas.map(l => l.id));
+      await sql`delete from respostas_obj where objetiva_id in (select jsonb_array_elements_text(${idsSumidas}::jsonb))`;
+      await sql`delete from votos_obj where objetiva_id in (select jsonb_array_elements_text(${idsSumidas}::jsonb))`;
+      await sql`delete from objetivas where id in (select jsonb_array_elements_text(${idsSumidas}::jsonb))`;
+      console.log(`[banco] Stamina: ${sumidas.length} apagada(s) do banco (não estão mais nos arquivos objetivas/).`);
+    }
   }
 }
 
