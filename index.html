@@ -1155,9 +1155,6 @@ async function entregar() {
     const r = await dados.entregarProva(corpo, PR.itens);
     RES = { simulado: r.simulado, tipo: PR.tipo, alvo: PR.alvo, titulo: PR.titulo, itens: PR.itens, resp: Object.fromEntries(corpo.respostas.map(x => [x.id, x.r])), filtro: 'erros' };
     guardar(RES_KEY, RES); PR = null; apagar(PR_KEY);
-    // Prova completa fecha um ciclo de estudo: zera os indicadores do Certo/Errado (mantém os votos),
-    // pra começar o próximo ciclo do zero. A Stamina não é afetada.
-    if (corpo.tipo === 'completa') { try { await dados.resetar({ escopo: 'simulado', votos: false }); } catch (e) {} }
     await atualizarHist(); try { MATERIAS = await dados.materias(); } catch (e) {}
     irPara('resultado'); scrollTo(0, 0);
   } catch (e) { PR.erro = 'Não consegui entregar (' + e.message + '). Suas respostas continuam guardadas; tente de novo.'; renderProva('conf'); }
