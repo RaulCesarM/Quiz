@@ -303,6 +303,11 @@ body[data-view=stamina-desempenho] .pag{max-width:1712px;padding:12px 18px 20px;
 .kpi-duo>div+div{border-left:1px solid var(--rule);padding-left:8px}
 .kpi-duo b{font-size:22px}
 .kpi-duo span{font-size:12px}
+.kpi-trio{display:grid;grid-template-columns:repeat(3,1fr);align-items:center;gap:6px}
+.kpi-trio>div{text-align:center;min-width:0}
+.kpi-trio>div+div{border-left:1px solid var(--rule);padding-left:6px}
+.kpi-trio b{font-size:19px}
+.kpi-trio span{font-size:11px}
 @media(max-width:900px){.sd-heading{align-items:flex-start;flex-direction:column;gap:8px}.sd-chart-toggle{display:block}.sd-charts{grid-template-columns:1fr}.sd-charts[data-grafico=periodo] .sd-chart-materia,.sd-charts[data-grafico=materia] .sd-chart-periodo{display:none}.kpis.kpis-stamina{grid-template-columns:repeat(2,minmax(0,1fr))}}
 .cols-st{display:flex;align-items:flex-end;gap:6px;height:150px;margin-top:12px;border-bottom:1px solid var(--rule)}
 .materias-chart-scroll{overflow-x:auto;overscroll-behavior-x:contain;margin-top:8px}
@@ -1041,7 +1046,6 @@ function banda(ativo) {
 }
 function renderSimulado() {
   const R = ROAD, el = $('v-simulado');
-  const erros = MATERIAS.reduce((s, m) => s + (m.erradas_agora || 0), 0);
   const rasc = PR ? `<div class="card rascunho" id="rascunho"><b>Simulado em andamento: ${esc(PR.titulo)}</b><span class="nota">${Object.keys(PR.resp).length} de ${PR.itens.length} respondidos.${SV.msg ? ' ' + esc(SV.msg) : ''}</span><div class="acts"><a class="btn laranja" href="#prova">Continuar</a><button class="btn cinza" data-acao="descartar">Descartar</button></div></div>` : '';
   const blocos = BLOCOS.map(B => {
     const b = R.blocos[B.id], aberto = SV.abertos.has(B.id);
@@ -1060,7 +1064,6 @@ function renderSimulado() {
     <div class="card completa sim-hero"><span class="t"><span class="eyebrow">PROVA COMPLETA</span><b>Simulado PRF · 120 itens</b><span class="nota">Todos os blocos · 4h30 · −1 por erro · em branco vale zero</span></span><button class="btn azul" data-prova="completa">Começar prova →</button></div>
     <div><span class="eyebrow">OU TREINE POR BLOCO E MATÉRIA</span><div class="sim-blocks">${blocos}</div></div>
     <div class="card sim-subject"><div><b>Treinar uma matéria</b><p class="nota">Até 20 itens no formato de prova.</p></div><select id="sim-materia" aria-label="Matéria do simulado">${opcoesMateria}</select><button class="btn linha" data-prova="materia">Escolher matéria →</button></div>
-    <div class="card completa sim-errors" style="border-color:var(--rule)"><span class="t"><b>Refazer meus erros</b><span class="nota">${erros ? plural(erros, 'item errado', 'itens errados') + ' da última vez · até ' + MAX_ERROS + ' por simulado' : 'Quando houver itens errados, você pode montar uma revisão com até ' + MAX_ERROS + ' questões.'}</span></span><button class="btn linha" data-prova="erros"${erros ? '' : ' disabled'}>${erros ? 'Revisar erros →' : 'Sem erros ainda'}</button></div>
     <p class="nota">Blocos: pontos líquidos projetados para a prova. Matérias: aproveitamento líquido (certas menos erradas, dividido pelos itens) nos seus simulados. Cada matéria sozinha tem ${POR_MATERIA} itens.</p>
   </div>`;
   SV.msg = '';
@@ -1727,25 +1730,55 @@ function serieSimulado(modo) {
   return out;
 }
 function renderDesempenho() {
-  const R = ROAD, el = $('v-desempenho');
+  const el = $('v-desempenho');
   const S = HIST.simulados.slice(0, 8).reverse();
   const conv = s => Math.round((s.certas - s.erradas) / s.itens * 120);
   const titulo = S.length >= 2 ? `De ${sinal(conv(S[0]))} para ${sinal(conv(S[S.length - 1]))} pontos em ${S.length} simulados` : S.length === 1 ? `Primeiro simulado: ${sinal(conv(S[0]))} pontos em 120` : 'Faça seu primeiro simulado';
-  const resp = R.certas + R.erradas;
-  const kpis = `<div class="kpis"><div class="kpi"><b>${R.total === null ? '—' : sinal(R.total)}</b><span>projetados</span></div><div class="kpi"><b>${resp ? pct(R.certas / resp) + '%' : '—'}</b><span>de acerto</span></div><div class="kpi"><b>${R.base ? pct(R.brancos / R.base) + '%' : '—'}</b><span>em branco</span></div></div>`;
-  const frSt = temasFracos('todas');
-  const st = `<a class="st-linha" href="#stamina-desempenho">${ICO.raio}<span>Stamina: ${diasNaSemana()} de 7 dias com a meta${frSt.length ? ` · temas fracos: ${esc(juntar(frSt.map(nomeTema)))}` : ''} ›</span></a>`;
-  const tab = `<div class="card"><b style="font-size:16px">Projeção por matéria</b><div class="tabela" style="margin-top:6px"><table><thead><tr><th>Matéria</th><th>Bloco</th><th class="nm">Itens</th><th class="nm">Líquido</th><th class="nm">Na prova</th></tr></thead><tbody>${R.mats.map(m => `<tr><td>${esc(curto(m.slug))}</td><td>${m.bloco}</td><td class="nm">${m.n}</td><td class="nm">${m.taxa === null ? '–' : pct(m.taxa) + '%'}</td><td class="nm">${m.taxa === null ? '–' : (m.taxa * m.peso).toFixed(1)} de ${m.peso}</td></tr>`).join('')}</tbody></table></div></div>`;
   el.innerHTML = banda('desempenho') + `<div class="pag">
     ${performanceTabs('simulado')}
-    <div class="sd-heading"><div><span class="eyebrow">DESEMPENHO · SIMULADO</span><h1 style="font-size:25px;margin-top:4px">Sua evolução na prova.</h1></div></div>
+    <div class="sd-heading"><div><span class="eyebrow">DESEMPENHO · SIMULADO</span><h1 style="font-size:25px;margin-top:4px">Sua evolução na prova.</h1></div><div class="sd-actions"><button class="btn linha" id="sim-baixar">Baixar métricas</button><button class="btn perigo" id="reset-abrir" aria-expanded="false" aria-controls="reset-conf">Resetar desempenho</button></div></div>
+    <div id="reset-conf" class="reset-conf" hidden>
+      <p><b>Apagar o histórico do simulado?</b> Somem os simulados entregues, as respostas Certo/Errado e os dados de progresso ${MODO === 'banco' ? 'em todos os aparelhos' : 'neste navegador'}. A Stamina não muda (ela tem o próprio reset, no Desempenho dela). As questões continuam. Não dá para desfazer.</p>
+      <label class="chk"><input type="checkbox" id="reset-votos"> Apagar também os votos Fácil/Difícil e as marcas de gabarito suspeito do Certo/Errado</label>
+      <div class="acts"><button class="btn perigo cheio" id="reset-ok">Apagar desempenho</button><button class="btn cinza" id="reset-nao">Cancelar</button></div>
+      <p class="nota" id="reset-msg" role="status"></p>
+    </div>
     <div><h2 style="font-size:22px;line-height:1.2">${esc(titulo)}</h2></div>
-    ${kpis}${st}
     <div class="sd-chart-toggle"><span class="seg" role="group" aria-label="Gráfico de desempenho"><button data-sd-chart-sim="periodo" aria-pressed="${SIMG.grafico === 'periodo'}">Por data</button><button data-sd-chart-sim="materia" aria-pressed="${SIMG.grafico === 'materia'}">Por matéria</button></span></div>
     <div id="simu-graf-wrap">${DES ? graficosSimuladoHtml() : '<p class="nota">Carregando…</p>'}</div>
-    <details class="tudo" id="tudo"><summary>Ver tudo: matérias, temas, copiar e resetar</summary><div class="tudo-corpo">${tab}<div id="tudo-des"><p class="nota">Carregando…</p></div></div></details>
   </div>`;
   carregarDetalhes();
+  const abrir = $('reset-abrir'), conf = $('reset-conf');
+  const mostrarR = v => { conf.hidden = !v; abrir.setAttribute('aria-expanded', String(v)); if (v) $('reset-nao').focus(); else abrir.focus(); };
+  abrir.onclick = () => mostrarR(conf.hidden);
+  $('reset-nao').onclick = () => mostrarR(false);
+  $('reset-ok').onclick = async ev => {
+    const b = ev.currentTarget; b.disabled = true; $('reset-msg').textContent = 'Apagando…';
+    try {
+      const r = await dados.resetar({ escopo: 'simulado', votos: $('reset-votos').checked });
+      RES = null; apagar(RES_KEY);
+      await Promise.all([atualizarHist(), dados.materias().then(m => { MATERIAS = m; }).catch(() => {})]);
+      renderDesempenho();
+      const pag = $('v-desempenho').querySelector('.pag');
+      pag.insertAdjacentHTML('afterbegin', `<p class="aviso ok" role="status">Simulado zerado: ${plural(r.respostas_apagadas, 'resposta apagada', 'respostas apagadas')}${r.simulados_apagados ? `, ${plural(r.simulados_apagados, 'simulado', 'simulados')}` : ''}${r.votos_apagados ? ` e ${plural(r.votos_apagados, 'voto', 'votos')}` : ''}.</p>`);
+    } catch (e) { b.disabled = false; $('reset-msg').textContent = 'Não consegui apagar: ' + e.message; }
+  };
+  $('sim-baixar').onclick = async ev => {
+    const b = ev.currentTarget; b.disabled = true; const rotulo = b.textContent;
+    try {
+      const r = DES || await dados.desempenho();
+      const txt = JSON.stringify({
+        gerado_em: r.gerado_em, totais: r.totais, por_materia: r.por_materia, temas: r.temas,
+        erradas_por_ultimo: r.erradas_por_ultimo, votos: r.votos, gabarito_suspeito: r.gabarito_suspeito
+      }, null, 2);
+      const url = URL.createObjectURL(new Blob([txt], { type: 'application/json' }));
+      const a = document.createElement('a');
+      a.href = url; a.download = `simulado-${diaLocal(new Date())}.json`;
+      document.body.appendChild(a); a.click(); a.remove();
+      setTimeout(() => URL.revokeObjectURL(url), 2000);
+    } catch (e) { b.textContent = 'Não consegui baixar'; setTimeout(() => { b.textContent = rotulo; }, 2500); }
+    finally { b.disabled = false; }
+  };
 }
 const segBtnSim = (m, t) => `<button data-modo-sim="${m}" aria-pressed="${SIMG.modo === m}">${t}</button>`;
 // Dois gráficos no padrão da Stamina: progresso por dia (com seletor de período) e acertos/erros por matéria.
@@ -1775,45 +1808,9 @@ $('v-desempenho').addEventListener('click', ev => {
   const m = ev.target.closest('[data-modo-sim]'); if (m) { SIMG.modo = m.dataset.modoSim; const w = $('simu-graf-wrap'); if (w) w.innerHTML = graficosSimuladoHtml(); const n = document.querySelector('[data-modo-sim="' + SIMG.modo + '"]'); if (n) n.focus(); return; }
 });
 async function carregarDetalhes() {
-  const alvo = $('tudo-des'); if (!alvo) return;
-  try { DES = await dados.desempenho(); } catch (e) { alvo.innerHTML = `<p class="aviso">Não consegui carregar os detalhes (${esc(e.message)}).</p>`; return; }
-  const graficos = $('simu-graf-wrap'); if (graficos) graficos.innerHTML = graficosSimuladoHtml();
-  const temas = (DES.temas || []).filter(t => t.tentativas || t.votos_dificil || t.votos_facil);
-  const tabT = temas.length ? `<div class="card"><b style="font-size:16px">Certo/Errado por tema</b><p class="nota">Todas as respostas, de simulados e de antes. Temas com mais erros e votos Difícil primeiro.</p><div class="tabela" style="margin-top:6px"><table><thead><tr><th>Tema</th><th>Matéria</th><th class="nm">Tent.</th><th class="nm">Erro</th><th class="nm">Fácil</th><th class="nm">Difícil</th></tr></thead><tbody>${temas.map(x => `<tr><td>${esc(x.tema)}</td><td>${esc(x.materia)}</td><td class="nm">${x.tentativas}</td><td class="nm">${x.tentativas ? pct(x.erradas / x.tentativas) + '%' : '–'}</td><td class="nm">${x.votos_facil}</td><td class="nm">${x.votos_dificil}</td></tr>`).join('')}</tbody></table></div>${(DES.gabarito_suspeito || []).length ? `<p class="nota" style="margin-top:8px">Gabarito suspeito: ${DES.gabarito_suspeito.map(esc).join(', ')}.</p>` : ''}</div>` : '';
-  alvo.innerHTML = `${tabT}
-    <div class="card"><b style="font-size:16px">Pedir questões novas</b><p class="nota">Toque em Copiar desempenho e cole no chat do Claude: vão junto os simulados, os erros, os votos e a projeção da prova.</p><div class="acts" style="margin-top:10px"><button class="btn linha" id="copiar">Copiar desempenho</button></div><textarea id="jsonout" readonly hidden aria-label="desempenho.json"></textarea></div>
-    <section class="card" aria-label="Resetar desempenho do simulado"><button class="btn perigo" id="reset-abrir" aria-expanded="false" aria-controls="reset-conf">Resetar desempenho do simulado</button>
-      <div id="reset-conf" class="reset-conf" hidden style="margin-top:12px">
-        <p><b>Apagar o histórico do simulado?</b> Somem os simulados entregues, as respostas Certo/Errado e os dados da projeção ${MODO === 'banco' ? 'em todos os aparelhos' : 'neste navegador'}. A Stamina não muda (ela tem o próprio reset, no Desempenho dela). As questões continuam. Não dá para desfazer.</p>
-        <label class="chk"><input type="checkbox" id="reset-votos"> Apagar também os votos Fácil/Difícil e as marcas de gabarito suspeito do Certo/Errado</label>
-        <div class="acts"><button class="btn perigo cheio" id="reset-ok">Apagar desempenho</button><button class="btn cinza" id="reset-nao">Cancelar</button></div>
-        <p class="nota" id="reset-msg" role="status"></p>
-      </div></section>`;
-  const montarRelatorio = () => {
-    const R = ROAD;
-    return { ...DES, projecao_prova: { base_itens: R.base, total_projetado: R.total, nivel: R.nivel, blocos: Object.fromEntries(BLOCOS.map(B => [B.id, { projetado: R.blocos[B.id].proj === null ? null : Math.round(R.blocos[B.id].proj * 10) / 10, parcial: R.blocos[B.id].parcial, minimo: B.min, meta: B.meta, itens: B.itens }])), materias: R.mats.map(m => ({ slug: m.slug, bloco: m.bloco, peso: m.peso, itens_na_base: m.n, certas: m.c, erradas: m.e, brancos: m.b, liquido: m.taxa === null ? null : Math.round(m.taxa * 100) / 100 })) }, simulados_recentes: HIST.simulados.slice(0, 20), stamina: resumoStamina() };
-  };
-  $('copiar').onclick = ev => {
-    const b = ev.currentTarget;
-    const txt = JSON.stringify(montarRelatorio(), null, 2), out = $('jsonout');
-    const mostrar = () => { out.value = txt; out.hidden = false; out.focus(); out.select(); b.textContent = 'Selecione o texto abaixo e copie'; };
-    try { navigator.clipboard.writeText(txt).then(() => { b.textContent = 'Copiado'; }).catch(mostrar); } catch (e) { mostrar(); }
-  };
-  const abrir = $('reset-abrir'), conf = $('reset-conf');
-  const mostrarR = v => { conf.hidden = !v; abrir.setAttribute('aria-expanded', String(v)); if (v) $('reset-nao').focus(); else abrir.focus(); };
-  abrir.onclick = () => mostrarR(conf.hidden);
-  $('reset-nao').onclick = () => mostrarR(false);
-  $('reset-ok').onclick = async ev => {
-    const b = ev.currentTarget; b.disabled = true; $('reset-msg').textContent = 'Apagando…';
-    try {
-      const r = await dados.resetar({ escopo: 'simulado', votos: $('reset-votos').checked });
-      RES = null; apagar(RES_KEY);
-      await Promise.all([atualizarHist(), dados.materias().then(m => { MATERIAS = m; }).catch(() => {})]);
-      renderDesempenho();
-      const pag = $('v-desempenho').querySelector('.pag');
-      pag.insertAdjacentHTML('afterbegin', `<p class="aviso ok" role="status">Simulado zerado: ${plural(r.respostas_apagadas, 'resposta apagada', 'respostas apagadas')}${r.simulados_apagados ? `, ${plural(r.simulados_apagados, 'simulado', 'simulados')}` : ''}${r.votos_apagados ? ` e ${plural(r.votos_apagados, 'voto', 'votos')}` : ''}.</p>`);
-    } catch (e) { b.disabled = false; $('reset-msg').textContent = 'Não consegui apagar: ' + e.message; }
-  };
+  const graficos = $('simu-graf-wrap'); if (!graficos) return;
+  try { DES = await dados.desempenho(); } catch (e) { graficos.innerHTML = `<p class="aviso">Não consegui carregar os detalhes (${esc(e.message)}).</p>`; return; }
+  graficos.innerHTML = graficosSimuladoHtml();
 }
 
 /* ============ Stamina diária: todas as matérias, sem limite, 10 s por pergunta, meta diária de 10 ============ */
@@ -2159,8 +2156,8 @@ function renderStDesempenho() {
   const titulo = est.n ? `Esta semana: ${plural(est.n, 'pergunta', 'perguntas')}, ${pc(est)} de acerto` : 'Nenhuma pergunta nesta semana ainda';
   const comp = ant.n ? `Semana passada: ${plural(ant.n, 'pergunta', 'perguntas')}, ${pc(ant)} de acerto.` : 'Semana passada: nenhuma pergunta.';
   const T = temasSt('todas'), tent = T.reduce((s, t) => s + t.tentativas, 0), cert = T.reduce((s, t) => s + t.certas, 0);
-  const nNaoCurti = T.reduce((s, t) => s + t.nao_curti, 0), nAmei = T.reduce((s, t) => s + t.amei, 0), hn = hojeN(), seq = sequencia();
-  const kpis = `<div class="kpis kpis-stamina"><div class="kpi"><b>${hn}</b><span>hoje${hn >= META_STAMINA ? ' · meta feita' : ` · meta ${META_STAMINA}`}</span></div><div class="kpi"><b>${seq}</b><span>${seq === 1 ? 'dia seguido' : 'dias seguidos'}</span></div><div class="kpi"><b>${tent ? pct(cert / tent) + '%' : '–'}</b><span>de acerto em ${tent}</span></div><div class="kpi kpi-duo"><div><b>${nAmei}</b><span>❤️ amei</span></div><div><b>${nNaoCurti}</b><span>👎 não curti</span></div></div></div>`;
+  const nNaoCurti = T.reduce((s, t) => s + t.nao_curti, 0), nAmei = T.reduce((s, t) => s + t.amei, 0), nCurti = T.reduce((s, t) => s + t.curti, 0), hn = hojeN(), seq = sequencia();
+  const kpis = `<div class="kpis kpis-stamina"><div class="kpi"><b>${hn}</b><span>hoje${hn >= META_STAMINA ? ' · meta feita' : ` · meta ${META_STAMINA}`}</span></div><div class="kpi"><b>${seq}</b><span>${seq === 1 ? 'dia seguido' : 'dias seguidos'}</span></div><div class="kpi"><b>${tent ? pct(cert / tent) + '%' : '–'}</b><span>de acerto em ${tent}</span></div><div class="kpi kpi-trio"><div><b>${nCurti}</b><span>👍 curti</span></div><div><b>${nAmei}</b><span>❤️ amei</span></div><div><b>${nNaoCurti}</b><span>👎 não curti</span></div></div></div>`;
   // Progresso: colunas empilhadas (azul = certas, vermelho = erradas); acima, quantas; abaixo, o % de acerto.
   const S = serieSt(SD.modo), ymax = Math.max(10, ...S.map(x => x.n)), H = 58, h = v => (v / ymax * H).toFixed(1);
   const cols = S.map(x => `<div class="col" title="${esc(x.nome)}: ${x.n} perguntas${x.n - x.u ? `, ${x.c} certas e ${x.e} erradas` : ''}"><span>${x.n || ''}</span><span class="pilha">${x.c ? `<i class="c" style="height:${h(x.c)}px"></i>` : ''}${x.e ? `<i class="e" style="height:${h(x.e)}px"></i>` : ''}${x.u ? `<i class="u" style="height:${h(x.u)}px"></i>` : ''}</span></div>`).join('');
