@@ -67,7 +67,7 @@ export default async function handler(req, res) {
                  count(*) filter (where acertou)::int     as certas,
                  count(*) filter (where not acertou)::int as erradas
           from respostas
-          where respondida_em > now() - interval '30 days'
+          where respondida_em > now() - interval '210 days'
           group by 1 order by 1`,
       sql`select questao_id from ultimo_resultado where acertou = false order by questao_id`,
       sql`select questao_id, dificuldade, suspeito from votos order by questao_id`,
