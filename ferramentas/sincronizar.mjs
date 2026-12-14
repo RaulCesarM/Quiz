@@ -7,8 +7,8 @@
 //   3. grava as questões novas e atualiza as que foram corrigidas nos arquivos;
 //   4. faz o mesmo com as perguntas da Stamina (pasta objetivas/, um arquivo por matéria: objetivas/<matéria>.json)
 //      e, só para a Stamina, apaga do banco qualquer pergunta que tenha sumido do arquivo da sua matéria
-//      (junto com as respostas e o voto dela) — é assim que o Claude "apaga" um item marcado Excluir no site:
-//      remove do json e, no próximo deploy, o banco acompanha.
+//      (junto com as respostas e o voto dela) — é assim que o Claude "apaga" um item votado 👎 Não curti no
+//      site: remove do json e, no próximo deploy, o banco acompanha.
 // Certo/Errado (questoes/) nunca apaga nada; a Stamina (objetivas/) apaga só o que sumiu do arquivo.
 //
 // Só mexe no banco na publicação de produção (VERCEL_ENV=production) ou com SINCRONIZAR=1.
@@ -132,8 +132,8 @@ async function main() {
   }
 
   // 5. Stamina: apaga do banco o que sumiu dos arquivos (só nas matérias que têm objetivas/<matéria>.json).
-  //    É o único lugar do projeto que apaga questão: o item marcado "Excluir" no site, depois de removido
-  //    do arquivo pelo Claude, desaparece do banco aqui (respostas e voto dele somem junto).
+  //    É o único lugar do projeto que apaga questão: o item votado "👎 Não curti" no site, depois de
+  //    removido do arquivo pelo Claude, desaparece do banco aqui (respostas e voto dele somem junto).
   if (arquivosObj.length) {
     const materiasComArquivo = arquivosObj.map(a => a.replace(/\.json$/, ''));
     const idsNosArquivos = objetivas.map(q => q.id);

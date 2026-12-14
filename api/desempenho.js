@@ -10,17 +10,16 @@ export const REGRA = {
 
 // Português objetivo é treino, não simulado: a próxima bateria pesa mais nos pontos fracos.
 export const REGRA_OBJ = {
-  dificeis_e_erradas: 0.6,
-  faceis: 0.1,
+  nao_curti_e_erradas: 0.6,
+  curti_e_amei: 0.1,
   outros_temas: 0.3,
   observacao: 'Treino da Stamina, por pasta/folha (stamina_detalhe.por_tema): "dominado" = true não gera ' +
-    'mais pergunta ali. "faceis" pede versão mais difícil da(s) próxima(s) pergunta(s) daquela folha e ' +
-    'conferir se a folha cobre todo o assunto (pode faltar sub-tópico). "dificeis" (entendeu, mas esquece) ' +
-    'e "chutei" (não entendeu, não aprendeu ainda) pesam a favor de gerar mais perguntas novas nesse ponto; ' +
-    'para "chutei" a explicação da pergunta nova deve ser mais didática, não só mais repetida. Os ids em ' +
-    '"excluir" (gabarito errado ou pergunta sem sentido) devem ser apagados de objetivas/<matéria>.json ao ' +
-    'gerar o próximo lote — o item some do banco sozinho na próxima publicação (ferramentas/sincronizar.mjs). ' +
-    'Fora isso, questões novas nunca apagam as existentes.'
+    'mais pergunta ali (veja temas_dominados). Voto por pergunta (stamina_detalhe.votos): "curti" (gostei, ' +
+    'quero mais algumas desse tipo) e "amei" (quero bastante desse tipo) pedem mais perguntas no mesmo ' +
+    'estilo. "nao_curti" (a pergunta não ficou boa) é o sinal para apagar aquele id de ' +
+    'objetivas/<matéria>.json e gerar outro no lugar ao montar o próximo lote — o item some do banco ' +
+    'sozinho na próxima publicação (ferramentas/sincronizar.mjs). Fora isso, questões novas nunca apagam ' +
+    'as existentes.'
 };
 
 export default async function handler(req, res) {
@@ -79,20 +78,19 @@ export default async function handler(req, res) {
             from objetivas o join respostas_obj r on r.objetiva_id = o.id
             group by o.materia, o.tema),
           v as (
-            select o.materia, o.tema, count(*) filter (where v.dificuldade = 'f')::int as votos_facil,
-                   count(*) filter (where v.dificuldade = 'd')::int as votos_dificil,
-                   count(*) filter (where v.dificuldade = 'c')::int as votos_chutei,
-                   count(*) filter (where v.excluir)::int as votos_excluir
+            select o.materia, o.tema, count(*) filter (where v.dificuldade = 'g')::int as votos_curti,
+                   count(*) filter (where v.dificuldade = 'a')::int as votos_amei,
+                   count(*) filter (where v.dificuldade = 'n')::int as votos_nao_curti
             from votos_obj v join objetivas o on o.id = v.objetiva_id
             group by o.materia, o.tema)
           select coalesce(r.materia, v.materia) as materia, coalesce(r.tema, v.tema) as tema,
                  coalesce(r.tentativas, 0) as tentativas, coalesce(r.certas, 0) as certas, coalesce(r.erradas, 0) as erradas,
-                 coalesce(v.votos_facil, 0) as votos_facil, coalesce(v.votos_dificil, 0) as votos_dificil,
-                 coalesce(v.votos_chutei, 0) as votos_chutei, coalesce(v.votos_excluir, 0) as votos_excluir
+                 coalesce(v.votos_curti, 0) as votos_curti, coalesce(v.votos_amei, 0) as votos_amei,
+                 coalesce(v.votos_nao_curti, 0) as votos_nao_curti
           from r full join v on v.materia = r.materia and v.tema = r.tema
-          where coalesce(r.tentativas, 0) > 0 or coalesce(v.votos_facil, 0) + coalesce(v.votos_dificil, 0) + coalesce(v.votos_chutei, 0) + coalesce(v.votos_excluir, 0) > 0
-          order by coalesce(r.erradas, 0) + coalesce(v.votos_dificil, 0) + coalesce(v.votos_chutei, 0) desc, coalesce(r.erradas, 0) desc, 1, 2`,
-      sql`select objetiva_id, dificuldade, excluir from votos_obj order by objetiva_id`,
+          where coalesce(r.tentativas, 0) > 0 or coalesce(v.votos_curti, 0) + coalesce(v.votos_amei, 0) + coalesce(v.votos_nao_curti, 0) > 0
+          order by coalesce(r.erradas, 0) + coalesce(v.votos_nao_curti, 0) desc, coalesce(r.erradas, 0) desc, 1, 2`,
+      sql`select objetiva_id, dificuldade from votos_obj order by objetiva_id`,
       sql`select objetiva_id from ultimo_obj where acertou = false order by objetiva_id`,
       sql`select materia, tema from roadmap_assuntos where dominado = true order by materia, tema`
     ]);
@@ -126,16 +124,15 @@ export default async function handler(req, res) {
           ...t,
           dominado: dominados.some(d => d.materia === t.materia && d.tema === t.tema),
           taxa_erro: t.tentativas ? Math.round(t.erradas / t.tentativas * 100) / 100 : 0,
-          classe: (t.erradas > 0 || t.votos_dificil > t.votos_facil || t.votos_chutei > 0) ? 'dificil' : (t.votos_facil > 0 ? 'facil' : 'neutro')
+          classe: (t.erradas > 0 || t.votos_nao_curti > 0) ? 'revisar' : (t.votos_amei > 0 ? 'amei' : (t.votos_curti > 0 ? 'curti' : 'neutro'))
         })),
         temas_dominados: dominados.map(d => ({ materia: d.materia, tema: d.tema })),
         erradas_por_ultimo: erradasObj.map(r => r.objetiva_id),
         votos: {
-          faceis: votosObj.filter(v => v.dificuldade === 'f').map(v => v.objetiva_id),
-          dificeis: votosObj.filter(v => v.dificuldade === 'd').map(v => v.objetiva_id),
-          chutei: votosObj.filter(v => v.dificuldade === 'c').map(v => v.objetiva_id)
-        },
-        excluir: votosObj.filter(v => v.excluir).map(v => v.objetiva_id)
+          curti: votosObj.filter(v => v.dificuldade === 'g').map(v => v.objetiva_id),
+          amei: votosObj.filter(v => v.dificuldade === 'a').map(v => v.objetiva_id),
+          nao_curti: votosObj.filter(v => v.dificuldade === 'n').map(v => v.objetiva_id)
+        }
       }
     });
   } catch (e) {

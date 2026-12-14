@@ -99,20 +99,20 @@ select distinct on (objetiva_id) objetiva_id, acertou, respondida_em
 from respostas_obj
 order by objetiva_id, respondida_em desc;
 
--- Voto Fácil/Difícil/Chutei e marca de exclusão das objetivas (Stamina): um registro por questão.
--- "suspeito" é campo antigo, mantido mas não usado mais (nunca apagamos coluna); use "excluir".
+-- Voto de qualidade da pergunta das objetivas (Stamina): um registro por questão.
+-- "suspeito" é campo antigo, mantido mas não usado mais (nunca apagamos coluna).
 create table if not exists votos_obj (
   objetiva_id   text primary key references objetivas(id),
   dificuldade   char(1) check (dificuldade in ('f', 'd')),
   suspeito      boolean not null default false,
   atualizado_em timestamptz not null default now()
 );
--- Migração (2026-12-14): "Chutei" (não entendeu, não aprendeu) e "excluir" (gabarito errado ou
--- pergunta sem sentido — o Claude usa para apagar o item do arquivo e do banco no próximo lote).
--- Idempotente: pode rodar de novo sem medo.
-alter table votos_obj add column if not exists excluir boolean not null default false;
+-- Migração (2026-12-14): voto de 3 posições — 👍 Curti (g), ❤️ Amei (a), 👎 Não curti (n).
+-- "Não curti" é o sinal para o Claude apagar o item do arquivo e substituir por uma pergunta nova
+-- no próximo lote (ver GET /api/desempenho). Reaproveita a coluna "dificuldade" (campo antigo de
+-- Fácil/Difícil, nunca renomeado — não apagamos nem renomeamos coluna). Idempotente: pode rodar de novo sem medo.
 alter table votos_obj drop constraint if exists votos_obj_dificuldade_check;
-alter table votos_obj add constraint votos_obj_dificuldade_check check (dificuldade in ('f', 'd', 'c'));
+alter table votos_obj add constraint votos_obj_dificuldade_check check (dificuldade in ('g', 'a', 'n'));
 
 -- Simulados no modo prova: cada entrega vira um registro, com os itens e a resposta dada (C, E ou B = em branco).
 -- O roadmap e o desempenho saem daqui. As respostas C/E também entram em "respostas", como antes.
