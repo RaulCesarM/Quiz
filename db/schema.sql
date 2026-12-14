@@ -111,6 +111,10 @@ create table if not exists votos_obj (
 -- "Não curti" é o sinal para o Claude apagar o item do arquivo e substituir por uma pergunta nova
 -- no próximo lote (ver GET /api/desempenho). Reaproveita a coluna "dificuldade" (campo antigo de
 -- Fácil/Difícil, nunca renomeado — não apagamos nem renomeamos coluna). Idempotente: pode rodar de novo sem medo.
+-- Limpa valores de esquemas antigos (f/d de Fácil/Difícil, c de Chutei) que não existem mais e que
+-- travariam a constraint nova em bancos que já tinham votos — vira "sem voto" (não dá pra migrar
+-- Fácil/Difícil pra Curti/Não-curti com segurança, é um conceito diferente).
+update votos_obj set dificuldade = null where dificuldade not in ('g', 'a', 'n');
 alter table votos_obj drop constraint if exists votos_obj_dificuldade_check;
 alter table votos_obj add constraint votos_obj_dificuldade_check check (dificuldade in ('g', 'a', 'n'));
 
