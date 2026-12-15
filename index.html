@@ -359,8 +359,8 @@ body[data-view=stamina-desempenho] .pag{max-width:1712px;padding:12px 18px 20px;
 .alt.apagada{opacity:.55}
 .st-fim{display:flex;flex-direction:column;gap:12px;text-align:left}
 .sel2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
-.campo{display:flex;flex-direction:column;gap:2px;font-size:13px;color:var(--mute)}
-.campo select{min-height:44px;border-radius:10px;border:1px solid var(--rule);background:var(--card);color:var(--ink);padding:0 8px;font-size:15px;width:100%}
+.campo{display:flex;flex-direction:column;gap:2px;font-size:13px;color:var(--mute);min-width:0}
+.campo select{min-height:44px;border-radius:10px;border:1px solid var(--rule);background:var(--card);color:var(--ink);padding:0 8px;font-size:15px;width:0;min-width:100%;max-width:100%;box-sizing:border-box;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 .chk-mini{display:flex;align-items:center;gap:8px;font-size:14px;color:var(--mute);min-height:32px;cursor:pointer}
 .chk-mini input{width:18px;height:18px;margin:0;accent-color:var(--green)}
 .cron{height:5px;border-radius:3px;background:color-mix(in srgb,var(--green) 18%,transparent);overflow:hidden}
@@ -417,7 +417,7 @@ body[data-view=prova] .site-header,body[data-view=prova] .site-footer{display:no
 .banda .abas a[aria-current=page]{border-color:#a9bdff}
 body[data-view=prova] .app{padding:0 24px 36px}
 body[data-view=prova] .pv-top{background:rgba(17,26,42,.96);border-bottom:1px solid #2a3850}
-.st-layout{display:grid;grid-template-columns:290px minmax(0,1fr);gap:18px;align-items:start}
+.st-layout{display:grid;grid-template-columns:clamp(300px,26vw,480px) minmax(0,1fr);gap:18px;align-items:start}
 .st-sidebar{background:#101722;border:1px solid #2b3545;border-radius:18px;padding:16px;max-height:none;overflow:visible;position:static;overflow-anchor:none;scrollbar-gutter:stable}
 .st-sidebar h2{font-size:14px;margin:0 0 4px}
 .st-sidebar .hint{font-size:11px;color:var(--mute);margin:0 0 12px}
@@ -437,13 +437,15 @@ body[data-view=prova] .pv-top{background:rgba(17,26,42,.96);border-bottom:1px so
 .st-tree button.st-file{padding-left:17px;color:#bac5d5}
 .st-tree button.st-file .st-file-name:before{content:'📄';margin-right:7px;font-size:11px}
 .st-tree button.st-file:hover,.st-tree button.st-file.selected{background:#202a39;color:#f0f4fa}
+.st-tree button.st-file-so-icone{justify-content:flex-start;gap:7px}
+.st-tree button.st-file-so-icone .st-file-name{flex:0 0 auto}
+.st-tree button.st-file-so-icone .st-file-name:before{content:'❔'}
 .st-tree button.mastered{color:#82dfa9}
 .st-tree .check{color:#70d99e;font-size:13px}
 .st-tree details.completo>summary{color:#82dfa9}
 .st-tree details.completo>summary:hover,.st-tree details.completo>summary.selected{color:#82dfa9}
 .st-main{min-width:0}
 .st-main .pag{padding:0;max-width:none}
-.st-main .sel2{max-width:500px}
 .st-feedback{display:flex;flex-direction:column;gap:12px}
 .st-main .st-meta{padding:10px 14px;background:#121a25;border:1px solid #273241;border-radius:12px}
 .st-main .passos i{background:#26303e}
@@ -500,8 +502,8 @@ body[data-view=prova] .pv-top{background:rgba(17,26,42,.96);border-bottom:1px so
 .pv-side .pv-entregar-top{margin-top:8px}
 .pv-cart-btn{display:none}
 @media(min-width:851px){body[data-view=stamina]{height:100vh;overflow:hidden}body[data-view=stamina] .app{min-height:0;flex:1 1 0%;overflow:hidden;padding-top:18px;padding-bottom:18px}body[data-view=stamina] #v-stamina{height:100%;min-height:0}body[data-view=stamina] #v-stamina>.pag{height:100%;min-height:0;overflow:hidden}body[data-view=stamina] .st-layout{height:100%;min-height:0;align-items:stretch}body[data-view=stamina] .st-sidebar{height:100%;min-height:0;max-height:none;overflow-y:auto;overscroll-behavior:contain}body[data-view=stamina] .st-main{min-height:0;overflow-y:auto;scrollbar-width:none}body[data-view=stamina] .st-main::-webkit-scrollbar{display:none}}
-@media(min-width:851px) and (max-height:700px){body[data-view=stamina] .site-header .nav-in{min-height:48px}body[data-view=stamina] .nav a{min-height:34px;padding:0 9px;font-size:12px}body[data-view=stamina] .nav .ico{width:16px;height:16px}body[data-view=stamina] .site-footer-in{padding:9px 20px;font-size:10px}body[data-view=stamina] .app{padding:8px 18px}body[data-view=stamina] #v-stamina>.pag{padding:4px 8px 6px;gap:8px}body[data-view=stamina] .st-layout{grid-template-columns:minmax(190px,15.5vw) minmax(0,1fr);gap:12px}body[data-view=stamina] .st-sidebar{padding:10px}body[data-view=stamina] .st-sidebar h2{font-size:12px}body[data-view=stamina] .st-sidebar .hint{font-size:10px;margin-bottom:6px}body[data-view=stamina] .st-tree summary{padding:5px;font-size:11px}body[data-view=stamina] .st-tree .children{margin-left:7px;padding-left:6px}body[data-view=stamina] .st-tree button{padding:4px 6px 4px 10px;font-size:10px}body[data-view=stamina] .st-main{overflow-y:auto;scrollbar-width:none}body[data-view=stamina] .st-main .roadmap-head h1{font-size:21px!important;margin-top:0!important}body[data-view=stamina] .st-head .eyebrow{font-size:10px}body[data-view=stamina] .st-head .pill{font-size:10px;padding:2px 7px}body[data-view=stamina] .st-progress{gap:3px}body[data-view=stamina] .st-progress i{height:4px}body[data-view=stamina] .st-summary{padding:6px 10px;font-size:11px}body[data-view=stamina] .st-filters{gap:6px}body[data-view=stamina] .st-filters .campo{font-size:10px}body[data-view=stamina] .st-filters .campo select{min-height:34px;padding:0 7px;font-size:12px}body[data-view=stamina] .st-timer{min-height:22px;gap:6px;font-size:11px}body[data-view=stamina] .st-timer input{width:15px;height:15px}body[data-view=stamina] .st-status,body[data-view=stamina] .st-main>.nota{font-size:10px}body[data-view=stamina] .st-question{gap:7px}body[data-view=stamina] .st-question .st-tag{font-size:11px}body[data-view=stamina] .st-question .en{font-size:16px;line-height:1.25}body[data-view=stamina] .st-question .alts{gap:5px}body[data-view=stamina] .st-question .alt{min-height:36px;padding:5px 10px;gap:8px;font-size:13px;line-height:1.2}body[data-view=stamina] .st-question .alt .lt{width:24px;height:24px;font-size:11px}body[data-view=stamina] .st-feedback{gap:7px}body[data-view=stamina] .st-feedback .nota{font-size:10px}body[data-view=stamina] .st-feedback .btn{min-height:36px;padding:0 12px;font-size:12px}body[data-view=stamina] .st-feedback .exp2{gap:6px;padding:9px;font-size:12px;line-height:1.35}}
-@media(min-width:851px) and (min-resolution:1.4dppx) and (max-height:700px){body[data-view=stamina] .app{max-width:920px}body[data-view=stamina] .site-header .nav-in{min-height:48px}body[data-view=stamina] .nav-brand{font-size:11px!important}body[data-view=stamina] .nav a{font-size:10px;padding:0 7px}body[data-view=stamina] .nav .ico{width:14px;height:14px}body[data-view=stamina] .site-footer-in{font-size:9px}body[data-view=stamina] .st-layout{grid-template-columns:minmax(185px,15.5vw) minmax(0,1fr);gap:10px}body[data-view=stamina] .st-sidebar h2{font-size:11px}body[data-view=stamina] .st-sidebar .hint{font-size:9px}body[data-view=stamina] .st-tree summary{font-size:10px;padding:4px}body[data-view=stamina] .st-tree button{font-size:9px;padding:3px 5px 3px 8px}body[data-view=stamina] .st-main .roadmap-head h1{font-size:18px!important}body[data-view=stamina] .st-head .eyebrow{font-size:9px}body[data-view=stamina] .st-head .pill{font-size:9px}body[data-view=stamina] .st-summary{font-size:10px;padding:5px 8px}body[data-view=stamina] .st-filters .campo{font-size:9px}body[data-view=stamina] .st-filters .campo select{min-height:30px;font-size:11px}body[data-view=stamina] .st-timer{min-height:18px;font-size:10px}body[data-view=stamina] .st-question .st-tag{font-size:10px}body[data-view=stamina] .st-question .en{font-size:14px}body[data-view=stamina] .st-question .alt{min-height:34px;padding:4px 8px;font-size:11px}body[data-view=stamina] .st-question .alt .lt{width:21px;height:21px;font-size:10px}body[data-view=stamina] .st-question .nota,body[data-view=stamina] .st-status{font-size:9px}}
+@media(min-width:851px) and (max-height:700px){body[data-view=stamina] .site-header .nav-in{min-height:48px}body[data-view=stamina] .nav a{min-height:34px;padding:0 9px;font-size:12px}body[data-view=stamina] .nav .ico{width:16px;height:16px}body[data-view=stamina] .site-footer-in{padding:9px 20px;font-size:10px}body[data-view=stamina] .app{padding:8px 18px}body[data-view=stamina] #v-stamina>.pag{padding:4px 8px 6px;gap:8px}body[data-view=stamina] .st-layout{grid-template-columns:clamp(260px,24vw,320px) minmax(0,1fr);gap:12px}body[data-view=stamina] .st-sidebar{padding:10px}body[data-view=stamina] .st-sidebar h2{font-size:12px}body[data-view=stamina] .st-sidebar .hint{font-size:10px;margin-bottom:6px}body[data-view=stamina] .st-tree summary{padding:5px;font-size:11px}body[data-view=stamina] .st-tree .children{margin-left:7px;padding-left:6px}body[data-view=stamina] .st-tree button{padding:4px 6px 4px 10px;font-size:10px}body[data-view=stamina] .st-main{overflow-y:auto;scrollbar-width:none}body[data-view=stamina] .st-main .roadmap-head h1{font-size:21px!important;margin-top:0!important}body[data-view=stamina] .st-head .eyebrow{font-size:10px}body[data-view=stamina] .st-head .pill{font-size:10px;padding:2px 7px}body[data-view=stamina] .st-progress{gap:3px}body[data-view=stamina] .st-progress i{height:4px}body[data-view=stamina] .st-summary{padding:6px 10px;font-size:11px}body[data-view=stamina] .st-filters{gap:6px}body[data-view=stamina] .st-filters .campo{font-size:10px}body[data-view=stamina] .st-filters .campo select{min-height:34px;padding:0 7px;font-size:12px}body[data-view=stamina] .st-timer{min-height:22px;gap:6px;font-size:11px}body[data-view=stamina] .st-timer input{width:15px;height:15px}body[data-view=stamina] .st-status,body[data-view=stamina] .st-main>.nota{font-size:10px}body[data-view=stamina] .st-question{gap:7px}body[data-view=stamina] .st-question .st-tag{font-size:11px}body[data-view=stamina] .st-question .en{font-size:16px;line-height:1.25}body[data-view=stamina] .st-question .alts{gap:5px}body[data-view=stamina] .st-question .alt{min-height:36px;padding:5px 10px;gap:8px;font-size:13px;line-height:1.2}body[data-view=stamina] .st-question .alt .lt{width:24px;height:24px;font-size:11px}body[data-view=stamina] .st-feedback{gap:7px}body[data-view=stamina] .st-feedback .nota{font-size:10px}body[data-view=stamina] .st-feedback .btn{min-height:36px;padding:0 12px;font-size:12px}body[data-view=stamina] .st-feedback .exp2{gap:6px;padding:9px;font-size:12px;line-height:1.35}}
+@media(min-width:851px) and (min-resolution:1.4dppx) and (max-height:700px){body[data-view=stamina] .app{max-width:920px}body[data-view=stamina] .site-header .nav-in{min-height:48px}body[data-view=stamina] .nav-brand{font-size:11px!important}body[data-view=stamina] .nav a{font-size:10px;padding:0 7px}body[data-view=stamina] .nav .ico{width:14px;height:14px}body[data-view=stamina] .site-footer-in{font-size:9px}body[data-view=stamina] .st-layout{grid-template-columns:clamp(255px,24vw,315px) minmax(0,1fr);gap:10px}body[data-view=stamina] .st-sidebar h2{font-size:11px}body[data-view=stamina] .st-sidebar .hint{font-size:9px}body[data-view=stamina] .st-tree summary{font-size:10px;padding:4px}body[data-view=stamina] .st-tree button{font-size:9px;padding:3px 5px 3px 8px}body[data-view=stamina] .st-main .roadmap-head h1{font-size:18px!important}body[data-view=stamina] .st-head .eyebrow{font-size:9px}body[data-view=stamina] .st-head .pill{font-size:9px}body[data-view=stamina] .st-summary{font-size:10px;padding:5px 8px}body[data-view=stamina] .st-filters .campo{font-size:9px}body[data-view=stamina] .st-filters .campo select{min-height:30px;font-size:11px}body[data-view=stamina] .st-timer{min-height:18px;font-size:10px}body[data-view=stamina] .st-question .st-tag{font-size:10px}body[data-view=stamina] .st-question .en{font-size:14px}body[data-view=stamina] .st-question .alt{min-height:34px;padding:4px 8px;font-size:11px}body[data-view=stamina] .st-question .alt .lt{width:21px;height:21px;font-size:10px}body[data-view=stamina] .st-question .nota,body[data-view=stamina] .st-status{font-size:9px}}
 @media(max-width:900px){.sim-blocks{grid-template-columns:1fr}.sim-subject{grid-template-columns:1fr}.exam-layout{grid-template-columns:1fr;padding:12px}.pv-cart-btn{display:block}.pv-side{position:static}.pv-side:not(.open) .pv-cart,.pv-side:not(.open) .pv-side-note,.pv-side:not(.open) .pv-entregar-top{display:none}.pv-side:not(.open){padding:12px}.pv-side:not(.open) .pv-side-head{margin:0}}
 @media(max-width:850px){.site-header{display:contents}.site-header .nav{position:fixed;left:0;right:0;top:auto;bottom:0;z-index:20;background:var(--card);border-top:1px solid var(--rule);border-bottom:0;padding:4px 8px calc(6px + env(safe-area-inset-bottom));box-shadow:none}.site-header .nav-in{width:100%;max-width:680px;min-height:0;margin:0 auto;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0;overflow:visible}.nav-brand{display:none!important}.nav a{display:flex;flex-direction:column;flex:none;align-items:center;justify-content:center;gap:2px;min-height:54px;padding:0 4px;border-radius:0;font-size:12px}.nav .ico{width:20px;height:20px}.site-footer{display:none}.app{max-width:680px;min-height:100vh;flex:0 0 auto;padding:12px 12px calc(84px + env(safe-area-inset-bottom))}body[data-view=prova] .app{padding:0 12px 30px}.pag{padding:20px 12px 30px}.st-layout{grid-template-columns:1fr}.st-sidebar{position:static;max-height:350px;overflow:auto}.topic-list{padding-left:15px}}
 @media(max-width:540px){.site-footer-in{flex-direction:column;align-items:flex-start}.nav-in{justify-content:space-around}.nav a{font-size:11px;min-height:52px}.kpis{grid-template-columns:repeat(3,minmax(0,1fr))}.kpi{padding:9px}.kpi b{font-size:22px}}
@@ -549,7 +551,7 @@ body[data-view=prova] .pv-top{background:rgba(17,26,42,.96);border-bottom:1px so
   body[data-view=stamina] .app.web-density{max-width:1800px;min-height:0;flex:1 0 auto;overflow:visible;padding:18px 28px 28px}
   body[data-view=stamina] #v-stamina,
   body[data-view=stamina] #v-stamina>.pag{height:auto;min-height:0;overflow:visible}
-  body[data-view=stamina] .st-layout{height:auto;min-height:0;align-items:start;grid-template-columns:290px minmax(0,1fr);gap:18px}
+  body[data-view=stamina] .st-layout{height:auto;min-height:0;align-items:start;grid-template-columns:clamp(300px,26vw,480px) minmax(0,1fr);gap:18px}
   body[data-view=stamina] .st-layout{margin-top:-18px}
   body[data-view=stamina] .st-sidebar{height:auto;max-height:calc(100vh - 106px);overflow-y:auto;position:sticky;top:64px}
   body[data-view=stamina] .st-main{min-height:0;overflow:visible;scrollbar-width:auto}
@@ -557,7 +559,8 @@ body[data-view=prova] .pv-top{background:rgba(17,26,42,.96);border-bottom:1px so
   body[data-view=stamina] .st-progress{width:calc(57.5% - 10.35px)}
   body[data-view=stamina] .st-progress i{height:3px}
   body[data-view=stamina] .st-head,
-  body[data-view=stamina] .st-summary{width:calc(57.5% - 10.35px)}
+  body[data-view=stamina] .st-summary,
+  body[data-view=stamina] .sel2{width:calc(57.5% - 10.35px)}
   body[data-view=stamina] .st-summary{padding:5px 8px;font-size:10px;gap:4px 8px}
   body[data-view=stamina] .st-head{flex-wrap:nowrap;align-items:baseline;gap:8px}
   body[data-view=stamina] .st-head>div{min-width:0}
@@ -573,7 +576,8 @@ body[data-view=prova] .pv-top{background:rgba(17,26,42,.96);border-bottom:1px so
   .web-density .pag{padding:8px 6px 12px;gap:7px}
   body[data-view=stamina] .st-progress,
   body[data-view=stamina] .st-head,
-  body[data-view=stamina] .st-summary{width:calc(57.5% - 4.6px)}
+  body[data-view=stamina] .st-summary,
+  body[data-view=stamina] .sel2{width:calc(57.5% - 4.6px)}
   .web-density .card,.web-density .kpi{padding:10px}
   .web-density .kpi span,.web-density .campo,.web-density .topic-row,.web-density .add-topic{font-size:9px}
   .web-density .topic-group h2,.web-density .card h2{font-size:12px}
@@ -775,8 +779,8 @@ const local = {
     }
     const temas = [];
     for (const q of todas) {
-      let t = temas.find(x => x.materia === q.materia && x.tema === q.tema); if (!t) temas.push(t = { materia: q.materia, tema: q.tema, total: 0, tentativas: 0, certas: 0, erradas_agora: 0, curti: 0, amei: 0, nao_curti: 0 });
-      const h = this.HO[q.id] || {}; t.total++; t.tentativas += (h.c || 0) + (h.e || 0); t.certas += h.c || 0; if (q.ultimo_acerto === false) t.erradas_agora++; if (q.dificuldade === 'g') t.curti++; if (q.dificuldade === 'a') t.amei++; if (q.dificuldade === 'n') t.nao_curti++;
+      let t = temas.find(x => x.materia === q.materia && x.tema === q.tema); if (!t) temas.push(t = { materia: q.materia, tema: q.tema, total: 0, tentativas: 0, certas: 0, respondidas: 0, erradas_agora: 0, curti: 0, amei: 0, nao_curti: 0 });
+      const h = this.HO[q.id] || {}; t.total++; t.tentativas += (h.c || 0) + (h.e || 0); t.certas += h.c || 0; if (h.u) t.respondidas++; if (q.ultimo_acerto === false) t.erradas_agora++; if (q.dificuldade === 'g') t.curti++; if (q.dificuldade === 'a') t.amei++; if (q.dificuldade === 'n') t.nao_curti++;
     }
     const pool = this.rodadaObj.pool;
     // Dias antigos guardavam só a contagem: o acerto deles fica desconhecido (c = null).
@@ -1814,7 +1818,7 @@ async function carregarDetalhes() {
 
 /* ============ Stamina diária: todas as matérias, sem limite, 10 s por pergunta, meta diária de 10 ============ */
 const ST = { materia: ler('simulado-prf-st-materia', 'portugues'), tema: (() => { const salvo = ler('simulado-prf-ob-tema', 'todos'); return ['Classes de palavras', 'Registro e licenciamento', 'Penalidades e medidas administrativas', 'Sistema Nacional de Trânsito', 'Habilitação', 'Processo administrativo', 'Infrações'].includes(salvo) ? 'todos' : salvo; })(), seed: '', instante: null, fila: [], total: 0, pos: 0, resp: {}, feitas: 0, certas: 0, puladas: 0, aviso: '', carregando: null, iniciado: false, erro: '' };
-const LETRAS = 'ABCDE', TEMPO_MS = 10000, REVER_DEPOIS = 4;
+const LETRAS = 'ABCDE', TEMPO_MS = 20000, REVER_DEPOIS = 4;
 let TEMPO_LIGADO = ler('simulado-prf-st-tempo', true);
 const kq = q => q._k || q.id; // a cópia de revisão de uma pergunta tem chave própria
 // Tema da Stamina de Português → temas do Certo/Errado de Português. Nas outras matérias, os temas têm o mesmo nome dos dois lados.
@@ -1897,11 +1901,15 @@ function renderStTree() {
       const renderNo = (n, prefix = []) => {
         const path = [...prefix, n.nome], associados = new Set(temasDiretosTaxonomia(n));
         const diretos = temas.filter(t => associados.has(t.tema));
+        const comQuestoes = diretos.filter(t => Number(t.total || 0) > 0);
         const filhos = (n.filhos || []).map(f => renderNo(f, path)).join('');
-        const arquivos = diretos.filter(t => Number(t.total || 0) > 0).map(t => {
+        const arquivos = comQuestoes.map(t => {
           const status = TOPICOS[m.slug + '|' + t.tema], selected = ST.materia === m.slug && ST.tema === t.tema;
-          const nomeArquivo = t.tema === n.id ? `Questões de ${n.nome}` : t.tema === n.nome ? 'Questões gerais' : t.tema;
-          return '<button type="button" class="st-file ' + (status && status.dominado ? 'mastered ' : '') + (selected ? 'selected' : '') + '" data-st-materia="' + esc(m.slug) + '" data-st-tema="' + esc(t.tema) + '" title="Treinar apenas este tema"><span class="st-file-name">' + esc(nomeArquivo) + '</span><small class="st-count">' + Number(t.total || 0) + '</small>' + (status && status.dominado ? '<span class="check" aria-label="Dominado">✓</span>' : '') + '</button>';
+          // Quando o arquivo é a própria pasta (ou "questões gerais" dela), o nome já apareceu no
+          // cabeçalho da pasta logo acima — aqui dentro mostra só o ícone, sem repetir o nome.
+          const soIcone = t.tema === n.id || t.tema === n.nome;
+          const nomeArquivo = soIcone ? '' : t.tema;
+          return '<button type="button" class="st-file ' + (soIcone ? 'st-file-so-icone ' : '') + (status && status.dominado ? 'mastered ' : '') + (selected ? 'selected' : '') + '" data-st-materia="' + esc(m.slug) + '" data-st-tema="' + esc(t.tema) + '" title="Treinar apenas este tema"' + (soIcone ? ' aria-label="Treinar ' + esc(n.nome) + '"' : '') + '><span class="st-file-name">' + esc(nomeArquivo) + '</span><small class="st-count">' + Number(t.total || 0) + '</small>' + (status && status.dominado ? '<span class="check" aria-label="Dominado">✓</span>' : '') + '</button>';
         }).join('');
         const total = diretos.reduce((sum, t) => sum + Number(t.total || 0), 0) + (n.filhos || []).reduce((sum, f) => sum + contar(f), 0);
         const completo = total > 0 && diretos.every(temaCompleto) && (n.filhos || []).every(completoNo);
@@ -1981,7 +1989,25 @@ function carregarSt() {
   if (ST.instante) p.instante = ST.instante;
   const seed = ST.seed;
   const prom = dados.objetivas(p)
-    .then(r => { if (seed !== ST.seed) return; if (!ST.instante && r.instante) ST.instante = r.instante; ST.total = r.total; ST.fila.push(...r.itens); OBJ = { temas: r.temas || OBJ.temas, dias: r.dias || OBJ.dias }; })
+    .then(r => {
+      if (seed !== ST.seed) return;
+      if (!ST.instante && r.instante) ST.instante = r.instante;
+      ST.total = r.total; ST.fila.push(...r.itens);
+      // Mescla com o que já tínhamos em memória, sem deixar tentativas/certas/respondidas regredirem: se o
+      // POST de uma resposta ainda não tinha terminado de gravar quando essa busca saiu, o servidor pode
+      // devolver um número mais velho (ex.: "respondidas" menor), o que apagaria o selo verde de uma pasta
+      // que você acabou de completar. Esses três só crescem durante a sessão, então o maior valor vence.
+      const antigos = new Map(OBJ.temas.map(t => [t.materia + '|' + t.tema, t]));
+      const temas = (r.temas || OBJ.temas).map(t => {
+        const antigo = antigos.get(t.materia + '|' + t.tema);
+        if (!antigo) return t;
+        return { ...t,
+          tentativas: Math.max(Number(t.tentativas || 0), Number(antigo.tentativas || 0)),
+          certas: Math.max(Number(t.certas || 0), Number(antigo.certas || 0)),
+          respondidas: Math.max(Number(t.respondidas || 0), Number(antigo.respondidas || 0)) };
+      });
+      OBJ = { temas, dias: r.dias || OBJ.dias };
+    })
     .finally(() => { if (ST.carregando === prom) ST.carregando = null; });
   ST.carregando = prom; return prom;
 }
@@ -2022,7 +2048,7 @@ function renderStamina(foco) {
   const pastaSelecionada = noTaxPorId(ST.materia, ST.tema);
   const selT = `<label class="campo"><span>Tema</span><select id="st-tema">${opt('todos', 'Todos os temas', ST.tema)}${pastaSelecionada ? opt(ST.tema, pastaSelecionada.nome, ST.tema) : ''}${ST.materia === 'todas' ? '' : temas.map(t => opt(t.tema, t.tema, ST.tema)).join('')}${opt('erros', `Meus erros (${nErr})`, ST.tema)}${opt('naocurti', `Não curti (${nNaoCurti})`, ST.tema)}</select></label>`;
   const menuMaterias = `<nav class="st-subject-nav" aria-label="Matérias da Stamina">${ms.map(s => `<button type="button" data-st-subject="${esc(s)}" aria-current="${ST.materia === s ? 'page' : 'false'}">${esc(curto(s))}</button>`).join('')}</nav>`;
-  const tempo = `<label class="chk-mini st-timer"><input type="checkbox" id="st-tempo"${TEMPO_LIGADO ? ' checked' : ''}> 10 segundos por pergunta (sem resposta, pula)</label>`;
+  const tempo = `<label class="chk-mini st-timer"><input type="checkbox" id="st-tempo"${TEMPO_LIGADO ? ' checked' : ''}> 20 segundos por pergunta (sem resposta, pula)</label>`;
   let corpo;
   if (foco === 'carregando') corpo = '<p class="aviso">Carregando…</p>';
   else if (ST.erro) corpo = `<p class="aviso">Não consegui carregar as perguntas (${esc(ST.erro)}).</p>`;
@@ -2070,7 +2096,7 @@ function responderSt(L) {
   ST.resp[kq(q)] = L; const ok = L === q.gabarito;
   ST.feitas++; if (ok) ST.certas++;
   const t = OBJ.temas.find(x => x.materia === q.materia && x.tema === q.tema);
-  if (t) { t.tentativas++; if (ok) t.certas++; if (!ok && q.ultimo_acerto !== false) t.erradas_agora = (t.erradas_agora || 0) + 1; if (ok && q.ultimo_acerto === false) t.erradas_agora = Math.max(0, (t.erradas_agora || 0) - 1); }
+  if (t) { t.tentativas++; if (ok) t.certas++; if (q.ultimo_acerto == null) t.respondidas = (t.respondidas || 0) + 1; if (!ok && q.ultimo_acerto !== false) t.erradas_agora = (t.erradas_agora || 0) + 1; if (ok && q.ultimo_acerto === false) t.erradas_agora = Math.max(0, (t.erradas_agora || 0) - 1); }
   ST.fila.forEach(x => { if (x.id === q.id) x.ultimo_acerto = ok; });
   contarHoje(ok);
   // Errou: a mesma pergunta volta algumas perguntas depois, para tentar de novo com a explicação fresca.
