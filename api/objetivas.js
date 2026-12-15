@@ -57,6 +57,7 @@ export default async function handler(req, res) {
                count(r.id)::int as tentativas,
                count(r.id) filter (where r.acertou)::int as certas,
                count(distinct o.id) filter (where u.acertou = false)::int as erradas_agora,
+               count(distinct o.id) filter (where u.objetiva_id is not null)::int as respondidas,
                count(distinct o.id) filter (where v.dificuldade = 'g')::int as curti,
                count(distinct o.id) filter (where v.dificuldade = 'a')::int as amei,
                count(distinct o.id) filter (where v.dificuldade = 'n')::int as nao_curti
