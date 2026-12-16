@@ -441,6 +441,20 @@ body[data-view=prova] .pv-top{background:rgba(17,26,42,.96);border-bottom:1px so
 .st-tree button.st-file-so-icone{justify-content:flex-start;gap:7px}
 .st-tree button.st-file-so-icone .st-file-name{flex:0 0 auto}
 .st-tree button.st-file-so-icone .st-file-name:before{content:'❔'}
+.st-tree a.st-file,.st-tree a.st-file:visited{width:100%;border:0;background:transparent;color:#bac5d5;text-align:left;padding:7px 9px 7px 17px;border-radius:8px;font-size:12px;cursor:pointer;display:flex;justify-content:flex-start;gap:6px;box-sizing:border-box;text-decoration:none}
+.st-tree a.st-file:hover{background:#202a39;color:#f0f4fa}
+.st-tree button.st-card-file .st-file-name:before{content:'🎯'}
+.st-card-cta{width:100%;margin-top:10px}
+@media(min-width:851px){.st-card-cta{display:none}}
+.ap-modal{position:fixed;inset:0;z-index:100;display:flex;align-items:center;justify-content:center;padding:24px}
+.ap-modal-backdrop{position:absolute;inset:0;background:#000a}
+.ap-modal-card{position:relative;max-width:480px;width:100%;max-height:min(88vh,760px);overflow:auto;padding:0;border-radius:0}
+.ap-modal-fechar{position:absolute;top:10px;right:10px;width:26px;height:26px;border:0;border-radius:0;background:#2E1A5E;color:#fff;font-size:13px;cursor:pointer;z-index:2}
+.ap-modal-fechar:hover{background:#4a2f85}
+.ap-card{font-family:system-ui,sans-serif}
+.ap-card .row2{display:flex;gap:14px}
+.ap-card .row2>div{flex:1}
+.ap-card .ic{flex-shrink:0}
 .st-tree button.mastered{color:#82dfa9}
 .st-tree .check{color:#70d99e;font-size:13px}
 .st-tree details.completo>summary{color:#82dfa9}
@@ -637,11 +651,90 @@ body[data-view=prova] .pv-top{background:rgba(17,26,42,.96);border-bottom:1px so
     <div class="site-footer-in"><span><strong>PRF</strong> / estudo</span><span>Stamina | Desempenho | Simulado</span></div>
   </footer>
 </div>
+<div id="aprendizado-modal" class="ap-modal" hidden>
+  <div class="ap-modal-backdrop" data-ap-fechar></div>
+  <div class="ap-modal-card" role="dialog" aria-modal="true" aria-labelledby="ap-modal-titulo">
+    <button type="button" class="ap-modal-fechar" data-ap-fechar aria-label="Fechar">✕</button>
+    <div class="ap-modal-corpo" id="ap-modal-corpo"></div>
+  </div>
+</div>
 
 <script>
 {
 const $ = id => document.getElementById(id);
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+
+const AP_WRAP_ABRE = '<div style="background:#1a2130;border-radius:0;border:1.5px solid #2E1A5E;box-sizing:border-box;padding:14px;display:flex;flex-direction:column;gap:10px">';
+const AP_WRAP_FECHA = '</div>';
+const AP_TITULO = t => '<div style="background:#2E1A5E;border-radius:0;padding:10px 14px;text-align:center"><h1 style="margin:0;color:#FFFFFF;font-size:16px;font-weight:700;letter-spacing:.2px">' + t + '</h1></div>';
+const AP_EQ = '<div style="background:#2E1A5E;border-radius:0;padding:9px 14px;display:flex;align-items:center;justify-content:center;gap:9px">'
+  + '<span style="background:#F6C945;color:#2E1A5E;font-size:15px;font-weight:700;border-radius:0;padding:3px 10px">a</span>'
+  + '<span style="color:#FFFFFF;font-size:14px;font-weight:700">+</span>'
+  + '<span style="background:#F6C945;color:#2E1A5E;font-size:15px;font-weight:700;border-radius:0;padding:3px 10px">a</span>'
+  + '<svg width="22" height="14" viewBox="0 0 40 24" aria-hidden="true"><path d="M2 12 H34 M26 4 L35 12 L26 20" stroke="#FFFFFF" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"></path></svg>'
+  + '<span style="background:#D4537E;color:#FFFFFF;font-size:15px;font-weight:700;border-radius:0;padding:3px 10px">à</span></div>';
+const AP_FAIXA = (t, bg, fg) => '<div style="background:' + (bg || '#F6C945') + ';border-radius:0;padding:9px 14px;text-align:center"><h2 style="margin:0;color:' + (fg || '#2E1A5E') + ';font-size:13px;font-weight:700;letter-spacing:.1px">' + t + '</h2></div>';
+const AP_ICO_LAMPADA = '<svg class="ic" width="22" height="22" viewBox="0 0 40 40" role="img" aria-hidden="true"><circle cx="20" cy="16" r="11" fill="#F6C945"></circle><rect x="15" y="27" width="10" height="7" rx="2" fill="#B9860A"></rect><path d="M14 38 L26 38" stroke="#B9860A" stroke-width="2" stroke-linecap="round"></path></svg>';
+const AP_ICO_LIVRO = '<svg class="ic" width="22" height="22" viewBox="0 0 40 40" role="img" aria-hidden="true"><circle cx="13" cy="13" r="8" fill="#2F6FD1"></circle><rect x="11" y="20" width="4" height="14" rx="2" fill="#2F6FD1"></rect><rect x="8" y="24" width="4" height="4" rx="1" fill="#2F6FD1"></rect><rect x="8" y="30" width="4" height="4" rx="1" fill="#2F6FD1"></rect></svg>';
+const AP_ICO_PROIBIDO = '<svg class="ic" width="22" height="22" viewBox="0 0 40 40" role="img" aria-hidden="true"><circle cx="20" cy="20" r="16" fill="none" stroke="#D85A30" stroke-width="4"></circle><path d="M9 9 L31 31" stroke="#D85A30" stroke-width="4" stroke-linecap="round"></path></svg>';
+const AP_ICO_RELOGIO = '<svg class="ic" width="22" height="22" viewBox="0 0 40 40" role="img" aria-hidden="true"><circle cx="20" cy="20" r="16" fill="none" stroke="#2F6FD1" stroke-width="3"></circle><path d="M20 11 V20 L27 24" stroke="#2F6FD1" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"></path></svg>';
+const AP_BOX = (bg, icone, titulo, corTitulo, html) => '<div style="background:' + bg + ';border-radius:0;padding:10px 12px;display:flex;gap:9px;align-items:flex-start">' + icone + '<div><div style="font-size:12.5px;font-weight:700;color:' + corTitulo + ';margin-bottom:3px">' + titulo + '</div><div style="font-size:12.5px;color:' + corTitulo + ';line-height:1.5">' + html + '</div></div></div>';
+const AP_LEMBRE = texto => '<div style="background:#F6C945;border-radius:0;padding:10px 12px;display:flex;gap:10px;align-items:flex-start;border:1.5px solid #8A6A00">'
+  + '<svg class="ic" width="26" height="26" viewBox="0 0 54 54" role="img" aria-hidden="true"><path d="M19 6 C11 6 7 12 8 18 C3 20 2 28 7 32 C6 38 11 44 18 43 C20 47 27 48 30 44 C37 46 44 41 43 34 C48 30 47 22 41 19 C42 12 35 6 28 8 C25 5 21 5 19 6 Z" fill="#D4537E"></path><path d="M19 12 C16 14 15 18 17 21 M26 10 V40 M33 14 C36 16 37 20 35 23 M14 26 C17 25 20 27 20 30 M40 25 C37 25 35 28 36 31" stroke="#993556" stroke-width="1.6" fill="none" stroke-linecap="round"></path><circle cx="42" cy="39" r="10" fill="#2E8B57" stroke="#F6C945" stroke-width="2.5"></circle><path d="M37.5 39.2 L40.5 42.3 L47 35.2" stroke="#FFFFFF" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round"></path></svg>'
+  + '<div><div style="font-size:12.5px;font-weight:700;color:#5C4500;margin-bottom:2px">LEMBRE-SE: O MAIS IMPORTANTE</div><div style="font-size:12.5px;color:#5C4500;line-height:1.45">' + texto + '</div></div></div>';
+
+const APRENDIZADO_CARDS = {
+  'pt-crase-obrigatoria': {
+    titulo: 'Ocorrência obrigatória',
+    html: AP_WRAP_ABRE + AP_TITULO('OCORRÊNCIA OBRIGATÓRIA') + AP_EQ
+      + AP_FAIXA('O TESTE DA TROCA: troque a palavra feminina por uma masculina. Virou “ao”? Então é “à”.')
+      + AP_BOX('#EDE9FB', AP_ICO_LAMPADA, 'QUANDO ACONTECE', '#2E1A5E', 'Verbo ou adjetivo que exige a preposição “a” + substantivo feminino precedido de artigo definido.')
+      + AP_BOX('#E7EFFB', AP_ICO_LIVRO, 'EXEMPLOS', '#18427E', 'Aludiu <strong>à</strong> proposta do governo · Dirigiu-se <strong>à</strong> reitora · Ficou atento <strong>à</strong> conduta (adjetivo também rege “a”)')
+      + AP_LEMBRE('Verbo ou adjetivo que pede “a” + substantivo feminino com artigo = crase sempre. Não é escolha.')
+      + AP_WRAP_FECHA
+  },
+  'pt-crase-facultativa': {
+    titulo: 'Casos facultativos',
+    html: AP_WRAP_ABRE + AP_TITULO('CASOS FACULTATIVOS') + AP_EQ
+      + AP_FAIXA('Nestes três casos, as duas formas — com ou sem crase — estão corretas.')
+      + '<div style="background:#F0E6F8;border-radius:0;padding:10px 12px"><div style="display:flex;align-items:center;gap:7px;margin-bottom:5px"><span style="flex:none;background:#6B3FA0;color:#FFFFFF;font-size:10px;font-weight:700;border-radius:0;padding:2px 8px;white-space:nowrap">OPCIONAL</span><div style="font-size:12.5px;font-weight:700;color:#4A2873">CRASE FACULTATIVA</div></div><div style="font-size:12.5px;color:#4A2873;line-height:1.5">Pronome possessivo feminino: entreguei a/à minha colega · Nome próprio feminino: escrevi a/à Paula · Depois de “até”: fomos até a/à praia</div></div>'
+      + AP_BOX('#E7EFFB', AP_ICO_LIVRO, 'EXEMPLOS', '#18427E', 'Dedicou o poema a/à Marília · Foi até a/à sede do órgão')
+      + AP_LEMBRE('Se a frase cair num desses três casos, qualquer uma das duas formas está certa — não precisa escolher com medo de errar.')
+      + AP_WRAP_FECHA
+  },
+  'pt-crase-proibida': {
+    titulo: 'Casos proibidos',
+    html: AP_WRAP_ABRE + AP_TITULO('CASOS PROIBIDOS') + AP_EQ
+      + AP_FAIXA('TESTE DA TROCA: troque por “da”. Não fez sentido nenhum? Não tem crase.')
+      + '<div style="background:#FBE7DA;border-radius:0;padding:10px 12px;border:1.5px solid #D85A30"><div style="display:flex;align-items:center;gap:7px;margin-bottom:6px">' + AP_ICO_PROIBIDO + '<div style="font-size:12.5px;font-weight:700;color:#8A3B12">NUNCA OCORRE</div></div><div style="font-size:12.5px;color:#8A3B12;line-height:1.55">'
+      + '• <strong>Antes de verbo</strong>: começou a chorar, passou a estudar<br>• <strong>Antes de palavra masculina</strong>: andar a pé, escrever a lápis<br>• <strong>Antes de pronome pessoal reto</strong>: entregou o prêmio a ela<br>• <strong>Antes de artigo indefinido</strong>: chegou a uma conclusão<br>• <strong>Palavra repetida</strong>: frente a frente, cara a cara, dia a dia</div></div>'
+      + AP_LEMBRE('Antes de verbo, nunca tem crase — mesmo quando a regência pede a preposição “a”.')
+      + AP_WRAP_FECHA
+  },
+  'pt-crase-pronomes': {
+    titulo: 'Diante de pronomes, horas e expressões',
+    html: AP_WRAP_ABRE + AP_TITULO('PRONOMES, HORAS E EXPRESSÕES') + AP_EQ
+      + AP_FAIXA('Hora determinada ou locução feminina = crase quase sempre.')
+      + AP_BOX('#E7EFFB', AP_ICO_RELOGIO, 'HORA E LOCUÇÃO', '#18427E', 'Hora: chegou <strong>às</strong> 8h, show começa <strong>às</strong> 20h · Locução feminina: <strong>às</strong> vezes, <strong>às</strong> pressas, <strong>à</strong> noite')
+      + AP_BOX('#EDE9FB', AP_ICO_LAMPADA, 'RELATIVO E TRATAMENTO', '#2E1A5E', '“A qual” tem crase quando o verbo rege “a”: a empresa <strong>à</strong> qual me candidatei · “Senhora”/“dona” admitem crase · “Vossa/Sua” Excelência <strong>nunca</strong> leva')
+      + AP_LEMBRE('“À medida que” (proporção) é diferente de “na medida em que” (causa) — não confunda os dois na prova.')
+      + AP_WRAP_FECHA
+  }
+};
+function abrirAprendizado(id) {
+  const c = APRENDIZADO_CARDS[id];
+  if (!c) return;
+  $('ap-modal-corpo').innerHTML = '<div class="ap-card">' + c.html + '</div>';
+  const modal = $('aprendizado-modal');
+  modal.hidden = false;
+  document.body.style.overflow = 'hidden';
+}
+function fecharAprendizado() {
+  $('aprendizado-modal').hidden = true;
+  document.body.style.overflow = '';
+}
+$('aprendizado-modal').addEventListener('click', ev => { if (ev.target.closest('[data-ap-fechar]')) fecharAprendizado(); });
+document.addEventListener('keydown', ev => { if (ev.key === 'Escape' && !$('aprendizado-modal').hidden) fecharAprendizado(); });
 const pad = n => String(n).padStart(2, '0');
 const diaLocal = d => `${d.getFullYear()}-${pad(d.getMonth() + 1)}-${pad(d.getDate())}`;
 const pct = x => Math.round(x * 100);
@@ -1448,10 +1541,10 @@ const TAXONOMIA_PT = [
       { id: 'pt-reg-nominal', nome: 'Regência nominal' }
     ] },
     { id: 'pt-sintaxe-crase', nome: 'Crase', temas: ['Crase'], filhos: [
-      { id: 'pt-crase-obrigatoria', nome: 'Ocorrência obrigatória' },
-      { id: 'pt-crase-facultativa', nome: 'Casos facultativos' },
-      { id: 'pt-crase-proibida', nome: 'Casos proibidos' },
-      { id: 'pt-crase-pronomes', nome: 'Diante de pronomes, horas e expressões' }
+      { id: 'pt-crase-obrigatoria', nome: 'Ocorrência obrigatória', card: true },
+      { id: 'pt-crase-facultativa', nome: 'Casos facultativos', card: true },
+      { id: 'pt-crase-proibida', nome: 'Casos proibidos', card: true },
+      { id: 'pt-crase-pronomes', nome: 'Diante de pronomes, horas e expressões', card: true }
     ] },
     { id: 'pt-sintaxe-pontuacao', nome: 'Pontuação', temas: ['Pontuação'], filhos: [
       { id: 'pt-pont-virgula', nome: 'Vírgula' },
@@ -1917,7 +2010,8 @@ function renderStTree() {
         const completo = total > 0 && diretos.every(temaCompleto) && (n.filhos || []).every(completoNo);
         const selecionado = noTaxPorId(m.slug, ST.tema);
         const open = ST.materia === m.slug && ((ST.tema === 'todos' && !prefix.length) || diretos.some(t => t.tema === ST.tema) || ST.tema === n.id || (selecionado && path.every((nome, i) => selecionado.caminho[i] === nome)));
-        return '<details class="' + (completo ? 'completo' : '') + '" data-st-key="' + esc(m.slug + ':' + n.id) + '"' + (open ? ' open' : '') + '><summary>' + esc(n.nome) + '<button type="button" class="st-count-action" data-st-train data-st-materia="' + esc(m.slug) + '" data-st-tema="' + esc(n.id) + '" aria-label="Treinar ' + esc(n.nome) + '">' + total + ' questões</button></summary><div class="children">' + arquivos + filhos + '</div></details>';
+        const cardArquivo = n.card ? '<button type="button" class="st-file st-file-so-icone st-card-file" data-st-card="' + esc(n.id) + '" title="Ver aprendizado de ' + esc(n.nome) + '" aria-label="Ver aprendizado de ' + esc(n.nome) + '"><span class="st-file-name"></span></button>' : '';
+        return '<details class="' + (completo ? 'completo' : '') + '" data-st-key="' + esc(m.slug + ':' + n.id) + '"' + (open ? ' open' : '') + '><summary>' + esc(n.nome) + '<button type="button" class="st-count-action" data-st-train data-st-materia="' + esc(m.slug) + '" data-st-tema="' + esc(n.id) + '" aria-label="Treinar ' + esc(n.nome) + '">' + total + ' questões</button></summary><div class="children">' + arquivos + cardArquivo + filhos + '</div></details>';
       };
       const contar = n => {
         const nomes = new Set(temasDiretosTaxonomia(n));
@@ -2079,7 +2173,7 @@ function renderStamina(foco) {
     <main class="st-main"><div class="roadmap-head st-head"><div><span class="eyebrow">STAMINA DIÁRIA</span><h1 style="font-size:25px;margin-top:4px">Treino rápido</h1></div><span class="pill">${seq ? plural(seq, 'dia seguido', 'dias seguidos') : 'meta de 10 por dia'}</span></div>
     <div class="passos st-progress" role="img" aria-label="Meta de hoje: ${Math.min(hn, META_STAMINA)} de ${META_STAMINA}">${passos}</div>
     <div class="st-meta st-summary"><span>${meta}</span><span>${sessao}</span></div>
-    <div class="sel2 st-filters">${selM}${selT}</div>${tempo}
+    <div class="sel2 st-filters">${selM}${selT}</div>${APRENDIZADO_CARDS[ST.tema] ? `<button type="button" class="btn linha st-card-cta" data-st-card="${esc(ST.tema)}">🎯 Ver aprendizado deste tema</button>` : ''}${tempo}
     <p class="nota st-status" id="st-aviso" role="status"${ST.aviso ? '' : ' hidden'}>${esc(ST.aviso)}</p>${corpo}</main>
   </div></div>`;
   const sidebarAtual = el.querySelector('.st-sidebar');
@@ -2117,6 +2211,8 @@ $('v-stamina').addEventListener('click', async ev => {
   if (materiaNav) { abrirStamina(materiaNav.dataset.stSubject, 'todos'); return; }
   const treinoPasta = ev.target.closest('[data-st-train]');
   if (treinoPasta) { ev.preventDefault(); ev.stopPropagation(); abrirStamina(treinoPasta.dataset.stMateria, treinoPasta.dataset.stTema); return; }
+  const cardIcone = ev.target.closest('[data-st-card]');
+  if (cardIcone) { ev.preventDefault(); ev.stopPropagation(); abrirAprendizado(cardIcone.dataset.stCard); return; }
   const resumo = ev.target.closest('.st-tree details > summary');
   if (resumo) {
     const pasta = resumo.parentElement;
