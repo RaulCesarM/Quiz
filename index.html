@@ -1631,7 +1631,10 @@ function bandaSt(ativo) {
 }
 const temaCompleto = t => Number(t.total || 0) > 0 && Number(t.respondidas || 0) >= Number(t.total || 0);
 /* ============ Imagens coladas nas pastas da Stamina (api/imagem-tema.js) ============ */
-let ST_IMG = null; // {id, nome} da imagem aberta no momento (substitui a pergunta em .st-main até fechar)
+// Mundo das imagens: componente totalmente separado do treino (nunca aparece na página das perguntas).
+// ST_IMG_PASTA !== null = esse mundo está aberto, como um overlay por cima de tudo, pra uma pasta
+// específica; dentro dele (e só dentro dele) existe o botão de colar/ver/apagar imagem.
+let ST_IMG_PASTA = null; // {materia, tema, nome} — tema = id do nó da taxonomia; nome = nome da pasta (título do overlay)
 let ST_COLAR_ALVO = null; // {materia, tema} (tema = id do nó) da pasta em que o próximo arquivo escolhido deve ser colado
 let ST_IMGS_POR_NO = new Map(); // id do nó da taxonomia -> [{id, nome, mime}]
 let ST_IMGS_MATERIA_CARREGADA = null;
@@ -1645,7 +1648,7 @@ async function carregarImagensStamina(materia) {
   } catch (e) { /* sem imagens por enquanto, segue sem travar a tela */ }
   ST_IMGS_POR_NO = mapa;
   ST_IMGS_MATERIA_CARREGADA = materia;
-  if (document.body.dataset.view === 'stamina' && ST.materia === materia) renderStamina();
+  if (document.body.dataset.view === 'stamina' && (ST.materia === materia || (ST_IMG_PASTA && ST_IMG_PASTA.materia === materia))) renderStamina();
 }
 async function colarImagemStamina(materia, tema, nome, blob) {
   const TAMANHO_MAX = 3 * 1024 * 1024;
@@ -1663,7 +1666,6 @@ async function colarImagemStamina(materia, tema, nome, blob) {
 }
 async function apagarImagemStamina(materia, id) {
   try { await fetch('/api/imagem-tema?id=' + encodeURIComponent(id), { method: 'DELETE' }); } catch (e) {}
-  if (ST_IMG && ST_IMG.id === id) ST_IMG = null;
   await carregarImagensStamina(materia);
 }
 function renderStTree() {
@@ -1680,14 +1682,12 @@ function renderStTree() {
         // Imagens coladas nesta pasta (api/imagem-tema.js) — só fazem sentido na ÚLTIMA pasta (folha, sem
         // subpastas): é ali que existe UMA sequência de perguntas pra imagem substituir no lugar. Uma pasta
         // com subpastas (grupo) não tem "a pergunta" dela própria — então nunca recebe arquivo colado aqui.
-        // Nome exclusivo por pasta, renderizadas uma de cada vez em .st-main (ver ST_IMG em renderStamina)
-        // quando o usuário clica no nome do arquivo.
         const ehFolha = !(n.filhos || []).length;
         const imagensNo = ehFolha ? (ST_IMGS_POR_NO.get(n.id) || []) : [];
-        // Ícone único e fixo de imagem por pasta-folha (nunca some, nunca vira "+"): clico nele — se já
-        // tem imagem, mostra ela; se não tem nenhuma ainda, abre o seletor de arquivo pra colar a primeira.
-        const imagemRecente = imagensNo.length ? imagensNo[imagensNo.length - 1] : null;
-        const imagensHtml = ehFolha ? ('<button type="button" class="st-file st-img-slot' + (ST_IMG && imagemRecente && ST_IMG.id === imagemRecente.id ? ' selected' : '') + '" data-st-materia="' + esc(m.slug) + '" data-st-colar-tema="' + esc(n.id) + '"' + (imagemRecente ? ' data-st-img-id="' + esc(imagemRecente.id) + '" data-st-img-nome="' + esc(imagemRecente.nome) + '"' : '') + ' title="' + (imagemRecente ? 'Ver imagem' : 'Colar uma imagem nesta pasta') + '"><span class="st-file-name">🖼️</span>' + (imagensNo.length ? '<small class="st-count">' + imagensNo.length + '</small>' : '') + '</button>') : '';
+        // Ícone único e fixo de imagem por pasta-folha — é a ÚNICA porta de entrada pro mundo separado
+        // das imagens (o overlay abaixo). Clicar aqui SEMPRE abre esse mundo à parte (com imagem ou
+        // vazio, pra poder colar a primeira) — nunca mistura nada de imagem na página do treino.
+        const imagensHtml = ehFolha ? ('<button type="button" class="st-file st-img-slot' + (ST_IMG_PASTA && ST_IMG_PASTA.materia === m.slug && ST_IMG_PASTA.tema === n.id ? ' selected' : '') + '" data-st-abrir-imagens data-st-materia="' + esc(m.slug) + '" data-st-colar-tema="' + esc(n.id) + '" data-st-pasta-nome="' + esc(n.nome) + '" title="Imagens desta pasta"><span class="st-file-name">🖼️</span>' + (imagensNo.length ? '<small class="st-count">' + imagensNo.length + '</small>' : '') + '</button>') : '';
         // Pasta-folha (sem subpastas): sempre abre como pasta normal (nunca vira um botão único direto),
         // pra sempre deixar à mostra o "+ colar imagem nesta pasta" — toda folha pode receber imagem a
         // qualquer momento, então ela precisa estar sempre abrível, mesmo com um único grupo de perguntas.
@@ -1703,7 +1703,7 @@ function renderStTree() {
         const total = diretos.reduce((sum, t) => sum + Number(t.total || 0), 0) + (n.filhos || []).reduce((sum, f) => sum + contar(f), 0);
         const completo = total > 0 && diretos.every(temaCompleto) && (n.filhos || []).every(completoNo);
         const selecionado = noTaxPorId(m.slug, ST.tema);
-        const open = ST.materia === m.slug && ((ST.tema === 'todos' && !prefix.length) || diretos.some(t => t.tema === ST.tema) || ST.tema === n.id || (selecionado && path.every((nome, i) => selecionado.caminho[i] === nome)) || (ST_IMG && imagensNo.some(im => im.id === ST_IMG.id)));
+        const open = ST.materia === m.slug && ((ST.tema === 'todos' && !prefix.length) || diretos.some(t => t.tema === ST.tema) || ST.tema === n.id || (selecionado && path.every((nome, i) => selecionado.caminho[i] === nome))) || (ST_IMG_PASTA && ST_IMG_PASTA.materia === m.slug && ST_IMG_PASTA.tema === n.id);
 
         return htmlPasta({ chave: m.slug + ':' + n.id, nome: n.nome, aberto: open, completo, resumoHtml: '<button type="button" class="st-count-action" data-st-train data-st-materia="' + esc(m.slug) + '" data-st-tema="' + esc(n.id) + '" aria-label="Treinar ' + esc(n.nome) + '">' + total + ' questões</button>', corpoHtml: imagensHtml + arquivos + filhos });
       };
@@ -1803,7 +1803,7 @@ function carregarSt() {
 }
 async function abrirStamina(materia, tema) {
   pararCron();
-  ST_IMG = null;
+  ST_IMG_PASTA = null;
   if (ST_IMGS_MATERIA_CARREGADA !== materia) carregarImagensStamina(materia);
   ST.materia = materia; ST.tema = tema; ST.seed = Math.random().toString(36).slice(2, 8); ST.instante = null; ST.carregando = null; ST.fila = []; ST.total = 0; ST.pos = 0; ST.resp = {};
   ST.feitas = 0; ST.certas = 0; ST.puladas = 0; ST.aviso = ''; ST.erro = ''; ST.iniciado = true;
@@ -1825,6 +1825,26 @@ function expObj(q, r) {
   if (e.dica) p.push(`<p><b>Macete:</b> ${esc(e.dica)}</p>`);
   return `<div class="exp2${ok ? ' g' : ''}">${p.join('')}</div>`;
 }
+// Componente separado do treino: o "mundo" das imagens de uma pasta, um overlay por cima de tudo.
+// É o único lugar do site com botão de colar, ver ou apagar imagem — nunca aparece junto do treino.
+function imagemOverlay() {
+  if (!ST_IMG_PASTA) return '';
+  const { materia, tema, nome } = ST_IMG_PASTA;
+  const imagens = ST_IMGS_POR_NO.get(tema) || [];
+  const atual = imagens.length ? imagens[imagens.length - 1] : null;
+  const corpoImg = atual
+    ? `<img src="/api/imagem-tema?id=${esc(atual.id)}" alt="${esc(atual.nome)}">`
+    : '<p class="aviso">Nenhuma imagem colada nesta pasta ainda.</p>';
+  const acaoApagar = atual ? `<button type="button" class="btn cinza" data-acao="apagar-imagem" data-st-img-id="${esc(atual.id)}">🗑️ Apagar</button>` : '';
+  return `<div class="st-imagem-overlay" data-acao="fechar-imagem-fundo"><div class="card st-imagem-aberta" role="dialog" aria-label="Imagens de ${esc(nome)}">
+    <div class="st-imagem-head"><b>${esc(nome)}${atual ? ' · ' + esc(atual.nome) : ''}</b><div class="acts">
+      <button type="button" class="btn laranja" data-st-add-imagem data-st-materia="${esc(materia)}" data-st-colar-tema="${esc(tema)}">🖼️➕ ${atual ? 'Adicionar outra' : 'Colar imagem'}</button>
+      ${acaoApagar}
+      <button type="button" class="btn azul" data-acao="fechar-imagem">✕ Fechar</button>
+    </div></div>
+    ${corpoImg}
+  </div></div>`;
+}
 function renderStamina(foco) {
   pararCron();
   const el = $('v-stamina'), hn = hojeN(), q = ST.fila[ST.pos], r = q ? ST.resp[kq(q)] : null;
@@ -1841,9 +1861,11 @@ function renderStamina(foco) {
   const selT = `<label class="campo"><span>Tema</span><select id="st-tema">${opt('todos', 'Todos os temas', ST.tema)}${pastaSelecionada ? opt(ST.tema, pastaSelecionada.nome, ST.tema) : ''}${ST.materia === 'todas' ? '' : temas.map(t => opt(t.tema, t.tema, ST.tema)).join('')}${opt('erros', `Meus erros (${nErr})`, ST.tema)}${opt('naocurti', `Não curti (${nNaoCurti})`, ST.tema)}</select></label>`;
   const menuMaterias = `<nav class="st-subject-nav" aria-label="Matérias da Stamina">${ms.map(s => `<button type="button" data-st-subject="${esc(s)}" aria-current="${ST.materia === s ? 'page' : 'false'}">${esc(curto(s))}</button>`).join('')}</nav>`;
   const tempo = `<label class="chk-mini st-timer"><input type="checkbox" id="st-tempo"${TEMPO_LIGADO ? ' checked' : ''}> 20 segundos por pergunta (sem resposta, pula)</label>`;
+  // A imagem NUNCA substitui o treino: são dois componentes separados. O treino (corpo) sempre
+  // renderiza normalmente aqui embaixo; a imagem, quando aberta, vira um overlay próprio por cima
+  // de tudo (ver imagemOverlay), sem mexer no estado da pergunta.
   let corpo;
-  if (ST_IMG) corpo = `<div class="card st-imagem-aberta"><div class="st-imagem-head"><b>${esc(ST_IMG.nome)}</b><div class="acts"><button type="button" class="btn cinza" data-acao="apagar-imagem" data-st-img-id="${esc(ST_IMG.id)}">🗑️ Apagar</button><button type="button" class="btn azul" data-acao="fechar-imagem">✕ Fechar e voltar ao treino</button></div></div><img src="/api/imagem-tema?id=${esc(ST_IMG.id)}" alt="${esc(ST_IMG.nome)}"></div>`;
-  else if (foco === 'carregando') corpo = '<p class="aviso">Carregando…</p>';
+  if (foco === 'carregando') corpo = '<p class="aviso">Carregando…</p>';
   else if (ST.erro) corpo = `<p class="aviso">Não consegui carregar as perguntas (${esc(ST.erro)}).</p>`;
   else if (!ST.total) corpo = `<p class="aviso">${ST.tema === 'erros' ? 'Nenhum erro para revisar. Quando errar uma pergunta, ela aparece aqui.' : ST.tema === 'naocurti' ? 'Nenhuma pergunta marcada como "Não curti" ainda.' : 'Nenhuma pergunta aqui.'}</p>`;
   else if (ST.pos >= ST.fila.length) {
@@ -1865,19 +1887,15 @@ function renderStamina(foco) {
     corpo = `<article class="oq st-question" data-id="${esc(q.id)}"><div class="st-prompt"><span class="st-tag">${tag}</span>${barra}<p class="en" id="st-en" tabindex="-1">${esc(q.enunciado)}</p><div class="alts" role="group" aria-label="Alternativas">${alts}</div>${r ? '' : '<p class="nota st-instruction">Toque na alternativa. A correção aparece na hora. No teclado: A a D e Enter.</p>'}</div><div class="st-feedback" aria-live="polite">${r ? depois : ''}</div></article>`;
   }
   const seq = sequencia();
-  // Ícone de "adicionar imagem" sempre na página (não na árvore): só faz sentido numa pasta-folha
-  // específica já selecionada (nunca em "todos os temas", "todas as matérias", "meus erros" etc.).
-  const podeColarAqui = ST.materia !== 'todas' && !['todos', 'erros', 'naocurti'].includes(ST.tema);
-  const addImagemBtn = podeColarAqui ? `<button type="button" class="btn cinza st-add-imagem" data-st-add-imagem data-st-materia="${esc(ST.materia)}" data-st-colar-tema="${esc(ST.tema)}" title="Adicionar imagem a este tema">🖼️➕ Adicionar imagem</button>` : '';
   el.innerHTML = bandaSt('stamina') + `<div class="pag">${menuMaterias}<div class="st-layout">
     <aside class="st-sidebar"><h2>Matérias e pastas</h2><p class="hint">Escolha um tema para começar a treinar.</p><div class="st-tree">${renderStTree()}</div></aside>
     <input type="file" accept="image/png,image/jpeg,image/webp,image/gif" id="st-colar-arquivo-input" hidden>
-    <main class="st-main"><div class="roadmap-head st-head"><div><span class="eyebrow">STAMINA DIÁRIA</span><h1 style="font-size:25px;margin-top:4px">Treino rápido</h1></div><div style="display:flex;align-items:center;gap:10px">${addImagemBtn}<span class="pill">${seq ? plural(seq, 'dia seguido', 'dias seguidos') : 'meta de 10 por dia'}</span></div></div>
+    <main class="st-main"><div class="roadmap-head st-head"><div><span class="eyebrow">STAMINA DIÁRIA</span><h1 style="font-size:25px;margin-top:4px">Treino rápido</h1></div><span class="pill">${seq ? plural(seq, 'dia seguido', 'dias seguidos') : 'meta de 10 por dia'}</span></div>
     <div class="passos st-progress" role="img" aria-label="Meta de hoje: ${Math.min(hn, META_STAMINA)} de ${META_STAMINA}">${passos}</div>
     <div class="st-meta st-summary"><span>${meta}</span><span>${sessao}</span></div>
     <div class="sel2 st-filters">${selM}${selT}</div>${tempo}
     <p class="nota st-status" id="st-aviso" role="status"${ST.aviso ? '' : ' hidden'}>${esc(ST.aviso)}</p>${corpo}</main>
-  </div></div>`;
+  </div></div>${imagemOverlay()}`;
   const sidebarAtual = el.querySelector('.st-sidebar');
   if (sidebarAtual && scrollSidebar !== null) {
     sidebarAtual.scrollTop = scrollSidebar;
@@ -1912,15 +1930,18 @@ $('v-stamina').addEventListener('click', async ev => {
   const materiaNav = ev.target.closest('[data-st-subject]');
   if (materiaNav) { abrirStamina(materiaNav.dataset.stSubject, 'todos'); return; }
   // Botão "Adicionar imagem" fica só na página (.st-main), nunca na árvore — a árvore só mostra/abre.
+  // Botão de colar/adicionar imagem só existe dentro do overlay (o mundo separado das imagens).
   const addImgBtn = ev.target.closest('[data-st-add-imagem]');
   if (addImgBtn) { ev.preventDefault(); ST_COLAR_ALVO = { materia: addImgBtn.dataset.stMateria, tema: addImgBtn.dataset.stColarTema }; const inp = $('st-colar-arquivo-input'); if (inp) inp.click(); return; }
-  // Ícone de imagem na árvore: clico — se a pasta já tem imagem, mostra ela; se não tem nenhuma, não faz nada.
-  const imgBtn = ev.target.closest('[data-st-img-id]:not([data-acao])');
-  if (imgBtn) { ev.preventDefault(); ST_IMG = { id: imgBtn.dataset.stImgId, nome: imgBtn.dataset.stImgNome }; renderStamina(); return; }
+  // Ícone de imagem na árvore: clico — SEMPRE abre o mundo separado das imagens dessa pasta (com
+  // imagem ou vazio, pra poder colar a primeira). Nunca mexe na página do treino.
+  const abrirImgBtn = ev.target.closest('[data-st-abrir-imagens]');
+  if (abrirImgBtn) { ev.preventDefault(); ST_IMG_PASTA = { materia: abrirImgBtn.dataset.stMateria, tema: abrirImgBtn.dataset.stColarTema, nome: abrirImgBtn.dataset.stPastaNome }; renderStamina(); return; }
   const fecharImg = ev.target.closest('[data-acao="fechar-imagem"]');
-  if (fecharImg) { ST_IMG = null; renderStamina(); return; }
+  if (fecharImg) { ST_IMG_PASTA = null; renderStamina(); return; }
+  if (ev.target.classList.contains('st-imagem-overlay')) { ST_IMG_PASTA = null; renderStamina(); return; }
   const apagarImg = ev.target.closest('[data-acao="apagar-imagem"]');
-  if (apagarImg) { if (confirm('Apagar esta imagem?')) apagarImagemStamina(ST.materia, apagarImg.dataset.stImgId); return; }
+  if (apagarImg) { if (confirm('Apagar esta imagem?') && ST_IMG_PASTA) apagarImagemStamina(ST_IMG_PASTA.materia, apagarImg.dataset.stImgId); return; }
   const treinoPasta = ev.target.closest('[data-st-train]');
   if (treinoPasta) { ev.preventDefault(); ev.stopPropagation(); abrirStamina(treinoPasta.dataset.stMateria, treinoPasta.dataset.stTema); return; }
   const resumo = ev.target.closest('.st-tree details > summary');

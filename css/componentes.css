@@ -57,7 +57,8 @@
 .st-tree button.st-file-imagem:hover,.st-tree button.st-file-imagem.selected{background:#202a39;color:#f0f4fa}
 .st-colar-imagem{width:100%;border:1.5px dashed #344256;background:transparent;color:#8e9bb0;text-align:left;padding:7px 9px 7px 17px;border-radius:8px;font-size:12px;font-weight:600;cursor:pointer;margin:2px 0}
 .st-colar-imagem:hover{border-color:var(--blue);color:var(--blue)}
-.st-imagem-aberta{display:flex;flex-direction:column;gap:12px}
+.st-imagem-overlay{position:fixed;inset:0;z-index:200;background:rgba(5,8,12,.78);display:flex;align-items:center;justify-content:center;padding:24px;overflow-y:auto}
+.st-imagem-overlay .st-imagem-aberta{display:flex;flex-direction:column;gap:12px;max-width:min(880px,94vw);max-height:90vh;overflow-y:auto;margin:auto}
 .st-imagem-head{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
 .st-imagem-head b{font-size:16px;color:var(--ink)}
 .st-imagem-head .acts{display:flex;gap:8px;flex-wrap:wrap}
