@@ -1943,10 +1943,19 @@ $('v-stamina').addEventListener('click', async ev => {
   // Botão de colar/adicionar imagem só existe dentro do overlay (o mundo separado das imagens).
   const addImgBtn = ev.target.closest('[data-st-add-imagem]');
   if (addImgBtn) { ev.preventDefault(); ST_COLAR_ALVO = { materia: addImgBtn.dataset.stMateria, tema: addImgBtn.dataset.stColarTema }; const inp = $('st-colar-arquivo-input'); if (inp) inp.click(); return; }
-  // Ícone de imagem na árvore: clico — SEMPRE abre o mundo separado das imagens dessa pasta (com
-  // imagem ou vazio, pra poder colar a primeira). Nunca mexe na página do treino.
+  // Ícone de imagem na árvore: clico — abre as imagens dessa pasta E alinha o treino (matéria/tema,
+  // dropdown, destaque na árvore) com a MESMA pasta — pasta, pergunta e imagem são sempre uma coisa só.
+  // Só recarrega as perguntas se a pasta clicada for diferente da que já estava selecionada (senão
+  // perderia o progresso da rodada à toa, só de abrir a imagem).
   const abrirImgBtn = ev.target.closest('[data-st-abrir-imagens]');
-  if (abrirImgBtn) { ev.preventDefault(); ST_IMG_PASTA = { materia: abrirImgBtn.dataset.stMateria, tema: abrirImgBtn.dataset.stColarTema, nome: abrirImgBtn.dataset.stPastaNome, selecionadoId: null }; renderStamina(); return; }
+  if (abrirImgBtn) {
+    ev.preventDefault();
+    const materia = abrirImgBtn.dataset.stMateria, tema = abrirImgBtn.dataset.stColarTema, nome = abrirImgBtn.dataset.stPastaNome;
+    if (ST.materia !== materia || ST.tema !== tema) await abrirStamina(materia, tema);
+    ST_IMG_PASTA = { materia, tema, nome, selecionadoId: null };
+    renderStamina();
+    return;
+  }
   const miniatura = ev.target.closest('[data-st-escolher-imagem]');
   if (miniatura) { ev.preventDefault(); if (ST_IMG_PASTA) { ST_IMG_PASTA.selecionadoId = miniatura.dataset.stImgId; renderStamina(); } return; }
   const fecharImg = ev.target.closest('[data-acao="fechar-imagem"]');
