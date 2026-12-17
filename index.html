@@ -1970,6 +1970,12 @@ function renderStamina(foco) {
   const selM = `<label class="campo"><span>Matéria</span><select id="st-materia">${ms.map(s => opt(s, `${curto(s)} (${OBJ.temas.filter(t => t.materia === s).reduce((n, t) => n + t.total, 0)})`, ST.materia)).join('')}${opt('todas', 'Todas misturadas', ST.materia)}</select></label>`;
   const pastaSelecionada = noTaxPorId(ST.materia, ST.tema);
   const selT = `<label class="campo"><span>Tema</span><select id="st-tema">${opt('todos', 'Todos os temas', ST.tema)}${pastaSelecionada ? opt(ST.tema, pastaSelecionada.nome, ST.tema) : ''}${ST.materia === 'todas' ? '' : temas.map(t => opt(t.tema, t.tema, ST.tema)).join('')}${opt('erros', `Meus erros (${nErr})`, ST.tema)}${opt('naocurti', `Não curti (${nNaoCurti})`, ST.tema)}</select></label>`;
+  // Botão de imagens desta pasta, fora da árvore: no mobile a árvore (.st-sidebar) fica escondida e o
+  // único jeito de abrir uma pasta é por este dropdown de Tema, então o ícone de imagem precisa de uma
+  // segunda porta de entrada aqui, não só na árvore. Só aparece quando a pasta atual é uma pasta-folha
+  // de verdade (não "todos"/"erros"/"não curti"/"todas" nem uma pasta-grupo com subpastas).
+  const pastaFolhaAtual = pastaSelecionada && !(pastaSelecionada.filhos || []).length ? pastaSelecionada : null;
+  const botaoImagens = pastaFolhaAtual ? `<button type="button" class="st-imagem-atalho" data-st-abrir-imagens data-st-materia="${esc(ST.materia)}" data-st-colar-tema="${esc(pastaFolhaAtual.id)}" data-st-pasta-nome="${esc(pastaFolhaAtual.nome)}">Imagens${(ST_IMGS_POR_NO.get(pastaFolhaAtual.id) || []).length ? ` (${(ST_IMGS_POR_NO.get(pastaFolhaAtual.id) || []).length})` : ''}</button>` : '';
   const menuMaterias = `<nav class="st-subject-nav" aria-label="Matérias da Stamina">${ms.map(s => `<button type="button" data-st-subject="${esc(s)}" aria-current="${ST.materia === s ? 'page' : 'false'}">${esc(curto(s))}</button>`).join('')}</nav>`;
   const tempo = `<label class="chk-mini st-timer"><input type="checkbox" id="st-tempo"${TEMPO_LIGADO ? ' checked' : ''}> 20 segundos por pergunta (sem resposta, pula)</label>`;
   // A imagem NUNCA substitui o treino: são dois componentes separados. O treino (corpo) sempre
@@ -2008,7 +2014,7 @@ function renderStamina(foco) {
     <main class="st-main"><div class="roadmap-head st-head"><div><span class="eyebrow">STAMINA DIÁRIA</span><h1 style="font-size:25px;margin-top:4px">Treino rápido</h1></div><span class="pill">${seq ? plural(seq, 'dia seguido', 'dias seguidos') : 'meta de 10 por dia'}</span></div>
     ${ST_IMG_PASTA ? '' : `<div class="passos st-progress" role="img" aria-label="Meta de hoje: ${Math.min(hn, META_STAMINA)} de ${META_STAMINA}">${passos}</div>
     <div class="st-meta st-summary"><span>${meta}</span><span>${sessao}</span></div>
-    <div class="sel2 st-filters">${selM}${selT}</div>${tempo}
+    <div class="sel2 st-filters">${selM}${selT}${botaoImagens}</div>${tempo}
     <p class="nota st-status" id="st-aviso" role="status"${ST.aviso ? '' : ' hidden'}>${esc(ST.aviso)}</p>`}${corpo}</main>
   </div></div>`;
   const sidebarAtual = el.querySelector('.st-sidebar');

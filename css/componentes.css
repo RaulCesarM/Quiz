@@ -69,6 +69,8 @@
 .st-imagem-palco{flex:1 1 auto;min-width:0;display:flex;align-items:center;justify-content:center;padding:24px;overflow:auto}
 .st-imagem-grande{display:block;max-width:100%;max-height:70vh;object-fit:contain;border-radius:10px}
 .st-imagem-acao{min-height:30px;padding:0 12px;border-radius:7px;border:1px solid #2b3545;background:transparent;color:#aeb9c9;font:500 12px/1 inherit;cursor:pointer}
+.st-imagem-atalho{grid-column:1/-1;justify-self:start;min-height:34px;padding:0 14px;border-radius:7px;border:1px solid #2b3545;background:transparent;color:#aeb9c9;font:500 12px/1 inherit;cursor:pointer}
+.st-imagem-atalho:hover{border-color:#44536a;color:#f0f4fa}
 .st-imagem-acao:hover{border-color:#44536a;color:#f0f4fa}
 .st-imagem-acao.fechar{color:#7c899c}
 .st-imagem-nome{background:none;border:0;border-bottom:1px dashed transparent;color:var(--ink);font:inherit;font-weight:700;cursor:text;padding:0}
