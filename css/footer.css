@@ -1,0 +1,5 @@
+/* Rodapé do site (só existe na versão desktop). Carregar depois de nav.css. */
+.site-footer{width:100%;margin-top:auto;background:#0c111a;border-top:1px solid #293345;color:#8f9caf}
+.site-footer-in{max-width:1440px;margin:0 auto;padding:16px 28px;display:flex;justify-content:space-between;align-items:center;gap:16px;font-size:12px}
+.site-footer-in strong{color:#91aaff}
+body[data-view=prova] .site-footer{display:none}

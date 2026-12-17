@@ -155,3 +155,16 @@ create table if not exists roadmap_assuntos (
   primary key (materia, tema)
 );
 create index if not exists roadmap_assuntos_materia_idx on roadmap_assuntos (materia, grupo);
+
+-- Imagens coladas pelo usuário na Wiki, por matéria/tema (substitui/complementa a explicação em texto
+-- quando o usuário prefere colar o próprio card/print em vez do texto gerado). Guardada em base64 (texto),
+-- não em bytea: mais simples de ler/escrever pela API da Neon serverless, e o volume aqui é baixo.
+create table if not exists wiki_imagens (
+  id         bigserial primary key,
+  materia    text not null references materias(slug),
+  tema       text not null,
+  mime       text not null,
+  dados      text not null,
+  criada_em  timestamptz not null default now()
+);
+create index if not exists wiki_imagens_tema_idx on wiki_imagens (materia, tema, criada_em desc);

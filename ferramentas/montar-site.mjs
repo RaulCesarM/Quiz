@@ -6,6 +6,7 @@ import { mkdir, cp, readdir } from 'node:fs/promises';
 const raiz = new URL('..', import.meta.url), destino = new URL('public/', raiz);
 await mkdir(new URL('questoes/', destino), { recursive: true });
 await cp(new URL('index.html', raiz), new URL('index.html', destino));
+await cp(new URL('css/', raiz), new URL('css/', destino), { recursive: true });
 const arquivos = (await readdir(new URL('questoes/', raiz))).filter(n => n.endsWith('.json'));
 for (const n of arquivos) await cp(new URL('questoes/' + n, raiz), new URL('questoes/' + n, destino));
 let objetivas = [];

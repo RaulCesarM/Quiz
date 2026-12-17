@@ -7,627 +7,13 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Condensed:wght@400;500;600;700&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600;8..60,700&display=swap" rel="stylesheet">
-<style>
-/* VOICE estudo do dia a dia, sóbrio e claro
-   IDEA dois modos: Stamina diária (laranja, rápido, aprender) e Simulado PRF (azul de impressão, prova Cebraspe, nota só no fim)
-   PICTURE cartões grandes no Início; projeção da prova com níveis e metas por bloco
-   COLOUR fundo cinza claro, cartões brancos, tinta grafite; azul = simulado, laranja = stamina; nos gráficos, azul = certas e vermelho = erradas
-   TYPE IBM Plex Sans Condensed (rótulos, números) + Source Serif 4 (enunciados e explicações)
-   LAYOUT uma coluna de celular, menu de baixo com Stamina, Desempenho e Simulado */
-:root{color-scheme:light dark;--bg:light-dark(#f4f5f7,#0f1115);--card:light-dark(#ffffff,#181b21);--ink:light-dark(#15171c,#e8e9ee);--ink2:light-dark(#33363d,#c9ccd4);--mute:light-dark(#5b606b,#a3a8b3);--rule:light-dark(#e3e6ec,#2b2f37);--blue:light-dark(#1f3fae,#8eaaff);--band:light-dark(#1f3fae,#14245e);--band-mute:#d6defb;--blue-soft:light-dark(#e8edfb,#1b2444);--orange:light-dark(#b45309,#f2a65a);--orange-soft:light-dark(#fdf0e1,#2b2014);--btn-blue:#1f3fae;--btn-orange:#b45309;--band-st:light-dark(#b45309,#5c2b07);--red:light-dark(#c8102e,#ff6372);--green:light-dark(#1b7f47,#4fd08f);--paper:light-dark(#fffdfd,#1a1a1e);--sc:light-dark(#3462d8,#6b8cff);--se:light-dark(#c8102e,#f2475a);--sn:light-dark(#5b606b,#a3a8b3)}
-*{box-sizing:border-box;min-width:0}
-[hidden]{display:none!important}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 'IBM Plex Sans Condensed',system-ui,sans-serif;overflow-x:clip}
-button,select{font:inherit}
-a{color:var(--blue)}
-h1,h2,h3{margin:0}
-.serif{font-family:'Source Serif 4',Georgia,serif}
-:focus-visible{outline:3px solid color-mix(in srgb,var(--blue) 55%,transparent);outline-offset:2px}
-@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
-
-.app{max-width:680px;margin:0 auto;min-height:100vh;padding-bottom:calc(84px + env(safe-area-inset-bottom))}
-body[data-view=prova] .app{padding-bottom:28px}
-.pag{padding:18px 16px 8px;display:flex;flex-direction:column;gap:14px}
-.nav{position:fixed;left:0;right:0;bottom:0;z-index:10;background:var(--card);border-top:1px solid var(--rule);padding:4px 8px calc(6px + env(safe-area-inset-bottom))}
-.nav-in{max-width:680px;margin:0 auto;display:grid;grid-template-columns:repeat(3,minmax(0,1fr))}
-.nav a{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;min-height:54px;text-decoration:none;color:var(--mute);font-weight:600;font-size:13px}
-.nav a[aria-current=page]{color:var(--ink);font-weight:700}
-.nav a[data-v=stamina][aria-current=page]{color:var(--orange)}
-.nav a[data-v=simulado][aria-current=page]{color:var(--blue)}
-body[data-view=prova] .nav{display:none}
-.ico{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;flex:none}
-
-.card{background:var(--card);border:1px solid var(--rule);border-radius:16px;padding:16px 18px}
-.btn{min-height:44px;display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:0 18px;border-radius:10px;border:0;font-weight:700;font-size:16px;cursor:pointer;text-decoration:none;text-align:center}
-.btn.azul{background:var(--btn-blue);color:#fff}
-.btn.laranja{background:var(--btn-orange);color:#fff}
-.btn.linha{background:var(--card);border:1.5px solid var(--blue);color:var(--blue)}
-.btn.cinza{background:var(--card);border:1px solid var(--rule);color:var(--ink)}
-.btn.perigo{background:var(--card);border:1.5px solid var(--red);color:var(--red)}
-.btn.perigo.cheio{background:var(--red);border-color:var(--red);color:#fff}
-.btn.largo{width:100%}
-.btn:disabled{opacity:.6;cursor:default}
-.eyebrow{font-size:13px;font-weight:600;letter-spacing:.06em;color:var(--mute)}
-.nota{font-size:14px;color:var(--mute);margin:0}
-.aviso{padding:14px 16px;border:1px dashed var(--rule);border-radius:12px;color:var(--mute);margin:0}
-.aviso.ok{border-style:solid;color:var(--ink)}
-.pill{display:inline-flex;align-items:center;gap:4px;font-size:13px;font-weight:600;border-radius:999px;padding:3px 10px;white-space:nowrap}
-
-/* Início */
-.topo{display:flex;justify-content:space-between;align-items:center;gap:12px}
-.marca{font-weight:700;font-size:17px;letter-spacing:.02em;color:var(--blue)}
-.road{display:block;text-decoration:none;background:var(--band);color:#fff;border-radius:16px;padding:16px 18px}
-.road .linha1{display:flex;justify-content:space-between;align-items:baseline;gap:8px;font-size:14px;color:var(--band-mute)}
-.road .linha1 b{font-size:13px;font-weight:600;letter-spacing:.06em}
-.road .nv{display:block;font-size:22px;font-weight:700;margin-top:6px}
-.road .pts{display:flex;align-items:baseline;gap:8px;margin-top:8px;color:#e6ebfd;font-size:15px}
-.road .pts b{font-size:40px;line-height:1;color:#fff;font-variant-numeric:tabular-nums}
-.road .trilho-b{display:block;position:relative;height:8px;border-radius:4px;background:rgba(255,255,255,.25);margin-top:12px}
-.road .trilho-b i{position:absolute;left:0;top:0;bottom:0;border-radius:4px;background:#fff}
-.road .txt{display:block;font-size:14px;color:#e6ebfd;margin-top:8px}
-.modo{display:flex;flex-direction:column;gap:8px;text-decoration:none;color:var(--ink)}
-.modo .cab{display:flex;align-items:center;gap:10px}
-.modo .ic{width:40px;height:40px;border-radius:12px;display:grid;place-items:center;flex:none}
-.modo .nome{font-size:21px;font-weight:700}
-.modo .pill{margin-left:auto}
-.modo .desc{font:16px/1.45 'Source Serif 4',Georgia,serif;color:var(--ink2);margin:0}
-.modo .pe{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-top:4px;font-size:14px;color:var(--mute)}
-.modo.st .ic,.modo.st .pill{background:var(--orange-soft);color:var(--orange)}
-.modo.si .ic,.modo.si .pill{background:var(--blue-soft);color:var(--blue)}
-
-/* Faixa azul do Simulado, com as abas */
-.banda{background:var(--band);color:#fff;padding:16px 18px 0}
-.banda .l1{display:flex;align-items:baseline;justify-content:space-between;gap:8px}
-.banda h1{font-size:24px}
-.banda .l1 span{font-size:14px;color:var(--band-mute)}
-.abas{display:flex;gap:4px;margin-top:8px;overflow-x:auto}
-.abas a{flex:none;min-height:44px;display:flex;align-items:center;padding:0 12px;color:var(--band-mute);text-decoration:none;font-weight:600;font-size:15px;border-bottom:3px solid transparent}
-.abas a[aria-current=page]{color:#fff;font-weight:700;border-bottom-color:#fff}
-.abas a:focus-visible{outline:2px solid #fff;outline-offset:-4px}
-
-/* Resolver */
-.completa{display:flex;align-items:center;gap:14px;border:1.5px solid var(--blue)}
-.completa .t{display:flex;flex-direction:column;gap:2px;flex:1}
-.completa .t b{font-size:19px}
-.bloco{padding:0;overflow:hidden}
-.bloco-cab{display:flex;align-items:center;gap:10px;width:100%;padding:12px 14px;border:0;background:none;color:var(--ink);text-align:left;cursor:pointer;min-height:64px}
-.bloco-cab .t{display:flex;flex-direction:column;flex:1}
-.bloco-cab .t b{font-size:17px}
-.bloco-cab .t span,.bloco-cab .p small{font-size:13px;color:var(--mute)}
-.bloco-cab .p{text-align:right;font-size:20px;font-weight:700;font-variant-numeric:tabular-nums;line-height:1.15}
-.bloco-cab .p small{display:block;font-weight:500}
-.bloco-cab .seta{transition:transform .15s}
-.bloco-cab[aria-expanded=true] .seta{transform:rotate(90deg)}
-.bloco-corpo{display:flex;flex-direction:column;gap:10px;padding:0 14px 14px}
-.chips{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px}
-.chip-m{min-height:44px;display:flex;align-items:center;justify-content:space-between;gap:6px;padding:0 10px;border-radius:10px;border:0;background:var(--bg);color:var(--ink);font-size:15px;font-weight:600;cursor:pointer;text-align:left}
-.chip-m small{font-size:13px;font-weight:600;color:var(--ink2);font-variant-numeric:tabular-nums}
-.chip-m small.fraco{color:var(--red)}
-.rascunho{border:1.5px solid var(--orange);display:flex;flex-direction:column;gap:10px}
-.rascunho .acts{display:flex;gap:8px;flex-wrap:wrap}
-
-/* Prova (modo Cebraspe) */
-.pv-top{background:var(--band);color:#fff;padding:8px 16px 12px;display:flex;flex-direction:column;gap:10px;position:sticky;top:0;z-index:5}
-.pv-l1{display:flex;align-items:center;gap:8px}
-.pv-x{width:44px;height:44px;display:grid;place-items:center;color:#fff;margin-left:-10px;border:0;background:none;cursor:pointer;border-radius:10px}
-.pv-tit{display:flex;flex-direction:column}
-.pv-tit b{font-size:17px}
-.pv-tit span,.pv-rel small{font-size:13px;color:var(--band-mute)}
-.pv-rel{margin-left:auto;text-align:right;font-size:18px;font-weight:700;font-variant-numeric:tabular-nums;line-height:1.2}
-.pv-rel small{display:block;font-weight:500}
-.pv-rel.passou{color:#ffd3a8}
-.pv-l2{display:flex;align-items:center;gap:10px;font-size:14px;color:var(--band-mute)}
-.pv-barra{flex:1;height:6px;border-radius:3px;background:rgba(255,255,255,.22);position:relative;overflow:hidden}
-.pv-barra i{position:absolute;left:0;top:0;bottom:0;background:#fff;border-radius:3px}
-.pv-cart-btn{min-height:36px;padding:0 12px;border-radius:999px;border:1px solid rgba(255,255,255,.5);background:none;color:#fff;font-weight:600;font-size:14px;cursor:pointer}
-.pv-cart{display:grid;grid-template-columns:repeat(auto-fill,minmax(40px,1fr));gap:4px;max-height:40vh;overflow:auto;padding:2px}
-.pv-cel{min-height:40px;border-radius:8px;border:1px solid rgba(255,255,255,.35);background:rgba(255,255,255,.08);color:#fff;font-size:12px;font-weight:700;cursor:pointer;display:flex;flex-direction:column;align-items:center;justify-content:center;line-height:1.1;font-variant-numeric:tabular-nums}
-.pv-cel b{font-size:11px;color:#ffd3a8}
-.pv-cel.feito{background:#fff;color:var(--btn-blue)}
-.pv-cel.feito b{color:var(--btn-blue)}
-.pv-cel.atual{box-shadow:0 0 0 2px #fff}
-.pv-entregar-top{justify-self:start}
-.pv-corpo{padding:18px 18px 8px;display:flex;flex-direction:column;gap:14px}
-.pv-mat{font-size:14px;color:var(--mute);font-weight:600}
-.pv-item{display:flex;gap:10px}
-.pv-item .n{flex:none;font-size:22px;font-weight:700;color:var(--blue);font-variant-numeric:tabular-nums;line-height:1.25}
-.pv-item p{margin:0;font:19px/1.5 'Source Serif 4',Georgia,serif}
-.tx{border-left:3px solid var(--blue);background:color-mix(in srgb,var(--blue) 5%,var(--card));padding:8px 14px;border-radius:0 8px 8px 0;font:16px/1.6 'Source Serif 4',Georgia,serif}
-.tx summary{cursor:pointer;font:600 14px 'IBM Plex Sans Condensed',sans-serif;color:var(--blue);min-height:36px;display:flex;align-items:center}
-.tx p{margin:6px 0}
-.tx p b{font:700 13px 'IBM Plex Sans Condensed',sans-serif;color:var(--blue);margin-right:6px}
-.ce{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
-.ce button{min-height:60px;display:flex;align-items:center;justify-content:center;gap:10px;border-radius:14px;border:2px solid var(--rule);background:var(--card);color:var(--ink);font-weight:700;font-size:18px;cursor:pointer}
-.ce button .o{width:34px;height:24px;border-radius:50%;border:2px solid var(--blue);display:grid;place-items:center;font-size:13px;color:var(--blue)}
-.ce button[aria-pressed=true]{border-color:var(--blue);background:var(--blue-soft)}
-.ce button[aria-pressed=true] .o{background:var(--btn-blue);border-color:var(--btn-blue);color:#fff}
-.branco{min-height:48px;border-radius:12px;border:1.5px dashed var(--mute);background:var(--card);color:var(--ink2);font-weight:600;font-size:16px;cursor:pointer}
-.branco[aria-pressed=true]{border-color:var(--blue);border-style:solid;background:var(--blue-soft);color:var(--ink)}
-.pv-nav{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:6px}
-.confirma{border:1.5px solid var(--blue);display:flex;flex-direction:column;gap:10px}
-.confirma .acts{display:flex;gap:8px;flex-wrap:wrap}
-
-/* Resultado */
-.placar-res{display:flex;align-items:baseline;gap:10px}
-.placar-res b{font-size:52px;line-height:1;font-variant-numeric:tabular-nums}
-.contas{display:flex;flex-wrap:wrap;gap:6px 16px;font-size:15px;color:var(--mute)}
-.contas b{color:var(--ink);font-variant-numeric:tabular-nums}
-.res-blocos{display:flex;flex-direction:column;gap:8px}
-.res-bloco{display:flex;justify-content:space-between;gap:10px;font-size:15px;border-top:1px solid var(--rule);padding-top:8px}
-.filtros{display:flex;gap:8px;flex-wrap:wrap}
-.filtro{min-height:44px;padding:0 14px;border-radius:999px;border:1px solid var(--rule);background:var(--card);color:var(--ink);font-weight:600;font-size:15px;cursor:pointer}
-.filtro[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
-.corr{display:flex;flex-direction:column;gap:10px}
-.corr .cab{display:flex;align-items:baseline;gap:10px;font-size:14px;color:var(--mute)}
-.corr .cab .n{font-size:20px;font-weight:700;color:var(--blue)}
-.tag{margin-left:auto;font-size:13px;font-weight:700;border-radius:999px;padding:2px 10px;color:#fff;white-space:nowrap}
-.tag.ok{background:var(--green)}
-.tag.err{background:var(--red)}
-.tag.bra{background:var(--sn)}
-.corr .en{margin:0;font:17px/1.55 'Source Serif 4',Georgia,serif}
-.corr .vc{margin:0;font-weight:600}
-.corr details summary{cursor:pointer;font-weight:600;min-height:40px;display:flex;align-items:center;color:var(--blue)}
-/* Explicação em papel pautado: texto em tinta normal; vermelho ou verde só nas linhas e margens. */
-.exp{--ln:var(--red);padding:24px 16px 24px 40px;font:16px/28px 'Source Serif 4',Georgia,serif;background-color:var(--paper);background-image:linear-gradient(90deg,transparent 22px,var(--ln) 22px 23px,transparent 23px 26px,var(--ln) 26px 27px,transparent 27px),repeating-linear-gradient(180deg,transparent 0 27px,color-mix(in srgb,var(--ln) 30%,transparent) 27px 28px);border:1px solid color-mix(in srgb,var(--ln) 35%,transparent);border-left:4px solid var(--ln);border-right:4px solid var(--ln);border-radius:4px}
-.exp p{margin:0}
-.exp.g{--ln:var(--green)}
-.exp .dica{margin-top:4px}
-.vote{display:flex;flex-wrap:wrap;align-items:center;gap:8px;font-size:15px;color:var(--mute)}
-.vt{display:inline-flex;align-items:center;justify-content:center;gap:6px;min-height:44px;padding:0 16px;border-radius:999px;border:1.5px solid var(--rule);background:var(--card);color:var(--ink);font-weight:600;font-size:15px;cursor:pointer}
-.vt[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
-.vt.sus{margin-left:auto;border-style:dashed}
-.vt.link{border:0;background:none;color:var(--mute);text-decoration:underline;text-underline-offset:3px;padding:0 4px;margin-left:auto}
-.vt.link[aria-pressed=true]{color:var(--red);background:none}
-.vt-ic{display:inline-flex;align-items:center;justify-content:center;width:42px;height:42px;padding:0;border:0;background:none;border-radius:50%;font-size:21px;line-height:1;cursor:pointer}
-.vt-ic:hover{background:color-mix(in srgb,var(--ink) 8%,transparent)}
-.vt-ic.curti[aria-pressed=true]{background:color-mix(in srgb,var(--blue) 20%,transparent);box-shadow:0 0 0 2px var(--blue) inset}
-.vt-ic.naocurti[aria-pressed=true]{background:color-mix(in srgb,var(--orange) 20%,transparent);box-shadow:0 0 0 2px var(--orange) inset}
-.vt-ic.curti{margin-left:auto}
-.vt-ic.amei[aria-pressed=true]{background:color-mix(in srgb,var(--red) 20%,transparent);box-shadow:0 0 0 2px var(--red) inset}
-
-/* Navegação e projeção */
-.escada{list-style:none;margin:0;padding:10px 14px 6px;display:flex;flex-direction:column}
-.escada li{display:flex;gap:12px;min-height:48px}
-.escada .trilha{flex:none;width:22px;display:flex;flex-direction:column;align-items:center}
-.escada .trilha i{width:2px;background:var(--rule)}
-.escada .trilha i.cima{height:6px}
-.escada .trilha i.baixo{flex:1}
-.escada .trilha i.feito{background:var(--blue)}
-.escada .no{width:18px;height:18px;border-radius:50%;border:2px solid var(--mute);background:var(--card);flex:none}
-.escada .no.feito{border-color:var(--blue);background:var(--blue)}
-.escada .no.atual{box-shadow:0 0 0 4px color-mix(in srgb,var(--blue) 25%,transparent)}
-.escada .txt{display:flex;flex-direction:column;flex:1;padding-bottom:6px}
-.escada .l1{display:flex;align-items:center;gap:8px}
-.escada .l1 b{font-size:15px}
-.escada .l1 .pts{margin-left:auto;font-weight:700;font-variant-numeric:tabular-nums}
-.escada .l1 .voce{margin-left:auto;background:var(--btn-blue);color:#fff}
-.escada .regra{font-size:13px;color:var(--mute)}
-.escada li.longe .l1 b,.escada li.longe .pts{color:var(--mute)}
-.blocos-r{display:flex;flex-direction:column;gap:10px}
-.blocos-r .cab{display:flex;justify-content:space-between;align-items:baseline;gap:8px;flex-wrap:wrap}
-.blocos-r .leg{display:flex;gap:10px;font-size:12px;color:var(--mute)}
-.blocos-r .leg span{display:inline-flex;align-items:center;gap:4px}
-.blocos-r .leg i{width:3px;height:12px;display:inline-block}
-.br-linha{display:flex;justify-content:space-between;gap:8px;font-size:14px}
-.br-linha span:last-child{font-variant-numeric:tabular-nums}
-.br-trilho{position:relative;height:10px;border-radius:5px;background:color-mix(in srgb,var(--ink) 10%,transparent);margin-top:4px}
-.br-trilho i{position:absolute;top:0;bottom:0;left:0;border-radius:5px;background:var(--sc)}
-.br-trilho .min,.br-trilho .meta{position:absolute;top:-3px;width:3px;height:16px}
-.br-trilho .min{background:var(--red)}
-.br-trilho .meta{background:var(--ink)}
-.prox{background:var(--blue-soft);border-radius:14px;padding:12px 14px;display:flex;flex-wrap:wrap;align-items:center;gap:10px 12px}
-.prox .t{display:flex;flex-direction:column;flex:1 1 200px}
-.prox .t b{font-size:16px}
-.prox .t span{font-size:14px;color:var(--ink2)}
-
-/* Desempenho */
-.kpis{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
-.kpi{background:var(--card);border:1px solid var(--rule);border-radius:12px;padding:10px 12px}
-.kpi b{display:block;font-size:26px;font-variant-numeric:tabular-nums;line-height:1.2}
-.kpi span{display:block;font-size:13px;color:var(--mute);line-height:1.3}
-.graf{position:relative;height:150px;margin-top:12px}
-.graf .ref{position:absolute;left:0;right:0;border-top:1.5px dashed var(--ink)}
-.graf .ref.min{border-top-color:var(--red)}
-.graf .rot{position:absolute;right:0;font-size:11px;line-height:1.2;background:var(--card);padding-left:4px}
-.graf .rot.min{color:var(--red)}
-.graf .colunas{position:absolute;left:0;right:78px;top:0;bottom:0;display:flex;align-items:flex-end;gap:8px}
-.graf .col{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;height:100%}
-.graf .col span{font-size:11px;font-weight:700;font-variant-numeric:tabular-nums}
-.graf .col i{width:100%;max-width:34px;border-radius:4px 4px 0 0;background:var(--sc);min-height:2px}
-.eixo-x{display:flex;gap:8px;margin-right:78px;margin-top:4px}
-.eixo-x span{flex:1;text-align:center;font-size:11px;color:var(--mute);white-space:nowrap;overflow:hidden}
-.fracos a,.fracos button{min-height:48px;display:flex;align-items:center;gap:10px;width:100%;border:0;border-bottom:1px solid var(--rule);background:none;color:var(--ink);text-align:left;cursor:pointer;padding:0}
-.fracos .t{display:flex;flex-direction:column;flex:1}
-.fracos .t b{font-size:15px}
-.fracos .t span{font-size:13px;color:var(--mute)}
-.fracos .ir{font-weight:700;color:var(--blue);font-size:15px}
-.st-linha{display:flex;align-items:center;gap:10px;background:var(--orange-soft);border-radius:12px;padding:10px 14px;text-decoration:none;color:var(--ink);font-size:14px}
-.st-linha .ico{color:var(--orange);width:20px;height:20px}
-details.tudo>summary{cursor:pointer;font-weight:700;color:var(--blue);min-height:44px;display:flex;align-items:center}
-.tudo-corpo{display:flex;flex-direction:column;gap:16px;margin-top:6px}
-.tabela{overflow-x:auto}
-table{border-collapse:collapse;width:100%;font-size:14px}
-th,td{padding:7px 6px;border-bottom:1px solid var(--rule);text-align:left}
-td.nm,th.nm{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
-.painel h3{font-size:17px;margin:0 0 2px}
-.bars{display:grid;gap:10px}
-.bar{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 12px;align-items:end}
-.bar .rotulo{font-size:15px;line-height:1.25}
-.bar .rotulo small{display:block;font-size:13px;color:var(--mute)}
-.bar .val{font-weight:700;font-variant-numeric:tabular-nums;white-space:nowrap;text-align:right}
-.bar .val small{font-weight:500;color:var(--mute)}
-.trilho{grid-column:1/-1;height:10px;border-radius:3px;background:color-mix(in srgb,var(--ink) 8%,transparent);display:flex;gap:2px;overflow:hidden}
-.trilho i{display:block;height:100%}
-.trilho i.c{background:var(--sc)}
-.trilho i.e{background:var(--se)}
-.leg2{display:flex;gap:16px;font-size:14px;color:var(--mute);margin:8px 0 10px}
-.leg2 i{display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:6px;vertical-align:-1px}
-#jsonout{width:100%;min-height:140px;font:12px/1.4 ui-monospace,Menlo,Consolas,monospace;border:1px solid var(--rule);border-radius:8px;padding:8px;background:var(--card);color:var(--ink)}
-.reset-conf{border:1.5px solid var(--red);border-radius:12px;padding:14px;display:flex;flex-direction:column;gap:10px}
-.reset-conf p{margin:0}
-.chk{display:flex;gap:10px;align-items:flex-start;min-height:44px;cursor:pointer}
-.chk input{width:20px;height:20px;margin:2px 0 0;flex:none}
-.acts{display:flex;gap:8px;flex-wrap:wrap}
-
-/* Stamina diária */
-body[data-view=stamina]{background:light-dark(#fbf8f4,#100f0d)}
-.banda.st{background:var(--band-st)}
-.banda.st .l1{align-items:center}
-.banda .bx{width:44px;height:44px;display:grid;place-items:center;color:#fff;margin:-10px 0 -10px -10px;text-decoration:none;border-radius:10px}
-.banda .seq{margin-left:auto;display:inline-flex;align-items:center;gap:4px;font-size:14px;font-weight:600;color:#ffe3c4}
-.banda .seq .ico{width:16px;height:16px}
-.seg{display:inline-flex;border:1px solid var(--rule);border-radius:10px;overflow:hidden}
-.seg button{min-height:40px;padding:0 14px;border:0;border-left:1px solid var(--rule);background:var(--card);color:var(--ink);font-weight:600;font-size:14px;cursor:pointer}
-.seg button:first-child{border-left:0}
-.seg button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
-.sd-actions{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin:0 0 4px}
-body[data-view=stamina-desempenho] .app{max-width:1760px;padding-top:12px;padding-bottom:20px}
-body[data-view=stamina-desempenho] .pag{max-width:1712px;padding:12px 18px 20px;gap:10px}
-.sd-heading{display:flex;align-items:center;justify-content:space-between;gap:14px}
-.sd-heading h1{margin-bottom:0}
-.sd-charts{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:10px;align-items:stretch}
-.sd-charts>.card{min-width:0;padding:12px 14px}
-.sd-charts .cols-st{height:74px;gap:4px;margin-top:8px}
-.sd-charts .materias-chart-scroll{overflow:visible;margin-top:6px}
-.sd-charts .cols-st.materias-chart,.sd-charts .eixo-st.materias-eixo{min-width:0}
-.sd-charts .cols-st.materias-chart{height:74px;gap:2px}
-.sd-charts .materias-chart .pilha{max-width:24px}
-.sd-charts .eixo-st{gap:3px}
-.sd-charts .eixo-st span{font-size:10px;line-height:1.05;white-space:normal;overflow-wrap:anywhere}
-.sd-charts .eixo-st.pc span{font-size:10px}
-.sd-chart-toggle{display:none}
-.sd-chart-toggle .seg button{min-height:34px;padding:0 12px;font-size:13px}
-.kpis.kpis-stamina{grid-template-columns:repeat(4,minmax(0,1fr))}
-body[data-view=stamina-desempenho] .sd-charts .cols-st{height:clamp(150px,26vh,260px);margin-top:12px}
-.kpi-duo{display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:8px}
-.kpi-duo>div{text-align:center;min-width:0}
-.kpi-duo>div+div{border-left:1px solid var(--rule);padding-left:8px}
-.kpi-duo b{font-size:22px}
-.kpi-duo span{font-size:12px}
-.kpi-trio{display:grid;grid-template-columns:repeat(3,1fr);align-items:center;gap:6px}
-.kpi-trio>div{text-align:center;min-width:0}
-.kpi-trio>div+div{border-left:1px solid var(--rule);padding-left:6px}
-.kpi-trio b{font-size:19px}
-.kpi-trio span{font-size:11px}
-@media(max-width:900px){.sd-heading{align-items:flex-start;flex-direction:column;gap:8px}.sd-chart-toggle{display:block}.sd-charts{grid-template-columns:1fr}.sd-charts[data-grafico=periodo] .sd-chart-materia,.sd-charts[data-grafico=materia] .sd-chart-periodo{display:none}.kpis.kpis-stamina{grid-template-columns:repeat(2,minmax(0,1fr))}}
-.cols-st{display:flex;align-items:flex-end;gap:6px;height:150px;margin-top:12px;border-bottom:1px solid var(--rule)}
-.materias-chart-scroll{overflow-x:auto;overscroll-behavior-x:contain;margin-top:8px}
-.cols-st.materias-chart{min-width:720px;height:150px;margin-top:0}
-.eixo-st.materias-eixo{min-width:720px}
-.cols-st .col{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;gap:2px;height:100%}
-.cols-st .col>span{font-size:11px;font-weight:700;font-variant-numeric:tabular-nums}
-.pilha{width:100%;max-width:34px;display:flex;flex-direction:column-reverse;gap:2px}
-.pilha i{display:block;width:100%}
-.pilha i.c{background:var(--sc)}
-.pilha i.e{background:var(--se)}
-.pilha i.u{background:var(--sn)}
-.pilha i:last-child{border-radius:4px 4px 0 0}
-.eixo-st{display:flex;gap:6px;margin-top:4px}
-.eixo-st span{flex:1;text-align:center;font-size:11px;color:var(--mute);white-space:nowrap;overflow:hidden}
-.eixo-st.pc span{color:var(--ink2);font-weight:600}
-.tema-l{display:flex;align-items:center;gap:10px;padding:10px 0;border-bottom:1px solid var(--rule)}
-.tema-l:last-child{border-bottom:0}
-.tema-l .tl{flex:1;display:flex;flex-direction:column;gap:3px}
-.tema-l .tl1{display:flex;justify-content:space-between;align-items:baseline;gap:8px;font-size:15px}
-.tema-l .tl1 span{font-weight:700;font-variant-numeric:tabular-nums;white-space:nowrap}
-.tema-l .tl1 span small{font-weight:500;color:var(--mute)}
-.tema-l .tl>small{font-size:13px;color:var(--mute)}
-.tema-l .trilho{margin-top:3px}
-.tema-l .btn{min-height:44px;padding:0 12px;font-size:14px;flex:none}
-.chips-t{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
-.chips-t span{font-size:13px;font-weight:600;border-radius:999px;padding:3px 10px;background:var(--blue-soft);color:var(--blue)}
-.passos{display:grid;grid-template-columns:repeat(10,minmax(0,1fr));gap:4px}
-.passos i{height:6px;border-radius:3px;background:light-dark(#e9e4dd,#2c2823)}
-.passos i.feito{background:var(--btn-orange)}
-.passos i.agora{background:light-dark(#e8b98c,#7a4f26)}
-.st-meta{display:flex;flex-wrap:wrap;justify-content:space-between;gap:2px 12px;font-size:14px;color:var(--mute)}
-.st-meta b{color:var(--ink)}
-.oq{display:flex;flex-direction:column;gap:12px}
-.oq .en{margin:0;font:20px/1.4 'Source Serif 4',Georgia,serif;outline:none}
-.alts{display:flex;flex-direction:column;gap:8px}
-.alt{display:flex;align-items:center;gap:12px;width:100%;min-height:52px;padding:8px 14px;border:1.5px solid light-dark(#e3e1dc,#34302a);border-radius:12px;background:var(--card);color:var(--ink);font:500 16px/1.35 'IBM Plex Sans Condensed',sans-serif;text-align:left;cursor:pointer}
-.alt:hover:not(:disabled){border-color:var(--orange)}
-.alt .lt{flex:none;width:30px;height:30px;border-radius:50%;border:1.5px solid light-dark(#d9a77a,#8a6440);display:grid;place-items:center;color:var(--orange);font-weight:700;font-size:14px}
-.alt .at{flex:1}
-.alt .mk{flex:none;font-weight:700;font-size:17px}
-.alt:disabled{cursor:default}
-.alt.certa{border:2px solid var(--green)}
-.alt.certa .lt{background:var(--green);border-color:var(--green);color:#fff}
-.alt.certa .mk{color:var(--green)}
-.alt.errada{border:2px solid var(--red)}
-.alt.errada .lt{background:var(--red);border-color:var(--red);color:#fff}
-.alt.errada .mk{color:var(--red)}
-.alt.apagada{opacity:.55}
-.st-fim{display:flex;flex-direction:column;gap:12px;text-align:left}
-.sel2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
-.campo{display:flex;flex-direction:column;gap:2px;font-size:13px;color:var(--mute);min-width:0}
-.campo select{min-height:44px;border-radius:10px;border:1px solid var(--rule);background:var(--card);color:var(--ink);padding:0 8px;font-size:15px;width:0;min-width:100%;max-width:100%;box-sizing:border-box;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
-.chk-mini{display:flex;align-items:center;gap:8px;font-size:14px;color:var(--mute);min-height:32px;cursor:pointer}
-.chk-mini input{width:18px;height:18px;margin:0;accent-color:var(--green)}
-.cron{height:5px;border-radius:3px;background:color-mix(in srgb,var(--green) 18%,transparent);overflow:hidden}
-.cron i{display:block;height:100%;width:0;background:var(--green);border-radius:3px}
-.exp2{--ln:var(--red);display:flex;flex-direction:column;gap:10px;padding:16px;font:16px/1.6 'Source Serif 4',Georgia,serif;background:var(--paper);border:1.5px solid color-mix(in srgb,var(--ln) 35%,transparent);border-radius:8px}
-.exp2.g{--ln:var(--green)}
-.exp2 p{margin:0}
-.exp2 b{color:var(--blue);font:700 15px/1.6 'IBM Plex Sans Condensed',sans-serif}
-.exp2 .res{font:700 18px/1.3 'IBM Plex Sans Condensed',sans-serif;color:var(--ln)}
-.st-tag{font-size:14px;font-weight:600;color:var(--orange)}
-.st-fim h2{font-size:24px}
-
-/* Modernização dark: navegação superior e superfícies consistentes. */
-:root{color-scheme:dark;--bg:#080b12;--card:#111722;--ink:#f2f5fb;--ink2:#c3ccda;--mute:#8f9caf;--rule:#273241;--blue:#91aaff;--band:#111a2a;--band-mute:#c1cce0;--blue-soft:#1a2844;--orange:#ffad5a;--orange-soft:#2b2016;--btn-blue:#7898ff;--btn-orange:#df8738;--band-st:#171d27;--red:#ff7082;--green:#5bd49b;--paper:#141a23;--sc:#7898ff;--se:#ff7082;--sn:#778398}
-body{background:var(--bg);display:flex;flex-direction:column;min-height:100vh}
-body[data-view=stamina]{background:var(--bg)}
-.site-shell{display:flex;flex:1 0 auto;flex-direction:column;width:100%;min-height:100vh}
-.app{max-width:1440px;padding:62px 28px 48px}
-.nav{position:fixed;left:0;right:0;top:0;bottom:auto;z-index:20;background:#0c111a;border-bottom:1px solid #293345;border-top:0;padding:10px 20px;box-shadow:0 8px 28px #0004}
-.nav-in{max-width:1384px;display:flex;align-items:center;gap:8px}
-.nav-brand{margin-right:auto!important;color:#f2f5fb!important;font:700 17px/1 'IBM Plex Sans Condensed',sans-serif!important;letter-spacing:.01em}
-.nav-brand strong{color:var(--blue)}
-.nav a{flex-direction:row;gap:7px;min-height:42px;padding:0 14px;border-radius:12px;color:#a4b0c2;font-size:14px}
-.nav a[aria-current=page]{background:#1b2638;color:#eff3fb}
-.nav a[data-v=stamina][aria-current=page]{background:#382719;color:#ffba73}
-.nav a[data-v=desempenho][aria-current=page]{background:#1c2b4a;color:#c3d2ff}
-.nav a[data-v=simulado][aria-current=page]{background:#1c2b4a;color:#c3d2ff}
-.nav .ico{width:18px;height:18px}
-.site-header{width:100%;background:#0c111a;border-bottom:1px solid #293345}
-.site-header .nav{position:static;z-index:auto;background:transparent;border:0;box-shadow:none;padding:0 28px}
-.site-header .nav-in{width:100%;min-height:72px;margin:0 auto}
-.app{width:100%;max-width:1440px;min-height:0;flex:1 0 auto;margin:0 auto;padding:28px 28px 36px}
-.site-footer{width:100%;margin-top:auto;background:#0c111a;border-top:1px solid #293345;color:#8f9caf}
-.site-footer-in{max-width:1440px;margin:0 auto;padding:16px 28px;display:flex;justify-content:space-between;align-items:center;gap:16px;font-size:12px}
-.site-footer-in strong{color:#91aaff}
-body[data-view=prova] .site-header,body[data-view=prova] .site-footer{display:none}
-.pag{max-width:1384px;margin:0 auto;padding:28px 24px 40px;gap:18px}
-.banda{background:transparent;padding:26px 24px 0;color:var(--ink)}
-.banda h1{font-size:28px}
-.banda .l1 span{color:var(--mute)}
-.banda.st{background:transparent}
-.card{background:linear-gradient(145deg,#141c29,#101620);border-color:#293545;box-shadow:0 12px 35px #0002}
-.btn.azul{background:linear-gradient(100deg,#6788ee,#8ba7ff);color:#09111e}
-.btn.laranja{background:linear-gradient(100deg,#d88135,#ffad5a);color:#21150b}
-.btn.cinza{background:#18212e;border-color:#303c4d;color:#e0e6ef}
-.btn.linha{background:#17233a;border-color:#3b527e;color:#c6d5ff}
-.btn.perigo{background:#211820}
-.road{background:linear-gradient(130deg,#243d70,#17243e);border:1px solid #405784}
-.alt{background:#151d28;border-color:#2b3748}
-.tx{background:#141c28}
-.exp,.exp2{background:#141c24;color:#dce6df}
-.ce button,.branco{background:#151e2a;border-color:#2c394b;color:#e3eaf4}
-.ce button[aria-pressed=true]{background:#1d2b4a}
-.banda .abas a[aria-current=page]{border-color:#a9bdff}
-body[data-view=prova] .app{padding:0 24px 36px}
-body[data-view=prova] .pv-top{background:rgba(17,26,42,.96);border-bottom:1px solid #2a3850}
-.st-layout{display:grid;grid-template-columns:clamp(300px,26vw,480px) minmax(0,1fr);gap:18px;align-items:start}
-.st-sidebar{background:#101722;border:1px solid #2b3545;border-radius:18px;padding:16px;max-height:none;overflow:visible;position:static;overflow-anchor:none;scrollbar-gutter:stable}
-.st-sidebar h2{font-size:14px;margin:0 0 4px}
-.st-sidebar .hint{font-size:11px;color:var(--mute);margin:0 0 12px}
-.st-tree details{margin:0 0 2px}
-.st-tree summary{list-style:none;cursor:pointer;padding:8px;border-radius:9px;color:#dce3ed;font-weight:600;font-size:13px}
-.st-tree summary{display:flex;align-items:center;gap:3px}
-.st-tree summary:hover,.st-tree summary.selected{background:#202a39;color:#f0f4fa}
-.st-tree .st-count{margin-left:auto;color:var(--mute);font-size:11px;font-weight:400;white-space:nowrap}
-.st-tree .st-count-action{width:auto;flex:0 0 auto;margin-left:auto;padding:0;border:0;border-radius:0;background:transparent;color:var(--mute);font:inherit;white-space:nowrap;cursor:pointer}
-.st-tree .st-count-action:hover{background:transparent;color:var(--ink);text-decoration:underline}
-.st-tree summary::-webkit-details-marker{display:none}
-.st-tree summary:before{content:'📁';display:inline-block;width:17px;flex:0 0 17px;font-size:12px;vertical-align:-1px}
-.st-tree details[open]>summary:before{content:'📂'}
-.st-tree .children{margin-left:10px;padding-left:9px;border-left:1px solid #293444}
-.st-tree button{width:100%;border:0;background:transparent;color:#aeb9c9;text-align:left;padding:7px 9px 7px 17px;border-radius:8px;font-size:12px;cursor:pointer;display:flex;justify-content:space-between;gap:6px}
-.st-tree button:hover,.st-tree button.selected{background:#202a39;color:#f0f4fa}
-.st-tree button.st-file{padding-left:17px;color:#bac5d5}
-.st-tree button.st-file .st-file-name:before{content:'📄';margin-right:7px;font-size:11px}
-.st-tree button.st-file:hover,.st-tree button.st-file.selected{background:#202a39;color:#f0f4fa}
-.st-tree button.st-file-so-icone{justify-content:flex-start;gap:7px}
-.st-tree button.st-file-so-icone .st-file-name{flex:0 0 auto}
-.st-tree button.st-file-so-icone .st-file-name:before{content:'❔'}
-.st-tree a.st-file,.st-tree a.st-file:visited{width:100%;border:0;background:transparent;color:#bac5d5;text-align:left;padding:7px 9px 7px 17px;border-radius:8px;font-size:12px;cursor:pointer;display:flex;justify-content:flex-start;gap:6px;box-sizing:border-box;text-decoration:none}
-.st-tree a.st-file:hover{background:#202a39;color:#f0f4fa}
-.st-tree button.st-card-file .st-file-name:before{content:'🎯'}
-.campo-tema-row{display:flex;gap:6px;align-items:stretch}
-.campo-tema-row select{flex:1;min-width:0}
-.st-card-cta{flex:none;width:44px;border:1px solid var(--rule);background:var(--card);color:var(--ink);font-size:16px;cursor:pointer;padding:0}
-.st-card-cta:hover{background:var(--blue-soft)}
-@media(min-width:851px){.st-card-cta{display:none}}
-.ap-modal{position:fixed;inset:0;z-index:100;display:flex;align-items:center;justify-content:center;padding:24px}
-.ap-modal-backdrop{position:absolute;inset:0;background:#000a}
-.ap-modal-card{position:relative;max-width:480px;width:100%;max-height:min(88vh,760px);overflow:auto;padding:0;border-radius:0}
-.ap-modal-fechar{position:absolute;top:10px;right:10px;width:26px;height:26px;border:0;border-radius:0;background:#2E1A5E;color:#fff;font-size:13px;cursor:pointer;z-index:2}
-.ap-modal-fechar:hover{background:#4a2f85}
-.ap-card{font-family:system-ui,sans-serif}
-.ap-card .row2{display:flex;gap:14px}
-.ap-card .row2>div{flex:1}
-.ap-card .ic{flex-shrink:0}
-.st-tree button.mastered{color:#82dfa9}
-.st-tree .check{color:#70d99e;font-size:13px}
-.st-tree details.completo>summary{color:#82dfa9}
-.st-tree details.completo>summary:hover,.st-tree details.completo>summary.selected{color:#82dfa9}
-.st-main{min-width:0}
-.st-main .pag{padding:0 8px;max-width:none}
-.st-feedback{display:flex;flex-direction:column;gap:12px}
-.st-main .st-meta{padding:10px 14px;background:#121a25;border:1px solid #273241;border-radius:12px}
-.st-main .passos i{background:#26303e}
-.st-main .passos i.feito{background:#df8738}
-.roadmap-head{display:flex;flex-wrap:wrap;align-items:end;justify-content:space-between;gap:12px}
-.topic-tree{display:flex;flex-direction:column;gap:8px}
-.topic-group{border:1px solid #293545;background:#121a25;border-radius:14px;overflow:hidden}
-.topic-group>summary{cursor:pointer;list-style:none;display:flex;align-items:center;gap:10px;padding:13px 16px;font-weight:700}
-.topic-group>summary::-webkit-details-marker{display:none}
-.topic-group>summary:before{content:'📁';font-size:13px}
-.topic-group[open]>summary:before{content:'📂'}
-.topic-group.done{border-color:#2e704d;background:#122219}
-.topic-group.done>summary{color:#86dfaa}
-.topic-list{padding:0 14px 12px 38px;display:grid;gap:5px}
-.topic-row{display:flex;align-items:center;gap:9px;padding:8px 10px;border-radius:9px;color:#c7d0de;background:#151e2a}
-.topic-row.done{background:#163624;color:#90e3af}
-.topic-row .topic-name{flex:1}
-.topic-row small{color:#91a0b3}
-.topic-toggle{width:30px;height:30px;border-radius:9px;border:1px solid #354153;background:#1c2634;color:#8492a7;cursor:pointer}
-.topic-row.done .topic-toggle{background:#1a5134;border-color:#36845a;color:#85e0aa}
-.topic-toolbar{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}
-.add-topic{display:flex;gap:8px;align-items:end;flex-wrap:wrap}
-.add-topic label{display:flex;flex-direction:column;gap:4px;font-size:11px;color:#9ba8bb}
-.add-topic input,.add-topic select{min-height:42px;border:1px solid #303d4f;border-radius:10px;background:#111925;color:#f2f5fb;padding:0 11px;font:inherit}
-.add-topic input{min-width:220px}
-.notice-green{color:#83dfa9;background:#13251d;border:1px solid #28573d;border-radius:10px;padding:9px 12px;font-size:12px}
-.result-link{color:#a9bdff}
-.perf-tabs{display:flex;gap:5px;width:max-content;padding:4px;border:1px solid #293545;border-radius:13px;background:#101722}
-.perf-tabs a{display:block;padding:9px 18px;border-radius:9px;color:#aebacc;text-decoration:none;font-size:13px;font-weight:700}
-.perf-tabs a[aria-current=page]{background:#1c2b4a;color:#c5d4ff}
-.sim-hero{padding:24px 26px;background:linear-gradient(130deg,#243d70,#17243e);border-color:#405784;min-height:145px}
-.sim-hero .t{gap:7px}
-.sim-hero .t b{font-size:23px}
-.sim-hero .eyebrow{color:#b4c4ec}
-.sim-hero .btn{min-height:52px}
-.sim-blocks{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));align-items:stretch;gap:12px;margin-top:10px}
-.sim-blocks .bloco{min-width:0;height:100%;display:flex;flex-direction:column}
-.sim-blocks .bloco-corpo{flex:1}
-.sim-subject{display:grid;grid-template-columns:minmax(180px,1fr) minmax(220px,360px) auto;align-items:center;gap:12px}
-.sim-subject p{margin:3px 0 0}
-.sim-subject select{min-height:44px;border:1px solid #303d4f;border-radius:10px;background:#111925;color:#f2f5fb;padding:0 11px;font:inherit}
-.sim-errors{border-style:dashed}
-.exam-layout{max-width:1384px;margin:0 auto;padding:18px 24px 48px;display:grid;grid-template-columns:minmax(0,1fr) 350px;align-items:start;gap:18px}
-.exam-layout .pv-corpo{padding:22px;background:linear-gradient(145deg,#141c29,#101620);border:1px solid #293545;border-radius:18px}
-.pv-side{position:sticky;top:16px;padding:15px;border:1px solid #293545;background:#101722;border-radius:17px;box-shadow:0 12px 34px #0003}
-.pv-side-head{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:10px;font-size:13px}
-.pv-side-head span{font-size:10px;color:var(--mute)}
-.pv-side .pv-cart{grid-template-columns:repeat(5,minmax(0,1fr));gap:5px;max-height:calc(100vh - 280px);padding:2px;overflow:auto}
-.pv-side .pv-cel{min-height:39px;border-color:#344256;background:#182231;color:#c7d2e2}
-.pv-side .pv-cel.feito{background:#263d6a;color:#edf2ff;border-color:#4563a0}
-.pv-side .pv-cel.feito b{color:#cdd9ff}
-.pv-side .pv-cel.atual{box-shadow:0 0 0 2px #9ab2ff}
-.pv-side-note{font-size:10px;color:#8e9caf;margin:10px 2px}
-.pv-side .pv-entregar-top{margin-top:8px}
-.pv-cart-btn{display:none}
-@media(min-width:851px){body[data-view=stamina]{height:100vh;overflow:hidden}body[data-view=stamina] .app{min-height:0;flex:1 1 0%;overflow:hidden;padding-top:18px;padding-bottom:18px}body[data-view=stamina] #v-stamina{height:100%;min-height:0}body[data-view=stamina] #v-stamina>.pag{height:100%;min-height:0;overflow:hidden}body[data-view=stamina] .st-layout{height:100%;min-height:0;align-items:stretch}body[data-view=stamina] .st-sidebar{height:100%;min-height:0;max-height:none;overflow-y:auto;overscroll-behavior:contain}body[data-view=stamina] .st-main{min-height:0;overflow-y:auto;scrollbar-width:none}body[data-view=stamina] .st-main::-webkit-scrollbar{display:none}}
-@media(min-width:851px) and (max-height:900px){.site-header .nav-in{min-height:24px}.nav a{min-height:22px;padding:0 9px;font-size:12px}.nav .ico{width:16px;height:16px}.site-footer-in{padding:0 20px;font-size:10px;min-height:0;line-height:1.6}body[data-view=stamina] .app{padding:0 28px 0}body[data-view=stamina] #v-stamina>.pag{padding-top:0;padding-bottom:0;gap:6px}body[data-view=stamina] .st-sidebar{top:30px}body[data-view=stamina] .st-layout{grid-template-columns:clamp(260px,24vw,320px) minmax(0,1fr);gap:12px}body[data-view=stamina] .st-sidebar{padding:10px}body[data-view=stamina] .st-sidebar h2{font-size:12px}body[data-view=stamina] .st-sidebar .hint{font-size:10px;margin-bottom:6px}body[data-view=stamina] .st-tree summary{padding:5px;font-size:11px}body[data-view=stamina] .st-tree .children{margin-left:7px;padding-left:6px}body[data-view=stamina] .st-tree button{padding:4px 6px 4px 10px;font-size:10px}body[data-view=stamina] .st-main{overflow-y:auto;scrollbar-width:none}body[data-view=stamina] .st-main .roadmap-head h1{font-size:21px!important;margin-top:0!important}body[data-view=stamina] .st-head .eyebrow{font-size:10px}body[data-view=stamina] .st-head .pill{font-size:10px;padding:2px 7px}body[data-view=stamina] .st-progress{gap:3px}body[data-view=stamina] .st-progress i{height:4px}body[data-view=stamina] .st-summary{padding:6px 10px;font-size:11px}body[data-view=stamina] .st-filters{gap:6px}body[data-view=stamina] .st-filters .campo{font-size:10px}body[data-view=stamina] .st-filters .campo select{min-height:34px;padding:0 7px;font-size:12px}body[data-view=stamina] .st-timer{min-height:22px;gap:6px;font-size:11px}body[data-view=stamina] .st-timer input{width:15px;height:15px}body[data-view=stamina] .st-status,body[data-view=stamina] .st-main>.nota{font-size:10px}body[data-view=stamina] .st-question{gap:7px}body[data-view=stamina] .st-question .st-tag{font-size:11px}body[data-view=stamina] .st-question .en{font-size:16px;line-height:1.25}body[data-view=stamina] .st-question .alts{gap:5px}body[data-view=stamina] .st-question .alt{min-height:36px;padding:5px 10px;gap:8px;font-size:13px;line-height:1.2}body[data-view=stamina] .st-question .alt .lt{width:24px;height:24px;font-size:11px}body[data-view=stamina] .st-feedback{gap:7px}body[data-view=stamina] .st-feedback .nota{font-size:10px}body[data-view=stamina] .st-feedback .btn{min-height:36px;padding:0 12px;font-size:12px}body[data-view=stamina] .st-feedback .exp2{gap:6px;padding:9px;font-size:12px;line-height:1.35}body[data-view=stamina-desempenho] .app{padding:8px 28px 10px}body[data-view=stamina-desempenho] .pag{padding:8px 24px 10px;gap:8px}body[data-view=stamina-desempenho] .sd-heading{margin-bottom:0}body[data-view=stamina-desempenho] .leg2{margin:2px 0 4px}body[data-view=stamina-desempenho] .sd-charts .cols-st{height:44px;margin-top:4px}body[data-view=stamina-desempenho] .sd-charts>.card{padding:8px 12px}body[data-view=stamina-desempenho] .kpi{padding:7px 10px}body[data-view=stamina-desempenho] .kpi b{font-size:21px}body[data-view=stamina-desempenho] h1{font-size:21px!important;margin-top:2px!important}body[data-view=stamina-desempenho] h2{font-size:17px!important}}
-@media(min-width:851px) and (min-resolution:1.4dppx) and (max-height:700px){body[data-view=stamina] .app{max-width:920px}.site-header .nav-in{min-height:48px}.nav-brand{font-size:11px!important}.nav a{font-size:10px;padding:0 7px}.nav .ico{width:14px;height:14px}.site-footer-in{font-size:9px}body[data-view=stamina] .st-layout{grid-template-columns:clamp(255px,24vw,315px) minmax(0,1fr);gap:10px}body[data-view=stamina] .st-sidebar h2{font-size:11px}body[data-view=stamina] .st-sidebar .hint{font-size:9px}body[data-view=stamina] .st-tree summary{font-size:10px;padding:4px}body[data-view=stamina] .st-tree button{font-size:9px;padding:3px 5px 3px 8px}body[data-view=stamina] .st-main .roadmap-head h1{font-size:18px!important}body[data-view=stamina] .st-head .eyebrow{font-size:9px}body[data-view=stamina] .st-head .pill{font-size:9px}body[data-view=stamina] .st-summary{font-size:10px;padding:5px 8px}body[data-view=stamina] .st-filters .campo{font-size:9px}body[data-view=stamina] .st-filters .campo select{min-height:30px;font-size:11px}body[data-view=stamina] .st-timer{min-height:18px;font-size:10px}body[data-view=stamina] .st-question .st-tag{font-size:10px}body[data-view=stamina] .st-question .en{font-size:14px}body[data-view=stamina] .st-question .alt{min-height:34px;padding:4px 8px;font-size:11px}body[data-view=stamina] .st-question .alt .lt{width:21px;height:21px;font-size:10px}body[data-view=stamina] .st-question .nota,body[data-view=stamina] .st-status{font-size:9px}}
-@media(max-width:900px){.sim-blocks{grid-template-columns:1fr}.sim-subject{grid-template-columns:1fr}.exam-layout{grid-template-columns:1fr;padding:12px}.pv-cart-btn{display:block}.pv-side{position:static}.pv-side:not(.open) .pv-cart,.pv-side:not(.open) .pv-side-note,.pv-side:not(.open) .pv-entregar-top{display:none}.pv-side:not(.open){padding:12px}.pv-side:not(.open) .pv-side-head{margin:0}}
-@media(max-width:850px){.site-header{display:contents}.site-header .nav{position:fixed;left:0;right:0;top:auto;bottom:0;z-index:20;background:var(--card);border-top:1px solid var(--rule);border-bottom:0;padding:4px 8px calc(6px + env(safe-area-inset-bottom));box-shadow:none}.site-header .nav-in{width:100%;max-width:680px;min-height:0;margin:0 auto;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0;overflow:visible}.nav-brand{display:none!important}.nav a{display:flex;flex-direction:column;flex:none;align-items:center;justify-content:center;gap:2px;min-height:54px;padding:0 4px;border-radius:0;font-size:12px}.nav .ico{width:20px;height:20px}.site-footer{display:none}.app{max-width:680px;min-height:100vh;flex:0 0 auto;padding:12px 12px calc(84px + env(safe-area-inset-bottom))}body[data-view=prova] .app{padding:0 12px 30px}.pag{padding:20px 12px 30px}.st-layout{grid-template-columns:1fr}.st-sidebar{position:static;max-height:350px;overflow:auto}.topic-list{padding-left:15px}}
-@media(max-width:540px){.site-footer-in{flex-direction:column;align-items:flex-start}.nav-in{justify-content:space-around}.nav a{font-size:11px;min-height:52px}.kpis{grid-template-columns:repeat(3,minmax(0,1fr))}.kpi{padding:9px}.kpi b{font-size:22px}}
-@media(min-width:851px){
-  body{overflow-y:auto}
-  .site-shell .site-header .nav a{min-height:34px;padding:0 8px;font-size:12px;border-radius:0}
-  .site-shell .nav-brand{font-size:12px!important}
-  .site-shell .nav .ico{width:15px;height:15px}
-  .site-shell .site-header .nav-in{min-height:52px}
-  .site-shell .site-footer-in{padding:9px 20px;font-size:10px}
-  .site-shell,.site-shell *,.site-shell *::before,.site-shell *::after{border-radius:0!important}
-  .app.web-density{max-width:1800px;min-height:0;overflow:visible;padding:18px 28px 28px;font-size:14px}
-  .web-density .pag{max-width:none;padding:12px 8px 18px;gap:10px}
-  .web-density .eyebrow{font-size:12px}
-  .web-density .nota{font-size:13px}
-  .web-density .pag h1{font-size:24px!important}
-  .web-density .btn{min-height:40px;padding-left:14px;padding-right:14px;font-size:14px}
-  .web-density .card{padding:14px 16px}
-  .web-density .alt{min-height:44px;padding:7px 12px;font-size:14px}
-  .web-density .oq .en{font-size:17px;line-height:1.35}
-  .web-density .sim-hero .t b{font-size:20px}
-  .web-density .bloco-cab .t b{font-size:16px}
-  .web-density .chip-m{min-height:38px;font-size:13px}
-  .web-density .pv-item p{font-size:16px}
-  .web-density .perf-tabs a{padding:8px 14px;font-size:12px}
-  .web-density .kpi b{font-size:24px}
-  .web-density,.web-density *,.web-density *::before,.web-density *::after{border-radius:0!important}
-  .web-density .graf{height:105px;margin-top:6px}
-  .web-density .graf .colunas{right:58px;gap:5px}
-  .web-density .topic-group{padding:10px}
-  .web-density .topic-row{min-height:38px;padding:5px 8px}
-  .web-density .kpis{gap:6px}
-  .web-density .kpi{padding:8px 10px}
-  .web-density .st-question{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(300px,.85fr);grid-template-areas:"prompt feedback";align-items:start;align-content:start;column-gap:18px;row-gap:8px}
-  .web-density .st-prompt{grid-area:prompt;display:flex;flex-direction:column;gap:8px;min-width:0}
-  .web-density .st-question .st-feedback{grid-area:feedback;min-width:0;min-height:clamp(340px,48vh,480px)}
-  .web-density .st-prompt .alt{min-height:38px;padding:5px 10px}
-  .web-density .st-prompt .alts{gap:6px}
-  .web-density .st-question .exp2{padding:12px;gap:7px;font-size:14px;line-height:1.4}
-  .web-density .st-question .exp2 .res{font-size:16px}
-  .web-density .st-question .vote{display:flex;flex-wrap:wrap;gap:6px}
-  .web-density .st-question .vote .vt{min-height:34px;padding:0 9px;font-size:12px}
-  .web-density .st-question .st-feedback>.btn{min-height:38px}
-  body[data-view=stamina]{height:auto;min-height:100vh;overflow-y:auto}
-  body[data-view=stamina] .app.web-density{max-width:1760px;min-height:0;flex:1 0 auto;overflow:visible;padding:10px 28px 14px}
-  body[data-view=stamina] #v-stamina>.pag{padding-top:6px;padding-bottom:6px}
-  body[data-view=stamina] #v-stamina,
-  body[data-view=stamina] #v-stamina>.pag{height:auto;min-height:0;overflow:visible}
-  body[data-view=stamina] .st-layout{height:auto;min-height:0;align-items:start;grid-template-columns:clamp(300px,26vw,480px) minmax(0,1fr);gap:18px}
-  body[data-view=stamina] .st-layout{margin-top:-10px}
-  body[data-view=stamina] .st-sidebar{height:auto;max-height:calc(100vh - 106px);overflow-y:auto;position:sticky;top:64px}
-  body[data-view=stamina] .st-main{min-height:0;overflow:visible;scrollbar-width:auto}
-  body[data-view=stamina] .st-progress{gap:2px}
-  body[data-view=stamina] .st-progress{width:calc(57.5% - 10.35px)}
-  body[data-view=stamina] .st-progress i{height:3px}
-  body[data-view=stamina] .st-head,
-  body[data-view=stamina] .st-summary,
-  body[data-view=stamina] .sel2{width:calc(57.5% - 10.35px)}
-  body[data-view=stamina] .st-summary{padding:5px 8px;font-size:10px;gap:4px 8px}
-  body[data-view=stamina] .st-head{flex-wrap:nowrap;align-items:baseline;gap:8px}
-  body[data-view=stamina] .st-head>div{min-width:0}
-  body[data-view=stamina] .st-head .pill{flex:none}
-  body[data-view=stamina] .st-question:has(.exp2) .st-feedback{margin-top:-54px}
-  body[data-view=stamina] .st-question .exp2{max-height:min(480px,calc(100vh - 250px));min-height:220px;overflow-y:auto;overscroll-behavior:contain;scrollbar-gutter:stable;scrollbar-width:thin;scrollbar-color:#65748a #111722}
-}
-@media(min-width:851px) and (min-resolution:1.4dppx) and (max-height:700px){
-  .site-shell .site-header .nav a{font-size:10px;padding:0 7px;min-height:32px}
-  .site-shell .nav-brand{font-size:11px!important}
-  .site-shell .site-header .nav-in{min-height:48px}
-  .site-shell .site-footer-in{font-size:9px;padding:7px 20px}
-  .web-density .pag{padding:8px 6px 12px;gap:7px}
-  body[data-view=stamina] .st-progress,
-  body[data-view=stamina] .st-head,
-  body[data-view=stamina] .st-summary,
-  body[data-view=stamina] .sel2{width:calc(57.5% - 4.6px)}
-  .web-density .card,.web-density .kpi{padding:10px}
-  .web-density .kpi span,.web-density .campo,.web-density .topic-row,.web-density .add-topic{font-size:9px}
-  .web-density .topic-group h2,.web-density .card h2{font-size:12px}
-  .web-density .sim-blocks h2{font-size:12px}
-  .web-density .sim-blocks p,.web-density .sim-subject p{font-size:10px}
-  .web-density .sim-subject select,.web-density .campo select{min-height:30px;font-size:11px}
-  .web-density .st-question{grid-template-columns:minmax(0,1.15fr) minmax(260px,.85fr);column-gap:12px;row-gap:6px}
-  body[data-view=stamina] .st-question{column-gap:8px}
-  body[data-view=stamina] .st-prompt{gap:6px}
-  body[data-view=stamina] .st-question:has(.exp2) .st-feedback{margin-top:-132px}
-  .web-density .st-question .st-feedback{min-height:clamp(300px,48vh,420px)}
-  .web-density .st-question .exp2{max-height:min(420px,calc(100vh - 220px));min-height:190px;padding:9px;font-size:11px;line-height:1.35}
-  .web-density .st-question .exp2 .res{font-size:13px}
-  .web-density .st-question .vote .vt{min-height:30px;padding:0 6px;font-size:10px}
-  .web-density .eyebrow,.web-density .nota{font-size:9px}
-  .web-density .pag h1{font-size:18px!important}
-  .web-density .btn{min-height:36px;font-size:12px}
-  .web-density .alt{min-height:34px;padding:4px 8px;font-size:11px}
-  .web-density .oq .en{font-size:14px;line-height:1.25}
-  .web-density .bloco-cab{min-height:46px;padding:8px 10px}
-  .web-density .bloco-cab .t b{font-size:12px}
-  .web-density .bloco-cab .t span{font-size:10px}
-  .web-density .chip-m{min-height:32px;font-size:11px}
-  .web-density .sim-hero{min-height:110px;padding:16px 18px}
-  .web-density .sim-hero .t b{font-size:15px}
-  .web-density .pv-item p{font-size:13px}
-  .web-density .perf-tabs a{padding:6px 10px;font-size:10px}
-}
-@media(max-width:850px){body[data-view=stamina] .st-sidebar{display:none}body[data-view=stamina] .st-layout{display:block}body[data-view=stamina] .st-subject-nav{display:flex;gap:6px;overflow-x:auto;overscroll-behavior-x:contain;scrollbar-width:none;margin:0 0 12px;padding:2px 0 8px;white-space:nowrap}body[data-view=stamina] .st-subject-nav::-webkit-scrollbar{display:none}body[data-view=stamina] .st-subject-nav button{flex:0 0 auto;min-height:36px;padding:0 12px;border:1px solid #2b3545;border-radius:0;background:#101722;color:#aeb9c9;font-family:inherit;font-size:13px;font-weight:600}body[data-view=stamina] .st-subject-nav button[aria-current=page]{background:#392818;border-color:#8e5522;color:#ffb15d}body[data-view=stamina] .st-filters #st-materia{display:none}body[data-view=stamina] .st-filters .campo:first-child{display:none}}
-@media(min-width:851px){.st-subject-nav{display:none}}
-</style>
+<link rel="stylesheet" href="css/variaveis.css">
+<link rel="stylesheet" href="css/componentes.css">
+<link rel="stylesheet" href="css/nav.css">
+<link rel="stylesheet" href="css/footer.css">
+<link rel="stylesheet" href="css/corpo.css">
+<link rel="stylesheet" href="css/paginas.css">
+<link rel="stylesheet" href="css/responsivo.css">
 </head>
 <body data-view="inicio">
 <div class="site-shell">
@@ -636,6 +22,7 @@ body[data-view=prova] .pv-top{background:rgba(17,26,42,.96);border-bottom:1px so
       <div class="nav-in">
         <a class="nav-brand" href="#inicio"><strong>PRF</strong> / estudo</a>
         <a href="#stamina" data-v="stamina"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M13 2 4 14h7l-1 8 9-12h-7l1-8z"/></svg>Stamina</a>
+        <a href="#wiki" data-v="wiki"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>Wiki</a>
         <a href="#stamina-desempenho" data-v="desempenho"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3v18h18"/><path d="m7 14 4-4 3 3 6-7"/></svg>Desempenho</a>
         <a href="#simulado" data-v="simulado"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 4h6v3H9z"/><path d="M9 5H6v16h12V5h-3"/><path d="m9 14 2 2 4-4"/></svg>Simulado</a>
       </div>
@@ -644,6 +31,7 @@ body[data-view=prova] .pv-top{background:rgba(17,26,42,.96);border-bottom:1px so
   <div class="app web-density">
   <section id="v-inicio" class="view" aria-label="Início"></section>
   <section id="v-stamina" class="view" aria-label="Stamina diária" hidden></section>
+  <section id="v-wiki" class="view" aria-label="Wiki" hidden></section>
   <section id="v-stamina-desempenho" class="view" aria-label="Desempenho da Stamina" hidden></section>
   <section id="v-simulado" class="view" aria-label="Simulado" hidden></section>
   <section id="v-prova" class="view" aria-label="Simulado em andamento" hidden></section>
@@ -654,90 +42,11 @@ body[data-view=prova] .pv-top{background:rgba(17,26,42,.96);border-bottom:1px so
     <div class="site-footer-in"><span><strong>PRF</strong> / estudo</span><span>Stamina | Desempenho | Simulado</span></div>
   </footer>
 </div>
-<div id="aprendizado-modal" class="ap-modal" hidden>
-  <div class="ap-modal-backdrop" data-ap-fechar></div>
-  <div class="ap-modal-card" role="dialog" aria-modal="true" aria-labelledby="ap-modal-titulo">
-    <button type="button" class="ap-modal-fechar" data-ap-fechar aria-label="Fechar">✕</button>
-    <div class="ap-modal-corpo" id="ap-modal-corpo"></div>
-  </div>
-</div>
-
 <script>
 {
 const $ = id => document.getElementById(id);
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 
-const AP_WRAP_ABRE = '<div style="background:#1a2130;border-radius:0;border:1.5px solid #2E1A5E;box-sizing:border-box;padding:14px;display:flex;flex-direction:column;gap:10px">';
-const AP_WRAP_FECHA = '</div>';
-const AP_TITULO = t => '<div style="background:#2E1A5E;border-radius:0;padding:10px 14px;text-align:center"><h1 style="margin:0;color:#FFFFFF;font-size:16px;font-weight:700;letter-spacing:.2px">' + t + '</h1></div>';
-const AP_EQ = '<div style="background:#2E1A5E;border-radius:0;padding:9px 14px;display:flex;align-items:center;justify-content:center;gap:9px">'
-  + '<span style="background:#F6C945;color:#2E1A5E;font-size:15px;font-weight:700;border-radius:0;padding:3px 10px">a</span>'
-  + '<span style="color:#FFFFFF;font-size:14px;font-weight:700">+</span>'
-  + '<span style="background:#F6C945;color:#2E1A5E;font-size:15px;font-weight:700;border-radius:0;padding:3px 10px">a</span>'
-  + '<svg width="22" height="14" viewBox="0 0 40 24" aria-hidden="true"><path d="M2 12 H34 M26 4 L35 12 L26 20" stroke="#FFFFFF" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"></path></svg>'
-  + '<span style="background:#D4537E;color:#FFFFFF;font-size:15px;font-weight:700;border-radius:0;padding:3px 10px">à</span></div>';
-const AP_FAIXA = (t, bg, fg) => '<div style="background:' + (bg || '#F6C945') + ';border-radius:0;padding:9px 14px;text-align:center"><h2 style="margin:0;color:' + (fg || '#2E1A5E') + ';font-size:13px;font-weight:700;letter-spacing:.1px">' + t + '</h2></div>';
-const AP_ICO_LAMPADA = '<svg class="ic" width="22" height="22" viewBox="0 0 40 40" role="img" aria-hidden="true"><circle cx="20" cy="16" r="11" fill="#F6C945"></circle><rect x="15" y="27" width="10" height="7" rx="2" fill="#B9860A"></rect><path d="M14 38 L26 38" stroke="#B9860A" stroke-width="2" stroke-linecap="round"></path></svg>';
-const AP_ICO_LIVRO = '<svg class="ic" width="22" height="22" viewBox="0 0 40 40" role="img" aria-hidden="true"><circle cx="13" cy="13" r="8" fill="#2F6FD1"></circle><rect x="11" y="20" width="4" height="14" rx="2" fill="#2F6FD1"></rect><rect x="8" y="24" width="4" height="4" rx="1" fill="#2F6FD1"></rect><rect x="8" y="30" width="4" height="4" rx="1" fill="#2F6FD1"></rect></svg>';
-const AP_ICO_PROIBIDO = '<svg class="ic" width="22" height="22" viewBox="0 0 40 40" role="img" aria-hidden="true"><circle cx="20" cy="20" r="16" fill="none" stroke="#D85A30" stroke-width="4"></circle><path d="M9 9 L31 31" stroke="#D85A30" stroke-width="4" stroke-linecap="round"></path></svg>';
-const AP_ICO_RELOGIO = '<svg class="ic" width="22" height="22" viewBox="0 0 40 40" role="img" aria-hidden="true"><circle cx="20" cy="20" r="16" fill="none" stroke="#2F6FD1" stroke-width="3"></circle><path d="M20 11 V20 L27 24" stroke="#2F6FD1" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"></path></svg>';
-const AP_BOX = (bg, icone, titulo, corTitulo, html) => '<div style="background:' + bg + ';border-radius:0;padding:10px 12px;display:flex;gap:9px;align-items:flex-start">' + icone + '<div><div style="font-size:12.5px;font-weight:700;color:' + corTitulo + ';margin-bottom:3px">' + titulo + '</div><div style="font-size:12.5px;color:' + corTitulo + ';line-height:1.5">' + html + '</div></div></div>';
-const AP_LEMBRE = texto => '<div style="background:#F6C945;border-radius:0;padding:10px 12px;display:flex;gap:10px;align-items:flex-start;border:1.5px solid #8A6A00">'
-  + '<svg class="ic" width="26" height="26" viewBox="0 0 54 54" role="img" aria-hidden="true"><path d="M19 6 C11 6 7 12 8 18 C3 20 2 28 7 32 C6 38 11 44 18 43 C20 47 27 48 30 44 C37 46 44 41 43 34 C48 30 47 22 41 19 C42 12 35 6 28 8 C25 5 21 5 19 6 Z" fill="#D4537E"></path><path d="M19 12 C16 14 15 18 17 21 M26 10 V40 M33 14 C36 16 37 20 35 23 M14 26 C17 25 20 27 20 30 M40 25 C37 25 35 28 36 31" stroke="#993556" stroke-width="1.6" fill="none" stroke-linecap="round"></path><circle cx="42" cy="39" r="10" fill="#2E8B57" stroke="#F6C945" stroke-width="2.5"></circle><path d="M37.5 39.2 L40.5 42.3 L47 35.2" stroke="#FFFFFF" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round"></path></svg>'
-  + '<div><div style="font-size:12.5px;font-weight:700;color:#5C4500;margin-bottom:2px">LEMBRE-SE: O MAIS IMPORTANTE</div><div style="font-size:12.5px;color:#5C4500;line-height:1.45">' + texto + '</div></div></div>';
-
-const APRENDIZADO_CARDS = {
-  'pt-crase-obrigatoria': {
-    titulo: 'Ocorrência obrigatória',
-    html: AP_WRAP_ABRE + AP_TITULO('OCORRÊNCIA OBRIGATÓRIA') + AP_EQ
-      + AP_FAIXA('O TESTE DA TROCA: troque a palavra feminina por uma masculina. Virou “ao”? Então é “à”.')
-      + AP_BOX('#EDE9FB', AP_ICO_LAMPADA, 'QUANDO ACONTECE', '#2E1A5E', 'Verbo ou adjetivo que exige a preposição “a” + substantivo feminino precedido de artigo definido.')
-      + AP_BOX('#E7EFFB', AP_ICO_LIVRO, 'EXEMPLOS', '#18427E', 'Aludiu <strong>à</strong> proposta do governo · Dirigiu-se <strong>à</strong> reitora · Ficou atento <strong>à</strong> conduta (adjetivo também rege “a”)')
-      + AP_LEMBRE('Verbo ou adjetivo que pede “a” + substantivo feminino com artigo = crase sempre. Não é escolha.')
-      + AP_WRAP_FECHA
-  },
-  'pt-crase-facultativa': {
-    titulo: 'Casos facultativos',
-    html: AP_WRAP_ABRE + AP_TITULO('CASOS FACULTATIVOS') + AP_EQ
-      + AP_FAIXA('Nestes três casos, as duas formas — com ou sem crase — estão corretas.')
-      + '<div style="background:#F0E6F8;border-radius:0;padding:10px 12px"><div style="display:flex;align-items:center;gap:7px;margin-bottom:5px"><span style="flex:none;background:#6B3FA0;color:#FFFFFF;font-size:10px;font-weight:700;border-radius:0;padding:2px 8px;white-space:nowrap">OPCIONAL</span><div style="font-size:12.5px;font-weight:700;color:#4A2873">CRASE FACULTATIVA</div></div><div style="font-size:12.5px;color:#4A2873;line-height:1.5">Pronome possessivo feminino: entreguei a/à minha colega · Nome próprio feminino: escrevi a/à Paula · Depois de “até”: fomos até a/à praia</div></div>'
-      + AP_BOX('#E7EFFB', AP_ICO_LIVRO, 'EXEMPLOS', '#18427E', 'Dedicou o poema a/à Marília · Foi até a/à sede do órgão')
-      + AP_LEMBRE('Se a frase cair num desses três casos, qualquer uma das duas formas está certa — não precisa escolher com medo de errar.')
-      + AP_WRAP_FECHA
-  },
-  'pt-crase-proibida': {
-    titulo: 'Casos proibidos',
-    html: AP_WRAP_ABRE + AP_TITULO('CASOS PROIBIDOS') + AP_EQ
-      + AP_FAIXA('TESTE DA TROCA: troque por “da”. Não fez sentido nenhum? Não tem crase.')
-      + '<div style="background:#FBE7DA;border-radius:0;padding:10px 12px;border:1.5px solid #D85A30"><div style="display:flex;align-items:center;gap:7px;margin-bottom:6px">' + AP_ICO_PROIBIDO + '<div style="font-size:12.5px;font-weight:700;color:#8A3B12">NUNCA OCORRE</div></div><div style="font-size:12.5px;color:#8A3B12;line-height:1.55">'
-      + '• <strong>Antes de verbo</strong>: começou a chorar, passou a estudar<br>• <strong>Antes de palavra masculina</strong>: andar a pé, escrever a lápis<br>• <strong>Antes de pronome pessoal reto</strong>: entregou o prêmio a ela<br>• <strong>Antes de artigo indefinido</strong>: chegou a uma conclusão<br>• <strong>Palavra repetida</strong>: frente a frente, cara a cara, dia a dia</div></div>'
-      + AP_LEMBRE('Antes de verbo, nunca tem crase — mesmo quando a regência pede a preposição “a”.')
-      + AP_WRAP_FECHA
-  },
-  'pt-crase-pronomes': {
-    titulo: 'Diante de pronomes, horas e expressões',
-    html: AP_WRAP_ABRE + AP_TITULO('PRONOMES, HORAS E EXPRESSÕES') + AP_EQ
-      + AP_FAIXA('Hora determinada ou locução feminina = crase quase sempre.')
-      + AP_BOX('#E7EFFB', AP_ICO_RELOGIO, 'HORA E LOCUÇÃO', '#18427E', 'Hora: chegou <strong>às</strong> 8h, show começa <strong>às</strong> 20h · Locução feminina: <strong>às</strong> vezes, <strong>às</strong> pressas, <strong>à</strong> noite')
-      + AP_BOX('#EDE9FB', AP_ICO_LAMPADA, 'RELATIVO E TRATAMENTO', '#2E1A5E', '“A qual” tem crase quando o verbo rege “a”: a empresa <strong>à</strong> qual me candidatei · “Senhora”/“dona” admitem crase · “Vossa/Sua” Excelência <strong>nunca</strong> leva')
-      + AP_LEMBRE('“À medida que” (proporção) é diferente de “na medida em que” (causa) — não confunda os dois na prova.')
-      + AP_WRAP_FECHA
-  }
-};
-function abrirAprendizado(id) {
-  const c = APRENDIZADO_CARDS[id];
-  if (!c) return;
-  $('ap-modal-corpo').innerHTML = '<div class="ap-card">' + c.html + '</div>';
-  const modal = $('aprendizado-modal');
-  modal.hidden = false;
-  document.body.style.overflow = 'hidden';
-}
-function fecharAprendizado() {
-  $('aprendizado-modal').hidden = true;
-  document.body.style.overflow = '';
-}
-$('aprendizado-modal').addEventListener('click', ev => { if (ev.target.closest('[data-ap-fechar]')) fecharAprendizado(); });
-document.addEventListener('keydown', ev => { if (ev.key === 'Escape' && !$('aprendizado-modal').hidden) fecharAprendizado(); });
 const pad = n => String(n).padStart(2, '0');
 const diaLocal = d => `${d.getFullYear()}-${pad(d.getMonth() + 1)}-${pad(d.getDate())}`;
 const pct = x => Math.round(x * 100);
@@ -1544,10 +853,10 @@ const TAXONOMIA_PT = [
       { id: 'pt-reg-nominal', nome: 'Regência nominal' }
     ] },
     { id: 'pt-sintaxe-crase', nome: 'Crase', temas: ['Crase'], filhos: [
-      { id: 'pt-crase-obrigatoria', nome: 'Ocorrência obrigatória', card: true },
-      { id: 'pt-crase-facultativa', nome: 'Casos facultativos', card: true },
-      { id: 'pt-crase-proibida', nome: 'Casos proibidos', card: true },
-      { id: 'pt-crase-pronomes', nome: 'Diante de pronomes, horas e expressões', card: true }
+      { id: 'pt-crase-obrigatoria', nome: 'Ocorrência obrigatória' },
+      { id: 'pt-crase-facultativa', nome: 'Casos facultativos' },
+      { id: 'pt-crase-proibida', nome: 'Casos proibidos' },
+      { id: 'pt-crase-pronomes', nome: 'Diante de pronomes, horas e expressões' }
     ] },
     { id: 'pt-sintaxe-pontuacao', nome: 'Pontuação', temas: ['Pontuação'], filhos: [
       { id: 'pt-pont-virgula', nome: 'Vírgula' },
@@ -1777,6 +1086,312 @@ const TAXONOMIA_CTB = [{ id: 'ctb-root', nome: 'Código de Trânsito Brasileiro 
     ] }
   ] }
 ]}];
+const TAXONOMIA_ADM = [
+  { id: 'administrativo-teoria-geral-e-atos-administrativos-grp', nome: 'Teoria geral e atos administrativos', filhos: [
+    { id: 'administrativo-principios', nome: 'Princípios', temas: ['Princípios'] },
+    { id: 'administrativo-atos-administrativos', nome: 'Atos administrativos', temas: ['Atos administrativos'] },
+  ] },
+  { id: 'administrativo-poderes-e-organizacao-administrativa-grp', nome: 'Poderes e organização administrativa', filhos: [
+    { id: 'administrativo-poderes-administrativos', nome: 'Poderes administrativos', temas: ['Poderes administrativos'] },
+    { id: 'administrativo-organizacao-administrativa', nome: 'Organização administrativa', temas: ['Organização administrativa'] },
+  ] },
+  { id: 'administrativo-bens-e-servicos-publicos-grp', nome: 'Bens e serviços públicos', filhos: [
+    { id: 'administrativo-bens-publicos', nome: 'Bens públicos', temas: ['Bens públicos'] },
+    { id: 'administrativo-servicos-publicos', nome: 'Serviços públicos', temas: ['Serviços públicos'] },
+    { id: 'administrativo-intervencao-na-propriedade', nome: 'Intervenção na propriedade', temas: ['Intervenção na propriedade'] },
+  ] },
+  { id: 'administrativo-licitacoes-e-contratos-grp', nome: 'Licitações e contratos', filhos: [
+    { id: 'administrativo-licitacoes-lei-14-133', nome: 'Licitações (Lei 14.133)', temas: ['Licitações (Lei 14.133)'] },
+    { id: 'administrativo-contratos-administrativos', nome: 'Contratos administrativos', temas: ['Contratos administrativos'] },
+  ] },
+  { id: 'administrativo-agentes-publicos-e-regime-disciplinar-grp', nome: 'Agentes públicos e regime disciplinar', filhos: [
+    { id: 'administrativo-agentes-publicos', nome: 'Agentes públicos', temas: ['Agentes públicos'] },
+    { id: 'administrativo-agentes-publicos-lei-8-112', nome: 'Agentes públicos (Lei 8.112)', temas: ['Agentes públicos (Lei 8.112)'] },
+    { id: 'administrativo-regime-disciplinar', nome: 'Regime disciplinar', temas: ['Regime disciplinar'] },
+    { id: 'administrativo-responsabilidades-do-servidor', nome: 'Responsabilidades do servidor', temas: ['Responsabilidades do servidor'] },
+    { id: 'administrativo-processo-administrativo', nome: 'Processo administrativo', temas: ['Processo administrativo'] },
+  ] },
+  { id: 'administrativo-responsabilizacao-do-estado-e-controle-grp', nome: 'Responsabilização do Estado e controle', filhos: [
+    { id: 'administrativo-responsabilidade-civil-do-estado', nome: 'Responsabilidade civil do Estado', temas: ['Responsabilidade civil do Estado'] },
+    { id: 'administrativo-controle-da-administracao', nome: 'Controle da administração', temas: ['Controle da administração'] },
+    { id: 'administrativo-improbidade-administrativa', nome: 'Improbidade administrativa', temas: ['Improbidade administrativa'] },
+  ] },
+];
+const TAXONOMIA_CONST = [
+  { id: 'constitucional-teoria-da-constituicao-grp', nome: 'Teoria da constituição', filhos: [
+    { id: 'constitucional-controle-de-constitucionalidade', nome: 'Controle de constitucionalidade', temas: ['Controle de constitucionalidade'] },
+  ] },
+  { id: 'constitucional-principios-fundamentais-grp', nome: 'Princípios fundamentais', filhos: [
+    { id: 'constitucional-principios-fundamentais', nome: 'Princípios fundamentais', temas: ['Princípios fundamentais'] },
+  ] },
+  { id: 'constitucional-direitos-e-garantias-fundamentais-grp', nome: 'Direitos e garantias fundamentais', filhos: [
+    { id: 'constitucional-direitos-e-garantias-fundamentais', nome: 'Direitos e garantias fundamentais', temas: ['Direitos e garantias fundamentais'] },
+    { id: 'constitucional-direitos-fundamentais', nome: 'Direitos fundamentais', temas: ['Direitos fundamentais'] },
+    { id: 'constitucional-direitos-sociais', nome: 'Direitos sociais', temas: ['Direitos sociais'] },
+    { id: 'constitucional-remedios-constitucionais', nome: 'Remédios constitucionais', temas: ['Remédios constitucionais'] },
+    { id: 'constitucional-direitos-politicos', nome: 'Direitos políticos', temas: ['Direitos políticos'] },
+    { id: 'constitucional-nacionalidade', nome: 'Nacionalidade', temas: ['Nacionalidade'] },
+  ] },
+  { id: 'constitucional-organizacao-do-estado-e-dos-poderes-grp', nome: 'Organização do Estado e dos Poderes', filhos: [
+    { id: 'constitucional-organizacao-do-estado', nome: 'Organização do Estado', temas: ['Organização do Estado'] },
+    { id: 'constitucional-poder-legislativo', nome: 'Poder Legislativo', temas: ['Poder Legislativo'] },
+    { id: 'constitucional-processo-legislativo', nome: 'Processo legislativo', temas: ['Processo legislativo'] },
+    { id: 'constitucional-poder-executivo', nome: 'Poder Executivo', temas: ['Poder Executivo'] },
+    { id: 'constitucional-poder-judiciario', nome: 'Poder Judiciário', temas: ['Poder Judiciário'] },
+    { id: 'constitucional-funcoes-essenciais-a-justica', nome: 'Funções essenciais à Justiça', temas: ['Funções essenciais à Justiça'] },
+  ] },
+  { id: 'constitucional-defesa-do-estado-e-seguranca-publica-grp', nome: 'Defesa do Estado e segurança pública', filhos: [
+    { id: 'constitucional-defesa-do-estado', nome: 'Defesa do Estado', temas: ['Defesa do Estado'] },
+    { id: 'constitucional-seguranca-publica', nome: 'Segurança pública', temas: ['Segurança pública'] },
+  ] },
+  { id: 'constitucional-administracao-publica-grp', nome: 'Administração pública', filhos: [
+    { id: 'constitucional-administracao-publica', nome: 'Administração pública', temas: ['Administração pública'] },
+    { id: 'constitucional-servidores-publicos', nome: 'Servidores públicos', temas: ['Servidores públicos'] },
+  ] },
+];
+const TAXONOMIA_DH = [
+  { id: 'direitos-humanos-teoria-geral-grp', nome: 'Teoria geral', filhos: [
+    { id: 'direitos-humanos-teoria-geral', nome: 'Teoria geral', temas: ['Teoria geral'] },
+  ] },
+  { id: 'direitos-humanos-sistema-global-onu-grp', nome: 'Sistema global (ONU)', filhos: [
+    { id: 'direitos-humanos-declaracao-universal', nome: 'Declaração Universal', temas: ['Declaração Universal'] },
+    { id: 'direitos-humanos-pactos-de-1966', nome: 'Pactos de 1966', temas: ['Pactos de 1966'] },
+    { id: 'direitos-humanos-sistema-global-onu', nome: 'Sistema global (ONU)', temas: ['Sistema global (ONU)'] },
+  ] },
+  { id: 'direitos-humanos-sistema-interamericano-e-tpi-grp', nome: 'Sistema interamericano e TPI', filhos: [
+    { id: 'direitos-humanos-sistema-interamericano', nome: 'Sistema interamericano', temas: ['Sistema interamericano'] },
+    { id: 'direitos-humanos-tribunal-penal-internacional', nome: 'Tribunal Penal Internacional', temas: ['Tribunal Penal Internacional'] },
+  ] },
+  { id: 'direitos-humanos-direitos-humanos-na-constituicao-grp', nome: 'Direitos humanos na Constituição', filhos: [
+    { id: 'direitos-humanos-constituicao-e-direitos-humanos', nome: 'Constituição e direitos humanos', temas: ['Constituição e direitos humanos'] },
+    { id: 'direitos-humanos-incorporacao-dos-tratados', nome: 'Incorporação dos tratados', temas: ['Incorporação dos tratados'] },
+    { id: 'direitos-humanos-protecao-interna', nome: 'Proteção interna', temas: ['Proteção interna'] },
+  ] },
+  { id: 'direitos-humanos-grupos-vulneraveis-grp', nome: 'Grupos vulneráveis', filhos: [
+    { id: 'direitos-humanos-grupos-vulneraveis', nome: 'Grupos vulneráveis', temas: ['Grupos vulneráveis'] },
+    { id: 'direitos-humanos-protecao-da-crianca', nome: 'Proteção da criança', temas: ['Proteção da criança'] },
+    { id: 'direitos-humanos-protecao-da-mulher', nome: 'Proteção da mulher', temas: ['Proteção da mulher'] },
+    { id: 'direitos-humanos-refugiados', nome: 'Refugiados', temas: ['Refugiados'] },
+    { id: 'direitos-humanos-refugiados-e-migrantes', nome: 'Refugiados e migrantes', temas: ['Refugiados e migrantes'] },
+  ] },
+  { id: 'direitos-humanos-direitos-humanos-e-atuacao-policial-grp', nome: 'Direitos humanos e atuação policial', filhos: [
+    { id: 'direitos-humanos-uso-da-forca', nome: 'Uso da força', temas: ['Uso da força'] },
+    { id: 'direitos-humanos-tortura', nome: 'Tortura', temas: ['Tortura'] },
+    { id: 'direitos-humanos-pessoas-privadas-de-liberdade', nome: 'Pessoas privadas de liberdade', temas: ['Pessoas privadas de liberdade'] },
+  ] },
+];
+const TAXONOMIA_ETICA = [
+  { id: 'etica-etica-e-servico-publico-grp', nome: 'Ética e serviço público', filhos: [
+    { id: 'etica-etica-e-moral', nome: 'Ética e moral', temas: ['Ética e moral'] },
+    { id: 'etica-codigo-de-etica-decreto-1-171-1994', nome: 'Código de Ética (Decreto 1.171/1994)', temas: ['Código de Ética (Decreto 1.171/1994)'] },
+    { id: 'etica-sistema-de-gestao-da-etica-decreto-6-029-2007', nome: 'Sistema de Gestão da Ética (Decreto 6.029/2007)', temas: ['Sistema de Gestão da Ética (Decreto 6.029/2007)'] },
+  ] },
+  { id: 'etica-conflito-de-interesses-e-nepotismo-grp', nome: 'Conflito de interesses e nepotismo', filhos: [
+    { id: 'etica-nepotismo-decreto-7-203-2010', nome: 'Nepotismo (Decreto 7.203/2010)', temas: ['Nepotismo (Decreto 7.203/2010)'] },
+  ] },
+  { id: 'etica-governanca-e-transparencia-grp', nome: 'Governança e transparência', filhos: [
+    { id: 'etica-governanca-decreto-9-203-2017', nome: 'Governança (Decreto 9.203/2017)', temas: ['Governança (Decreto 9.203/2017)'] },
+    { id: 'etica-acesso-a-informacao-lei-12-527-2011', nome: 'Acesso à informação (Lei 12.527/2011)', temas: ['Acesso à informação (Lei 12.527/2011)'] },
+    { id: 'etica-acesso-a-informacao-decreto-7-724-2012', nome: 'Acesso à informação (Decreto 7.724/2012)', temas: ['Acesso à informação (Decreto 7.724/2012)'] },
+  ] },
+  { id: 'etica-cidadania-grp', nome: 'Cidadania', filhos: [
+    { id: 'etica-cidadania', nome: 'Cidadania', temas: ['Cidadania'] },
+  ] },
+];
+const TAXONOMIA_FIS = [
+  { id: 'fisica-cinematica-grp', nome: 'Cinemática', filhos: [
+    { id: 'fisica-vetores', nome: 'Vetores', temas: ['Vetores'] },
+    { id: 'fisica-cinematica-escalar', nome: 'Cinemática escalar', temas: ['Cinemática escalar'] },
+    { id: 'fisica-movimento-relativo', nome: 'Movimento relativo', temas: ['Movimento relativo'] },
+    { id: 'fisica-graficos-do-movimento', nome: 'Gráficos do movimento', temas: ['Gráficos do movimento'] },
+    { id: 'fisica-queda-livre', nome: 'Queda livre', temas: ['Queda livre'] },
+    { id: 'fisica-lancamentos', nome: 'Lançamentos', temas: ['Lançamentos'] },
+    { id: 'fisica-movimento-circular', nome: 'Movimento circular', temas: ['Movimento circular'] },
+  ] },
+  { id: 'fisica-dinamica-grp', nome: 'Dinâmica', filhos: [
+    { id: 'fisica-leis-de-newton', nome: 'Leis de Newton', temas: ['Leis de Newton'] },
+    { id: 'fisica-atrito', nome: 'Atrito', temas: ['Atrito'] },
+    { id: 'fisica-atrito-e-plano-inclinado', nome: 'Atrito e plano inclinado', temas: ['Atrito e plano inclinado'] },
+  ] },
+  { id: 'fisica-quantidade-de-movimento-e-energia-grp', nome: 'Quantidade de movimento e energia', filhos: [
+    { id: 'fisica-quantidade-de-movimento', nome: 'Quantidade de movimento', temas: ['Quantidade de movimento'] },
+    { id: 'fisica-colisoes', nome: 'Colisões', temas: ['Colisões'] },
+    { id: 'fisica-energia', nome: 'Energia', temas: ['Energia'] },
+    { id: 'fisica-trabalho-e-potencia', nome: 'Trabalho e potência', temas: ['Trabalho e potência'] },
+  ] },
+];
+const TAXONOMIA_GEO = [
+  { id: 'geopolitica-territorio-e-natureza-grp', nome: 'Território e natureza', filhos: [
+    { id: 'geopolitica-clima-e-relevo', nome: 'Clima e relevo', temas: ['Clima e relevo'] },
+    { id: 'geopolitica-biomas-e-meio-ambiente', nome: 'Biomas e meio ambiente', temas: ['Biomas e meio ambiente'] },
+    { id: 'geopolitica-recursos-hidricos', nome: 'Recursos hídricos', temas: ['Recursos hídricos'] },
+    { id: 'geopolitica-regionalizacao', nome: 'Regionalização', temas: ['Regionalização'] },
+  ] },
+  { id: 'geopolitica-populacao-e-economia-grp', nome: 'População e economia', filhos: [
+    { id: 'geopolitica-populacao', nome: 'População', temas: ['População'] },
+    { id: 'geopolitica-urbanizacao', nome: 'Urbanização', temas: ['Urbanização'] },
+    { id: 'geopolitica-rede-urbana', nome: 'Rede urbana', temas: ['Rede urbana'] },
+    { id: 'geopolitica-agropecuaria', nome: 'Agropecuária', temas: ['Agropecuária'] },
+    { id: 'geopolitica-energia', nome: 'Energia', temas: ['Energia'] },
+  ] },
+  { id: 'geopolitica-transportes-e-fronteiras-grp', nome: 'Transportes e fronteiras', filhos: [
+    { id: 'geopolitica-transportes', nome: 'Transportes', temas: ['Transportes'] },
+    { id: 'geopolitica-rodovias-federais', nome: 'Rodovias federais', temas: ['Rodovias federais'] },
+    { id: 'geopolitica-fronteiras', nome: 'Fronteiras', temas: ['Fronteiras'] },
+  ] },
+  { id: 'geopolitica-geopolitica-mundial-grp', nome: 'Geopolítica mundial', filhos: [
+    { id: 'geopolitica-geopolitica-mundial', nome: 'Geopolítica mundial', temas: ['Geopolítica mundial'] },
+    { id: 'geopolitica-blocos-e-globalizacao', nome: 'Blocos e globalização', temas: ['Blocos e globalização'] },
+  ] },
+];
+const TAXONOMIA_INFO = [
+  { id: 'informatica-conceitos-basicos-e-aplicativos-grp', nome: 'Conceitos básicos e aplicativos', filhos: [
+    { id: 'informatica-sistema-operacional', nome: 'Sistema operacional', temas: ['Sistema operacional'] },
+    { id: 'informatica-editores-de-texto', nome: 'Editores de texto', temas: ['Editores de texto'] },
+    { id: 'informatica-planilhas', nome: 'Planilhas', temas: ['Planilhas'] },
+  ] },
+  { id: 'informatica-internet-e-redes-grp', nome: 'Internet e redes', filhos: [
+    { id: 'informatica-internet-e-navegadores', nome: 'Internet e navegadores', temas: ['Internet e navegadores'] },
+    { id: 'informatica-redes', nome: 'Redes', temas: ['Redes'] },
+    { id: 'informatica-busca-na-internet', nome: 'Busca na internet', temas: ['Busca na internet'] },
+    { id: 'informatica-correio-eletronico', nome: 'Correio eletrônico', temas: ['Correio eletrônico'] },
+  ] },
+  { id: 'informatica-seguranca-da-informacao-grp', nome: 'Segurança da informação', filhos: [
+    { id: 'informatica-seguranca-da-informacao', nome: 'Segurança da informação', temas: ['Segurança da informação'] },
+    { id: 'informatica-malwares', nome: 'Malwares', temas: ['Malwares'] },
+    { id: 'informatica-backup', nome: 'Backup', temas: ['Backup'] },
+    { id: 'informatica-criptografia', nome: 'Criptografia', temas: ['Criptografia'] },
+  ] },
+  { id: 'informatica-nuvem-e-dados-grp', nome: 'Nuvem e dados', filhos: [
+    { id: 'informatica-computacao-em-nuvem', nome: 'Computação em nuvem', temas: ['Computação em nuvem'] },
+    { id: 'informatica-banco-de-dados', nome: 'Banco de dados', temas: ['Banco de dados'] },
+    { id: 'informatica-big-data-e-inteligencia-artificial', nome: 'Big data e inteligência artificial', temas: ['Big data e inteligência artificial'] },
+    { id: 'informatica-tecnologias-emergentes', nome: 'Tecnologias emergentes', temas: ['Tecnologias emergentes'] },
+  ] },
+];
+const TAXONOMIA_ING = [
+  { id: 'ingles-compreensao-de-texto-grp', nome: 'Compreensão de texto', filhos: [
+    { id: 'ingles-compreensao-de-texto', nome: 'Compreensão de texto', temas: ['Compreensão de texto'] },
+    { id: 'ingles-tipologia-textual', nome: 'Tipologia textual', temas: ['Tipologia textual'] },
+    { id: 'ingles-vocabulario', nome: 'Vocabulário', temas: ['Vocabulário'] },
+  ] },
+  { id: 'ingles-gramatica-e-coesao-grp', nome: 'Gramática e coesão', filhos: [
+    { id: 'ingles-gramatica', nome: 'Gramática', temas: ['Gramática'] },
+    { id: 'ingles-conectivos', nome: 'Conectivos', temas: ['Conectivos'] },
+    { id: 'ingles-referencia-pronominal', nome: 'Referência pronominal', temas: ['Referência pronominal'] },
+  ] },
+];
+const TAXONOMIA_LEGESP = [
+  { id: 'leg-especial-abuso-de-autoridade-e-tortura-grp', nome: 'Abuso de autoridade e tortura', filhos: [
+    { id: 'leg-especial-abuso-de-autoridade', nome: 'Abuso de autoridade', temas: ['Abuso de autoridade'] },
+    { id: 'leg-especial-lei-de-tortura', nome: 'Lei de Tortura', temas: ['Lei de Tortura'] },
+  ] },
+  { id: 'leg-especial-criminalidade-organizada-e-drogas-grp', nome: 'Criminalidade organizada e drogas', filhos: [
+    { id: 'leg-especial-organizacao-criminosa', nome: 'Organização criminosa', temas: ['Organização criminosa'] },
+    { id: 'leg-especial-lei-de-drogas', nome: 'Lei de Drogas', temas: ['Lei de Drogas'] },
+    { id: 'leg-especial-estatuto-do-desarmamento', nome: 'Estatuto do Desarmamento', temas: ['Estatuto do Desarmamento'] },
+  ] },
+  { id: 'leg-especial-protecao-de-grupos-vulneraveis-grp', nome: 'Proteção de grupos vulneráveis', filhos: [
+    { id: 'leg-especial-lei-maria-da-penha', nome: 'Lei Maria da Penha', temas: ['Lei Maria da Penha'] },
+    { id: 'leg-especial-eca', nome: 'ECA', temas: ['ECA'] },
+    { id: 'leg-especial-estatuto-da-pessoa-idosa', nome: 'Estatuto da Pessoa Idosa', temas: ['Estatuto da Pessoa Idosa'] },
+    { id: 'leg-especial-racismo', nome: 'Racismo', temas: ['Racismo'] },
+  ] },
+  { id: 'leg-especial-processo-e-procedimentos-especiais-grp', nome: 'Processo e procedimentos especiais', filhos: [
+    { id: 'leg-especial-crimes-hediondos', nome: 'Crimes hediondos', temas: ['Crimes hediondos'] },
+    { id: 'leg-especial-interceptacao-telefonica', nome: 'Interceptação telefônica', temas: ['Interceptação telefônica'] },
+    { id: 'leg-especial-identificacao-criminal', nome: 'Identificação criminal', temas: ['Identificação criminal'] },
+    { id: 'leg-especial-juizados-especiais', nome: 'Juizados especiais', temas: ['Juizados especiais'] },
+  ] },
+  { id: 'leg-especial-crimes-ambientais-grp', nome: 'Crimes ambientais', filhos: [
+    { id: 'leg-especial-crimes-ambientais', nome: 'Crimes ambientais', temas: ['Crimes ambientais'] },
+  ] },
+];
+const TAXONOMIA_PENAL = [
+  { id: 'penal-parte-geral-teoria-do-crime-grp', nome: 'Parte geral — teoria do crime', filhos: [
+    { id: 'penal-principios', nome: 'Princípios', temas: ['Princípios'] },
+    { id: 'penal-aplicacao-da-lei-penal', nome: 'Aplicação da lei penal', temas: ['Aplicação da lei penal'] },
+    { id: 'penal-teoria-do-crime', nome: 'Teoria do crime', temas: ['Teoria do crime'] },
+    { id: 'penal-excludentes-de-ilicitude', nome: 'Excludentes de ilicitude', temas: ['Excludentes de ilicitude'] },
+    { id: 'penal-culpabilidade', nome: 'Culpabilidade', temas: ['Culpabilidade'] },
+    { id: 'penal-imputabilidade', nome: 'Imputabilidade', temas: ['Imputabilidade'] },
+    { id: 'penal-erro', nome: 'Erro', temas: ['Erro'] },
+    { id: 'penal-iter-criminis-e-tentativa', nome: 'Iter criminis e tentativa', temas: ['Iter criminis e tentativa'] },
+  ] },
+  { id: 'penal-concurso-e-penas-grp', nome: 'Concurso e penas', filhos: [
+    { id: 'penal-concurso-de-pessoas', nome: 'Concurso de pessoas', temas: ['Concurso de pessoas'] },
+    { id: 'penal-concurso-de-crimes', nome: 'Concurso de crimes', temas: ['Concurso de crimes'] },
+    { id: 'penal-penas', nome: 'Penas', temas: ['Penas'] },
+    { id: 'penal-extincao-da-punibilidade', nome: 'Extinção da punibilidade', temas: ['Extinção da punibilidade'] },
+  ] },
+  { id: 'penal-crimes-em-especie-grp', nome: 'Crimes em espécie', filhos: [
+    { id: 'penal-crimes-contra-a-pessoa', nome: 'Crimes contra a pessoa', temas: ['Crimes contra a pessoa'] },
+    { id: 'penal-crimes-contra-o-patrimonio', nome: 'Crimes contra o patrimônio', temas: ['Crimes contra o patrimônio'] },
+    { id: 'penal-crimes-contra-a-fe-publica', nome: 'Crimes contra a fé pública', temas: ['Crimes contra a fé pública'] },
+    { id: 'penal-crimes-contra-a-administracao-publica', nome: 'Crimes contra a administração pública', temas: ['Crimes contra a administração pública'] },
+    { id: 'penal-crimes-contra-a-paz-publica', nome: 'Crimes contra a paz pública', temas: ['Crimes contra a paz pública'] },
+  ] },
+];
+const TAXONOMIA_PP = [
+  { id: 'processo-penal-principios-e-persecucao-penal-grp', nome: 'Princípios e persecução penal', filhos: [
+    { id: 'processo-penal-principios-e-nulidades', nome: 'Princípios e nulidades', temas: ['Princípios e nulidades'] },
+    { id: 'processo-penal-inquerito-policial', nome: 'Inquérito policial', temas: ['Inquérito policial'] },
+    { id: 'processo-penal-acao-penal', nome: 'Ação penal', temas: ['Ação penal'] },
+    { id: 'processo-penal-competencia', nome: 'Competência', temas: ['Competência'] },
+    { id: 'processo-penal-juiz-das-garantias', nome: 'Juiz das garantias', temas: ['Juiz das garantias'] },
+    { id: 'processo-penal-acordo-de-nao-persecucao-penal', nome: 'Acordo de não persecução penal', temas: ['Acordo de não persecução penal'] },
+  ] },
+  { id: 'processo-penal-prova-grp', nome: 'Prova', filhos: [
+    { id: 'processo-penal-provas', nome: 'Provas', temas: ['Provas'] },
+    { id: 'processo-penal-busca-e-apreensao', nome: 'Busca e apreensão', temas: ['Busca e apreensão'] },
+    { id: 'processo-penal-busca-pessoal', nome: 'Busca pessoal', temas: ['Busca pessoal'] },
+  ] },
+  { id: 'processo-penal-prisao-e-medidas-cautelares-grp', nome: 'Prisão e medidas cautelares', filhos: [
+    { id: 'processo-penal-prisao', nome: 'Prisão', temas: ['Prisão'] },
+    { id: 'processo-penal-prisao-em-flagrante', nome: 'Prisão em flagrante', temas: ['Prisão em flagrante'] },
+    { id: 'processo-penal-prisao-preventiva', nome: 'Prisão preventiva', temas: ['Prisão preventiva'] },
+    { id: 'processo-penal-prisao-temporaria', nome: 'Prisão temporária', temas: ['Prisão temporária'] },
+    { id: 'processo-penal-prisao-e-medidas-cautelares', nome: 'Prisão e medidas cautelares', temas: ['Prisão e medidas cautelares'] },
+    { id: 'processo-penal-fianca-e-liberdade-provisoria', nome: 'Fiança e liberdade provisória', temas: ['Fiança e liberdade provisória'] },
+  ] },
+  { id: 'processo-penal-procedimentos-e-recursos-grp', nome: 'Procedimentos e recursos', filhos: [
+    { id: 'processo-penal-procedimentos-e-sentenca', nome: 'Procedimentos e sentença', temas: ['Procedimentos e sentença'] },
+    { id: 'processo-penal-recursos-e-habeas-corpus', nome: 'Recursos e habeas corpus', temas: ['Recursos e habeas corpus'] },
+    { id: 'processo-penal-habeas-corpus', nome: 'Habeas corpus', temas: ['Habeas corpus'] },
+    { id: 'processo-penal-juizados-especiais', nome: 'Juizados especiais', temas: ['Juizados especiais'] },
+  ] },
+];
+const TAXONOMIA_RAC = [
+  { id: 'raciocinio-logica-proposicional-grp', nome: 'Lógica proposicional', filhos: [
+    { id: 'raciocinio-proposicoes-tabela-verdade', nome: 'Proposições e tabela-verdade', temas: ['Proposições e tabela-verdade'] },
+    { id: 'raciocinio-conectivos-grp', nome: 'Conectivos', filhos: [
+      { id: 'raciocinio-conjuncao', nome: 'Conjunção · “e”', temas: ['Conjunção'] },
+      { id: 'raciocinio-disjuncao', nome: 'Disjunção · “ou”', temas: ['Disjunção'] },
+      { id: 'raciocinio-disjuncao-exclusiva', nome: 'Disjunção exclusiva · “ou ... ou”', temas: ['Disjunção exclusiva'] },
+      { id: 'raciocinio-condicional', nome: 'Condicional · “se ... então”', temas: ['Condicional'] },
+      { id: 'raciocinio-bicondicional', nome: 'Bicondicional · “se e somente se”', temas: ['Bicondicional'] },
+    ] },
+    { id: 'raciocinio-tautologia-contradicao-contingencia', nome: 'Tautologia, contradição e contingência', temas: ['Tautologia, contradição e contingência'] },
+    { id: 'raciocinio-negacoes', nome: 'Negações', temas: ['Negações'] },
+    { id: 'raciocinio-equivalencias', nome: 'Equivalências', temas: ['Equivalências'] },
+    { id: 'raciocinio-argumentacao', nome: 'Argumentação', temas: ['Argumentação'] },
+  ] },
+  { id: 'raciocinio-conjuntos-e-sequencias-grp', nome: 'Conjuntos e sequências', filhos: [
+    { id: 'raciocinio-conjuntos', nome: 'Conjuntos', temas: ['Conjuntos'] },
+    { id: 'raciocinio-sequencias', nome: 'Sequências', temas: ['Sequências'] },
+    { id: 'raciocinio-funcoes', nome: 'Funções', temas: ['Funções'] },
+  ] },
+  { id: 'raciocinio-matematica-basica-aplicada-grp', nome: 'Matemática básica aplicada', filhos: [
+    { id: 'raciocinio-proporcionalidade', nome: 'Proporcionalidade', temas: ['Proporcionalidade'] },
+    { id: 'raciocinio-porcentagem', nome: 'Porcentagem', temas: ['Porcentagem'] },
+    { id: 'raciocinio-matematica-financeira', nome: 'Matemática financeira', temas: ['Matemática financeira'] },
+  ] },
+  { id: 'raciocinio-contagem-e-probabilidade-grp', nome: 'Contagem e probabilidade', filhos: [
+    { id: 'raciocinio-analise-combinatoria', nome: 'Análise combinatória', temas: ['Análise combinatória'] },
+    { id: 'raciocinio-probabilidade', nome: 'Probabilidade', temas: ['Probabilidade'] },
+    { id: 'raciocinio-estatistica', nome: 'Estatística', temas: ['Estatística'] },
+  ] },
+];
 function percorrerTaxonomiaPt(nos = TAXONOMIA_PT, caminho = []) {
   return nos.flatMap(n => {
     const atual = [...caminho, n.nome];
@@ -1794,8 +1409,27 @@ function temasDaTaxonomia(materia, id) {
   return [...new Set(temasArvoreTaxonomia(no))];
 }
 const NOS_CTB = percorrerTaxonomiaPt(TAXONOMIA_CTB);
-const taxonomiaMateria = materia => materia === 'portugues' ? TAXONOMIA_PT : materia === 'transito' ? TAXONOMIA_CTB : null;
-const nosTaxonomia = materia => materia === 'portugues' ? NOS_PT : materia === 'transito' ? NOS_CTB : [];
+/* Mapa materia -> taxonomia. Toda matéria nova com pastas (skills/hierarquia-pastas/<Materia>.md) entra aqui:
+   adiciona a const TAXONOMIA_<SIGLA> (lista de nós {id,nome,filhos,temas}) acima e uma linha abaixo. */
+const TAXONOMIAS_POR_MATERIA = {
+  portugues: TAXONOMIA_PT,
+  transito: TAXONOMIA_CTB,
+  administrativo: TAXONOMIA_ADM,
+  constitucional: TAXONOMIA_CONST,
+  'direitos-humanos': TAXONOMIA_DH,
+  etica: TAXONOMIA_ETICA,
+  fisica: TAXONOMIA_FIS,
+  geopolitica: TAXONOMIA_GEO,
+  informatica: TAXONOMIA_INFO,
+  ingles: TAXONOMIA_ING,
+  'leg-especial': TAXONOMIA_LEGESP,
+  penal: TAXONOMIA_PENAL,
+  'processo-penal': TAXONOMIA_PP,
+  raciocinio: TAXONOMIA_RAC,
+};
+const NOS_POR_MATERIA = Object.fromEntries(Object.entries(TAXONOMIAS_POR_MATERIA).map(([k, v]) => [k, k === 'portugues' ? NOS_PT : k === 'transito' ? NOS_CTB : percorrerTaxonomiaPt(v)]));
+const taxonomiaMateria = materia => TAXONOMIAS_POR_MATERIA[materia] || null;
+const nosTaxonomia = materia => NOS_POR_MATERIA[materia] || [];
 const noTaxPorId = (materia, id) => nosTaxonomia(materia).find(n => n.id === id);
 const noTaxPorTema = (materia, tema) => nosTaxonomia(materia).find(n => temasDiretosTaxonomia(n).includes(tema));
 function caminhoTaxonomia(materia, tema) {
@@ -1919,6 +1553,192 @@ const ST = { materia: ler('simulado-prf-st-materia', 'portugues'), tema: (() => 
 const LETRAS = 'ABCDE', TEMPO_MS = 20000, REVER_DEPOIS = 4;
 let TEMPO_LIGADO = ler('simulado-prf-st-tempo', true);
 const kq = q => q._k || q.id; // a cópia de revisão de uma pergunta tem chave própria
+
+/* ============ Wiki: mesma navegação de pastas da Stamina, mas para ler a explicação da matéria,
+   sem perguntas. Esboço inicial: poucos tópicos com conteúdo, o resto mostra "em construção". ============ */
+const WIK = { materia: ler('wiki-materia', 'portugues'), tema: ler('wiki-tema', 'todos') };
+const materiasWiki = () => ORDEM.filter(s => taxonomiaMateria(s));
+// Esboço: só alguns tópicos têm texto por enquanto, para mostrar o formato antes de escrever o resto.
+const WIKI_CONTEUDO = {
+  'raciocinio-conjuncao': { titulo: 'Conjunção · o conectivo "e"', icone: '🧩',
+    conceito: 'A conjunção é uma proposição composta formada por duas proposições p e q ligadas pela palavra "e", representada pelo símbolo p ∧ q (lê-se "p e q"). A conjunção só é verdadeira quando as duas proposições, p e q, são verdadeiras ao mesmo tempo; se pelo menos uma delas for falsa, o resultado inteiro é falso.',
+    regras: [
+      { ok: true, texto: 'V e V = V: "Estou estudando" (V) e "Farei a prova" (V) → a conjunção é verdadeira.' },
+      { ok: false, texto: 'V e F = F: se uma das duas partes for falsa, a conjunção inteira já vira falsa, mesmo com a outra parte verdadeira.' },
+      { ok: false, texto: 'F e V = F: a ordem não importa — basta uma proposição falsa para derrubar a conjunção toda.' },
+      { ok: false, texto: 'F e F = F: com as duas falsas, a conjunção também é falsa.' }
+    ],
+    exemplos: ['"Está chovendo e faz frio." — só é verdadeira se estiver chovendo E fazendo frio ao mesmo tempo.', '"É fim de semana e vou ao parque." — falsa se não for fim de semana, mesmo que a pessoa vá ao parque.'],
+    atencao: ['Não confunda com a disjunção ("ou", símbolo ∨): a disjunção simples só é falsa quando as duas proposições são falsas; a conjunção é o oposto — só é verdadeira quando as duas são verdadeiras.'],
+    dica: 'Pensa como um cadeado de duas chaves: a conjunção só "abre" (V) se as duas chaves (p e q) forem verdadeiras. Uma chave errada já trava tudo em falso.' },
+  'pt-crase-obrigatoria': { titulo: 'Crase · ocorrência obrigatória', icone: '🔗',
+    conceito: 'A crase (fusão da preposição "a" com o artigo feminino "a") é obrigatória quando o verbo ou o adjetivo da frase exige a preposição "a" e, na sequência, vem um substantivo feminino que aceita artigo definido.',
+    exemplos: ['Aludiu à proposta do governo.', 'Dirigiu-se à reitora da universidade.', 'Ficou atento à conduta dos candidatos.'],
+    atencao: ['Se a palavra seguinte for masculina, não há crase: "Aludiu ao projeto" (não "à projeto"). O teste da troca evita esse erro.'],
+    dica: 'Teste da troca: troque a palavra feminina por uma masculina equivalente. Se virar "ao", a crase é obrigatória.' },
+  'pt-adj-patrio': { titulo: 'Adjetivo pátrio', icone: '🌎',
+    conceito: 'Adjetivo pátrio (ou gentílico) indica nacionalidade, naturalidade ou origem geográfica de uma pessoa ou coisa, como "brasileiro", "paulista", "carioca".',
+    exemplos: ['"Mineiro" é adjetivo pátrio, indicando origem de Minas Gerais.', '"Gaúcho" é adjetivo pátrio, indicando origem do Rio Grande do Sul.'],
+    dica: 'Pátrio/gentílico: indica nacionalidade ou origem geográfica.' },
+  'pt-reg-verbal-1': { titulo: 'Regência verbal · verbos de regência única', icone: '📌',
+    conceito: 'Alguns verbos sempre pedem a mesma preposição, qualquer que seja o contexto ou o sentido da frase — não há variação a decorar caso a caso, só o vínculo fixo entre o verbo e sua preposição.',
+    regras: [
+      { ok: true, texto: 'Obedecer (e desobedecer) sempre rege "a": "Obedeço às normas de trânsito."' },
+      { ok: true, texto: 'Simpatizar (e antipatizar) sempre rege "com": "Simpatizei com o candidato."' },
+      { ok: false, texto: 'Visar (no sentido de mirar) não pede preposição: "Visei o alvo." — não "visei ao alvo".' }
+    ],
+    dica: 'Memorize esses verbos como pares fixos verbo+preposição: errar a preposição aqui é erro de regência, não de interpretação.' },
+  'pt-reg-verbal-2': { titulo: 'Regência verbal · verbos com mais de uma regência', icone: '🔀',
+    conceito: 'Outros verbos mudam de regência (e às vezes de sentido) dependendo do contexto. A banca costuma cobrar justamente a troca de preposição que muda o significado da frase.',
+    exemplos: ['Assistir: "Assisti ao filme" (ver, com "a") x "O médico assistiu o paciente" (prestar socorro, sem preposição) x "Ele assiste em Brasília" (morar, com "em").', 'Esquecer: "Esqueci o documento" (sem preposição) x "Esqueci-me do documento" (com "de", quando pronominal).'],
+    atencao: ['"Chegar em" e "ir em" são erro de regência na norma culta: o certo é sempre "chegar a"/"ir a" — "Cheguei a São Paulo", nunca "cheguei em São Paulo".'],
+    dica: 'Quando o verbo é pronominal (esquecer-se, lembrar-se, certificar-se), a preposição aparece; na forma não pronominal, ela some.' }
+};
+function wikiExp(c) {
+  let h = `<div class="wiki-card"><div class="wiki-card-top"><span class="wiki-ico">${esc(c.icone || '📘')}</span><h3>${esc(c.titulo)}</h3></div>`;
+  if (c.conceito) h += `<div class="wiki-bloco conceito"><span class="tag">Conceito</span><p>${esc(c.conceito)}</p></div>`;
+  if ((c.regras || []).length) h += `<div class="wiki-regras">` + c.regras.map(r => `<div class="wiki-regra ${r.ok ? 'ok' : 'nao'}"><span class="marca">${r.ok ? '✓' : '✗'}</span><p>${esc(r.texto)}</p></div>`).join('') + `</div>`;
+  if ((c.exemplos || []).length) h += `<div class="wiki-sec-title">Exemplos</div><div class="wiki-exemplos">` + c.exemplos.map((x, i) => `<div class="wiki-exemplo"><span class="num">${i + 1}</span><p>${esc(x)}</p></div>`).join('') + `</div>`;
+  if ((c.atencao || []).length) h += `<div class="wiki-bloco atencao"><span class="tag">⚠ Atenção</span>` + c.atencao.map(a => `<p>${esc(a)}</p>`).join('') + `</div>`;
+  if (c.dica) h += `<div class="wiki-bloco dica"><span class="tag">💡 Macete</span><p>${esc(c.dica)}</p></div>`;
+  return h + `</div>`;
+}
+/* Template de pasta/folha compartilhado entre a árvore da Stamina e a da Wiki — um único lugar para
+   consertar o HTML das pastas em vez de duas cópias que podem divergir. */
+function htmlPastaFolha({ classeExtra = '', selected = false, completo = false, dataAttrs, ariaLabel, label, badgeHtml = '' }) {
+  const attrs = Object.entries(dataAttrs).map(([k, v]) => k + '="' + esc(v) + '"').join(' ');
+  return '<button type="button" class="st-leaf-folha' + (completo ? ' mastered' : '') + (selected ? ' selected' : '') + (classeExtra ? ' ' + classeExtra : '') + '" ' + attrs + ' aria-label="' + esc(ariaLabel) + '"><span class="st-file-name">' + esc(label) + '</span>' + badgeHtml + (completo ? '<span class="check" aria-label="Dominado">✓</span>' : '') + '</button>';
+}
+function htmlPasta({ chave, nome, aberto = false, completo = false, resumoHtml = '', corpoHtml }) {
+  return '<details class="' + (completo ? 'completo' : '') + '" data-st-key="' + esc(chave) + '"' + (aberto ? ' open' : '') + '><summary>' + esc(nome) + resumoHtml + '</summary><div class="children">' + corpoHtml + '</div></details>';
+}
+function renderWikiTree() {
+  return materiasWiki().map(slug => {
+    const taxonomia = taxonomiaMateria(slug);
+    const renderNo = (n, prefix = []) => {
+      const path = [...prefix, n.nome];
+      const ehFolha = !(n.filhos || []).length;
+      if (ehFolha) {
+        const selected = WIK.materia === slug && WIK.tema === n.id;
+        const temConteudo = !!WIKI_CONTEUDO[n.id];
+        return htmlPastaFolha({ classeExtra: temConteudo ? '' : 'sem-conteudo', selected, dataAttrs: { 'data-wiki-materia': slug, 'data-wiki-tema': n.id }, ariaLabel: 'Ver explicação de ' + n.nome, label: n.nome, badgeHtml: temConteudo ? '' : '<small class="st-count">em breve</small>' });
+      }
+      const filhos = (n.filhos || []).map(f => renderNo(f, path)).join('');
+      const selecionado = noTaxPorId(slug, WIK.tema);
+      const open = WIK.materia === slug && (WIK.tema === n.id || (selecionado && path.every((nome, i) => selecionado.caminho[i] === nome)));
+      return htmlPasta({ chave: 'wiki:' + slug + ':' + n.id, nome: n.nome, aberto: open, corpoHtml: filhos });
+    };
+    return htmlPasta({ chave: 'wiki-materia:' + slug, nome: curto(slug), aberto: slug === WIK.materia, corpoHtml: taxonomia.map(n => renderNo(n)).join('') });
+  }).join('');
+}
+function abrirWiki(materia, tema) {
+  WIK.materia = materia; WIK.tema = tema;
+  guardar('wiki-materia', materia); guardar('wiki-tema', tema);
+  renderWiki();
+}
+/* ============ Imagens coladas na Wiki (api/wiki-imagem.js) ============ */
+const WIK_IMGS = new Map(); // chave 'materia|tema' -> [{id, mime, criada_em}]
+function wikiColarHtml(materia, tema) {
+  const chave = materia + '|' + tema, cache = WIK_IMGS.get(chave);
+  const galeria = !cache ? '<p class="hint">Carregando imagens coladas…</p>' : !cache.length ? '' :
+    '<div class="wiki-img-galeria">' + cache.map(im => `<div class="wiki-img-item"><img src="/api/wiki-imagem?id=${im.id}" alt="Imagem colada" loading="lazy"><button type="button" class="wiki-img-del" data-wiki-img-del="${im.id}" aria-label="Apagar esta imagem" title="Apagar">✕</button></div>`).join('') + '</div>';
+  return `<div class="wiki-colar-bloco">${galeria}<div class="wiki-colar" id="wiki-colar" tabindex="0" data-wiki-colar-materia="${esc(materia)}" data-wiki-colar-tema="${esc(tema)}">📋 Clique aqui e cole (Ctrl+V) um print ou card de imagem — ou <button type="button" data-wiki-colar-arquivo>escolha um arquivo</button></div><input type="file" accept="image/png,image/jpeg,image/webp,image/gif" id="wiki-colar-arquivo-input" hidden></div>`;
+}
+async function carregarWikiImagens(materia, tema) {
+  const chave = materia + '|' + tema;
+  try {
+    const r = await fetch('/api/wiki-imagem?materia=' + encodeURIComponent(materia) + '&tema=' + encodeURIComponent(tema));
+    const j = await r.json();
+    WIK_IMGS.set(chave, j.itens || []);
+  } catch (e) { WIK_IMGS.set(chave, WIK_IMGS.get(chave) || []); }
+  if (document.body.dataset.view === 'wiki' && WIK.materia === materia && WIK.tema === tema) {
+    const bloco = document.getElementById('wiki-colar-bloco-wrap');
+    if (bloco) bloco.innerHTML = wikiColarHtml(materia, tema);
+  }
+}
+async function colarImagemWiki(materia, tema, blob) {
+  const TAMANHO_MAX = 3 * 1024 * 1024;
+  if (!blob || !/^image\//.test(blob.type)) return;
+  if (blob.size > TAMANHO_MAX) { alert('Imagem grande demais (máximo ~3 MB).'); return; }
+  const dataUrl = await new Promise((resolve, reject) => { const fr = new FileReader(); fr.onload = () => resolve(fr.result); fr.onerror = reject; fr.readAsDataURL(blob); });
+  const virgula = dataUrl.indexOf(',');
+  const mime = (dataUrl.slice(5, dataUrl.indexOf(';')) || blob.type || 'image/png');
+  const dados = dataUrl.slice(virgula + 1);
+  try {
+    const r = await fetch('/api/wiki-imagem', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ materia, tema, mime, dados }) });
+    const j = await r.json();
+    if (!r.ok) { alert(j.erro || 'Não consegui colar a imagem.'); return; }
+    WIK_IMGS.delete(materia + '|' + tema);
+    await carregarWikiImagens(materia, tema);
+  } catch (e) { alert('Não consegui colar a imagem (sem conexão com o servidor?).'); }
+}
+async function apagarImagemWiki(materia, tema, id) {
+  try { await fetch('/api/wiki-imagem?id=' + encodeURIComponent(id), { method: 'DELETE' }); } catch (e) {}
+  WIK_IMGS.delete(materia + '|' + tema);
+  await carregarWikiImagens(materia, tema);
+}
+function renderWiki() {
+  const el = $('v-wiki');
+  const sidebarAnterior = el.querySelector('.st-sidebar'), scrollSidebar = sidebarAnterior ? sidebarAnterior.scrollTop : null;
+  const pastasAbertas = new Set(sidebarAnterior ? [...sidebarAnterior.querySelectorAll('.st-tree details[open][data-st-key]')].map(d => d.dataset.stKey) : []);
+  const menuMaterias = `<nav class="st-subject-nav" aria-label="Matérias da Wiki">${materiasWiki().map(s => `<button type="button" data-wiki-subject="${esc(s)}" aria-current="${WIK.materia === s ? 'page' : 'false'}">${esc(curto(s))}</button>`).join('')}</nav>`;
+  const no = WIK.tema !== 'todos' ? noTaxPorId(WIK.materia, WIK.tema) : null;
+  const conteudo = WIK.tema !== 'todos' ? WIKI_CONTEUDO[WIK.tema] : null;
+  let corpo;
+  if (conteudo) corpo = wikiExp(conteudo);
+  else if (no) corpo = `<div class="wiki-vazio"><span class="ico">🚧</span><p><b>${esc(no.nome)}</b> ainda não tem explicação por aqui.</p><p class="hint">Enquanto isso, treine o tema na Stamina — assim que a explicação ficar pronta, ela aparece direto aqui, ou cole seu próprio card abaixo.</p></div>`;
+  else corpo = `<div class="wiki-vazio"><span class="ico">📖</span><p>Escolha uma pasta ao lado para ler a explicação do assunto.</p></div>`;
+  const colarWrap = no ? `<div id="wiki-colar-bloco-wrap">${wikiColarHtml(WIK.materia, WIK.tema)}</div>` : '';
+  el.innerHTML = `<div class="pag">${menuMaterias}<div class="st-layout">
+    <aside class="st-sidebar"><h2>Matérias e pastas</h2><p class="hint">Escolha um tema para ler a explicação.</p><div class="st-tree">${renderWikiTree()}</div></aside>
+    <main class="st-main"><div class="roadmap-head st-head"><div><span class="eyebrow">WIKI</span><h1 style="font-size:25px;margin-top:4px">${no ? esc(no.nome) : 'Explicação da matéria'}</h1></div></div>
+    ${colarWrap}
+    ${corpo}</main>
+  </div></div>`;
+  const sidebarAtual = el.querySelector('.st-sidebar');
+  if (sidebarAtual && scrollSidebar !== null) {
+    sidebarAtual.scrollTop = scrollSidebar;
+    sidebarAtual.querySelectorAll('.st-tree details[data-st-key]').forEach(d => { if (pastasAbertas.has(d.dataset.stKey)) d.open = true; });
+  }
+  if (no) carregarWikiImagens(WIK.materia, WIK.tema);
+}
+$('v-wiki').addEventListener('click', ev => {
+  const materiaNav = ev.target.closest('[data-wiki-subject]');
+  if (materiaNav) { abrirWiki(materiaNav.dataset.wikiSubject, 'todos'); return; }
+  const resumo = ev.target.closest('.st-tree details > summary');
+  if (resumo) {
+    const pasta = resumo.parentElement;
+    if (!pasta.open) {
+      for (const irma of pasta.parentElement.children) {
+        if (irma === pasta || !(irma instanceof HTMLDetailsElement)) continue;
+        irma.open = false;
+        irma.querySelectorAll('details[open]').forEach(filha => { filha.open = false; });
+      }
+    }
+    return;
+  }
+  const pasta = ev.target.closest('[data-wiki-materia]');
+  if (pasta) { abrirWiki(pasta.dataset.wikiMateria, pasta.dataset.wikiTema); return; }
+  const botaoArquivo = ev.target.closest('[data-wiki-colar-arquivo]');
+  if (botaoArquivo) { const inp = $('wiki-colar-arquivo-input'); if (inp) inp.click(); return; }
+  const del = ev.target.closest('[data-wiki-img-del]');
+  if (del) { if (confirm('Apagar esta imagem?')) apagarImagemWiki(WIK.materia, WIK.tema, del.dataset.wikiImgDel); return; }
+});
+$('v-wiki').addEventListener('change', ev => {
+  if (ev.target.id === 'wiki-colar-arquivo-input' && ev.target.files && ev.target.files[0]) {
+    colarImagemWiki(WIK.materia, WIK.tema, ev.target.files[0]);
+    ev.target.value = '';
+  }
+});
+// Colar (Ctrl+V) uma imagem na Wiki: funciona em qualquer lugar da página enquanto a Wiki estiver aberta,
+// não só dentro da caixinha — assim não precisa acertar o clique certo antes de colar.
+document.addEventListener('paste', ev => {
+  if (document.body.dataset.view !== 'wiki' || WIK.tema === 'todos') return;
+  const item = [...(ev.clipboardData && ev.clipboardData.items || [])].find(i => i.type.startsWith('image/'));
+  if (!item) return;
+  ev.preventDefault();
+  colarImagemWiki(WIK.materia, WIK.tema, item.getAsFile());
+});
 // Tema da Stamina de Português → temas do Certo/Errado de Português. Nas outras matérias, os temas têm o mesmo nome dos dois lados.
 const MAPA_STAMINA = {
   'Verbos': ['Tempos e modos verbais', 'Vozes verbais', 'Concordância verbal'],
@@ -2000,6 +1820,16 @@ function renderStTree() {
         const path = [...prefix, n.nome], associados = new Set(temasDiretosTaxonomia(n));
         const diretos = temas.filter(t => associados.has(t.tema));
         const comQuestoes = diretos.filter(t => Number(t.total || 0) > 0);
+        // Pasta-folha (sem subpastas, sem card de aprendizado, com um único grupo de perguntas): não faz
+        // sentido abrir a pasta só para revelar um único arquivo "?" redundante lá dentro — a própria pasta
+        // já vira o botão que treina direto.
+        if (!(n.filhos || []).length && !n.card && comQuestoes.length <= 1) {
+          const totalFolha = comQuestoes.reduce((sum, t) => sum + Number(t.total || 0), 0);
+          const temaFolha = comQuestoes.length ? comQuestoes[0].tema : n.id;
+          const selected = ST.materia === m.slug && (ST.tema === temaFolha || ST.tema === n.id);
+          const completoFolha = totalFolha > 0 && comQuestoes.every(temaCompleto);
+          return htmlPastaFolha({ selected, completo: completoFolha, dataAttrs: { 'data-st-materia': m.slug, 'data-st-tema': temaFolha }, ariaLabel: 'Treinar ' + n.nome, label: n.nome, badgeHtml: '<small class="st-count">' + totalFolha + ' questões</small>' });
+        }
         const filhos = (n.filhos || []).map(f => renderNo(f, path)).join('');
         const arquivos = comQuestoes.map(t => {
           const status = TOPICOS[m.slug + '|' + t.tema], selected = ST.materia === m.slug && ST.tema === t.tema;
@@ -2013,8 +1843,7 @@ function renderStTree() {
         const completo = total > 0 && diretos.every(temaCompleto) && (n.filhos || []).every(completoNo);
         const selecionado = noTaxPorId(m.slug, ST.tema);
         const open = ST.materia === m.slug && ((ST.tema === 'todos' && !prefix.length) || diretos.some(t => t.tema === ST.tema) || ST.tema === n.id || (selecionado && path.every((nome, i) => selecionado.caminho[i] === nome)));
-        const cardArquivo = n.card ? '<button type="button" class="st-file st-file-so-icone st-card-file" data-st-card="' + esc(n.id) + '" title="Ver aprendizado de ' + esc(n.nome) + '" aria-label="Ver aprendizado de ' + esc(n.nome) + '"><span class="st-file-name"></span></button>' : '';
-        return '<details class="' + (completo ? 'completo' : '') + '" data-st-key="' + esc(m.slug + ':' + n.id) + '"' + (open ? ' open' : '') + '><summary>' + esc(n.nome) + '<button type="button" class="st-count-action" data-st-train data-st-materia="' + esc(m.slug) + '" data-st-tema="' + esc(n.id) + '" aria-label="Treinar ' + esc(n.nome) + '">' + total + ' questões</button></summary><div class="children">' + arquivos + cardArquivo + filhos + '</div></details>';
+        return htmlPasta({ chave: m.slug + ':' + n.id, nome: n.nome, aberto: open, completo, resumoHtml: '<button type="button" class="st-count-action" data-st-train data-st-materia="' + esc(m.slug) + '" data-st-tema="' + esc(n.id) + '" aria-label="Treinar ' + esc(n.nome) + '">' + total + ' questões</button>', corpoHtml: arquivos + filhos });
       };
       const contar = n => {
         const nomes = new Set(temasDiretosTaxonomia(n));
@@ -2145,7 +1974,7 @@ function renderStamina(foco) {
   const opt = (v, rot, atual) => `<option value="${esc(v)}"${atual === v ? ' selected' : ''}>${esc(rot)}</option>`;
   const selM = `<label class="campo"><span>Matéria</span><select id="st-materia">${ms.map(s => opt(s, `${curto(s)} (${OBJ.temas.filter(t => t.materia === s).reduce((n, t) => n + t.total, 0)})`, ST.materia)).join('')}${opt('todas', 'Todas misturadas', ST.materia)}</select></label>`;
   const pastaSelecionada = noTaxPorId(ST.materia, ST.tema);
-  const selT = `<label class="campo"><span>Tema</span><div class="campo-tema-row"><select id="st-tema">${opt('todos', 'Todos os temas', ST.tema)}${pastaSelecionada ? opt(ST.tema, pastaSelecionada.nome, ST.tema) : ''}${ST.materia === 'todas' ? '' : temas.map(t => opt(t.tema, t.tema, ST.tema)).join('')}${opt('erros', `Meus erros (${nErr})`, ST.tema)}${opt('naocurti', `Não curti (${nNaoCurti})`, ST.tema)}</select>${APRENDIZADO_CARDS[ST.tema] ? `<button type="button" class="st-card-cta" data-st-card="${esc(ST.tema)}" title="Ver aprendizado deste tema" aria-label="Ver aprendizado deste tema">🎯</button>` : ''}</div></label>`;
+  const selT = `<label class="campo"><span>Tema</span><select id="st-tema">${opt('todos', 'Todos os temas', ST.tema)}${pastaSelecionada ? opt(ST.tema, pastaSelecionada.nome, ST.tema) : ''}${ST.materia === 'todas' ? '' : temas.map(t => opt(t.tema, t.tema, ST.tema)).join('')}${opt('erros', `Meus erros (${nErr})`, ST.tema)}${opt('naocurti', `Não curti (${nNaoCurti})`, ST.tema)}</select></label>`;
   const menuMaterias = `<nav class="st-subject-nav" aria-label="Matérias da Stamina">${ms.map(s => `<button type="button" data-st-subject="${esc(s)}" aria-current="${ST.materia === s ? 'page' : 'false'}">${esc(curto(s))}</button>`).join('')}</nav>`;
   const tempo = `<label class="chk-mini st-timer"><input type="checkbox" id="st-tempo"${TEMPO_LIGADO ? ' checked' : ''}> 20 segundos por pergunta (sem resposta, pula)</label>`;
   let corpo;
@@ -2214,8 +2043,6 @@ $('v-stamina').addEventListener('click', async ev => {
   if (materiaNav) { abrirStamina(materiaNav.dataset.stSubject, 'todos'); return; }
   const treinoPasta = ev.target.closest('[data-st-train]');
   if (treinoPasta) { ev.preventDefault(); ev.stopPropagation(); abrirStamina(treinoPasta.dataset.stMateria, treinoPasta.dataset.stTema); return; }
-  const cardIcone = ev.target.closest('[data-st-card]');
-  if (cardIcone) { ev.preventDefault(); ev.stopPropagation(); abrirAprendizado(cardIcone.dataset.stCard); return; }
   const resumo = ev.target.closest('.st-tree details > summary');
   if (resumo) {
     const pasta = resumo.parentElement;
@@ -2356,8 +2183,8 @@ document.addEventListener('keydown', ev => {
 });
 
 /* ============ Navegação ============ */
-const VIEWS = ['inicio', 'stamina', 'stamina-desempenho', 'simulado', 'prova', 'resultado', 'desempenho'];
-const ABA_DA_VIEW = { inicio: 'inicio', stamina: 'stamina', 'stamina-desempenho': 'desempenho', simulado: 'simulado', prova: 'simulado', resultado: 'simulado', desempenho: 'desempenho' };
+const VIEWS = ['inicio', 'stamina', 'wiki', 'stamina-desempenho', 'simulado', 'prova', 'resultado', 'desempenho'];
+const ABA_DA_VIEW = { inicio: 'inicio', stamina: 'stamina', wiki: 'wiki', 'stamina-desempenho': 'desempenho', simulado: 'simulado', prova: 'simulado', resultado: 'simulado', desempenho: 'desempenho' };
 function mostrarView() {
   const v = VIEWS.includes(location.hash.slice(1)) ? location.hash.slice(1) : 'inicio';
   VIEWS.forEach(n => { $('v-' + n).hidden = n !== v; });
@@ -2370,6 +2197,7 @@ function mostrarView() {
   if (v === 'resultado') renderResultado();
   if (v === 'prova') { PR && (PR.confirmar = false); renderProva(); relogio = setInterval(tickRelogio, 1000); }
   if (v === 'stamina') { if (!ST.iniciado) abrirStamina(ST.materia, ST.tema); else renderStamina(); }
+  if (v === 'wiki') renderWiki();
   if (v === 'stamina-desempenho') { renderStDesempenho(); atualizarObj().then(() => { if (document.body.dataset.view === 'stamina-desempenho') renderStDesempenho(); }); }
 }
 addEventListener('hashchange', () => { mostrarView(); scrollTo(0, 0); });

@@ -1,0 +1,12 @@
+/* Casco da página: container .app/.pag e a moldura .site-shell do desktop. Carregar depois de footer.css. */
+.app{max-width:680px;margin:0 auto;min-height:100vh;padding-bottom:calc(84px + env(safe-area-inset-bottom))}
+body[data-view=prova] .app{padding-bottom:28px}
+.pag{padding:18px 16px 8px;display:flex;flex-direction:column;gap:14px}
+
+body{background:var(--bg);display:flex;flex-direction:column;min-height:100vh}
+body[data-view=stamina],body[data-view=wiki]{background:var(--bg)}
+.site-shell{display:flex;flex:1 0 auto;flex-direction:column;width:100%;min-height:100vh}
+.app{max-width:1440px;padding:62px 28px 48px}
+.app{width:100%;max-width:1440px;min-height:0;flex:1 0 auto;margin:0 auto;padding:28px 28px 36px}
+.pag{max-width:1384px;margin:0 auto;padding:28px 24px 40px;gap:18px}
+body[data-view=prova] .app{padding:0 24px 36px}

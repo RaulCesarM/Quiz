@@ -1,0 +1,106 @@
+/* Componentes reaproveitados entre as páginas (botões, cards, caixa de explicação .exp2/.wiki-*,
+   e a árvore de pastas .st-tree/.st-sidebar/.st-layout usada por Stamina E Wiki). Carregar depois de variaveis.css. */
+.ico{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;flex:none}
+
+.card{background:var(--card);border:1px solid var(--rule);border-radius:16px;padding:16px 18px}
+.btn{min-height:44px;display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:0 18px;border-radius:10px;border:0;font-weight:700;font-size:16px;cursor:pointer;text-decoration:none;text-align:center}
+.btn.azul{background:var(--btn-blue);color:#fff}
+.btn.laranja{background:var(--btn-orange);color:#fff}
+.btn.linha{background:var(--card);border:1.5px solid var(--blue);color:var(--blue)}
+.btn.cinza{background:var(--card);border:1px solid var(--rule);color:var(--ink)}
+.btn.perigo{background:var(--card);border:1.5px solid var(--red);color:var(--red)}
+.btn.perigo.cheio{background:var(--red);border-color:var(--red);color:#fff}
+.btn.largo{width:100%}
+.btn:disabled{opacity:.6;cursor:default}
+.eyebrow{font-size:13px;font-weight:600;letter-spacing:.06em;color:var(--mute)}
+.nota{font-size:14px;color:var(--mute);margin:0}
+.aviso{padding:14px 16px;border:1px dashed var(--rule);border-radius:12px;color:var(--mute);margin:0}
+.aviso.ok{border-style:solid;color:var(--ink)}
+.pill{display:inline-flex;align-items:center;gap:4px;font-size:13px;font-weight:600;border-radius:999px;padding:3px 10px;white-space:nowrap}
+
+.exp2{--ln:var(--red);display:flex;flex-direction:column;gap:10px;padding:16px;font:16px/1.6 'Source Serif 4',Georgia,serif;background:var(--paper);border:1.5px solid color-mix(in srgb,var(--ln) 35%,transparent);border-radius:8px}
+.exp2.g{--ln:var(--green)}
+.exp2.b{--ln:var(--blue)}
+.wiki-vazio{display:flex;flex-direction:column;align-items:center;text-align:center;gap:8px;padding:40px 24px;border:1.5px dashed #2b3545;border-radius:10px;color:#aeb9c9}
+.wiki-vazio .ico{font-size:28px}
+.wiki-vazio p{margin:0;font-size:15px}
+.wiki-vazio b{color:#dce3ed}
+.wiki-vazio .hint{font-size:13px;color:#7c899c}
+/* Imagens coladas pelo usuário na Wiki (cole o próprio card/print em vez do texto gerado). */
+.wiki-colar-bloco{margin-bottom:14px}
+.wiki-colar{border:1.5px dashed #344256;border-radius:10px;padding:14px 16px;color:#9aa7ba;font-size:13px;text-align:center;cursor:text}
+.wiki-colar:focus{outline:2px solid var(--blue);outline-offset:2px}
+.wiki-colar button{background:none;border:0;color:var(--blue);font:inherit;font-weight:600;cursor:pointer;padding:0;text-decoration:underline}
+.wiki-img-galeria{display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:10px;margin-bottom:10px}
+.wiki-img-item{position:relative;border:1px solid #293545;border-radius:10px;overflow:hidden;background:#101722}
+.wiki-img-item img{display:block;width:100%;height:auto}
+.wiki-img-del{position:absolute;top:4px;right:4px;width:22px;height:22px;border-radius:50%;border:0;background:rgba(10,14,20,.75);color:#fff;font-size:12px;cursor:pointer;line-height:1}
+.wiki-img-del:hover{background:var(--red)}
+.wiki-card{display:flex;flex-direction:column;gap:10px;max-width:680px;padding:16px;background:var(--card);border:1px solid var(--rule);border-radius:8px}
+.wiki-card-top{display:flex;align-items:center;gap:8px}
+.wiki-card-top .wiki-ico{font-size:18px;line-height:1}
+.wiki-card-top h3{margin:0;font:700 16px/1.3 'IBM Plex Sans Condensed',sans-serif;color:var(--ink)}
+.wiki-bloco{border-radius:8px;padding:10px 12px;display:flex;flex-direction:column;gap:4px}
+.wiki-bloco .tag{font:700 11px/1 'IBM Plex Sans Condensed',sans-serif;text-transform:uppercase;letter-spacing:.05em}
+.wiki-bloco p{margin:0;font:15px/1.5 'Source Serif 4',Georgia,serif;color:var(--ink2)}
+.wiki-bloco.conceito{background:var(--blue-soft);border-left:3px solid var(--blue)}
+.wiki-bloco.conceito .tag{color:var(--blue)}
+.wiki-bloco.atencao{background:var(--orange-soft);border-left:3px solid var(--orange)}
+.wiki-bloco.atencao .tag{color:var(--orange)}
+.wiki-bloco.dica{background:light-dark(#e8f7ef,#132a20);border-left:3px solid var(--green)}
+.wiki-bloco.dica .tag{color:var(--green)}
+.wiki-sec-title{font:700 11px/1 'IBM Plex Sans Condensed',sans-serif;text-transform:uppercase;letter-spacing:.05em;color:var(--mute);margin:2px 0 -2px}
+.wiki-exemplos{display:flex;flex-direction:column;gap:6px}
+.wiki-exemplo{display:flex;gap:8px;align-items:flex-start;padding:8px 10px;background:var(--paper);border:1px solid var(--rule);border-radius:8px}
+.wiki-exemplo .num{flex:0 0 auto;width:16px;height:16px;border-radius:50%;background:var(--blue-soft);color:var(--blue);font:700 10px/16px 'IBM Plex Sans Condensed',sans-serif;text-align:center}
+.wiki-exemplo p{margin:0;font:14px/1.5 'Source Serif 4',Georgia,serif;color:var(--ink)}
+.wiki-regras{display:flex;flex-direction:column;gap:6px}
+.wiki-regra{display:flex;gap:8px;align-items:flex-start;padding:8px 10px;background:var(--paper);border:1px solid var(--rule);border-radius:8px}
+.wiki-regra .marca{flex:0 0 auto;width:16px;height:16px;border-radius:50%;font:700 10px/16px sans-serif;text-align:center}
+.wiki-regra.ok .marca{background:light-dark(#dcf3e7,#173828);color:var(--green)}
+.wiki-regra.nao .marca{background:light-dark(#fbe1e1,#3a1a1f);color:var(--red)}
+.wiki-regra p{margin:0;font:14px/1.5 'Source Serif 4',Georgia,serif;color:var(--ink2)}
+.exp2 p{margin:0}
+.exp2 b{color:var(--blue);font:700 15px/1.6 'IBM Plex Sans Condensed',sans-serif}
+.exp2 .res{font:700 18px/1.3 'IBM Plex Sans Condensed',sans-serif;color:var(--ln)}
+
+.card{background:linear-gradient(145deg,#141c29,#101620);border-color:#293545;box-shadow:0 12px 35px #0002}
+.btn.azul{background:linear-gradient(100deg,#6788ee,#8ba7ff);color:#09111e}
+.btn.laranja{background:linear-gradient(100deg,#d88135,#ffad5a);color:#21150b}
+.btn.cinza{background:#18212e;border-color:#303c4d;color:#e0e6ef}
+.btn.linha{background:#17233a;border-color:#3b527e;color:#c6d5ff}
+.btn.perigo{background:#211820}
+
+.st-layout{display:grid;grid-template-columns:clamp(300px,26vw,480px) minmax(0,1fr);gap:18px;align-items:start}
+.st-sidebar{background:#101722;border:1px solid #2b3545;border-radius:18px;padding:16px;max-height:none;overflow:visible;position:static;overflow-anchor:none;scrollbar-gutter:stable}
+.st-sidebar h2{font-size:14px;margin:0 0 4px}
+.st-sidebar .hint{font-size:11px;color:var(--mute);margin:0 0 12px}
+.st-tree details{margin:0 0 2px}
+.st-tree summary{list-style:none;cursor:pointer;padding:8px;border-radius:9px;color:#dce3ed;font-weight:600;font-size:13px}
+.st-tree summary{display:flex;align-items:center;gap:3px}
+.st-tree summary:hover,.st-tree summary.selected{background:#202a39;color:#f0f4fa}
+.st-tree .st-count{margin-left:auto;color:var(--mute);font-size:11px;font-weight:400;white-space:nowrap}
+.st-tree .st-count-action{width:auto;flex:0 0 auto;margin-left:auto;padding:0;border:0;border-radius:0;background:transparent;color:var(--mute);font:inherit;white-space:nowrap;cursor:pointer}
+.st-tree .st-count-action:hover{background:transparent;color:var(--ink);text-decoration:underline}
+.st-tree summary::-webkit-details-marker{display:none}
+.st-tree summary:before{content:'📁';display:inline-block;width:17px;flex:0 0 17px;font-size:12px;vertical-align:-1px}
+.st-tree details[open]>summary:before{content:'📂'}
+.st-tree .children{margin-left:10px;padding-left:9px;border-left:1px solid #293444}
+.st-tree button{width:100%;border:0;background:transparent;color:#aeb9c9;text-align:left;padding:7px 9px 7px 17px;border-radius:8px;font-size:12px;cursor:pointer;display:flex;justify-content:space-between;gap:6px}
+.st-tree button:hover,.st-tree button.selected{background:#202a39;color:#f0f4fa}
+.st-tree button.st-file{padding-left:17px;color:#bac5d5}
+.st-tree button.st-file .st-file-name:before{content:'📄';margin-right:7px;font-size:11px}
+.st-tree button.st-file:hover,.st-tree button.st-file.selected{background:#202a39;color:#f0f4fa}
+.st-tree button.st-file-so-icone{justify-content:flex-start;gap:7px}
+.st-tree button.st-file-so-icone .st-file-name{flex:0 0 auto}
+.st-tree button.st-file-so-icone .st-file-name:before{content:'❔'}
+.st-tree a.st-file,.st-tree a.st-file:visited{width:100%;border:0;background:transparent;color:#bac5d5;text-align:left;padding:7px 9px 7px 17px;border-radius:8px;font-size:12px;cursor:pointer;display:flex;justify-content:flex-start;gap:6px;box-sizing:border-box;text-decoration:none}
+.st-tree a.st-file:hover{background:#202a39;color:#f0f4fa}
+.st-tree button.st-leaf-folha{padding:8px;border-radius:9px;color:#dce3ed;font-weight:600;font-size:13px;justify-content:flex-start;gap:3px}
+.st-tree button.st-leaf-folha .st-file-name:before{content:'📁';display:inline-block;width:17px;flex:0 0 17px;font-size:12px;vertical-align:-1px;font-weight:400}
+.st-tree button.st-leaf-folha:hover,.st-tree button.st-leaf-folha.selected{background:#202a39;color:#f0f4fa}
+.st-tree button.st-leaf-folha.sem-conteudo{color:#7c899c}
+.st-tree button.mastered{color:#82dfa9}
+.st-tree .check{color:#70d99e;font-size:13px}
+.st-tree details.completo>summary{color:#82dfa9}
+.st-tree details.completo>summary:hover,.st-tree details.completo>summary.selected{color:#82dfa9}
