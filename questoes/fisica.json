@@ -1,102 +1,1611 @@
 [
-{"id": "fis-0001", "tema": "Cinemática escalar", "ref": "", "texto": "Um veículo trafega a 108 km/h (30 m/s) em pista reta. Ao avistar um obstáculo, o condutor aciona os freios, e o veículo passa a sofrer desaceleração constante de 6 m/s² até parar.", "enunciado": "O veículo para 5 segundos após o início da frenagem.", "gabarito": "C", "mecanica": "literal", "explicacao": {"porque": "v = v₀ − a·t → 0 = 30 − 6t → t = 5 s.", "fundamento": "Função horária da velocidade no MRUV.", "pegadinha": "Use a velocidade em m/s, não em km/h.", "dica": "Tempo de parada = v₀ ÷ a."}, "lote": 1, "origem": "banca"},
-{"id": "fis-0002", "tema": "Cinemática escalar", "ref": "", "texto": "Um veículo trafega a 108 km/h (30 m/s) em pista reta. Ao avistar um obstáculo, o condutor aciona os freios, e o veículo passa a sofrer desaceleração constante de 6 m/s² até parar.", "enunciado": "A distância percorrida desde o início da frenagem até a parada é superior a 80 metros.", "gabarito": "E", "mecanica": "limiar", "explicacao": {"porque": "Por Torricelli: 0 = 30² − 2·6·d → d = 900 ÷ 12 = 75 m, abaixo de 80 m.", "fundamento": "Equação de Torricelli: v² = v₀² − 2·a·d.", "pegadinha": "O resultado fica perto do limiar para obrigar a conta.", "dica": "Distância de frenagem = v₀² ÷ 2a."}, "lote": 1, "origem": "banca"},
-{"id": "fis-0003", "tema": "Cinemática escalar", "ref": "", "texto": "Um veículo trafega a 108 km/h (30 m/s) em pista reta. Ao avistar um obstáculo, o condutor aciona os freios, e o veículo passa a sofrer desaceleração constante de 6 m/s² até parar.", "enunciado": "Se a velocidade inicial fosse o dobro, mantida a mesma desaceleração, a distância de frenagem também dobraria.", "gabarito": "E", "mecanica": "conceito", "explicacao": {"porque": "A distância de frenagem é proporcional ao quadrado da velocidade: dobrar a velocidade quadruplica a distância.", "fundamento": "d = v₀² ÷ 2a.", "pegadinha": "Tratar como proporcional uma relação quadrática. É a base física dos limites de velocidade.", "dica": "Velocidade 2×, frenagem 4×."}, "lote": 1, "origem": "banca"},
-{"id": "fis-0004", "tema": "Cinemática escalar", "ref": "", "texto": "Um veículo trafega a 108 km/h (30 m/s) em pista reta. Ao avistar um obstáculo, o condutor aciona os freios, e o veículo passa a sofrer desaceleração constante de 6 m/s² até parar.", "enunciado": "Considerando um tempo de reação de 1 segundo antes de o condutor acionar os freios, a distância total percorrida desde que ele avista o obstáculo até a parada é de 105 metros.", "gabarito": "C", "mecanica": "literal", "explicacao": {"porque": "Durante a reação, o veículo anda 30 m/s × 1 s = 30 m. Somados aos 75 m de frenagem, dá 105 m.", "fundamento": "Distância de parada = distância de reação + distância de frenagem.", "pegadinha": "Esquecer a parte percorrida em velocidade constante durante a reação.", "dica": "Parada = reação + frenagem."}, "lote": 1, "origem": "banca"},
-{"id": "fis-0005", "tema": "Cinemática escalar", "ref": "", "texto": "Uma viatura percorre 150 km em 1 hora e 30 minutos, com velocidade constante.", "enunciado": "A velocidade da viatura é de 100 km/h.", "gabarito": "C", "mecanica": "literal", "explicacao": {"porque": "1 h 30 min = 1,5 h; v = 150 ÷ 1,5 = 100 km/h.", "fundamento": "Velocidade média = distância ÷ tempo.", "pegadinha": "Usar 1,3 h em vez de 1,5 h.", "dica": "30 minutos = 0,5 hora."}, "lote": 1, "origem": "banca"},
-{"id": "fis-0006", "tema": "Cinemática escalar", "ref": "", "texto": "Uma viatura percorre 150 km em 1 hora e 30 minutos, com velocidade constante.", "enunciado": "Em 45 minutos, a viatura percorre 70 km.", "gabarito": "E", "mecanica": "numero", "explicacao": {"porque": "45 min = 0,75 h; d = 100 × 0,75 = 75 km.", "fundamento": "Movimento uniforme: d = v·t.", "pegadinha": "Número próximo e plausível.", "dica": "Três quartos de hora a 100 km/h: 75 km."}, "lote": 1, "origem": "banca"},
-{"id": "fis-0007", "tema": "Cinemática escalar", "ref": "", "enunciado": "Partindo do repouso com aceleração constante de 2 m/s², um corpo atinge a velocidade de 20 m/s após percorrer 100 m.", "gabarito": "C", "mecanica": "literal", "explicacao": {"porque": "v² = 0 + 2·2·100 = 400 → v = 20 m/s.", "fundamento": "Equação de Torricelli.", "pegadinha": "Torricelli resolve sem precisar do tempo.", "dica": "Sem tempo no problema: Torricelli."}, "lote": 1, "origem": "banca"},
-{"id": "fis-0008", "tema": "Cinemática escalar", "ref": "", "enunciado": "Um corpo que parte do repouso com aceleração constante de 4 m/s² percorre 100 m nos primeiros 5 segundos.", "gabarito": "E", "mecanica": "numero", "explicacao": {"porque": "d = a·t² ÷ 2 = 4 × 25 ÷ 2 = 50 m.", "fundamento": "Função horária da posição no MRUV.", "pegadinha": "Esquecer de dividir por 2.", "dica": "d = at²/2 partindo do repouso."}, "lote": 1, "origem": "banca"},
-{"id": "fis-0009", "tema": "Cinemática escalar", "ref": "", "enunciado": "No movimento retilíneo uniforme, a aceleração é constante e diferente de zero.", "gabarito": "E", "mecanica": "conceito", "explicacao": {"porque": "No MRU, a velocidade é constante e a aceleração é nula.", "fundamento": "Definição de MRU.", "pegadinha": "Aceleração constante e não nula caracteriza o MRUV.", "dica": "MRU: velocidade constante, aceleração zero."}, "lote": 1, "origem": "banca"},
-{"id": "fis-0010", "tema": "Cinemática escalar", "ref": "", "enunciado": "Um veículo que aumenta sua velocidade de 0 a 108 km/h em 10 segundos tem aceleração média de 10,8 m/s².", "gabarito": "E", "mecanica": "conceito", "explicacao": {"porque": "108 km/h = 30 m/s; a = 30 ÷ 10 = 3 m/s². O valor 10,8 resulta de dividir km/h por segundos sem converter.", "fundamento": "Aceleração média = Δv ÷ Δt, em unidades coerentes.", "pegadinha": "Misturar km/h com segundos.", "dica": "Converta antes: km/h ÷ 3,6."}, "lote": 1, "origem": "banca"},
-{"id": "fis-0011", "tema": "Queda livre", "ref": "", "enunciado": "Um objeto abandonado de uma altura de 45 m, desprezando a resistência do ar e considerando g = 10 m/s², atinge o solo após 3 segundos.", "gabarito": "C", "mecanica": "literal", "explicacao": {"porque": "h = g·t² ÷ 2 → 45 = 5t² → t = 3 s.", "fundamento": "Queda livre: MRUV com a = g.", "pegadinha": "Desprezar o ar é condição essencial.", "dica": "h = 5t² com g = 10."}, "lote": 1, "origem": "banca"},
-{"id": "fis-0012", "tema": "Queda livre", "ref": "", "enunciado": "Um objeto abandonado de uma altura de 45 m, desprezando a resistência do ar e considerando g = 10 m/s², atinge o solo com velocidade de 45 m/s.", "gabarito": "E", "mecanica": "numero", "explicacao": {"porque": "v = g·t = 10 × 3 = 30 m/s, ou v = √(2·10·45) = 30 m/s.", "fundamento": "Queda livre.", "pegadinha": "Copiar o valor da altura para a velocidade.", "dica": "v = √(2gh)."}, "lote": 1, "origem": "banca"},
-{"id": "fis-0013", "tema": "Queda livre", "ref": "", "enunciado": "Desprezando a resistência do ar, um corpo mais pesado cai mais rapidamente que um corpo mais leve abandonado da mesma altura.", "gabarito": "E", "mecanica": "conceito", "explicacao": {"porque": "Sem resistência do ar, todos os corpos caem com a mesma aceleração g, independentemente da massa.", "fundamento": "Queda livre (Galileu).", "pegadinha": "A intuição do dia a dia vem da resistência do ar, que o item manda desprezar.", "dica": "No vácuo, pena e pedra caem juntas."}, "lote": 1, "origem": "banca"},
-{"id": "fis-0014", "tema": "Lançamentos", "ref": "", "enunciado": "Em um lançamento horizontal, desprezando a resistência do ar, o tempo de queda depende apenas da altura de lançamento, e não da velocidade horizontal.", "gabarito": "C", "mecanica": "literal", "explicacao": {"porque": "Os movimentos horizontal e vertical são independentes. O vertical é uma queda livre a partir do repouso.", "fundamento": "Princípio da independência dos movimentos.", "pegadinha": "A velocidade horizontal muda o alcance, não o tempo de queda.", "dica": "Mesma altura, mesmo tempo de queda."}, "lote": 1, "origem": "banca"},
-{"id": "fis-0015", "tema": "Lançamentos", "ref": "", "enunciado": "No ponto mais alto da trajetória de um lançamento oblíquo, desprezando a resistência do ar, a velocidade do projétil é nula.", "gabarito": "E", "mecanica": "conceito", "explicacao": {"porque": "No topo, só a componente vertical da velocidade é nula. A componente horizontal continua igual à do lançamento.", "fundamento": "Decomposição do lançamento oblíquo.", "pegadinha": "Grandeza que não se anula no ponto notável: armadilha clássica da banca.", "dica": "No topo, Vy = 0, mas Vx não."}, "lote": 1, "origem": "banca"},
-{"id": "fis-0016", "tema": "Lançamentos", "ref": "", "enunciado": "Durante todo o lançamento oblíquo, sem resistência do ar, a aceleração do projétil é constante e igual à aceleração da gravidade.", "gabarito": "C", "mecanica": "absoluto", "explicacao": {"porque": "A única força é o peso; a aceleração é g, vertical e para baixo, em todos os pontos, inclusive no topo.", "fundamento": "Lançamento oblíquo sem resistência do ar.", "pegadinha": "“Durante todo” está correto: a aceleração não muda nem no ponto mais alto.", "dica": "Projétil: aceleração sempre g."}, "lote": 1, "origem": "banca"},
-{"id": "fis-0017", "tema": "Lançamentos", "ref": "", "enunciado": "Desprezando a resistência do ar, o alcance horizontal máximo de um lançamento oblíquo ocorre para um ângulo de 60° com a horizontal.", "gabarito": "E", "mecanica": "numero", "explicacao": {"porque": "O alcance é proporcional a sen(2θ), máximo quando 2θ = 90°, ou seja, θ = 45°.", "fundamento": "A = v₀²·sen(2θ) ÷ g.", "pegadinha": "60° dá a mesma distância que 30°, menor que a de 45°.", "dica": "Alcance máximo: 45°."}, "lote": 1, "origem": "banca"},
-{"id": "fis-0018", "tema": "Lançamentos", "ref": "", "enunciado": "Lançamentos com ângulos complementares, como 30° e 60°, com a mesma velocidade inicial e sem resistência do ar, têm o mesmo alcance horizontal.", "gabarito": "C", "mecanica": "parafrase", "explicacao": {"porque": "sen(60°) = sen(120°): os dois ângulos produzem o mesmo alcance, com alturas e tempos diferentes.", "fundamento": "A = v₀²·sen(2θ) ÷ g.", "pegadinha": "Mesmo alcance não significa mesma altura máxima.", "dica": "Ângulos que somam 90°: mesmo alcance."}, "lote": 1, "origem": "banca"},
-{"id": "fis-0019", "tema": "Movimento circular", "ref": "", "enunciado": "No movimento circular uniforme, a aceleração do corpo é nula, pois o módulo da velocidade é constante.", "gabarito": "E", "mecanica": "causa", "explicacao": {"porque": "O módulo é constante, mas a direção da velocidade muda o tempo todo. Há aceleração centrípeta, apontada para o centro.", "fundamento": "Aceleração centrípeta: a = v² ÷ R.", "pegadinha": "Premissa verdadeira (módulo constante) com conclusão falsa.", "dica": "Fez curva, tem aceleração."}, "lote": 1, "origem": "banca"},
-{"id": "fis-0020", "tema": "Movimento circular", "ref": "", "enunciado": "No movimento circular uniforme, a aceleração centrípeta aponta para o centro da trajetória.", "gabarito": "C", "mecanica": "literal", "explicacao": {"porque": "Centrípeta significa “que busca o centro”.", "fundamento": "Cinemática do MCU.", "pegadinha": "A força “centrífuga” sentida pelo passageiro é efeito da inércia, não uma força real no referencial inercial.", "dica": "Centrípeta: para dentro."}, "lote": 1, "origem": "banca"},
-{"id": "fis-0021", "tema": "Movimento circular", "ref": "", "enunciado": "Um veículo que percorre uma curva de raio 100 m a 20 m/s tem aceleração centrípeta de 4 m/s².", "gabarito": "C", "mecanica": "literal", "explicacao": {"porque": "a = v² ÷ R = 400 ÷ 100 = 4 m/s².", "fundamento": "Aceleração centrípeta.", "pegadinha": "Usar v em vez de v² dá 0,2.", "dica": "a = v²/R."}, "lote": 1, "origem": "banca"},
-{"id": "fis-0022", "tema": "Movimento circular", "ref": "", "enunciado": "Dobrando-se a velocidade de um veículo em uma curva de mesmo raio, a força centrípeta necessária para mantê-lo na curva também dobra.", "gabarito": "E", "mecanica": "conceito", "explicacao": {"porque": "F = m·v² ÷ R: dobrar a velocidade quadruplica a força necessária, o que explica derrapagens em curvas feitas rápido demais.", "fundamento": "Força centrípeta.", "pegadinha": "Relação quadrática tratada como linear.", "dica": "Velocidade 2× na curva: força 4×."}, "lote": 1, "origem": "banca"},
-{"id": "fis-0023", "tema": "Leis de Newton", "ref": "", "enunciado": "Segundo a primeira lei de Newton, um corpo em movimento retilíneo uniforme tende a permanecer nesse estado se a resultante das forças sobre ele for nula.", "gabarito": "C", "mecanica": "literal", "explicacao": {"porque": "É o princípio da inércia: sem força resultante, o corpo mantém repouso ou MRU.", "fundamento": "Primeira lei de Newton.", "pegadinha": "Movimento não exige força; mudar o movimento é que exige.", "dica": "Sem força resultante, nada muda."}, "lote": 1, "origem": "banca"},
-{"id": "fis-0024", "tema": "Leis de Newton", "ref": "", "enunciado": "O uso do cinto de segurança é explicado pela primeira lei de Newton, pois, em uma frenagem brusca, os ocupantes tendem a manter o movimento que tinham.", "gabarito": "C", "mecanica": "parafrase", "explicacao": {"porque": "Quando o carro freia, o corpo do ocupante tende a seguir com a mesma velocidade, por inércia. O cinto aplica a força que o desacelera.", "fundamento": "Primeira lei de Newton.", "pegadinha": "Não é o corpo que é “jogado para frente”; é o carro que para.", "dica": "Cinto vence a inércia."}, "lote": 1, "origem": "banca"},
-{"id": "fis-0025", "tema": "Leis de Newton", "ref": "", "enunciado": "Pela terceira lei de Newton, as forças de ação e reação se anulam, pois atuam sobre o mesmo corpo.", "gabarito": "E", "mecanica": "conceito", "explicacao": {"porque": "Ação e reação atuam em corpos diferentes, por isso nunca se anulam entre si.", "fundamento": "Terceira lei de Newton.", "pegadinha": "Têm mesmo módulo e direção e sentidos opostos, mas em corpos distintos.", "dica": "Ação e reação: corpos diferentes."}, "lote": 1, "origem": "banca"},
-{"id": "fis-0026", "tema": "Leis de Newton", "ref": "", "enunciado": "Uma força resultante de 2.000 N aplicada a um veículo de 1.000 kg produz aceleração de 2 m/s².", "gabarito": "C", "mecanica": "literal", "explicacao": {"porque": "a = F ÷ m = 2.000 ÷ 1.000 = 2 m/s².", "fundamento": "Segunda lei de Newton: F = m·a.", "pegadinha": "Usar a força aplicada em vez da resultante, quando houver atrito.", "dica": "F = m·a."}, "lote": 1, "origem": "banca"},
-{"id": "fis-0027", "tema": "Leis de Newton", "ref": "", "enunciado": "Massa e peso são a mesma grandeza física, ambas medidas em quilogramas.", "gabarito": "E", "mecanica": "conceito", "explicacao": {"porque": "Massa é quantidade de matéria, em kg. Peso é força (P = m·g), em newtons.", "fundamento": "Sistema Internacional de Unidades.", "pegadinha": "No cotidiano se diz “peso” querendo dizer massa.", "dica": "Massa em kg; peso em N."}, "lote": 1, "origem": "banca"},
-{"id": "fis-0028", "tema": "Leis de Newton", "ref": "", "enunciado": "Um corpo de massa 80 kg, na superfície da Terra, onde g = 10 m/s², tem peso de 80 N.", "gabarito": "E", "mecanica": "numero", "explicacao": {"porque": "P = m·g = 80 × 10 = 800 N.", "fundamento": "Força peso.", "pegadinha": "Confundir massa e peso.", "dica": "Peso = massa × 10."}, "lote": 1, "origem": "banca"},
-{"id": "fis-0029", "tema": "Atrito", "ref": "", "enunciado": "A força de atrito cinético entre os pneus e o asfalto independe do coeficiente de atrito entre as superfícies.", "gabarito": "E", "mecanica": "conceito", "explicacao": {"porque": "A força de atrito é o produto do coeficiente de atrito pela força normal: Fat = μ·N.", "fundamento": "Leis do atrito.", "pegadinha": "O atrito independe da área de contato, não do coeficiente.", "dica": "Fat = μN."}, "lote": 1, "origem": "banca"},
-{"id": "fis-0030", "tema": "Atrito", "ref": "", "enunciado": "Em uma pista molhada, a redução do coeficiente de atrito entre pneus e asfalto aumenta a distância de frenagem.", "gabarito": "C", "mecanica": "parafrase", "explicacao": {"porque": "Com menos atrito, a desaceleração máxima diminui, e o veículo precisa de mais distância para parar.", "fundamento": "Atrito e frenagem: a = μ·g.", "pegadinha": "Por isso o CTB manda o condutor regular a velocidade considerando as condições da via e as meteorológicas (art. 43).", "dica": "Menos atrito, mais metros até parar."}, "lote": 1, "origem": "banca"},
-{"id": "fis-0031", "tema": "Atrito", "ref": "", "enunciado": "Para um veículo que freia com as rodas travadas em pista horizontal, com coeficiente de atrito cinético de 0,5 e g = 10 m/s², a desaceleração é de 5 m/s².", "gabarito": "C", "mecanica": "literal", "explicacao": {"porque": "A força de atrito é a resultante: μ·m·g = m·a → a = μ·g = 0,5 × 10 = 5 m/s².", "fundamento": "Segunda lei de Newton com atrito.", "pegadinha": "A massa se cancela: a desaceleração não depende dela.", "dica": "Rodas travadas: a = μg."}, "lote": 1, "origem": "banca"},
-{"id": "fis-0032", "tema": "Energia", "ref": "", "enunciado": "A energia cinética de um veículo de 1.000 kg a 20 m/s é de 200.000 J.", "gabarito": "C", "mecanica": "literal", "explicacao": {"porque": "Ec = m·v² ÷ 2 = 1.000 × 400 ÷ 2 = 200.000 J.", "fundamento": "Energia cinética.", "pegadinha": "Esquecer de elevar a velocidade ao quadrado.", "dica": "Ec = mv²/2."}, "lote": 1, "origem": "banca"},
-{"id": "fis-0033", "tema": "Energia", "ref": "", "enunciado": "Se a velocidade de um veículo dobra, sua energia cinética também dobra.", "gabarito": "E", "mecanica": "conceito", "explicacao": {"porque": "A energia cinética depende do quadrado da velocidade: dobrar a velocidade quadruplica a energia.", "fundamento": "Ec = mv²/2.", "pegadinha": "Relação quadrática tratada como linear; explica a gravidade de colisões em alta velocidade.", "dica": "Velocidade 2×, energia 4×."}, "lote": 1, "origem": "banca"},
-{"id": "fis-0034", "tema": "Energia", "ref": "", "enunciado": "Um corpo de 10 kg elevado a 5 m de altura, com g = 10 m/s², adquire energia potencial gravitacional de 50 J.", "gabarito": "E", "mecanica": "numero", "explicacao": {"porque": "Ep = m·g·h = 10 × 10 × 5 = 500 J.", "fundamento": "Energia potencial gravitacional.", "pegadinha": "Esquecer o fator g.", "dica": "Ep = mgh."}, "lote": 1, "origem": "banca"},
-{"id": "fis-0035", "tema": "Energia", "ref": "", "enunciado": "Na ausência de forças dissipativas, a energia mecânica de um sistema se conserva.", "gabarito": "C", "mecanica": "literal", "explicacao": {"porque": "Sem atrito e resistência do ar, a soma de energia cinética e potencial permanece constante.", "fundamento": "Princípio da conservação da energia mecânica.", "pegadinha": "Em colisões inelásticas, a energia mecânica não se conserva.", "dica": "Sem atrito: Ec + Ep constante."}, "lote": 1, "origem": "banca"},
-{"id": "fis-0036", "tema": "Energia", "ref": "", "enunciado": "Um corpo abandonado a 20 m de altura, sem resistência do ar e com g = 10 m/s², chega ao solo com velocidade de 20 m/s.", "gabarito": "C", "mecanica": "literal", "explicacao": {"porque": "mgh = mv²/2 → v = √(2gh) = √400 = 20 m/s.", "fundamento": "Conservação da energia mecânica.", "pegadinha": "Coincidência numérica entre altura e velocidade, que não é regra.", "dica": "v = √(2gh)."}, "lote": 1, "origem": "banca"},
-{"id": "fis-0037", "tema": "Trabalho e potência", "ref": "", "enunciado": "O trabalho realizado pela força peso depende da trajetória percorrida pelo corpo.", "gabarito": "E", "mecanica": "conceito", "explicacao": {"porque": "O peso é força conservativa: seu trabalho depende só da diferença de altura entre os pontos inicial e final.", "fundamento": "Trabalho do peso: τ = m·g·Δh.", "pegadinha": "O trabalho do atrito, sim, depende da trajetória.", "dica": "Peso só olha a altura."}, "lote": 1, "origem": "banca"},
-{"id": "fis-0038", "tema": "Trabalho e potência", "ref": "", "enunciado": "Potência é a razão entre o trabalho realizado e o tempo gasto para realizá-lo.", "gabarito": "C", "mecanica": "literal", "explicacao": {"porque": "P = τ ÷ Δt, medida em watts (J/s).", "fundamento": "Definição de potência média.", "pegadinha": "Também vale P = F·v quando a força é paralela à velocidade.", "dica": "Potência = rapidez em fazer trabalho."}, "lote": 1, "origem": "banca"},
-{"id": "fis-0039", "tema": "Trabalho e potência", "ref": "", "enunciado": "Um motor que realiza trabalho de 6.000 J em 2 segundos desenvolve potência de 12.000 W.", "gabarito": "E", "mecanica": "numero", "explicacao": {"porque": "P = 6.000 ÷ 2 = 3.000 W.", "fundamento": "P = τ ÷ Δt.", "pegadinha": "Multiplicar em vez de dividir.", "dica": "Potência divide pelo tempo."}, "lote": 1, "origem": "banca"},
-{"id": "fis-0040", "tema": "Trabalho e potência", "ref": "", "enunciado": "Um cavalo-vapor (cv) equivale exatamente a 1.000 W.", "gabarito": "E", "mecanica": "numero", "explicacao": {"porque": "1 cv equivale a aproximadamente 735,5 W; 1 hp, a cerca de 746 W.", "fundamento": "Unidades de potência.", "pegadinha": "Confundir cv com kW.", "dica": "1 cv ≈ 735 W."}, "lote": 1, "origem": "banca"},
-{"id": "fis-0041", "tema": "Quantidade de movimento", "ref": "", "enunciado": "A quantidade de movimento de um corpo é o produto de sua massa por sua velocidade, sendo uma grandeza escalar.", "gabarito": "E", "mecanica": "conjuncao", "explicacao": {"porque": "A definição está certa, mas a quantidade de movimento é vetorial: tem a direção e o sentido da velocidade.", "fundamento": "Q = m·v (vetorial).", "pegadinha": "Primeira parte certa, segunda errada.", "dica": "Quantidade de movimento tem direção: é vetor."}, "lote": 1, "origem": "banca"},
-{"id": "fis-0042", "tema": "Quantidade de movimento", "ref": "", "enunciado": "O impulso de uma força resultante é igual à variação da quantidade de movimento do corpo.", "gabarito": "C", "mecanica": "literal", "explicacao": {"porque": "É o teorema do impulso: I = ΔQ.", "fundamento": "Teorema do impulso.", "pegadinha": "Impulso = força × tempo; por isso aumentar o tempo reduz a força.", "dica": "I = F·Δt = ΔQ."}, "lote": 1, "origem": "banca"},
-{"id": "fis-0043", "tema": "Quantidade de movimento", "ref": "", "enunciado": "O air bag reduz a força média sobre o ocupante ao aumentar o tempo de interação na colisão, embora a variação da quantidade de movimento seja a mesma.", "gabarito": "C", "mecanica": "parafrase", "explicacao": {"porque": "Com o mesmo ΔQ, um Δt maior exige uma força média menor (F = ΔQ ÷ Δt).", "fundamento": "Teorema do impulso.", "pegadinha": "O air bag não reduz a variação de velocidade; reduz a força.", "dica": "Mais tempo de parada, menos força."}, "lote": 1, "origem": "banca"},
-{"id": "fis-0044", "tema": "Colisões", "ref": "", "enunciado": "Em uma colisão perfeitamente inelástica, os corpos seguem juntos após o choque, e a energia cinética total do sistema se conserva.", "gabarito": "E", "mecanica": "conjuncao", "explicacao": {"porque": "Os corpos seguem juntos, mas há perda máxima de energia cinética, convertida em deformação, calor e som. O que se conserva é a quantidade de movimento.", "fundamento": "Colisões em sistemas isolados.", "pegadinha": "Conservação aplicada onde não vale, armadilha recorrente da banca.", "dica": "Inelástica: momento sim, energia cinética não."}, "lote": 1, "origem": "banca"},
-{"id": "fis-0045", "tema": "Colisões", "ref": "", "enunciado": "Em qualquer colisão de um sistema isolado, a quantidade de movimento total se conserva.", "gabarito": "C", "mecanica": "absoluto", "explicacao": {"porque": "Sem forças externas resultantes, a quantidade de movimento total não muda, seja a colisão elástica ou inelástica.", "fundamento": "Conservação da quantidade de movimento.", "pegadinha": "“Qualquer” está correto para o momento; para a energia cinética, não.", "dica": "Sistema isolado: momento sempre se conserva."}, "lote": 1, "origem": "banca"},
-{"id": "fis-0046", "tema": "Colisões", "ref": "", "texto": "Um carro de 1.000 kg a 20 m/s colide com outro carro de 1.000 kg que estava parado. Após a colisão, os dois veículos seguem juntos, e o sistema pode ser considerado isolado durante o choque.", "enunciado": "Imediatamente após a colisão, o conjunto se move a 10 m/s.", "gabarito": "C", "mecanica": "literal", "explicacao": {"porque": "Q antes = 1.000 × 20 = 20.000 kg·m/s. Depois: 2.000 × v = 20.000 → v = 10 m/s.", "fundamento": "Conservação da quantidade de movimento.", "pegadinha": "Massa dobra, velocidade cai pela metade.", "dica": "Q antes = Q depois."}, "lote": 1, "origem": "banca"},
-{"id": "fis-0047", "tema": "Colisões", "ref": "", "texto": "Um carro de 1.000 kg a 20 m/s colide com outro carro de 1.000 kg que estava parado. Após a colisão, os dois veículos seguem juntos, e o sistema pode ser considerado isolado durante o choque.", "enunciado": "A energia cinética do sistema após a colisão corresponde à metade da energia cinética antes da colisão.", "gabarito": "C", "mecanica": "literal", "explicacao": {"porque": "Antes: 1.000 × 20² ÷ 2 = 200.000 J. Depois: 2.000 × 10² ÷ 2 = 100.000 J, exatamente a metade.", "fundamento": "Energia cinética em colisão inelástica.", "pegadinha": "A outra metade virou deformação, calor e som.", "dica": "Choque e grudou: perdeu energia."}, "lote": 1, "origem": "banca"},
-{"id": "fis-0048", "tema": "Colisões", "ref": "", "texto": "Um carro de 1.000 kg a 20 m/s colide com outro carro de 1.000 kg que estava parado. Após a colisão, os dois veículos seguem juntos, e o sistema pode ser considerado isolado durante o choque.", "enunciado": "Como o sistema é isolado, não houve perda de energia cinética na colisão.", "gabarito": "E", "mecanica": "causa", "explicacao": {"porque": "Sistema isolado garante a conservação da quantidade de movimento, não da energia cinética. Na colisão inelástica, metade da energia se perdeu.", "fundamento": "Colisões.", "pegadinha": "Justificativa verdadeira com conclusão falsa.", "dica": "Isolado conserva momento, não necessariamente energia."}, "lote": 1, "origem": "banca"},
-{"id": "fis-0049", "tema": "Vetores", "ref": "", "enunciado": "Duas forças perpendiculares entre si, de 30 N e 40 N, têm resultante de 70 N.", "gabarito": "E", "mecanica": "conceito", "explicacao": {"porque": "Forças perpendiculares se somam por Pitágoras: √(30² + 40²) = √2.500 = 50 N.", "fundamento": "Soma vetorial.", "pegadinha": "70 N só se as forças tivessem mesma direção e sentido.", "dica": "Perpendiculares: Pitágoras."}, "lote": 1, "origem": "banca"},
-{"id": "fis-0050", "tema": "Vetores", "ref": "", "enunciado": "A velocidade escalar média de um percurso pode ser diferente do módulo da velocidade vetorial média, pois esta considera o deslocamento, e não a distância percorrida.", "gabarito": "C", "mecanica": "parafrase", "explicacao": {"porque": "Em uma volta completa numa pista circular, a velocidade escalar média é positiva, mas a vetorial média é zero, porque o deslocamento é nulo.", "fundamento": "Cinemática vetorial.", "pegadinha": "Distância percorrida e deslocamento só coincidem em trajetória reta sem inversão.", "dica": "Escalar usa distância; vetorial usa deslocamento."}, "lote": 1, "origem": "banca"},
-{"id": "fis-0051", "tema": "Cinemática escalar", "ref": "", "enunciado": "Uma velocidade de 72 km/h corresponde a 20 m/s.", "gabarito": "C", "mecanica": "limiar", "explicacao": {"porque": "72 ÷ 3,6 = 20 m/s.", "fundamento": "Conversão: km/h ÷ 3,6 = m/s.", "pegadinha": "Na conversão inversa, multiplica-se por 3,6.", "dica": "km/h para m/s: divida por 3,6."}, "lote": 2, "origem": "banca"},
-{"id": "fis-0052", "tema": "Cinemática escalar", "ref": "", "enunciado": "Uma velocidade de 108 km/h corresponde a 25 m/s.", "gabarito": "E", "mecanica": "numero", "explicacao": {"porque": "108 ÷ 3,6 = 30 m/s.", "fundamento": "Conversão de unidades.", "pegadinha": "Número próximo para testar a conta.", "dica": "108 km/h = 30 m/s."}, "lote": 2, "origem": "banca"},
-{"id": "fis-0053", "tema": "Cinemática escalar", "ref": "", "enunciado": "Um carro a 20 m/s que freia com desaceleração constante de 5 m/s² percorre 40 m até parar.", "gabarito": "C", "mecanica": "limiar", "explicacao": {"porque": "Torricelli: 0 = 20² − 2 × 5 × d, então d = 400 ÷ 10 = 40 m.", "fundamento": "Equação de Torricelli: v² = v₀² + 2aΔs.", "pegadinha": "Sem o tempo no enunciado, Torricelli resolve direto.", "dica": "Sem tempo: Torricelli."}, "lote": 2, "origem": "banca"},
-{"id": "fis-0054", "tema": "Cinemática escalar", "ref": "", "enunciado": "Um carro a 20 m/s que freia com desaceleração constante de 5 m/s² leva 5 s para parar.", "gabarito": "E", "mecanica": "numero", "explicacao": {"porque": "t = 20 ÷ 5 = 4 s.", "fundamento": "v = v₀ + at.", "pegadinha": "Quem confunde com a distância erra.", "dica": "Tempo de parada = velocidade ÷ desaceleração."}, "lote": 2, "origem": "banca"},
-{"id": "fis-0055", "tema": "Cinemática escalar", "ref": "", "enunciado": "Mantida a mesma desaceleração, dobrar a velocidade inicial de um veículo quadruplica a distância de frenagem.", "gabarito": "C", "mecanica": "literal", "explicacao": {"porque": "A distância é proporcional ao quadrado da velocidade: d = v² ÷ 2a.", "fundamento": "Equação de Torricelli.", "pegadinha": "Intuitivamente, parece que dobraria.", "dica": "Velocidade em dobro: frenagem em quádruplo."}, "lote": 2, "origem": "banca"},
-{"id": "fis-0056", "tema": "Cinemática escalar", "ref": "", "enunciado": "Durante 1 s de tempo de reação, um motorista a 30 m/s percorre 15 m antes de começar a frear.", "gabarito": "E", "mecanica": "numero", "explicacao": {"porque": "No tempo de reação, o veículo segue em velocidade constante: 30 × 1 = 30 m.", "fundamento": "Movimento uniforme: d = v × t.", "pegadinha": "A banca divide por dois sem motivo.", "dica": "Reação: o carro ainda não freou."}, "lote": 2, "origem": "banca"},
-{"id": "fis-0057", "tema": "Movimento relativo", "ref": "", "enunciado": "Um carro a 25 m/s está 100 m atrás de outro que segue no mesmo sentido a 20 m/s. Mantidas as velocidades, ele o alcança em 20 s.", "gabarito": "C", "mecanica": "limiar", "explicacao": {"porque": "Velocidade relativa: 25 − 20 = 5 m/s. Tempo: 100 ÷ 5 = 20 s.", "fundamento": "Movimento relativo.", "pegadinha": "No mesmo sentido, subtraem-se as velocidades.", "dica": "Mesmo sentido: diferença das velocidades."}, "lote": 2, "origem": "banca"},
-{"id": "fis-0058", "tema": "Movimento relativo", "ref": "", "enunciado": "Dois veículos separados por 1.000 m seguem em sentidos opostos, um em direção ao outro, a 20 m/s e 30 m/s. Eles se encontram após 50 s.", "gabarito": "E", "mecanica": "numero", "explicacao": {"porque": "Velocidade relativa: 20 + 30 = 50 m/s. Tempo: 1.000 ÷ 50 = 20 s.", "fundamento": "Movimento relativo.", "pegadinha": "50 é a velocidade relativa, não o tempo.", "dica": "Sentidos opostos: soma das velocidades."}, "lote": 2, "origem": "banca"},
-{"id": "fis-0059", "tema": "Vetores", "ref": "", "enunciado": "Uma força de 10 N inclinada 60° em relação à horizontal tem componente horizontal de 5 N.", "gabarito": "C", "mecanica": "limiar", "explicacao": {"porque": "Fx = F × cos 60° = 10 × 0,5 = 5 N.", "fundamento": "Decomposição de vetores.", "pegadinha": "Usar o seno daria cerca de 8,7 N.", "dica": "Horizontal: cosseno do ângulo com a horizontal."}, "lote": 2, "origem": "banca"},
-{"id": "fis-0060", "tema": "Vetores", "ref": "", "enunciado": "Duas forças de 6 N e 8 N, de mesma direção e sentidos opostos, têm resultante de 14 N.", "gabarito": "E", "mecanica": "conceito", "explicacao": {"porque": "Em sentidos opostos, os módulos se subtraem: 8 − 6 = 2 N.", "fundamento": "Soma de vetores colineares.", "pegadinha": "14 N seria a resultante com mesmo sentido.", "dica": "Opostas: subtraia."}, "lote": 2, "origem": "banca"},
-{"id": "fis-0061", "tema": "Vetores", "ref": "", "enunciado": "Energia e massa são grandezas escalares, enquanto força e aceleração são grandezas vetoriais.", "gabarito": "C", "mecanica": "literal", "explicacao": {"porque": "Grandezas vetoriais precisam de módulo, direção e sentido.", "fundamento": "Grandezas escalares e vetoriais.", "pegadinha": "A banca costuma classificar energia como vetorial.", "dica": "Tem direção e sentido? Vetorial."}, "lote": 2, "origem": "banca"},
-{"id": "fis-0062", "tema": "Leis de Newton", "ref": "", "enunciado": "Para acelerar um carro de 1.000 kg a 2 m/s², é necessária uma força resultante de 2.000 N.", "gabarito": "C", "mecanica": "limiar", "explicacao": {"porque": "F = m × a = 1.000 × 2 = 2.000 N.", "fundamento": "Segunda lei de Newton.", "pegadinha": "É a força resultante, não a força do motor.", "dica": "F = m × a."}, "lote": 2, "origem": "banca"},
-{"id": "fis-0063", "tema": "Leis de Newton", "ref": "", "enunciado": "As forças de ação e reação se anulam porque atuam no mesmo corpo.", "gabarito": "E", "mecanica": "causa", "explicacao": {"porque": "Ação e reação atuam em corpos diferentes, por isso não se anulam.", "fundamento": "Terceira lei de Newton.", "pegadinha": "Têm mesmo módulo e sentidos opostos, mas estão em corpos distintos.", "dica": "Ação e reação: corpos diferentes."}, "lote": 2, "origem": "banca"},
-{"id": "fis-0064", "tema": "Leis de Newton", "ref": "", "enunciado": "Quando o veículo freia bruscamente, o passageiro sem cinto tende a continuar em movimento para a frente, por inércia.", "gabarito": "C", "mecanica": "literal", "explicacao": {"porque": "É a primeira lei de Newton; o cinto aplica a força que muda o estado de movimento do passageiro.", "fundamento": "Primeira lei de Newton.", "pegadinha": "Não existe força empurrando o passageiro para a frente.", "dica": "Inércia: o corpo mantém o movimento."}, "lote": 2, "origem": "banca"},
-{"id": "fis-0065", "tema": "Leis de Newton", "ref": "", "enunciado": "Um corpo em movimento retilíneo uniforme tem força resultante não nula na direção do movimento.", "gabarito": "E", "mecanica": "conceito", "explicacao": {"porque": "No MRU, a velocidade é constante e a força resultante é nula.", "fundamento": "Primeira lei de Newton.", "pegadinha": "Movimento não exige força resultante.", "dica": "MRU: resultante zero."}, "lote": 2, "origem": "banca"},
-{"id": "fis-0066", "tema": "Leis de Newton", "ref": "", "enunciado": "Um agente de 80 kg tem peso de 800 N. Considere g = 10 m/s² e despreze a resistência do ar.", "gabarito": "C", "mecanica": "limiar", "explicacao": {"porque": "P = m × g = 80 × 10 = 800 N.", "fundamento": "Força peso.", "pegadinha": "Massa (kg) e peso (N) são grandezas diferentes.", "dica": "Peso = massa × g."}, "lote": 2, "origem": "banca"},
-{"id": "fis-0067", "tema": "Atrito e plano inclinado", "ref": "", "enunciado": "Um bloco de 10 kg está em repouso sobre uma rampa inclinada de 30°. A força de atrito sobre ele vale 50 N. Considere g = 10 m/s² e despreze a resistência do ar.", "gabarito": "C", "mecanica": "limiar", "explicacao": {"porque": "Em repouso, o atrito equilibra a componente do peso paralela à rampa: m × g × sen 30° = 100 × 0,5 = 50 N.", "fundamento": "Plano inclinado.", "pegadinha": "Use o seno para a componente paralela.", "dica": "Paralela à rampa: m·g·sen θ."}, "lote": 2, "origem": "banca"},
-{"id": "fis-0068", "tema": "Atrito e plano inclinado", "ref": "", "enunciado": "Um bloco de 10 kg está em repouso sobre uma rampa inclinada de 30°. A força normal que a rampa exerce sobre ele vale 100 N. Considere g = 10 m/s² e despreze a resistência do ar.", "gabarito": "E", "mecanica": "numero", "explicacao": {"porque": "A normal equilibra a componente perpendicular: m × g × cos 30° ≈ 100 × 0,87 ≈ 87 N.", "fundamento": "Plano inclinado.", "pegadinha": "No plano inclinado, a normal é menor que o peso.", "dica": "Perpendicular à rampa: m·g·cos θ."}, "lote": 2, "origem": "banca"},
-{"id": "fis-0069", "tema": "Atrito e plano inclinado", "ref": "", "enunciado": "Um bloco de 20 kg desliza sobre superfície horizontal com coeficiente de atrito cinético 0,3. A força de atrito tem módulo de 60 N. Considere g = 10 m/s² e despreze a resistência do ar.", "gabarito": "C", "mecanica": "limiar", "explicacao": {"porque": "N = 20 × 10 = 200 N; Fat = 0,3 × 200 = 60 N.", "fundamento": "Atrito cinético: Fat = μ × N.", "pegadinha": "Na horizontal, a normal é igual ao peso.", "dica": "Atrito = μ × normal."}, "lote": 2, "origem": "banca"},
-{"id": "fis-0070", "tema": "Atrito e plano inclinado", "ref": "", "enunciado": "No modelo usual de atrito, a força de atrito cinético depende da área de contato entre as superfícies.", "gabarito": "E", "mecanica": "conceito", "explicacao": {"porque": "No modelo clássico, o atrito depende do coeficiente e da força normal, não da área de contato.", "fundamento": "Leis do atrito.", "pegadinha": "A intuição sugere que mais área daria mais atrito.", "dica": "Atrito: μ e normal, não área."}, "lote": 2, "origem": "banca"},
-{"id": "fis-0071", "tema": "Movimento circular", "ref": "", "enunciado": "Um carro de 1.000 kg faz uma curva de raio 100 m a 20 m/s. A força centrípeta necessária vale 4.000 N.", "gabarito": "C", "mecanica": "limiar", "explicacao": {"porque": "Fc = m × v² ÷ R = 1.000 × 400 ÷ 100 = 4.000 N.", "fundamento": "Força centrípeta.", "pegadinha": "Eleve a velocidade ao quadrado.", "dica": "Fc = m·v²/R."}, "lote": 2, "origem": "banca"},
-{"id": "fis-0072", "tema": "Movimento circular", "ref": "", "enunciado": "Se um carro dobrar a velocidade na mesma curva, a força centrípeta necessária também dobra.", "gabarito": "E", "mecanica": "conceito", "explicacao": {"porque": "A força centrípeta é proporcional ao quadrado da velocidade: dobrar a velocidade quadruplica a força.", "fundamento": "Força centrípeta.", "pegadinha": "Relação quadrática tratada como linear.", "dica": "Velocidade em dobro: força em quádruplo."}, "lote": 2, "origem": "banca"},
-{"id": "fis-0073", "tema": "Movimento circular", "ref": "", "enunciado": "Em uma curva plana, sem inclinação, a força de atrito lateral entre os pneus e a pista faz o papel de força centrípeta.", "gabarito": "C", "mecanica": "literal", "explicacao": {"porque": "Sem atrito suficiente, o carro sai pela tangente.", "fundamento": "Dinâmica do movimento circular.", "pegadinha": "Força centrípeta não é uma força a mais; é o papel de uma força existente.", "dica": "Curva plana: o atrito segura o carro."}, "lote": 2, "origem": "banca"},
-{"id": "fis-0074", "tema": "Movimento circular", "ref": "", "enunciado": "Uma roda que dá 120 voltas por minuto tem frequência de 120 Hz.", "gabarito": "E", "mecanica": "numero", "explicacao": {"porque": "120 voltas por minuto = 2 voltas por segundo = 2 Hz.", "fundamento": "Frequência: voltas por segundo.", "pegadinha": "Hertz é por segundo, não por minuto.", "dica": "rpm ÷ 60 = Hz."}, "lote": 2, "origem": "banca"},
-{"id": "fis-0075", "tema": "Movimento circular", "ref": "", "enunciado": "Um ponto da borda de uma roda de raio 0,5 m que gira a 10 rad/s tem velocidade linear de 5 m/s.", "gabarito": "C", "mecanica": "limiar", "explicacao": {"porque": "v = ω × R = 10 × 0,5 = 5 m/s.", "fundamento": "Relação entre velocidade angular e linear.", "pegadinha": "Use o raio, não o diâmetro.", "dica": "v = ω·R."}, "lote": 2, "origem": "banca"},
-{"id": "fis-0076", "tema": "Trabalho e potência", "ref": "", "enunciado": "Um veículo que se move a 20 m/s com força de tração de 2.000 N desenvolve potência de 4 kW.", "gabarito": "E", "mecanica": "numero", "explicacao": {"porque": "P = F × v = 2.000 × 20 = 40.000 W = 40 kW.", "fundamento": "Potência: P = F × v.", "pegadinha": "Erro de uma casa decimal.", "dica": "Potência = força × velocidade."}, "lote": 2, "origem": "banca"},
-{"id": "fis-0077", "tema": "Energia", "ref": "", "enunciado": "Um corpo de 2 kg a 5 m de altura tem energia potencial gravitacional de 100 J em relação ao solo. Considere g = 10 m/s² e despreze a resistência do ar.", "gabarito": "C", "mecanica": "limiar", "explicacao": {"porque": "Ep = m × g × h = 2 × 10 × 5 = 100 J.", "fundamento": "Energia potencial gravitacional.", "pegadinha": "A referência é o solo.", "dica": "Ep = m·g·h."}, "lote": 2, "origem": "banca"},
-{"id": "fis-0078", "tema": "Energia", "ref": "", "enunciado": "Um objeto solto do repouso de 20 m de altura atinge o solo a 10 m/s. Considere g = 10 m/s² e despreze a resistência do ar.", "gabarito": "E", "mecanica": "numero", "explicacao": {"porque": "Pela conservação da energia: v = √(2 × g × h) = √400 = 20 m/s.", "fundamento": "Conservação da energia mecânica.", "pegadinha": "10 m/s seria a velocidade após 1 s de queda.", "dica": "Queda livre: v = √(2gh)."}, "lote": 2, "origem": "banca"},
-{"id": "fis-0079", "tema": "Trabalho e potência", "ref": "", "enunciado": "Para frear um carro de 1.000 kg de 20 m/s até parar, a força de atrito realiza trabalho de módulo 200 kJ.", "gabarito": "C", "mecanica": "limiar", "explicacao": {"porque": "Pelo teorema da energia cinética, o trabalho é igual à variação: de 200.000 J a zero.", "fundamento": "Teorema da energia cinética.", "pegadinha": "O trabalho é negativo; o item fala em módulo.", "dica": "Trabalho = variação da energia cinética."}, "lote": 2, "origem": "banca"},
-{"id": "fis-0080", "tema": "Trabalho e potência", "ref": "", "enunciado": "Um motor que ergue uma carga de 500 kg a 10 m de altura em 10 s, com velocidade constante, desenvolve potência de 500 W. Considere g = 10 m/s² e despreze a resistência do ar.", "gabarito": "E", "mecanica": "numero", "explicacao": {"porque": "Trabalho: 500 × 10 × 10 = 50.000 J. Potência: 50.000 ÷ 10 = 5.000 W.", "fundamento": "Potência: P = W ÷ t.", "pegadinha": "A banca esqueceu o g na conta.", "dica": "Potência = trabalho ÷ tempo."}, "lote": 2, "origem": "banca"},
-{"id": "fis-0081", "tema": "Trabalho e potência", "ref": "", "enunciado": "O trabalho da força peso em um deslocamento horizontal é nulo.", "gabarito": "C", "mecanica": "literal", "explicacao": {"porque": "O peso é perpendicular ao deslocamento horizontal, e cos 90° = 0.", "fundamento": "Trabalho de uma força: W = F × d × cos θ.", "pegadinha": "Força existir não significa realizar trabalho.", "dica": "Força perpendicular ao movimento não trabalha."}, "lote": 2, "origem": "banca"},
-{"id": "fis-0082", "tema": "Energia", "ref": "", "enunciado": "A energia mecânica de um corpo se conserva mesmo na presença de atrito.", "gabarito": "E", "mecanica": "condicao", "explicacao": {"porque": "O atrito dissipa energia mecânica, em geral em calor.", "fundamento": "Conservação da energia mecânica.", "pegadinha": "A energia total se conserva; a mecânica, não.", "dica": "Com atrito, a energia mecânica diminui."}, "lote": 2, "origem": "banca"},
-{"id": "fis-0083", "tema": "Quantidade de movimento", "ref": "", "enunciado": "Um veículo de 1.500 kg a 20 m/s tem quantidade de movimento de 30.000 kg·m/s.", "gabarito": "C", "mecanica": "limiar", "explicacao": {"porque": "Q = m × v = 1.500 × 20 = 30.000 kg·m/s.", "fundamento": "Quantidade de movimento.", "pegadinha": "Não confunda com energia cinética.", "dica": "Q = m·v."}, "lote": 2, "origem": "banca"},
-{"id": "fis-0084", "tema": "Quantidade de movimento", "ref": "", "enunciado": "Uma força constante de 500 N aplicada durante 4 s produz impulso de 125 N·s.", "gabarito": "E", "mecanica": "numero", "explicacao": {"porque": "I = F × Δt = 500 × 4 = 2.000 N·s.", "fundamento": "Impulso.", "pegadinha": "A banca dividiu em vez de multiplicar.", "dica": "Impulso = força × tempo."}, "lote": 2, "origem": "banca"},
-{"id": "fis-0085", "tema": "Energia", "ref": "", "enunciado": "Uma mola de constante elástica 200 N/m, comprimida 0,1 m, armazena energia potencial elástica de 1 J.", "gabarito": "C", "mecanica": "limiar", "explicacao": {"porque": "Ee = k × x² ÷ 2 = 200 × 0,01 ÷ 2 = 1 J.", "fundamento": "Energia potencial elástica.", "pegadinha": "Eleve a deformação ao quadrado.", "dica": "Ee = k·x²/2."}, "lote": 2, "origem": "banca"},
-{"id": "fis-0086", "tema": "Colisões", "ref": "", "enunciado": "Um carro de 1.000 kg a 20 m/s colide com outro de 1.000 kg parado, e os dois seguem juntos. Logo após a colisão, a velocidade do conjunto é de 15 m/s.", "gabarito": "E", "mecanica": "numero", "explicacao": {"porque": "Conservação da quantidade de movimento: 1.000 × 20 = 2.000 × v, então v = 10 m/s.", "fundamento": "Colisão perfeitamente inelástica.", "pegadinha": "A massa dobra e a velocidade cai à metade.", "dica": "Grudaram: Q se conserva."}, "lote": 2, "origem": "banca"},
-{"id": "fis-0087", "tema": "Colisões", "ref": "", "enunciado": "Um carro de 1.000 kg a 20 m/s colide com outro de 1.000 kg parado, e os dois seguem juntos. Nessa colisão, metade da energia cinética inicial é dissipada.", "gabarito": "C", "mecanica": "limiar", "explicacao": {"porque": "Antes: 200.000 J. Depois: 2.000 × 10² ÷ 2 = 100.000 J. Perdeu-se metade.", "fundamento": "Colisão perfeitamente inelástica.", "pegadinha": "Q se conserva; a energia cinética, não.", "dica": "Inelástica: perde energia cinética."}, "lote": 2, "origem": "banca"},
-{"id": "fis-0088", "tema": "Colisões", "ref": "", "enunciado": "Na colisão perfeitamente elástica, a quantidade de movimento se conserva, mas a energia cinética não.", "gabarito": "E", "mecanica": "conjuncao", "explicacao": {"porque": "Na colisão perfeitamente elástica, as duas se conservam.", "fundamento": "Tipos de colisão.", "pegadinha": "A primeira parte é verdadeira; a segunda, falsa.", "dica": "Elástica: conserva Q e energia cinética."}, "lote": 2, "origem": "banca"},
-{"id": "fis-0089", "tema": "Colisões", "ref": "", "enunciado": "O coeficiente de restituição vale 1 na colisão perfeitamente elástica e 0 na perfeitamente inelástica.", "gabarito": "C", "mecanica": "literal", "explicacao": {"porque": "Valores intermediários indicam colisão parcialmente elástica.", "fundamento": "Coeficiente de restituição.", "pegadinha": "A banca costuma inverter os extremos.", "dica": "e = 1: elástica. e = 0: grudam."}, "lote": 2, "origem": "banca"},
-{"id": "fis-0090", "tema": "Leis de Newton", "ref": "", "enunciado": "Uma mola de constante elástica 200 N/m, distendida 0,1 m, exerce força de 2 N.", "gabarito": "E", "mecanica": "numero", "explicacao": {"porque": "Pela lei de Hooke, F = k × x = 200 × 0,1 = 20 N.", "fundamento": "Lei de Hooke.", "pegadinha": "Aqui a deformação não vai ao quadrado.", "dica": "Força elástica: F = k·x."}, "lote": 2, "origem": "banca"},
-{"id": "fis-0091", "tema": "Lançamentos", "ref": "", "enunciado": "Um objeto lançado horizontalmente de 5 m de altura leva 1 s para atingir o solo, qualquer que seja sua velocidade horizontal. Considere g = 10 m/s² e despreze a resistência do ar.", "gabarito": "C", "mecanica": "limiar", "explicacao": {"porque": "h = g × t² ÷ 2: 5 = 5t², então t = 1 s. O tempo de queda depende só da altura.", "fundamento": "Lançamento horizontal.", "pegadinha": "Velocidade horizontal maior aumenta o alcance, não o tempo.", "dica": "Tempo de queda: só a altura importa."}, "lote": 2, "origem": "banca"},
-{"id": "fis-0092", "tema": "Lançamentos", "ref": "", "enunciado": "Um corpo lançado verticalmente para cima a 30 m/s atinge a altura máxima de 90 m. Considere g = 10 m/s² e despreze a resistência do ar.", "gabarito": "E", "mecanica": "numero", "explicacao": {"porque": "h = v₀² ÷ 2g = 900 ÷ 20 = 45 m.", "fundamento": "Lançamento vertical.", "pegadinha": "Quem esquece o 2 do denominador chega a 90.", "dica": "Altura máxima: v₀²/2g."}, "lote": 2, "origem": "banca"},
-{"id": "fis-0093", "tema": "Lançamentos", "ref": "", "enunciado": "No ponto mais alto de um lançamento vertical para cima, a velocidade do corpo é nula, e sua aceleração é igual à da gravidade.", "gabarito": "C", "mecanica": "literal", "explicacao": {"porque": "A aceleração da gravidade não se anula em nenhum ponto da trajetória.", "fundamento": "Lançamento vertical.", "pegadinha": "Velocidade nula não significa aceleração nula.", "dica": "No topo: v = 0, a = g."}, "lote": 2, "origem": "banca"},
-{"id": "fis-0094", "tema": "Queda livre", "ref": "", "enunciado": "Um objeto solto do repouso de 80 m de altura atinge o solo em 8 s. Considere g = 10 m/s² e despreze a resistência do ar.", "gabarito": "E", "mecanica": "numero", "explicacao": {"porque": "h = g × t² ÷ 2: 80 = 5t², t² = 16, t = 4 s.", "fundamento": "Queda livre.", "pegadinha": "Quem esquece o ÷ 2 erra a conta.", "dica": "Queda: h = 5t² com g = 10."}, "lote": 2, "origem": "banca"},
-{"id": "fis-0095", "tema": "Gráficos do movimento", "ref": "", "enunciado": "No gráfico velocidade × tempo, a área sob a curva representa o deslocamento.", "gabarito": "C", "mecanica": "literal", "explicacao": {"porque": "É uma propriedade gráfica muito cobrada.", "fundamento": "Gráficos do movimento.", "pegadinha": "A inclinação desse gráfico é a aceleração.", "dica": "v × t: área = deslocamento."}, "lote": 2, "origem": "banca"},
-{"id": "fis-0096", "tema": "Gráficos do movimento", "ref": "", "enunciado": "No gráfico posição × tempo, a inclinação da reta representa a aceleração.", "gabarito": "E", "mecanica": "conceito", "explicacao": {"porque": "A inclinação do gráfico posição × tempo representa a velocidade.", "fundamento": "Gráficos do movimento.", "pegadinha": "A banca troca as grandezas entre gráficos.", "dica": "s × t: inclinação = velocidade."}, "lote": 2, "origem": "banca"},
-{"id": "fis-0097", "tema": "Cinemática escalar", "ref": "", "enunciado": "Um veículo que percorre 120 km em 1 h 30 min tem velocidade média de 80 km/h.", "gabarito": "C", "mecanica": "limiar", "explicacao": {"porque": "120 ÷ 1,5 = 80 km/h.", "fundamento": "Velocidade média.", "pegadinha": "1 h 30 min = 1,5 h, não 1,3 h.", "dica": "Converta minutos em fração de hora."}, "lote": 2, "origem": "banca"},
-{"id": "fis-0098", "tema": "Cinemática escalar", "ref": "", "enunciado": "Um carro percorre 60 km a 60 km/h e, em seguida, mais 60 km a 120 km/h. Sua velocidade média no percurso total é de 90 km/h.", "gabarito": "E", "mecanica": "numero", "explicacao": {"porque": "Tempo total: 1 h + 0,5 h = 1,5 h. Velocidade média: 120 ÷ 1,5 = 80 km/h.", "fundamento": "Velocidade média = distância total ÷ tempo total.", "pegadinha": "90 é a média das velocidades, que não vale aqui.", "dica": "Nunca tire a média das velocidades."}, "lote": 2, "origem": "banca"},
-{"id": "fis-0099", "tema": "Cinemática escalar", "ref": "", "enunciado": "Um veículo que parte do repouso com aceleração constante de 2 m/s² percorre 100 m em 10 s.", "gabarito": "C", "mecanica": "limiar", "explicacao": {"porque": "s = a × t² ÷ 2 = 2 × 100 ÷ 2 = 100 m.", "fundamento": "Movimento uniformemente variado.", "pegadinha": "Partindo do repouso, não há termo v₀t.", "dica": "Do repouso: s = a·t²/2."}, "lote": 2, "origem": "banca"},
-{"id": "fis-0100", "tema": "Cinemática escalar", "ref": "", "enunciado": "Um veículo que parte do repouso com aceleração constante de 2 m/s² atinge 72 km/h após 5 s.", "gabarito": "E", "mecanica": "numero", "explicacao": {"porque": "Após 5 s, v = 2 × 5 = 10 m/s = 36 km/h. Para chegar a 72 km/h (20 m/s), são necessários 10 s.", "fundamento": "v = v₀ + at; conversão de unidades.", "pegadinha": "A banca mistura m/s e km/h.", "dica": "Converta antes de comparar."}, "lote": 2, "origem": "banca"}
+  {
+    "id": "fis-0001",
+    "tema": "Cinemática escalar: frenagem e distância de parada",
+    "ref": "",
+    "texto": "Um veículo trafega a 108 km/h (30 m/s) em pista reta. Ao avistar um obstáculo, o condutor aciona os freios, e o veículo passa a sofrer desaceleração constante de 6 m/s² até parar.",
+    "enunciado": "O veículo para 5 segundos após o início da frenagem.",
+    "gabarito": "C",
+    "mecanica": "literal",
+    "explicacao": {
+      "porque": "v = v₀ − a·t → 0 = 30 − 6t → t = 5 s.",
+      "fundamento": "Função horária da velocidade no MRUV.",
+      "pegadinha": "Use a velocidade em m/s, não em km/h.",
+      "dica": "Tempo de parada = v₀ ÷ a."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "fis-0002",
+    "tema": "Cinemática escalar: frenagem e distância de parada",
+    "ref": "",
+    "texto": "Um veículo trafega a 108 km/h (30 m/s) em pista reta. Ao avistar um obstáculo, o condutor aciona os freios, e o veículo passa a sofrer desaceleração constante de 6 m/s² até parar.",
+    "enunciado": "A distância percorrida desde o início da frenagem até a parada é superior a 80 metros.",
+    "gabarito": "E",
+    "mecanica": "limiar",
+    "explicacao": {
+      "porque": "Por Torricelli: 0 = 30² − 2·6·d → d = 900 ÷ 12 = 75 m, abaixo de 80 m.",
+      "fundamento": "Equação de Torricelli: v² = v₀² − 2·a·d.",
+      "pegadinha": "O resultado fica perto do limiar para obrigar a conta.",
+      "dica": "Distância de frenagem = v₀² ÷ 2a."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "fis-0003",
+    "tema": "Cinemática escalar: frenagem e distância de parada",
+    "ref": "",
+    "texto": "Um veículo trafega a 108 km/h (30 m/s) em pista reta. Ao avistar um obstáculo, o condutor aciona os freios, e o veículo passa a sofrer desaceleração constante de 6 m/s² até parar.",
+    "enunciado": "Se a velocidade inicial fosse o dobro, mantida a mesma desaceleração, a distância de frenagem também dobraria.",
+    "gabarito": "E",
+    "mecanica": "conceito",
+    "explicacao": {
+      "porque": "A distância de frenagem é proporcional ao quadrado da velocidade: dobrar a velocidade quadruplica a distância.",
+      "fundamento": "d = v₀² ÷ 2a.",
+      "pegadinha": "Tratar como proporcional uma relação quadrática. É a base física dos limites de velocidade.",
+      "dica": "Velocidade 2×, frenagem 4×."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "fis-0004",
+    "tema": "Cinemática escalar: frenagem e distância de parada",
+    "ref": "",
+    "texto": "Um veículo trafega a 108 km/h (30 m/s) em pista reta. Ao avistar um obstáculo, o condutor aciona os freios, e o veículo passa a sofrer desaceleração constante de 6 m/s² até parar.",
+    "enunciado": "Considerando um tempo de reação de 1 segundo antes de o condutor acionar os freios, a distância total percorrida desde que ele avista o obstáculo até a parada é de 105 metros.",
+    "gabarito": "C",
+    "mecanica": "literal",
+    "explicacao": {
+      "porque": "Durante a reação, o veículo anda 30 m/s × 1 s = 30 m. Somados aos 75 m de frenagem, dá 105 m.",
+      "fundamento": "Distância de parada = distância de reação + distância de frenagem.",
+      "pegadinha": "Esquecer a parte percorrida em velocidade constante durante a reação.",
+      "dica": "Parada = reação + frenagem."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "fis-0005",
+    "tema": "Cinemática escalar: velocidade média",
+    "ref": "",
+    "texto": "Uma viatura percorre 150 km em 1 hora e 30 minutos, com velocidade constante.",
+    "enunciado": "A velocidade da viatura é de 100 km/h.",
+    "gabarito": "C",
+    "mecanica": "literal",
+    "explicacao": {
+      "porque": "1 h 30 min = 1,5 h; v = 150 ÷ 1,5 = 100 km/h.",
+      "fundamento": "Velocidade média = distância ÷ tempo.",
+      "pegadinha": "Usar 1,3 h em vez de 1,5 h.",
+      "dica": "30 minutos = 0,5 hora."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "fis-0006",
+    "tema": "Cinemática escalar: velocidade média",
+    "ref": "",
+    "texto": "Uma viatura percorre 150 km em 1 hora e 30 minutos, com velocidade constante.",
+    "enunciado": "Em 45 minutos, a viatura percorre 70 km.",
+    "gabarito": "E",
+    "mecanica": "numero",
+    "explicacao": {
+      "porque": "45 min = 0,75 h; d = 100 × 0,75 = 75 km.",
+      "fundamento": "Movimento uniforme: d = v·t.",
+      "pegadinha": "Número próximo e plausível.",
+      "dica": "Três quartos de hora a 100 km/h: 75 km."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "fis-0007",
+    "tema": "Cinemática escalar: equações do MRU e MRUV",
+    "ref": "",
+    "enunciado": "Partindo do repouso com aceleração constante de 2 m/s², um corpo atinge a velocidade de 20 m/s após percorrer 100 m.",
+    "gabarito": "C",
+    "mecanica": "literal",
+    "explicacao": {
+      "porque": "v² = 0 + 2·2·100 = 400 → v = 20 m/s.",
+      "fundamento": "Equação de Torricelli.",
+      "pegadinha": "Torricelli resolve sem precisar do tempo.",
+      "dica": "Sem tempo no problema: Torricelli."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "fis-0008",
+    "tema": "Cinemática escalar: equações do MRU e MRUV",
+    "ref": "",
+    "enunciado": "Um corpo que parte do repouso com aceleração constante de 4 m/s² percorre 100 m nos primeiros 5 segundos.",
+    "gabarito": "E",
+    "mecanica": "numero",
+    "explicacao": {
+      "porque": "d = a·t² ÷ 2 = 4 × 25 ÷ 2 = 50 m.",
+      "fundamento": "Função horária da posição no MRUV.",
+      "pegadinha": "Esquecer de dividir por 2.",
+      "dica": "d = at²/2 partindo do repouso."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "fis-0009",
+    "tema": "Cinemática escalar: equações do MRU e MRUV",
+    "ref": "",
+    "enunciado": "No movimento retilíneo uniforme, a aceleração é constante e diferente de zero.",
+    "gabarito": "E",
+    "mecanica": "conceito",
+    "explicacao": {
+      "porque": "No MRU, a velocidade é constante e a aceleração é nula.",
+      "fundamento": "Definição de MRU.",
+      "pegadinha": "Aceleração constante e não nula caracteriza o MRUV.",
+      "dica": "MRU: velocidade constante, aceleração zero."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "fis-0010",
+    "tema": "Cinemática escalar: equações do MRU e MRUV",
+    "ref": "",
+    "enunciado": "Um veículo que aumenta sua velocidade de 0 a 108 km/h em 10 segundos tem aceleração média de 10,8 m/s².",
+    "gabarito": "E",
+    "mecanica": "conceito",
+    "explicacao": {
+      "porque": "108 km/h = 30 m/s; a = 30 ÷ 10 = 3 m/s². O valor 10,8 resulta de dividir km/h por segundos sem converter.",
+      "fundamento": "Aceleração média = Δv ÷ Δt, em unidades coerentes.",
+      "pegadinha": "Misturar km/h com segundos.",
+      "dica": "Converta antes: km/h ÷ 3,6."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "fis-0011",
+    "tema": "Queda livre",
+    "ref": "",
+    "enunciado": "Um objeto abandonado de uma altura de 45 m, desprezando a resistência do ar e considerando g = 10 m/s², atinge o solo após 3 segundos.",
+    "gabarito": "C",
+    "mecanica": "literal",
+    "explicacao": {
+      "porque": "h = g·t² ÷ 2 → 45 = 5t² → t = 3 s.",
+      "fundamento": "Queda livre: MRUV com a = g.",
+      "pegadinha": "Desprezar o ar é condição essencial.",
+      "dica": "h = 5t² com g = 10."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "fis-0012",
+    "tema": "Queda livre",
+    "ref": "",
+    "enunciado": "Um objeto abandonado de uma altura de 45 m, desprezando a resistência do ar e considerando g = 10 m/s², atinge o solo com velocidade de 45 m/s.",
+    "gabarito": "E",
+    "mecanica": "numero",
+    "explicacao": {
+      "porque": "v = g·t = 10 × 3 = 30 m/s, ou v = √(2·10·45) = 30 m/s.",
+      "fundamento": "Queda livre.",
+      "pegadinha": "Copiar o valor da altura para a velocidade.",
+      "dica": "v = √(2gh)."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "fis-0013",
+    "tema": "Queda livre",
+    "ref": "",
+    "enunciado": "Desprezando a resistência do ar, um corpo mais pesado cai mais rapidamente que um corpo mais leve abandonado da mesma altura.",
+    "gabarito": "E",
+    "mecanica": "conceito",
+    "explicacao": {
+      "porque": "Sem resistência do ar, todos os corpos caem com a mesma aceleração g, independentemente da massa.",
+      "fundamento": "Queda livre (Galileu).",
+      "pegadinha": "A intuição do dia a dia vem da resistência do ar, que o item manda desprezar.",
+      "dica": "No vácuo, pena e pedra caem juntas."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "fis-0014",
+    "tema": "Lançamentos",
+    "ref": "",
+    "enunciado": "Em um lançamento horizontal, desprezando a resistência do ar, o tempo de queda depende apenas da altura de lançamento, e não da velocidade horizontal.",
+    "gabarito": "C",
+    "mecanica": "literal",
+    "explicacao": {
+      "porque": "Os movimentos horizontal e vertical são independentes. O vertical é uma queda livre a partir do repouso.",
+      "fundamento": "Princípio da independência dos movimentos.",
+      "pegadinha": "A velocidade horizontal muda o alcance, não o tempo de queda.",
+      "dica": "Mesma altura, mesmo tempo de queda."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "fis-0015",
+    "tema": "Lançamentos",
+    "ref": "",
+    "enunciado": "No ponto mais alto da trajetória de um lançamento oblíquo, desprezando a resistência do ar, a velocidade do projétil é nula.",
+    "gabarito": "E",
+    "mecanica": "conceito",
+    "explicacao": {
+      "porque": "No topo, só a componente vertical da velocidade é nula. A componente horizontal continua igual à do lançamento.",
+      "fundamento": "Decomposição do lançamento oblíquo.",
+      "pegadinha": "Grandeza que não se anula no ponto notável: armadilha clássica da banca.",
+      "dica": "No topo, Vy = 0, mas Vx não."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "fis-0016",
+    "tema": "Lançamentos",
+    "ref": "",
+    "enunciado": "Durante todo o lançamento oblíquo, sem resistência do ar, a aceleração do projétil é constante e igual à aceleração da gravidade.",
+    "gabarito": "C",
+    "mecanica": "absoluto",
+    "explicacao": {
+      "porque": "A única força é o peso; a aceleração é g, vertical e para baixo, em todos os pontos, inclusive no topo.",
+      "fundamento": "Lançamento oblíquo sem resistência do ar.",
+      "pegadinha": "“Durante todo” está correto: a aceleração não muda nem no ponto mais alto.",
+      "dica": "Projétil: aceleração sempre g."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "fis-0017",
+    "tema": "Lançamentos",
+    "ref": "",
+    "enunciado": "Desprezando a resistência do ar, o alcance horizontal máximo de um lançamento oblíquo ocorre para um ângulo de 60° com a horizontal.",
+    "gabarito": "E",
+    "mecanica": "numero",
+    "explicacao": {
+      "porque": "O alcance é proporcional a sen(2θ), máximo quando 2θ = 90°, ou seja, θ = 45°.",
+      "fundamento": "A = v₀²·sen(2θ) ÷ g.",
+      "pegadinha": "60° dá a mesma distância que 30°, menor que a de 45°.",
+      "dica": "Alcance máximo: 45°."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "fis-0018",
+    "tema": "Lançamentos",
+    "ref": "",
+    "enunciado": "Lançamentos com ângulos complementares, como 30° e 60°, com a mesma velocidade inicial e sem resistência do ar, têm o mesmo alcance horizontal.",
+    "gabarito": "C",
+    "mecanica": "parafrase",
+    "explicacao": {
+      "porque": "sen(60°) = sen(120°): os dois ângulos produzem o mesmo alcance, com alturas e tempos diferentes.",
+      "fundamento": "A = v₀²·sen(2θ) ÷ g.",
+      "pegadinha": "Mesmo alcance não significa mesma altura máxima.",
+      "dica": "Ângulos que somam 90°: mesmo alcance."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "fis-0019",
+    "tema": "Movimento circular",
+    "ref": "",
+    "enunciado": "No movimento circular uniforme, a aceleração do corpo é nula, pois o módulo da velocidade é constante.",
+    "gabarito": "E",
+    "mecanica": "causa",
+    "explicacao": {
+      "porque": "O módulo é constante, mas a direção da velocidade muda o tempo todo. Há aceleração centrípeta, apontada para o centro.",
+      "fundamento": "Aceleração centrípeta: a = v² ÷ R.",
+      "pegadinha": "Premissa verdadeira (módulo constante) com conclusão falsa.",
+      "dica": "Fez curva, tem aceleração."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "fis-0020",
+    "tema": "Movimento circular",
+    "ref": "",
+    "enunciado": "No movimento circular uniforme, a aceleração centrípeta aponta para o centro da trajetória.",
+    "gabarito": "C",
+    "mecanica": "literal",
+    "explicacao": {
+      "porque": "Centrípeta significa “que busca o centro”.",
+      "fundamento": "Cinemática do MCU.",
+      "pegadinha": "A força “centrífuga” sentida pelo passageiro é efeito da inércia, não uma força real no referencial inercial.",
+      "dica": "Centrípeta: para dentro."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "fis-0021",
+    "tema": "Movimento circular",
+    "ref": "",
+    "enunciado": "Um veículo que percorre uma curva de raio 100 m a 20 m/s tem aceleração centrípeta de 4 m/s².",
+    "gabarito": "C",
+    "mecanica": "literal",
+    "explicacao": {
+      "porque": "a = v² ÷ R = 400 ÷ 100 = 4 m/s².",
+      "fundamento": "Aceleração centrípeta.",
+      "pegadinha": "Usar v em vez de v² dá 0,2.",
+      "dica": "a = v²/R."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "fis-0022",
+    "tema": "Movimento circular",
+    "ref": "",
+    "enunciado": "Dobrando-se a velocidade de um veículo em uma curva de mesmo raio, a força centrípeta necessária para mantê-lo na curva também dobra.",
+    "gabarito": "E",
+    "mecanica": "conceito",
+    "explicacao": {
+      "porque": "F = m·v² ÷ R: dobrar a velocidade quadruplica a força necessária, o que explica derrapagens em curvas feitas rápido demais.",
+      "fundamento": "Força centrípeta.",
+      "pegadinha": "Relação quadrática tratada como linear.",
+      "dica": "Velocidade 2× na curva: força 4×."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "fis-0023",
+    "tema": "Leis de Newton",
+    "ref": "",
+    "enunciado": "Segundo a primeira lei de Newton, um corpo em movimento retilíneo uniforme tende a permanecer nesse estado se a resultante das forças sobre ele for nula.",
+    "gabarito": "C",
+    "mecanica": "literal",
+    "explicacao": {
+      "porque": "É o princípio da inércia: sem força resultante, o corpo mantém repouso ou MRU.",
+      "fundamento": "Primeira lei de Newton.",
+      "pegadinha": "Movimento não exige força; mudar o movimento é que exige.",
+      "dica": "Sem força resultante, nada muda."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "fis-0024",
+    "tema": "Leis de Newton",
+    "ref": "",
+    "enunciado": "O uso do cinto de segurança é explicado pela primeira lei de Newton, pois, em uma frenagem brusca, os ocupantes tendem a manter o movimento que tinham.",
+    "gabarito": "C",
+    "mecanica": "parafrase",
+    "explicacao": {
+      "porque": "Quando o carro freia, o corpo do ocupante tende a seguir com a mesma velocidade, por inércia. O cinto aplica a força que o desacelera.",
+      "fundamento": "Primeira lei de Newton.",
+      "pegadinha": "Não é o corpo que é “jogado para frente”; é o carro que para.",
+      "dica": "Cinto vence a inércia."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "fis-0025",
+    "tema": "Leis de Newton",
+    "ref": "",
+    "enunciado": "Pela terceira lei de Newton, as forças de ação e reação se anulam, pois atuam sobre o mesmo corpo.",
+    "gabarito": "E",
+    "mecanica": "conceito",
+    "explicacao": {
+      "porque": "Ação e reação atuam em corpos diferentes, por isso nunca se anulam entre si.",
+      "fundamento": "Terceira lei de Newton.",
+      "pegadinha": "Têm mesmo módulo e direção e sentidos opostos, mas em corpos distintos.",
+      "dica": "Ação e reação: corpos diferentes."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "fis-0026",
+    "tema": "Leis de Newton",
+    "ref": "",
+    "enunciado": "Uma força resultante de 2.000 N aplicada a um veículo de 1.000 kg produz aceleração de 2 m/s².",
+    "gabarito": "C",
+    "mecanica": "literal",
+    "explicacao": {
+      "porque": "a = F ÷ m = 2.000 ÷ 1.000 = 2 m/s².",
+      "fundamento": "Segunda lei de Newton: F = m·a.",
+      "pegadinha": "Usar a força aplicada em vez da resultante, quando houver atrito.",
+      "dica": "F = m·a."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "fis-0027",
+    "tema": "Leis de Newton",
+    "ref": "",
+    "enunciado": "Massa e peso são a mesma grandeza física, ambas medidas em quilogramas.",
+    "gabarito": "E",
+    "mecanica": "conceito",
+    "explicacao": {
+      "porque": "Massa é quantidade de matéria, em kg. Peso é força (P = m·g), em newtons.",
+      "fundamento": "Sistema Internacional de Unidades.",
+      "pegadinha": "No cotidiano se diz “peso” querendo dizer massa.",
+      "dica": "Massa em kg; peso em N."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "fis-0028",
+    "tema": "Leis de Newton",
+    "ref": "",
+    "enunciado": "Um corpo de massa 80 kg, na superfície da Terra, onde g = 10 m/s², tem peso de 80 N.",
+    "gabarito": "E",
+    "mecanica": "numero",
+    "explicacao": {
+      "porque": "P = m·g = 80 × 10 = 800 N.",
+      "fundamento": "Força peso.",
+      "pegadinha": "Confundir massa e peso.",
+      "dica": "Peso = massa × 10."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "fis-0029",
+    "tema": "Atrito",
+    "ref": "",
+    "enunciado": "A força de atrito cinético entre os pneus e o asfalto independe do coeficiente de atrito entre as superfícies.",
+    "gabarito": "E",
+    "mecanica": "conceito",
+    "explicacao": {
+      "porque": "A força de atrito é o produto do coeficiente de atrito pela força normal: Fat = μ·N.",
+      "fundamento": "Leis do atrito.",
+      "pegadinha": "O atrito independe da área de contato, não do coeficiente.",
+      "dica": "Fat = μN."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "fis-0030",
+    "tema": "Atrito",
+    "ref": "",
+    "enunciado": "Em uma pista molhada, a redução do coeficiente de atrito entre pneus e asfalto aumenta a distância de frenagem.",
+    "gabarito": "C",
+    "mecanica": "parafrase",
+    "explicacao": {
+      "porque": "Com menos atrito, a desaceleração máxima diminui, e o veículo precisa de mais distância para parar.",
+      "fundamento": "Atrito e frenagem: a = μ·g.",
+      "pegadinha": "Por isso o CTB manda o condutor regular a velocidade considerando as condições da via e as meteorológicas (art. 43).",
+      "dica": "Menos atrito, mais metros até parar."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "fis-0031",
+    "tema": "Atrito",
+    "ref": "",
+    "enunciado": "Para um veículo que freia com as rodas travadas em pista horizontal, com coeficiente de atrito cinético de 0,5 e g = 10 m/s², a desaceleração é de 5 m/s².",
+    "gabarito": "C",
+    "mecanica": "literal",
+    "explicacao": {
+      "porque": "A força de atrito é a resultante: μ·m·g = m·a → a = μ·g = 0,5 × 10 = 5 m/s².",
+      "fundamento": "Segunda lei de Newton com atrito.",
+      "pegadinha": "A massa se cancela: a desaceleração não depende dela.",
+      "dica": "Rodas travadas: a = μg."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "fis-0032",
+    "tema": "Energia",
+    "ref": "",
+    "enunciado": "A energia cinética de um veículo de 1.000 kg a 20 m/s é de 200.000 J.",
+    "gabarito": "C",
+    "mecanica": "literal",
+    "explicacao": {
+      "porque": "Ec = m·v² ÷ 2 = 1.000 × 400 ÷ 2 = 200.000 J.",
+      "fundamento": "Energia cinética.",
+      "pegadinha": "Esquecer de elevar a velocidade ao quadrado.",
+      "dica": "Ec = mv²/2."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "fis-0033",
+    "tema": "Energia",
+    "ref": "",
+    "enunciado": "Se a velocidade de um veículo dobra, sua energia cinética também dobra.",
+    "gabarito": "E",
+    "mecanica": "conceito",
+    "explicacao": {
+      "porque": "A energia cinética depende do quadrado da velocidade: dobrar a velocidade quadruplica a energia.",
+      "fundamento": "Ec = mv²/2.",
+      "pegadinha": "Relação quadrática tratada como linear; explica a gravidade de colisões em alta velocidade.",
+      "dica": "Velocidade 2×, energia 4×."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "fis-0034",
+    "tema": "Energia",
+    "ref": "",
+    "enunciado": "Um corpo de 10 kg elevado a 5 m de altura, com g = 10 m/s², adquire energia potencial gravitacional de 50 J.",
+    "gabarito": "E",
+    "mecanica": "numero",
+    "explicacao": {
+      "porque": "Ep = m·g·h = 10 × 10 × 5 = 500 J.",
+      "fundamento": "Energia potencial gravitacional.",
+      "pegadinha": "Esquecer o fator g.",
+      "dica": "Ep = mgh."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "fis-0035",
+    "tema": "Energia",
+    "ref": "",
+    "enunciado": "Na ausência de forças dissipativas, a energia mecânica de um sistema se conserva.",
+    "gabarito": "C",
+    "mecanica": "literal",
+    "explicacao": {
+      "porque": "Sem atrito e resistência do ar, a soma de energia cinética e potencial permanece constante.",
+      "fundamento": "Princípio da conservação da energia mecânica.",
+      "pegadinha": "Em colisões inelásticas, a energia mecânica não se conserva.",
+      "dica": "Sem atrito: Ec + Ep constante."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "fis-0036",
+    "tema": "Energia",
+    "ref": "",
+    "enunciado": "Um corpo abandonado a 20 m de altura, sem resistência do ar e com g = 10 m/s², chega ao solo com velocidade de 20 m/s.",
+    "gabarito": "C",
+    "mecanica": "literal",
+    "explicacao": {
+      "porque": "mgh = mv²/2 → v = √(2gh) = √400 = 20 m/s.",
+      "fundamento": "Conservação da energia mecânica.",
+      "pegadinha": "Coincidência numérica entre altura e velocidade, que não é regra.",
+      "dica": "v = √(2gh)."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "fis-0037",
+    "tema": "Trabalho e potência",
+    "ref": "",
+    "enunciado": "O trabalho realizado pela força peso depende da trajetória percorrida pelo corpo.",
+    "gabarito": "E",
+    "mecanica": "conceito",
+    "explicacao": {
+      "porque": "O peso é força conservativa: seu trabalho depende só da diferença de altura entre os pontos inicial e final.",
+      "fundamento": "Trabalho do peso: τ = m·g·Δh.",
+      "pegadinha": "O trabalho do atrito, sim, depende da trajetória.",
+      "dica": "Peso só olha a altura."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "fis-0038",
+    "tema": "Trabalho e potência",
+    "ref": "",
+    "enunciado": "Potência é a razão entre o trabalho realizado e o tempo gasto para realizá-lo.",
+    "gabarito": "C",
+    "mecanica": "literal",
+    "explicacao": {
+      "porque": "P = τ ÷ Δt, medida em watts (J/s).",
+      "fundamento": "Definição de potência média.",
+      "pegadinha": "Também vale P = F·v quando a força é paralela à velocidade.",
+      "dica": "Potência = rapidez em fazer trabalho."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "fis-0039",
+    "tema": "Trabalho e potência",
+    "ref": "",
+    "enunciado": "Um motor que realiza trabalho de 6.000 J em 2 segundos desenvolve potência de 12.000 W.",
+    "gabarito": "E",
+    "mecanica": "numero",
+    "explicacao": {
+      "porque": "P = 6.000 ÷ 2 = 3.000 W.",
+      "fundamento": "P = τ ÷ Δt.",
+      "pegadinha": "Multiplicar em vez de dividir.",
+      "dica": "Potência divide pelo tempo."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "fis-0040",
+    "tema": "Trabalho e potência",
+    "ref": "",
+    "enunciado": "Um cavalo-vapor (cv) equivale exatamente a 1.000 W.",
+    "gabarito": "E",
+    "mecanica": "numero",
+    "explicacao": {
+      "porque": "1 cv equivale a aproximadamente 735,5 W; 1 hp, a cerca de 746 W.",
+      "fundamento": "Unidades de potência.",
+      "pegadinha": "Confundir cv com kW.",
+      "dica": "1 cv ≈ 735 W."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "fis-0041",
+    "tema": "Quantidade de movimento",
+    "ref": "",
+    "enunciado": "A quantidade de movimento de um corpo é o produto de sua massa por sua velocidade, sendo uma grandeza escalar.",
+    "gabarito": "E",
+    "mecanica": "conjuncao",
+    "explicacao": {
+      "porque": "A definição está certa, mas a quantidade de movimento é vetorial: tem a direção e o sentido da velocidade.",
+      "fundamento": "Q = m·v (vetorial).",
+      "pegadinha": "Primeira parte certa, segunda errada.",
+      "dica": "Quantidade de movimento tem direção: é vetor."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "fis-0042",
+    "tema": "Quantidade de movimento",
+    "ref": "",
+    "enunciado": "O impulso de uma força resultante é igual à variação da quantidade de movimento do corpo.",
+    "gabarito": "C",
+    "mecanica": "literal",
+    "explicacao": {
+      "porque": "É o teorema do impulso: I = ΔQ.",
+      "fundamento": "Teorema do impulso.",
+      "pegadinha": "Impulso = força × tempo; por isso aumentar o tempo reduz a força.",
+      "dica": "I = F·Δt = ΔQ."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "fis-0043",
+    "tema": "Quantidade de movimento",
+    "ref": "",
+    "enunciado": "O air bag reduz a força média sobre o ocupante ao aumentar o tempo de interação na colisão, embora a variação da quantidade de movimento seja a mesma.",
+    "gabarito": "C",
+    "mecanica": "parafrase",
+    "explicacao": {
+      "porque": "Com o mesmo ΔQ, um Δt maior exige uma força média menor (F = ΔQ ÷ Δt).",
+      "fundamento": "Teorema do impulso.",
+      "pegadinha": "O air bag não reduz a variação de velocidade; reduz a força.",
+      "dica": "Mais tempo de parada, menos força."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "fis-0044",
+    "tema": "Colisões",
+    "ref": "",
+    "enunciado": "Em uma colisão perfeitamente inelástica, os corpos seguem juntos após o choque, e a energia cinética total do sistema se conserva.",
+    "gabarito": "E",
+    "mecanica": "conjuncao",
+    "explicacao": {
+      "porque": "Os corpos seguem juntos, mas há perda máxima de energia cinética, convertida em deformação, calor e som. O que se conserva é a quantidade de movimento.",
+      "fundamento": "Colisões em sistemas isolados.",
+      "pegadinha": "Conservação aplicada onde não vale, armadilha recorrente da banca.",
+      "dica": "Inelástica: momento sim, energia cinética não."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "fis-0045",
+    "tema": "Colisões",
+    "ref": "",
+    "enunciado": "Em qualquer colisão de um sistema isolado, a quantidade de movimento total se conserva.",
+    "gabarito": "C",
+    "mecanica": "absoluto",
+    "explicacao": {
+      "porque": "Sem forças externas resultantes, a quantidade de movimento total não muda, seja a colisão elástica ou inelástica.",
+      "fundamento": "Conservação da quantidade de movimento.",
+      "pegadinha": "“Qualquer” está correto para o momento; para a energia cinética, não.",
+      "dica": "Sistema isolado: momento sempre se conserva."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "fis-0046",
+    "tema": "Colisões",
+    "ref": "",
+    "texto": "Um carro de 1.000 kg a 20 m/s colide com outro carro de 1.000 kg que estava parado. Após a colisão, os dois veículos seguem juntos, e o sistema pode ser considerado isolado durante o choque.",
+    "enunciado": "Imediatamente após a colisão, o conjunto se move a 10 m/s.",
+    "gabarito": "C",
+    "mecanica": "literal",
+    "explicacao": {
+      "porque": "Q antes = 1.000 × 20 = 20.000 kg·m/s. Depois: 2.000 × v = 20.000 → v = 10 m/s.",
+      "fundamento": "Conservação da quantidade de movimento.",
+      "pegadinha": "Massa dobra, velocidade cai pela metade.",
+      "dica": "Q antes = Q depois."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "fis-0047",
+    "tema": "Colisões",
+    "ref": "",
+    "texto": "Um carro de 1.000 kg a 20 m/s colide com outro carro de 1.000 kg que estava parado. Após a colisão, os dois veículos seguem juntos, e o sistema pode ser considerado isolado durante o choque.",
+    "enunciado": "A energia cinética do sistema após a colisão corresponde à metade da energia cinética antes da colisão.",
+    "gabarito": "C",
+    "mecanica": "literal",
+    "explicacao": {
+      "porque": "Antes: 1.000 × 20² ÷ 2 = 200.000 J. Depois: 2.000 × 10² ÷ 2 = 100.000 J, exatamente a metade.",
+      "fundamento": "Energia cinética em colisão inelástica.",
+      "pegadinha": "A outra metade virou deformação, calor e som.",
+      "dica": "Choque e grudou: perdeu energia."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "fis-0048",
+    "tema": "Colisões",
+    "ref": "",
+    "texto": "Um carro de 1.000 kg a 20 m/s colide com outro carro de 1.000 kg que estava parado. Após a colisão, os dois veículos seguem juntos, e o sistema pode ser considerado isolado durante o choque.",
+    "enunciado": "Como o sistema é isolado, não houve perda de energia cinética na colisão.",
+    "gabarito": "E",
+    "mecanica": "causa",
+    "explicacao": {
+      "porque": "Sistema isolado garante a conservação da quantidade de movimento, não da energia cinética. Na colisão inelástica, metade da energia se perdeu.",
+      "fundamento": "Colisões.",
+      "pegadinha": "Justificativa verdadeira com conclusão falsa.",
+      "dica": "Isolado conserva momento, não necessariamente energia."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "fis-0049",
+    "tema": "Vetores",
+    "ref": "",
+    "enunciado": "Duas forças perpendiculares entre si, de 30 N e 40 N, têm resultante de 70 N.",
+    "gabarito": "E",
+    "mecanica": "conceito",
+    "explicacao": {
+      "porque": "Forças perpendiculares se somam por Pitágoras: √(30² + 40²) = √2.500 = 50 N.",
+      "fundamento": "Soma vetorial.",
+      "pegadinha": "70 N só se as forças tivessem mesma direção e sentido.",
+      "dica": "Perpendiculares: Pitágoras."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "fis-0050",
+    "tema": "Vetores",
+    "ref": "",
+    "enunciado": "A velocidade escalar média de um percurso pode ser diferente do módulo da velocidade vetorial média, pois esta considera o deslocamento, e não a distância percorrida.",
+    "gabarito": "C",
+    "mecanica": "parafrase",
+    "explicacao": {
+      "porque": "Em uma volta completa numa pista circular, a velocidade escalar média é positiva, mas a vetorial média é zero, porque o deslocamento é nulo.",
+      "fundamento": "Cinemática vetorial.",
+      "pegadinha": "Distância percorrida e deslocamento só coincidem em trajetória reta sem inversão.",
+      "dica": "Escalar usa distância; vetorial usa deslocamento."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "fis-0051",
+    "tema": "Cinemática escalar: conversão de unidades de velocidade",
+    "ref": "",
+    "enunciado": "Uma velocidade de 72 km/h corresponde a 20 m/s.",
+    "gabarito": "C",
+    "mecanica": "limiar",
+    "explicacao": {
+      "porque": "72 ÷ 3,6 = 20 m/s.",
+      "fundamento": "Conversão: km/h ÷ 3,6 = m/s.",
+      "pegadinha": "Na conversão inversa, multiplica-se por 3,6.",
+      "dica": "km/h para m/s: divida por 3,6."
+    },
+    "lote": 2,
+    "origem": "banca"
+  },
+  {
+    "id": "fis-0052",
+    "tema": "Cinemática escalar: conversão de unidades de velocidade",
+    "ref": "",
+    "enunciado": "Uma velocidade de 108 km/h corresponde a 25 m/s.",
+    "gabarito": "E",
+    "mecanica": "numero",
+    "explicacao": {
+      "porque": "108 ÷ 3,6 = 30 m/s.",
+      "fundamento": "Conversão de unidades.",
+      "pegadinha": "Número próximo para testar a conta.",
+      "dica": "108 km/h = 30 m/s."
+    },
+    "lote": 2,
+    "origem": "banca"
+  },
+  {
+    "id": "fis-0053",
+    "tema": "Cinemática escalar: frenagem e distância de parada",
+    "ref": "",
+    "enunciado": "Um carro a 20 m/s que freia com desaceleração constante de 5 m/s² percorre 40 m até parar.",
+    "gabarito": "C",
+    "mecanica": "limiar",
+    "explicacao": {
+      "porque": "Torricelli: 0 = 20² − 2 × 5 × d, então d = 400 ÷ 10 = 40 m.",
+      "fundamento": "Equação de Torricelli: v² = v₀² + 2aΔs.",
+      "pegadinha": "Sem o tempo no enunciado, Torricelli resolve direto.",
+      "dica": "Sem tempo: Torricelli."
+    },
+    "lote": 2,
+    "origem": "banca"
+  },
+  {
+    "id": "fis-0054",
+    "tema": "Cinemática escalar: frenagem e distância de parada",
+    "ref": "",
+    "enunciado": "Um carro a 20 m/s que freia com desaceleração constante de 5 m/s² leva 5 s para parar.",
+    "gabarito": "E",
+    "mecanica": "numero",
+    "explicacao": {
+      "porque": "t = 20 ÷ 5 = 4 s.",
+      "fundamento": "v = v₀ + at.",
+      "pegadinha": "Quem confunde com a distância erra.",
+      "dica": "Tempo de parada = velocidade ÷ desaceleração."
+    },
+    "lote": 2,
+    "origem": "banca"
+  },
+  {
+    "id": "fis-0055",
+    "tema": "Cinemática escalar: frenagem e distância de parada",
+    "ref": "",
+    "enunciado": "Mantida a mesma desaceleração, dobrar a velocidade inicial de um veículo quadruplica a distância de frenagem.",
+    "gabarito": "C",
+    "mecanica": "literal",
+    "explicacao": {
+      "porque": "A distância é proporcional ao quadrado da velocidade: d = v² ÷ 2a.",
+      "fundamento": "Equação de Torricelli.",
+      "pegadinha": "Intuitivamente, parece que dobraria.",
+      "dica": "Velocidade em dobro: frenagem em quádruplo."
+    },
+    "lote": 2,
+    "origem": "banca"
+  },
+  {
+    "id": "fis-0056",
+    "tema": "Cinemática escalar: frenagem e distância de parada",
+    "ref": "",
+    "enunciado": "Durante 1 s de tempo de reação, um motorista a 30 m/s percorre 15 m antes de começar a frear.",
+    "gabarito": "E",
+    "mecanica": "numero",
+    "explicacao": {
+      "porque": "No tempo de reação, o veículo segue em velocidade constante: 30 × 1 = 30 m.",
+      "fundamento": "Movimento uniforme: d = v × t.",
+      "pegadinha": "A banca divide por dois sem motivo.",
+      "dica": "Reação: o carro ainda não freou."
+    },
+    "lote": 2,
+    "origem": "banca"
+  },
+  {
+    "id": "fis-0057",
+    "tema": "Movimento relativo",
+    "ref": "",
+    "enunciado": "Um carro a 25 m/s está 100 m atrás de outro que segue no mesmo sentido a 20 m/s. Mantidas as velocidades, ele o alcança em 20 s.",
+    "gabarito": "C",
+    "mecanica": "limiar",
+    "explicacao": {
+      "porque": "Velocidade relativa: 25 − 20 = 5 m/s. Tempo: 100 ÷ 5 = 20 s.",
+      "fundamento": "Movimento relativo.",
+      "pegadinha": "No mesmo sentido, subtraem-se as velocidades.",
+      "dica": "Mesmo sentido: diferença das velocidades."
+    },
+    "lote": 2,
+    "origem": "banca"
+  },
+  {
+    "id": "fis-0058",
+    "tema": "Movimento relativo",
+    "ref": "",
+    "enunciado": "Dois veículos separados por 1.000 m seguem em sentidos opostos, um em direção ao outro, a 20 m/s e 30 m/s. Eles se encontram após 50 s.",
+    "gabarito": "E",
+    "mecanica": "numero",
+    "explicacao": {
+      "porque": "Velocidade relativa: 20 + 30 = 50 m/s. Tempo: 1.000 ÷ 50 = 20 s.",
+      "fundamento": "Movimento relativo.",
+      "pegadinha": "50 é a velocidade relativa, não o tempo.",
+      "dica": "Sentidos opostos: soma das velocidades."
+    },
+    "lote": 2,
+    "origem": "banca"
+  },
+  {
+    "id": "fis-0059",
+    "tema": "Vetores",
+    "ref": "",
+    "enunciado": "Uma força de 10 N inclinada 60° em relação à horizontal tem componente horizontal de 5 N.",
+    "gabarito": "C",
+    "mecanica": "limiar",
+    "explicacao": {
+      "porque": "Fx = F × cos 60° = 10 × 0,5 = 5 N.",
+      "fundamento": "Decomposição de vetores.",
+      "pegadinha": "Usar o seno daria cerca de 8,7 N.",
+      "dica": "Horizontal: cosseno do ângulo com a horizontal."
+    },
+    "lote": 2,
+    "origem": "banca"
+  },
+  {
+    "id": "fis-0060",
+    "tema": "Vetores",
+    "ref": "",
+    "enunciado": "Duas forças de 6 N e 8 N, de mesma direção e sentidos opostos, têm resultante de 14 N.",
+    "gabarito": "E",
+    "mecanica": "conceito",
+    "explicacao": {
+      "porque": "Em sentidos opostos, os módulos se subtraem: 8 − 6 = 2 N.",
+      "fundamento": "Soma de vetores colineares.",
+      "pegadinha": "14 N seria a resultante com mesmo sentido.",
+      "dica": "Opostas: subtraia."
+    },
+    "lote": 2,
+    "origem": "banca"
+  },
+  {
+    "id": "fis-0061",
+    "tema": "Vetores",
+    "ref": "",
+    "enunciado": "Energia e massa são grandezas escalares, enquanto força e aceleração são grandezas vetoriais.",
+    "gabarito": "C",
+    "mecanica": "literal",
+    "explicacao": {
+      "porque": "Grandezas vetoriais precisam de módulo, direção e sentido.",
+      "fundamento": "Grandezas escalares e vetoriais.",
+      "pegadinha": "A banca costuma classificar energia como vetorial.",
+      "dica": "Tem direção e sentido? Vetorial."
+    },
+    "lote": 2,
+    "origem": "banca"
+  },
+  {
+    "id": "fis-0062",
+    "tema": "Leis de Newton",
+    "ref": "",
+    "enunciado": "Para acelerar um carro de 1.000 kg a 2 m/s², é necessária uma força resultante de 2.000 N.",
+    "gabarito": "C",
+    "mecanica": "limiar",
+    "explicacao": {
+      "porque": "F = m × a = 1.000 × 2 = 2.000 N.",
+      "fundamento": "Segunda lei de Newton.",
+      "pegadinha": "É a força resultante, não a força do motor.",
+      "dica": "F = m × a."
+    },
+    "lote": 2,
+    "origem": "banca"
+  },
+  {
+    "id": "fis-0063",
+    "tema": "Leis de Newton",
+    "ref": "",
+    "enunciado": "As forças de ação e reação se anulam porque atuam no mesmo corpo.",
+    "gabarito": "E",
+    "mecanica": "causa",
+    "explicacao": {
+      "porque": "Ação e reação atuam em corpos diferentes, por isso não se anulam.",
+      "fundamento": "Terceira lei de Newton.",
+      "pegadinha": "Têm mesmo módulo e sentidos opostos, mas estão em corpos distintos.",
+      "dica": "Ação e reação: corpos diferentes."
+    },
+    "lote": 2,
+    "origem": "banca"
+  },
+  {
+    "id": "fis-0064",
+    "tema": "Leis de Newton",
+    "ref": "",
+    "enunciado": "Quando o veículo freia bruscamente, o passageiro sem cinto tende a continuar em movimento para a frente, por inércia.",
+    "gabarito": "C",
+    "mecanica": "literal",
+    "explicacao": {
+      "porque": "É a primeira lei de Newton; o cinto aplica a força que muda o estado de movimento do passageiro.",
+      "fundamento": "Primeira lei de Newton.",
+      "pegadinha": "Não existe força empurrando o passageiro para a frente.",
+      "dica": "Inércia: o corpo mantém o movimento."
+    },
+    "lote": 2,
+    "origem": "banca"
+  },
+  {
+    "id": "fis-0065",
+    "tema": "Leis de Newton",
+    "ref": "",
+    "enunciado": "Um corpo em movimento retilíneo uniforme tem força resultante não nula na direção do movimento.",
+    "gabarito": "E",
+    "mecanica": "conceito",
+    "explicacao": {
+      "porque": "No MRU, a velocidade é constante e a força resultante é nula.",
+      "fundamento": "Primeira lei de Newton.",
+      "pegadinha": "Movimento não exige força resultante.",
+      "dica": "MRU: resultante zero."
+    },
+    "lote": 2,
+    "origem": "banca"
+  },
+  {
+    "id": "fis-0066",
+    "tema": "Leis de Newton",
+    "ref": "",
+    "enunciado": "Um agente de 80 kg tem peso de 800 N. Considere g = 10 m/s² e despreze a resistência do ar.",
+    "gabarito": "C",
+    "mecanica": "limiar",
+    "explicacao": {
+      "porque": "P = m × g = 80 × 10 = 800 N.",
+      "fundamento": "Força peso.",
+      "pegadinha": "Massa (kg) e peso (N) são grandezas diferentes.",
+      "dica": "Peso = massa × g."
+    },
+    "lote": 2,
+    "origem": "banca"
+  },
+  {
+    "id": "fis-0067",
+    "tema": "Atrito e plano inclinado",
+    "ref": "",
+    "enunciado": "Um bloco de 10 kg está em repouso sobre uma rampa inclinada de 30°. A força de atrito sobre ele vale 50 N. Considere g = 10 m/s² e despreze a resistência do ar.",
+    "gabarito": "C",
+    "mecanica": "limiar",
+    "explicacao": {
+      "porque": "Em repouso, o atrito equilibra a componente do peso paralela à rampa: m × g × sen 30° = 100 × 0,5 = 50 N.",
+      "fundamento": "Plano inclinado.",
+      "pegadinha": "Use o seno para a componente paralela.",
+      "dica": "Paralela à rampa: m·g·sen θ."
+    },
+    "lote": 2,
+    "origem": "banca"
+  },
+  {
+    "id": "fis-0068",
+    "tema": "Atrito e plano inclinado",
+    "ref": "",
+    "enunciado": "Um bloco de 10 kg está em repouso sobre uma rampa inclinada de 30°. A força normal que a rampa exerce sobre ele vale 100 N. Considere g = 10 m/s² e despreze a resistência do ar.",
+    "gabarito": "E",
+    "mecanica": "numero",
+    "explicacao": {
+      "porque": "A normal equilibra a componente perpendicular: m × g × cos 30° ≈ 100 × 0,87 ≈ 87 N.",
+      "fundamento": "Plano inclinado.",
+      "pegadinha": "No plano inclinado, a normal é menor que o peso.",
+      "dica": "Perpendicular à rampa: m·g·cos θ."
+    },
+    "lote": 2,
+    "origem": "banca"
+  },
+  {
+    "id": "fis-0069",
+    "tema": "Atrito e plano inclinado",
+    "ref": "",
+    "enunciado": "Um bloco de 20 kg desliza sobre superfície horizontal com coeficiente de atrito cinético 0,3. A força de atrito tem módulo de 60 N. Considere g = 10 m/s² e despreze a resistência do ar.",
+    "gabarito": "C",
+    "mecanica": "limiar",
+    "explicacao": {
+      "porque": "N = 20 × 10 = 200 N; Fat = 0,3 × 200 = 60 N.",
+      "fundamento": "Atrito cinético: Fat = μ × N.",
+      "pegadinha": "Na horizontal, a normal é igual ao peso.",
+      "dica": "Atrito = μ × normal."
+    },
+    "lote": 2,
+    "origem": "banca"
+  },
+  {
+    "id": "fis-0070",
+    "tema": "Atrito e plano inclinado",
+    "ref": "",
+    "enunciado": "No modelo usual de atrito, a força de atrito cinético depende da área de contato entre as superfícies.",
+    "gabarito": "E",
+    "mecanica": "conceito",
+    "explicacao": {
+      "porque": "No modelo clássico, o atrito depende do coeficiente e da força normal, não da área de contato.",
+      "fundamento": "Leis do atrito.",
+      "pegadinha": "A intuição sugere que mais área daria mais atrito.",
+      "dica": "Atrito: μ e normal, não área."
+    },
+    "lote": 2,
+    "origem": "banca"
+  },
+  {
+    "id": "fis-0071",
+    "tema": "Movimento circular",
+    "ref": "",
+    "enunciado": "Um carro de 1.000 kg faz uma curva de raio 100 m a 20 m/s. A força centrípeta necessária vale 4.000 N.",
+    "gabarito": "C",
+    "mecanica": "limiar",
+    "explicacao": {
+      "porque": "Fc = m × v² ÷ R = 1.000 × 400 ÷ 100 = 4.000 N.",
+      "fundamento": "Força centrípeta.",
+      "pegadinha": "Eleve a velocidade ao quadrado.",
+      "dica": "Fc = m·v²/R."
+    },
+    "lote": 2,
+    "origem": "banca"
+  },
+  {
+    "id": "fis-0072",
+    "tema": "Movimento circular",
+    "ref": "",
+    "enunciado": "Se um carro dobrar a velocidade na mesma curva, a força centrípeta necessária também dobra.",
+    "gabarito": "E",
+    "mecanica": "conceito",
+    "explicacao": {
+      "porque": "A força centrípeta é proporcional ao quadrado da velocidade: dobrar a velocidade quadruplica a força.",
+      "fundamento": "Força centrípeta.",
+      "pegadinha": "Relação quadrática tratada como linear.",
+      "dica": "Velocidade em dobro: força em quádruplo."
+    },
+    "lote": 2,
+    "origem": "banca"
+  },
+  {
+    "id": "fis-0073",
+    "tema": "Movimento circular",
+    "ref": "",
+    "enunciado": "Em uma curva plana, sem inclinação, a força de atrito lateral entre os pneus e a pista faz o papel de força centrípeta.",
+    "gabarito": "C",
+    "mecanica": "literal",
+    "explicacao": {
+      "porque": "Sem atrito suficiente, o carro sai pela tangente.",
+      "fundamento": "Dinâmica do movimento circular.",
+      "pegadinha": "Força centrípeta não é uma força a mais; é o papel de uma força existente.",
+      "dica": "Curva plana: o atrito segura o carro."
+    },
+    "lote": 2,
+    "origem": "banca"
+  },
+  {
+    "id": "fis-0074",
+    "tema": "Movimento circular",
+    "ref": "",
+    "enunciado": "Uma roda que dá 120 voltas por minuto tem frequência de 120 Hz.",
+    "gabarito": "E",
+    "mecanica": "numero",
+    "explicacao": {
+      "porque": "120 voltas por minuto = 2 voltas por segundo = 2 Hz.",
+      "fundamento": "Frequência: voltas por segundo.",
+      "pegadinha": "Hertz é por segundo, não por minuto.",
+      "dica": "rpm ÷ 60 = Hz."
+    },
+    "lote": 2,
+    "origem": "banca"
+  },
+  {
+    "id": "fis-0075",
+    "tema": "Movimento circular",
+    "ref": "",
+    "enunciado": "Um ponto da borda de uma roda de raio 0,5 m que gira a 10 rad/s tem velocidade linear de 5 m/s.",
+    "gabarito": "C",
+    "mecanica": "limiar",
+    "explicacao": {
+      "porque": "v = ω × R = 10 × 0,5 = 5 m/s.",
+      "fundamento": "Relação entre velocidade angular e linear.",
+      "pegadinha": "Use o raio, não o diâmetro.",
+      "dica": "v = ω·R."
+    },
+    "lote": 2,
+    "origem": "banca"
+  },
+  {
+    "id": "fis-0076",
+    "tema": "Trabalho e potência",
+    "ref": "",
+    "enunciado": "Um veículo que se move a 20 m/s com força de tração de 2.000 N desenvolve potência de 4 kW.",
+    "gabarito": "E",
+    "mecanica": "numero",
+    "explicacao": {
+      "porque": "P = F × v = 2.000 × 20 = 40.000 W = 40 kW.",
+      "fundamento": "Potência: P = F × v.",
+      "pegadinha": "Erro de uma casa decimal.",
+      "dica": "Potência = força × velocidade."
+    },
+    "lote": 2,
+    "origem": "banca"
+  },
+  {
+    "id": "fis-0077",
+    "tema": "Energia",
+    "ref": "",
+    "enunciado": "Um corpo de 2 kg a 5 m de altura tem energia potencial gravitacional de 100 J em relação ao solo. Considere g = 10 m/s² e despreze a resistência do ar.",
+    "gabarito": "C",
+    "mecanica": "limiar",
+    "explicacao": {
+      "porque": "Ep = m × g × h = 2 × 10 × 5 = 100 J.",
+      "fundamento": "Energia potencial gravitacional.",
+      "pegadinha": "A referência é o solo.",
+      "dica": "Ep = m·g·h."
+    },
+    "lote": 2,
+    "origem": "banca"
+  },
+  {
+    "id": "fis-0078",
+    "tema": "Energia",
+    "ref": "",
+    "enunciado": "Um objeto solto do repouso de 20 m de altura atinge o solo a 10 m/s. Considere g = 10 m/s² e despreze a resistência do ar.",
+    "gabarito": "E",
+    "mecanica": "numero",
+    "explicacao": {
+      "porque": "Pela conservação da energia: v = √(2 × g × h) = √400 = 20 m/s.",
+      "fundamento": "Conservação da energia mecânica.",
+      "pegadinha": "10 m/s seria a velocidade após 1 s de queda.",
+      "dica": "Queda livre: v = √(2gh)."
+    },
+    "lote": 2,
+    "origem": "banca"
+  },
+  {
+    "id": "fis-0079",
+    "tema": "Trabalho e potência",
+    "ref": "",
+    "enunciado": "Para frear um carro de 1.000 kg de 20 m/s até parar, a força de atrito realiza trabalho de módulo 200 kJ.",
+    "gabarito": "C",
+    "mecanica": "limiar",
+    "explicacao": {
+      "porque": "Pelo teorema da energia cinética, o trabalho é igual à variação: de 200.000 J a zero.",
+      "fundamento": "Teorema da energia cinética.",
+      "pegadinha": "O trabalho é negativo; o item fala em módulo.",
+      "dica": "Trabalho = variação da energia cinética."
+    },
+    "lote": 2,
+    "origem": "banca"
+  },
+  {
+    "id": "fis-0080",
+    "tema": "Trabalho e potência",
+    "ref": "",
+    "enunciado": "Um motor que ergue uma carga de 500 kg a 10 m de altura em 10 s, com velocidade constante, desenvolve potência de 500 W. Considere g = 10 m/s² e despreze a resistência do ar.",
+    "gabarito": "E",
+    "mecanica": "numero",
+    "explicacao": {
+      "porque": "Trabalho: 500 × 10 × 10 = 50.000 J. Potência: 50.000 ÷ 10 = 5.000 W.",
+      "fundamento": "Potência: P = W ÷ t.",
+      "pegadinha": "A banca esqueceu o g na conta.",
+      "dica": "Potência = trabalho ÷ tempo."
+    },
+    "lote": 2,
+    "origem": "banca"
+  },
+  {
+    "id": "fis-0081",
+    "tema": "Trabalho e potência",
+    "ref": "",
+    "enunciado": "O trabalho da força peso em um deslocamento horizontal é nulo.",
+    "gabarito": "C",
+    "mecanica": "literal",
+    "explicacao": {
+      "porque": "O peso é perpendicular ao deslocamento horizontal, e cos 90° = 0.",
+      "fundamento": "Trabalho de uma força: W = F × d × cos θ.",
+      "pegadinha": "Força existir não significa realizar trabalho.",
+      "dica": "Força perpendicular ao movimento não trabalha."
+    },
+    "lote": 2,
+    "origem": "banca"
+  },
+  {
+    "id": "fis-0082",
+    "tema": "Energia",
+    "ref": "",
+    "enunciado": "A energia mecânica de um corpo se conserva mesmo na presença de atrito.",
+    "gabarito": "E",
+    "mecanica": "condicao",
+    "explicacao": {
+      "porque": "O atrito dissipa energia mecânica, em geral em calor.",
+      "fundamento": "Conservação da energia mecânica.",
+      "pegadinha": "A energia total se conserva; a mecânica, não.",
+      "dica": "Com atrito, a energia mecânica diminui."
+    },
+    "lote": 2,
+    "origem": "banca"
+  },
+  {
+    "id": "fis-0083",
+    "tema": "Quantidade de movimento",
+    "ref": "",
+    "enunciado": "Um veículo de 1.500 kg a 20 m/s tem quantidade de movimento de 30.000 kg·m/s.",
+    "gabarito": "C",
+    "mecanica": "limiar",
+    "explicacao": {
+      "porque": "Q = m × v = 1.500 × 20 = 30.000 kg·m/s.",
+      "fundamento": "Quantidade de movimento.",
+      "pegadinha": "Não confunda com energia cinética.",
+      "dica": "Q = m·v."
+    },
+    "lote": 2,
+    "origem": "banca"
+  },
+  {
+    "id": "fis-0084",
+    "tema": "Quantidade de movimento",
+    "ref": "",
+    "enunciado": "Uma força constante de 500 N aplicada durante 4 s produz impulso de 125 N·s.",
+    "gabarito": "E",
+    "mecanica": "numero",
+    "explicacao": {
+      "porque": "I = F × Δt = 500 × 4 = 2.000 N·s.",
+      "fundamento": "Impulso.",
+      "pegadinha": "A banca dividiu em vez de multiplicar.",
+      "dica": "Impulso = força × tempo."
+    },
+    "lote": 2,
+    "origem": "banca"
+  },
+  {
+    "id": "fis-0085",
+    "tema": "Energia",
+    "ref": "",
+    "enunciado": "Uma mola de constante elástica 200 N/m, comprimida 0,1 m, armazena energia potencial elástica de 1 J.",
+    "gabarito": "C",
+    "mecanica": "limiar",
+    "explicacao": {
+      "porque": "Ee = k × x² ÷ 2 = 200 × 0,01 ÷ 2 = 1 J.",
+      "fundamento": "Energia potencial elástica.",
+      "pegadinha": "Eleve a deformação ao quadrado.",
+      "dica": "Ee = k·x²/2."
+    },
+    "lote": 2,
+    "origem": "banca"
+  },
+  {
+    "id": "fis-0086",
+    "tema": "Colisões",
+    "ref": "",
+    "enunciado": "Um carro de 1.000 kg a 20 m/s colide com outro de 1.000 kg parado, e os dois seguem juntos. Logo após a colisão, a velocidade do conjunto é de 15 m/s.",
+    "gabarito": "E",
+    "mecanica": "numero",
+    "explicacao": {
+      "porque": "Conservação da quantidade de movimento: 1.000 × 20 = 2.000 × v, então v = 10 m/s.",
+      "fundamento": "Colisão perfeitamente inelástica.",
+      "pegadinha": "A massa dobra e a velocidade cai à metade.",
+      "dica": "Grudaram: Q se conserva."
+    },
+    "lote": 2,
+    "origem": "banca"
+  },
+  {
+    "id": "fis-0087",
+    "tema": "Colisões",
+    "ref": "",
+    "enunciado": "Um carro de 1.000 kg a 20 m/s colide com outro de 1.000 kg parado, e os dois seguem juntos. Nessa colisão, metade da energia cinética inicial é dissipada.",
+    "gabarito": "C",
+    "mecanica": "limiar",
+    "explicacao": {
+      "porque": "Antes: 200.000 J. Depois: 2.000 × 10² ÷ 2 = 100.000 J. Perdeu-se metade.",
+      "fundamento": "Colisão perfeitamente inelástica.",
+      "pegadinha": "Q se conserva; a energia cinética, não.",
+      "dica": "Inelástica: perde energia cinética."
+    },
+    "lote": 2,
+    "origem": "banca"
+  },
+  {
+    "id": "fis-0088",
+    "tema": "Colisões",
+    "ref": "",
+    "enunciado": "Na colisão perfeitamente elástica, a quantidade de movimento se conserva, mas a energia cinética não.",
+    "gabarito": "E",
+    "mecanica": "conjuncao",
+    "explicacao": {
+      "porque": "Na colisão perfeitamente elástica, as duas se conservam.",
+      "fundamento": "Tipos de colisão.",
+      "pegadinha": "A primeira parte é verdadeira; a segunda, falsa.",
+      "dica": "Elástica: conserva Q e energia cinética."
+    },
+    "lote": 2,
+    "origem": "banca"
+  },
+  {
+    "id": "fis-0089",
+    "tema": "Colisões",
+    "ref": "",
+    "enunciado": "O coeficiente de restituição vale 1 na colisão perfeitamente elástica e 0 na perfeitamente inelástica.",
+    "gabarito": "C",
+    "mecanica": "literal",
+    "explicacao": {
+      "porque": "Valores intermediários indicam colisão parcialmente elástica.",
+      "fundamento": "Coeficiente de restituição.",
+      "pegadinha": "A banca costuma inverter os extremos.",
+      "dica": "e = 1: elástica. e = 0: grudam."
+    },
+    "lote": 2,
+    "origem": "banca"
+  },
+  {
+    "id": "fis-0090",
+    "tema": "Leis de Newton",
+    "ref": "",
+    "enunciado": "Uma mola de constante elástica 200 N/m, distendida 0,1 m, exerce força de 2 N.",
+    "gabarito": "E",
+    "mecanica": "numero",
+    "explicacao": {
+      "porque": "Pela lei de Hooke, F = k × x = 200 × 0,1 = 20 N.",
+      "fundamento": "Lei de Hooke.",
+      "pegadinha": "Aqui a deformação não vai ao quadrado.",
+      "dica": "Força elástica: F = k·x."
+    },
+    "lote": 2,
+    "origem": "banca"
+  },
+  {
+    "id": "fis-0091",
+    "tema": "Lançamentos",
+    "ref": "",
+    "enunciado": "Um objeto lançado horizontalmente de 5 m de altura leva 1 s para atingir o solo, qualquer que seja sua velocidade horizontal. Considere g = 10 m/s² e despreze a resistência do ar.",
+    "gabarito": "C",
+    "mecanica": "limiar",
+    "explicacao": {
+      "porque": "h = g × t² ÷ 2: 5 = 5t², então t = 1 s. O tempo de queda depende só da altura.",
+      "fundamento": "Lançamento horizontal.",
+      "pegadinha": "Velocidade horizontal maior aumenta o alcance, não o tempo.",
+      "dica": "Tempo de queda: só a altura importa."
+    },
+    "lote": 2,
+    "origem": "banca"
+  },
+  {
+    "id": "fis-0092",
+    "tema": "Lançamentos",
+    "ref": "",
+    "enunciado": "Um corpo lançado verticalmente para cima a 30 m/s atinge a altura máxima de 90 m. Considere g = 10 m/s² e despreze a resistência do ar.",
+    "gabarito": "E",
+    "mecanica": "numero",
+    "explicacao": {
+      "porque": "h = v₀² ÷ 2g = 900 ÷ 20 = 45 m.",
+      "fundamento": "Lançamento vertical.",
+      "pegadinha": "Quem esquece o 2 do denominador chega a 90.",
+      "dica": "Altura máxima: v₀²/2g."
+    },
+    "lote": 2,
+    "origem": "banca"
+  },
+  {
+    "id": "fis-0093",
+    "tema": "Lançamentos",
+    "ref": "",
+    "enunciado": "No ponto mais alto de um lançamento vertical para cima, a velocidade do corpo é nula, e sua aceleração é igual à da gravidade.",
+    "gabarito": "C",
+    "mecanica": "literal",
+    "explicacao": {
+      "porque": "A aceleração da gravidade não se anula em nenhum ponto da trajetória.",
+      "fundamento": "Lançamento vertical.",
+      "pegadinha": "Velocidade nula não significa aceleração nula.",
+      "dica": "No topo: v = 0, a = g."
+    },
+    "lote": 2,
+    "origem": "banca"
+  },
+  {
+    "id": "fis-0094",
+    "tema": "Queda livre",
+    "ref": "",
+    "enunciado": "Um objeto solto do repouso de 80 m de altura atinge o solo em 8 s. Considere g = 10 m/s² e despreze a resistência do ar.",
+    "gabarito": "E",
+    "mecanica": "numero",
+    "explicacao": {
+      "porque": "h = g × t² ÷ 2: 80 = 5t², t² = 16, t = 4 s.",
+      "fundamento": "Queda livre.",
+      "pegadinha": "Quem esquece o ÷ 2 erra a conta.",
+      "dica": "Queda: h = 5t² com g = 10."
+    },
+    "lote": 2,
+    "origem": "banca"
+  },
+  {
+    "id": "fis-0095",
+    "tema": "Gráficos do movimento",
+    "ref": "",
+    "enunciado": "No gráfico velocidade × tempo, a área sob a curva representa o deslocamento.",
+    "gabarito": "C",
+    "mecanica": "literal",
+    "explicacao": {
+      "porque": "É uma propriedade gráfica muito cobrada.",
+      "fundamento": "Gráficos do movimento.",
+      "pegadinha": "A inclinação desse gráfico é a aceleração.",
+      "dica": "v × t: área = deslocamento."
+    },
+    "lote": 2,
+    "origem": "banca"
+  },
+  {
+    "id": "fis-0096",
+    "tema": "Gráficos do movimento",
+    "ref": "",
+    "enunciado": "No gráfico posição × tempo, a inclinação da reta representa a aceleração.",
+    "gabarito": "E",
+    "mecanica": "conceito",
+    "explicacao": {
+      "porque": "A inclinação do gráfico posição × tempo representa a velocidade.",
+      "fundamento": "Gráficos do movimento.",
+      "pegadinha": "A banca troca as grandezas entre gráficos.",
+      "dica": "s × t: inclinação = velocidade."
+    },
+    "lote": 2,
+    "origem": "banca"
+  },
+  {
+    "id": "fis-0097",
+    "tema": "Cinemática escalar: velocidade média",
+    "ref": "",
+    "enunciado": "Um veículo que percorre 120 km em 1 h 30 min tem velocidade média de 80 km/h.",
+    "gabarito": "C",
+    "mecanica": "limiar",
+    "explicacao": {
+      "porque": "120 ÷ 1,5 = 80 km/h.",
+      "fundamento": "Velocidade média.",
+      "pegadinha": "1 h 30 min = 1,5 h, não 1,3 h.",
+      "dica": "Converta minutos em fração de hora."
+    },
+    "lote": 2,
+    "origem": "banca"
+  },
+  {
+    "id": "fis-0098",
+    "tema": "Cinemática escalar: velocidade média",
+    "ref": "",
+    "enunciado": "Um carro percorre 60 km a 60 km/h e, em seguida, mais 60 km a 120 km/h. Sua velocidade média no percurso total é de 90 km/h.",
+    "gabarito": "E",
+    "mecanica": "numero",
+    "explicacao": {
+      "porque": "Tempo total: 1 h + 0,5 h = 1,5 h. Velocidade média: 120 ÷ 1,5 = 80 km/h.",
+      "fundamento": "Velocidade média = distância total ÷ tempo total.",
+      "pegadinha": "90 é a média das velocidades, que não vale aqui.",
+      "dica": "Nunca tire a média das velocidades."
+    },
+    "lote": 2,
+    "origem": "banca"
+  },
+  {
+    "id": "fis-0099",
+    "tema": "Cinemática escalar: equações do MRU e MRUV",
+    "ref": "",
+    "enunciado": "Um veículo que parte do repouso com aceleração constante de 2 m/s² percorre 100 m em 10 s.",
+    "gabarito": "C",
+    "mecanica": "limiar",
+    "explicacao": {
+      "porque": "s = a × t² ÷ 2 = 2 × 100 ÷ 2 = 100 m.",
+      "fundamento": "Movimento uniformemente variado.",
+      "pegadinha": "Partindo do repouso, não há termo v₀t.",
+      "dica": "Do repouso: s = a·t²/2."
+    },
+    "lote": 2,
+    "origem": "banca"
+  },
+  {
+    "id": "fis-0100",
+    "tema": "Cinemática escalar: equações do MRU e MRUV",
+    "ref": "",
+    "enunciado": "Um veículo que parte do repouso com aceleração constante de 2 m/s² atinge 72 km/h após 5 s.",
+    "gabarito": "E",
+    "mecanica": "numero",
+    "explicacao": {
+      "porque": "Após 5 s, v = 2 × 5 = 10 m/s = 36 km/h. Para chegar a 72 km/h (20 m/s), são necessários 10 s.",
+      "fundamento": "v = v₀ + at; conversão de unidades.",
+      "pegadinha": "A banca mistura m/s e km/h.",
+      "dica": "Converta antes de comparar."
+    },
+    "lote": 2,
+    "origem": "banca"
+  }
 ]

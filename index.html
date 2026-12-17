@@ -1104,7 +1104,13 @@ const TAXONOMIA_ADM = [
   ] },
   { id: 'administrativo-agentes-publicos-e-regime-disciplinar-grp', nome: 'Agentes públicos e regime disciplinar', filhos: [
     { id: 'administrativo-agentes-publicos', nome: 'Agentes públicos', temas: ['Agentes públicos'] },
-    { id: 'administrativo-agentes-publicos-lei-8-112', nome: 'Agentes públicos (Lei 8.112)', temas: ['Agentes públicos (Lei 8.112)'] },
+    { id: 'administrativo-ap8112-sub-grp', nome: 'Agentes públicos (Lei 8.112)', filhos: [
+      { id: 'administrativo-ap8112-provimento-posse', nome: 'Provimento e posse', temas: ['Agentes públicos (Lei 8.112): provimento e posse'] },
+      { id: 'administrativo-ap8112-reintegracao-recondução', nome: 'Reintegração, recondução e readaptação', temas: ['Agentes públicos (Lei 8.112): reintegração, recondução e readaptação'] },
+      { id: 'administrativo-ap8112-vacancia', nome: 'Vacância do cargo público', temas: ['Agentes públicos (Lei 8.112): vacância do cargo público'] },
+      { id: 'administrativo-ap8112-ferias', nome: 'Férias do servidor', temas: ['Agentes públicos (Lei 8.112): férias do servidor'] },
+      { id: 'administrativo-ap8112-proibicoes', nome: 'Proibições do servidor', temas: ['Agentes públicos (Lei 8.112): proibições do servidor'] },
+    ] },
     { id: 'administrativo-regime-disciplinar', nome: 'Regime disciplinar', temas: ['Regime disciplinar'] },
     { id: 'administrativo-responsabilidades-do-servidor', nome: 'Responsabilidades do servidor', temas: ['Responsabilidades do servidor'] },
     { id: 'administrativo-processo-administrativo', nome: 'Processo administrativo', temas: ['Processo administrativo'] },
@@ -1123,7 +1129,13 @@ const TAXONOMIA_CONST = [
     { id: 'constitucional-principios-fundamentais', nome: 'Princípios fundamentais', temas: ['Princípios fundamentais'] },
   ] },
   { id: 'constitucional-direitos-e-garantias-fundamentais-grp', nome: 'Direitos e garantias fundamentais', filhos: [
-    { id: 'constitucional-direitos-e-garantias-fundamentais', nome: 'Direitos e garantias fundamentais', temas: ['Direitos e garantias fundamentais'] },
+    { id: 'constitucional-dgf-sub-grp', nome: 'Direitos e garantias fundamentais (art. 5º)', filhos: [
+      { id: 'constitucional-dgf-liberdades', nome: 'Liberdades de expressão, associação e reunião', temas: ['Direitos e garantias fundamentais: liberdades de expressão, associação e reunião'] },
+      { id: 'constitucional-dgf-sigilo', nome: 'Sigilo das comunicações', temas: ['Direitos e garantias fundamentais: sigilo das comunicações'] },
+      { id: 'constitucional-dgf-prisao', nome: 'Prisão e direitos do preso', temas: ['Direitos e garantias fundamentais: prisão e direitos do preso'] },
+      { id: 'constitucional-dgf-crimes', nome: 'Crimes inafiançáveis, imprescritíveis e extradição', temas: ['Direitos e garantias fundamentais: crimes inafiançáveis, imprescritíveis e extradição'] },
+      { id: 'constitucional-dgf-tratados', nome: 'Tratados internacionais e vedações específicas', temas: ['Direitos e garantias fundamentais: tratados internacionais e vedações específicas'] },
+    ] },
     { id: 'constitucional-direitos-fundamentais', nome: 'Direitos fundamentais', temas: ['Direitos fundamentais'] },
     { id: 'constitucional-direitos-sociais', nome: 'Direitos sociais', temas: ['Direitos sociais'] },
     { id: 'constitucional-remedios-constitucionais', nome: 'Remédios constitucionais', temas: ['Remédios constitucionais'] },
@@ -1157,7 +1169,14 @@ const TAXONOMIA_DH = [
     { id: 'direitos-humanos-sistema-global-onu', nome: 'Sistema global (ONU)', temas: ['Sistema global (ONU)'] },
   ] },
   { id: 'direitos-humanos-sistema-interamericano-e-tpi-grp', nome: 'Sistema interamericano e TPI', filhos: [
-    { id: 'direitos-humanos-sistema-interamericano', nome: 'Sistema interamericano', temas: ['Sistema interamericano'] },
+    { id: 'direitos-humanos-si-sub-grp', nome: 'Sistema interamericano', filhos: [
+      { id: 'direitos-humanos-si-prisao-civil', nome: 'Prisão civil por dívida', temas: ['Sistema interamericano: prisão civil por dívida'] },
+      { id: 'direitos-humanos-si-acesso-comissao-corte', nome: 'Acesso à Comissão e à Corte Interamericana', temas: ['Sistema interamericano: acesso à Comissão e à Corte Interamericana'] },
+      { id: 'direitos-humanos-si-vida-pena-morte', nome: 'Direito à vida e pena de morte', temas: ['Sistema interamericano: direito à vida e pena de morte'] },
+      { id: 'direitos-humanos-si-garantias-judiciais', nome: 'Garantias judiciais e liberdade pessoal', temas: ['Sistema interamericano: garantias judiciais e liberdade pessoal'] },
+      { id: 'direitos-humanos-si-jurisprudencia-brasil', nome: 'Jurisprudência da Corte e da Comissão contra o Brasil', temas: ['Sistema interamericano: jurisprudência da Corte e da Comissão contra o Brasil'] },
+      { id: 'direitos-humanos-si-composicao', nome: 'Composição da Corte e da Comissão', temas: ['Sistema interamericano: composição da Corte e da Comissão'] },
+    ] },
     { id: 'direitos-humanos-tribunal-penal-internacional', nome: 'Tribunal Penal Internacional', temas: ['Tribunal Penal Internacional'] },
   ] },
   { id: 'direitos-humanos-direitos-humanos-na-constituicao-grp', nome: 'Direitos humanos na Constituição', filhos: [
@@ -1181,7 +1200,13 @@ const TAXONOMIA_DH = [
 const TAXONOMIA_ETICA = [
   { id: 'etica-etica-e-servico-publico-grp', nome: 'Ética e serviço público', filhos: [
     { id: 'etica-etica-e-moral', nome: 'Ética e moral', temas: ['Ética e moral'] },
-    { id: 'etica-codigo-de-etica-decreto-1-171-1994', nome: 'Código de Ética (Decreto 1.171/1994)', temas: ['Código de Ética (Decreto 1.171/1994)'] },
+    { id: 'etica-codigo-de-etica-decreto-1-171-1994-grp', nome: 'Código de Ética (Decreto 1.171/1994)', filhos: [
+      { id: 'etica-cod1171-moralidade', nome: 'Moralidade, conceito e finalidade', temas: ['Código de Ética: moralidade, conceito e finalidade'] },
+      { id: 'etica-cod1171-conduta', nome: 'Conduta ética no exercício da função', temas: ['Código de Ética: conduta ética no exercício da função'] },
+      { id: 'etica-cod1171-deveres', nome: 'Deveres do servidor', temas: ['Código de Ética: deveres do servidor'] },
+      { id: 'etica-cod1171-vedacoes', nome: 'Vedações ao servidor', temas: ['Código de Ética: vedações ao servidor'] },
+      { id: 'etica-cod1171-comissao', nome: 'Comissão de Ética', temas: ['Código de Ética: Comissão de Ética'] },
+    ] },
     { id: 'etica-sistema-de-gestao-da-etica-decreto-6-029-2007', nome: 'Sistema de Gestão da Ética (Decreto 6.029/2007)', temas: ['Sistema de Gestão da Ética (Decreto 6.029/2007)'] },
   ] },
   { id: 'etica-conflito-de-interesses-e-nepotismo-grp', nome: 'Conflito de interesses e nepotismo', filhos: [
@@ -1199,7 +1224,12 @@ const TAXONOMIA_ETICA = [
 const TAXONOMIA_FIS = [
   { id: 'fisica-cinematica-grp', nome: 'Cinemática', filhos: [
     { id: 'fisica-vetores', nome: 'Vetores', temas: ['Vetores'] },
-    { id: 'fisica-cinematica-escalar', nome: 'Cinemática escalar', temas: ['Cinemática escalar'] },
+    { id: 'fisica-cinematica-escalar-grp', nome: 'Cinemática escalar', filhos: [
+      { id: 'fisica-ce-conversao-unidades', nome: 'Conversão de unidades de velocidade', temas: ['Cinemática escalar: conversão de unidades de velocidade'] },
+      { id: 'fisica-ce-velocidade-media', nome: 'Velocidade média', temas: ['Cinemática escalar: velocidade média'] },
+      { id: 'fisica-ce-equacoes-mru-mruv', nome: 'Equações do MRU e MRUV', temas: ['Cinemática escalar: equações do MRU e MRUV'] },
+      { id: 'fisica-ce-frenagem', nome: 'Frenagem e distância de parada', temas: ['Cinemática escalar: frenagem e distância de parada'] },
+    ] },
     { id: 'fisica-movimento-relativo', nome: 'Movimento relativo', temas: ['Movimento relativo'] },
     { id: 'fisica-graficos-do-movimento', nome: 'Gráficos do movimento', temas: ['Gráficos do movimento'] },
     { id: 'fisica-queda-livre', nome: 'Queda livre', temas: ['Queda livre'] },
@@ -1269,7 +1299,18 @@ const TAXONOMIA_INFO = [
 ];
 const TAXONOMIA_ING = [
   { id: 'ingles-compreensao-de-texto-grp', nome: 'Compreensão de texto', filhos: [
-    { id: 'ingles-compreensao-de-texto', nome: 'Compreensão de texto', temas: ['Compreensão de texto'] },
+    { id: 'ingles-compreensao-de-texto-sub-grp', nome: 'Compreensão de texto', filhos: [
+      { id: 'ingles-ct-radares', nome: 'Radares de velocidade', temas: ['Compreensão de texto: radares de velocidade'] },
+      { id: 'ingles-ct-fiscalizacao-cargas', nome: 'Fiscalização de cargas na fronteira', temas: ['Compreensão de texto: fiscalização de cargas na fronteira'] },
+      { id: 'ingles-ct-fadiga-caminhoneiros', nome: 'Fadiga em motoristas profissionais', temas: ['Compreensão de texto: fadiga em motoristas profissionais'] },
+      { id: 'ingles-ct-baterias-incendio', nome: 'Incêndio em baterias de veículos elétricos', temas: ['Compreensão de texto: incêndio em baterias de veículos elétricos'] },
+      { id: 'ingles-ct-mortes-transito', nome: 'Mortes no trânsito no mundo', temas: ['Compreensão de texto: mortes no trânsito no mundo'] },
+      { id: 'ingles-ct-campanhas-alcool', nome: 'Campanhas contra álcool ao volante', temas: ['Compreensão de texto: campanhas contra álcool ao volante'] },
+      { id: 'ingles-ct-pneus-eletricos', nome: 'Carros elétricos e desgaste de pneus', temas: ['Compreensão de texto: carros elétricos e desgaste de pneus'] },
+      { id: 'ingles-ct-drones', nome: 'Drones na polícia rodoviária', temas: ['Compreensão de texto: drones na polícia rodoviária'] },
+      { id: 'ingles-ct-fadiga-tecnologia', nome: 'Fadiga ao volante e tecnologia', temas: ['Compreensão de texto: fadiga ao volante e tecnologia'] },
+      { id: 'ingles-ct-contrabando', nome: 'Estratégias de contrabando na fronteira', temas: ['Compreensão de texto: estratégias de contrabando na fronteira'] },
+    ] },
     { id: 'ingles-tipologia-textual', nome: 'Tipologia textual', temas: ['Tipologia textual'] },
     { id: 'ingles-vocabulario', nome: 'Vocabulário', temas: ['Vocabulário'] },
   ] },
@@ -1326,7 +1367,13 @@ const TAXONOMIA_PENAL = [
     { id: 'penal-crimes-contra-a-pessoa', nome: 'Crimes contra a pessoa', temas: ['Crimes contra a pessoa'] },
     { id: 'penal-crimes-contra-o-patrimonio', nome: 'Crimes contra o patrimônio', temas: ['Crimes contra o patrimônio'] },
     { id: 'penal-crimes-contra-a-fe-publica', nome: 'Crimes contra a fé pública', temas: ['Crimes contra a fé pública'] },
-    { id: 'penal-crimes-contra-a-administracao-publica', nome: 'Crimes contra a administração pública', temas: ['Crimes contra a administração pública'] },
+    { id: 'penal-cap-sub-grp', nome: 'Crimes contra a administração pública', filhos: [
+      { id: 'penal-cap-peculato', nome: 'Peculato', temas: ['Crimes contra a administração pública: peculato'] },
+      { id: 'penal-cap-corrupcao-concussao', nome: 'Corrupção e concussão', temas: ['Crimes contra a administração pública: corrupção e concussão'] },
+      { id: 'penal-cap-prevaricacao', nome: 'Prevaricação', temas: ['Crimes contra a administração pública: prevaricação'] },
+      { id: 'penal-cap-conceito-funcionario', nome: 'Conceito de funcionário público para fins penais', temas: ['Crimes contra a administração pública: conceito de funcionário público para fins penais'] },
+      { id: 'penal-cap-particular', nome: 'Crimes praticados por particular contra a administração', temas: ['Crimes contra a administração pública: crimes praticados por particular contra a administração'] },
+    ] },
     { id: 'penal-crimes-contra-a-paz-publica', nome: 'Crimes contra a paz pública', temas: ['Crimes contra a paz pública'] },
   ] },
 ];
@@ -1340,7 +1387,12 @@ const TAXONOMIA_PP = [
     { id: 'processo-penal-acordo-de-nao-persecucao-penal', nome: 'Acordo de não persecução penal', temas: ['Acordo de não persecução penal'] },
   ] },
   { id: 'processo-penal-prova-grp', nome: 'Prova', filhos: [
-    { id: 'processo-penal-provas', nome: 'Provas', temas: ['Provas'] },
+    { id: 'processo-penal-provas-sub-grp', nome: 'Provas', filhos: [
+      { id: 'processo-penal-pv-valoracao-ilicitas', nome: 'Valoração da prova e provas ilícitas', temas: ['Provas: valoração da prova e provas ilícitas'] },
+      { id: 'processo-penal-pv-cadeia-custodia', nome: 'Cadeia de custódia e exame de corpo de delito', temas: ['Provas: cadeia de custódia e exame de corpo de delito'] },
+      { id: 'processo-penal-pv-interrogatorio', nome: 'Interrogatório e confissão do acusado', temas: ['Provas: interrogatório e confissão do acusado'] },
+      { id: 'processo-penal-pv-testemunhal', nome: 'Prova testemunhal e reconhecimento de pessoas', temas: ['Provas: prova testemunhal e reconhecimento de pessoas'] },
+    ] },
     { id: 'processo-penal-busca-e-apreensao', nome: 'Busca e apreensão', temas: ['Busca e apreensão'] },
     { id: 'processo-penal-busca-pessoal', nome: 'Busca pessoal', temas: ['Busca pessoal'] },
   ] },
@@ -1611,7 +1663,7 @@ Object.assign(MAPA_STAMINA, {
   'Recursos': ['Processo administrativo'],
   'Sinalização · Anexo II': ['Sinalização']
 });
-const materiasSt = () => ORDEM.filter(s => OBJ.temas.some(t => t.materia === s));
+const materiasSt = () => ORDEM.filter(s => taxonomiaMateria(s) || OBJ.temas.some(t => t.materia === s));
 function temasSt(materia) {
   return OBJ.temas.filter(t => !materia || materia === 'todas' || t.materia === materia).map(t => ({ ...t, curti: t.curti || 0, amei: t.amei || 0, nao_curti: t.nao_curti || 0, erradas: t.tentativas - t.certas, acerto: t.tentativas ? t.certas / t.tentativas : null,
     peso: (t.erradas_agora || 0) + (t.nao_curti || 0) }));
@@ -1679,8 +1731,8 @@ function renderStTree() {
   const ms = MATERIAS.length ? MATERIAS : ORDEM.map(s => ({ slug: s, curto: curto(s) }));
   return ms.map(m => {
     const temas = OBJ.temas.filter(t => t.materia === m.slug);
-    if (!temas.length) return '';
     const taxonomia = taxonomiaMateria(m.slug);
+    if (!temas.length && !taxonomia) return '';
     if (taxonomia) {
       const renderNo = (n, prefix = []) => {
         const path = [...prefix, n.nome], associados = new Set(temasDiretosTaxonomia(n));
@@ -1819,7 +1871,7 @@ async function abrirStamina(materia, tema) {
   const seed = ST.seed;
   try { await carregarSt(); } catch (e) { if (seed === ST.seed) { ST.erro = e.message; renderStamina(); } return; }
   if (seed !== ST.seed) return;
-  if (materia !== 'todas' && !OBJ.temas.some(t => t.materia === materia)) return abrirStamina('portugues', 'todos');
+  if (materia !== 'todas' && !taxonomiaMateria(materia) && !OBJ.temas.some(t => t.materia === materia)) return abrirStamina('portugues', 'todos');
   const noTaxonomia = taxonomiaMateria(materia) && noTaxPorId(materia, tema);
   if (!ST.total && !['todos', 'erros', 'naocurti'].includes(tema) && !OBJ.temas.some(t => t.materia === materia && t.tema === tema) && !(noTaxonomia && temasDaTaxonomia(materia, tema).length)) return abrirStamina(materia, 'todos');
   renderStamina('en');

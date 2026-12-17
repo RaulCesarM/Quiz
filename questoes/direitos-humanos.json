@@ -1,102 +1,1602 @@
 [
-{"id": "dhu-0001", "tema": "Teoria geral", "ref": "Doutrina; Declaração de Viena (1993)", "enunciado": "Os direitos humanos são considerados universais, indivisíveis e interdependentes.", "gabarito": "C", "mecanica": "literal", "explicacao": {"porque": "A Declaração e Programa de Ação de Viena consagrou que todos os direitos humanos são universais, indivisíveis, interdependentes e inter-relacionados.", "fundamento": "Declaração de Viena (1993), § 5º.", "pegadinha": "Indivisibilidade: não se protege uma geração de direitos sacrificando outra.", "dica": "Universais, indivisíveis, interdependentes."}, "lote": 1, "origem": "banca"},
-{"id": "dhu-0002", "tema": "Teoria geral", "ref": "Doutrina", "enunciado": "Os direitos humanos são absolutos, não admitindo restrição em nenhuma hipótese.", "gabarito": "E", "mecanica": "totalizacao", "explicacao": {"porque": "Em regra, os direitos humanos são relativos e podem ser limitados quando entram em conflito entre si, por ponderação. Poucos são tratados como absolutos, como a proibição da tortura.", "fundamento": "Doutrina majoritária.", "pegadinha": "Generalizar a exceção (tortura) para todos os direitos.", "dica": "Quase todo direito tem limite."}, "lote": 1, "origem": "banca"},
-{"id": "dhu-0003", "tema": "Teoria geral", "ref": "Doutrina", "enunciado": "Os direitos de primeira geração correspondem aos direitos sociais, econômicos e culturais.", "gabarito": "E", "mecanica": "conceito", "explicacao": {"porque": "A primeira geração reúne os direitos civis e políticos (liberdade). Os sociais, econômicos e culturais são de segunda geração (igualdade).", "fundamento": "Doutrina (classificação de Karel Vasak).", "pegadinha": "Troca entre gerações vizinhas.", "dica": "Liberdade, igualdade, fraternidade: 1ª, 2ª, 3ª."}, "lote": 1, "origem": "banca"},
-{"id": "dhu-0004", "tema": "Teoria geral", "ref": "Doutrina", "enunciado": "Os direitos de terceira geração, também chamados de direitos de solidariedade ou fraternidade, incluem o direito ao meio ambiente equilibrado e o direito à paz.", "gabarito": "C", "mecanica": "parafrase", "explicacao": {"porque": "A terceira geração protege interesses difusos da humanidade, como meio ambiente, paz e desenvolvimento.", "fundamento": "Doutrina.", "pegadinha": "Parte da doutrina coloca a paz na quinta geração, mas a classificação tradicional a mantém na terceira.", "dica": "Terceira: direitos de todos ao mesmo tempo."}, "lote": 1, "origem": "banca"},
-{"id": "dhu-0005", "tema": "Teoria geral", "ref": "Doutrina", "enunciado": "Pelo princípio da vedação do retrocesso, os direitos humanos já reconhecidos não podem ser suprimidos ou reduzidos.", "gabarito": "C", "mecanica": "parafrase", "explicacao": {"porque": "O princípio impede que o Estado elimine ou esvazie a proteção já conquistada.", "fundamento": "Doutrina; também chamado efeito cliquet.", "pegadinha": "A vedação não impede ajustes, mas impede o esvaziamento do núcleo do direito.", "dica": "Direito conquistado não volta atrás."}, "lote": 1, "origem": "banca"},
-{"id": "dhu-0006", "tema": "Sistema global (ONU)", "ref": "DUDH (1948)", "enunciado": "A Declaração Universal dos Direitos Humanos foi aprovada pela Assembleia Geral da ONU em 1948, sob a forma de resolução.", "gabarito": "C", "mecanica": "literal", "explicacao": {"porque": "A DUDH é a Resolução 217-A (III) da Assembleia Geral, de 10 de dezembro de 1948.", "fundamento": "DUDH (1948).", "pegadinha": "Não é tratado, por isso não passa por ratificação.", "dica": "DUDH: resolução de 1948."}, "lote": 1, "origem": "banca"},
-{"id": "dhu-0007", "tema": "Sistema global (ONU)", "ref": "DUDH (1948)", "enunciado": "A Declaração Universal dos Direitos Humanos é um tratado internacional que, por ter sido ratificado pelo Brasil, possui força de emenda constitucional.", "gabarito": "E", "mecanica": "conceito", "explicacao": {"porque": "A DUDH é resolução, não tratado, e não passou pelo rito de emenda constitucional. Sua força decorre do reconhecimento como costume internacional e princípios gerais.", "fundamento": "DUDH; CF/1988, art. 5º, § 3º.", "pegadinha": "Confundir importância política com natureza jurídica de tratado.", "dica": "DUDH não se ratifica."}, "lote": 1, "origem": "banca"},
-{"id": "dhu-0008", "tema": "Sistema global (ONU)", "ref": "DUDH, art. 5º", "enunciado": "Segundo a Declaração Universal dos Direitos Humanos, ninguém será submetido à tortura, nem a tratamento ou castigo cruel, desumano ou degradante.", "gabarito": "C", "mecanica": "literal", "explicacao": {"porque": "É o art. 5º da DUDH, repetido na Constituição (art. 5º, III).", "fundamento": "DUDH, art. 5º.", "pegadinha": "A redação é quase idêntica à da Constituição brasileira.", "dica": "Tortura: proibida em todos os textos."}, "lote": 1, "origem": "banca"},
-{"id": "dhu-0009", "tema": "Sistema interamericano", "ref": "Convenção Americana, art. 7.7", "enunciado": "A Convenção Americana sobre Direitos Humanos admite a prisão civil por dívida apenas no caso de inadimplemento de obrigação alimentar.", "gabarito": "C", "mecanica": "literal", "explicacao": {"porque": "A Convenção só admite a prisão civil do devedor de alimentos.", "fundamento": "Convenção Americana (Pacto de San José), art. 7.7.", "pegadinha": "A Constituição também previa a do depositário infiel, mas o STF a afastou com base na Convenção.", "dica": "Prisão civil: só pensão alimentícia."}, "lote": 1, "origem": "banca"},
-{"id": "dhu-0010", "tema": "Sistema interamericano", "ref": "STF, Súmula Vinculante 25", "enunciado": "É lícita a prisão civil do depositário infiel, qualquer que seja a modalidade do depósito.", "gabarito": "E", "mecanica": "jurisprudencia", "explicacao": {"porque": "Para o STF, é ilícita a prisão civil do depositário infiel, qualquer que seja a modalidade do depósito.", "fundamento": "STF, Súmula Vinculante 25; RE 466.343.", "pegadinha": "O texto da Constituição ainda menciona o depositário infiel, mas a norma ficou sem aplicação.", "dica": "Depositário infiel não vai preso."}, "lote": 1, "origem": "banca"},
-{"id": "dhu-0011", "tema": "Incorporação dos tratados", "ref": "STF, RE 466.343", "enunciado": "Para o STF, os tratados de direitos humanos incorporados sem o quórum de emenda constitucional têm status supralegal.", "gabarito": "C", "mecanica": "jurisprudencia", "explicacao": {"porque": "Ficam abaixo da Constituição e acima das leis ordinárias, paralisando a legislação infraconstitucional em sentido contrário.", "fundamento": "STF, RE 466.343.", "pegadinha": "Com o quórum do art. 5º, § 3º, o tratado equivale a emenda constitucional.", "dica": "Sem quórum de emenda: supralegal."}, "lote": 1, "origem": "banca"},
-{"id": "dhu-0012", "tema": "Incorporação dos tratados", "ref": "Decreto 6.949/2009", "enunciado": "A Convenção sobre os Direitos das Pessoas com Deficiência foi incorporada ao ordenamento brasileiro com status de emenda constitucional.", "gabarito": "C", "mecanica": "literal", "explicacao": {"porque": "Foi o primeiro tratado aprovado pelo rito do art. 5º, § 3º, com seu Protocolo Facultativo.", "fundamento": "Decreto 6.949/2009; CF/1988, art. 5º, § 3º.", "pegadinha": "Também têm esse status o Tratado de Marraqueche e a Convenção Interamericana contra o Racismo.", "dica": "Pessoa com deficiência: primeiro tratado com força de emenda."}, "lote": 1, "origem": "banca"},
-{"id": "dhu-0013", "tema": "Incorporação dos tratados", "ref": "STF, RE 466.343", "enunciado": "O Pacto de San José da Costa Rica foi aprovado pelo Congresso Nacional com o quórum de emenda constitucional.", "gabarito": "E", "mecanica": "conceito", "explicacao": {"porque": "O Pacto foi incorporado em 1992, antes da EC 45/2004, sem o rito especial. Por isso tem status supralegal.", "fundamento": "Decreto 678/1992; STF, RE 466.343.", "pegadinha": "Importância do tratado não define seu status: o que define é o rito de aprovação.", "dica": "San José: supralegal."}, "lote": 1, "origem": "banca"},
-{"id": "dhu-0014", "tema": "Sistema interamericano", "ref": "Decreto 4.463/2002", "enunciado": "O Brasil reconheceu a competência contenciosa da Corte Interamericana de Direitos Humanos.", "gabarito": "C", "mecanica": "literal", "explicacao": {"porque": "O reconhecimento ocorreu em 1998, para fatos posteriores a essa data, e foi promulgado pelo Decreto 4.463/2002.", "fundamento": "Decreto 4.463/2002.", "pegadinha": "O Brasil já foi condenado pela Corte em vários casos, como Maria da Penha (na Comissão) e Ximenes Lopes (na Corte).", "dica": "Brasil aceita a Corte desde 1998."}, "lote": 1, "origem": "banca"},
-{"id": "dhu-0015", "tema": "Sistema interamericano", "ref": "Convenção Americana, art. 61", "enunciado": "Qualquer pessoa pode apresentar um caso diretamente à Corte Interamericana de Direitos Humanos.", "gabarito": "E", "mecanica": "competencia", "explicacao": {"porque": "Só os Estados-partes e a Comissão Interamericana podem submeter casos à Corte. A pessoa peticiona à Comissão.", "fundamento": "Convenção Americana, arts. 44 e 61.", "pegadinha": "Troca entre Comissão e Corte, os dois órgãos do sistema.", "dica": "Pessoa vai à Comissão; Comissão leva à Corte."}, "lote": 1, "origem": "banca"},
-{"id": "dhu-0016", "tema": "Sistema interamericano", "ref": "Convenção Americana, art. 44", "enunciado": "Qualquer pessoa, grupo de pessoas ou entidade não governamental legalmente reconhecida em um ou mais Estados-membros pode apresentar à Comissão Interamericana petições com denúncias de violação da Convenção.", "gabarito": "C", "mecanica": "literal", "explicacao": {"porque": "A legitimidade para peticionar à Comissão é amplíssima.", "fundamento": "Convenção Americana, art. 44.", "pegadinha": "Não precisa ser a própria vítima.", "dica": "Comissão: qualquer um denuncia."}, "lote": 1, "origem": "banca"},
-{"id": "dhu-0017", "tema": "Sistema interamericano", "ref": "Convenção Americana, art. 46", "enunciado": "Para que uma petição seja admitida pela Comissão Interamericana, exige-se, em regra, o prévio esgotamento dos recursos da jurisdição interna.", "gabarito": "C", "mecanica": "literal", "explicacao": {"porque": "O sistema internacional é subsidiário: primeiro o Estado tem a chance de resolver.", "fundamento": "Convenção Americana, art. 46.", "pegadinha": "Há exceções, como demora injustificada ou falta de devido processo interno.", "dica": "Primeiro a Justiça do país."}, "lote": 1, "origem": "banca"},
-{"id": "dhu-0018", "tema": "Proteção interna", "ref": "CF, art. 109, § 5º", "enunciado": "Nas hipóteses de grave violação de direitos humanos, o Procurador-Geral da República poderá suscitar, perante o STJ, o incidente de deslocamento de competência para a Justiça Federal.", "gabarito": "C", "mecanica": "literal", "explicacao": {"porque": "É a federalização das graves violações, criada pela EC 45/2004, para assegurar o cumprimento de obrigações internacionais.", "fundamento": "CF/1988, art. 109, V-A e § 5º.", "pegadinha": "Legitimado: só o PGR. Julgamento: STJ.", "dica": "IDC: PGR pede, STJ decide."}, "lote": 1, "origem": "banca"},
-{"id": "dhu-0019", "tema": "Proteção interna", "ref": "CF, art. 109, § 5º", "enunciado": "O incidente de deslocamento de competência é suscitado pelo Procurador-Geral da República perante o Supremo Tribunal Federal.", "gabarito": "E", "mecanica": "competencia", "explicacao": {"porque": "O incidente é julgado pelo Superior Tribunal de Justiça.", "fundamento": "CF/1988, art. 109, § 5º.", "pegadinha": "O legitimado está certo; o tribunal, não.", "dica": "IDC é no STJ."}, "lote": 1, "origem": "banca"},
-{"id": "dhu-0020", "tema": "Uso da força", "ref": "Código de Conduta da ONU (1979), art. 3º", "enunciado": "Segundo o Código de Conduta da ONU para os Encarregados da Aplicação da Lei, esses agentes só podem empregar a força quando estritamente necessária e na medida exigida para o cumprimento de seu dever.", "gabarito": "C", "mecanica": "literal", "explicacao": {"porque": "É o núcleo do art. 3º do Código: necessidade e proporcionalidade.", "fundamento": "Código de Conduta para os Encarregados da Aplicação da Lei, Resolução 34/169 da ONU (1979), art. 3º.", "pegadinha": "Força não é proibida; é excepcional e proporcional.", "dica": "Força: só a necessária."}, "lote": 1, "origem": "banca"},
-{"id": "dhu-0021", "tema": "Uso da força", "ref": "Código de Conduta da ONU (1979), art. 1º", "enunciado": "O Código de Conduta da ONU para os Encarregados da Aplicação da Lei aplica-se apenas a policiais militares, não alcançando agentes civis.", "gabarito": "E", "mecanica": "totalizacao", "explicacao": {"porque": "O Código alcança todos os agentes da lei, nomeados ou eleitos, que exerçam poderes policiais, especialmente de prisão ou detenção, civis ou militares.", "fundamento": "Código de Conduta da ONU (1979), art. 1º e comentário.", "pegadinha": "A restrição a uma categoria não existe no texto.", "dica": "Prende ou detém? O Código vale para você."}, "lote": 1, "origem": "banca"},
-{"id": "dhu-0022", "tema": "Uso da força", "ref": "Princípios Básicos da ONU (1990), princípio 9", "enunciado": "Os Princípios Básicos da ONU sobre o Uso da Força e de Armas de Fogo admitem o uso intencional letal de armas de fogo apenas quando estritamente inevitável para proteger a vida.", "gabarito": "C", "mecanica": "literal", "explicacao": {"porque": "O uso letal intencional é a última hipótese, só para proteger vidas.", "fundamento": "Princípios Básicos sobre o Uso da Força e de Armas de Fogo (ONU, 1990), princípio 9.", "pegadinha": "Proteger patrimônio não justifica uso letal intencional.", "dica": "Letal só para salvar vida."}, "lote": 1, "origem": "banca"},
-{"id": "dhu-0023", "tema": "Uso da força", "ref": "Princípios Básicos da ONU (1990), princípio 9", "enunciado": "Pelos Princípios Básicos da ONU, o uso de arma de fogo é permitido contra qualquer pessoa em fuga, independentemente do perigo que ela represente.", "gabarito": "E", "mecanica": "condicao", "explicacao": {"porque": "Contra quem foge, a arma só pode ser usada se a pessoa representar perigo grave e iminente de morte ou lesão grave e se medidas menos extremas forem insuficientes.", "fundamento": "Princípios Básicos da ONU (1990), princípio 9.", "pegadinha": "O item apaga a condição do perigo.", "dica": "Fuga sozinha não autoriza o tiro."}, "lote": 1, "origem": "banca"},
-{"id": "dhu-0024", "tema": "Uso da força", "ref": "Lei 13.060/2014, art. 2º, parágrafo único, I", "enunciado": "Segundo a Lei 13.060/2014, não é legítimo o uso de arma de fogo contra pessoa em fuga que esteja desarmada ou que não represente risco imediato de morte ou de lesão aos agentes de segurança pública ou a terceiros.", "gabarito": "C", "mecanica": "literal", "explicacao": {"porque": "A lei brasileira incorporou os padrões internacionais do uso progressivo da força.", "fundamento": "Lei 13.060/2014, art. 2º, parágrafo único, I.", "pegadinha": "A lei é escrita em forma negativa: diz quando não é legítimo.", "dica": "Fugitivo desarmado e sem risco: sem tiro."}, "lote": 1, "origem": "banca"},
-{"id": "dhu-0025", "tema": "Uso da força", "ref": "Lei 13.060/2014, art. 2º, parágrafo único, II", "enunciado": "A Lei 13.060/2014 considera legítimo o uso de arma de fogo contra veículo que desrespeite bloqueio policial em via pública, ainda que o ato não represente risco de morte ou de lesão aos agentes ou a terceiros.", "gabarito": "E", "mecanica": "condicao", "explicacao": {"porque": "A lei veda o uso de arma de fogo contra veículo que fura bloqueio, exceto quando o ato representar risco de morte ou lesão aos agentes de segurança pública ou a terceiros.", "fundamento": "Lei 13.060/2014, art. 2º, parágrafo único, II.", "pegadinha": "Situação central na rotina da PRF; o item apaga a exceção que exige risco.", "dica": "Furou o bloqueio? Só atira se houver risco à vida."}, "lote": 1, "origem": "banca"},
-{"id": "dhu-0026", "tema": "Uso da força", "ref": "Lei 13.060/2014, art. 2º", "enunciado": "Os órgãos de segurança pública deverão priorizar a utilização dos instrumentos de menor potencial ofensivo, desde que seu uso não coloque em risco a integridade física ou psíquica dos policiais, obedecendo aos princípios da legalidade, necessidade, razoabilidade e proporcionalidade.", "gabarito": "C", "mecanica": "literal", "explicacao": {"porque": "O item reproduz o caput do art. 2º da Lei 13.060/2014.", "fundamento": "Lei 13.060/2014, art. 2º.", "pegadinha": "A prioridade cede quando o instrumento menos letal coloca o policial em risco.", "dica": "Primeiro o menos letal, se for seguro."}, "lote": 1, "origem": "banca"},
-{"id": "dhu-0027", "tema": "Tortura", "ref": "Convenção da ONU contra a Tortura, art. 2.2", "enunciado": "Segundo a Convenção da ONU contra a Tortura, nenhuma circunstância excepcional, como ameaça ou estado de guerra ou instabilidade política interna, pode ser invocada como justificativa para a tortura.", "gabarito": "C", "mecanica": "literal", "explicacao": {"porque": "A proibição da tortura é absoluta no direito internacional.", "fundamento": "Convenção contra a Tortura (ONU, 1984), art. 2.2.", "pegadinha": "É um dos raros direitos realmente absolutos.", "dica": "Tortura: nunca, nem na guerra."}, "lote": 1, "origem": "banca"},
-{"id": "dhu-0028", "tema": "Tortura", "ref": "Convenção da ONU contra a Tortura, art. 2.3", "enunciado": "Segundo a Convenção da ONU contra a Tortura, a ordem de superior hierárquico pode ser invocada como justificativa para a tortura.", "gabarito": "E", "mecanica": "modal", "explicacao": {"porque": "A Convenção afirma expressamente que a ordem de superior ou de autoridade pública não pode ser invocada como justificativa.", "fundamento": "Convenção contra a Tortura (ONU, 1984), art. 2.3.", "pegadinha": "A obediência hierárquica do CP não se estende à tortura.", "dica": "Ordem superior não justifica tortura."}, "lote": 1, "origem": "banca"},
-{"id": "dhu-0029", "tema": "Sistema global (ONU)", "ref": "PIDCP, art. 4º", "enunciado": "O Pacto Internacional sobre Direitos Civis e Políticos prevê que, em situações excepcionais que ameacem a existência da nação, os Estados podem suspender quaisquer direitos, inclusive a proibição da tortura.", "gabarito": "E", "mecanica": "totalizacao", "explicacao": {"porque": "O Pacto admite suspensões em emergência, mas lista direitos inderrogáveis, como vida, proibição da tortura, da escravidão e a legalidade penal.", "fundamento": "Pacto Internacional sobre Direitos Civis e Políticos, art. 4º.", "pegadinha": "O “quaisquer” ignora o núcleo inderrogável.", "dica": "Na emergência, vida e proibição da tortura continuam valendo."}, "lote": 1, "origem": "banca"},
-{"id": "dhu-0030", "tema": "Sistema interamericano", "ref": "Convenção Americana, art. 4.1", "enunciado": "Pela Convenção Americana sobre Direitos Humanos, o direito à vida deve ser protegido pela lei e, em geral, desde o momento da concepção.", "gabarito": "C", "mecanica": "literal", "explicacao": {"porque": "É a redação do art. 4.1 da Convenção, com a expressão “em geral”.", "fundamento": "Convenção Americana, art. 4.1.", "pegadinha": "A expressão “em geral” é a que a banca costuma retirar.", "dica": "Vida protegida, em geral, desde a concepção."}, "lote": 1, "origem": "banca"},
-{"id": "dhu-0031", "tema": "Sistema interamericano", "ref": "Convenção Americana, art. 4.3", "enunciado": "A Convenção Americana permite que os Estados que aboliram a pena de morte a restabeleçam para crimes graves.", "gabarito": "E", "mecanica": "modal", "explicacao": {"porque": "A Convenção proíbe o restabelecimento da pena de morte nos Estados que a tenham abolido.", "fundamento": "Convenção Americana, art. 4.3.", "pegadinha": "É a cláusula de não retorno.", "dica": "Aboliu a pena de morte? Não volta."}, "lote": 1, "origem": "banca"},
-{"id": "dhu-0032", "tema": "Sistema interamericano", "ref": "Convenção Americana, art. 7.5", "enunciado": "Pela Convenção Americana, toda pessoa detida deve ser conduzida, sem demora, à presença de um juiz ou outra autoridade autorizada por lei a exercer funções judiciais.", "gabarito": "C", "mecanica": "literal", "explicacao": {"porque": "Esse dispositivo é o fundamento internacional da audiência de custódia.", "fundamento": "Convenção Americana, art. 7.5.", "pegadinha": "No Brasil, a autoridade é o juiz, em 24 horas (CPP, art. 310).", "dica": "Preso vai ao juiz sem demora."}, "lote": 1, "origem": "banca"},
-{"id": "dhu-0033", "tema": "Sistema interamericano", "ref": "Convenção Americana, art. 7.5", "enunciado": "A audiência de custódia não tem fundamento em tratados internacionais, decorrendo exclusivamente de construção jurisprudencial brasileira.", "gabarito": "E", "mecanica": "conceito", "explicacao": {"porque": "A audiência de custódia tem base na Convenção Americana (art. 7.5) e no PIDCP (art. 9.3), hoje positivada no CPP.", "fundamento": "Convenção Americana, art. 7.5; PIDCP, art. 9.3; CPP, art. 310.", "pegadinha": "O CNJ e o STF a implantaram antes da lei, mas com fundamento nos tratados.", "dica": "Custódia nasce do Pacto de San José."}, "lote": 1, "origem": "banca"},
-{"id": "dhu-0034", "tema": "Sistema interamericano", "ref": "Convenção Americana, art. 13", "enunciado": "A Convenção Americana admite a censura prévia como regra, para proteger a moral pública.", "gabarito": "E", "mecanica": "conceito", "explicacao": {"porque": "A Convenção proíbe a censura prévia e admite apenas responsabilidades posteriores. A exceção é a classificação de espetáculos públicos para proteger crianças e adolescentes.", "fundamento": "Convenção Americana, art. 13.2 e 13.4.", "pegadinha": "A exceção dos espetáculos foi transformada em regra.", "dica": "Censura prévia: proibida."}, "lote": 1, "origem": "banca"},
-{"id": "dhu-0035", "tema": "Sistema interamericano", "ref": "Convenção Americana, art. 8.2, h", "enunciado": "A Convenção Americana assegura a toda pessoa acusada de delito o direito de recorrer da sentença para juiz ou tribunal superior.", "gabarito": "C", "mecanica": "literal", "explicacao": {"porque": "É a garantia do duplo grau de jurisdição em matéria penal.", "fundamento": "Convenção Americana, art. 8.2, “h”.", "pegadinha": "A Constituição não prevê o duplo grau de forma expressa; ele vem da Convenção.", "dica": "Condenado pode recorrer."}, "lote": 1, "origem": "banca"},
-{"id": "dhu-0036", "tema": "Proteção da mulher", "ref": "CEDAW, art. 4º", "enunciado": "A Convenção sobre a Eliminação de Todas as Formas de Discriminação contra a Mulher considera discriminatórias as medidas especiais de caráter temporário destinadas a acelerar a igualdade de fato entre homens e mulheres.", "gabarito": "E", "mecanica": "modal", "explicacao": {"porque": "A Convenção diz o contrário: essas ações afirmativas temporárias não são consideradas discriminação.", "fundamento": "CEDAW (1979), art. 4º.", "pegadinha": "Inversão do sentido da norma.", "dica": "Ação afirmativa temporária não é discriminação."}, "lote": 1, "origem": "banca"},
-{"id": "dhu-0037", "tema": "Proteção da mulher", "ref": "Convenção de Belém do Pará (1994)", "enunciado": "A Convenção de Belém do Pará é o tratado interamericano voltado a prevenir, punir e erradicar a violência contra a mulher.", "gabarito": "C", "mecanica": "literal", "explicacao": {"porque": "É o tratado regional específico sobre violência contra a mulher, base da Lei Maria da Penha.", "fundamento": "Convenção Interamericana para Prevenir, Punir e Erradicar a Violência contra a Mulher (1994).", "pegadinha": "A CEDAW é da ONU; Belém do Pará é da OEA.", "dica": "Belém do Pará: violência contra a mulher, sistema interamericano."}, "lote": 1, "origem": "banca"},
-{"id": "dhu-0038", "tema": "Proteção da criança", "ref": "Convenção sobre os Direitos da Criança, art. 1º", "enunciado": "Para a Convenção da ONU sobre os Direitos da Criança, criança é todo ser humano com menos de dezoito anos de idade, salvo se a maioridade for alcançada antes, em conformidade com a lei aplicável.", "gabarito": "C", "mecanica": "literal", "explicacao": {"porque": "A Convenção não distingue criança de adolescente como o ECA.", "fundamento": "Convenção sobre os Direitos da Criança (1989), art. 1º.", "pegadinha": "O conceito do ECA (até 12 anos incompletos) é diferente.", "dica": "Para a ONU, criança vai até 18."}, "lote": 1, "origem": "banca"},
-{"id": "dhu-0039", "tema": "Proteção da criança", "ref": "Convenção sobre os Direitos da Criança, art. 1º", "enunciado": "Para a Convenção da ONU sobre os Direitos da Criança, criança é a pessoa até doze anos de idade incompletos, tal como no ECA.", "gabarito": "E", "mecanica": "conceito", "explicacao": {"porque": "Para a Convenção, criança é todo ser humano com menos de 18 anos, salvo maioridade antecipada pela lei aplicável.", "fundamento": "Convenção sobre os Direitos da Criança, art. 1º.", "pegadinha": "O item importa o conceito do ECA para o tratado.", "dica": "ECA: 12. ONU: 18."}, "lote": 1, "origem": "banca"},
-{"id": "dhu-0040", "tema": "Pessoas privadas de liberdade", "ref": "Regras de Mandela, regras 43 e 44", "enunciado": "As Regras de Mandela proíbem o isolamento prolongado de presos, assim entendido o que ultrapassa quinze dias consecutivos.", "gabarito": "C", "mecanica": "literal", "explicacao": {"porque": "As regras mínimas da ONU para o tratamento de presos vedam o isolamento indefinido e o prolongado, definido como o que passa de 15 dias seguidos.", "fundamento": "Regras Mínimas das Nações Unidas para o Tratamento de Reclusos (Regras de Mandela), regras 43 e 44.", "pegadinha": "O número de dias é o alvo das trocas.", "dica": "Isolamento: no máximo 15 dias seguidos."}, "lote": 1, "origem": "banca"},
-{"id": "dhu-0041", "tema": "Constituição e direitos humanos", "ref": "CF, arts. 1º e 4º", "enunciado": "A prevalência dos direitos humanos figura entre os fundamentos da República Federativa do Brasil, no art. 1º da Constituição.", "gabarito": "E", "mecanica": "conceito", "explicacao": {"porque": "A prevalência dos direitos humanos é princípio das relações internacionais (art. 4º, II). Entre os fundamentos está a dignidade da pessoa humana.", "fundamento": "CF/1988, arts. 1º e 4º.", "pegadinha": "Troca de dispositivo entre artigos vizinhos.", "dica": "Prevalência dos DH: art. 4º, relações internacionais."}, "lote": 1, "origem": "banca"},
-{"id": "dhu-0042", "tema": "Tribunal Penal Internacional", "ref": "CF, art. 5º, § 4º", "enunciado": "O Brasil se submete à jurisdição de qualquer tribunal penal internacional, independentemente de ter manifestado adesão à sua criação.", "gabarito": "E", "mecanica": "condicao", "explicacao": {"porque": "A Constituição submete o Brasil à jurisdição de Tribunal Penal Internacional a cuja criação tenha manifestado adesão.", "fundamento": "CF/1988, art. 5º, § 4º.", "pegadinha": "O item apaga a condição da adesão.", "dica": "Só o tribunal que o Brasil aceitou."}, "lote": 1, "origem": "banca"},
-{"id": "dhu-0043", "tema": "Tribunal Penal Internacional", "ref": "Estatuto de Roma, art. 25", "enunciado": "O Tribunal Penal Internacional julga Estados acusados de genocídio.", "gabarito": "E", "mecanica": "conceito", "explicacao": {"porque": "O TPI julga pessoas físicas. A responsabilidade de Estados é apreciada por outros órgãos, como a Corte Internacional de Justiça.", "fundamento": "Estatuto de Roma, art. 25.", "pegadinha": "Confundir TPI (pessoas) com CIJ (Estados).", "dica": "TPI julga gente, não país."}, "lote": 1, "origem": "banca"},
-{"id": "dhu-0044", "tema": "Tribunal Penal Internacional", "ref": "Estatuto de Roma, art. 29", "enunciado": "Os crimes da competência do Tribunal Penal Internacional não prescrevem.", "gabarito": "C", "mecanica": "literal", "explicacao": {"porque": "Genocídio, crimes contra a humanidade, crimes de guerra e agressão são imprescritíveis no Estatuto.", "fundamento": "Estatuto de Roma, art. 29.", "pegadinha": "A imprescritibilidade do Estatuto vai além do rol da Constituição.", "dica": "Crime do TPI não prescreve."}, "lote": 1, "origem": "banca"},
-{"id": "dhu-0045", "tema": "Tribunal Penal Internacional", "ref": "Estatuto de Roma, art. 102", "enunciado": "Segundo o Estatuto de Roma, a entrega de uma pessoa ao Tribunal Penal Internacional equivale à extradição.", "gabarito": "E", "mecanica": "conceito", "explicacao": {"porque": "O Estatuto distingue: entrega é ao TPI; extradição é de um Estado a outro Estado. Por isso a vedação de extraditar brasileiro nato não impede a entrega.", "fundamento": "Estatuto de Roma, art. 102.", "pegadinha": "A distinção resolve a aparente contradição com o art. 5º, LI, da Constituição.", "dica": "Para o TPI: entrega. Para outro país: extradição."}, "lote": 1, "origem": "banca"},
-{"id": "dhu-0046", "tema": "Refugiados", "ref": "Lei 9.474/1997, art. 8º", "enunciado": "O ingresso irregular no território nacional não constitui impedimento para o estrangeiro solicitar refúgio às autoridades competentes.", "gabarito": "C", "mecanica": "literal", "explicacao": {"porque": "Quem foge de perseguição costuma chegar sem documentos; a lei protege essa situação.", "fundamento": "Lei 9.474/1997, art. 8º.", "pegadinha": "A solicitação suspende processos administrativos ou criminais pela entrada irregular.", "dica": "Entrou irregular? Ainda pode pedir refúgio."}, "lote": 1, "origem": "banca"},
-{"id": "dhu-0047", "tema": "Refugiados", "ref": "Lei 9.474/1997, art. 7º, § 1º", "enunciado": "O refugiado pode ser deportado para o território em que sua vida ou liberdade esteja ameaçada, se tiver ingressado irregularmente no país.", "gabarito": "E", "mecanica": "condicao", "explicacao": {"porque": "Em hipótese alguma haverá deportação para fronteira de território em que a vida ou a liberdade estejam ameaçadas por raça, religião, nacionalidade, grupo social ou opinião política. É o princípio do non-refoulement.", "fundamento": "Lei 9.474/1997, art. 7º, § 1º.", "pegadinha": "O item cria uma exceção que a lei não admite.", "dica": "Non-refoulement: não se devolve para o perigo."}, "lote": 1, "origem": "banca"},
-{"id": "dhu-0048", "tema": "Sistema global (ONU)", "ref": "DUDH, art. 14", "enunciado": "Segundo a Declaração Universal dos Direitos Humanos, o direito de procurar e gozar asilo pode ser invocado inclusive em caso de perseguição legitimamente motivada por crimes de direito comum.", "gabarito": "E", "mecanica": "condicao", "explicacao": {"porque": "A DUDH exclui do direito de asilo a perseguição legitimamente motivada por crimes de direito comum ou por atos contrários aos propósitos da ONU.", "fundamento": "DUDH, art. 14.2.", "pegadinha": "O item apaga a exceção expressa.", "dica": "Asilo protege perseguido, não criminoso comum."}, "lote": 1, "origem": "banca"},
-{"id": "dhu-0049", "tema": "Teoria geral", "ref": "STF, RE 201.819", "enunciado": "Segundo o STF, os direitos fundamentais aplicam-se também às relações entre particulares, o que se denomina eficácia horizontal.", "gabarito": "C", "mecanica": "jurisprudencia", "explicacao": {"porque": "O STF reconheceu que associações privadas devem respeitar o devido processo legal ao excluir associados.", "fundamento": "STF, RE 201.819.", "pegadinha": "Eficácia vertical é Estado x particular; horizontal é particular x particular.", "dica": "Direitos fundamentais valem também entre pessoas."}, "lote": 1, "origem": "banca"},
-{"id": "dhu-0050", "tema": "Uso da força", "ref": "Lei 13.060/2014, art. 3º", "enunciado": "A Lei 13.060/2014 dispensa o poder público de fornecer instrumentos de menor potencial ofensivo a seus agentes, cabendo a estes adquiri-los.", "gabarito": "E", "mecanica": "modal", "explicacao": {"porque": "Cabe ao poder público dotar os agentes de segurança pública de instrumentos de menor potencial ofensivo para o uso racional da força.", "fundamento": "Lei 13.060/2014, art. 3º.", "pegadinha": "O item transfere ao agente um dever do Estado.", "dica": "Quem fornece o equipamento é o Estado."}, "lote": 1, "origem": "banca"},
-{"id": "dhu-0051", "tema": "Declaração Universal", "ref": "DUDH, art. 9º", "enunciado": "Segundo a Declaração Universal, ninguém será arbitrariamente preso, detido ou exilado.", "gabarito": "C", "mecanica": "literal", "explicacao": {"porque": "O item reproduz o art. 9º.", "fundamento": "DUDH, art. 9º.", "pegadinha": "A vedação é à prisão arbitrária, não a toda prisão.", "dica": "Prisão arbitrária: vedada."}, "lote": 2, "origem": "banca"},
-{"id": "dhu-0052", "tema": "Declaração Universal", "ref": "DUDH, 1948", "enunciado": "Por ser tratado internacional, a Declaração Universal dos Direitos Humanos precisou ser ratificada pelo Brasil para produzir efeitos.", "gabarito": "E", "mecanica": "conceito", "explicacao": {"porque": "A DUDH não é tratado e não é ratificada. Sua força vem do costume e dos princípios gerais do direito internacional.", "fundamento": "DUDH, Resolução 217 A (III).", "pegadinha": "A banca trata uma resolução como tratado.", "dica": "Declaração não se ratifica."}, "lote": 2, "origem": "banca"},
-{"id": "dhu-0053", "tema": "Declaração Universal", "ref": "DUDH, art. 1º", "enunciado": "Segundo a Declaração Universal, todos os seres humanos nascem livres e iguais em dignidade e em direitos.", "gabarito": "C", "mecanica": "literal", "explicacao": {"porque": "O item reproduz o início do art. 1º.", "fundamento": "DUDH, art. 1º.", "pegadinha": "Trecho literal costuma ser Certo.", "dica": "Livres e iguais em dignidade e direitos."}, "lote": 2, "origem": "banca"},
-{"id": "dhu-0054", "tema": "Declaração Universal", "ref": "DUDH, art. 14", "enunciado": "O direito de procurar asilo, previsto na Declaração Universal, pode ser invocado por quem responde a processo por crime de direito comum.", "gabarito": "E", "mecanica": "conceito", "explicacao": {"porque": "O art. 14 exclui expressamente quem responde a processo realmente existente por crime de direito comum ou por atos contrários aos propósitos da ONU.", "fundamento": "DUDH, art. 14.2.", "pegadinha": "O asilo protege o perseguido, não o foragido por crime comum.", "dica": "Asilo: perseguição, não crime comum."}, "lote": 2, "origem": "banca"},
-{"id": "dhu-0055", "tema": "Pactos de 1966", "ref": "Decretos 591 e 592/1992", "enunciado": "O Pacto Internacional sobre Direitos Civis e Políticos e o Pacto Internacional sobre Direitos Econômicos, Sociais e Culturais foram adotados em 1966 e promulgados no Brasil em 1992.", "gabarito": "C", "mecanica": "literal", "explicacao": {"porque": "Os dois pactos entraram em vigor internacional em 1976 e foram promulgados pelo Brasil em 1992.", "fundamento": "Decretos 591/1992 (PIDESC) e 592/1992 (PIDCP).", "pegadinha": "A banca costuma trocar as datas.", "dica": "Pactos: 1966; Brasil: 1992."}, "lote": 2, "origem": "banca"},
-{"id": "dhu-0056", "tema": "Pactos de 1966", "ref": "PIDESC, art. 2.1", "enunciado": "O PIDESC impõe aos Estados a realização imediata e integral de todos os direitos que enumera, independentemente dos recursos disponíveis.", "gabarito": "E", "mecanica": "totalizacao", "explicacao": {"porque": "O PIDESC prevê realização progressiva, até o máximo dos recursos disponíveis.", "fundamento": "PIDESC, art. 2.1.", "pegadinha": "Aplicação imediata é a lógica do PIDCP.", "dica": "Direitos sociais: realização progressiva."}, "lote": 2, "origem": "banca"},
-{"id": "dhu-0057", "tema": "Pactos de 1966", "ref": "PIDCP, art. 4.2", "enunciado": "Mesmo em situação excepcional que ameace a existência da nação, o PIDCP não autoriza a suspensão da proibição da tortura.", "gabarito": "C", "mecanica": "literal", "explicacao": {"porque": "A proibição da tortura está entre os direitos inderrogáveis do art. 4.2, ao lado do direito à vida e da proibição da escravidão.", "fundamento": "PIDCP, arts. 4.2 e 7.", "pegadinha": "Emergência permite suspender alguns direitos, nunca esses.", "dica": "Tortura: proibição inderrogável."}, "lote": 2, "origem": "banca"},
-{"id": "dhu-0058", "tema": "Pactos de 1966", "ref": "PIDCP, art. 28", "enunciado": "O Comitê de Direitos Humanos da ONU, que monitora o PIDCP, é um tribunal cujas decisões têm força de sentença executável no Brasil.", "gabarito": "E", "mecanica": "conceito", "explicacao": {"porque": "O Comitê é órgão quase judicial de monitoramento; emite observações e decisões em comunicações, sem força de sentença executável.", "fundamento": "PIDCP, arts. 28 e 40; Protocolo Facultativo.", "pegadinha": "A banca confunde comitê de tratado com tribunal.", "dica": "Comitê não é corte."}, "lote": 2, "origem": "banca"},
-{"id": "dhu-0059", "tema": "Tortura", "ref": "Convenção da ONU contra a Tortura, art. 1º", "enunciado": "Na Convenção da ONU contra a Tortura, a definição de tortura envolve dor ou sofrimento infligidos por funcionário público ou outra pessoa no exercício de funções públicas, ou com sua instigação ou consentimento.", "gabarito": "C", "mecanica": "parafrase", "explicacao": {"porque": "A Convenção exige a participação, direta ou indireta, de agente público.", "fundamento": "Convenção contra a Tortura (1984), art. 1º; Decreto 40/1991.", "pegadinha": "A lei brasileira é mais ampla nesse ponto.", "dica": "Convenção da ONU: tortura com agente público."}, "lote": 2, "origem": "banca"},
-{"id": "dhu-0060", "tema": "Tortura", "ref": "Convenção da ONU contra a Tortura, art. 2.3", "enunciado": "A ordem de superior hierárquico pode justificar a tortura quando não for manifestamente ilegal.", "gabarito": "E", "mecanica": "condicao", "explicacao": {"porque": "A ordem de superior ou de autoridade pública não pode ser invocada como justificativa para a tortura em nenhum caso.", "fundamento": "Convenção contra a Tortura, art. 2.3.", "pegadinha": "A banca importa a lógica da obediência hierárquica do CP.", "dica": "Tortura: nenhuma ordem justifica."}, "lote": 2, "origem": "banca"},
-{"id": "dhu-0061", "tema": "Tortura", "ref": "Lei 9.455/1997, art. 1º", "enunciado": "Diferentemente da Convenção da ONU, a Lei 9.455/1997 admite que particulares sem função pública pratiquem crime de tortura.", "gabarito": "C", "mecanica": "parafrase", "explicacao": {"porque": "Na lei brasileira, várias modalidades de tortura são crime comum.", "fundamento": "Lei 9.455/1997, art. 1º.", "pegadinha": "Quem decora a definição da Convenção acha que só agente público tortura.", "dica": "Lei brasileira: qualquer pessoa pode torturar."}, "lote": 2, "origem": "banca"},
-{"id": "dhu-0062", "tema": "Pessoas privadas de liberdade", "ref": "Regras de Mandela", "enunciado": "As Regras de Mandela são as Regras Mínimas das Nações Unidas para o Tratamento de Reclusos, revisadas em 2015.", "gabarito": "C", "mecanica": "literal", "explicacao": {"porque": "A revisão de 2015 atualizou as regras de 1955.", "fundamento": "Regras de Mandela, Resolução 70/175 da Assembleia Geral.", "pegadinha": "O nome homenageia Nelson Mandela, preso por 27 anos.", "dica": "Mandela: tratamento de presos."}, "lote": 2, "origem": "banca"},
-{"id": "dhu-0063", "tema": "Pessoas privadas de liberdade", "ref": "Regras de Mandela, regra 43", "enunciado": "Segundo as Regras de Mandela, o confinamento solitário por tempo indeterminado é permitido como sanção disciplinar por falta grave.", "gabarito": "E", "mecanica": "condicao", "explicacao": {"porque": "As regras proíbem o confinamento solitário indefinido e o prolongado.", "fundamento": "Regras de Mandela, regras 43 e 44.", "pegadinha": "A gravidade da falta não autoriza a sanção proibida.", "dica": "Solitária indefinida: proibida."}, "lote": 2, "origem": "banca"},
-{"id": "dhu-0064", "tema": "Pessoas privadas de liberdade", "ref": "Regras de Mandela, regra 44", "enunciado": "As Regras de Mandela consideram prolongado o confinamento solitário por mais de 15 dias consecutivos.", "gabarito": "C", "mecanica": "literal", "explicacao": {"porque": "A regra 44 define o confinamento prolongado por esse prazo.", "fundamento": "Regras de Mandela, regra 44.", "pegadinha": "A banca costuma trocar o número de dias.", "dica": "Solitária prolongada: mais de 15 dias."}, "lote": 2, "origem": "banca"},
-{"id": "dhu-0065", "tema": "Uso da força", "ref": "Lei 13.060/2014, art. 4º", "enunciado": "Para a Lei 13.060/2014, instrumentos de menor potencial ofensivo são os projetados para, com baixa probabilidade de causar mortes ou lesões permanentes, conter, debilitar ou incapacitar temporariamente pessoas.", "gabarito": "C", "mecanica": "literal", "explicacao": {"porque": "O item reproduz o conceito legal.", "fundamento": "Lei 13.060/2014, art. 4º.", "pegadinha": "Baixa probabilidade não é ausência de risco.", "dica": "Menor potencial: contém sem matar."}, "lote": 2, "origem": "banca"},
-{"id": "dhu-0066", "tema": "Uso da força", "ref": "Lei 13.060/2014, art. 5º", "enunciado": "O fornecimento de instrumentos de menor potencial ofensivo aos agentes de segurança pública é facultativo, a critério de cada órgão.", "gabarito": "E", "mecanica": "modal", "explicacao": {"porque": "O poder público tem o dever de fornecer esses instrumentos a todo agente de segurança pública.", "fundamento": "Lei 13.060/2014, art. 5º.", "pegadinha": "Troca de dever por faculdade.", "dica": "Fornecer é dever do Estado."}, "lote": 2, "origem": "banca"},
-{"id": "dhu-0067", "tema": "Uso da força", "ref": "Código de Conduta da ONU (1979), art. 3º", "enunciado": "Os funcionários responsáveis pela aplicação da lei só podem empregar a força quando estritamente necessária e na medida exigida para o cumprimento do seu dever.", "gabarito": "C", "mecanica": "literal", "explicacao": {"porque": "O item reproduz o art. 3º do Código de Conduta.", "fundamento": "Código de Conduta para os Funcionários Responsáveis pela Aplicação da Lei, art. 3º.", "pegadinha": "Necessidade e proporcionalidade aparecem juntas.", "dica": "Força: só a estritamente necessária."}, "lote": 2, "origem": "banca"},
-{"id": "dhu-0068", "tema": "Uso da força", "ref": "Princípios Básicos da ONU sobre o Uso da Força (1990), princípio 9", "enunciado": "Os Princípios Básicos da ONU sobre o Uso da Força e de Armas de Fogo admitem o disparo para impedir a fuga de qualquer pessoa presa, independentemente do perigo que ela represente.", "gabarito": "E", "mecanica": "qualificador", "explicacao": {"porque": "O disparo para impedir fuga só é admitido contra pessoa que represente grave ameaça à vida e quando medidas menos extremas forem insuficientes.", "fundamento": "Princípios Básicos sobre o Uso da Força e de Armas de Fogo, princípio 9.", "pegadinha": "O item apaga o requisito do perigo.", "dica": "Fuga sem perigo à vida: sem disparo."}, "lote": 2, "origem": "banca"},
-{"id": "dhu-0069", "tema": "Uso da força", "ref": "Lei 13.060/2014, art. 6º", "enunciado": "Sempre que do uso da força pelos agentes de segurança pública decorrerem ferimentos, deve ser assegurada a imediata prestação de assistência e socorro médico aos feridos e a comunicação do ocorrido à família ou à pessoa por eles indicada.", "gabarito": "C", "mecanica": "literal", "explicacao": {"porque": "O item reproduz o art. 6º.", "fundamento": "Lei 13.060/2014, art. 6º.", "pegadinha": "O dever vale mesmo quando o uso da força foi legítimo.", "dica": "Feriu: socorre e comunica."}, "lote": 2, "origem": "banca"},
-{"id": "dhu-0070", "tema": "Sistema interamericano", "ref": "Corte IDH, caso Ximenes Lopes vs. Brasil (2006)", "enunciado": "O caso Ximenes Lopes foi a primeira condenação do Brasil pela Corte Interamericana de Direitos Humanos.", "gabarito": "C", "mecanica": "literal", "explicacao": {"porque": "A sentença de 2006 tratou da morte de um paciente em clínica psiquiátrica conveniada ao SUS.", "fundamento": "Corte IDH, caso Ximenes Lopes vs. Brasil.", "pegadinha": "A banca costuma apontar o caso Maria da Penha como o primeiro.", "dica": "Primeira condenação: Ximenes Lopes."}, "lote": 2, "origem": "banca"},
-{"id": "dhu-0071", "tema": "Sistema interamericano", "ref": "CIDH, Relatório 54/2001", "enunciado": "O caso Maria da Penha Maia Fernandes foi julgado pela Corte Interamericana de Direitos Humanos, que condenou o Brasil por omissão.", "gabarito": "E", "mecanica": "competencia", "explicacao": {"porque": "O caso foi analisado pela Comissão Interamericana, que responsabilizou o Brasil no Relatório 54/2001. Não chegou à Corte.", "fundamento": "CIDH, Relatório 54/2001.", "pegadinha": "Troca entre Comissão e Corte.", "dica": "Maria da Penha: Comissão, não Corte."}, "lote": 2, "origem": "banca"},
-{"id": "dhu-0072", "tema": "Sistema interamericano", "ref": "Corte IDH, caso Gomes Lund vs. Brasil (2010)", "enunciado": "No caso Gomes Lund, sobre a Guerrilha do Araguaia, a Corte Interamericana considerou a Lei de Anistia brasileira incompatível com a Convenção Americana quanto às graves violações de direitos humanos.", "gabarito": "C", "mecanica": "parafrase", "explicacao": {"porque": "A Corte entendeu que a anistia não pode impedir a investigação e a punição dessas violações.", "fundamento": "Corte IDH, caso Gomes Lund e outros vs. Brasil (2010).", "pegadinha": "O STF havia validado a lei na ADPF 153, o que gera a tensão cobrada em prova.", "dica": "Araguaia: anistia incompatível com a Convenção."}, "lote": 2, "origem": "banca"},
-{"id": "dhu-0073", "tema": "Sistema interamericano", "ref": "Convenção Americana, arts. 52 e 54", "enunciado": "A Corte Interamericana de Direitos Humanos é composta por onze juízes.", "gabarito": "E", "mecanica": "numero", "explicacao": {"porque": "A Corte tem sete juízes, eleitos para mandato de seis anos, com uma reeleição.", "fundamento": "Convenção Americana, arts. 52 e 54.", "pegadinha": "Onze é o número de ministros do STF.", "dica": "Corte IDH: 7 juízes, 6 anos."}, "lote": 2, "origem": "banca"},
-{"id": "dhu-0074", "tema": "Sistema interamericano", "ref": "Convenção Americana, arts. 34 e 37", "enunciado": "A Comissão Interamericana de Direitos Humanos é composta por sete membros, eleitos para mandato de quatro anos, permitida uma reeleição.", "gabarito": "C", "mecanica": "literal", "explicacao": {"porque": "O item reúne as regras de composição da Comissão.", "fundamento": "Convenção Americana, arts. 34 e 37.", "pegadinha": "Mesmo número de membros da Corte, mandato diferente.", "dica": "Comissão: 7 membros, 4 anos."}, "lote": 2, "origem": "banca"},
-{"id": "dhu-0075", "tema": "Incorporação dos tratados", "ref": "CF, art. 5º, § 3º; Decreto 6.949/2009", "enunciado": "A Convenção sobre os Direitos das Pessoas com Deficiência foi o primeiro tratado aprovado pelo rito do art. 5º, § 3º, da Constituição, com equivalência de emenda constitucional.", "gabarito": "C", "mecanica": "literal", "explicacao": {"porque": "Ela foi aprovada em 2008, com seu Protocolo Facultativo, pelo quórum de emenda.", "fundamento": "CF, art. 5º, § 3º; Decreto 6.949/2009.", "pegadinha": "A banca costuma citar o Pacto de San José, que é supralegal.", "dica": "Primeiro tratado com status de emenda: CDPD."}, "lote": 2, "origem": "banca"},
-{"id": "dhu-0076", "tema": "Incorporação dos tratados", "ref": "STF, RE 466.343", "enunciado": "A Convenção sobre os Direitos da Criança tem status de emenda constitucional, por ter sido aprovada pelo rito do art. 5º, § 3º, da Constituição.", "gabarito": "E", "mecanica": "conceito", "explicacao": {"porque": "A convenção foi incorporada em 1990, antes da EC 45/2004. Segundo o STF, tem status supralegal.", "fundamento": "STF, RE 466.343; Decreto 99.710/1990.", "pegadinha": "Tratado anterior à EC 45 não passou pelo rito especial.", "dica": "Tratado de DH sem rito especial: supralegal."}, "lote": 2, "origem": "banca"},
-{"id": "dhu-0077", "tema": "Incorporação dos tratados", "ref": "Decreto 9.522/2018", "enunciado": "O Tratado de Marraqueche, que facilita o acesso a obras publicadas às pessoas cegas ou com deficiência visual, também foi aprovado com equivalência de emenda constitucional.", "gabarito": "C", "mecanica": "literal", "explicacao": {"porque": "Foi o segundo tratado aprovado pelo rito do art. 5º, § 3º.", "fundamento": "Decreto Legislativo 261/2015; Decreto 9.522/2018.", "pegadinha": "Poucos lembram dele, por isso aparece em prova.", "dica": "Marraqueche: status de emenda."}, "lote": 2, "origem": "banca"},
-{"id": "dhu-0078", "tema": "Incorporação dos tratados", "ref": "Decreto 10.932/2022", "enunciado": "A Convenção Interamericana contra o Racismo, a Discriminação Racial e Formas Correlatas de Intolerância tem status supralegal, porque foi aprovada pelo rito comum.", "gabarito": "E", "mecanica": "conceito", "explicacao": {"porque": "Ela foi aprovada pelo rito do art. 5º, § 3º, e tem equivalência de emenda constitucional.", "fundamento": "Decreto Legislativo 1/2021; Decreto 10.932/2022.", "pegadinha": "A banca rebaixa o status de um tratado recente.", "dica": "Convenção contra o Racismo: status de emenda."}, "lote": 2, "origem": "banca"},
-{"id": "dhu-0079", "tema": "Sistema interamericano", "ref": "Convenção Americana, art. 4.5", "enunciado": "A Convenção Americana permite que a pena de morte seja aplicada a quem, no momento do crime, era menor de 18 anos, nos países que a admitam.", "gabarito": "E", "mecanica": "conceito", "explicacao": {"porque": "A Convenção proíbe a pena de morte para quem era menor de 18 ou maior de 70 anos no momento do crime e para gestantes.", "fundamento": "Convenção Americana, art. 4.5.", "pegadinha": "Mesmo onde a pena de morte existe, há limites pessoais.", "dica": "Menor de 18: nunca pena de morte."}, "lote": 2, "origem": "banca"},
-{"id": "dhu-0080", "tema": "Refugiados e migrantes", "ref": "Lei 9.474/1997, art. 1º, III", "enunciado": "A lei brasileira reconhece como refugiado quem é obrigado a deixar seu país em razão de grave e generalizada violação de direitos humanos.", "gabarito": "C", "mecanica": "literal", "explicacao": {"porque": "A lei brasileira amplia a definição da Convenção de 1951.", "fundamento": "Lei 9.474/1997, art. 1º, III.", "pegadinha": "Perseguição individual não é o único critério no Brasil.", "dica": "Violação generalizada também gera refúgio."}, "lote": 2, "origem": "banca"},
-{"id": "dhu-0081", "tema": "Refugiados e migrantes", "ref": "Lei 9.474/1997, art. 33", "enunciado": "O reconhecimento da condição de refugiado não impede a extradição baseada nos mesmos fatos que fundamentaram o refúgio.", "gabarito": "E", "mecanica": "conceito", "explicacao": {"porque": "O reconhecimento obsta o seguimento de pedido de extradição baseado nos fatos que fundamentaram a concessão do refúgio.", "fundamento": "Lei 9.474/1997, art. 33.", "pegadinha": "A banca inverte o efeito.", "dica": "Refugiado reconhecido: extradição barrada."}, "lote": 2, "origem": "banca"},
-{"id": "dhu-0082", "tema": "Refugiados e migrantes", "ref": "Lei 9.474/1997, art. 12, I", "enunciado": "O Conare é o órgão que analisa o pedido e declara, em primeira instância, o reconhecimento da condição de refugiado.", "gabarito": "C", "mecanica": "parafrase", "explicacao": {"porque": "O Comitê Nacional para os Refugiados funciona no âmbito do Ministério da Justiça.", "fundamento": "Lei 9.474/1997, arts. 11 e 12.", "pegadinha": "A banca costuma atribuir a decisão à Polícia Federal.", "dica": "Refúgio: decide o Conare."}, "lote": 2, "origem": "banca"},
-{"id": "dhu-0083", "tema": "Refugiados e migrantes", "ref": "Lei 13.445/2017, art. 3º, III", "enunciado": "A Lei de Migração prevê a criminalização da entrada irregular no país como forma de controle migratório.", "gabarito": "E", "mecanica": "conceito", "explicacao": {"porque": "A lei tem como princípio a não criminalização da migração.", "fundamento": "Lei 13.445/2017, art. 3º, III.", "pegadinha": "A banca inverte um princípio expresso.", "dica": "Migrar não é crime."}, "lote": 2, "origem": "banca"},
-{"id": "dhu-0084", "tema": "Grupos vulneráveis", "ref": "Convenção de Belém do Pará, art. 1º", "enunciado": "Para a Convenção de Belém do Pará, violência contra a mulher é qualquer ato ou conduta baseada no gênero que cause morte, dano ou sofrimento físico, sexual ou psicológico, tanto na esfera pública como na privada.", "gabarito": "C", "mecanica": "literal", "explicacao": {"porque": "O item reproduz o art. 1º da Convenção Interamericana para Prevenir, Punir e Erradicar a Violência contra a Mulher.", "fundamento": "Convenção de Belém do Pará (1994), art. 1º.", "pegadinha": "A esfera pública está incluída.", "dica": "Belém do Pará: público e privado."}, "lote": 2, "origem": "banca"},
-{"id": "dhu-0085", "tema": "Grupos vulneráveis", "ref": "Convenção de Belém do Pará, arts. 1º e 2º", "enunciado": "A Convenção de Belém do Pará restringe seu alcance à violência praticada no âmbito doméstico.", "gabarito": "E", "mecanica": "totalizacao", "explicacao": {"porque": "Ela abrange a violência na esfera pública e privada, inclusive a perpetrada ou tolerada pelo Estado.", "fundamento": "Convenção de Belém do Pará, arts. 1º e 2º.", "pegadinha": "A Lei Maria da Penha é doméstica; a Convenção é mais ampla.", "dica": "Não é só violência doméstica."}, "lote": 2, "origem": "banca"},
-{"id": "dhu-0086", "tema": "Grupos vulneráveis", "ref": "Convenção sobre os Direitos da Criança, art. 3.1", "enunciado": "Segundo a Convenção da ONU sobre os Direitos da Criança, o interesse superior da criança deve ser consideração primordial em todas as ações que lhe digam respeito.", "gabarito": "C", "mecanica": "literal", "explicacao": {"porque": "O princípio orienta tribunais, autoridades administrativas e órgãos legislativos.", "fundamento": "Convenção sobre os Direitos da Criança, art. 3.1.", "pegadinha": "Vale também para instituições privadas de bem-estar social.", "dica": "Criança em primeiro lugar."}, "lote": 2, "origem": "banca"},
-{"id": "dhu-0087", "tema": "Grupos vulneráveis", "ref": "Convenção sobre os Direitos das Pessoas com Deficiência, art. 1º", "enunciado": "Na Convenção da ONU, a deficiência é definida exclusivamente pela condição médica da pessoa, sem relação com as barreiras do ambiente.", "gabarito": "E", "mecanica": "conceito", "explicacao": {"porque": "A Convenção adota o modelo social: os impedimentos de longo prazo, em interação com barreiras, podem obstruir a participação plena.", "fundamento": "CDPD, art. 1º.", "pegadinha": "O modelo médico é o que a Convenção superou.", "dica": "Deficiência = impedimento + barreiras."}, "lote": 2, "origem": "banca"},
-{"id": "dhu-0088", "tema": "Grupos vulneráveis", "ref": "Convenção sobre a Eliminação de Todas as Formas de Discriminação Racial, art. 1.4", "enunciado": "Segundo a Convenção da ONU sobre a Eliminação de Todas as Formas de Discriminação Racial, medidas especiais temporárias para assegurar o progresso de grupos raciais não são discriminação.", "gabarito": "C", "mecanica": "literal", "explicacao": {"porque": "A Convenção admite ações afirmativas, desde que temporárias.", "fundamento": "CERD, art. 1.4.", "pegadinha": "Quem entende igualdade só como tratamento idêntico erra.", "dica": "Ação afirmativa temporária não é discriminação."}, "lote": 2, "origem": "banca"},
-{"id": "dhu-0089", "tema": "Teoria geral", "ref": "Declaração de Viena (1993), § 5º", "enunciado": "A Declaração e Programa de Ação de Viena afirma que os direitos humanos são universais, indivisíveis, interdependentes e inter-relacionados.", "gabarito": "C", "mecanica": "literal", "explicacao": {"porque": "O item reproduz o § 5º do documento de 1993.", "fundamento": "Declaração e Programa de Ação de Viena, § 5º.", "pegadinha": "A banca costuma trocar “indivisíveis” por “hierarquizados”.", "dica": "Viena: universais e indivisíveis."}, "lote": 2, "origem": "banca"},
-{"id": "dhu-0090", "tema": "Teoria geral", "ref": "Doutrina das gerações de direitos", "enunciado": "Os direitos sociais, como saúde e educação, são classificados como direitos de primeira geração.", "gabarito": "E", "mecanica": "conceito", "explicacao": {"porque": "Direitos sociais são de segunda geração, ligados à igualdade. Os de primeira são os civis e políticos.", "fundamento": "Classificação de Karel Vasak.", "pegadinha": "A banca troca as gerações.", "dica": "1ª liberdade, 2ª igualdade, 3ª fraternidade."}, "lote": 2, "origem": "banca"},
-{"id": "dhu-0091", "tema": "Teoria geral", "ref": "Doutrina e jurisprudência constitucional", "enunciado": "Pelo princípio da vedação do retrocesso, o Estado não pode suprimir ou reduzir, sem medidas compensatórias, o nível de proteção já alcançado em matéria de direitos sociais.", "gabarito": "C", "mecanica": "parafrase", "explicacao": {"porque": "É o chamado efeito cliquet.", "fundamento": "Doutrina; PIDESC, art. 2.1.", "pegadinha": "Não impede toda mudança, só a supressão injustificada.", "dica": "Direito social conquistado não volta atrás sem compensação."}, "lote": 2, "origem": "banca"},
-{"id": "dhu-0092", "tema": "Teoria geral", "ref": "STF, RE 201.819", "enunciado": "Segundo o STF, os direitos fundamentais vinculam apenas o Estado, sem aplicação nas relações entre particulares.", "gabarito": "E", "mecanica": "jurisprudencia", "explicacao": {"porque": "O STF reconhece a eficácia horizontal dos direitos fundamentais nas relações privadas.", "fundamento": "STF, RE 201.819.", "pegadinha": "A banca nega a eficácia horizontal.", "dica": "Direitos fundamentais valem entre particulares."}, "lote": 2, "origem": "banca"},
-{"id": "dhu-0093", "tema": "Teoria geral", "ref": "Princípio pro persona", "enunciado": "Pelo princípio pro persona, diante de normas de direitos humanos conflitantes, aplica-se a mais favorável à pessoa.", "gabarito": "C", "mecanica": "literal", "explicacao": {"porque": "É critério de interpretação adotado pelos sistemas de proteção.", "fundamento": "Convenção Americana, art. 29.", "pegadinha": "Não importa se a norma é interna ou internacional.", "dica": "Na dúvida, a mais protetiva."}, "lote": 2, "origem": "banca"},
-{"id": "dhu-0094", "tema": "Sistema global (ONU)", "ref": "Resolução 60/251 da Assembleia Geral", "enunciado": "A Revisão Periódica Universal, conduzida pelo Conselho de Direitos Humanos da ONU, avalia a situação de direitos humanos de todos os Estados-membros.", "gabarito": "C", "mecanica": "literal", "explicacao": {"porque": "O mecanismo foi criado com o Conselho, em 2006.", "fundamento": "Resolução 60/251 da Assembleia Geral.", "pegadinha": "Nenhum Estado fica de fora da revisão.", "dica": "RPU: todos os Estados são avaliados."}, "lote": 2, "origem": "banca"},
-{"id": "dhu-0095", "tema": "Sistema global (ONU)", "ref": "Resolução 60/251 da Assembleia Geral", "enunciado": "O Conselho de Direitos Humanos da ONU é órgão subsidiário do Conselho de Segurança.", "gabarito": "E", "mecanica": "conceito", "explicacao": {"porque": "É órgão subsidiário da Assembleia Geral.", "fundamento": "Resolução 60/251 da Assembleia Geral.", "pegadinha": "A banca troca o órgão de vinculação.", "dica": "Conselho de DH: ligado à Assembleia Geral."}, "lote": 2, "origem": "banca"},
-{"id": "dhu-0096", "tema": "Sistema global (ONU)", "ref": "Resolução 48/141 da Assembleia Geral", "enunciado": "O Alto Comissariado das Nações Unidas para os Direitos Humanos foi criado em 1948, junto com a Declaração Universal.", "gabarito": "E", "mecanica": "numero", "explicacao": {"porque": "Foi criado em 1993, após a Conferência de Viena.", "fundamento": "Resolução 48/141 da Assembleia Geral.", "pegadinha": "A banca associa tudo a 1948.", "dica": "Alto Comissariado: 1993."}, "lote": 2, "origem": "banca"},
-{"id": "dhu-0097", "tema": "Sistema global (ONU)", "ref": "Decreto 6.085/2007; Lei 12.847/2013", "enunciado": "O Brasil não instituiu mecanismo nacional de prevenção à tortura, pois não ratificou o Protocolo Facultativo à Convenção contra a Tortura.", "gabarito": "E", "mecanica": "conceito", "explicacao": {"porque": "O Brasil promulgou o Protocolo em 2007 e criou o Sistema e o Mecanismo Nacional de Prevenção e Combate à Tortura pela Lei 12.847/2013.", "fundamento": "Decreto 6.085/2007; Lei 12.847/2013.", "pegadinha": "A banca nega um fato com causa inventada.", "dica": "Brasil tem mecanismo nacional contra a tortura."}, "lote": 2, "origem": "banca"},
-{"id": "dhu-0098", "tema": "Pessoas privadas de liberdade", "ref": "Convenção Internacional contra o Desaparecimento Forçado, art. 2º", "enunciado": "Segundo a convenção da ONU sobre o tema, o desaparecimento forçado envolve a privação de liberdade por agentes do Estado, ou com seu apoio ou aquiescência, seguida da recusa em reconhecê-la ou da ocultação do paradeiro da pessoa.", "gabarito": "C", "mecanica": "parafrase", "explicacao": {"porque": "O item resume a definição do art. 2º.", "fundamento": "Convenção Internacional para a Proteção de Todas as Pessoas contra o Desaparecimento Forçado; Decreto 8.767/2016.", "pegadinha": "A recusa em reconhecer a prisão é elemento essencial.", "dica": "Prende e esconde: desaparecimento forçado."}, "lote": 2, "origem": "banca"},
-{"id": "dhu-0099", "tema": "Pessoas privadas de liberdade", "ref": "Regras de Mandela, regra 11", "enunciado": "Segundo as Regras de Mandela, os presos não condenados podem ficar junto com os condenados quando houver escassez de vagas.", "gabarito": "E", "mecanica": "condicao", "explicacao": {"porque": "Os presos não condenados devem ser mantidos separados dos condenados.", "fundamento": "Regras de Mandela, regra 11.", "pegadinha": "Falta de vagas não afasta a separação.", "dica": "Provisório separado de condenado."}, "lote": 2, "origem": "banca"},
-{"id": "dhu-0100", "tema": "Pessoas privadas de liberdade", "ref": "STF, ADPF 347", "enunciado": "O STF reconheceu o estado de coisas inconstitucional no sistema prisional brasileiro.", "gabarito": "C", "mecanica": "literal", "explicacao": {"porque": "A decisão cautelar é de 2015, e o mérito foi julgado em 2023.", "fundamento": "STF, ADPF 347.", "pegadinha": "O conceito veio da Corte Constitucional da Colômbia.", "dica": "Presídios: estado de coisas inconstitucional."}, "lote": 2, "origem": "banca"}
+  {
+    "id": "dhu-0001",
+    "tema": "Teoria geral",
+    "ref": "Doutrina; Declaração de Viena (1993)",
+    "enunciado": "Os direitos humanos são considerados universais, indivisíveis e interdependentes.",
+    "gabarito": "C",
+    "mecanica": "literal",
+    "explicacao": {
+      "porque": "A Declaração e Programa de Ação de Viena consagrou que todos os direitos humanos são universais, indivisíveis, interdependentes e inter-relacionados.",
+      "fundamento": "Declaração de Viena (1993), § 5º.",
+      "pegadinha": "Indivisibilidade: não se protege uma geração de direitos sacrificando outra.",
+      "dica": "Universais, indivisíveis, interdependentes."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "dhu-0002",
+    "tema": "Teoria geral",
+    "ref": "Doutrina",
+    "enunciado": "Os direitos humanos são absolutos, não admitindo restrição em nenhuma hipótese.",
+    "gabarito": "E",
+    "mecanica": "totalizacao",
+    "explicacao": {
+      "porque": "Em regra, os direitos humanos são relativos e podem ser limitados quando entram em conflito entre si, por ponderação. Poucos são tratados como absolutos, como a proibição da tortura.",
+      "fundamento": "Doutrina majoritária.",
+      "pegadinha": "Generalizar a exceção (tortura) para todos os direitos.",
+      "dica": "Quase todo direito tem limite."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "dhu-0003",
+    "tema": "Teoria geral",
+    "ref": "Doutrina",
+    "enunciado": "Os direitos de primeira geração correspondem aos direitos sociais, econômicos e culturais.",
+    "gabarito": "E",
+    "mecanica": "conceito",
+    "explicacao": {
+      "porque": "A primeira geração reúne os direitos civis e políticos (liberdade). Os sociais, econômicos e culturais são de segunda geração (igualdade).",
+      "fundamento": "Doutrina (classificação de Karel Vasak).",
+      "pegadinha": "Troca entre gerações vizinhas.",
+      "dica": "Liberdade, igualdade, fraternidade: 1ª, 2ª, 3ª."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "dhu-0004",
+    "tema": "Teoria geral",
+    "ref": "Doutrina",
+    "enunciado": "Os direitos de terceira geração, também chamados de direitos de solidariedade ou fraternidade, incluem o direito ao meio ambiente equilibrado e o direito à paz.",
+    "gabarito": "C",
+    "mecanica": "parafrase",
+    "explicacao": {
+      "porque": "A terceira geração protege interesses difusos da humanidade, como meio ambiente, paz e desenvolvimento.",
+      "fundamento": "Doutrina.",
+      "pegadinha": "Parte da doutrina coloca a paz na quinta geração, mas a classificação tradicional a mantém na terceira.",
+      "dica": "Terceira: direitos de todos ao mesmo tempo."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "dhu-0005",
+    "tema": "Teoria geral",
+    "ref": "Doutrina",
+    "enunciado": "Pelo princípio da vedação do retrocesso, os direitos humanos já reconhecidos não podem ser suprimidos ou reduzidos.",
+    "gabarito": "C",
+    "mecanica": "parafrase",
+    "explicacao": {
+      "porque": "O princípio impede que o Estado elimine ou esvazie a proteção já conquistada.",
+      "fundamento": "Doutrina; também chamado efeito cliquet.",
+      "pegadinha": "A vedação não impede ajustes, mas impede o esvaziamento do núcleo do direito.",
+      "dica": "Direito conquistado não volta atrás."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "dhu-0006",
+    "tema": "Sistema global (ONU)",
+    "ref": "DUDH (1948)",
+    "enunciado": "A Declaração Universal dos Direitos Humanos foi aprovada pela Assembleia Geral da ONU em 1948, sob a forma de resolução.",
+    "gabarito": "C",
+    "mecanica": "literal",
+    "explicacao": {
+      "porque": "A DUDH é a Resolução 217-A (III) da Assembleia Geral, de 10 de dezembro de 1948.",
+      "fundamento": "DUDH (1948).",
+      "pegadinha": "Não é tratado, por isso não passa por ratificação.",
+      "dica": "DUDH: resolução de 1948."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "dhu-0007",
+    "tema": "Sistema global (ONU)",
+    "ref": "DUDH (1948)",
+    "enunciado": "A Declaração Universal dos Direitos Humanos é um tratado internacional que, por ter sido ratificado pelo Brasil, possui força de emenda constitucional.",
+    "gabarito": "E",
+    "mecanica": "conceito",
+    "explicacao": {
+      "porque": "A DUDH é resolução, não tratado, e não passou pelo rito de emenda constitucional. Sua força decorre do reconhecimento como costume internacional e princípios gerais.",
+      "fundamento": "DUDH; CF/1988, art. 5º, § 3º.",
+      "pegadinha": "Confundir importância política com natureza jurídica de tratado.",
+      "dica": "DUDH não se ratifica."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "dhu-0008",
+    "tema": "Sistema global (ONU)",
+    "ref": "DUDH, art. 5º",
+    "enunciado": "Segundo a Declaração Universal dos Direitos Humanos, ninguém será submetido à tortura, nem a tratamento ou castigo cruel, desumano ou degradante.",
+    "gabarito": "C",
+    "mecanica": "literal",
+    "explicacao": {
+      "porque": "É o art. 5º da DUDH, repetido na Constituição (art. 5º, III).",
+      "fundamento": "DUDH, art. 5º.",
+      "pegadinha": "A redação é quase idêntica à da Constituição brasileira.",
+      "dica": "Tortura: proibida em todos os textos."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "dhu-0009",
+    "tema": "Sistema interamericano: prisão civil por dívida",
+    "ref": "Convenção Americana, art. 7.7",
+    "enunciado": "A Convenção Americana sobre Direitos Humanos admite a prisão civil por dívida apenas no caso de inadimplemento de obrigação alimentar.",
+    "gabarito": "C",
+    "mecanica": "literal",
+    "explicacao": {
+      "porque": "A Convenção só admite a prisão civil do devedor de alimentos.",
+      "fundamento": "Convenção Americana (Pacto de San José), art. 7.7.",
+      "pegadinha": "A Constituição também previa a do depositário infiel, mas o STF a afastou com base na Convenção.",
+      "dica": "Prisão civil: só pensão alimentícia."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "dhu-0010",
+    "tema": "Sistema interamericano: prisão civil por dívida",
+    "ref": "STF, Súmula Vinculante 25",
+    "enunciado": "É lícita a prisão civil do depositário infiel, qualquer que seja a modalidade do depósito.",
+    "gabarito": "E",
+    "mecanica": "jurisprudencia",
+    "explicacao": {
+      "porque": "Para o STF, é ilícita a prisão civil do depositário infiel, qualquer que seja a modalidade do depósito.",
+      "fundamento": "STF, Súmula Vinculante 25; RE 466.343.",
+      "pegadinha": "O texto da Constituição ainda menciona o depositário infiel, mas a norma ficou sem aplicação.",
+      "dica": "Depositário infiel não vai preso."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "dhu-0011",
+    "tema": "Incorporação dos tratados",
+    "ref": "STF, RE 466.343",
+    "enunciado": "Para o STF, os tratados de direitos humanos incorporados sem o quórum de emenda constitucional têm status supralegal.",
+    "gabarito": "C",
+    "mecanica": "jurisprudencia",
+    "explicacao": {
+      "porque": "Ficam abaixo da Constituição e acima das leis ordinárias, paralisando a legislação infraconstitucional em sentido contrário.",
+      "fundamento": "STF, RE 466.343.",
+      "pegadinha": "Com o quórum do art. 5º, § 3º, o tratado equivale a emenda constitucional.",
+      "dica": "Sem quórum de emenda: supralegal."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "dhu-0012",
+    "tema": "Incorporação dos tratados",
+    "ref": "Decreto 6.949/2009",
+    "enunciado": "A Convenção sobre os Direitos das Pessoas com Deficiência foi incorporada ao ordenamento brasileiro com status de emenda constitucional.",
+    "gabarito": "C",
+    "mecanica": "literal",
+    "explicacao": {
+      "porque": "Foi o primeiro tratado aprovado pelo rito do art. 5º, § 3º, com seu Protocolo Facultativo.",
+      "fundamento": "Decreto 6.949/2009; CF/1988, art. 5º, § 3º.",
+      "pegadinha": "Também têm esse status o Tratado de Marraqueche e a Convenção Interamericana contra o Racismo.",
+      "dica": "Pessoa com deficiência: primeiro tratado com força de emenda."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "dhu-0013",
+    "tema": "Incorporação dos tratados",
+    "ref": "STF, RE 466.343",
+    "enunciado": "O Pacto de San José da Costa Rica foi aprovado pelo Congresso Nacional com o quórum de emenda constitucional.",
+    "gabarito": "E",
+    "mecanica": "conceito",
+    "explicacao": {
+      "porque": "O Pacto foi incorporado em 1992, antes da EC 45/2004, sem o rito especial. Por isso tem status supralegal.",
+      "fundamento": "Decreto 678/1992; STF, RE 466.343.",
+      "pegadinha": "Importância do tratado não define seu status: o que define é o rito de aprovação.",
+      "dica": "San José: supralegal."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "dhu-0014",
+    "tema": "Sistema interamericano: acesso à Comissão e à Corte Interamericana",
+    "ref": "Decreto 4.463/2002",
+    "enunciado": "O Brasil reconheceu a competência contenciosa da Corte Interamericana de Direitos Humanos.",
+    "gabarito": "C",
+    "mecanica": "literal",
+    "explicacao": {
+      "porque": "O reconhecimento ocorreu em 1998, para fatos posteriores a essa data, e foi promulgado pelo Decreto 4.463/2002.",
+      "fundamento": "Decreto 4.463/2002.",
+      "pegadinha": "O Brasil já foi condenado pela Corte em vários casos, como Maria da Penha (na Comissão) e Ximenes Lopes (na Corte).",
+      "dica": "Brasil aceita a Corte desde 1998."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "dhu-0015",
+    "tema": "Sistema interamericano: acesso à Comissão e à Corte Interamericana",
+    "ref": "Convenção Americana, art. 61",
+    "enunciado": "Qualquer pessoa pode apresentar um caso diretamente à Corte Interamericana de Direitos Humanos.",
+    "gabarito": "E",
+    "mecanica": "competencia",
+    "explicacao": {
+      "porque": "Só os Estados-partes e a Comissão Interamericana podem submeter casos à Corte. A pessoa peticiona à Comissão.",
+      "fundamento": "Convenção Americana, arts. 44 e 61.",
+      "pegadinha": "Troca entre Comissão e Corte, os dois órgãos do sistema.",
+      "dica": "Pessoa vai à Comissão; Comissão leva à Corte."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "dhu-0016",
+    "tema": "Sistema interamericano: acesso à Comissão e à Corte Interamericana",
+    "ref": "Convenção Americana, art. 44",
+    "enunciado": "Qualquer pessoa, grupo de pessoas ou entidade não governamental legalmente reconhecida em um ou mais Estados-membros pode apresentar à Comissão Interamericana petições com denúncias de violação da Convenção.",
+    "gabarito": "C",
+    "mecanica": "literal",
+    "explicacao": {
+      "porque": "A legitimidade para peticionar à Comissão é amplíssima.",
+      "fundamento": "Convenção Americana, art. 44.",
+      "pegadinha": "Não precisa ser a própria vítima.",
+      "dica": "Comissão: qualquer um denuncia."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "dhu-0017",
+    "tema": "Sistema interamericano: acesso à Comissão e à Corte Interamericana",
+    "ref": "Convenção Americana, art. 46",
+    "enunciado": "Para que uma petição seja admitida pela Comissão Interamericana, exige-se, em regra, o prévio esgotamento dos recursos da jurisdição interna.",
+    "gabarito": "C",
+    "mecanica": "literal",
+    "explicacao": {
+      "porque": "O sistema internacional é subsidiário: primeiro o Estado tem a chance de resolver.",
+      "fundamento": "Convenção Americana, art. 46.",
+      "pegadinha": "Há exceções, como demora injustificada ou falta de devido processo interno.",
+      "dica": "Primeiro a Justiça do país."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "dhu-0018",
+    "tema": "Proteção interna",
+    "ref": "CF, art. 109, § 5º",
+    "enunciado": "Nas hipóteses de grave violação de direitos humanos, o Procurador-Geral da República poderá suscitar, perante o STJ, o incidente de deslocamento de competência para a Justiça Federal.",
+    "gabarito": "C",
+    "mecanica": "literal",
+    "explicacao": {
+      "porque": "É a federalização das graves violações, criada pela EC 45/2004, para assegurar o cumprimento de obrigações internacionais.",
+      "fundamento": "CF/1988, art. 109, V-A e § 5º.",
+      "pegadinha": "Legitimado: só o PGR. Julgamento: STJ.",
+      "dica": "IDC: PGR pede, STJ decide."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "dhu-0019",
+    "tema": "Proteção interna",
+    "ref": "CF, art. 109, § 5º",
+    "enunciado": "O incidente de deslocamento de competência é suscitado pelo Procurador-Geral da República perante o Supremo Tribunal Federal.",
+    "gabarito": "E",
+    "mecanica": "competencia",
+    "explicacao": {
+      "porque": "O incidente é julgado pelo Superior Tribunal de Justiça.",
+      "fundamento": "CF/1988, art. 109, § 5º.",
+      "pegadinha": "O legitimado está certo; o tribunal, não.",
+      "dica": "IDC é no STJ."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "dhu-0020",
+    "tema": "Uso da força",
+    "ref": "Código de Conduta da ONU (1979), art. 3º",
+    "enunciado": "Segundo o Código de Conduta da ONU para os Encarregados da Aplicação da Lei, esses agentes só podem empregar a força quando estritamente necessária e na medida exigida para o cumprimento de seu dever.",
+    "gabarito": "C",
+    "mecanica": "literal",
+    "explicacao": {
+      "porque": "É o núcleo do art. 3º do Código: necessidade e proporcionalidade.",
+      "fundamento": "Código de Conduta para os Encarregados da Aplicação da Lei, Resolução 34/169 da ONU (1979), art. 3º.",
+      "pegadinha": "Força não é proibida; é excepcional e proporcional.",
+      "dica": "Força: só a necessária."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "dhu-0021",
+    "tema": "Uso da força",
+    "ref": "Código de Conduta da ONU (1979), art. 1º",
+    "enunciado": "O Código de Conduta da ONU para os Encarregados da Aplicação da Lei aplica-se apenas a policiais militares, não alcançando agentes civis.",
+    "gabarito": "E",
+    "mecanica": "totalizacao",
+    "explicacao": {
+      "porque": "O Código alcança todos os agentes da lei, nomeados ou eleitos, que exerçam poderes policiais, especialmente de prisão ou detenção, civis ou militares.",
+      "fundamento": "Código de Conduta da ONU (1979), art. 1º e comentário.",
+      "pegadinha": "A restrição a uma categoria não existe no texto.",
+      "dica": "Prende ou detém? O Código vale para você."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "dhu-0022",
+    "tema": "Uso da força",
+    "ref": "Princípios Básicos da ONU (1990), princípio 9",
+    "enunciado": "Os Princípios Básicos da ONU sobre o Uso da Força e de Armas de Fogo admitem o uso intencional letal de armas de fogo apenas quando estritamente inevitável para proteger a vida.",
+    "gabarito": "C",
+    "mecanica": "literal",
+    "explicacao": {
+      "porque": "O uso letal intencional é a última hipótese, só para proteger vidas.",
+      "fundamento": "Princípios Básicos sobre o Uso da Força e de Armas de Fogo (ONU, 1990), princípio 9.",
+      "pegadinha": "Proteger patrimônio não justifica uso letal intencional.",
+      "dica": "Letal só para salvar vida."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "dhu-0023",
+    "tema": "Uso da força",
+    "ref": "Princípios Básicos da ONU (1990), princípio 9",
+    "enunciado": "Pelos Princípios Básicos da ONU, o uso de arma de fogo é permitido contra qualquer pessoa em fuga, independentemente do perigo que ela represente.",
+    "gabarito": "E",
+    "mecanica": "condicao",
+    "explicacao": {
+      "porque": "Contra quem foge, a arma só pode ser usada se a pessoa representar perigo grave e iminente de morte ou lesão grave e se medidas menos extremas forem insuficientes.",
+      "fundamento": "Princípios Básicos da ONU (1990), princípio 9.",
+      "pegadinha": "O item apaga a condição do perigo.",
+      "dica": "Fuga sozinha não autoriza o tiro."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "dhu-0024",
+    "tema": "Uso da força",
+    "ref": "Lei 13.060/2014, art. 2º, parágrafo único, I",
+    "enunciado": "Segundo a Lei 13.060/2014, não é legítimo o uso de arma de fogo contra pessoa em fuga que esteja desarmada ou que não represente risco imediato de morte ou de lesão aos agentes de segurança pública ou a terceiros.",
+    "gabarito": "C",
+    "mecanica": "literal",
+    "explicacao": {
+      "porque": "A lei brasileira incorporou os padrões internacionais do uso progressivo da força.",
+      "fundamento": "Lei 13.060/2014, art. 2º, parágrafo único, I.",
+      "pegadinha": "A lei é escrita em forma negativa: diz quando não é legítimo.",
+      "dica": "Fugitivo desarmado e sem risco: sem tiro."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "dhu-0025",
+    "tema": "Uso da força",
+    "ref": "Lei 13.060/2014, art. 2º, parágrafo único, II",
+    "enunciado": "A Lei 13.060/2014 considera legítimo o uso de arma de fogo contra veículo que desrespeite bloqueio policial em via pública, ainda que o ato não represente risco de morte ou de lesão aos agentes ou a terceiros.",
+    "gabarito": "E",
+    "mecanica": "condicao",
+    "explicacao": {
+      "porque": "A lei veda o uso de arma de fogo contra veículo que fura bloqueio, exceto quando o ato representar risco de morte ou lesão aos agentes de segurança pública ou a terceiros.",
+      "fundamento": "Lei 13.060/2014, art. 2º, parágrafo único, II.",
+      "pegadinha": "Situação central na rotina da PRF; o item apaga a exceção que exige risco.",
+      "dica": "Furou o bloqueio? Só atira se houver risco à vida."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "dhu-0026",
+    "tema": "Uso da força",
+    "ref": "Lei 13.060/2014, art. 2º",
+    "enunciado": "Os órgãos de segurança pública deverão priorizar a utilização dos instrumentos de menor potencial ofensivo, desde que seu uso não coloque em risco a integridade física ou psíquica dos policiais, obedecendo aos princípios da legalidade, necessidade, razoabilidade e proporcionalidade.",
+    "gabarito": "C",
+    "mecanica": "literal",
+    "explicacao": {
+      "porque": "O item reproduz o caput do art. 2º da Lei 13.060/2014.",
+      "fundamento": "Lei 13.060/2014, art. 2º.",
+      "pegadinha": "A prioridade cede quando o instrumento menos letal coloca o policial em risco.",
+      "dica": "Primeiro o menos letal, se for seguro."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "dhu-0027",
+    "tema": "Tortura",
+    "ref": "Convenção da ONU contra a Tortura, art. 2.2",
+    "enunciado": "Segundo a Convenção da ONU contra a Tortura, nenhuma circunstância excepcional, como ameaça ou estado de guerra ou instabilidade política interna, pode ser invocada como justificativa para a tortura.",
+    "gabarito": "C",
+    "mecanica": "literal",
+    "explicacao": {
+      "porque": "A proibição da tortura é absoluta no direito internacional.",
+      "fundamento": "Convenção contra a Tortura (ONU, 1984), art. 2.2.",
+      "pegadinha": "É um dos raros direitos realmente absolutos.",
+      "dica": "Tortura: nunca, nem na guerra."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "dhu-0028",
+    "tema": "Tortura",
+    "ref": "Convenção da ONU contra a Tortura, art. 2.3",
+    "enunciado": "Segundo a Convenção da ONU contra a Tortura, a ordem de superior hierárquico pode ser invocada como justificativa para a tortura.",
+    "gabarito": "E",
+    "mecanica": "modal",
+    "explicacao": {
+      "porque": "A Convenção afirma expressamente que a ordem de superior ou de autoridade pública não pode ser invocada como justificativa.",
+      "fundamento": "Convenção contra a Tortura (ONU, 1984), art. 2.3.",
+      "pegadinha": "A obediência hierárquica do CP não se estende à tortura.",
+      "dica": "Ordem superior não justifica tortura."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "dhu-0029",
+    "tema": "Sistema global (ONU)",
+    "ref": "PIDCP, art. 4º",
+    "enunciado": "O Pacto Internacional sobre Direitos Civis e Políticos prevê que, em situações excepcionais que ameacem a existência da nação, os Estados podem suspender quaisquer direitos, inclusive a proibição da tortura.",
+    "gabarito": "E",
+    "mecanica": "totalizacao",
+    "explicacao": {
+      "porque": "O Pacto admite suspensões em emergência, mas lista direitos inderrogáveis, como vida, proibição da tortura, da escravidão e a legalidade penal.",
+      "fundamento": "Pacto Internacional sobre Direitos Civis e Políticos, art. 4º.",
+      "pegadinha": "O “quaisquer” ignora o núcleo inderrogável.",
+      "dica": "Na emergência, vida e proibição da tortura continuam valendo."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "dhu-0030",
+    "tema": "Sistema interamericano: direito à vida e pena de morte",
+    "ref": "Convenção Americana, art. 4.1",
+    "enunciado": "Pela Convenção Americana sobre Direitos Humanos, o direito à vida deve ser protegido pela lei e, em geral, desde o momento da concepção.",
+    "gabarito": "C",
+    "mecanica": "literal",
+    "explicacao": {
+      "porque": "É a redação do art. 4.1 da Convenção, com a expressão “em geral”.",
+      "fundamento": "Convenção Americana, art. 4.1.",
+      "pegadinha": "A expressão “em geral” é a que a banca costuma retirar.",
+      "dica": "Vida protegida, em geral, desde a concepção."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "dhu-0031",
+    "tema": "Sistema interamericano: direito à vida e pena de morte",
+    "ref": "Convenção Americana, art. 4.3",
+    "enunciado": "A Convenção Americana permite que os Estados que aboliram a pena de morte a restabeleçam para crimes graves.",
+    "gabarito": "E",
+    "mecanica": "modal",
+    "explicacao": {
+      "porque": "A Convenção proíbe o restabelecimento da pena de morte nos Estados que a tenham abolido.",
+      "fundamento": "Convenção Americana, art. 4.3.",
+      "pegadinha": "É a cláusula de não retorno.",
+      "dica": "Aboliu a pena de morte? Não volta."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "dhu-0032",
+    "tema": "Sistema interamericano: garantias judiciais e liberdade pessoal",
+    "ref": "Convenção Americana, art. 7.5",
+    "enunciado": "Pela Convenção Americana, toda pessoa detida deve ser conduzida, sem demora, à presença de um juiz ou outra autoridade autorizada por lei a exercer funções judiciais.",
+    "gabarito": "C",
+    "mecanica": "literal",
+    "explicacao": {
+      "porque": "Esse dispositivo é o fundamento internacional da audiência de custódia.",
+      "fundamento": "Convenção Americana, art. 7.5.",
+      "pegadinha": "No Brasil, a autoridade é o juiz, em 24 horas (CPP, art. 310).",
+      "dica": "Preso vai ao juiz sem demora."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "dhu-0033",
+    "tema": "Sistema interamericano: garantias judiciais e liberdade pessoal",
+    "ref": "Convenção Americana, art. 7.5",
+    "enunciado": "A audiência de custódia não tem fundamento em tratados internacionais, decorrendo exclusivamente de construção jurisprudencial brasileira.",
+    "gabarito": "E",
+    "mecanica": "conceito",
+    "explicacao": {
+      "porque": "A audiência de custódia tem base na Convenção Americana (art. 7.5) e no PIDCP (art. 9.3), hoje positivada no CPP.",
+      "fundamento": "Convenção Americana, art. 7.5; PIDCP, art. 9.3; CPP, art. 310.",
+      "pegadinha": "O CNJ e o STF a implantaram antes da lei, mas com fundamento nos tratados.",
+      "dica": "Custódia nasce do Pacto de San José."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "dhu-0034",
+    "tema": "Sistema interamericano: garantias judiciais e liberdade pessoal",
+    "ref": "Convenção Americana, art. 13",
+    "enunciado": "A Convenção Americana admite a censura prévia como regra, para proteger a moral pública.",
+    "gabarito": "E",
+    "mecanica": "conceito",
+    "explicacao": {
+      "porque": "A Convenção proíbe a censura prévia e admite apenas responsabilidades posteriores. A exceção é a classificação de espetáculos públicos para proteger crianças e adolescentes.",
+      "fundamento": "Convenção Americana, art. 13.2 e 13.4.",
+      "pegadinha": "A exceção dos espetáculos foi transformada em regra.",
+      "dica": "Censura prévia: proibida."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "dhu-0035",
+    "tema": "Sistema interamericano: garantias judiciais e liberdade pessoal",
+    "ref": "Convenção Americana, art. 8.2, h",
+    "enunciado": "A Convenção Americana assegura a toda pessoa acusada de delito o direito de recorrer da sentença para juiz ou tribunal superior.",
+    "gabarito": "C",
+    "mecanica": "literal",
+    "explicacao": {
+      "porque": "É a garantia do duplo grau de jurisdição em matéria penal.",
+      "fundamento": "Convenção Americana, art. 8.2, “h”.",
+      "pegadinha": "A Constituição não prevê o duplo grau de forma expressa; ele vem da Convenção.",
+      "dica": "Condenado pode recorrer."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "dhu-0036",
+    "tema": "Proteção da mulher",
+    "ref": "CEDAW, art. 4º",
+    "enunciado": "A Convenção sobre a Eliminação de Todas as Formas de Discriminação contra a Mulher considera discriminatórias as medidas especiais de caráter temporário destinadas a acelerar a igualdade de fato entre homens e mulheres.",
+    "gabarito": "E",
+    "mecanica": "modal",
+    "explicacao": {
+      "porque": "A Convenção diz o contrário: essas ações afirmativas temporárias não são consideradas discriminação.",
+      "fundamento": "CEDAW (1979), art. 4º.",
+      "pegadinha": "Inversão do sentido da norma.",
+      "dica": "Ação afirmativa temporária não é discriminação."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "dhu-0037",
+    "tema": "Proteção da mulher",
+    "ref": "Convenção de Belém do Pará (1994)",
+    "enunciado": "A Convenção de Belém do Pará é o tratado interamericano voltado a prevenir, punir e erradicar a violência contra a mulher.",
+    "gabarito": "C",
+    "mecanica": "literal",
+    "explicacao": {
+      "porque": "É o tratado regional específico sobre violência contra a mulher, base da Lei Maria da Penha.",
+      "fundamento": "Convenção Interamericana para Prevenir, Punir e Erradicar a Violência contra a Mulher (1994).",
+      "pegadinha": "A CEDAW é da ONU; Belém do Pará é da OEA.",
+      "dica": "Belém do Pará: violência contra a mulher, sistema interamericano."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "dhu-0038",
+    "tema": "Proteção da criança",
+    "ref": "Convenção sobre os Direitos da Criança, art. 1º",
+    "enunciado": "Para a Convenção da ONU sobre os Direitos da Criança, criança é todo ser humano com menos de dezoito anos de idade, salvo se a maioridade for alcançada antes, em conformidade com a lei aplicável.",
+    "gabarito": "C",
+    "mecanica": "literal",
+    "explicacao": {
+      "porque": "A Convenção não distingue criança de adolescente como o ECA.",
+      "fundamento": "Convenção sobre os Direitos da Criança (1989), art. 1º.",
+      "pegadinha": "O conceito do ECA (até 12 anos incompletos) é diferente.",
+      "dica": "Para a ONU, criança vai até 18."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "dhu-0039",
+    "tema": "Proteção da criança",
+    "ref": "Convenção sobre os Direitos da Criança, art. 1º",
+    "enunciado": "Para a Convenção da ONU sobre os Direitos da Criança, criança é a pessoa até doze anos de idade incompletos, tal como no ECA.",
+    "gabarito": "E",
+    "mecanica": "conceito",
+    "explicacao": {
+      "porque": "Para a Convenção, criança é todo ser humano com menos de 18 anos, salvo maioridade antecipada pela lei aplicável.",
+      "fundamento": "Convenção sobre os Direitos da Criança, art. 1º.",
+      "pegadinha": "O item importa o conceito do ECA para o tratado.",
+      "dica": "ECA: 12. ONU: 18."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "dhu-0040",
+    "tema": "Pessoas privadas de liberdade",
+    "ref": "Regras de Mandela, regras 43 e 44",
+    "enunciado": "As Regras de Mandela proíbem o isolamento prolongado de presos, assim entendido o que ultrapassa quinze dias consecutivos.",
+    "gabarito": "C",
+    "mecanica": "literal",
+    "explicacao": {
+      "porque": "As regras mínimas da ONU para o tratamento de presos vedam o isolamento indefinido e o prolongado, definido como o que passa de 15 dias seguidos.",
+      "fundamento": "Regras Mínimas das Nações Unidas para o Tratamento de Reclusos (Regras de Mandela), regras 43 e 44.",
+      "pegadinha": "O número de dias é o alvo das trocas.",
+      "dica": "Isolamento: no máximo 15 dias seguidos."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "dhu-0041",
+    "tema": "Constituição e direitos humanos",
+    "ref": "CF, arts. 1º e 4º",
+    "enunciado": "A prevalência dos direitos humanos figura entre os fundamentos da República Federativa do Brasil, no art. 1º da Constituição.",
+    "gabarito": "E",
+    "mecanica": "conceito",
+    "explicacao": {
+      "porque": "A prevalência dos direitos humanos é princípio das relações internacionais (art. 4º, II). Entre os fundamentos está a dignidade da pessoa humana.",
+      "fundamento": "CF/1988, arts. 1º e 4º.",
+      "pegadinha": "Troca de dispositivo entre artigos vizinhos.",
+      "dica": "Prevalência dos DH: art. 4º, relações internacionais."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "dhu-0042",
+    "tema": "Tribunal Penal Internacional",
+    "ref": "CF, art. 5º, § 4º",
+    "enunciado": "O Brasil se submete à jurisdição de qualquer tribunal penal internacional, independentemente de ter manifestado adesão à sua criação.",
+    "gabarito": "E",
+    "mecanica": "condicao",
+    "explicacao": {
+      "porque": "A Constituição submete o Brasil à jurisdição de Tribunal Penal Internacional a cuja criação tenha manifestado adesão.",
+      "fundamento": "CF/1988, art. 5º, § 4º.",
+      "pegadinha": "O item apaga a condição da adesão.",
+      "dica": "Só o tribunal que o Brasil aceitou."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "dhu-0043",
+    "tema": "Tribunal Penal Internacional",
+    "ref": "Estatuto de Roma, art. 25",
+    "enunciado": "O Tribunal Penal Internacional julga Estados acusados de genocídio.",
+    "gabarito": "E",
+    "mecanica": "conceito",
+    "explicacao": {
+      "porque": "O TPI julga pessoas físicas. A responsabilidade de Estados é apreciada por outros órgãos, como a Corte Internacional de Justiça.",
+      "fundamento": "Estatuto de Roma, art. 25.",
+      "pegadinha": "Confundir TPI (pessoas) com CIJ (Estados).",
+      "dica": "TPI julga gente, não país."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "dhu-0044",
+    "tema": "Tribunal Penal Internacional",
+    "ref": "Estatuto de Roma, art. 29",
+    "enunciado": "Os crimes da competência do Tribunal Penal Internacional não prescrevem.",
+    "gabarito": "C",
+    "mecanica": "literal",
+    "explicacao": {
+      "porque": "Genocídio, crimes contra a humanidade, crimes de guerra e agressão são imprescritíveis no Estatuto.",
+      "fundamento": "Estatuto de Roma, art. 29.",
+      "pegadinha": "A imprescritibilidade do Estatuto vai além do rol da Constituição.",
+      "dica": "Crime do TPI não prescreve."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "dhu-0045",
+    "tema": "Tribunal Penal Internacional",
+    "ref": "Estatuto de Roma, art. 102",
+    "enunciado": "Segundo o Estatuto de Roma, a entrega de uma pessoa ao Tribunal Penal Internacional equivale à extradição.",
+    "gabarito": "E",
+    "mecanica": "conceito",
+    "explicacao": {
+      "porque": "O Estatuto distingue: entrega é ao TPI; extradição é de um Estado a outro Estado. Por isso a vedação de extraditar brasileiro nato não impede a entrega.",
+      "fundamento": "Estatuto de Roma, art. 102.",
+      "pegadinha": "A distinção resolve a aparente contradição com o art. 5º, LI, da Constituição.",
+      "dica": "Para o TPI: entrega. Para outro país: extradição."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "dhu-0046",
+    "tema": "Refugiados",
+    "ref": "Lei 9.474/1997, art. 8º",
+    "enunciado": "O ingresso irregular no território nacional não constitui impedimento para o estrangeiro solicitar refúgio às autoridades competentes.",
+    "gabarito": "C",
+    "mecanica": "literal",
+    "explicacao": {
+      "porque": "Quem foge de perseguição costuma chegar sem documentos; a lei protege essa situação.",
+      "fundamento": "Lei 9.474/1997, art. 8º.",
+      "pegadinha": "A solicitação suspende processos administrativos ou criminais pela entrada irregular.",
+      "dica": "Entrou irregular? Ainda pode pedir refúgio."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "dhu-0047",
+    "tema": "Refugiados",
+    "ref": "Lei 9.474/1997, art. 7º, § 1º",
+    "enunciado": "O refugiado pode ser deportado para o território em que sua vida ou liberdade esteja ameaçada, se tiver ingressado irregularmente no país.",
+    "gabarito": "E",
+    "mecanica": "condicao",
+    "explicacao": {
+      "porque": "Em hipótese alguma haverá deportação para fronteira de território em que a vida ou a liberdade estejam ameaçadas por raça, religião, nacionalidade, grupo social ou opinião política. É o princípio do non-refoulement.",
+      "fundamento": "Lei 9.474/1997, art. 7º, § 1º.",
+      "pegadinha": "O item cria uma exceção que a lei não admite.",
+      "dica": "Non-refoulement: não se devolve para o perigo."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "dhu-0048",
+    "tema": "Sistema global (ONU)",
+    "ref": "DUDH, art. 14",
+    "enunciado": "Segundo a Declaração Universal dos Direitos Humanos, o direito de procurar e gozar asilo pode ser invocado inclusive em caso de perseguição legitimamente motivada por crimes de direito comum.",
+    "gabarito": "E",
+    "mecanica": "condicao",
+    "explicacao": {
+      "porque": "A DUDH exclui do direito de asilo a perseguição legitimamente motivada por crimes de direito comum ou por atos contrários aos propósitos da ONU.",
+      "fundamento": "DUDH, art. 14.2.",
+      "pegadinha": "O item apaga a exceção expressa.",
+      "dica": "Asilo protege perseguido, não criminoso comum."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "dhu-0049",
+    "tema": "Teoria geral",
+    "ref": "STF, RE 201.819",
+    "enunciado": "Segundo o STF, os direitos fundamentais aplicam-se também às relações entre particulares, o que se denomina eficácia horizontal.",
+    "gabarito": "C",
+    "mecanica": "jurisprudencia",
+    "explicacao": {
+      "porque": "O STF reconheceu que associações privadas devem respeitar o devido processo legal ao excluir associados.",
+      "fundamento": "STF, RE 201.819.",
+      "pegadinha": "Eficácia vertical é Estado x particular; horizontal é particular x particular.",
+      "dica": "Direitos fundamentais valem também entre pessoas."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "dhu-0050",
+    "tema": "Uso da força",
+    "ref": "Lei 13.060/2014, art. 3º",
+    "enunciado": "A Lei 13.060/2014 dispensa o poder público de fornecer instrumentos de menor potencial ofensivo a seus agentes, cabendo a estes adquiri-los.",
+    "gabarito": "E",
+    "mecanica": "modal",
+    "explicacao": {
+      "porque": "Cabe ao poder público dotar os agentes de segurança pública de instrumentos de menor potencial ofensivo para o uso racional da força.",
+      "fundamento": "Lei 13.060/2014, art. 3º.",
+      "pegadinha": "O item transfere ao agente um dever do Estado.",
+      "dica": "Quem fornece o equipamento é o Estado."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "dhu-0051",
+    "tema": "Declaração Universal",
+    "ref": "DUDH, art. 9º",
+    "enunciado": "Segundo a Declaração Universal, ninguém será arbitrariamente preso, detido ou exilado.",
+    "gabarito": "C",
+    "mecanica": "literal",
+    "explicacao": {
+      "porque": "O item reproduz o art. 9º.",
+      "fundamento": "DUDH, art. 9º.",
+      "pegadinha": "A vedação é à prisão arbitrária, não a toda prisão.",
+      "dica": "Prisão arbitrária: vedada."
+    },
+    "lote": 2,
+    "origem": "banca"
+  },
+  {
+    "id": "dhu-0052",
+    "tema": "Declaração Universal",
+    "ref": "DUDH, 1948",
+    "enunciado": "Por ser tratado internacional, a Declaração Universal dos Direitos Humanos precisou ser ratificada pelo Brasil para produzir efeitos.",
+    "gabarito": "E",
+    "mecanica": "conceito",
+    "explicacao": {
+      "porque": "A DUDH não é tratado e não é ratificada. Sua força vem do costume e dos princípios gerais do direito internacional.",
+      "fundamento": "DUDH, Resolução 217 A (III).",
+      "pegadinha": "A banca trata uma resolução como tratado.",
+      "dica": "Declaração não se ratifica."
+    },
+    "lote": 2,
+    "origem": "banca"
+  },
+  {
+    "id": "dhu-0053",
+    "tema": "Declaração Universal",
+    "ref": "DUDH, art. 1º",
+    "enunciado": "Segundo a Declaração Universal, todos os seres humanos nascem livres e iguais em dignidade e em direitos.",
+    "gabarito": "C",
+    "mecanica": "literal",
+    "explicacao": {
+      "porque": "O item reproduz o início do art. 1º.",
+      "fundamento": "DUDH, art. 1º.",
+      "pegadinha": "Trecho literal costuma ser Certo.",
+      "dica": "Livres e iguais em dignidade e direitos."
+    },
+    "lote": 2,
+    "origem": "banca"
+  },
+  {
+    "id": "dhu-0054",
+    "tema": "Declaração Universal",
+    "ref": "DUDH, art. 14",
+    "enunciado": "O direito de procurar asilo, previsto na Declaração Universal, pode ser invocado por quem responde a processo por crime de direito comum.",
+    "gabarito": "E",
+    "mecanica": "conceito",
+    "explicacao": {
+      "porque": "O art. 14 exclui expressamente quem responde a processo realmente existente por crime de direito comum ou por atos contrários aos propósitos da ONU.",
+      "fundamento": "DUDH, art. 14.2.",
+      "pegadinha": "O asilo protege o perseguido, não o foragido por crime comum.",
+      "dica": "Asilo: perseguição, não crime comum."
+    },
+    "lote": 2,
+    "origem": "banca"
+  },
+  {
+    "id": "dhu-0055",
+    "tema": "Pactos de 1966",
+    "ref": "Decretos 591 e 592/1992",
+    "enunciado": "O Pacto Internacional sobre Direitos Civis e Políticos e o Pacto Internacional sobre Direitos Econômicos, Sociais e Culturais foram adotados em 1966 e promulgados no Brasil em 1992.",
+    "gabarito": "C",
+    "mecanica": "literal",
+    "explicacao": {
+      "porque": "Os dois pactos entraram em vigor internacional em 1976 e foram promulgados pelo Brasil em 1992.",
+      "fundamento": "Decretos 591/1992 (PIDESC) e 592/1992 (PIDCP).",
+      "pegadinha": "A banca costuma trocar as datas.",
+      "dica": "Pactos: 1966; Brasil: 1992."
+    },
+    "lote": 2,
+    "origem": "banca"
+  },
+  {
+    "id": "dhu-0056",
+    "tema": "Pactos de 1966",
+    "ref": "PIDESC, art. 2.1",
+    "enunciado": "O PIDESC impõe aos Estados a realização imediata e integral de todos os direitos que enumera, independentemente dos recursos disponíveis.",
+    "gabarito": "E",
+    "mecanica": "totalizacao",
+    "explicacao": {
+      "porque": "O PIDESC prevê realização progressiva, até o máximo dos recursos disponíveis.",
+      "fundamento": "PIDESC, art. 2.1.",
+      "pegadinha": "Aplicação imediata é a lógica do PIDCP.",
+      "dica": "Direitos sociais: realização progressiva."
+    },
+    "lote": 2,
+    "origem": "banca"
+  },
+  {
+    "id": "dhu-0057",
+    "tema": "Pactos de 1966",
+    "ref": "PIDCP, art. 4.2",
+    "enunciado": "Mesmo em situação excepcional que ameace a existência da nação, o PIDCP não autoriza a suspensão da proibição da tortura.",
+    "gabarito": "C",
+    "mecanica": "literal",
+    "explicacao": {
+      "porque": "A proibição da tortura está entre os direitos inderrogáveis do art. 4.2, ao lado do direito à vida e da proibição da escravidão.",
+      "fundamento": "PIDCP, arts. 4.2 e 7.",
+      "pegadinha": "Emergência permite suspender alguns direitos, nunca esses.",
+      "dica": "Tortura: proibição inderrogável."
+    },
+    "lote": 2,
+    "origem": "banca"
+  },
+  {
+    "id": "dhu-0058",
+    "tema": "Pactos de 1966",
+    "ref": "PIDCP, art. 28",
+    "enunciado": "O Comitê de Direitos Humanos da ONU, que monitora o PIDCP, é um tribunal cujas decisões têm força de sentença executável no Brasil.",
+    "gabarito": "E",
+    "mecanica": "conceito",
+    "explicacao": {
+      "porque": "O Comitê é órgão quase judicial de monitoramento; emite observações e decisões em comunicações, sem força de sentença executável.",
+      "fundamento": "PIDCP, arts. 28 e 40; Protocolo Facultativo.",
+      "pegadinha": "A banca confunde comitê de tratado com tribunal.",
+      "dica": "Comitê não é corte."
+    },
+    "lote": 2,
+    "origem": "banca"
+  },
+  {
+    "id": "dhu-0059",
+    "tema": "Tortura",
+    "ref": "Convenção da ONU contra a Tortura, art. 1º",
+    "enunciado": "Na Convenção da ONU contra a Tortura, a definição de tortura envolve dor ou sofrimento infligidos por funcionário público ou outra pessoa no exercício de funções públicas, ou com sua instigação ou consentimento.",
+    "gabarito": "C",
+    "mecanica": "parafrase",
+    "explicacao": {
+      "porque": "A Convenção exige a participação, direta ou indireta, de agente público.",
+      "fundamento": "Convenção contra a Tortura (1984), art. 1º; Decreto 40/1991.",
+      "pegadinha": "A lei brasileira é mais ampla nesse ponto.",
+      "dica": "Convenção da ONU: tortura com agente público."
+    },
+    "lote": 2,
+    "origem": "banca"
+  },
+  {
+    "id": "dhu-0060",
+    "tema": "Tortura",
+    "ref": "Convenção da ONU contra a Tortura, art. 2.3",
+    "enunciado": "A ordem de superior hierárquico pode justificar a tortura quando não for manifestamente ilegal.",
+    "gabarito": "E",
+    "mecanica": "condicao",
+    "explicacao": {
+      "porque": "A ordem de superior ou de autoridade pública não pode ser invocada como justificativa para a tortura em nenhum caso.",
+      "fundamento": "Convenção contra a Tortura, art. 2.3.",
+      "pegadinha": "A banca importa a lógica da obediência hierárquica do CP.",
+      "dica": "Tortura: nenhuma ordem justifica."
+    },
+    "lote": 2,
+    "origem": "banca"
+  },
+  {
+    "id": "dhu-0061",
+    "tema": "Tortura",
+    "ref": "Lei 9.455/1997, art. 1º",
+    "enunciado": "Diferentemente da Convenção da ONU, a Lei 9.455/1997 admite que particulares sem função pública pratiquem crime de tortura.",
+    "gabarito": "C",
+    "mecanica": "parafrase",
+    "explicacao": {
+      "porque": "Na lei brasileira, várias modalidades de tortura são crime comum.",
+      "fundamento": "Lei 9.455/1997, art. 1º.",
+      "pegadinha": "Quem decora a definição da Convenção acha que só agente público tortura.",
+      "dica": "Lei brasileira: qualquer pessoa pode torturar."
+    },
+    "lote": 2,
+    "origem": "banca"
+  },
+  {
+    "id": "dhu-0062",
+    "tema": "Pessoas privadas de liberdade",
+    "ref": "Regras de Mandela",
+    "enunciado": "As Regras de Mandela são as Regras Mínimas das Nações Unidas para o Tratamento de Reclusos, revisadas em 2015.",
+    "gabarito": "C",
+    "mecanica": "literal",
+    "explicacao": {
+      "porque": "A revisão de 2015 atualizou as regras de 1955.",
+      "fundamento": "Regras de Mandela, Resolução 70/175 da Assembleia Geral.",
+      "pegadinha": "O nome homenageia Nelson Mandela, preso por 27 anos.",
+      "dica": "Mandela: tratamento de presos."
+    },
+    "lote": 2,
+    "origem": "banca"
+  },
+  {
+    "id": "dhu-0063",
+    "tema": "Pessoas privadas de liberdade",
+    "ref": "Regras de Mandela, regra 43",
+    "enunciado": "Segundo as Regras de Mandela, o confinamento solitário por tempo indeterminado é permitido como sanção disciplinar por falta grave.",
+    "gabarito": "E",
+    "mecanica": "condicao",
+    "explicacao": {
+      "porque": "As regras proíbem o confinamento solitário indefinido e o prolongado.",
+      "fundamento": "Regras de Mandela, regras 43 e 44.",
+      "pegadinha": "A gravidade da falta não autoriza a sanção proibida.",
+      "dica": "Solitária indefinida: proibida."
+    },
+    "lote": 2,
+    "origem": "banca"
+  },
+  {
+    "id": "dhu-0064",
+    "tema": "Pessoas privadas de liberdade",
+    "ref": "Regras de Mandela, regra 44",
+    "enunciado": "As Regras de Mandela consideram prolongado o confinamento solitário por mais de 15 dias consecutivos.",
+    "gabarito": "C",
+    "mecanica": "literal",
+    "explicacao": {
+      "porque": "A regra 44 define o confinamento prolongado por esse prazo.",
+      "fundamento": "Regras de Mandela, regra 44.",
+      "pegadinha": "A banca costuma trocar o número de dias.",
+      "dica": "Solitária prolongada: mais de 15 dias."
+    },
+    "lote": 2,
+    "origem": "banca"
+  },
+  {
+    "id": "dhu-0065",
+    "tema": "Uso da força",
+    "ref": "Lei 13.060/2014, art. 4º",
+    "enunciado": "Para a Lei 13.060/2014, instrumentos de menor potencial ofensivo são os projetados para, com baixa probabilidade de causar mortes ou lesões permanentes, conter, debilitar ou incapacitar temporariamente pessoas.",
+    "gabarito": "C",
+    "mecanica": "literal",
+    "explicacao": {
+      "porque": "O item reproduz o conceito legal.",
+      "fundamento": "Lei 13.060/2014, art. 4º.",
+      "pegadinha": "Baixa probabilidade não é ausência de risco.",
+      "dica": "Menor potencial: contém sem matar."
+    },
+    "lote": 2,
+    "origem": "banca"
+  },
+  {
+    "id": "dhu-0066",
+    "tema": "Uso da força",
+    "ref": "Lei 13.060/2014, art. 5º",
+    "enunciado": "O fornecimento de instrumentos de menor potencial ofensivo aos agentes de segurança pública é facultativo, a critério de cada órgão.",
+    "gabarito": "E",
+    "mecanica": "modal",
+    "explicacao": {
+      "porque": "O poder público tem o dever de fornecer esses instrumentos a todo agente de segurança pública.",
+      "fundamento": "Lei 13.060/2014, art. 5º.",
+      "pegadinha": "Troca de dever por faculdade.",
+      "dica": "Fornecer é dever do Estado."
+    },
+    "lote": 2,
+    "origem": "banca"
+  },
+  {
+    "id": "dhu-0067",
+    "tema": "Uso da força",
+    "ref": "Código de Conduta da ONU (1979), art. 3º",
+    "enunciado": "Os funcionários responsáveis pela aplicação da lei só podem empregar a força quando estritamente necessária e na medida exigida para o cumprimento do seu dever.",
+    "gabarito": "C",
+    "mecanica": "literal",
+    "explicacao": {
+      "porque": "O item reproduz o art. 3º do Código de Conduta.",
+      "fundamento": "Código de Conduta para os Funcionários Responsáveis pela Aplicação da Lei, art. 3º.",
+      "pegadinha": "Necessidade e proporcionalidade aparecem juntas.",
+      "dica": "Força: só a estritamente necessária."
+    },
+    "lote": 2,
+    "origem": "banca"
+  },
+  {
+    "id": "dhu-0068",
+    "tema": "Uso da força",
+    "ref": "Princípios Básicos da ONU sobre o Uso da Força (1990), princípio 9",
+    "enunciado": "Os Princípios Básicos da ONU sobre o Uso da Força e de Armas de Fogo admitem o disparo para impedir a fuga de qualquer pessoa presa, independentemente do perigo que ela represente.",
+    "gabarito": "E",
+    "mecanica": "qualificador",
+    "explicacao": {
+      "porque": "O disparo para impedir fuga só é admitido contra pessoa que represente grave ameaça à vida e quando medidas menos extremas forem insuficientes.",
+      "fundamento": "Princípios Básicos sobre o Uso da Força e de Armas de Fogo, princípio 9.",
+      "pegadinha": "O item apaga o requisito do perigo.",
+      "dica": "Fuga sem perigo à vida: sem disparo."
+    },
+    "lote": 2,
+    "origem": "banca"
+  },
+  {
+    "id": "dhu-0069",
+    "tema": "Uso da força",
+    "ref": "Lei 13.060/2014, art. 6º",
+    "enunciado": "Sempre que do uso da força pelos agentes de segurança pública decorrerem ferimentos, deve ser assegurada a imediata prestação de assistência e socorro médico aos feridos e a comunicação do ocorrido à família ou à pessoa por eles indicada.",
+    "gabarito": "C",
+    "mecanica": "literal",
+    "explicacao": {
+      "porque": "O item reproduz o art. 6º.",
+      "fundamento": "Lei 13.060/2014, art. 6º.",
+      "pegadinha": "O dever vale mesmo quando o uso da força foi legítimo.",
+      "dica": "Feriu: socorre e comunica."
+    },
+    "lote": 2,
+    "origem": "banca"
+  },
+  {
+    "id": "dhu-0070",
+    "tema": "Sistema interamericano: jurisprudência da Corte e da Comissão contra o Brasil",
+    "ref": "Corte IDH, caso Ximenes Lopes vs. Brasil (2006)",
+    "enunciado": "O caso Ximenes Lopes foi a primeira condenação do Brasil pela Corte Interamericana de Direitos Humanos.",
+    "gabarito": "C",
+    "mecanica": "literal",
+    "explicacao": {
+      "porque": "A sentença de 2006 tratou da morte de um paciente em clínica psiquiátrica conveniada ao SUS.",
+      "fundamento": "Corte IDH, caso Ximenes Lopes vs. Brasil.",
+      "pegadinha": "A banca costuma apontar o caso Maria da Penha como o primeiro.",
+      "dica": "Primeira condenação: Ximenes Lopes."
+    },
+    "lote": 2,
+    "origem": "banca"
+  },
+  {
+    "id": "dhu-0071",
+    "tema": "Sistema interamericano: jurisprudência da Corte e da Comissão contra o Brasil",
+    "ref": "CIDH, Relatório 54/2001",
+    "enunciado": "O caso Maria da Penha Maia Fernandes foi julgado pela Corte Interamericana de Direitos Humanos, que condenou o Brasil por omissão.",
+    "gabarito": "E",
+    "mecanica": "competencia",
+    "explicacao": {
+      "porque": "O caso foi analisado pela Comissão Interamericana, que responsabilizou o Brasil no Relatório 54/2001. Não chegou à Corte.",
+      "fundamento": "CIDH, Relatório 54/2001.",
+      "pegadinha": "Troca entre Comissão e Corte.",
+      "dica": "Maria da Penha: Comissão, não Corte."
+    },
+    "lote": 2,
+    "origem": "banca"
+  },
+  {
+    "id": "dhu-0072",
+    "tema": "Sistema interamericano: jurisprudência da Corte e da Comissão contra o Brasil",
+    "ref": "Corte IDH, caso Gomes Lund vs. Brasil (2010)",
+    "enunciado": "No caso Gomes Lund, sobre a Guerrilha do Araguaia, a Corte Interamericana considerou a Lei de Anistia brasileira incompatível com a Convenção Americana quanto às graves violações de direitos humanos.",
+    "gabarito": "C",
+    "mecanica": "parafrase",
+    "explicacao": {
+      "porque": "A Corte entendeu que a anistia não pode impedir a investigação e a punição dessas violações.",
+      "fundamento": "Corte IDH, caso Gomes Lund e outros vs. Brasil (2010).",
+      "pegadinha": "O STF havia validado a lei na ADPF 153, o que gera a tensão cobrada em prova.",
+      "dica": "Araguaia: anistia incompatível com a Convenção."
+    },
+    "lote": 2,
+    "origem": "banca"
+  },
+  {
+    "id": "dhu-0073",
+    "tema": "Sistema interamericano: composição da Corte e da Comissão",
+    "ref": "Convenção Americana, arts. 52 e 54",
+    "enunciado": "A Corte Interamericana de Direitos Humanos é composta por onze juízes.",
+    "gabarito": "E",
+    "mecanica": "numero",
+    "explicacao": {
+      "porque": "A Corte tem sete juízes, eleitos para mandato de seis anos, com uma reeleição.",
+      "fundamento": "Convenção Americana, arts. 52 e 54.",
+      "pegadinha": "Onze é o número de ministros do STF.",
+      "dica": "Corte IDH: 7 juízes, 6 anos."
+    },
+    "lote": 2,
+    "origem": "banca"
+  },
+  {
+    "id": "dhu-0074",
+    "tema": "Sistema interamericano: composição da Corte e da Comissão",
+    "ref": "Convenção Americana, arts. 34 e 37",
+    "enunciado": "A Comissão Interamericana de Direitos Humanos é composta por sete membros, eleitos para mandato de quatro anos, permitida uma reeleição.",
+    "gabarito": "C",
+    "mecanica": "literal",
+    "explicacao": {
+      "porque": "O item reúne as regras de composição da Comissão.",
+      "fundamento": "Convenção Americana, arts. 34 e 37.",
+      "pegadinha": "Mesmo número de membros da Corte, mandato diferente.",
+      "dica": "Comissão: 7 membros, 4 anos."
+    },
+    "lote": 2,
+    "origem": "banca"
+  },
+  {
+    "id": "dhu-0075",
+    "tema": "Incorporação dos tratados",
+    "ref": "CF, art. 5º, § 3º; Decreto 6.949/2009",
+    "enunciado": "A Convenção sobre os Direitos das Pessoas com Deficiência foi o primeiro tratado aprovado pelo rito do art. 5º, § 3º, da Constituição, com equivalência de emenda constitucional.",
+    "gabarito": "C",
+    "mecanica": "literal",
+    "explicacao": {
+      "porque": "Ela foi aprovada em 2008, com seu Protocolo Facultativo, pelo quórum de emenda.",
+      "fundamento": "CF, art. 5º, § 3º; Decreto 6.949/2009.",
+      "pegadinha": "A banca costuma citar o Pacto de San José, que é supralegal.",
+      "dica": "Primeiro tratado com status de emenda: CDPD."
+    },
+    "lote": 2,
+    "origem": "banca"
+  },
+  {
+    "id": "dhu-0076",
+    "tema": "Incorporação dos tratados",
+    "ref": "STF, RE 466.343",
+    "enunciado": "A Convenção sobre os Direitos da Criança tem status de emenda constitucional, por ter sido aprovada pelo rito do art. 5º, § 3º, da Constituição.",
+    "gabarito": "E",
+    "mecanica": "conceito",
+    "explicacao": {
+      "porque": "A convenção foi incorporada em 1990, antes da EC 45/2004. Segundo o STF, tem status supralegal.",
+      "fundamento": "STF, RE 466.343; Decreto 99.710/1990.",
+      "pegadinha": "Tratado anterior à EC 45 não passou pelo rito especial.",
+      "dica": "Tratado de DH sem rito especial: supralegal."
+    },
+    "lote": 2,
+    "origem": "banca"
+  },
+  {
+    "id": "dhu-0077",
+    "tema": "Incorporação dos tratados",
+    "ref": "Decreto 9.522/2018",
+    "enunciado": "O Tratado de Marraqueche, que facilita o acesso a obras publicadas às pessoas cegas ou com deficiência visual, também foi aprovado com equivalência de emenda constitucional.",
+    "gabarito": "C",
+    "mecanica": "literal",
+    "explicacao": {
+      "porque": "Foi o segundo tratado aprovado pelo rito do art. 5º, § 3º.",
+      "fundamento": "Decreto Legislativo 261/2015; Decreto 9.522/2018.",
+      "pegadinha": "Poucos lembram dele, por isso aparece em prova.",
+      "dica": "Marraqueche: status de emenda."
+    },
+    "lote": 2,
+    "origem": "banca"
+  },
+  {
+    "id": "dhu-0078",
+    "tema": "Incorporação dos tratados",
+    "ref": "Decreto 10.932/2022",
+    "enunciado": "A Convenção Interamericana contra o Racismo, a Discriminação Racial e Formas Correlatas de Intolerância tem status supralegal, porque foi aprovada pelo rito comum.",
+    "gabarito": "E",
+    "mecanica": "conceito",
+    "explicacao": {
+      "porque": "Ela foi aprovada pelo rito do art. 5º, § 3º, e tem equivalência de emenda constitucional.",
+      "fundamento": "Decreto Legislativo 1/2021; Decreto 10.932/2022.",
+      "pegadinha": "A banca rebaixa o status de um tratado recente.",
+      "dica": "Convenção contra o Racismo: status de emenda."
+    },
+    "lote": 2,
+    "origem": "banca"
+  },
+  {
+    "id": "dhu-0079",
+    "tema": "Sistema interamericano: direito à vida e pena de morte",
+    "ref": "Convenção Americana, art. 4.5",
+    "enunciado": "A Convenção Americana permite que a pena de morte seja aplicada a quem, no momento do crime, era menor de 18 anos, nos países que a admitam.",
+    "gabarito": "E",
+    "mecanica": "conceito",
+    "explicacao": {
+      "porque": "A Convenção proíbe a pena de morte para quem era menor de 18 ou maior de 70 anos no momento do crime e para gestantes.",
+      "fundamento": "Convenção Americana, art. 4.5.",
+      "pegadinha": "Mesmo onde a pena de morte existe, há limites pessoais.",
+      "dica": "Menor de 18: nunca pena de morte."
+    },
+    "lote": 2,
+    "origem": "banca"
+  },
+  {
+    "id": "dhu-0080",
+    "tema": "Refugiados e migrantes",
+    "ref": "Lei 9.474/1997, art. 1º, III",
+    "enunciado": "A lei brasileira reconhece como refugiado quem é obrigado a deixar seu país em razão de grave e generalizada violação de direitos humanos.",
+    "gabarito": "C",
+    "mecanica": "literal",
+    "explicacao": {
+      "porque": "A lei brasileira amplia a definição da Convenção de 1951.",
+      "fundamento": "Lei 9.474/1997, art. 1º, III.",
+      "pegadinha": "Perseguição individual não é o único critério no Brasil.",
+      "dica": "Violação generalizada também gera refúgio."
+    },
+    "lote": 2,
+    "origem": "banca"
+  },
+  {
+    "id": "dhu-0081",
+    "tema": "Refugiados e migrantes",
+    "ref": "Lei 9.474/1997, art. 33",
+    "enunciado": "O reconhecimento da condição de refugiado não impede a extradição baseada nos mesmos fatos que fundamentaram o refúgio.",
+    "gabarito": "E",
+    "mecanica": "conceito",
+    "explicacao": {
+      "porque": "O reconhecimento obsta o seguimento de pedido de extradição baseado nos fatos que fundamentaram a concessão do refúgio.",
+      "fundamento": "Lei 9.474/1997, art. 33.",
+      "pegadinha": "A banca inverte o efeito.",
+      "dica": "Refugiado reconhecido: extradição barrada."
+    },
+    "lote": 2,
+    "origem": "banca"
+  },
+  {
+    "id": "dhu-0082",
+    "tema": "Refugiados e migrantes",
+    "ref": "Lei 9.474/1997, art. 12, I",
+    "enunciado": "O Conare é o órgão que analisa o pedido e declara, em primeira instância, o reconhecimento da condição de refugiado.",
+    "gabarito": "C",
+    "mecanica": "parafrase",
+    "explicacao": {
+      "porque": "O Comitê Nacional para os Refugiados funciona no âmbito do Ministério da Justiça.",
+      "fundamento": "Lei 9.474/1997, arts. 11 e 12.",
+      "pegadinha": "A banca costuma atribuir a decisão à Polícia Federal.",
+      "dica": "Refúgio: decide o Conare."
+    },
+    "lote": 2,
+    "origem": "banca"
+  },
+  {
+    "id": "dhu-0083",
+    "tema": "Refugiados e migrantes",
+    "ref": "Lei 13.445/2017, art. 3º, III",
+    "enunciado": "A Lei de Migração prevê a criminalização da entrada irregular no país como forma de controle migratório.",
+    "gabarito": "E",
+    "mecanica": "conceito",
+    "explicacao": {
+      "porque": "A lei tem como princípio a não criminalização da migração.",
+      "fundamento": "Lei 13.445/2017, art. 3º, III.",
+      "pegadinha": "A banca inverte um princípio expresso.",
+      "dica": "Migrar não é crime."
+    },
+    "lote": 2,
+    "origem": "banca"
+  },
+  {
+    "id": "dhu-0084",
+    "tema": "Grupos vulneráveis",
+    "ref": "Convenção de Belém do Pará, art. 1º",
+    "enunciado": "Para a Convenção de Belém do Pará, violência contra a mulher é qualquer ato ou conduta baseada no gênero que cause morte, dano ou sofrimento físico, sexual ou psicológico, tanto na esfera pública como na privada.",
+    "gabarito": "C",
+    "mecanica": "literal",
+    "explicacao": {
+      "porque": "O item reproduz o art. 1º da Convenção Interamericana para Prevenir, Punir e Erradicar a Violência contra a Mulher.",
+      "fundamento": "Convenção de Belém do Pará (1994), art. 1º.",
+      "pegadinha": "A esfera pública está incluída.",
+      "dica": "Belém do Pará: público e privado."
+    },
+    "lote": 2,
+    "origem": "banca"
+  },
+  {
+    "id": "dhu-0085",
+    "tema": "Grupos vulneráveis",
+    "ref": "Convenção de Belém do Pará, arts. 1º e 2º",
+    "enunciado": "A Convenção de Belém do Pará restringe seu alcance à violência praticada no âmbito doméstico.",
+    "gabarito": "E",
+    "mecanica": "totalizacao",
+    "explicacao": {
+      "porque": "Ela abrange a violência na esfera pública e privada, inclusive a perpetrada ou tolerada pelo Estado.",
+      "fundamento": "Convenção de Belém do Pará, arts. 1º e 2º.",
+      "pegadinha": "A Lei Maria da Penha é doméstica; a Convenção é mais ampla.",
+      "dica": "Não é só violência doméstica."
+    },
+    "lote": 2,
+    "origem": "banca"
+  },
+  {
+    "id": "dhu-0086",
+    "tema": "Grupos vulneráveis",
+    "ref": "Convenção sobre os Direitos da Criança, art. 3.1",
+    "enunciado": "Segundo a Convenção da ONU sobre os Direitos da Criança, o interesse superior da criança deve ser consideração primordial em todas as ações que lhe digam respeito.",
+    "gabarito": "C",
+    "mecanica": "literal",
+    "explicacao": {
+      "porque": "O princípio orienta tribunais, autoridades administrativas e órgãos legislativos.",
+      "fundamento": "Convenção sobre os Direitos da Criança, art. 3.1.",
+      "pegadinha": "Vale também para instituições privadas de bem-estar social.",
+      "dica": "Criança em primeiro lugar."
+    },
+    "lote": 2,
+    "origem": "banca"
+  },
+  {
+    "id": "dhu-0087",
+    "tema": "Grupos vulneráveis",
+    "ref": "Convenção sobre os Direitos das Pessoas com Deficiência, art. 1º",
+    "enunciado": "Na Convenção da ONU, a deficiência é definida exclusivamente pela condição médica da pessoa, sem relação com as barreiras do ambiente.",
+    "gabarito": "E",
+    "mecanica": "conceito",
+    "explicacao": {
+      "porque": "A Convenção adota o modelo social: os impedimentos de longo prazo, em interação com barreiras, podem obstruir a participação plena.",
+      "fundamento": "CDPD, art. 1º.",
+      "pegadinha": "O modelo médico é o que a Convenção superou.",
+      "dica": "Deficiência = impedimento + barreiras."
+    },
+    "lote": 2,
+    "origem": "banca"
+  },
+  {
+    "id": "dhu-0088",
+    "tema": "Grupos vulneráveis",
+    "ref": "Convenção sobre a Eliminação de Todas as Formas de Discriminação Racial, art. 1.4",
+    "enunciado": "Segundo a Convenção da ONU sobre a Eliminação de Todas as Formas de Discriminação Racial, medidas especiais temporárias para assegurar o progresso de grupos raciais não são discriminação.",
+    "gabarito": "C",
+    "mecanica": "literal",
+    "explicacao": {
+      "porque": "A Convenção admite ações afirmativas, desde que temporárias.",
+      "fundamento": "CERD, art. 1.4.",
+      "pegadinha": "Quem entende igualdade só como tratamento idêntico erra.",
+      "dica": "Ação afirmativa temporária não é discriminação."
+    },
+    "lote": 2,
+    "origem": "banca"
+  },
+  {
+    "id": "dhu-0089",
+    "tema": "Teoria geral",
+    "ref": "Declaração de Viena (1993), § 5º",
+    "enunciado": "A Declaração e Programa de Ação de Viena afirma que os direitos humanos são universais, indivisíveis, interdependentes e inter-relacionados.",
+    "gabarito": "C",
+    "mecanica": "literal",
+    "explicacao": {
+      "porque": "O item reproduz o § 5º do documento de 1993.",
+      "fundamento": "Declaração e Programa de Ação de Viena, § 5º.",
+      "pegadinha": "A banca costuma trocar “indivisíveis” por “hierarquizados”.",
+      "dica": "Viena: universais e indivisíveis."
+    },
+    "lote": 2,
+    "origem": "banca"
+  },
+  {
+    "id": "dhu-0090",
+    "tema": "Teoria geral",
+    "ref": "Doutrina das gerações de direitos",
+    "enunciado": "Os direitos sociais, como saúde e educação, são classificados como direitos de primeira geração.",
+    "gabarito": "E",
+    "mecanica": "conceito",
+    "explicacao": {
+      "porque": "Direitos sociais são de segunda geração, ligados à igualdade. Os de primeira são os civis e políticos.",
+      "fundamento": "Classificação de Karel Vasak.",
+      "pegadinha": "A banca troca as gerações.",
+      "dica": "1ª liberdade, 2ª igualdade, 3ª fraternidade."
+    },
+    "lote": 2,
+    "origem": "banca"
+  },
+  {
+    "id": "dhu-0091",
+    "tema": "Teoria geral",
+    "ref": "Doutrina e jurisprudência constitucional",
+    "enunciado": "Pelo princípio da vedação do retrocesso, o Estado não pode suprimir ou reduzir, sem medidas compensatórias, o nível de proteção já alcançado em matéria de direitos sociais.",
+    "gabarito": "C",
+    "mecanica": "parafrase",
+    "explicacao": {
+      "porque": "É o chamado efeito cliquet.",
+      "fundamento": "Doutrina; PIDESC, art. 2.1.",
+      "pegadinha": "Não impede toda mudança, só a supressão injustificada.",
+      "dica": "Direito social conquistado não volta atrás sem compensação."
+    },
+    "lote": 2,
+    "origem": "banca"
+  },
+  {
+    "id": "dhu-0092",
+    "tema": "Teoria geral",
+    "ref": "STF, RE 201.819",
+    "enunciado": "Segundo o STF, os direitos fundamentais vinculam apenas o Estado, sem aplicação nas relações entre particulares.",
+    "gabarito": "E",
+    "mecanica": "jurisprudencia",
+    "explicacao": {
+      "porque": "O STF reconhece a eficácia horizontal dos direitos fundamentais nas relações privadas.",
+      "fundamento": "STF, RE 201.819.",
+      "pegadinha": "A banca nega a eficácia horizontal.",
+      "dica": "Direitos fundamentais valem entre particulares."
+    },
+    "lote": 2,
+    "origem": "banca"
+  },
+  {
+    "id": "dhu-0093",
+    "tema": "Teoria geral",
+    "ref": "Princípio pro persona",
+    "enunciado": "Pelo princípio pro persona, diante de normas de direitos humanos conflitantes, aplica-se a mais favorável à pessoa.",
+    "gabarito": "C",
+    "mecanica": "literal",
+    "explicacao": {
+      "porque": "É critério de interpretação adotado pelos sistemas de proteção.",
+      "fundamento": "Convenção Americana, art. 29.",
+      "pegadinha": "Não importa se a norma é interna ou internacional.",
+      "dica": "Na dúvida, a mais protetiva."
+    },
+    "lote": 2,
+    "origem": "banca"
+  },
+  {
+    "id": "dhu-0094",
+    "tema": "Sistema global (ONU)",
+    "ref": "Resolução 60/251 da Assembleia Geral",
+    "enunciado": "A Revisão Periódica Universal, conduzida pelo Conselho de Direitos Humanos da ONU, avalia a situação de direitos humanos de todos os Estados-membros.",
+    "gabarito": "C",
+    "mecanica": "literal",
+    "explicacao": {
+      "porque": "O mecanismo foi criado com o Conselho, em 2006.",
+      "fundamento": "Resolução 60/251 da Assembleia Geral.",
+      "pegadinha": "Nenhum Estado fica de fora da revisão.",
+      "dica": "RPU: todos os Estados são avaliados."
+    },
+    "lote": 2,
+    "origem": "banca"
+  },
+  {
+    "id": "dhu-0095",
+    "tema": "Sistema global (ONU)",
+    "ref": "Resolução 60/251 da Assembleia Geral",
+    "enunciado": "O Conselho de Direitos Humanos da ONU é órgão subsidiário do Conselho de Segurança.",
+    "gabarito": "E",
+    "mecanica": "conceito",
+    "explicacao": {
+      "porque": "É órgão subsidiário da Assembleia Geral.",
+      "fundamento": "Resolução 60/251 da Assembleia Geral.",
+      "pegadinha": "A banca troca o órgão de vinculação.",
+      "dica": "Conselho de DH: ligado à Assembleia Geral."
+    },
+    "lote": 2,
+    "origem": "banca"
+  },
+  {
+    "id": "dhu-0096",
+    "tema": "Sistema global (ONU)",
+    "ref": "Resolução 48/141 da Assembleia Geral",
+    "enunciado": "O Alto Comissariado das Nações Unidas para os Direitos Humanos foi criado em 1948, junto com a Declaração Universal.",
+    "gabarito": "E",
+    "mecanica": "numero",
+    "explicacao": {
+      "porque": "Foi criado em 1993, após a Conferência de Viena.",
+      "fundamento": "Resolução 48/141 da Assembleia Geral.",
+      "pegadinha": "A banca associa tudo a 1948.",
+      "dica": "Alto Comissariado: 1993."
+    },
+    "lote": 2,
+    "origem": "banca"
+  },
+  {
+    "id": "dhu-0097",
+    "tema": "Sistema global (ONU)",
+    "ref": "Decreto 6.085/2007; Lei 12.847/2013",
+    "enunciado": "O Brasil não instituiu mecanismo nacional de prevenção à tortura, pois não ratificou o Protocolo Facultativo à Convenção contra a Tortura.",
+    "gabarito": "E",
+    "mecanica": "conceito",
+    "explicacao": {
+      "porque": "O Brasil promulgou o Protocolo em 2007 e criou o Sistema e o Mecanismo Nacional de Prevenção e Combate à Tortura pela Lei 12.847/2013.",
+      "fundamento": "Decreto 6.085/2007; Lei 12.847/2013.",
+      "pegadinha": "A banca nega um fato com causa inventada.",
+      "dica": "Brasil tem mecanismo nacional contra a tortura."
+    },
+    "lote": 2,
+    "origem": "banca"
+  },
+  {
+    "id": "dhu-0098",
+    "tema": "Pessoas privadas de liberdade",
+    "ref": "Convenção Internacional contra o Desaparecimento Forçado, art. 2º",
+    "enunciado": "Segundo a convenção da ONU sobre o tema, o desaparecimento forçado envolve a privação de liberdade por agentes do Estado, ou com seu apoio ou aquiescência, seguida da recusa em reconhecê-la ou da ocultação do paradeiro da pessoa.",
+    "gabarito": "C",
+    "mecanica": "parafrase",
+    "explicacao": {
+      "porque": "O item resume a definição do art. 2º.",
+      "fundamento": "Convenção Internacional para a Proteção de Todas as Pessoas contra o Desaparecimento Forçado; Decreto 8.767/2016.",
+      "pegadinha": "A recusa em reconhecer a prisão é elemento essencial.",
+      "dica": "Prende e esconde: desaparecimento forçado."
+    },
+    "lote": 2,
+    "origem": "banca"
+  },
+  {
+    "id": "dhu-0099",
+    "tema": "Pessoas privadas de liberdade",
+    "ref": "Regras de Mandela, regra 11",
+    "enunciado": "Segundo as Regras de Mandela, os presos não condenados podem ficar junto com os condenados quando houver escassez de vagas.",
+    "gabarito": "E",
+    "mecanica": "condicao",
+    "explicacao": {
+      "porque": "Os presos não condenados devem ser mantidos separados dos condenados.",
+      "fundamento": "Regras de Mandela, regra 11.",
+      "pegadinha": "Falta de vagas não afasta a separação.",
+      "dica": "Provisório separado de condenado."
+    },
+    "lote": 2,
+    "origem": "banca"
+  },
+  {
+    "id": "dhu-0100",
+    "tema": "Pessoas privadas de liberdade",
+    "ref": "STF, ADPF 347",
+    "enunciado": "O STF reconheceu o estado de coisas inconstitucional no sistema prisional brasileiro.",
+    "gabarito": "C",
+    "mecanica": "literal",
+    "explicacao": {
+      "porque": "A decisão cautelar é de 2015, e o mérito foi julgado em 2023.",
+      "fundamento": "STF, ADPF 347.",
+      "pegadinha": "O conceito veio da Corte Constitucional da Colômbia.",
+      "dica": "Presídios: estado de coisas inconstitucional."
+    },
+    "lote": 2,
+    "origem": "banca"
+  }
 ]

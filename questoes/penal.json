@@ -1,102 +1,1602 @@
 [
-{"id": "pen-0001", "tema": "Aplicação da lei penal", "ref": "CP, art. 1º", "enunciado": "Não há crime sem lei anterior que o defina, nem pena sem prévia cominação legal.", "gabarito": "C", "mecanica": "literal", "explicacao": {"porque": "É o princípio da legalidade penal, com a anterioridade.", "fundamento": "CP, art. 1º; CF/1988, art. 5º, XXXIX.", "pegadinha": "Medida provisória não pode criar crime nem pena.", "dica": "Lei anterior e lei em sentido estrito."}, "lote": 1, "origem": "banca"},
-{"id": "pen-0002", "tema": "Aplicação da lei penal", "ref": "CP, art. 2º", "enunciado": "Ninguém pode ser punido por fato que lei posterior deixa de considerar crime, cessando em virtude dela a execução e os efeitos civis da sentença condenatória.", "gabarito": "E", "mecanica": "conjuncao", "explicacao": {"porque": "Na abolitio criminis cessam a execução e os efeitos penais da sentença, mas os efeitos civis permanecem, como o dever de indenizar.", "fundamento": "CP, art. 2º, caput.", "pegadinha": "A primeira parte é literal; o erro está em estender a extinção aos efeitos civis.", "dica": "Abolitio apaga o penal, não o civil."}, "lote": 1, "origem": "banca"},
-{"id": "pen-0003", "tema": "Aplicação da lei penal", "ref": "CP, art. 2º, parágrafo único", "enunciado": "A lei posterior que de qualquer modo favorecer o agente aplica-se aos fatos anteriores, salvo se já decididos por sentença condenatória transitada em julgado.", "gabarito": "E", "mecanica": "condicao", "explicacao": {"porque": "A lei mais benéfica retroage mesmo quando já houver sentença condenatória transitada em julgado.", "fundamento": "CP, art. 2º, parágrafo único.", "pegadinha": "O item inventa uma ressalva que a lei expressamente afasta.", "dica": "Lei melhor retroage sempre, até depois do trânsito."}, "lote": 1, "origem": "banca"},
-{"id": "pen-0004", "tema": "Aplicação da lei penal", "ref": "CP, art. 4º", "enunciado": "Considera-se praticado o crime no momento do resultado, ainda que outro seja o momento da ação ou omissão.", "gabarito": "E", "mecanica": "conceito", "explicacao": {"porque": "Para o tempo do crime, o Código adotou a teoria da atividade: vale o momento da ação ou omissão, ainda que outro seja o do resultado.", "fundamento": "CP, art. 4º.", "pegadinha": "A banca troca as teorias de tempo e de lugar do crime.", "dica": "LUTA: Lugar = Ubiquidade; Tempo = Atividade."}, "lote": 1, "origem": "banca"},
-{"id": "pen-0005", "tema": "Aplicação da lei penal", "ref": "CP, art. 6º", "enunciado": "Quanto ao lugar do crime, o Código Penal adotou a teoria da atividade, considerando apenas o local da ação ou omissão.", "gabarito": "E", "mecanica": "conceito", "explicacao": {"porque": "Para o lugar, adotou-se a teoria da ubiquidade: considera-se praticado o crime tanto onde ocorreu a ação ou omissão quanto onde se produziu ou deveria produzir-se o resultado.", "fundamento": "CP, art. 6º.", "pegadinha": "A teoria da atividade é a do tempo do crime.", "dica": "Lugar: ubiquidade (ação ou resultado)."}, "lote": 1, "origem": "banca"},
-{"id": "pen-0006", "tema": "Aplicação da lei penal", "ref": "CP, art. 3º", "enunciado": "A lei excepcional ou temporária, embora decorrido o período de sua duração ou cessadas as circunstâncias que a determinaram, aplica-se ao fato praticado durante sua vigência.", "gabarito": "C", "mecanica": "literal", "explicacao": {"porque": "É a ultra-atividade das leis excepcionais e temporárias.", "fundamento": "CP, art. 3º.", "pegadinha": "Sem a ultra-atividade, bastaria esperar o fim da vigência para escapar da punição.", "dica": "Lei temporária continua valendo para o que ocorreu na vigência dela."}, "lote": 1, "origem": "banca"},
-{"id": "pen-0007", "tema": "Teoria do crime", "ref": "CP, art. 18, I", "enunciado": "No crime doloso, o agente quis o resultado, não abrangendo o dolo a hipótese em que ele apenas assume o risco de produzi-lo.", "gabarito": "E", "mecanica": "conjuncao", "explicacao": {"porque": "O Código considera doloso o crime quando o agente quis o resultado (dolo direto) ou assumiu o risco de produzi-lo (dolo eventual).", "fundamento": "CP, art. 18, I.", "pegadinha": "O dolo eventual está expressamente no conceito legal de crime doloso.", "dica": "Quis ou assumiu o risco: dolo."}, "lote": 1, "origem": "banca"},
-{"id": "pen-0008", "tema": "Teoria do crime", "ref": "CP, art. 18, parágrafo único", "enunciado": "Admite-se a punição de fato a título de culpa ainda que a lei não preveja expressamente a modalidade culposa do crime.", "gabarito": "E", "mecanica": "condicao", "explicacao": {"porque": "A punição por culpa é excepcional: salvo os casos expressos em lei, só se pune o crime doloso.", "fundamento": "CP, art. 18, parágrafo único.", "pegadinha": "A regra é o dolo; a culpa precisa estar escrita.", "dica": "Sem previsão de culpa, não há crime culposo."}, "lote": 1, "origem": "banca"},
-{"id": "pen-0009", "tema": "Teoria do crime", "ref": "CP, art. 14, parágrafo único", "enunciado": "Pune-se a tentativa, salvo disposição em contrário, com a pena correspondente ao crime consumado, diminuída de um a dois terços.", "gabarito": "C", "mecanica": "literal", "explicacao": {"porque": "É a regra geral da tentativa; quanto mais perto da consumação, menor a redução.", "fundamento": "CP, art. 14, parágrafo único.", "pegadinha": "A banca troca a fração por um sexto a um terço, que é de outras causas de diminuição.", "dica": "Tentativa: menos 1/3 a 2/3."}, "lote": 1, "origem": "banca"},
-{"id": "pen-0010", "tema": "Teoria do crime", "ref": "CP, art. 15", "enunciado": "Na desistência voluntária, o agente responde pela tentativa do crime que pretendia praticar.", "gabarito": "E", "mecanica": "conceito", "explicacao": {"porque": "Na desistência voluntária e no arrependimento eficaz, o agente só responde pelos atos já praticados, não pela tentativa.", "fundamento": "CP, art. 15.", "pegadinha": "É a chamada ponte de ouro: o agente que desiste é premiado.", "dica": "Desistiu por vontade própria: responde só pelo que já fez."}, "lote": 1, "origem": "banca"},
-{"id": "pen-0011", "tema": "Teoria do crime", "ref": "CP, art. 16", "enunciado": "Nos crimes cometidos sem violência ou grave ameaça à pessoa, reparado o dano ou restituída a coisa até o recebimento da denúncia ou da queixa, por ato voluntário do agente, a pena será reduzida de um a dois terços.", "gabarito": "C", "mecanica": "literal", "explicacao": {"porque": "É o arrependimento posterior, causa de diminuição de pena.", "fundamento": "CP, art. 16.", "pegadinha": "O marco é o recebimento da denúncia, e não o oferecimento ou a sentença.", "dica": "Devolveu antes de receberem a denúncia: pena menor."}, "lote": 1, "origem": "banca"},
-{"id": "pen-0012", "tema": "Teoria do crime", "ref": "CP, art. 16", "enunciado": "O arrependimento posterior pode ser reconhecido no crime de roubo, desde que a coisa seja restituída antes do recebimento da denúncia.", "gabarito": "E", "mecanica": "condicao", "explicacao": {"porque": "O arrependimento posterior exige crime cometido sem violência ou grave ameaça à pessoa, o que exclui o roubo.", "fundamento": "CP, art. 16.", "pegadinha": "O marco temporal está certo; o crime escolhido é que não admite o benefício.", "dica": "Teve violência ou grave ameaça? Não há arrependimento posterior."}, "lote": 1, "origem": "banca"},
-{"id": "pen-0013", "tema": "Teoria do crime", "ref": "CP, art. 17", "enunciado": "Não se pune a tentativa quando, por ineficácia absoluta do meio ou por absoluta impropriedade do objeto, é impossível consumar-se o crime.", "gabarito": "C", "mecanica": "literal", "explicacao": {"porque": "É o crime impossível. A ineficácia ou impropriedade precisa ser absoluta.", "fundamento": "CP, art. 17.", "pegadinha": "Se for relativa, há tentativa punível.", "dica": "Absolutamente impossível: não pune."}, "lote": 1, "origem": "banca"},
-{"id": "pen-0014", "tema": "Excludentes de ilicitude", "ref": "CP, art. 23", "enunciado": "Não há crime quando o agente pratica o fato em estado de necessidade, em legítima defesa, em estrito cumprimento de dever legal ou no exercício regular de direito.", "gabarito": "C", "mecanica": "literal", "explicacao": {"porque": "São as quatro excludentes de ilicitude previstas no Código Penal.", "fundamento": "CP, art. 23.", "pegadinha": "Não confunda com excludentes de culpabilidade, como coação moral irresistível e obediência hierárquica.", "dica": "Ilicitude: necessidade, legítima defesa, dever legal, direito."}, "lote": 1, "origem": "banca"},
-{"id": "pen-0015", "tema": "Excludentes de ilicitude", "ref": "CP, art. 25", "enunciado": "A legítima defesa pode ser invocada contra agressão futura, desde que provável.", "gabarito": "E", "mecanica": "conceito", "explicacao": {"porque": "A legítima defesa exige agressão injusta, atual ou iminente. Agressão futura, ainda que provável, não autoriza a reação.", "fundamento": "CP, art. 25.", "pegadinha": "Iminente é a que está prestes a acontecer; futura é a que ainda vai demorar.", "dica": "Legítima defesa: agora ou já já."}, "lote": 1, "origem": "banca"},
-{"id": "pen-0016", "tema": "Excludentes de ilicitude", "ref": "CP, art. 25, parágrafo único", "enunciado": "Considera-se em legítima defesa o agente de segurança pública que repele agressão ou risco de agressão a vítima mantida refém durante a prática de crimes.", "gabarito": "C", "mecanica": "literal", "explicacao": {"porque": "A regra foi incluída pelo Pacote Anticrime, observados os requisitos do caput.", "fundamento": "CP, art. 25, parágrafo único, incluído pela Lei 13.964/2019.", "pegadinha": "A previsão reforça, e não dispensa, os requisitos gerais da legítima defesa.", "dica": "Refém em risco: legítima defesa do agente de segurança."}, "lote": 1, "origem": "banca"},
-{"id": "pen-0017", "tema": "Excludentes de ilicitude", "ref": "CP, art. 23, parágrafo único", "enunciado": "Em qualquer das hipóteses de exclusão de ilicitude, o agente responderá pelo excesso doloso ou culposo.", "gabarito": "C", "mecanica": "literal", "explicacao": {"porque": "Quem ultrapassa os limites da excludente responde pelo excesso, a título de dolo ou culpa.", "fundamento": "CP, art. 23, parágrafo único.", "pegadinha": "A banca às vezes restringe o excesso à legítima defesa. Ele vale para todas as excludentes.", "dica": "Passou do ponto: responde pelo excesso."}, "lote": 1, "origem": "banca"},
-{"id": "pen-0018", "tema": "Culpabilidade", "ref": "CP, art. 27", "enunciado": "Os menores de dezoito anos são penalmente inimputáveis, ficando sujeitos às normas estabelecidas na legislação especial.", "gabarito": "C", "mecanica": "literal", "explicacao": {"porque": "O critério é biológico: menor de 18 anos é inimputável e responde segundo o ECA.", "fundamento": "CP, art. 27; CF/1988, art. 228.", "pegadinha": "Não importa se o menor entendia o caráter ilícito do fato.", "dica": "Menor de 18: ECA."}, "lote": 1, "origem": "banca"},
-{"id": "pen-0019", "tema": "Culpabilidade", "ref": "CP, art. 28, § 1º", "enunciado": "É isento de pena o agente que, por embriaguez completa proveniente de caso fortuito ou força maior, era, ao tempo da ação ou omissão, inteiramente incapaz de entender o caráter ilícito do fato ou de determinar-se de acordo com esse entendimento.", "gabarito": "C", "mecanica": "literal", "explicacao": {"porque": "Só a embriaguez completa e acidental (caso fortuito ou força maior) isenta de pena.", "fundamento": "CP, art. 28, § 1º.", "pegadinha": "Se a embriaguez acidental for incompleta, há só redução de pena (§ 2º).", "dica": "Bebeu sem querer e ficou totalmente incapaz: isento."}, "lote": 1, "origem": "banca"},
-{"id": "pen-0020", "tema": "Culpabilidade", "ref": "CP, art. 28, II", "enunciado": "A embriaguez voluntária ou culposa, pelo álcool ou substância de efeitos análogos, exclui a imputabilidade penal.", "gabarito": "E", "mecanica": "modal", "explicacao": {"porque": "A embriaguez voluntária ou culposa não exclui a imputabilidade (teoria da actio libera in causa).", "fundamento": "CP, art. 28, II.", "pegadinha": "A banca troca “não excluem” por “excluem”.", "dica": "Bebeu porque quis: responde."}, "lote": 1, "origem": "banca"},
-{"id": "pen-0021", "tema": "Erro", "ref": "CP, art. 20", "enunciado": "O erro sobre elemento constitutivo do tipo legal de crime exclui o dolo, mas permite a punição por crime culposo, se previsto em lei.", "gabarito": "C", "mecanica": "literal", "explicacao": {"porque": "É o erro de tipo: o agente não sabe o que faz. Se o erro for evitável e houver modalidade culposa, ele responde por culpa.", "fundamento": "CP, art. 20, caput.", "pegadinha": "Erro de tipo atinge o dolo; erro de proibição atinge a culpabilidade.", "dica": "Erro de tipo: exclui o dolo, sobra a culpa se houver."}, "lote": 1, "origem": "banca"},
-{"id": "pen-0022", "tema": "Erro", "ref": "CP, art. 21", "enunciado": "O erro sobre a ilicitude do fato, se inevitável, apenas diminui a pena.", "gabarito": "E", "mecanica": "conceito", "explicacao": {"porque": "O erro de proibição inevitável isenta de pena. Se evitável, a pena é diminuída de um sexto a um terço.", "fundamento": "CP, art. 21.", "pegadinha": "A banca troca os efeitos do erro inevitável e do evitável.", "dica": "Inevitável isenta; evitável diminui."}, "lote": 1, "origem": "banca"},
-{"id": "pen-0023", "tema": "Concurso de pessoas", "ref": "CP, art. 29", "enunciado": "Quem, de qualquer modo, concorre para o crime incide nas penas a este cominadas, na medida de sua culpabilidade.", "gabarito": "C", "mecanica": "literal", "explicacao": {"porque": "O Código adotou a teoria monista: todos respondem pelo mesmo crime, cada um na medida da sua culpabilidade.", "fundamento": "CP, art. 29, caput.", "pegadinha": "Há exceções pluralistas, como corrupção ativa e passiva.", "dica": "Concorreu, responde pelo crime, na medida da culpa."}, "lote": 1, "origem": "banca"},
-{"id": "pen-0024", "tema": "Concurso de pessoas", "ref": "CP, art. 29, § 1º", "enunciado": "Se a participação no crime for de menor importância, a pena poderá ser diminuída de metade.", "gabarito": "E", "mecanica": "numero", "explicacao": {"porque": "A diminuição é de um sexto a um terço.", "fundamento": "CP, art. 29, § 1º.", "pegadinha": "Fração plausível no lugar da correta.", "dica": "Partícipe de menor importância: menos 1/6 a 1/3."}, "lote": 1, "origem": "banca"},
-{"id": "pen-0025", "tema": "Concurso de pessoas", "ref": "CP, art. 30", "enunciado": "As circunstâncias e as condições de caráter pessoal comunicam-se aos coautores e partícipes em qualquer hipótese.", "gabarito": "E", "mecanica": "totalizacao", "explicacao": {"porque": "Elas não se comunicam, salvo quando elementares do crime. Por isso o particular que ajuda o servidor a desviar verba responde por peculato.", "fundamento": "CP, art. 30.", "pegadinha": "“Em qualquer hipótese” inverte a regra.", "dica": "Pessoal não se comunica, salvo se for elementar."}, "lote": 1, "origem": "banca"},
-{"id": "pen-0026", "tema": "Penas", "ref": "CP, art. 33", "enunciado": "O regime inicial fechado pode ser fixado tanto para a pena de reclusão quanto para a de detenção.", "gabarito": "E", "mecanica": "conceito", "explicacao": {"porque": "A pena de detenção começa em regime semiaberto ou aberto. Pode chegar ao fechado só por regressão.", "fundamento": "CP, art. 33, caput.", "pegadinha": "Regime inicial e regressão são coisas diferentes.", "dica": "Detenção não começa no fechado."}, "lote": 1, "origem": "banca"},
-{"id": "pen-0027", "tema": "Crimes contra a pessoa", "ref": "CP, art. 121, § 2º, VII", "enunciado": "É qualificado o homicídio praticado contra integrante da Polícia Rodoviária Federal, no exercício da função ou em decorrência dela.", "gabarito": "C", "mecanica": "parafrase", "explicacao": {"porque": "O Código qualifica o homicídio contra autoridades e agentes dos arts. 142 e 144 da Constituição, o que inclui a PRF, no exercício da função ou em decorrência dela. Alcança também cônjuge e parentes até o terceiro grau em razão dessa condição.", "fundamento": "CP, art. 121, § 2º, VII; Lei 8.072/1990 (hediondo).", "pegadinha": "Itens Errados exigem que o agente esteja em serviço no momento do crime. Basta que o crime seja em decorrência da função.", "dica": "Matar policial por causa da função: qualificado e hediondo."}, "lote": 1, "origem": "banca"},
-{"id": "pen-0028", "tema": "Crimes contra a pessoa", "ref": "CP, art. 129, §§ 1º e 2º", "enunciado": "A lesão corporal que resulta perigo de vida é classificada como lesão corporal gravíssima.", "gabarito": "E", "mecanica": "conceito", "explicacao": {"porque": "Perigo de vida é hipótese de lesão grave (§ 1º, II). Gravíssimas são, por exemplo, incapacidade permanente, perda de membro, deformidade permanente e aborto.", "fundamento": "CP, art. 129, §§ 1º e 2º.", "pegadinha": "Troca entre grave e gravíssima, par clássico.", "dica": "Perigo de vida: grave. Permanente: gravíssima."}, "lote": 1, "origem": "banca"},
-{"id": "pen-0029", "tema": "Crimes contra o patrimônio", "ref": "CP, arts. 155 e 157", "enunciado": "Subtrair, para si ou para outrem, coisa alheia móvel mediante grave ameaça configura o crime de furto.", "gabarito": "E", "mecanica": "conceito", "explicacao": {"porque": "Com grave ameaça ou violência à pessoa, a subtração é roubo.", "fundamento": "CP, art. 157.", "pegadinha": "A descrição do núcleo é igual; o meio de execução é que muda o crime.", "dica": "Ameaça ou violência na subtração: roubo."}, "lote": 1, "origem": "banca"},
-{"id": "pen-0030", "tema": "Crimes contra o patrimônio", "ref": "CP, art. 155, § 5º", "enunciado": "Qualifica-se o furto se a subtração for de veículo automotor que venha a ser transportado para outro estado ou para o exterior.", "gabarito": "C", "mecanica": "literal", "explicacao": {"porque": "É uma qualificadora específica, com pena de reclusão de três a oito anos.", "fundamento": "CP, art. 155, § 5º.", "pegadinha": "O veículo precisa efetivamente ser levado para outro estado ou para o exterior.", "dica": "Furtou o carro e cruzou a divisa: qualificado."}, "lote": 1, "origem": "banca"},
-{"id": "pen-0031", "tema": "Crimes contra o patrimônio", "ref": "CP, art. 157, § 1º", "enunciado": "No roubo impróprio, a violência ou a grave ameaça é empregada logo depois de subtraída a coisa, para assegurar a impunidade do crime ou a detenção da coisa.", "gabarito": "C", "mecanica": "literal", "explicacao": {"porque": "No roubo próprio, a violência vem antes ou durante a subtração; no impróprio, logo depois.", "fundamento": "CP, art. 157, § 1º.", "pegadinha": "A banca inverte a ordem entre subtração e violência.", "dica": "Impróprio: primeiro pega, depois agride."}, "lote": 1, "origem": "banca"},
-{"id": "pen-0032", "tema": "Crimes contra o patrimônio", "ref": "STF, Súmula 610", "enunciado": "Há crime de latrocínio quando o homicídio se consuma, ainda que não realize o agente a subtração de bens da vítima.", "gabarito": "C", "mecanica": "jurisprudencia", "explicacao": {"porque": "Para o STF, a consumação do latrocínio depende da morte, não da subtração.", "fundamento": "STF, Súmula 610.", "pegadinha": "Subtração consumada sem morte é latrocínio tentado.", "dica": "Latrocínio se consuma com a morte."}, "lote": 1, "origem": "banca"},
-{"id": "pen-0033", "tema": "Crimes contra o patrimônio", "ref": "CP, art. 171, § 5º", "enunciado": "Após o Pacote Anticrime, o estelionato passou a ser, em regra, crime de ação penal pública condicionada à representação.", "gabarito": "C", "mecanica": "parafrase", "explicacao": {"porque": "A Lei 13.964/2019 tornou a ação condicionada, salvo quando a vítima for a administração pública, criança ou adolescente, pessoa com deficiência mental, maior de 70 anos ou incapaz.", "fundamento": "CP, art. 171, § 5º.", "pegadinha": "As exceções mantêm a ação incondicionada.", "dica": "Estelionato hoje: depende de representação, salvo exceções."}, "lote": 1, "origem": "banca"},
-{"id": "pen-0034", "tema": "Crimes contra o patrimônio", "ref": "CP, arts. 180 e 349", "enunciado": "Adquirir, em proveito próprio, coisa que sabe ser produto de crime configura o crime de favorecimento real.", "gabarito": "E", "mecanica": "conceito", "explicacao": {"porque": "É receptação. O favorecimento real é prestar auxílio destinado a tornar seguro o proveito do crime em favor do autor dele, e não em proveito próprio.", "fundamento": "CP, art. 180 (receptação) e art. 349 (favorecimento real).", "pegadinha": "Crimes de nomes e condutas parecidas.", "dica": "Para mim: receptação. Para o criminoso: favorecimento."}, "lote": 1, "origem": "banca"},
-{"id": "pen-0035", "tema": "Crimes contra a fé pública", "ref": "CP, art. 311", "enunciado": "Adulterar ou remarcar número de chassi ou qualquer sinal identificador de veículo automotor configura crime previsto no Código Penal.", "gabarito": "C", "mecanica": "parafrase", "explicacao": {"porque": "É o crime de adulteração de sinal identificador de veículo, muito presente na rotina da PRF. A Lei 14.562/2023 ampliou o tipo para veículos elétricos, híbridos, reboques e componentes.", "fundamento": "CP, art. 311.", "pegadinha": "A adulteração grosseira, perceptível a olho nu, gera divergência sobre crime impossível. Evite levar isso como regra.", "dica": "Mexeu no chassi ou na placa para enganar: art. 311."}, "lote": 1, "origem": "banca"},
-{"id": "pen-0036", "tema": "Crimes contra a administração pública", "ref": "CP, art. 312", "enunciado": "O funcionário público que se apropria de dinheiro de que tem a posse em razão do cargo comete o crime de peculato.", "gabarito": "C", "mecanica": "literal", "explicacao": {"porque": "É o peculato-apropriação, previsto no caput do art. 312.", "fundamento": "CP, art. 312.", "pegadinha": "Se o bem não estava na posse dele, mas ele subtrai valendo-se da facilidade do cargo, é peculato-furto (§ 1º).", "dica": "Tinha a posse e ficou para si: peculato."}, "lote": 1, "origem": "banca"},
-{"id": "pen-0037", "tema": "Crimes contra a administração pública", "ref": "CP, art. 312, § 3º", "enunciado": "No peculato culposo, a reparação do dano após a sentença irrecorrível extingue a punibilidade.", "gabarito": "E", "mecanica": "conceito", "explicacao": {"porque": "Se a reparação precede a sentença irrecorrível, extingue a punibilidade. Se é posterior, reduz de metade a pena imposta.", "fundamento": "CP, art. 312, § 3º.", "pegadinha": "A banca troca o efeito do antes pelo do depois.", "dica": "Pagou antes: extingue. Depois: metade."}, "lote": 1, "origem": "banca"},
-{"id": "pen-0038", "tema": "Crimes contra a administração pública", "ref": "CP, arts. 316 e 317", "enunciado": "Exigir, para si ou para outrem, vantagem indevida, em razão da função, configura o crime de corrupção passiva.", "gabarito": "E", "mecanica": "conceito", "explicacao": {"porque": "Exigir é concussão. A corrupção passiva tem os verbos solicitar, receber ou aceitar promessa.", "fundamento": "CP, art. 316 (concussão) e art. 317 (corrupção passiva).", "pegadinha": "A diferença está só no verbo.", "dica": "Exigiu: concussão. Pediu ou aceitou: corrupção passiva."}, "lote": 1, "origem": "banca"},
-{"id": "pen-0039", "tema": "Crimes contra a administração pública", "ref": "CP, art. 317", "enunciado": "A corrupção passiva consuma-se com a mera solicitação da vantagem indevida, ainda que ela não venha a ser recebida.", "gabarito": "C", "mecanica": "parafrase", "explicacao": {"porque": "É crime formal: na modalidade solicitar, consuma-se com o pedido.", "fundamento": "CP, art. 317; doutrina e jurisprudência.", "pegadinha": "Se o servidor efetivamente pratica ou deixa de praticar o ato, a pena é aumentada de um terço (§ 1º), mas o crime já estava consumado.", "dica": "Pediu, consumou."}, "lote": 1, "origem": "banca"},
-{"id": "pen-0040", "tema": "Crimes contra a administração pública", "ref": "CP, arts. 317, § 2º, e 319", "enunciado": "Retardar ou deixar de praticar, indevidamente, ato de ofício para satisfazer interesse ou sentimento pessoal configura corrupção passiva privilegiada.", "gabarito": "E", "mecanica": "conceito", "explicacao": {"porque": "Por interesse ou sentimento pessoal, o crime é prevaricação. A corrupção passiva privilegiada ocorre quando o servidor age cedendo a pedido ou influência de outrem.", "fundamento": "CP, art. 319 (prevaricação) e art. 317, § 2º.", "pegadinha": "A conduta é idêntica; a motivação define o crime.", "dica": "Por si: prevaricação. A pedido de outro: corrupção privilegiada."}, "lote": 1, "origem": "banca"},
-{"id": "pen-0041", "tema": "Crimes contra a administração pública", "ref": "CP, arts. 329 e 330", "enunciado": "Opor-se à execução de ato legal, mediante violência ou ameaça a funcionário competente para executá-lo, configura o crime de desobediência.", "gabarito": "E", "mecanica": "conceito", "explicacao": {"porque": "Com violência ou ameaça, o crime é resistência. Desobediência é não cumprir ordem legal, sem violência nem ameaça.", "fundamento": "CP, art. 329 (resistência) e art. 330 (desobediência).", "pegadinha": "Muito comum em abordagens; a banca troca os nomes.", "dica": "Resistiu com força ou ameaça: resistência."}, "lote": 1, "origem": "banca"},
-{"id": "pen-0042", "tema": "Crimes contra a administração pública", "ref": "CP, art. 331; STF, ADPF 496", "enunciado": "Segundo o STF, o crime de desacato foi recepcionado pela Constituição de 1988.", "gabarito": "C", "mecanica": "jurisprudencia", "explicacao": {"porque": "Na ADPF 496, o STF entendeu que o desacato é compatível com a Constituição e com a Convenção Americana de Direitos Humanos.", "fundamento": "STF, ADPF 496.", "pegadinha": "Houve decisões antigas do STJ em sentido contrário, superadas.", "dica": "Desacato continua sendo crime."}, "lote": 1, "origem": "banca"},
-{"id": "pen-0043", "tema": "Crimes contra a administração pública", "ref": "CP, art. 333", "enunciado": "Oferecer ou prometer vantagem indevida a funcionário público para determiná-lo a praticar, omitir ou retardar ato de ofício configura corrupção ativa.", "gabarito": "C", "mecanica": "literal", "explicacao": {"porque": "É o crime do particular que corrompe, previsto no art. 333.", "fundamento": "CP, art. 333.", "pegadinha": "Dar vantagem que o servidor exigiu não é corrupção ativa: quem pagou é vítima de concussão.", "dica": "Particular que oferece: corrupção ativa."}, "lote": 1, "origem": "banca"},
-{"id": "pen-0044", "tema": "Crimes contra a administração pública", "ref": "CP, art. 327, § 1º", "enunciado": "Equipara-se a funcionário público, para os efeitos penais, quem exerce cargo, emprego ou função em entidade paraestatal.", "gabarito": "C", "mecanica": "literal", "explicacao": {"porque": "O conceito penal de funcionário público é amplo e inclui quem trabalha em paraestatal ou em empresa contratada para executar atividade típica da administração.", "fundamento": "CP, art. 327, § 1º.", "pegadinha": "O conceito penal é mais amplo que o administrativo.", "dica": "Para o Direito Penal, quase todo mundo que serve ao Estado é funcionário."}, "lote": 1, "origem": "banca"},
-{"id": "pen-0045", "tema": "Crimes contra a fé pública", "ref": "CP, arts. 297 e 299", "enunciado": "Inserir declaração falsa em documento público materialmente verdadeiro configura falsificação de documento público.", "gabarito": "E", "mecanica": "conceito", "explicacao": {"porque": "Quando o documento é verdadeiro na forma e falso no conteúdo, há falsidade ideológica. A falsificação de documento público altera ou fabrica o próprio documento.", "fundamento": "CP, art. 297 (material) e art. 299 (ideológica).", "pegadinha": "Falsidade material x ideológica: forma x conteúdo.", "dica": "Papel verdadeiro, conteúdo falso: ideológica."}, "lote": 1, "origem": "banca"},
-{"id": "pen-0046", "tema": "Crimes contra a fé pública", "ref": "CP, art. 304", "enunciado": "O condutor que apresenta CNH falsa ao agente da PRF, mesmo que somente após solicitação deste, comete o crime de uso de documento falso.", "gabarito": "C", "mecanica": "jurisprudencia", "explicacao": {"porque": "Para o STJ e o STF, o crime se configura ainda que a apresentação decorra de exigência da autoridade.", "fundamento": "CP, art. 304; jurisprudência do STJ e do STF.", "pegadinha": "Muitos acham que só há crime se o documento for apresentado espontaneamente.", "dica": "Mostrou documento falso, mesmo a pedido: crime."}, "lote": 1, "origem": "banca"},
-{"id": "pen-0047", "tema": "Extinção da punibilidade", "ref": "CP, art. 107, VI", "enunciado": "A retratação do agente extingue a punibilidade em qualquer crime.", "gabarito": "E", "mecanica": "totalizacao", "explicacao": {"porque": "A retratação só extingue a punibilidade nos casos em que a lei a admite, como calúnia, difamação e falso testemunho.", "fundamento": "CP, art. 107, VI.", "pegadinha": "“Em qualquer crime” generaliza indevidamente.", "dica": "Retratação vale onde a lei deixa."}, "lote": 1, "origem": "banca"},
-{"id": "pen-0048", "tema": "Concurso de crimes", "ref": "CP, art. 70", "enunciado": "No concurso formal próprio, aplica-se a mais grave das penas cabíveis ou, se iguais, somente uma delas, aumentada de um sexto até metade.", "gabarito": "C", "mecanica": "literal", "explicacao": {"porque": "Uma só ação produz dois ou mais crimes sem desígnios autônomos: aplica-se a exasperação.", "fundamento": "CP, art. 70, primeira parte.", "pegadinha": "Com desígnios autônomos (concurso formal impróprio), as penas se somam.", "dica": "Uma ação, vários crimes, sem intenção separada: +1/6 a 1/2."}, "lote": 1, "origem": "banca"},
-{"id": "pen-0049", "tema": "Princípios", "ref": "STF, HC 84.412", "enunciado": "Para o STF, a aplicação do princípio da insignificância exige mínima ofensividade da conduta, nenhuma periculosidade social da ação, reduzidíssimo grau de reprovabilidade do comportamento e inexpressividade da lesão jurídica.", "gabarito": "C", "mecanica": "jurisprudencia", "explicacao": {"porque": "São os quatro vetores fixados pelo STF para afastar a tipicidade material.", "fundamento": "STF, HC 84.412.", "pegadinha": "O valor baixo do bem, sozinho, não basta.", "dica": "MARI: mínima ofensividade, ausência de periculosidade, reduzida reprovabilidade, inexpressiva lesão."}, "lote": 1, "origem": "banca"},
-{"id": "pen-0050", "tema": "Princípios", "ref": "STJ, Súmula 599", "enunciado": "Segundo o STJ, o princípio da insignificância aplica-se aos crimes contra a administração pública quando o prejuízo for inferior a um salário mínimo.", "gabarito": "E", "mecanica": "jurisprudencia", "explicacao": {"porque": "Para o STJ, o princípio da insignificância é inaplicável aos crimes contra a administração pública, porque se protege também a moralidade administrativa.", "fundamento": "STJ, Súmula 599.", "pegadinha": "O STJ admite exceção no descaminho, crime tributário com patamar próprio.", "dica": "Crime contra a administração: sem insignificância (STJ)."}, "lote": 1, "origem": "banca"},
-{"id": "pen-0051", "tema": "Penas", "ref": "CP, art. 64, I", "enunciado": "Para efeito de reincidência, não prevalece a condenação anterior se, entre a data do cumprimento ou extinção da pena e a infração posterior, tiver decorrido período superior a cinco anos.", "gabarito": "C", "mecanica": "literal", "explicacao": {"porque": "É o período depurador da reincidência.", "fundamento": "CP, art. 64, I.", "pegadinha": "A condenação antiga pode ainda pesar como maus antecedentes.", "dica": "Depois de 5 anos, some a reincidência."}, "lote": 2, "origem": "banca"},
-{"id": "pen-0052", "tema": "Penas", "ref": "CP, art. 63", "enunciado": "Verifica-se a reincidência quando o agente comete novo crime depois de ser denunciado por crime anterior, ainda sem condenação.", "gabarito": "E", "mecanica": "conceito", "explicacao": {"porque": "A reincidência exige novo crime depois do trânsito em julgado da sentença que o condenou por crime anterior.", "fundamento": "CP, art. 63.", "pegadinha": "Denúncia não é condenação definitiva.", "dica": "Reincidente: condenado em definitivo antes."}, "lote": 2, "origem": "banca"},
-{"id": "pen-0053", "tema": "Aplicação da lei penal", "ref": "CP, art. 7º, I, “c”", "enunciado": "Ficam sujeitos à lei brasileira, embora cometidos no estrangeiro, os crimes contra a administração pública praticados por quem está a seu serviço.", "gabarito": "C", "mecanica": "literal", "explicacao": {"porque": "É hipótese de extraterritorialidade incondicionada.", "fundamento": "CP, art. 7º, I, “c”, e § 1º.", "pegadinha": "Nesses casos, a lei brasileira se aplica mesmo que o agente tenha sido julgado no estrangeiro.", "dica": "Servidor brasileiro no exterior: lei brasileira."}, "lote": 2, "origem": "banca"},
-{"id": "pen-0054", "tema": "Iter criminis e tentativa", "ref": "CP, art. 16", "enunciado": "O arrependimento posterior reduz a pena quando a reparação do dano ocorre até a sentença de primeiro grau.", "gabarito": "E", "mecanica": "numero", "explicacao": {"porque": "O limite é o recebimento da denúncia ou da queixa. Depois disso, a reparação pode ser só atenuante genérica.", "fundamento": "CP, arts. 16 e 65, III, “b”.", "pegadinha": "A banca estica o marco temporal.", "dica": "Depois do recebimento da denúncia, não há mais arrependimento posterior."}, "lote": 2, "origem": "banca"},
-{"id": "pen-0055", "tema": "Aplicação da lei penal", "ref": "CP, art. 10", "enunciado": "O dia do começo inclui-se no cômputo do prazo penal.", "gabarito": "C", "mecanica": "literal", "explicacao": {"porque": "No processo penal é o contrário: exclui-se o dia do começo.", "fundamento": "CP, art. 10.", "pegadinha": "A banca costuma misturar as regras penal e processual.", "dica": "Prazo penal: conta o primeiro dia."}, "lote": 2, "origem": "banca"},
-{"id": "pen-0056", "tema": "Crimes contra a pessoa", "ref": "CP, art. 121-A", "enunciado": "Desde a Lei 14.994/2024, o feminicídio é crime autônomo, com pena de reclusão de 20 a 40 anos.", "gabarito": "C", "mecanica": "literal", "explicacao": {"porque": "A lei tirou o feminicídio do rol de qualificadoras do homicídio e criou o art. 121-A.", "fundamento": "CP, art. 121-A, incluído pela Lei 14.994/2024.", "pegadinha": "Quem estudou antes de 2024 lembra da qualificadora.", "dica": "Feminicídio: art. 121-A, 20 a 40 anos."}, "lote": 2, "origem": "banca"},
-{"id": "pen-0057", "tema": "Crimes contra a pessoa", "ref": "CP, art. 121, § 5º", "enunciado": "O perdão judicial é cabível no homicídio doloso simples quando as consequências do crime atingirem o próprio agente de forma tão grave que a pena se torne desnecessária.", "gabarito": "E", "mecanica": "conceito", "explicacao": {"porque": "O perdão judicial do art. 121, § 5º, só se aplica ao homicídio culposo.", "fundamento": "CP, art. 121, § 5º.", "pegadinha": "A banca troca a modalidade do crime.", "dica": "Perdão judicial no homicídio: só culposo."}, "lote": 2, "origem": "banca"},
-{"id": "pen-0058", "tema": "Crimes contra a pessoa", "ref": "CP, art. 135", "enunciado": "Comete omissão de socorro quem, podendo fazê-lo sem risco pessoal, deixa de prestar assistência a pessoa ferida em grave e iminente perigo ou não pede, nesse caso, o socorro da autoridade pública.", "gabarito": "C", "mecanica": "parafrase", "explicacao": {"porque": "O item resume as duas formas de conduta do tipo.", "fundamento": "CP, art. 135, caput.", "pegadinha": "Pedir socorro à autoridade também cumpre o dever.", "dica": "Sem risco pessoal: socorre ou chama quem socorra."}, "lote": 2, "origem": "banca"},
-{"id": "pen-0059", "tema": "Crimes contra a pessoa", "ref": "CP, art. 135, parágrafo único", "enunciado": "Na omissão de socorro, a pena é duplicada se da omissão resulta a morte.", "gabarito": "E", "mecanica": "numero", "explicacao": {"porque": "A pena é aumentada de metade se resulta lesão grave e triplicada se resulta morte.", "fundamento": "CP, art. 135, parágrafo único.", "pegadinha": "A banca troca o multiplicador.", "dica": "Omissão de socorro com morte: pena triplicada."}, "lote": 2, "origem": "banca"},
-{"id": "pen-0060", "tema": "Crimes contra a pessoa", "ref": "CP, art. 129, § 1º, I", "enunciado": "É de natureza grave a lesão corporal que resulta em incapacidade para as ocupações habituais por mais de trinta dias.", "gabarito": "C", "mecanica": "literal", "explicacao": {"porque": "É a primeira hipótese de lesão grave.", "fundamento": "CP, art. 129, § 1º, I.", "pegadinha": "Incapacidade permanente para o trabalho é outra coisa: lesão gravíssima.", "dica": "Mais de 30 dias afastado: lesão grave."}, "lote": 2, "origem": "banca"},
-{"id": "pen-0061", "tema": "Crimes contra a pessoa", "ref": "CP, art. 129, §§ 1º e 2º", "enunciado": "A lesão corporal que resulta em debilidade permanente de membro é classificada como gravíssima.", "gabarito": "E", "mecanica": "conceito", "explicacao": {"porque": "Debilidade permanente é lesão grave (§ 1º). Gravíssima é a perda ou inutilização do membro (§ 2º).", "fundamento": "CP, art. 129, § 1º, III, e § 2º, III.", "pegadinha": "Debilidade e perda parecem a mesma coisa.", "dica": "Debilidade: grave. Perda: gravíssima."}, "lote": 2, "origem": "banca"},
-{"id": "pen-0062", "tema": "Penas", "ref": "CP, art. 33, § 2º, “b”", "enunciado": "O condenado não reincidente cuja pena seja superior a quatro anos e não exceda oito pode, desde o princípio, cumpri-la em regime semiaberto.", "gabarito": "C", "mecanica": "literal", "explicacao": {"porque": "É a regra para o regime inicial intermediário.", "fundamento": "CP, art. 33, § 2º, “b”.", "pegadinha": "A banca costuma mexer nos limites de 4 e 8 anos.", "dica": "Até 4: aberto. 4 a 8: semiaberto. Acima de 8: fechado."}, "lote": 2, "origem": "banca"},
-{"id": "pen-0063", "tema": "Penas", "ref": "CP, art. 33, caput", "enunciado": "A pena de detenção pode ser cumprida em regime inicial fechado.", "gabarito": "E", "mecanica": "conceito", "explicacao": {"porque": "A detenção começa em regime semiaberto ou aberto. O fechado só é possível por regressão.", "fundamento": "CP, art. 33, caput.", "pegadinha": "Na reclusão, o fechado é possível desde o início; na detenção, não.", "dica": "Detenção: nunca começa no fechado."}, "lote": 2, "origem": "banca"},
-{"id": "pen-0064", "tema": "Penas", "ref": "CP, art. 44, I", "enunciado": "Nos crimes culposos, a pena privativa de liberdade pode ser substituída por restritiva de direitos qualquer que seja a pena aplicada, preenchidos os demais requisitos.", "gabarito": "C", "mecanica": "literal", "explicacao": {"porque": "O limite de quatro anos vale para os crimes dolosos sem violência ou grave ameaça.", "fundamento": "CP, art. 44, I.", "pegadinha": "O “qualquer que seja” está na lei.", "dica": "Culposo: substitui sem limite de pena."}, "lote": 2, "origem": "banca"},
-{"id": "pen-0065", "tema": "Penas", "ref": "CP, art. 44, I", "enunciado": "A pena privativa de liberdade pode ser substituída por restritiva de direitos em crime doloso cometido com grave ameaça à pessoa, desde que a pena não supere quatro anos.", "gabarito": "E", "mecanica": "condicao", "explicacao": {"porque": "Crime doloso com violência ou grave ameaça à pessoa não admite a substituição do art. 44.", "fundamento": "CP, art. 44, I.", "pegadinha": "O limite de 4 anos está certo; o tipo de crime não.", "dica": "Grave ameaça: sem pena alternativa."}, "lote": 2, "origem": "banca"},
-{"id": "pen-0066", "tema": "Penas", "ref": "CP, art. 75", "enunciado": "O tempo de cumprimento das penas privativas de liberdade não pode ser superior a 40 anos.", "gabarito": "C", "mecanica": "literal", "explicacao": {"porque": "O limite foi elevado de 30 para 40 anos pela Lei 13.964/2019.", "fundamento": "CP, art. 75.", "pegadinha": "Quem estudou a regra antiga lembra dos 30 anos.", "dica": "Limite de cumprimento: 40 anos."}, "lote": 2, "origem": "banca"},
-{"id": "pen-0067", "tema": "Penas", "ref": "CP, art. 75", "enunciado": "O tempo máximo de cumprimento de pena privativa de liberdade no Brasil é de 30 anos.", "gabarito": "E", "mecanica": "desatualizada", "explicacao": {"porque": "Desde o Pacote Anticrime, o limite é de 40 anos.", "fundamento": "CP, art. 75; Lei 13.964/2019.", "pegadinha": "É a redação antiga.", "dica": "30 anos é regra revogada."}, "lote": 2, "origem": "banca"},
-{"id": "pen-0068", "tema": "Extinção da punibilidade", "ref": "CP, art. 107", "enunciado": "A morte do agente e a abolitio criminis estão entre as causas de extinção da punibilidade.", "gabarito": "C", "mecanica": "literal", "explicacao": {"porque": "Ambas estão no rol do art. 107, ao lado da prescrição, da anistia, da graça, do indulto e de outras.", "fundamento": "CP, art. 107, I e III.", "pegadinha": "O item não diz que são as únicas.", "dica": "Lei que deixa de considerar o fato crime extingue a punibilidade."}, "lote": 2, "origem": "banca"},
-{"id": "pen-0069", "tema": "Extinção da punibilidade", "ref": "CP, art. 115", "enunciado": "Os prazos de prescrição são reduzidos de metade quando o criminoso era, na data da sentença, maior de 60 anos.", "gabarito": "E", "mecanica": "numero", "explicacao": {"porque": "A redução vale para quem tinha menos de 21 anos ao tempo do crime ou mais de 70 anos na data da sentença.", "fundamento": "CP, art. 115.", "pegadinha": "A banca usa a idade do Estatuto da Pessoa Idosa.", "dica": "Prescrição pela metade: menos de 21 no crime ou mais de 70 na sentença."}, "lote": 2, "origem": "banca"},
-{"id": "pen-0070", "tema": "Extinção da punibilidade", "ref": "CP, art. 109, I", "enunciado": "Antes do trânsito em julgado, a prescrição ocorre em vinte anos se o máximo da pena cominada for superior a doze anos.", "gabarito": "C", "mecanica": "literal", "explicacao": {"porque": "É o maior prazo prescricional do art. 109.", "fundamento": "CP, art. 109, I.", "pegadinha": "A prescrição da pretensão punitiva usa o máximo da pena em abstrato.", "dica": "Máximo acima de 12: prescreve em 20."}, "lote": 2, "origem": "banca"},
-{"id": "pen-0071", "tema": "Extinção da punibilidade", "ref": "CP, art. 109, VI", "enunciado": "Prescreve em dois anos o crime cujo máximo de pena seja inferior a um ano.", "gabarito": "E", "mecanica": "desatualizada", "explicacao": {"porque": "Desde a Lei 12.234/2010, o menor prazo prescricional é de três anos.", "fundamento": "CP, art. 109, VI.", "pegadinha": "Dois anos é a redação antiga.", "dica": "Menor prazo de prescrição: 3 anos."}, "lote": 2, "origem": "banca"},
-{"id": "pen-0072", "tema": "Extinção da punibilidade", "ref": "STJ, Súmula 18", "enunciado": "Segundo o STJ, a sentença que concede o perdão judicial é declaratória da extinção da punibilidade, sem subsistir qualquer efeito condenatório.", "gabarito": "C", "mecanica": "literal", "explicacao": {"porque": "O item reproduz a Súmula 18 do STJ.", "fundamento": "STJ, Súmula 18; CP, art. 107, IX.", "pegadinha": "Quem acha que a sentença é condenatória erra.", "dica": "Perdão judicial não gera reincidência nem condenação."}, "lote": 2, "origem": "banca"},
-{"id": "pen-0073", "tema": "Extinção da punibilidade", "ref": "CP, art. 103", "enunciado": "A decadência é causa de extinção da punibilidade aplicável à ação penal pública incondicionada.", "gabarito": "E", "mecanica": "conceito", "explicacao": {"porque": "A decadência atinge o direito de queixa ou de representação, isto é, a ação privada e a pública condicionada.", "fundamento": "CP, arts. 103 e 107, IV.", "pegadinha": "Na incondicionada, não há queixa nem representação para decair.", "dica": "Decadência: queixa ou representação."}, "lote": 2, "origem": "banca"},
-{"id": "pen-0074", "tema": "Concurso de crimes", "ref": "CP, art. 70, primeira parte", "enunciado": "Quando o agente, mediante uma só ação ou omissão, pratica dois ou mais crimes, aplica-se a mais grave das penas cabíveis ou, se iguais, somente uma delas, aumentada de um sexto até metade.", "gabarito": "C", "mecanica": "literal", "explicacao": {"porque": "É o concurso formal próprio.", "fundamento": "CP, art. 70, primeira parte.", "pegadinha": "A banca costuma trocar a fração pela do crime continuado.", "dica": "Formal próprio: + 1/6 a 1/2."}, "lote": 2, "origem": "banca"},
-{"id": "pen-0075", "tema": "Concurso de crimes", "ref": "CP, art. 70, segunda parte", "enunciado": "No concurso formal, ainda que a ação seja dolosa e os crimes resultem de desígnios autônomos, aplica-se sempre a pena mais grave aumentada de um sexto até metade.", "gabarito": "E", "mecanica": "totalizacao", "explicacao": {"porque": "Com desígnios autônomos, há concurso formal impróprio, e as penas são somadas.", "fundamento": "CP, art. 70, segunda parte.", "pegadinha": "O “sempre” apaga a exceção.", "dica": "Desígnios autônomos: soma das penas."}, "lote": 2, "origem": "banca"},
-{"id": "pen-0076", "tema": "Concurso de crimes", "ref": "CP, art. 71", "enunciado": "No crime continuado, aplica-se a pena de um só dos crimes, se idênticas, ou a mais grave, se diversas, aumentada de um sexto a dois terços.", "gabarito": "C", "mecanica": "literal", "explicacao": {"porque": "O item reproduz a regra do art. 71, caput.", "fundamento": "CP, art. 71, caput.", "pegadinha": "Note a fração diferente da do concurso formal.", "dica": "Continuado: + 1/6 a 2/3."}, "lote": 2, "origem": "banca"},
-{"id": "pen-0077", "tema": "Concurso de crimes", "ref": "CP, art. 69", "enunciado": "No concurso material, aplica-se a pena mais grave aumentada de um sexto até a metade.", "gabarito": "E", "mecanica": "conceito", "explicacao": {"porque": "No concurso material, as penas são aplicadas cumulativamente.", "fundamento": "CP, art. 69.", "pegadinha": "A banca aplica a regra do concurso formal.", "dica": "Várias ações, vários crimes: soma."}, "lote": 2, "origem": "banca"},
-{"id": "pen-0078", "tema": "Crimes contra a pessoa", "ref": "CP, art. 138", "enunciado": "Comete calúnia quem imputa falsamente a alguém fato definido como crime.", "gabarito": "C", "mecanica": "literal", "explicacao": {"porque": "Difamação imputa fato ofensivo à reputação; injúria ofende a dignidade sem imputar fato.", "fundamento": "CP, arts. 138 a 140.", "pegadinha": "Imputar contravenção não é calúnia.", "dica": "Calúnia: crime falso."}, "lote": 2, "origem": "banca"},
-{"id": "pen-0079", "tema": "Imputabilidade", "ref": "CP, art. 28, I", "enunciado": "A paixão exclui a imputabilidade penal quando comprovada sua intensidade.", "gabarito": "E", "mecanica": "condicao", "explicacao": {"porque": "A emoção e a paixão não excluem a imputabilidade.", "fundamento": "CP, art. 28, I.", "pegadinha": "A banca cria uma exceção que a lei não prevê.", "dica": "Emoção e paixão: não excluem imputabilidade."}, "lote": 2, "origem": "banca"},
-{"id": "pen-0080", "tema": "Crimes contra a administração pública", "ref": "CP, art. 319", "enunciado": "Comete prevaricação o funcionário que retarda ou deixa de praticar, indevidamente, ato de ofício, ou o pratica contra disposição expressa de lei, para satisfazer interesse ou sentimento pessoal.", "gabarito": "C", "mecanica": "literal", "explicacao": {"porque": "O elemento “interesse ou sentimento pessoal” diferencia a prevaricação.", "fundamento": "CP, art. 319.", "pegadinha": "Sem esse elemento, pode ser só falta funcional.", "dica": "Prevaricação: interesse pessoal."}, "lote": 2, "origem": "banca"},
-{"id": "pen-0081", "tema": "Imputabilidade", "ref": "CP, art. 28, II", "enunciado": "A embriaguez voluntária completa isenta o agente de pena, porque retira sua capacidade de entendimento.", "gabarito": "E", "mecanica": "causa", "explicacao": {"porque": "A embriaguez voluntária ou culposa não exclui a imputabilidade, pela teoria da actio libera in causa.", "fundamento": "CP, art. 28, II.", "pegadinha": "A justificativa parece lógica, mas a lei decide o contrário.", "dica": "Bebeu porque quis: responde."}, "lote": 2, "origem": "banca"},
-{"id": "pen-0082", "tema": "Crimes contra o patrimônio", "ref": "CP, art. 155, § 3º", "enunciado": "Equipara-se à coisa móvel, para fins de furto, a energia elétrica ou qualquer outra que tenha valor econômico.", "gabarito": "C", "mecanica": "literal", "explicacao": {"porque": "O item reproduz o § 3º do art. 155.", "fundamento": "CP, art. 155, § 3º.", "pegadinha": "Por isso o “gato” de energia pode ser furto.", "dica": "Energia com valor econômico: coisa móvel."}, "lote": 2, "origem": "banca"},
-{"id": "pen-0083", "tema": "Crimes contra o patrimônio", "ref": "CP, art. 168", "enunciado": "Quem se apropria de coisa alheia móvel de que já tinha a posse ou a detenção comete furto.", "gabarito": "E", "mecanica": "conceito", "explicacao": {"porque": "É apropriação indébita. No furto, o agente subtrai a coisa; na apropriação, já a tinha consigo.", "fundamento": "CP, arts. 155 e 168.", "pegadinha": "A banca troca crimes patrimoniais vizinhos.", "dica": "Já estava com a coisa: apropriação indébita."}, "lote": 2, "origem": "banca"},
-{"id": "pen-0084", "tema": "Crimes contra o patrimônio", "ref": "CP, art. 171, § 5º", "enunciado": "O estelionato, em regra, depende de representação, salvo se a vítima for a Administração Pública, criança ou adolescente, pessoa com deficiência mental, maior de 70 anos ou incapaz.", "gabarito": "C", "mecanica": "literal", "explicacao": {"porque": "A regra foi incluída pela Lei 13.964/2019.", "fundamento": "CP, art. 171, § 5º.", "pegadinha": "Antes do Pacote Anticrime, a ação era pública incondicionada.", "dica": "Estelionato: representação, salvo vítimas vulneráveis."}, "lote": 2, "origem": "banca"},
-{"id": "pen-0085", "tema": "Crimes contra o patrimônio", "ref": "CP, art. 180", "enunciado": "Configura receptação adquirir coisa que se sabe ser produto de contravenção penal.", "gabarito": "E", "mecanica": "conceito", "explicacao": {"porque": "A receptação exige que a coisa seja produto de crime.", "fundamento": "CP, art. 180, caput.", "pegadinha": "Contravenção não é crime para esse fim.", "dica": "Receptação: produto de crime."}, "lote": 2, "origem": "banca"},
-{"id": "pen-0086", "tema": "Crimes contra o patrimônio", "ref": "CP, arts. 181 e 183, III", "enunciado": "A isenção de pena do filho que furta bens do pai não se aplica se o pai tiver 60 anos ou mais.", "gabarito": "C", "mecanica": "literal", "explicacao": {"porque": "A imunidade do art. 181 é afastada quando a vítima tem 60 anos ou mais.", "fundamento": "CP, art. 183, III.", "pegadinha": "Também não vale em roubo, extorsão ou crime com violência ou grave ameaça.", "dica": "Vítima idosa: sem imunidade familiar."}, "lote": 2, "origem": "banca"},
-{"id": "pen-0087", "tema": "Crimes contra a administração pública", "ref": "CP, art. 312, §§ 2º e 3º", "enunciado": "No peculato culposo, a reparação do dano antes da sentença irrecorrível extingue a punibilidade; se posterior, reduz de metade a pena imposta.", "gabarito": "C", "mecanica": "literal", "explicacao": {"porque": "O item reproduz o § 3º do art. 312.", "fundamento": "CP, art. 312, § 3º.", "pegadinha": "O benefício é exclusivo do peculato culposo.", "dica": "Peculato culposo: reparou antes, extingue."}, "lote": 2, "origem": "banca"},
-{"id": "pen-0088", "tema": "Crimes contra a administração pública", "ref": "CP, arts. 319 e 320", "enunciado": "Comete prevaricação o funcionário que, por indulgência, deixa de responsabilizar subordinado que cometeu infração no exercício do cargo.", "gabarito": "E", "mecanica": "conceito", "explicacao": {"porque": "Essa conduta é condescendência criminosa (art. 320).", "fundamento": "CP, art. 320.", "pegadinha": "A banca troca crimes funcionais vizinhos.", "dica": "Indulgência com subordinado: condescendência criminosa."}, "lote": 2, "origem": "banca"},
-{"id": "pen-0089", "tema": "Crimes contra a administração pública", "ref": "CP, art. 316", "enunciado": "Comete concussão o funcionário público que exige vantagem indevida em razão da função, ainda que fora dela ou antes de assumi-la.", "gabarito": "C", "mecanica": "literal", "explicacao": {"porque": "O item reproduz o núcleo e as circunstâncias do tipo.", "fundamento": "CP, art. 316, caput.", "pegadinha": "“Antes de assumir” também está na lei.", "dica": "Concussão: exigir."}, "lote": 2, "origem": "banca"},
-{"id": "pen-0090", "tema": "Crimes contra a administração pública", "ref": "CP, arts. 316 e 317", "enunciado": "O funcionário que solicita vantagem indevida em razão da função comete concussão.", "gabarito": "E", "mecanica": "conceito", "explicacao": {"porque": "Solicitar é núcleo da corrupção passiva. A concussão exige que o funcionário exija a vantagem.", "fundamento": "CP, arts. 316 e 317.", "pegadinha": "A banca troca o verbo do tipo.", "dica": "Exige: concussão. Solicita: corrupção passiva."}, "lote": 2, "origem": "banca"},
-{"id": "pen-0091", "tema": "Crimes contra a administração pública", "ref": "CP, art. 327, § 1º", "enunciado": "Equipara-se a funcionário público, para fins penais, quem trabalha para empresa prestadora de serviço contratada ou conveniada para executar atividade típica da Administração Pública.", "gabarito": "C", "mecanica": "literal", "explicacao": {"porque": "O item reproduz a segunda parte do § 1º do art. 327.", "fundamento": "CP, art. 327, § 1º.", "pegadinha": "O conceito penal de funcionário público é mais amplo que o administrativo.", "dica": "Terceirizado em atividade típica: funcionário público para o CP."}, "lote": 2, "origem": "banca"},
-{"id": "pen-0092", "tema": "Crimes contra a administração pública", "ref": "CP, art. 329", "enunciado": "Configura resistência a simples oposição passiva, sem violência ou ameaça, à execução de ato legal por funcionário competente.", "gabarito": "E", "mecanica": "qualificador", "explicacao": {"porque": "A resistência exige oposição mediante violência ou ameaça.", "fundamento": "CP, art. 329, caput.", "pegadinha": "A banca apaga o meio de execução do tipo.", "dica": "Resistência: violência ou ameaça."}, "lote": 2, "origem": "banca"},
-{"id": "pen-0093", "tema": "Crimes contra a administração pública", "ref": "CP, arts. 334 e 334-A", "enunciado": "Importar ou exportar mercadoria proibida configura contrabando; iludir o pagamento de imposto devido pela entrada de mercadoria permitida configura descaminho.", "gabarito": "C", "mecanica": "literal", "explicacao": {"porque": "Os dois crimes são frequentes na fiscalização das rodovias federais.", "fundamento": "CP, arts. 334 e 334-A.", "pegadinha": "Mercadoria proibida: contrabando. Permitida sem imposto: descaminho.", "dica": "Proibido: contrabando. Sem imposto: descaminho."}, "lote": 2, "origem": "banca"},
-{"id": "pen-0094", "tema": "Crimes contra a fé pública", "ref": "CP, art. 297, § 2º", "enunciado": "Para fins penais, o testamento particular equipara-se a documento público.", "gabarito": "C", "mecanica": "literal", "explicacao": {"porque": "O § 2º do art. 297 equipara a documento público, entre outros, o testamento particular e os livros mercantis.", "fundamento": "CP, art. 297, § 2º.", "pegadinha": "Parece estranho por ser particular, mas está na lei.", "dica": "Testamento particular: documento público por equiparação."}, "lote": 2, "origem": "banca"},
-{"id": "pen-0095", "tema": "Crimes contra a fé pública", "ref": "CP, art. 304", "enunciado": "O uso de documento falso tem pena própria, inferior à da falsificação, por ser conduta menos grave.", "gabarito": "E", "mecanica": "conceito", "explicacao": {"porque": "A pena do uso é a mesma cominada à falsificação ou à alteração do documento.", "fundamento": "CP, art. 304.", "pegadinha": "Parece lógico que usar seja menos grave, mas a lei iguala.", "dica": "Usar falso: mesma pena de falsificar."}, "lote": 2, "origem": "banca"},
-{"id": "pen-0096", "tema": "Crimes contra a paz pública", "ref": "CP, art. 288", "enunciado": "Configura associação criminosa a associação de três ou mais pessoas para o fim específico de cometer crimes.", "gabarito": "C", "mecanica": "literal", "explicacao": {"porque": "O item reproduz o tipo do art. 288.", "fundamento": "CP, art. 288, caput.", "pegadinha": "Não confunda com organização criminosa, que exige quatro pessoas.", "dica": "Associação criminosa: 3 ou mais."}, "lote": 2, "origem": "banca"},
-{"id": "pen-0097", "tema": "Crimes contra a paz pública", "ref": "CP, art. 288", "enunciado": "A associação criminosa exige a reunião de pelo menos quatro pessoas.", "gabarito": "E", "mecanica": "numero", "explicacao": {"porque": "Bastam três pessoas. Quatro é o mínimo da organização criminosa (Lei 12.850/2013).", "fundamento": "CP, art. 288; Lei 12.850/2013, art. 1º, § 1º.", "pegadinha": "A banca troca os números das duas figuras.", "dica": "3: associação. 4: organização."}, "lote": 2, "origem": "banca"},
-{"id": "pen-0098", "tema": "Princípios", "ref": "STJ, Tema 157", "enunciado": "Segundo o STJ, o princípio da insignificância aplica-se, em regra, ao descaminho quando o tributo iludido não ultrapassa R$ 20.000,00.", "gabarito": "C", "mecanica": "parafrase", "explicacao": {"porque": "O limite segue as portarias do Ministério da Fazenda; a reiteração delitiva pode afastar o benefício.", "fundamento": "STJ, REsp 1.688.878, Tema 157.", "pegadinha": "O descaminho é exceção à Súmula 599.", "dica": "Descaminho até R$ 20 mil: insignificância, em regra."}, "lote": 2, "origem": "banca"},
-{"id": "pen-0099", "tema": "Princípios", "ref": "STJ, Súmula 599", "enunciado": "Segundo o STJ, o princípio da insignificância é amplamente aplicável aos crimes contra a administração pública.", "gabarito": "E", "mecanica": "jurisprudencia", "explicacao": {"porque": "A Súmula 599 do STJ diz que ele é inaplicável a esses crimes. A jurisprudência admite exceção no descaminho.", "fundamento": "STJ, Súmula 599.", "pegadinha": "A banca inverte a súmula.", "dica": "Administração pública: sem insignificância."}, "lote": 2, "origem": "banca"},
-{"id": "pen-0100", "tema": "Princípios", "ref": "STJ, Súmula 589", "enunciado": "Segundo o STJ, é inaplicável o princípio da insignificância nos crimes ou contravenções penais praticados contra a mulher no âmbito das relações domésticas.", "gabarito": "C", "mecanica": "literal", "explicacao": {"porque": "O item reproduz a Súmula 589 do STJ.", "fundamento": "STJ, Súmula 589.", "pegadinha": "Nem lesões leves escapam por insignificância nesse contexto.", "dica": "Violência doméstica: sem insignificância."}, "lote": 2, "origem": "banca"}
+  {
+    "id": "pen-0001",
+    "tema": "Aplicação da lei penal",
+    "ref": "CP, art. 1º",
+    "enunciado": "Não há crime sem lei anterior que o defina, nem pena sem prévia cominação legal.",
+    "gabarito": "C",
+    "mecanica": "literal",
+    "explicacao": {
+      "porque": "É o princípio da legalidade penal, com a anterioridade.",
+      "fundamento": "CP, art. 1º; CF/1988, art. 5º, XXXIX.",
+      "pegadinha": "Medida provisória não pode criar crime nem pena.",
+      "dica": "Lei anterior e lei em sentido estrito."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "pen-0002",
+    "tema": "Aplicação da lei penal",
+    "ref": "CP, art. 2º",
+    "enunciado": "Ninguém pode ser punido por fato que lei posterior deixa de considerar crime, cessando em virtude dela a execução e os efeitos civis da sentença condenatória.",
+    "gabarito": "E",
+    "mecanica": "conjuncao",
+    "explicacao": {
+      "porque": "Na abolitio criminis cessam a execução e os efeitos penais da sentença, mas os efeitos civis permanecem, como o dever de indenizar.",
+      "fundamento": "CP, art. 2º, caput.",
+      "pegadinha": "A primeira parte é literal; o erro está em estender a extinção aos efeitos civis.",
+      "dica": "Abolitio apaga o penal, não o civil."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "pen-0003",
+    "tema": "Aplicação da lei penal",
+    "ref": "CP, art. 2º, parágrafo único",
+    "enunciado": "A lei posterior que de qualquer modo favorecer o agente aplica-se aos fatos anteriores, salvo se já decididos por sentença condenatória transitada em julgado.",
+    "gabarito": "E",
+    "mecanica": "condicao",
+    "explicacao": {
+      "porque": "A lei mais benéfica retroage mesmo quando já houver sentença condenatória transitada em julgado.",
+      "fundamento": "CP, art. 2º, parágrafo único.",
+      "pegadinha": "O item inventa uma ressalva que a lei expressamente afasta.",
+      "dica": "Lei melhor retroage sempre, até depois do trânsito."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "pen-0004",
+    "tema": "Aplicação da lei penal",
+    "ref": "CP, art. 4º",
+    "enunciado": "Considera-se praticado o crime no momento do resultado, ainda que outro seja o momento da ação ou omissão.",
+    "gabarito": "E",
+    "mecanica": "conceito",
+    "explicacao": {
+      "porque": "Para o tempo do crime, o Código adotou a teoria da atividade: vale o momento da ação ou omissão, ainda que outro seja o do resultado.",
+      "fundamento": "CP, art. 4º.",
+      "pegadinha": "A banca troca as teorias de tempo e de lugar do crime.",
+      "dica": "LUTA: Lugar = Ubiquidade; Tempo = Atividade."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "pen-0005",
+    "tema": "Aplicação da lei penal",
+    "ref": "CP, art. 6º",
+    "enunciado": "Quanto ao lugar do crime, o Código Penal adotou a teoria da atividade, considerando apenas o local da ação ou omissão.",
+    "gabarito": "E",
+    "mecanica": "conceito",
+    "explicacao": {
+      "porque": "Para o lugar, adotou-se a teoria da ubiquidade: considera-se praticado o crime tanto onde ocorreu a ação ou omissão quanto onde se produziu ou deveria produzir-se o resultado.",
+      "fundamento": "CP, art. 6º.",
+      "pegadinha": "A teoria da atividade é a do tempo do crime.",
+      "dica": "Lugar: ubiquidade (ação ou resultado)."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "pen-0006",
+    "tema": "Aplicação da lei penal",
+    "ref": "CP, art. 3º",
+    "enunciado": "A lei excepcional ou temporária, embora decorrido o período de sua duração ou cessadas as circunstâncias que a determinaram, aplica-se ao fato praticado durante sua vigência.",
+    "gabarito": "C",
+    "mecanica": "literal",
+    "explicacao": {
+      "porque": "É a ultra-atividade das leis excepcionais e temporárias.",
+      "fundamento": "CP, art. 3º.",
+      "pegadinha": "Sem a ultra-atividade, bastaria esperar o fim da vigência para escapar da punição.",
+      "dica": "Lei temporária continua valendo para o que ocorreu na vigência dela."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "pen-0007",
+    "tema": "Teoria do crime",
+    "ref": "CP, art. 18, I",
+    "enunciado": "No crime doloso, o agente quis o resultado, não abrangendo o dolo a hipótese em que ele apenas assume o risco de produzi-lo.",
+    "gabarito": "E",
+    "mecanica": "conjuncao",
+    "explicacao": {
+      "porque": "O Código considera doloso o crime quando o agente quis o resultado (dolo direto) ou assumiu o risco de produzi-lo (dolo eventual).",
+      "fundamento": "CP, art. 18, I.",
+      "pegadinha": "O dolo eventual está expressamente no conceito legal de crime doloso.",
+      "dica": "Quis ou assumiu o risco: dolo."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "pen-0008",
+    "tema": "Teoria do crime",
+    "ref": "CP, art. 18, parágrafo único",
+    "enunciado": "Admite-se a punição de fato a título de culpa ainda que a lei não preveja expressamente a modalidade culposa do crime.",
+    "gabarito": "E",
+    "mecanica": "condicao",
+    "explicacao": {
+      "porque": "A punição por culpa é excepcional: salvo os casos expressos em lei, só se pune o crime doloso.",
+      "fundamento": "CP, art. 18, parágrafo único.",
+      "pegadinha": "A regra é o dolo; a culpa precisa estar escrita.",
+      "dica": "Sem previsão de culpa, não há crime culposo."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "pen-0009",
+    "tema": "Teoria do crime",
+    "ref": "CP, art. 14, parágrafo único",
+    "enunciado": "Pune-se a tentativa, salvo disposição em contrário, com a pena correspondente ao crime consumado, diminuída de um a dois terços.",
+    "gabarito": "C",
+    "mecanica": "literal",
+    "explicacao": {
+      "porque": "É a regra geral da tentativa; quanto mais perto da consumação, menor a redução.",
+      "fundamento": "CP, art. 14, parágrafo único.",
+      "pegadinha": "A banca troca a fração por um sexto a um terço, que é de outras causas de diminuição.",
+      "dica": "Tentativa: menos 1/3 a 2/3."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "pen-0010",
+    "tema": "Teoria do crime",
+    "ref": "CP, art. 15",
+    "enunciado": "Na desistência voluntária, o agente responde pela tentativa do crime que pretendia praticar.",
+    "gabarito": "E",
+    "mecanica": "conceito",
+    "explicacao": {
+      "porque": "Na desistência voluntária e no arrependimento eficaz, o agente só responde pelos atos já praticados, não pela tentativa.",
+      "fundamento": "CP, art. 15.",
+      "pegadinha": "É a chamada ponte de ouro: o agente que desiste é premiado.",
+      "dica": "Desistiu por vontade própria: responde só pelo que já fez."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "pen-0011",
+    "tema": "Teoria do crime",
+    "ref": "CP, art. 16",
+    "enunciado": "Nos crimes cometidos sem violência ou grave ameaça à pessoa, reparado o dano ou restituída a coisa até o recebimento da denúncia ou da queixa, por ato voluntário do agente, a pena será reduzida de um a dois terços.",
+    "gabarito": "C",
+    "mecanica": "literal",
+    "explicacao": {
+      "porque": "É o arrependimento posterior, causa de diminuição de pena.",
+      "fundamento": "CP, art. 16.",
+      "pegadinha": "O marco é o recebimento da denúncia, e não o oferecimento ou a sentença.",
+      "dica": "Devolveu antes de receberem a denúncia: pena menor."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "pen-0012",
+    "tema": "Teoria do crime",
+    "ref": "CP, art. 16",
+    "enunciado": "O arrependimento posterior pode ser reconhecido no crime de roubo, desde que a coisa seja restituída antes do recebimento da denúncia.",
+    "gabarito": "E",
+    "mecanica": "condicao",
+    "explicacao": {
+      "porque": "O arrependimento posterior exige crime cometido sem violência ou grave ameaça à pessoa, o que exclui o roubo.",
+      "fundamento": "CP, art. 16.",
+      "pegadinha": "O marco temporal está certo; o crime escolhido é que não admite o benefício.",
+      "dica": "Teve violência ou grave ameaça? Não há arrependimento posterior."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "pen-0013",
+    "tema": "Teoria do crime",
+    "ref": "CP, art. 17",
+    "enunciado": "Não se pune a tentativa quando, por ineficácia absoluta do meio ou por absoluta impropriedade do objeto, é impossível consumar-se o crime.",
+    "gabarito": "C",
+    "mecanica": "literal",
+    "explicacao": {
+      "porque": "É o crime impossível. A ineficácia ou impropriedade precisa ser absoluta.",
+      "fundamento": "CP, art. 17.",
+      "pegadinha": "Se for relativa, há tentativa punível.",
+      "dica": "Absolutamente impossível: não pune."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "pen-0014",
+    "tema": "Excludentes de ilicitude",
+    "ref": "CP, art. 23",
+    "enunciado": "Não há crime quando o agente pratica o fato em estado de necessidade, em legítima defesa, em estrito cumprimento de dever legal ou no exercício regular de direito.",
+    "gabarito": "C",
+    "mecanica": "literal",
+    "explicacao": {
+      "porque": "São as quatro excludentes de ilicitude previstas no Código Penal.",
+      "fundamento": "CP, art. 23.",
+      "pegadinha": "Não confunda com excludentes de culpabilidade, como coação moral irresistível e obediência hierárquica.",
+      "dica": "Ilicitude: necessidade, legítima defesa, dever legal, direito."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "pen-0015",
+    "tema": "Excludentes de ilicitude",
+    "ref": "CP, art. 25",
+    "enunciado": "A legítima defesa pode ser invocada contra agressão futura, desde que provável.",
+    "gabarito": "E",
+    "mecanica": "conceito",
+    "explicacao": {
+      "porque": "A legítima defesa exige agressão injusta, atual ou iminente. Agressão futura, ainda que provável, não autoriza a reação.",
+      "fundamento": "CP, art. 25.",
+      "pegadinha": "Iminente é a que está prestes a acontecer; futura é a que ainda vai demorar.",
+      "dica": "Legítima defesa: agora ou já já."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "pen-0016",
+    "tema": "Excludentes de ilicitude",
+    "ref": "CP, art. 25, parágrafo único",
+    "enunciado": "Considera-se em legítima defesa o agente de segurança pública que repele agressão ou risco de agressão a vítima mantida refém durante a prática de crimes.",
+    "gabarito": "C",
+    "mecanica": "literal",
+    "explicacao": {
+      "porque": "A regra foi incluída pelo Pacote Anticrime, observados os requisitos do caput.",
+      "fundamento": "CP, art. 25, parágrafo único, incluído pela Lei 13.964/2019.",
+      "pegadinha": "A previsão reforça, e não dispensa, os requisitos gerais da legítima defesa.",
+      "dica": "Refém em risco: legítima defesa do agente de segurança."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "pen-0017",
+    "tema": "Excludentes de ilicitude",
+    "ref": "CP, art. 23, parágrafo único",
+    "enunciado": "Em qualquer das hipóteses de exclusão de ilicitude, o agente responderá pelo excesso doloso ou culposo.",
+    "gabarito": "C",
+    "mecanica": "literal",
+    "explicacao": {
+      "porque": "Quem ultrapassa os limites da excludente responde pelo excesso, a título de dolo ou culpa.",
+      "fundamento": "CP, art. 23, parágrafo único.",
+      "pegadinha": "A banca às vezes restringe o excesso à legítima defesa. Ele vale para todas as excludentes.",
+      "dica": "Passou do ponto: responde pelo excesso."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "pen-0018",
+    "tema": "Culpabilidade",
+    "ref": "CP, art. 27",
+    "enunciado": "Os menores de dezoito anos são penalmente inimputáveis, ficando sujeitos às normas estabelecidas na legislação especial.",
+    "gabarito": "C",
+    "mecanica": "literal",
+    "explicacao": {
+      "porque": "O critério é biológico: menor de 18 anos é inimputável e responde segundo o ECA.",
+      "fundamento": "CP, art. 27; CF/1988, art. 228.",
+      "pegadinha": "Não importa se o menor entendia o caráter ilícito do fato.",
+      "dica": "Menor de 18: ECA."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "pen-0019",
+    "tema": "Culpabilidade",
+    "ref": "CP, art. 28, § 1º",
+    "enunciado": "É isento de pena o agente que, por embriaguez completa proveniente de caso fortuito ou força maior, era, ao tempo da ação ou omissão, inteiramente incapaz de entender o caráter ilícito do fato ou de determinar-se de acordo com esse entendimento.",
+    "gabarito": "C",
+    "mecanica": "literal",
+    "explicacao": {
+      "porque": "Só a embriaguez completa e acidental (caso fortuito ou força maior) isenta de pena.",
+      "fundamento": "CP, art. 28, § 1º.",
+      "pegadinha": "Se a embriaguez acidental for incompleta, há só redução de pena (§ 2º).",
+      "dica": "Bebeu sem querer e ficou totalmente incapaz: isento."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "pen-0020",
+    "tema": "Culpabilidade",
+    "ref": "CP, art. 28, II",
+    "enunciado": "A embriaguez voluntária ou culposa, pelo álcool ou substância de efeitos análogos, exclui a imputabilidade penal.",
+    "gabarito": "E",
+    "mecanica": "modal",
+    "explicacao": {
+      "porque": "A embriaguez voluntária ou culposa não exclui a imputabilidade (teoria da actio libera in causa).",
+      "fundamento": "CP, art. 28, II.",
+      "pegadinha": "A banca troca “não excluem” por “excluem”.",
+      "dica": "Bebeu porque quis: responde."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "pen-0021",
+    "tema": "Erro",
+    "ref": "CP, art. 20",
+    "enunciado": "O erro sobre elemento constitutivo do tipo legal de crime exclui o dolo, mas permite a punição por crime culposo, se previsto em lei.",
+    "gabarito": "C",
+    "mecanica": "literal",
+    "explicacao": {
+      "porque": "É o erro de tipo: o agente não sabe o que faz. Se o erro for evitável e houver modalidade culposa, ele responde por culpa.",
+      "fundamento": "CP, art. 20, caput.",
+      "pegadinha": "Erro de tipo atinge o dolo; erro de proibição atinge a culpabilidade.",
+      "dica": "Erro de tipo: exclui o dolo, sobra a culpa se houver."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "pen-0022",
+    "tema": "Erro",
+    "ref": "CP, art. 21",
+    "enunciado": "O erro sobre a ilicitude do fato, se inevitável, apenas diminui a pena.",
+    "gabarito": "E",
+    "mecanica": "conceito",
+    "explicacao": {
+      "porque": "O erro de proibição inevitável isenta de pena. Se evitável, a pena é diminuída de um sexto a um terço.",
+      "fundamento": "CP, art. 21.",
+      "pegadinha": "A banca troca os efeitos do erro inevitável e do evitável.",
+      "dica": "Inevitável isenta; evitável diminui."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "pen-0023",
+    "tema": "Concurso de pessoas",
+    "ref": "CP, art. 29",
+    "enunciado": "Quem, de qualquer modo, concorre para o crime incide nas penas a este cominadas, na medida de sua culpabilidade.",
+    "gabarito": "C",
+    "mecanica": "literal",
+    "explicacao": {
+      "porque": "O Código adotou a teoria monista: todos respondem pelo mesmo crime, cada um na medida da sua culpabilidade.",
+      "fundamento": "CP, art. 29, caput.",
+      "pegadinha": "Há exceções pluralistas, como corrupção ativa e passiva.",
+      "dica": "Concorreu, responde pelo crime, na medida da culpa."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "pen-0024",
+    "tema": "Concurso de pessoas",
+    "ref": "CP, art. 29, § 1º",
+    "enunciado": "Se a participação no crime for de menor importância, a pena poderá ser diminuída de metade.",
+    "gabarito": "E",
+    "mecanica": "numero",
+    "explicacao": {
+      "porque": "A diminuição é de um sexto a um terço.",
+      "fundamento": "CP, art. 29, § 1º.",
+      "pegadinha": "Fração plausível no lugar da correta.",
+      "dica": "Partícipe de menor importância: menos 1/6 a 1/3."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "pen-0025",
+    "tema": "Concurso de pessoas",
+    "ref": "CP, art. 30",
+    "enunciado": "As circunstâncias e as condições de caráter pessoal comunicam-se aos coautores e partícipes em qualquer hipótese.",
+    "gabarito": "E",
+    "mecanica": "totalizacao",
+    "explicacao": {
+      "porque": "Elas não se comunicam, salvo quando elementares do crime. Por isso o particular que ajuda o servidor a desviar verba responde por peculato.",
+      "fundamento": "CP, art. 30.",
+      "pegadinha": "“Em qualquer hipótese” inverte a regra.",
+      "dica": "Pessoal não se comunica, salvo se for elementar."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "pen-0026",
+    "tema": "Penas",
+    "ref": "CP, art. 33",
+    "enunciado": "O regime inicial fechado pode ser fixado tanto para a pena de reclusão quanto para a de detenção.",
+    "gabarito": "E",
+    "mecanica": "conceito",
+    "explicacao": {
+      "porque": "A pena de detenção começa em regime semiaberto ou aberto. Pode chegar ao fechado só por regressão.",
+      "fundamento": "CP, art. 33, caput.",
+      "pegadinha": "Regime inicial e regressão são coisas diferentes.",
+      "dica": "Detenção não começa no fechado."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "pen-0027",
+    "tema": "Crimes contra a pessoa",
+    "ref": "CP, art. 121, § 2º, VII",
+    "enunciado": "É qualificado o homicídio praticado contra integrante da Polícia Rodoviária Federal, no exercício da função ou em decorrência dela.",
+    "gabarito": "C",
+    "mecanica": "parafrase",
+    "explicacao": {
+      "porque": "O Código qualifica o homicídio contra autoridades e agentes dos arts. 142 e 144 da Constituição, o que inclui a PRF, no exercício da função ou em decorrência dela. Alcança também cônjuge e parentes até o terceiro grau em razão dessa condição.",
+      "fundamento": "CP, art. 121, § 2º, VII; Lei 8.072/1990 (hediondo).",
+      "pegadinha": "Itens Errados exigem que o agente esteja em serviço no momento do crime. Basta que o crime seja em decorrência da função.",
+      "dica": "Matar policial por causa da função: qualificado e hediondo."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "pen-0028",
+    "tema": "Crimes contra a pessoa",
+    "ref": "CP, art. 129, §§ 1º e 2º",
+    "enunciado": "A lesão corporal que resulta perigo de vida é classificada como lesão corporal gravíssima.",
+    "gabarito": "E",
+    "mecanica": "conceito",
+    "explicacao": {
+      "porque": "Perigo de vida é hipótese de lesão grave (§ 1º, II). Gravíssimas são, por exemplo, incapacidade permanente, perda de membro, deformidade permanente e aborto.",
+      "fundamento": "CP, art. 129, §§ 1º e 2º.",
+      "pegadinha": "Troca entre grave e gravíssima, par clássico.",
+      "dica": "Perigo de vida: grave. Permanente: gravíssima."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "pen-0029",
+    "tema": "Crimes contra o patrimônio",
+    "ref": "CP, arts. 155 e 157",
+    "enunciado": "Subtrair, para si ou para outrem, coisa alheia móvel mediante grave ameaça configura o crime de furto.",
+    "gabarito": "E",
+    "mecanica": "conceito",
+    "explicacao": {
+      "porque": "Com grave ameaça ou violência à pessoa, a subtração é roubo.",
+      "fundamento": "CP, art. 157.",
+      "pegadinha": "A descrição do núcleo é igual; o meio de execução é que muda o crime.",
+      "dica": "Ameaça ou violência na subtração: roubo."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "pen-0030",
+    "tema": "Crimes contra o patrimônio",
+    "ref": "CP, art. 155, § 5º",
+    "enunciado": "Qualifica-se o furto se a subtração for de veículo automotor que venha a ser transportado para outro estado ou para o exterior.",
+    "gabarito": "C",
+    "mecanica": "literal",
+    "explicacao": {
+      "porque": "É uma qualificadora específica, com pena de reclusão de três a oito anos.",
+      "fundamento": "CP, art. 155, § 5º.",
+      "pegadinha": "O veículo precisa efetivamente ser levado para outro estado ou para o exterior.",
+      "dica": "Furtou o carro e cruzou a divisa: qualificado."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "pen-0031",
+    "tema": "Crimes contra o patrimônio",
+    "ref": "CP, art. 157, § 1º",
+    "enunciado": "No roubo impróprio, a violência ou a grave ameaça é empregada logo depois de subtraída a coisa, para assegurar a impunidade do crime ou a detenção da coisa.",
+    "gabarito": "C",
+    "mecanica": "literal",
+    "explicacao": {
+      "porque": "No roubo próprio, a violência vem antes ou durante a subtração; no impróprio, logo depois.",
+      "fundamento": "CP, art. 157, § 1º.",
+      "pegadinha": "A banca inverte a ordem entre subtração e violência.",
+      "dica": "Impróprio: primeiro pega, depois agride."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "pen-0032",
+    "tema": "Crimes contra o patrimônio",
+    "ref": "STF, Súmula 610",
+    "enunciado": "Há crime de latrocínio quando o homicídio se consuma, ainda que não realize o agente a subtração de bens da vítima.",
+    "gabarito": "C",
+    "mecanica": "jurisprudencia",
+    "explicacao": {
+      "porque": "Para o STF, a consumação do latrocínio depende da morte, não da subtração.",
+      "fundamento": "STF, Súmula 610.",
+      "pegadinha": "Subtração consumada sem morte é latrocínio tentado.",
+      "dica": "Latrocínio se consuma com a morte."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "pen-0033",
+    "tema": "Crimes contra o patrimônio",
+    "ref": "CP, art. 171, § 5º",
+    "enunciado": "Após o Pacote Anticrime, o estelionato passou a ser, em regra, crime de ação penal pública condicionada à representação.",
+    "gabarito": "C",
+    "mecanica": "parafrase",
+    "explicacao": {
+      "porque": "A Lei 13.964/2019 tornou a ação condicionada, salvo quando a vítima for a administração pública, criança ou adolescente, pessoa com deficiência mental, maior de 70 anos ou incapaz.",
+      "fundamento": "CP, art. 171, § 5º.",
+      "pegadinha": "As exceções mantêm a ação incondicionada.",
+      "dica": "Estelionato hoje: depende de representação, salvo exceções."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "pen-0034",
+    "tema": "Crimes contra o patrimônio",
+    "ref": "CP, arts. 180 e 349",
+    "enunciado": "Adquirir, em proveito próprio, coisa que sabe ser produto de crime configura o crime de favorecimento real.",
+    "gabarito": "E",
+    "mecanica": "conceito",
+    "explicacao": {
+      "porque": "É receptação. O favorecimento real é prestar auxílio destinado a tornar seguro o proveito do crime em favor do autor dele, e não em proveito próprio.",
+      "fundamento": "CP, art. 180 (receptação) e art. 349 (favorecimento real).",
+      "pegadinha": "Crimes de nomes e condutas parecidas.",
+      "dica": "Para mim: receptação. Para o criminoso: favorecimento."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "pen-0035",
+    "tema": "Crimes contra a fé pública",
+    "ref": "CP, art. 311",
+    "enunciado": "Adulterar ou remarcar número de chassi ou qualquer sinal identificador de veículo automotor configura crime previsto no Código Penal.",
+    "gabarito": "C",
+    "mecanica": "parafrase",
+    "explicacao": {
+      "porque": "É o crime de adulteração de sinal identificador de veículo, muito presente na rotina da PRF. A Lei 14.562/2023 ampliou o tipo para veículos elétricos, híbridos, reboques e componentes.",
+      "fundamento": "CP, art. 311.",
+      "pegadinha": "A adulteração grosseira, perceptível a olho nu, gera divergência sobre crime impossível. Evite levar isso como regra.",
+      "dica": "Mexeu no chassi ou na placa para enganar: art. 311."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "pen-0036",
+    "tema": "Crimes contra a administração pública: peculato",
+    "ref": "CP, art. 312",
+    "enunciado": "O funcionário público que se apropria de dinheiro de que tem a posse em razão do cargo comete o crime de peculato.",
+    "gabarito": "C",
+    "mecanica": "literal",
+    "explicacao": {
+      "porque": "É o peculato-apropriação, previsto no caput do art. 312.",
+      "fundamento": "CP, art. 312.",
+      "pegadinha": "Se o bem não estava na posse dele, mas ele subtrai valendo-se da facilidade do cargo, é peculato-furto (§ 1º).",
+      "dica": "Tinha a posse e ficou para si: peculato."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "pen-0037",
+    "tema": "Crimes contra a administração pública: peculato",
+    "ref": "CP, art. 312, § 3º",
+    "enunciado": "No peculato culposo, a reparação do dano após a sentença irrecorrível extingue a punibilidade.",
+    "gabarito": "E",
+    "mecanica": "conceito",
+    "explicacao": {
+      "porque": "Se a reparação precede a sentença irrecorrível, extingue a punibilidade. Se é posterior, reduz de metade a pena imposta.",
+      "fundamento": "CP, art. 312, § 3º.",
+      "pegadinha": "A banca troca o efeito do antes pelo do depois.",
+      "dica": "Pagou antes: extingue. Depois: metade."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "pen-0038",
+    "tema": "Crimes contra a administração pública: corrupção e concussão",
+    "ref": "CP, arts. 316 e 317",
+    "enunciado": "Exigir, para si ou para outrem, vantagem indevida, em razão da função, configura o crime de corrupção passiva.",
+    "gabarito": "E",
+    "mecanica": "conceito",
+    "explicacao": {
+      "porque": "Exigir é concussão. A corrupção passiva tem os verbos solicitar, receber ou aceitar promessa.",
+      "fundamento": "CP, art. 316 (concussão) e art. 317 (corrupção passiva).",
+      "pegadinha": "A diferença está só no verbo.",
+      "dica": "Exigiu: concussão. Pediu ou aceitou: corrupção passiva."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "pen-0039",
+    "tema": "Crimes contra a administração pública: corrupção e concussão",
+    "ref": "CP, art. 317",
+    "enunciado": "A corrupção passiva consuma-se com a mera solicitação da vantagem indevida, ainda que ela não venha a ser recebida.",
+    "gabarito": "C",
+    "mecanica": "parafrase",
+    "explicacao": {
+      "porque": "É crime formal: na modalidade solicitar, consuma-se com o pedido.",
+      "fundamento": "CP, art. 317; doutrina e jurisprudência.",
+      "pegadinha": "Se o servidor efetivamente pratica ou deixa de praticar o ato, a pena é aumentada de um terço (§ 1º), mas o crime já estava consumado.",
+      "dica": "Pediu, consumou."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "pen-0040",
+    "tema": "Crimes contra a administração pública: corrupção e concussão",
+    "ref": "CP, arts. 317, § 2º, e 319",
+    "enunciado": "Retardar ou deixar de praticar, indevidamente, ato de ofício para satisfazer interesse ou sentimento pessoal configura corrupção passiva privilegiada.",
+    "gabarito": "E",
+    "mecanica": "conceito",
+    "explicacao": {
+      "porque": "Por interesse ou sentimento pessoal, o crime é prevaricação. A corrupção passiva privilegiada ocorre quando o servidor age cedendo a pedido ou influência de outrem.",
+      "fundamento": "CP, art. 319 (prevaricação) e art. 317, § 2º.",
+      "pegadinha": "A conduta é idêntica; a motivação define o crime.",
+      "dica": "Por si: prevaricação. A pedido de outro: corrupção privilegiada."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "pen-0041",
+    "tema": "Crimes contra a administração pública: crimes praticados por particular contra a administração",
+    "ref": "CP, arts. 329 e 330",
+    "enunciado": "Opor-se à execução de ato legal, mediante violência ou ameaça a funcionário competente para executá-lo, configura o crime de desobediência.",
+    "gabarito": "E",
+    "mecanica": "conceito",
+    "explicacao": {
+      "porque": "Com violência ou ameaça, o crime é resistência. Desobediência é não cumprir ordem legal, sem violência nem ameaça.",
+      "fundamento": "CP, art. 329 (resistência) e art. 330 (desobediência).",
+      "pegadinha": "Muito comum em abordagens; a banca troca os nomes.",
+      "dica": "Resistiu com força ou ameaça: resistência."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "pen-0042",
+    "tema": "Crimes contra a administração pública: crimes praticados por particular contra a administração",
+    "ref": "CP, art. 331; STF, ADPF 496",
+    "enunciado": "Segundo o STF, o crime de desacato foi recepcionado pela Constituição de 1988.",
+    "gabarito": "C",
+    "mecanica": "jurisprudencia",
+    "explicacao": {
+      "porque": "Na ADPF 496, o STF entendeu que o desacato é compatível com a Constituição e com a Convenção Americana de Direitos Humanos.",
+      "fundamento": "STF, ADPF 496.",
+      "pegadinha": "Houve decisões antigas do STJ em sentido contrário, superadas.",
+      "dica": "Desacato continua sendo crime."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "pen-0043",
+    "tema": "Crimes contra a administração pública: corrupção e concussão",
+    "ref": "CP, art. 333",
+    "enunciado": "Oferecer ou prometer vantagem indevida a funcionário público para determiná-lo a praticar, omitir ou retardar ato de ofício configura corrupção ativa.",
+    "gabarito": "C",
+    "mecanica": "literal",
+    "explicacao": {
+      "porque": "É o crime do particular que corrompe, previsto no art. 333.",
+      "fundamento": "CP, art. 333.",
+      "pegadinha": "Dar vantagem que o servidor exigiu não é corrupção ativa: quem pagou é vítima de concussão.",
+      "dica": "Particular que oferece: corrupção ativa."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "pen-0044",
+    "tema": "Crimes contra a administração pública: conceito de funcionário público para fins penais",
+    "ref": "CP, art. 327, § 1º",
+    "enunciado": "Equipara-se a funcionário público, para os efeitos penais, quem exerce cargo, emprego ou função em entidade paraestatal.",
+    "gabarito": "C",
+    "mecanica": "literal",
+    "explicacao": {
+      "porque": "O conceito penal de funcionário público é amplo e inclui quem trabalha em paraestatal ou em empresa contratada para executar atividade típica da administração.",
+      "fundamento": "CP, art. 327, § 1º.",
+      "pegadinha": "O conceito penal é mais amplo que o administrativo.",
+      "dica": "Para o Direito Penal, quase todo mundo que serve ao Estado é funcionário."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "pen-0045",
+    "tema": "Crimes contra a fé pública",
+    "ref": "CP, arts. 297 e 299",
+    "enunciado": "Inserir declaração falsa em documento público materialmente verdadeiro configura falsificação de documento público.",
+    "gabarito": "E",
+    "mecanica": "conceito",
+    "explicacao": {
+      "porque": "Quando o documento é verdadeiro na forma e falso no conteúdo, há falsidade ideológica. A falsificação de documento público altera ou fabrica o próprio documento.",
+      "fundamento": "CP, art. 297 (material) e art. 299 (ideológica).",
+      "pegadinha": "Falsidade material x ideológica: forma x conteúdo.",
+      "dica": "Papel verdadeiro, conteúdo falso: ideológica."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "pen-0046",
+    "tema": "Crimes contra a fé pública",
+    "ref": "CP, art. 304",
+    "enunciado": "O condutor que apresenta CNH falsa ao agente da PRF, mesmo que somente após solicitação deste, comete o crime de uso de documento falso.",
+    "gabarito": "C",
+    "mecanica": "jurisprudencia",
+    "explicacao": {
+      "porque": "Para o STJ e o STF, o crime se configura ainda que a apresentação decorra de exigência da autoridade.",
+      "fundamento": "CP, art. 304; jurisprudência do STJ e do STF.",
+      "pegadinha": "Muitos acham que só há crime se o documento for apresentado espontaneamente.",
+      "dica": "Mostrou documento falso, mesmo a pedido: crime."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "pen-0047",
+    "tema": "Extinção da punibilidade",
+    "ref": "CP, art. 107, VI",
+    "enunciado": "A retratação do agente extingue a punibilidade em qualquer crime.",
+    "gabarito": "E",
+    "mecanica": "totalizacao",
+    "explicacao": {
+      "porque": "A retratação só extingue a punibilidade nos casos em que a lei a admite, como calúnia, difamação e falso testemunho.",
+      "fundamento": "CP, art. 107, VI.",
+      "pegadinha": "“Em qualquer crime” generaliza indevidamente.",
+      "dica": "Retratação vale onde a lei deixa."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "pen-0048",
+    "tema": "Concurso de crimes",
+    "ref": "CP, art. 70",
+    "enunciado": "No concurso formal próprio, aplica-se a mais grave das penas cabíveis ou, se iguais, somente uma delas, aumentada de um sexto até metade.",
+    "gabarito": "C",
+    "mecanica": "literal",
+    "explicacao": {
+      "porque": "Uma só ação produz dois ou mais crimes sem desígnios autônomos: aplica-se a exasperação.",
+      "fundamento": "CP, art. 70, primeira parte.",
+      "pegadinha": "Com desígnios autônomos (concurso formal impróprio), as penas se somam.",
+      "dica": "Uma ação, vários crimes, sem intenção separada: +1/6 a 1/2."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "pen-0049",
+    "tema": "Princípios",
+    "ref": "STF, HC 84.412",
+    "enunciado": "Para o STF, a aplicação do princípio da insignificância exige mínima ofensividade da conduta, nenhuma periculosidade social da ação, reduzidíssimo grau de reprovabilidade do comportamento e inexpressividade da lesão jurídica.",
+    "gabarito": "C",
+    "mecanica": "jurisprudencia",
+    "explicacao": {
+      "porque": "São os quatro vetores fixados pelo STF para afastar a tipicidade material.",
+      "fundamento": "STF, HC 84.412.",
+      "pegadinha": "O valor baixo do bem, sozinho, não basta.",
+      "dica": "MARI: mínima ofensividade, ausência de periculosidade, reduzida reprovabilidade, inexpressiva lesão."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "pen-0050",
+    "tema": "Princípios",
+    "ref": "STJ, Súmula 599",
+    "enunciado": "Segundo o STJ, o princípio da insignificância aplica-se aos crimes contra a administração pública quando o prejuízo for inferior a um salário mínimo.",
+    "gabarito": "E",
+    "mecanica": "jurisprudencia",
+    "explicacao": {
+      "porque": "Para o STJ, o princípio da insignificância é inaplicável aos crimes contra a administração pública, porque se protege também a moralidade administrativa.",
+      "fundamento": "STJ, Súmula 599.",
+      "pegadinha": "O STJ admite exceção no descaminho, crime tributário com patamar próprio.",
+      "dica": "Crime contra a administração: sem insignificância (STJ)."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "pen-0051",
+    "tema": "Penas",
+    "ref": "CP, art. 64, I",
+    "enunciado": "Para efeito de reincidência, não prevalece a condenação anterior se, entre a data do cumprimento ou extinção da pena e a infração posterior, tiver decorrido período superior a cinco anos.",
+    "gabarito": "C",
+    "mecanica": "literal",
+    "explicacao": {
+      "porque": "É o período depurador da reincidência.",
+      "fundamento": "CP, art. 64, I.",
+      "pegadinha": "A condenação antiga pode ainda pesar como maus antecedentes.",
+      "dica": "Depois de 5 anos, some a reincidência."
+    },
+    "lote": 2,
+    "origem": "banca"
+  },
+  {
+    "id": "pen-0052",
+    "tema": "Penas",
+    "ref": "CP, art. 63",
+    "enunciado": "Verifica-se a reincidência quando o agente comete novo crime depois de ser denunciado por crime anterior, ainda sem condenação.",
+    "gabarito": "E",
+    "mecanica": "conceito",
+    "explicacao": {
+      "porque": "A reincidência exige novo crime depois do trânsito em julgado da sentença que o condenou por crime anterior.",
+      "fundamento": "CP, art. 63.",
+      "pegadinha": "Denúncia não é condenação definitiva.",
+      "dica": "Reincidente: condenado em definitivo antes."
+    },
+    "lote": 2,
+    "origem": "banca"
+  },
+  {
+    "id": "pen-0053",
+    "tema": "Aplicação da lei penal",
+    "ref": "CP, art. 7º, I, “c”",
+    "enunciado": "Ficam sujeitos à lei brasileira, embora cometidos no estrangeiro, os crimes contra a administração pública praticados por quem está a seu serviço.",
+    "gabarito": "C",
+    "mecanica": "literal",
+    "explicacao": {
+      "porque": "É hipótese de extraterritorialidade incondicionada.",
+      "fundamento": "CP, art. 7º, I, “c”, e § 1º.",
+      "pegadinha": "Nesses casos, a lei brasileira se aplica mesmo que o agente tenha sido julgado no estrangeiro.",
+      "dica": "Servidor brasileiro no exterior: lei brasileira."
+    },
+    "lote": 2,
+    "origem": "banca"
+  },
+  {
+    "id": "pen-0054",
+    "tema": "Iter criminis e tentativa",
+    "ref": "CP, art. 16",
+    "enunciado": "O arrependimento posterior reduz a pena quando a reparação do dano ocorre até a sentença de primeiro grau.",
+    "gabarito": "E",
+    "mecanica": "numero",
+    "explicacao": {
+      "porque": "O limite é o recebimento da denúncia ou da queixa. Depois disso, a reparação pode ser só atenuante genérica.",
+      "fundamento": "CP, arts. 16 e 65, III, “b”.",
+      "pegadinha": "A banca estica o marco temporal.",
+      "dica": "Depois do recebimento da denúncia, não há mais arrependimento posterior."
+    },
+    "lote": 2,
+    "origem": "banca"
+  },
+  {
+    "id": "pen-0055",
+    "tema": "Aplicação da lei penal",
+    "ref": "CP, art. 10",
+    "enunciado": "O dia do começo inclui-se no cômputo do prazo penal.",
+    "gabarito": "C",
+    "mecanica": "literal",
+    "explicacao": {
+      "porque": "No processo penal é o contrário: exclui-se o dia do começo.",
+      "fundamento": "CP, art. 10.",
+      "pegadinha": "A banca costuma misturar as regras penal e processual.",
+      "dica": "Prazo penal: conta o primeiro dia."
+    },
+    "lote": 2,
+    "origem": "banca"
+  },
+  {
+    "id": "pen-0056",
+    "tema": "Crimes contra a pessoa",
+    "ref": "CP, art. 121-A",
+    "enunciado": "Desde a Lei 14.994/2024, o feminicídio é crime autônomo, com pena de reclusão de 20 a 40 anos.",
+    "gabarito": "C",
+    "mecanica": "literal",
+    "explicacao": {
+      "porque": "A lei tirou o feminicídio do rol de qualificadoras do homicídio e criou o art. 121-A.",
+      "fundamento": "CP, art. 121-A, incluído pela Lei 14.994/2024.",
+      "pegadinha": "Quem estudou antes de 2024 lembra da qualificadora.",
+      "dica": "Feminicídio: art. 121-A, 20 a 40 anos."
+    },
+    "lote": 2,
+    "origem": "banca"
+  },
+  {
+    "id": "pen-0057",
+    "tema": "Crimes contra a pessoa",
+    "ref": "CP, art. 121, § 5º",
+    "enunciado": "O perdão judicial é cabível no homicídio doloso simples quando as consequências do crime atingirem o próprio agente de forma tão grave que a pena se torne desnecessária.",
+    "gabarito": "E",
+    "mecanica": "conceito",
+    "explicacao": {
+      "porque": "O perdão judicial do art. 121, § 5º, só se aplica ao homicídio culposo.",
+      "fundamento": "CP, art. 121, § 5º.",
+      "pegadinha": "A banca troca a modalidade do crime.",
+      "dica": "Perdão judicial no homicídio: só culposo."
+    },
+    "lote": 2,
+    "origem": "banca"
+  },
+  {
+    "id": "pen-0058",
+    "tema": "Crimes contra a pessoa",
+    "ref": "CP, art. 135",
+    "enunciado": "Comete omissão de socorro quem, podendo fazê-lo sem risco pessoal, deixa de prestar assistência a pessoa ferida em grave e iminente perigo ou não pede, nesse caso, o socorro da autoridade pública.",
+    "gabarito": "C",
+    "mecanica": "parafrase",
+    "explicacao": {
+      "porque": "O item resume as duas formas de conduta do tipo.",
+      "fundamento": "CP, art. 135, caput.",
+      "pegadinha": "Pedir socorro à autoridade também cumpre o dever.",
+      "dica": "Sem risco pessoal: socorre ou chama quem socorra."
+    },
+    "lote": 2,
+    "origem": "banca"
+  },
+  {
+    "id": "pen-0059",
+    "tema": "Crimes contra a pessoa",
+    "ref": "CP, art. 135, parágrafo único",
+    "enunciado": "Na omissão de socorro, a pena é duplicada se da omissão resulta a morte.",
+    "gabarito": "E",
+    "mecanica": "numero",
+    "explicacao": {
+      "porque": "A pena é aumentada de metade se resulta lesão grave e triplicada se resulta morte.",
+      "fundamento": "CP, art. 135, parágrafo único.",
+      "pegadinha": "A banca troca o multiplicador.",
+      "dica": "Omissão de socorro com morte: pena triplicada."
+    },
+    "lote": 2,
+    "origem": "banca"
+  },
+  {
+    "id": "pen-0060",
+    "tema": "Crimes contra a pessoa",
+    "ref": "CP, art. 129, § 1º, I",
+    "enunciado": "É de natureza grave a lesão corporal que resulta em incapacidade para as ocupações habituais por mais de trinta dias.",
+    "gabarito": "C",
+    "mecanica": "literal",
+    "explicacao": {
+      "porque": "É a primeira hipótese de lesão grave.",
+      "fundamento": "CP, art. 129, § 1º, I.",
+      "pegadinha": "Incapacidade permanente para o trabalho é outra coisa: lesão gravíssima.",
+      "dica": "Mais de 30 dias afastado: lesão grave."
+    },
+    "lote": 2,
+    "origem": "banca"
+  },
+  {
+    "id": "pen-0061",
+    "tema": "Crimes contra a pessoa",
+    "ref": "CP, art. 129, §§ 1º e 2º",
+    "enunciado": "A lesão corporal que resulta em debilidade permanente de membro é classificada como gravíssima.",
+    "gabarito": "E",
+    "mecanica": "conceito",
+    "explicacao": {
+      "porque": "Debilidade permanente é lesão grave (§ 1º). Gravíssima é a perda ou inutilização do membro (§ 2º).",
+      "fundamento": "CP, art. 129, § 1º, III, e § 2º, III.",
+      "pegadinha": "Debilidade e perda parecem a mesma coisa.",
+      "dica": "Debilidade: grave. Perda: gravíssima."
+    },
+    "lote": 2,
+    "origem": "banca"
+  },
+  {
+    "id": "pen-0062",
+    "tema": "Penas",
+    "ref": "CP, art. 33, § 2º, “b”",
+    "enunciado": "O condenado não reincidente cuja pena seja superior a quatro anos e não exceda oito pode, desde o princípio, cumpri-la em regime semiaberto.",
+    "gabarito": "C",
+    "mecanica": "literal",
+    "explicacao": {
+      "porque": "É a regra para o regime inicial intermediário.",
+      "fundamento": "CP, art. 33, § 2º, “b”.",
+      "pegadinha": "A banca costuma mexer nos limites de 4 e 8 anos.",
+      "dica": "Até 4: aberto. 4 a 8: semiaberto. Acima de 8: fechado."
+    },
+    "lote": 2,
+    "origem": "banca"
+  },
+  {
+    "id": "pen-0063",
+    "tema": "Penas",
+    "ref": "CP, art. 33, caput",
+    "enunciado": "A pena de detenção pode ser cumprida em regime inicial fechado.",
+    "gabarito": "E",
+    "mecanica": "conceito",
+    "explicacao": {
+      "porque": "A detenção começa em regime semiaberto ou aberto. O fechado só é possível por regressão.",
+      "fundamento": "CP, art. 33, caput.",
+      "pegadinha": "Na reclusão, o fechado é possível desde o início; na detenção, não.",
+      "dica": "Detenção: nunca começa no fechado."
+    },
+    "lote": 2,
+    "origem": "banca"
+  },
+  {
+    "id": "pen-0064",
+    "tema": "Penas",
+    "ref": "CP, art. 44, I",
+    "enunciado": "Nos crimes culposos, a pena privativa de liberdade pode ser substituída por restritiva de direitos qualquer que seja a pena aplicada, preenchidos os demais requisitos.",
+    "gabarito": "C",
+    "mecanica": "literal",
+    "explicacao": {
+      "porque": "O limite de quatro anos vale para os crimes dolosos sem violência ou grave ameaça.",
+      "fundamento": "CP, art. 44, I.",
+      "pegadinha": "O “qualquer que seja” está na lei.",
+      "dica": "Culposo: substitui sem limite de pena."
+    },
+    "lote": 2,
+    "origem": "banca"
+  },
+  {
+    "id": "pen-0065",
+    "tema": "Penas",
+    "ref": "CP, art. 44, I",
+    "enunciado": "A pena privativa de liberdade pode ser substituída por restritiva de direitos em crime doloso cometido com grave ameaça à pessoa, desde que a pena não supere quatro anos.",
+    "gabarito": "E",
+    "mecanica": "condicao",
+    "explicacao": {
+      "porque": "Crime doloso com violência ou grave ameaça à pessoa não admite a substituição do art. 44.",
+      "fundamento": "CP, art. 44, I.",
+      "pegadinha": "O limite de 4 anos está certo; o tipo de crime não.",
+      "dica": "Grave ameaça: sem pena alternativa."
+    },
+    "lote": 2,
+    "origem": "banca"
+  },
+  {
+    "id": "pen-0066",
+    "tema": "Penas",
+    "ref": "CP, art. 75",
+    "enunciado": "O tempo de cumprimento das penas privativas de liberdade não pode ser superior a 40 anos.",
+    "gabarito": "C",
+    "mecanica": "literal",
+    "explicacao": {
+      "porque": "O limite foi elevado de 30 para 40 anos pela Lei 13.964/2019.",
+      "fundamento": "CP, art. 75.",
+      "pegadinha": "Quem estudou a regra antiga lembra dos 30 anos.",
+      "dica": "Limite de cumprimento: 40 anos."
+    },
+    "lote": 2,
+    "origem": "banca"
+  },
+  {
+    "id": "pen-0067",
+    "tema": "Penas",
+    "ref": "CP, art. 75",
+    "enunciado": "O tempo máximo de cumprimento de pena privativa de liberdade no Brasil é de 30 anos.",
+    "gabarito": "E",
+    "mecanica": "desatualizada",
+    "explicacao": {
+      "porque": "Desde o Pacote Anticrime, o limite é de 40 anos.",
+      "fundamento": "CP, art. 75; Lei 13.964/2019.",
+      "pegadinha": "É a redação antiga.",
+      "dica": "30 anos é regra revogada."
+    },
+    "lote": 2,
+    "origem": "banca"
+  },
+  {
+    "id": "pen-0068",
+    "tema": "Extinção da punibilidade",
+    "ref": "CP, art. 107",
+    "enunciado": "A morte do agente e a abolitio criminis estão entre as causas de extinção da punibilidade.",
+    "gabarito": "C",
+    "mecanica": "literal",
+    "explicacao": {
+      "porque": "Ambas estão no rol do art. 107, ao lado da prescrição, da anistia, da graça, do indulto e de outras.",
+      "fundamento": "CP, art. 107, I e III.",
+      "pegadinha": "O item não diz que são as únicas.",
+      "dica": "Lei que deixa de considerar o fato crime extingue a punibilidade."
+    },
+    "lote": 2,
+    "origem": "banca"
+  },
+  {
+    "id": "pen-0069",
+    "tema": "Extinção da punibilidade",
+    "ref": "CP, art. 115",
+    "enunciado": "Os prazos de prescrição são reduzidos de metade quando o criminoso era, na data da sentença, maior de 60 anos.",
+    "gabarito": "E",
+    "mecanica": "numero",
+    "explicacao": {
+      "porque": "A redução vale para quem tinha menos de 21 anos ao tempo do crime ou mais de 70 anos na data da sentença.",
+      "fundamento": "CP, art. 115.",
+      "pegadinha": "A banca usa a idade do Estatuto da Pessoa Idosa.",
+      "dica": "Prescrição pela metade: menos de 21 no crime ou mais de 70 na sentença."
+    },
+    "lote": 2,
+    "origem": "banca"
+  },
+  {
+    "id": "pen-0070",
+    "tema": "Extinção da punibilidade",
+    "ref": "CP, art. 109, I",
+    "enunciado": "Antes do trânsito em julgado, a prescrição ocorre em vinte anos se o máximo da pena cominada for superior a doze anos.",
+    "gabarito": "C",
+    "mecanica": "literal",
+    "explicacao": {
+      "porque": "É o maior prazo prescricional do art. 109.",
+      "fundamento": "CP, art. 109, I.",
+      "pegadinha": "A prescrição da pretensão punitiva usa o máximo da pena em abstrato.",
+      "dica": "Máximo acima de 12: prescreve em 20."
+    },
+    "lote": 2,
+    "origem": "banca"
+  },
+  {
+    "id": "pen-0071",
+    "tema": "Extinção da punibilidade",
+    "ref": "CP, art. 109, VI",
+    "enunciado": "Prescreve em dois anos o crime cujo máximo de pena seja inferior a um ano.",
+    "gabarito": "E",
+    "mecanica": "desatualizada",
+    "explicacao": {
+      "porque": "Desde a Lei 12.234/2010, o menor prazo prescricional é de três anos.",
+      "fundamento": "CP, art. 109, VI.",
+      "pegadinha": "Dois anos é a redação antiga.",
+      "dica": "Menor prazo de prescrição: 3 anos."
+    },
+    "lote": 2,
+    "origem": "banca"
+  },
+  {
+    "id": "pen-0072",
+    "tema": "Extinção da punibilidade",
+    "ref": "STJ, Súmula 18",
+    "enunciado": "Segundo o STJ, a sentença que concede o perdão judicial é declaratória da extinção da punibilidade, sem subsistir qualquer efeito condenatório.",
+    "gabarito": "C",
+    "mecanica": "literal",
+    "explicacao": {
+      "porque": "O item reproduz a Súmula 18 do STJ.",
+      "fundamento": "STJ, Súmula 18; CP, art. 107, IX.",
+      "pegadinha": "Quem acha que a sentença é condenatória erra.",
+      "dica": "Perdão judicial não gera reincidência nem condenação."
+    },
+    "lote": 2,
+    "origem": "banca"
+  },
+  {
+    "id": "pen-0073",
+    "tema": "Extinção da punibilidade",
+    "ref": "CP, art. 103",
+    "enunciado": "A decadência é causa de extinção da punibilidade aplicável à ação penal pública incondicionada.",
+    "gabarito": "E",
+    "mecanica": "conceito",
+    "explicacao": {
+      "porque": "A decadência atinge o direito de queixa ou de representação, isto é, a ação privada e a pública condicionada.",
+      "fundamento": "CP, arts. 103 e 107, IV.",
+      "pegadinha": "Na incondicionada, não há queixa nem representação para decair.",
+      "dica": "Decadência: queixa ou representação."
+    },
+    "lote": 2,
+    "origem": "banca"
+  },
+  {
+    "id": "pen-0074",
+    "tema": "Concurso de crimes",
+    "ref": "CP, art. 70, primeira parte",
+    "enunciado": "Quando o agente, mediante uma só ação ou omissão, pratica dois ou mais crimes, aplica-se a mais grave das penas cabíveis ou, se iguais, somente uma delas, aumentada de um sexto até metade.",
+    "gabarito": "C",
+    "mecanica": "literal",
+    "explicacao": {
+      "porque": "É o concurso formal próprio.",
+      "fundamento": "CP, art. 70, primeira parte.",
+      "pegadinha": "A banca costuma trocar a fração pela do crime continuado.",
+      "dica": "Formal próprio: + 1/6 a 1/2."
+    },
+    "lote": 2,
+    "origem": "banca"
+  },
+  {
+    "id": "pen-0075",
+    "tema": "Concurso de crimes",
+    "ref": "CP, art. 70, segunda parte",
+    "enunciado": "No concurso formal, ainda que a ação seja dolosa e os crimes resultem de desígnios autônomos, aplica-se sempre a pena mais grave aumentada de um sexto até metade.",
+    "gabarito": "E",
+    "mecanica": "totalizacao",
+    "explicacao": {
+      "porque": "Com desígnios autônomos, há concurso formal impróprio, e as penas são somadas.",
+      "fundamento": "CP, art. 70, segunda parte.",
+      "pegadinha": "O “sempre” apaga a exceção.",
+      "dica": "Desígnios autônomos: soma das penas."
+    },
+    "lote": 2,
+    "origem": "banca"
+  },
+  {
+    "id": "pen-0076",
+    "tema": "Concurso de crimes",
+    "ref": "CP, art. 71",
+    "enunciado": "No crime continuado, aplica-se a pena de um só dos crimes, se idênticas, ou a mais grave, se diversas, aumentada de um sexto a dois terços.",
+    "gabarito": "C",
+    "mecanica": "literal",
+    "explicacao": {
+      "porque": "O item reproduz a regra do art. 71, caput.",
+      "fundamento": "CP, art. 71, caput.",
+      "pegadinha": "Note a fração diferente da do concurso formal.",
+      "dica": "Continuado: + 1/6 a 2/3."
+    },
+    "lote": 2,
+    "origem": "banca"
+  },
+  {
+    "id": "pen-0077",
+    "tema": "Concurso de crimes",
+    "ref": "CP, art. 69",
+    "enunciado": "No concurso material, aplica-se a pena mais grave aumentada de um sexto até a metade.",
+    "gabarito": "E",
+    "mecanica": "conceito",
+    "explicacao": {
+      "porque": "No concurso material, as penas são aplicadas cumulativamente.",
+      "fundamento": "CP, art. 69.",
+      "pegadinha": "A banca aplica a regra do concurso formal.",
+      "dica": "Várias ações, vários crimes: soma."
+    },
+    "lote": 2,
+    "origem": "banca"
+  },
+  {
+    "id": "pen-0078",
+    "tema": "Crimes contra a pessoa",
+    "ref": "CP, art. 138",
+    "enunciado": "Comete calúnia quem imputa falsamente a alguém fato definido como crime.",
+    "gabarito": "C",
+    "mecanica": "literal",
+    "explicacao": {
+      "porque": "Difamação imputa fato ofensivo à reputação; injúria ofende a dignidade sem imputar fato.",
+      "fundamento": "CP, arts. 138 a 140.",
+      "pegadinha": "Imputar contravenção não é calúnia.",
+      "dica": "Calúnia: crime falso."
+    },
+    "lote": 2,
+    "origem": "banca"
+  },
+  {
+    "id": "pen-0079",
+    "tema": "Imputabilidade",
+    "ref": "CP, art. 28, I",
+    "enunciado": "A paixão exclui a imputabilidade penal quando comprovada sua intensidade.",
+    "gabarito": "E",
+    "mecanica": "condicao",
+    "explicacao": {
+      "porque": "A emoção e a paixão não excluem a imputabilidade.",
+      "fundamento": "CP, art. 28, I.",
+      "pegadinha": "A banca cria uma exceção que a lei não prevê.",
+      "dica": "Emoção e paixão: não excluem imputabilidade."
+    },
+    "lote": 2,
+    "origem": "banca"
+  },
+  {
+    "id": "pen-0080",
+    "tema": "Crimes contra a administração pública: prevaricação",
+    "ref": "CP, art. 319",
+    "enunciado": "Comete prevaricação o funcionário que retarda ou deixa de praticar, indevidamente, ato de ofício, ou o pratica contra disposição expressa de lei, para satisfazer interesse ou sentimento pessoal.",
+    "gabarito": "C",
+    "mecanica": "literal",
+    "explicacao": {
+      "porque": "O elemento “interesse ou sentimento pessoal” diferencia a prevaricação.",
+      "fundamento": "CP, art. 319.",
+      "pegadinha": "Sem esse elemento, pode ser só falta funcional.",
+      "dica": "Prevaricação: interesse pessoal."
+    },
+    "lote": 2,
+    "origem": "banca"
+  },
+  {
+    "id": "pen-0081",
+    "tema": "Imputabilidade",
+    "ref": "CP, art. 28, II",
+    "enunciado": "A embriaguez voluntária completa isenta o agente de pena, porque retira sua capacidade de entendimento.",
+    "gabarito": "E",
+    "mecanica": "causa",
+    "explicacao": {
+      "porque": "A embriaguez voluntária ou culposa não exclui a imputabilidade, pela teoria da actio libera in causa.",
+      "fundamento": "CP, art. 28, II.",
+      "pegadinha": "A justificativa parece lógica, mas a lei decide o contrário.",
+      "dica": "Bebeu porque quis: responde."
+    },
+    "lote": 2,
+    "origem": "banca"
+  },
+  {
+    "id": "pen-0082",
+    "tema": "Crimes contra o patrimônio",
+    "ref": "CP, art. 155, § 3º",
+    "enunciado": "Equipara-se à coisa móvel, para fins de furto, a energia elétrica ou qualquer outra que tenha valor econômico.",
+    "gabarito": "C",
+    "mecanica": "literal",
+    "explicacao": {
+      "porque": "O item reproduz o § 3º do art. 155.",
+      "fundamento": "CP, art. 155, § 3º.",
+      "pegadinha": "Por isso o “gato” de energia pode ser furto.",
+      "dica": "Energia com valor econômico: coisa móvel."
+    },
+    "lote": 2,
+    "origem": "banca"
+  },
+  {
+    "id": "pen-0083",
+    "tema": "Crimes contra o patrimônio",
+    "ref": "CP, art. 168",
+    "enunciado": "Quem se apropria de coisa alheia móvel de que já tinha a posse ou a detenção comete furto.",
+    "gabarito": "E",
+    "mecanica": "conceito",
+    "explicacao": {
+      "porque": "É apropriação indébita. No furto, o agente subtrai a coisa; na apropriação, já a tinha consigo.",
+      "fundamento": "CP, arts. 155 e 168.",
+      "pegadinha": "A banca troca crimes patrimoniais vizinhos.",
+      "dica": "Já estava com a coisa: apropriação indébita."
+    },
+    "lote": 2,
+    "origem": "banca"
+  },
+  {
+    "id": "pen-0084",
+    "tema": "Crimes contra o patrimônio",
+    "ref": "CP, art. 171, § 5º",
+    "enunciado": "O estelionato, em regra, depende de representação, salvo se a vítima for a Administração Pública, criança ou adolescente, pessoa com deficiência mental, maior de 70 anos ou incapaz.",
+    "gabarito": "C",
+    "mecanica": "literal",
+    "explicacao": {
+      "porque": "A regra foi incluída pela Lei 13.964/2019.",
+      "fundamento": "CP, art. 171, § 5º.",
+      "pegadinha": "Antes do Pacote Anticrime, a ação era pública incondicionada.",
+      "dica": "Estelionato: representação, salvo vítimas vulneráveis."
+    },
+    "lote": 2,
+    "origem": "banca"
+  },
+  {
+    "id": "pen-0085",
+    "tema": "Crimes contra o patrimônio",
+    "ref": "CP, art. 180",
+    "enunciado": "Configura receptação adquirir coisa que se sabe ser produto de contravenção penal.",
+    "gabarito": "E",
+    "mecanica": "conceito",
+    "explicacao": {
+      "porque": "A receptação exige que a coisa seja produto de crime.",
+      "fundamento": "CP, art. 180, caput.",
+      "pegadinha": "Contravenção não é crime para esse fim.",
+      "dica": "Receptação: produto de crime."
+    },
+    "lote": 2,
+    "origem": "banca"
+  },
+  {
+    "id": "pen-0086",
+    "tema": "Crimes contra o patrimônio",
+    "ref": "CP, arts. 181 e 183, III",
+    "enunciado": "A isenção de pena do filho que furta bens do pai não se aplica se o pai tiver 60 anos ou mais.",
+    "gabarito": "C",
+    "mecanica": "literal",
+    "explicacao": {
+      "porque": "A imunidade do art. 181 é afastada quando a vítima tem 60 anos ou mais.",
+      "fundamento": "CP, art. 183, III.",
+      "pegadinha": "Também não vale em roubo, extorsão ou crime com violência ou grave ameaça.",
+      "dica": "Vítima idosa: sem imunidade familiar."
+    },
+    "lote": 2,
+    "origem": "banca"
+  },
+  {
+    "id": "pen-0087",
+    "tema": "Crimes contra a administração pública: peculato",
+    "ref": "CP, art. 312, §§ 2º e 3º",
+    "enunciado": "No peculato culposo, a reparação do dano antes da sentença irrecorrível extingue a punibilidade; se posterior, reduz de metade a pena imposta.",
+    "gabarito": "C",
+    "mecanica": "literal",
+    "explicacao": {
+      "porque": "O item reproduz o § 3º do art. 312.",
+      "fundamento": "CP, art. 312, § 3º.",
+      "pegadinha": "O benefício é exclusivo do peculato culposo.",
+      "dica": "Peculato culposo: reparou antes, extingue."
+    },
+    "lote": 2,
+    "origem": "banca"
+  },
+  {
+    "id": "pen-0088",
+    "tema": "Crimes contra a administração pública: prevaricação",
+    "ref": "CP, arts. 319 e 320",
+    "enunciado": "Comete prevaricação o funcionário que, por indulgência, deixa de responsabilizar subordinado que cometeu infração no exercício do cargo.",
+    "gabarito": "E",
+    "mecanica": "conceito",
+    "explicacao": {
+      "porque": "Essa conduta é condescendência criminosa (art. 320).",
+      "fundamento": "CP, art. 320.",
+      "pegadinha": "A banca troca crimes funcionais vizinhos.",
+      "dica": "Indulgência com subordinado: condescendência criminosa."
+    },
+    "lote": 2,
+    "origem": "banca"
+  },
+  {
+    "id": "pen-0089",
+    "tema": "Crimes contra a administração pública: corrupção e concussão",
+    "ref": "CP, art. 316",
+    "enunciado": "Comete concussão o funcionário público que exige vantagem indevida em razão da função, ainda que fora dela ou antes de assumi-la.",
+    "gabarito": "C",
+    "mecanica": "literal",
+    "explicacao": {
+      "porque": "O item reproduz o núcleo e as circunstâncias do tipo.",
+      "fundamento": "CP, art. 316, caput.",
+      "pegadinha": "“Antes de assumir” também está na lei.",
+      "dica": "Concussão: exigir."
+    },
+    "lote": 2,
+    "origem": "banca"
+  },
+  {
+    "id": "pen-0090",
+    "tema": "Crimes contra a administração pública: corrupção e concussão",
+    "ref": "CP, arts. 316 e 317",
+    "enunciado": "O funcionário que solicita vantagem indevida em razão da função comete concussão.",
+    "gabarito": "E",
+    "mecanica": "conceito",
+    "explicacao": {
+      "porque": "Solicitar é núcleo da corrupção passiva. A concussão exige que o funcionário exija a vantagem.",
+      "fundamento": "CP, arts. 316 e 317.",
+      "pegadinha": "A banca troca o verbo do tipo.",
+      "dica": "Exige: concussão. Solicita: corrupção passiva."
+    },
+    "lote": 2,
+    "origem": "banca"
+  },
+  {
+    "id": "pen-0091",
+    "tema": "Crimes contra a administração pública: conceito de funcionário público para fins penais",
+    "ref": "CP, art. 327, § 1º",
+    "enunciado": "Equipara-se a funcionário público, para fins penais, quem trabalha para empresa prestadora de serviço contratada ou conveniada para executar atividade típica da Administração Pública.",
+    "gabarito": "C",
+    "mecanica": "literal",
+    "explicacao": {
+      "porque": "O item reproduz a segunda parte do § 1º do art. 327.",
+      "fundamento": "CP, art. 327, § 1º.",
+      "pegadinha": "O conceito penal de funcionário público é mais amplo que o administrativo.",
+      "dica": "Terceirizado em atividade típica: funcionário público para o CP."
+    },
+    "lote": 2,
+    "origem": "banca"
+  },
+  {
+    "id": "pen-0092",
+    "tema": "Crimes contra a administração pública: crimes praticados por particular contra a administração",
+    "ref": "CP, art. 329",
+    "enunciado": "Configura resistência a simples oposição passiva, sem violência ou ameaça, à execução de ato legal por funcionário competente.",
+    "gabarito": "E",
+    "mecanica": "qualificador",
+    "explicacao": {
+      "porque": "A resistência exige oposição mediante violência ou ameaça.",
+      "fundamento": "CP, art. 329, caput.",
+      "pegadinha": "A banca apaga o meio de execução do tipo.",
+      "dica": "Resistência: violência ou ameaça."
+    },
+    "lote": 2,
+    "origem": "banca"
+  },
+  {
+    "id": "pen-0093",
+    "tema": "Crimes contra a administração pública: crimes praticados por particular contra a administração",
+    "ref": "CP, arts. 334 e 334-A",
+    "enunciado": "Importar ou exportar mercadoria proibida configura contrabando; iludir o pagamento de imposto devido pela entrada de mercadoria permitida configura descaminho.",
+    "gabarito": "C",
+    "mecanica": "literal",
+    "explicacao": {
+      "porque": "Os dois crimes são frequentes na fiscalização das rodovias federais.",
+      "fundamento": "CP, arts. 334 e 334-A.",
+      "pegadinha": "Mercadoria proibida: contrabando. Permitida sem imposto: descaminho.",
+      "dica": "Proibido: contrabando. Sem imposto: descaminho."
+    },
+    "lote": 2,
+    "origem": "banca"
+  },
+  {
+    "id": "pen-0094",
+    "tema": "Crimes contra a fé pública",
+    "ref": "CP, art. 297, § 2º",
+    "enunciado": "Para fins penais, o testamento particular equipara-se a documento público.",
+    "gabarito": "C",
+    "mecanica": "literal",
+    "explicacao": {
+      "porque": "O § 2º do art. 297 equipara a documento público, entre outros, o testamento particular e os livros mercantis.",
+      "fundamento": "CP, art. 297, § 2º.",
+      "pegadinha": "Parece estranho por ser particular, mas está na lei.",
+      "dica": "Testamento particular: documento público por equiparação."
+    },
+    "lote": 2,
+    "origem": "banca"
+  },
+  {
+    "id": "pen-0095",
+    "tema": "Crimes contra a fé pública",
+    "ref": "CP, art. 304",
+    "enunciado": "O uso de documento falso tem pena própria, inferior à da falsificação, por ser conduta menos grave.",
+    "gabarito": "E",
+    "mecanica": "conceito",
+    "explicacao": {
+      "porque": "A pena do uso é a mesma cominada à falsificação ou à alteração do documento.",
+      "fundamento": "CP, art. 304.",
+      "pegadinha": "Parece lógico que usar seja menos grave, mas a lei iguala.",
+      "dica": "Usar falso: mesma pena de falsificar."
+    },
+    "lote": 2,
+    "origem": "banca"
+  },
+  {
+    "id": "pen-0096",
+    "tema": "Crimes contra a paz pública",
+    "ref": "CP, art. 288",
+    "enunciado": "Configura associação criminosa a associação de três ou mais pessoas para o fim específico de cometer crimes.",
+    "gabarito": "C",
+    "mecanica": "literal",
+    "explicacao": {
+      "porque": "O item reproduz o tipo do art. 288.",
+      "fundamento": "CP, art. 288, caput.",
+      "pegadinha": "Não confunda com organização criminosa, que exige quatro pessoas.",
+      "dica": "Associação criminosa: 3 ou mais."
+    },
+    "lote": 2,
+    "origem": "banca"
+  },
+  {
+    "id": "pen-0097",
+    "tema": "Crimes contra a paz pública",
+    "ref": "CP, art. 288",
+    "enunciado": "A associação criminosa exige a reunião de pelo menos quatro pessoas.",
+    "gabarito": "E",
+    "mecanica": "numero",
+    "explicacao": {
+      "porque": "Bastam três pessoas. Quatro é o mínimo da organização criminosa (Lei 12.850/2013).",
+      "fundamento": "CP, art. 288; Lei 12.850/2013, art. 1º, § 1º.",
+      "pegadinha": "A banca troca os números das duas figuras.",
+      "dica": "3: associação. 4: organização."
+    },
+    "lote": 2,
+    "origem": "banca"
+  },
+  {
+    "id": "pen-0098",
+    "tema": "Princípios",
+    "ref": "STJ, Tema 157",
+    "enunciado": "Segundo o STJ, o princípio da insignificância aplica-se, em regra, ao descaminho quando o tributo iludido não ultrapassa R$ 20.000,00.",
+    "gabarito": "C",
+    "mecanica": "parafrase",
+    "explicacao": {
+      "porque": "O limite segue as portarias do Ministério da Fazenda; a reiteração delitiva pode afastar o benefício.",
+      "fundamento": "STJ, REsp 1.688.878, Tema 157.",
+      "pegadinha": "O descaminho é exceção à Súmula 599.",
+      "dica": "Descaminho até R$ 20 mil: insignificância, em regra."
+    },
+    "lote": 2,
+    "origem": "banca"
+  },
+  {
+    "id": "pen-0099",
+    "tema": "Princípios",
+    "ref": "STJ, Súmula 599",
+    "enunciado": "Segundo o STJ, o princípio da insignificância é amplamente aplicável aos crimes contra a administração pública.",
+    "gabarito": "E",
+    "mecanica": "jurisprudencia",
+    "explicacao": {
+      "porque": "A Súmula 599 do STJ diz que ele é inaplicável a esses crimes. A jurisprudência admite exceção no descaminho.",
+      "fundamento": "STJ, Súmula 599.",
+      "pegadinha": "A banca inverte a súmula.",
+      "dica": "Administração pública: sem insignificância."
+    },
+    "lote": 2,
+    "origem": "banca"
+  },
+  {
+    "id": "pen-0100",
+    "tema": "Princípios",
+    "ref": "STJ, Súmula 589",
+    "enunciado": "Segundo o STJ, é inaplicável o princípio da insignificância nos crimes ou contravenções penais praticados contra a mulher no âmbito das relações domésticas.",
+    "gabarito": "C",
+    "mecanica": "literal",
+    "explicacao": {
+      "porque": "O item reproduz a Súmula 589 do STJ.",
+      "fundamento": "STJ, Súmula 589.",
+      "pegadinha": "Nem lesões leves escapam por insignificância nesse contexto.",
+      "dica": "Violência doméstica: sem insignificância."
+    },
+    "lote": 2,
+    "origem": "banca"
+  }
 ]

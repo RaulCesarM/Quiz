@@ -194,6 +194,18 @@ Aberto direto do disco (`file://`), o navegador bloqueia a leitura dos JSON. Par
 - **Id de grupo nunca pode repetir o id de uma folha dentro dele.** Bug real (2026-12-17): ao gerar as 12 árvores, o id do grupo foi derivado do nome do grupo e, em várias matérias, o grupo tinha o mesmo nome de uma das suas folhas (ex.: grupo "Lógica proposicional" com uma folha "Lógica proposicional" dentro) — como `noTaxPorId`/`noPtPorId` fazem `.find()`, o primeiro id batido "rouba" o clique do outro. Toda vez que um grupo levar o mesmo nome de uma folha-filha, dê ao grupo o id com sufixo `-grp` (ou qualquer sufixo que não apareça nas folhas). Depois de montar/editar uma árvore, rode sempre este checklist em Node antes de aceitar como pronto: (1) ids duplicados dentro da mesma matéria, (2) faltando/sobrando comparando os `temas` da árvore com os temas reais do arquivo.
 - **Granularidade da folha segue o que a banca cobra, não um agrupamento genérico de conveniência.** Bug de design (2026-12-17): a primeira versão de Raciocínio jogou conectivo, tabela-verdade e classificação de proposições tudo dentro de uma única folha "Lógica proposicional" com 16 itens — o usuário pediu, corretamente, uma pasta "Conectivos" com uma folha exclusiva por conectivo (Conjunção, Disjunção, Disjunção exclusiva, Condicional, Bicondicional). Como o `tema` desses itens já existia no banco como um bucket genérico, foi preciso **reclassificar o `tema` de cada item em `questoes/<slug>.json`** lendo o enunciado de cada um pra saber a que conectivo/assunto ele pertence, e só depois criar a folha nova na taxonomia com `temas:['<tema novo exato>']` — criar a folha sem reclassificar os itens deixa a pasta vazia (0 questões). Sempre que uma folha parecer "grande demais" ou genérica demais pro gosto do usuário, considere que o problema pode estar no `tema` salvo nos itens, não só na árvore.
 
+**Histórico (2026-12-17): repetindo o split do Raciocínio em outras 8 matérias (alta granularidade).** Depois do split de "Lógica proposicional" (Raciocínio), o usuário pediu pra aplicar a mesma ideia nos buckets genéricos mais desproporcionais das demais matérias: ler cada item do bucket catch-all, agrupar por subassunto real (seção da lei, tipo de crime, tipo de texto etc.) e só então reclassificar o `tema` no `questoes/<slug>.json` e abrir a folha única em uma pasta com várias folhas específicas na `TAXONOMIA_<SIGLA>`. Resultado por matéria (bucket antigo → folhas novas, contagem de temas da matéria antes → depois):
+- **Ética** (`eti`): "Código de Ética (Decreto 1.171/1994)" (44 itens) virou 5 folhas pelas 4 seções do decreto — moralidade/conceito e finalidade (7), conduta ética no exercício da função (10), deveres do servidor (8), vedações ao servidor (14), Comissão de Ética (5). 8 → 12 temas.
+- **Inglês** (`ing`): "Compreensão de texto" (55 itens) virou 10 folhas, uma por texto-base realmente usado (radares de velocidade, fiscalização de cargas na fronteira, fadiga em motoristas profissionais, incêndio em baterias de veículos elétricos, mortes no trânsito no mundo, campanhas contra álcool ao volante, carros elétricos e desgaste de pneus, drones na polícia rodoviária, fadiga ao volante e tecnologia, estratégias de contrabando na fronteira — de 4 a 7 itens cada). 6 → 15 temas.
+- **Física** (`fis`): "Cinemática escalar" (20 itens) virou 4 folhas — conversão de unidades de velocidade (2), velocidade média (4), equações do MRU e MRUV (6), frenagem e distância de parada (8). 14 → 17 temas.
+- **Constitucional** (`con`): "Direitos e garantias fundamentais" (19 itens, todos do art. 5º da CF) virou 5 folhas — liberdades de expressão, associação e reunião (6), sigilo das comunicações (2), prisão e direitos do preso (4), crimes inafiançáveis/imprescritíveis e extradição (5), tratados internacionais e vedações específicas (2). 18 → 22 temas.
+- **Processo Penal** (`ppe`): "Provas" (17 itens) virou 4 folhas — valoração da prova e provas ilícitas (4), cadeia de custódia e exame de corpo de delito (5), interrogatório e confissão do acusado (3), prova testemunhal e reconhecimento de pessoas (5). 19 → 22 temas.
+- **Penal** (`pen`): "Crimes contra a administração pública" (17 itens) virou 5 folhas — peculato (3), corrupção e concussão (6), prevaricação (2), conceito de funcionário público para fins penais (2), crimes praticados por particular contra a administração (4). 17 → 21 temas.
+- **Direitos Humanos** (`dhu`): "Sistema interamericano" (18 itens) virou 6 folhas — prisão civil por dívida (2), acesso à Comissão e à Corte Interamericana (4), direito à vida e pena de morte (3), garantias judiciais e liberdade pessoal (4), jurisprudência da Corte e da Comissão contra o Brasil (3), composição da Corte e da Comissão (2). 17 → 22 temas.
+- **Administrativo** (`adm`): "Agentes públicos (Lei 8.112)" (13 itens) virou 5 folhas — provimento e posse (4), reintegração/recondução/readaptação (4), vacância do cargo público (2), férias do servidor (2), proibições do servidor (1). 17 → 21 temas.
+
+Cada divisão seguiu a estrutura real da lei/matéria (seções do decreto, textos-base distintos, tipos de crime do Código Penal, incisos do art. 5º etc.), não um corte arbitrário por tamanho — por isso alguns buckets finais ficaram com só 1 ou 2 itens (ex.: "proibições do servidor" em Administrativo, "sigilo das comunicações" em Constitucional) quando o subassunto é legitimamente pequeno, e outros ficaram com até 14 ("vedações ao servidor" em Ética) quando a seção da lei realmente concentra mais itens. Português, Trânsito, Geopolítica, Informática, Legislação Especial e Raciocínio já tinham o maior bucket em 14 itens ou menos (bem menos desproporcional) e não foram mexidos nessa rodada.
+
 
 **Histórico (2026-12-17): hierarquia completa.** Só existiam `Codigo-transito-brasileiro.md` e `Portugues.md` em `skills/hierarquia-pastas/`; as outras 12 matérias do edital (Administrativo, Constitucional, Penal, Processo Penal, Direitos Humanos, Ética, Legislação Especial, Geopolítica, Informática, Inglês, Física, Raciocínio) não tinham árvore de folhas. Foram montadas nesse padrão (fonte: edital PRF/Cebraspe 2021 e as leis de cada matéria), uma por arquivo, com nota de peso ao final de cada uma indicando os tópicos de maior incidência histórica. Use-as do mesmo jeito que a de Trânsito/Português: achar folhas sem questão (passo 3 da bateria da Stamina) e cobrir o edital por completo, não só os exemplos que já existem em `objetivas/<slug>.json`.
 
@@ -330,6 +342,32 @@ várias voltas até assentar, e cada uma corrigiu uma suposição errada; vale r
    versão pedia o nome com `prompt()` antes de colar; trocado para usar o nome do próprio arquivo
    (`arquivo.name` sem extensão) automaticamente, com rename inline depois (clicar no nome mostra um
    `<input>` no lugar, salva no blur/Enter, `Escape` cancela — sem modal, sem prompt).
+
+## Pastas da Stamina sem conteúdo ainda (dezembro/2026)
+
+A Stamina lê de `objetivas/<matéria>.json` (Certo/Errado) — um dataset **separado** de
+`questoes/<matéria>.json` (usado no Simulado/Prova). Só `portugues.json` e `transito.json` tinham
+itens reais; as outras 12 matérias tinham o arquivo vazio (`[]`), e por isso **sumiam inteiras** do
+menu da Stamina (nem a árvore de pastas aparecia) — o código só listava/renderizava uma matéria se
+`OBJ.temas` (derivado dos itens reais) tivesse pelo menos um tema dela.
+
+O usuário pediu só para "criar as pastas" (a árvore de navegação, pra poder abrir e colar imagem),
+**sem gerar perguntas novas** ("NÃO MANDEI CRIAR PERGUNTAS... NUNCA MEXA NO SIMULADO SEM EU PEDIR").
+Como a taxonomia (`TAXONOMIAS_POR_MATERIA`) já existe pra todas as 14 matérias — é a mesma usada no
+Simulado —, a pasta-árvore pode existir independente de ter pergunta: o fix foi parar de esconder
+uma matéria/pasta só porque `OBJ.temas` dela está vazio, e deixar aparecer com "0 questões" (mas com
+o slot de imagem funcionando normalmente). Três pontos exatos:
+
+1. `materiasSt()` (lista de matérias no menu) — passou a incluir uma matéria se ela tem taxonomia OU
+   tem itens reais, não só itens reais.
+2. `renderStTree()` — o `if (!temas.length) return ''` virou `if (!temas.length && !taxonomia) return ''`,
+   deixando a árvore (pastas, inclusive as-folha com o slot de imagem) renderizar mesmo com 0 itens.
+3. `abrirStamina()` — o redirecionamento automático pra "portugues" quando a matéria não tinha itens
+   passou a também checar `taxonomiaMateria(materia)` antes de desistir dela.
+
+**Regra geral: "estrutura de navegação" (pastas/árvore) e "conteúdo" (perguntas) são coisas
+independentes — uma tela não deveria esconder a estrutura inteira só porque o conteúdo ainda não
+existe, principalmente quando a estrutura serve pra outra coisa também (aqui: colar imagem).**
 
 ## Combinado para depois (ainda não implementado)
 
