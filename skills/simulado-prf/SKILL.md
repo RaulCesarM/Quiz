@@ -428,6 +428,79 @@ Processo usado:
 Nenhum arquivo fora de `objetivas/<slug>.json` das 12 matérias foi alterado (nem `questoes/*.json`,
 nem `index.html`, nem `css/`, `api/` ou `db/`).
 
+## Uma questão por artigo do CTB em transito.json (dezembro/2026)
+
+O usuário pediu, depois da leva "1 questão por nó-folha" descrita acima: "no CTB deveria ter pelo
+menos 1 pergunta para cada artigo" — ou seja, não bastam as 97 pastas-tema com 1 questão cada; cada um
+dos ~341 artigos da Lei 9.503/97 (CTB) precisa de pelo menos 1 item dedicado, além de cobertura dos
+Anexos I e II. **A estrutura de 97 pastas-tema não mudou** — só cresceu o volume de conteúdo dentro de
+cada uma.
+
+`objetivas/transito.json`: **97 → 480 itens** (383 itens novos, `lote: 2`, prefixo `otr-` continuado a
+partir de `otr-0098`).
+
+Processo:
+
+1. O texto vigente da Lei 9.503/97 (planalto.gov.br/ccivil_03/leis/l9503.htm) foi pesquisado via
+   `WebFetch` em pedaços (por faixa de artigo e offset de caractere), pedindo paráfrase técnica
+   detalhada artigo por artigo (a ferramenta recusa reprodução literal longa, mesmo texto de lei sendo
+   de domínio público pelo art. 8º, IV, da Lei 9.610/98) — preservando todo número, prazo e percentual.
+   `curl` direto para planalto.gov.br é bloqueado pelo agent-proxy da sandbox (host não liberado).
+2. A `TAXONOMIA_CTB` foi extraída de `index.html` (script Node que isola o literal `const TAXONOMIA_CTB
+   = [...]` balanceando colchetes) — confirmados exatamente 97 nós-folha, 1:1 com os 97 itens
+   originais. Cada artigo foi mapeado ao nó-folha certo pelo **assunto** do seu conteúdo (lendo o
+   artigo), não pela posição numérica — um nó-ancestral "capítulo" costuma indicar a faixa de artigos
+   no próprio nome (ex.: "Cap. III · Normas gerais de circulação e conduta (arts. 26–67)"), mas vários
+   artigos de um capítulo foram mapeados para nó-folha de outro capítulo quando o assunto combinava
+   melhor (ex.: arts. 57–59, sobre circulação de bicicleta/ciclomotor, foram para `ctb-pedestres-ciclistas`
+   em vez de ficarem em um nó de "mudança de direção" do Cap. III).
+3. Cada questão nova segue o formato de `objetivas/*.json` (`id`, `tema`, `enunciado` citando o artigo
+   mas parafraseado, 4 `alternativas`, `gabarito`, `explicacao: {texto, exemplos, dica}`, `lote: 2`),
+   com o campo `tema` resolvido pela mesma regra da seção anterior (`temas[0]` do nó, ou o `id` quando
+   o nó não tem `temas`) — checado nó a nó via script, nunca generalizado.
+4. Trabalho feito em 27 lotes (lote = 1 capítulo ou bloco de artigos), cada um seguido de
+   `python3 -c "import json; json.load(open('objetivas/transito.json', encoding='utf-8'))"` — todas as
+   validações passaram sem erro.
+5. Ao final, uma varredura por regex nos `enunciado` (`art\.?s?\.?\s*([0-9]+(?:-[A-Z])?)`) comparou o
+   conjunto de artigos citados contra o conjunto esperado (1 a 341, mais os artigos com sufixo de letra
+   introduzidos por leis posteriores, ex.: 7º-A, 25-A, 67-A a 67-E, 129-A/B, 139-A/B, 282-A, 312-A/B
+   etc.) — alguns "faltando" apontados pela regex eram falso-positivo (artigo citado só dentro de uma
+   questão combinada, tipo "arts. 171 e 172" ou "arts. 16 e 17", onde a regex só pega o primeiro
+   número); todos foram checados manualmente por grep no arquivo antes de escrever qualquer questão
+   nova, para não duplicar cobertura.
+
+Cobertura final dos artigos (1–341, numeração simples):
+
+- **321 de 341 artigos cobertos** por pelo menos 1 questão dedicada (direta ou combinada com um artigo
+  vizinho de conteúdo quase idêntico).
+- **20 artigos revogados/vetados, sem questão** (corretamente ignorados, conforme pedido): arts. 11,
+  18, 56, 63, 66, 92, 112, 149, 151, 157, 262, 264, 283, 299, 300, 318, 321, 322, 324 e 335.
+
+Cobertura dos artigos com sufixo de letra (ex.: 67-A, 129-B): todos os identificados na pesquisa como
+vigentes foram cobertos; os vetados (67-B, 67-D, 77-F, 233-A, 242-A, 271-A, 310-A) ficaram
+corretamente sem questão.
+
+Anexos I (conceitos e definições) e II (sinalização): os 12 nós-folha da taxonomia que cobrem esses
+anexos (`ctb-via-*`, `ctb-rodovia-estrada`, `ctb-ciclovia-ciclofaixa`, `ctb-placas-*`,
+`ctb-marcas-pavimento`, `ctb-anexo2-*`) tinham 1 questão-semente cada; cada um ganhou mais 1 a 3
+questões sobre conceitos/dispositivos distintos citados no próprio nome do nó (ex.: acostamento,
+canteiro central, cruzamento, via arterial/coletora, faixa de domínio, ilha, placas R-1/R-6a/A-1a,
+marcas transversais/de canalização, semáforo de pedestres/sonoro, gesto de parada, cones/tachas) — uma
+escolha deliberada de cobrir os conceitos mais testáveis de cada nó, em vez de criar 1 questão para
+cada um dos ~125 termos do Anexo I individualmente (volume que extrapolaria o formato "poucos itens por
+pasta" do restante do arquivo).
+
+Verificação final (Passo 4 do pedido):
+
+- JSON válido em todos os 27 lotes e na versão final (480 itens).
+- Nenhum `id` duplicado no arquivo.
+- Script Node reproduzindo `temasDiretosTaxonomia` confirmou: **480 de 480 itens** com `tema` batendo
+  exatamente com um nó-folha real da `TAXONOMIA_CTB` (0 caíram em "Outros assuntos").
+- Build isolado (`cp -r` para `/tmp`, `node ferramentas/montar-site.mjs`) rodou sem erro.
+- `git diff --stat` confirmou que, dentre os arquivos sob meu controle nesta tarefa, só
+  `objetivas/transito.json` foi alterado (outros arquivos apareceram como já modificados antes desta
+  tarefa começar, sem relação com este trabalho).
+
 ## Combinado para depois (ainda não implementado)
 
 - **Olho no CTB:** ícone que abre um modal com o texto do artigo, a explicação e, quando houver, uma imagem. O conteúdo fica salvo uma vez por artigo; as questões apontam para ele pelo campo `ref`. Falta decidir se o modal fica disponível antes de responder (consulta) ou só depois (correção).
