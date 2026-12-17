@@ -156,15 +156,21 @@ create table if not exists roadmap_assuntos (
 );
 create index if not exists roadmap_assuntos_materia_idx on roadmap_assuntos (materia, grupo);
 
--- Imagens coladas pelo usuário na Wiki, por matéria/tema (substitui/complementa a explicação em texto
--- quando o usuário prefere colar o próprio card/print em vez do texto gerado). Guardada em base64 (texto),
--- não em bytea: mais simples de ler/escrever pela API da Neon serverless, e o volume aqui é baixo.
-create table if not exists wiki_imagens (
+-- Imagens coladas pelo usuário numa pasta da Stamina (materia + tema, onde "tema" é o id do nó da
+-- taxonomia — TAXONOMIA_<SIGLA> no index.html — e não necessariamente o "tema" das questões em si).
+-- Dentro da pasta, cada imagem vira um arquivo com nome próprio; clicar no nome mostra a imagem em vez da
+-- pergunta de treino (ver ST_IMG em renderStamina()). Guardada em base64 (texto), não em bytea: mais
+-- simples de ler/escrever pela API da Neon serverless, e o volume aqui é baixo.
+-- Histórico (2026-12-17): essa tabela se chamava "wiki_imagens" na primeira versão, quando a ideia era
+-- mostrar as imagens numa aba Wiki separada; a Wiki foi removida e as imagens passaram a viver dentro da
+-- própria árvore de pastas da Stamina, então a tabela foi renomeada e ganhou a coluna "nome".
+create table if not exists imagens_tema (
   id         bigserial primary key,
   materia    text not null references materias(slug),
   tema       text not null,
+  nome       text not null default '',
   mime       text not null,
   dados      text not null,
   criada_em  timestamptz not null default now()
 );
-create index if not exists wiki_imagens_tema_idx on wiki_imagens (materia, tema, criada_em desc);
+create index if not exists imagens_tema_tema_idx on imagens_tema (materia, tema, criada_em desc);

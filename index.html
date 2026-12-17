@@ -22,7 +22,6 @@
       <div class="nav-in">
         <a class="nav-brand" href="#inicio"><strong>PRF</strong> / estudo</a>
         <a href="#stamina" data-v="stamina"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M13 2 4 14h7l-1 8 9-12h-7l1-8z"/></svg>Stamina</a>
-        <a href="#wiki" data-v="wiki"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>Wiki</a>
         <a href="#stamina-desempenho" data-v="desempenho"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3v18h18"/><path d="m7 14 4-4 3 3 6-7"/></svg>Desempenho</a>
         <a href="#simulado" data-v="simulado"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 4h6v3H9z"/><path d="M9 5H6v16h12V5h-3"/><path d="m9 14 2 2 4-4"/></svg>Simulado</a>
       </div>
@@ -31,7 +30,6 @@
   <div class="app web-density">
   <section id="v-inicio" class="view" aria-label="Início"></section>
   <section id="v-stamina" class="view" aria-label="Stamina diária" hidden></section>
-  <section id="v-wiki" class="view" aria-label="Wiki" hidden></section>
   <section id="v-stamina-desempenho" class="view" aria-label="Desempenho da Stamina" hidden></section>
   <section id="v-simulado" class="view" aria-label="Simulado" hidden></section>
   <section id="v-prova" class="view" aria-label="Simulado em andamento" hidden></section>
@@ -1554,57 +1552,7 @@ const LETRAS = 'ABCDE', TEMPO_MS = 20000, REVER_DEPOIS = 4;
 let TEMPO_LIGADO = ler('simulado-prf-st-tempo', true);
 const kq = q => q._k || q.id; // a cópia de revisão de uma pergunta tem chave própria
 
-/* ============ Wiki: mesma navegação de pastas da Stamina, mas para ler a explicação da matéria,
-   sem perguntas. Esboço inicial: poucos tópicos com conteúdo, o resto mostra "em construção". ============ */
-const WIK = { materia: ler('wiki-materia', 'portugues'), tema: ler('wiki-tema', 'todos') };
-const materiasWiki = () => ORDEM.filter(s => taxonomiaMateria(s));
-// Esboço: só alguns tópicos têm texto por enquanto, para mostrar o formato antes de escrever o resto.
-const WIKI_CONTEUDO = {
-  'raciocinio-conjuncao': { titulo: 'Conjunção · o conectivo "e"', icone: '🧩',
-    conceito: 'A conjunção é uma proposição composta formada por duas proposições p e q ligadas pela palavra "e", representada pelo símbolo p ∧ q (lê-se "p e q"). A conjunção só é verdadeira quando as duas proposições, p e q, são verdadeiras ao mesmo tempo; se pelo menos uma delas for falsa, o resultado inteiro é falso.',
-    regras: [
-      { ok: true, texto: 'V e V = V: "Estou estudando" (V) e "Farei a prova" (V) → a conjunção é verdadeira.' },
-      { ok: false, texto: 'V e F = F: se uma das duas partes for falsa, a conjunção inteira já vira falsa, mesmo com a outra parte verdadeira.' },
-      { ok: false, texto: 'F e V = F: a ordem não importa — basta uma proposição falsa para derrubar a conjunção toda.' },
-      { ok: false, texto: 'F e F = F: com as duas falsas, a conjunção também é falsa.' }
-    ],
-    exemplos: ['"Está chovendo e faz frio." — só é verdadeira se estiver chovendo E fazendo frio ao mesmo tempo.', '"É fim de semana e vou ao parque." — falsa se não for fim de semana, mesmo que a pessoa vá ao parque.'],
-    atencao: ['Não confunda com a disjunção ("ou", símbolo ∨): a disjunção simples só é falsa quando as duas proposições são falsas; a conjunção é o oposto — só é verdadeira quando as duas são verdadeiras.'],
-    dica: 'Pensa como um cadeado de duas chaves: a conjunção só "abre" (V) se as duas chaves (p e q) forem verdadeiras. Uma chave errada já trava tudo em falso.' },
-  'pt-crase-obrigatoria': { titulo: 'Crase · ocorrência obrigatória', icone: '🔗',
-    conceito: 'A crase (fusão da preposição "a" com o artigo feminino "a") é obrigatória quando o verbo ou o adjetivo da frase exige a preposição "a" e, na sequência, vem um substantivo feminino que aceita artigo definido.',
-    exemplos: ['Aludiu à proposta do governo.', 'Dirigiu-se à reitora da universidade.', 'Ficou atento à conduta dos candidatos.'],
-    atencao: ['Se a palavra seguinte for masculina, não há crase: "Aludiu ao projeto" (não "à projeto"). O teste da troca evita esse erro.'],
-    dica: 'Teste da troca: troque a palavra feminina por uma masculina equivalente. Se virar "ao", a crase é obrigatória.' },
-  'pt-adj-patrio': { titulo: 'Adjetivo pátrio', icone: '🌎',
-    conceito: 'Adjetivo pátrio (ou gentílico) indica nacionalidade, naturalidade ou origem geográfica de uma pessoa ou coisa, como "brasileiro", "paulista", "carioca".',
-    exemplos: ['"Mineiro" é adjetivo pátrio, indicando origem de Minas Gerais.', '"Gaúcho" é adjetivo pátrio, indicando origem do Rio Grande do Sul.'],
-    dica: 'Pátrio/gentílico: indica nacionalidade ou origem geográfica.' },
-  'pt-reg-verbal-1': { titulo: 'Regência verbal · verbos de regência única', icone: '📌',
-    conceito: 'Alguns verbos sempre pedem a mesma preposição, qualquer que seja o contexto ou o sentido da frase — não há variação a decorar caso a caso, só o vínculo fixo entre o verbo e sua preposição.',
-    regras: [
-      { ok: true, texto: 'Obedecer (e desobedecer) sempre rege "a": "Obedeço às normas de trânsito."' },
-      { ok: true, texto: 'Simpatizar (e antipatizar) sempre rege "com": "Simpatizei com o candidato."' },
-      { ok: false, texto: 'Visar (no sentido de mirar) não pede preposição: "Visei o alvo." — não "visei ao alvo".' }
-    ],
-    dica: 'Memorize esses verbos como pares fixos verbo+preposição: errar a preposição aqui é erro de regência, não de interpretação.' },
-  'pt-reg-verbal-2': { titulo: 'Regência verbal · verbos com mais de uma regência', icone: '🔀',
-    conceito: 'Outros verbos mudam de regência (e às vezes de sentido) dependendo do contexto. A banca costuma cobrar justamente a troca de preposição que muda o significado da frase.',
-    exemplos: ['Assistir: "Assisti ao filme" (ver, com "a") x "O médico assistiu o paciente" (prestar socorro, sem preposição) x "Ele assiste em Brasília" (morar, com "em").', 'Esquecer: "Esqueci o documento" (sem preposição) x "Esqueci-me do documento" (com "de", quando pronominal).'],
-    atencao: ['"Chegar em" e "ir em" são erro de regência na norma culta: o certo é sempre "chegar a"/"ir a" — "Cheguei a São Paulo", nunca "cheguei em São Paulo".'],
-    dica: 'Quando o verbo é pronominal (esquecer-se, lembrar-se, certificar-se), a preposição aparece; na forma não pronominal, ela some.' }
-};
-function wikiExp(c) {
-  let h = `<div class="wiki-card"><div class="wiki-card-top"><span class="wiki-ico">${esc(c.icone || '📘')}</span><h3>${esc(c.titulo)}</h3></div>`;
-  if (c.conceito) h += `<div class="wiki-bloco conceito"><span class="tag">Conceito</span><p>${esc(c.conceito)}</p></div>`;
-  if ((c.regras || []).length) h += `<div class="wiki-regras">` + c.regras.map(r => `<div class="wiki-regra ${r.ok ? 'ok' : 'nao'}"><span class="marca">${r.ok ? '✓' : '✗'}</span><p>${esc(r.texto)}</p></div>`).join('') + `</div>`;
-  if ((c.exemplos || []).length) h += `<div class="wiki-sec-title">Exemplos</div><div class="wiki-exemplos">` + c.exemplos.map((x, i) => `<div class="wiki-exemplo"><span class="num">${i + 1}</span><p>${esc(x)}</p></div>`).join('') + `</div>`;
-  if ((c.atencao || []).length) h += `<div class="wiki-bloco atencao"><span class="tag">⚠ Atenção</span>` + c.atencao.map(a => `<p>${esc(a)}</p>`).join('') + `</div>`;
-  if (c.dica) h += `<div class="wiki-bloco dica"><span class="tag">💡 Macete</span><p>${esc(c.dica)}</p></div>`;
-  return h + `</div>`;
-}
-/* Template de pasta/folha compartilhado entre a árvore da Stamina e a da Wiki — um único lugar para
-   consertar o HTML das pastas em vez de duas cópias que podem divergir. */
+/* Template de pasta/folha da árvore da Stamina — um único lugar para consertar o HTML das pastas. */
 function htmlPastaFolha({ classeExtra = '', selected = false, completo = false, dataAttrs, ariaLabel, label, badgeHtml = '' }) {
   const attrs = Object.entries(dataAttrs).map(([k, v]) => k + '="' + esc(v) + '"').join(' ');
   return '<button type="button" class="st-leaf-folha' + (completo ? ' mastered' : '') + (selected ? ' selected' : '') + (classeExtra ? ' ' + classeExtra : '') + '" ' + attrs + ' aria-label="' + esc(ariaLabel) + '"><span class="st-file-name">' + esc(label) + '</span>' + badgeHtml + (completo ? '<span class="check" aria-label="Dominado">✓</span>' : '') + '</button>';
@@ -1612,133 +1560,6 @@ function htmlPastaFolha({ classeExtra = '', selected = false, completo = false, 
 function htmlPasta({ chave, nome, aberto = false, completo = false, resumoHtml = '', corpoHtml }) {
   return '<details class="' + (completo ? 'completo' : '') + '" data-st-key="' + esc(chave) + '"' + (aberto ? ' open' : '') + '><summary>' + esc(nome) + resumoHtml + '</summary><div class="children">' + corpoHtml + '</div></details>';
 }
-function renderWikiTree() {
-  return materiasWiki().map(slug => {
-    const taxonomia = taxonomiaMateria(slug);
-    const renderNo = (n, prefix = []) => {
-      const path = [...prefix, n.nome];
-      const ehFolha = !(n.filhos || []).length;
-      if (ehFolha) {
-        const selected = WIK.materia === slug && WIK.tema === n.id;
-        const temConteudo = !!WIKI_CONTEUDO[n.id];
-        return htmlPastaFolha({ classeExtra: temConteudo ? '' : 'sem-conteudo', selected, dataAttrs: { 'data-wiki-materia': slug, 'data-wiki-tema': n.id }, ariaLabel: 'Ver explicação de ' + n.nome, label: n.nome, badgeHtml: temConteudo ? '' : '<small class="st-count">em breve</small>' });
-      }
-      const filhos = (n.filhos || []).map(f => renderNo(f, path)).join('');
-      const selecionado = noTaxPorId(slug, WIK.tema);
-      const open = WIK.materia === slug && (WIK.tema === n.id || (selecionado && path.every((nome, i) => selecionado.caminho[i] === nome)));
-      return htmlPasta({ chave: 'wiki:' + slug + ':' + n.id, nome: n.nome, aberto: open, corpoHtml: filhos });
-    };
-    return htmlPasta({ chave: 'wiki-materia:' + slug, nome: curto(slug), aberto: slug === WIK.materia, corpoHtml: taxonomia.map(n => renderNo(n)).join('') });
-  }).join('');
-}
-function abrirWiki(materia, tema) {
-  WIK.materia = materia; WIK.tema = tema;
-  guardar('wiki-materia', materia); guardar('wiki-tema', tema);
-  renderWiki();
-}
-/* ============ Imagens coladas na Wiki (api/wiki-imagem.js) ============ */
-const WIK_IMGS = new Map(); // chave 'materia|tema' -> [{id, mime, criada_em}]
-function wikiColarHtml(materia, tema) {
-  const chave = materia + '|' + tema, cache = WIK_IMGS.get(chave);
-  const galeria = !cache ? '<p class="hint">Carregando imagens coladas…</p>' : !cache.length ? '' :
-    '<div class="wiki-img-galeria">' + cache.map(im => `<div class="wiki-img-item"><img src="/api/wiki-imagem?id=${im.id}" alt="Imagem colada" loading="lazy"><button type="button" class="wiki-img-del" data-wiki-img-del="${im.id}" aria-label="Apagar esta imagem" title="Apagar">✕</button></div>`).join('') + '</div>';
-  return `<div class="wiki-colar-bloco">${galeria}<div class="wiki-colar" id="wiki-colar" tabindex="0" data-wiki-colar-materia="${esc(materia)}" data-wiki-colar-tema="${esc(tema)}">📋 Clique aqui e cole (Ctrl+V) um print ou card de imagem — ou <button type="button" data-wiki-colar-arquivo>escolha um arquivo</button></div><input type="file" accept="image/png,image/jpeg,image/webp,image/gif" id="wiki-colar-arquivo-input" hidden></div>`;
-}
-async function carregarWikiImagens(materia, tema) {
-  const chave = materia + '|' + tema;
-  try {
-    const r = await fetch('/api/wiki-imagem?materia=' + encodeURIComponent(materia) + '&tema=' + encodeURIComponent(tema));
-    const j = await r.json();
-    WIK_IMGS.set(chave, j.itens || []);
-  } catch (e) { WIK_IMGS.set(chave, WIK_IMGS.get(chave) || []); }
-  if (document.body.dataset.view === 'wiki' && WIK.materia === materia && WIK.tema === tema) {
-    const bloco = document.getElementById('wiki-colar-bloco-wrap');
-    if (bloco) bloco.innerHTML = wikiColarHtml(materia, tema);
-  }
-}
-async function colarImagemWiki(materia, tema, blob) {
-  const TAMANHO_MAX = 3 * 1024 * 1024;
-  if (!blob || !/^image\//.test(blob.type)) return;
-  if (blob.size > TAMANHO_MAX) { alert('Imagem grande demais (máximo ~3 MB).'); return; }
-  const dataUrl = await new Promise((resolve, reject) => { const fr = new FileReader(); fr.onload = () => resolve(fr.result); fr.onerror = reject; fr.readAsDataURL(blob); });
-  const virgula = dataUrl.indexOf(',');
-  const mime = (dataUrl.slice(5, dataUrl.indexOf(';')) || blob.type || 'image/png');
-  const dados = dataUrl.slice(virgula + 1);
-  try {
-    const r = await fetch('/api/wiki-imagem', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ materia, tema, mime, dados }) });
-    const j = await r.json();
-    if (!r.ok) { alert(j.erro || 'Não consegui colar a imagem.'); return; }
-    WIK_IMGS.delete(materia + '|' + tema);
-    await carregarWikiImagens(materia, tema);
-  } catch (e) { alert('Não consegui colar a imagem (sem conexão com o servidor?).'); }
-}
-async function apagarImagemWiki(materia, tema, id) {
-  try { await fetch('/api/wiki-imagem?id=' + encodeURIComponent(id), { method: 'DELETE' }); } catch (e) {}
-  WIK_IMGS.delete(materia + '|' + tema);
-  await carregarWikiImagens(materia, tema);
-}
-function renderWiki() {
-  const el = $('v-wiki');
-  const sidebarAnterior = el.querySelector('.st-sidebar'), scrollSidebar = sidebarAnterior ? sidebarAnterior.scrollTop : null;
-  const pastasAbertas = new Set(sidebarAnterior ? [...sidebarAnterior.querySelectorAll('.st-tree details[open][data-st-key]')].map(d => d.dataset.stKey) : []);
-  const menuMaterias = `<nav class="st-subject-nav" aria-label="Matérias da Wiki">${materiasWiki().map(s => `<button type="button" data-wiki-subject="${esc(s)}" aria-current="${WIK.materia === s ? 'page' : 'false'}">${esc(curto(s))}</button>`).join('')}</nav>`;
-  const no = WIK.tema !== 'todos' ? noTaxPorId(WIK.materia, WIK.tema) : null;
-  const conteudo = WIK.tema !== 'todos' ? WIKI_CONTEUDO[WIK.tema] : null;
-  let corpo;
-  if (conteudo) corpo = wikiExp(conteudo);
-  else if (no) corpo = `<div class="wiki-vazio"><span class="ico">🚧</span><p><b>${esc(no.nome)}</b> ainda não tem explicação por aqui.</p><p class="hint">Enquanto isso, treine o tema na Stamina — assim que a explicação ficar pronta, ela aparece direto aqui, ou cole seu próprio card abaixo.</p></div>`;
-  else corpo = `<div class="wiki-vazio"><span class="ico">📖</span><p>Escolha uma pasta ao lado para ler a explicação do assunto.</p></div>`;
-  const colarWrap = no ? `<div id="wiki-colar-bloco-wrap">${wikiColarHtml(WIK.materia, WIK.tema)}</div>` : '';
-  el.innerHTML = `<div class="pag">${menuMaterias}<div class="st-layout">
-    <aside class="st-sidebar"><h2>Matérias e pastas</h2><p class="hint">Escolha um tema para ler a explicação.</p><div class="st-tree">${renderWikiTree()}</div></aside>
-    <main class="st-main"><div class="roadmap-head st-head"><div><span class="eyebrow">WIKI</span><h1 style="font-size:25px;margin-top:4px">${no ? esc(no.nome) : 'Explicação da matéria'}</h1></div></div>
-    ${colarWrap}
-    ${corpo}</main>
-  </div></div>`;
-  const sidebarAtual = el.querySelector('.st-sidebar');
-  if (sidebarAtual && scrollSidebar !== null) {
-    sidebarAtual.scrollTop = scrollSidebar;
-    sidebarAtual.querySelectorAll('.st-tree details[data-st-key]').forEach(d => { if (pastasAbertas.has(d.dataset.stKey)) d.open = true; });
-  }
-  if (no) carregarWikiImagens(WIK.materia, WIK.tema);
-}
-$('v-wiki').addEventListener('click', ev => {
-  const materiaNav = ev.target.closest('[data-wiki-subject]');
-  if (materiaNav) { abrirWiki(materiaNav.dataset.wikiSubject, 'todos'); return; }
-  const resumo = ev.target.closest('.st-tree details > summary');
-  if (resumo) {
-    const pasta = resumo.parentElement;
-    if (!pasta.open) {
-      for (const irma of pasta.parentElement.children) {
-        if (irma === pasta || !(irma instanceof HTMLDetailsElement)) continue;
-        irma.open = false;
-        irma.querySelectorAll('details[open]').forEach(filha => { filha.open = false; });
-      }
-    }
-    return;
-  }
-  const pasta = ev.target.closest('[data-wiki-materia]');
-  if (pasta) { abrirWiki(pasta.dataset.wikiMateria, pasta.dataset.wikiTema); return; }
-  const botaoArquivo = ev.target.closest('[data-wiki-colar-arquivo]');
-  if (botaoArquivo) { const inp = $('wiki-colar-arquivo-input'); if (inp) inp.click(); return; }
-  const del = ev.target.closest('[data-wiki-img-del]');
-  if (del) { if (confirm('Apagar esta imagem?')) apagarImagemWiki(WIK.materia, WIK.tema, del.dataset.wikiImgDel); return; }
-});
-$('v-wiki').addEventListener('change', ev => {
-  if (ev.target.id === 'wiki-colar-arquivo-input' && ev.target.files && ev.target.files[0]) {
-    colarImagemWiki(WIK.materia, WIK.tema, ev.target.files[0]);
-    ev.target.value = '';
-  }
-});
-// Colar (Ctrl+V) uma imagem na Wiki: funciona em qualquer lugar da página enquanto a Wiki estiver aberta,
-// não só dentro da caixinha — assim não precisa acertar o clique certo antes de colar.
-document.addEventListener('paste', ev => {
-  if (document.body.dataset.view !== 'wiki' || WIK.tema === 'todos') return;
-  const item = [...(ev.clipboardData && ev.clipboardData.items || [])].find(i => i.type.startsWith('image/'));
-  if (!item) return;
-  ev.preventDefault();
-  colarImagemWiki(WIK.materia, WIK.tema, item.getAsFile());
-});
 // Tema da Stamina de Português → temas do Certo/Errado de Português. Nas outras matérias, os temas têm o mesmo nome dos dois lados.
 const MAPA_STAMINA = {
   'Verbos': ['Tempos e modos verbais', 'Vozes verbais', 'Concordância verbal'],
@@ -1809,6 +1630,42 @@ function bandaSt(ativo) {
   return '';
 }
 const temaCompleto = t => Number(t.total || 0) > 0 && Number(t.respondidas || 0) >= Number(t.total || 0);
+/* ============ Imagens coladas nas pastas da Stamina (api/imagem-tema.js) ============ */
+let ST_IMG = null; // {id, nome} da imagem aberta no momento (substitui a pergunta em .st-main até fechar)
+let ST_COLAR_ALVO = null; // {materia, tema} (tema = id do nó) da pasta em que o próximo arquivo escolhido deve ser colado
+let ST_IMGS_POR_NO = new Map(); // id do nó da taxonomia -> [{id, nome, mime}]
+let ST_IMGS_MATERIA_CARREGADA = null;
+async function carregarImagensStamina(materia) {
+  if (!taxonomiaMateria(materia)) { ST_IMGS_POR_NO = new Map(); ST_IMGS_MATERIA_CARREGADA = materia; return; }
+  let mapa = new Map();
+  try {
+    const r = await fetch('/api/imagem-tema?materia=' + encodeURIComponent(materia));
+    const j = await r.json();
+    (j.itens || []).forEach(im => { if (!mapa.has(im.tema)) mapa.set(im.tema, []); mapa.get(im.tema).push(im); });
+  } catch (e) { /* sem imagens por enquanto, segue sem travar a tela */ }
+  ST_IMGS_POR_NO = mapa;
+  ST_IMGS_MATERIA_CARREGADA = materia;
+  if (document.body.dataset.view === 'stamina' && ST.materia === materia) renderStamina();
+}
+async function colarImagemStamina(materia, tema, nome, blob) {
+  const TAMANHO_MAX = 3 * 1024 * 1024;
+  if (!blob || !/^image\//.test(blob.type)) { alert('Escolha um arquivo de imagem (PNG, JPEG, WEBP ou GIF).'); return; }
+  if (blob.size > TAMANHO_MAX) { alert('Imagem grande demais (máximo ~3 MB).'); return; }
+  const dataUrl = await new Promise((resolve, reject) => { const fr = new FileReader(); fr.onload = () => resolve(fr.result); fr.onerror = reject; fr.readAsDataURL(blob); });
+  const mime = dataUrl.slice(5, dataUrl.indexOf(';')) || blob.type || 'image/png';
+  const dados = dataUrl.slice(dataUrl.indexOf(',') + 1);
+  try {
+    const r = await fetch('/api/imagem-tema', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ materia, tema, nome, mime, dados }) });
+    const j = await r.json();
+    if (!r.ok) { alert(j.erro || 'Não consegui colar a imagem.'); return; }
+    await carregarImagensStamina(materia);
+  } catch (e) { alert('Não consegui colar a imagem (sem conexão com o servidor?).'); }
+}
+async function apagarImagemStamina(materia, id) {
+  try { await fetch('/api/imagem-tema?id=' + encodeURIComponent(id), { method: 'DELETE' }); } catch (e) {}
+  if (ST_IMG && ST_IMG.id === id) ST_IMG = null;
+  await carregarImagensStamina(materia);
+}
 function renderStTree() {
   const ms = MATERIAS.length ? MATERIAS : ORDEM.map(s => ({ slug: s, curto: curto(s) }));
   return ms.map(m => {
@@ -1820,10 +1677,15 @@ function renderStTree() {
         const path = [...prefix, n.nome], associados = new Set(temasDiretosTaxonomia(n));
         const diretos = temas.filter(t => associados.has(t.tema));
         const comQuestoes = diretos.filter(t => Number(t.total || 0) > 0);
-        // Pasta-folha (sem subpastas, sem card de aprendizado, com um único grupo de perguntas): não faz
-        // sentido abrir a pasta só para revelar um único arquivo "?" redundante lá dentro — a própria pasta
-        // já vira o botão que treina direto.
-        if (!(n.filhos || []).length && !n.card && comQuestoes.length <= 1) {
+        // Imagens coladas nesta pasta (api/imagem-tema.js) — nome exclusivo por pasta, renderizadas uma de
+        // cada vez em .st-main (ver ST_IMG em renderStamina) quando o usuário clica no nome do arquivo.
+        const imagensNo = ST_IMGS_POR_NO.get(n.id) || [];
+        const imagensHtml = imagensNo.map(im => '<button type="button" class="st-file st-file-imagem' + (ST_IMG && ST_IMG.id === im.id ? ' selected' : '') + '" data-st-img-id="' + esc(im.id) + '" data-st-img-nome="' + esc(im.nome) + '" title="Ver esta imagem"><span class="st-file-name">🖼️ ' + esc(im.nome) + '</span></button>').join('');
+        // Pasta-folha (sem subpastas, sem card de aprendizado, com um único grupo de perguntas e nenhuma
+        // imagem colada): não faz sentido abrir a pasta só para revelar um único arquivo "?" redundante lá
+        // dentro — a própria pasta já vira o botão que treina direto. Com imagem colada, a pasta sempre
+        // abre normal (como uma com várias subpastas), pra poder listar os nomes das imagens dentro.
+        if (!(n.filhos || []).length && !n.card && comQuestoes.length <= 1 && !imagensNo.length) {
           const totalFolha = comQuestoes.reduce((sum, t) => sum + Number(t.total || 0), 0);
           const temaFolha = comQuestoes.length ? comQuestoes[0].tema : n.id;
           const selected = ST.materia === m.slug && (ST.tema === temaFolha || ST.tema === n.id);
@@ -1842,8 +1704,9 @@ function renderStTree() {
         const total = diretos.reduce((sum, t) => sum + Number(t.total || 0), 0) + (n.filhos || []).reduce((sum, f) => sum + contar(f), 0);
         const completo = total > 0 && diretos.every(temaCompleto) && (n.filhos || []).every(completoNo);
         const selecionado = noTaxPorId(m.slug, ST.tema);
-        const open = ST.materia === m.slug && ((ST.tema === 'todos' && !prefix.length) || diretos.some(t => t.tema === ST.tema) || ST.tema === n.id || (selecionado && path.every((nome, i) => selecionado.caminho[i] === nome)));
-        return htmlPasta({ chave: m.slug + ':' + n.id, nome: n.nome, aberto: open, completo, resumoHtml: '<button type="button" class="st-count-action" data-st-train data-st-materia="' + esc(m.slug) + '" data-st-tema="' + esc(n.id) + '" aria-label="Treinar ' + esc(n.nome) + '">' + total + ' questões</button>', corpoHtml: arquivos + filhos });
+        const open = ST.materia === m.slug && ((ST.tema === 'todos' && !prefix.length) || diretos.some(t => t.tema === ST.tema) || ST.tema === n.id || (selecionado && path.every((nome, i) => selecionado.caminho[i] === nome)) || (ST_IMG && imagensNo.some(im => im.id === ST_IMG.id)));
+        const colarBotao = '<button type="button" class="st-colar-imagem" data-st-colar-materia="' + esc(m.slug) + '" data-st-colar-tema="' + esc(n.id) + '">+ colar imagem nesta pasta</button>';
+        return htmlPasta({ chave: m.slug + ':' + n.id, nome: n.nome, aberto: open, completo, resumoHtml: '<button type="button" class="st-count-action" data-st-train data-st-materia="' + esc(m.slug) + '" data-st-tema="' + esc(n.id) + '" aria-label="Treinar ' + esc(n.nome) + '">' + total + ' questões</button>', corpoHtml: imagensHtml + colarBotao + arquivos + filhos });
       };
       const contar = n => {
         const nomes = new Set(temasDiretosTaxonomia(n));
@@ -1941,6 +1804,8 @@ function carregarSt() {
 }
 async function abrirStamina(materia, tema) {
   pararCron();
+  ST_IMG = null;
+  if (ST_IMGS_MATERIA_CARREGADA !== materia) carregarImagensStamina(materia);
   ST.materia = materia; ST.tema = tema; ST.seed = Math.random().toString(36).slice(2, 8); ST.instante = null; ST.carregando = null; ST.fila = []; ST.total = 0; ST.pos = 0; ST.resp = {};
   ST.feitas = 0; ST.certas = 0; ST.puladas = 0; ST.aviso = ''; ST.erro = ''; ST.iniciado = true;
   guardar('simulado-prf-st-materia', materia); guardar('simulado-prf-ob-tema', tema);
@@ -1978,7 +1843,8 @@ function renderStamina(foco) {
   const menuMaterias = `<nav class="st-subject-nav" aria-label="Matérias da Stamina">${ms.map(s => `<button type="button" data-st-subject="${esc(s)}" aria-current="${ST.materia === s ? 'page' : 'false'}">${esc(curto(s))}</button>`).join('')}</nav>`;
   const tempo = `<label class="chk-mini st-timer"><input type="checkbox" id="st-tempo"${TEMPO_LIGADO ? ' checked' : ''}> 20 segundos por pergunta (sem resposta, pula)</label>`;
   let corpo;
-  if (foco === 'carregando') corpo = '<p class="aviso">Carregando…</p>';
+  if (ST_IMG) corpo = `<div class="card st-imagem-aberta"><div class="st-imagem-head"><b>${esc(ST_IMG.nome)}</b><div class="acts"><button type="button" class="btn cinza" data-acao="apagar-imagem" data-st-img-id="${esc(ST_IMG.id)}">🗑️ Apagar</button><button type="button" class="btn azul" data-acao="fechar-imagem">✕ Fechar e voltar ao treino</button></div></div><img src="/api/imagem-tema?id=${esc(ST_IMG.id)}" alt="${esc(ST_IMG.nome)}"></div>`;
+  else if (foco === 'carregando') corpo = '<p class="aviso">Carregando…</p>';
   else if (ST.erro) corpo = `<p class="aviso">Não consegui carregar as perguntas (${esc(ST.erro)}).</p>`;
   else if (!ST.total) corpo = `<p class="aviso">${ST.tema === 'erros' ? 'Nenhum erro para revisar. Quando errar uma pergunta, ela aparece aqui.' : ST.tema === 'naocurti' ? 'Nenhuma pergunta marcada como "Não curti" ainda.' : 'Nenhuma pergunta aqui.'}</p>`;
   else if (ST.pos >= ST.fila.length) {
@@ -2002,6 +1868,7 @@ function renderStamina(foco) {
   const seq = sequencia();
   el.innerHTML = bandaSt('stamina') + `<div class="pag">${menuMaterias}<div class="st-layout">
     <aside class="st-sidebar"><h2>Matérias e pastas</h2><p class="hint">Escolha um tema para começar a treinar.</p><div class="st-tree">${renderStTree()}</div></aside>
+    <input type="file" accept="image/png,image/jpeg,image/webp,image/gif" id="st-colar-arquivo-input" hidden>
     <main class="st-main"><div class="roadmap-head st-head"><div><span class="eyebrow">STAMINA DIÁRIA</span><h1 style="font-size:25px;margin-top:4px">Treino rápido</h1></div><span class="pill">${seq ? plural(seq, 'dia seguido', 'dias seguidos') : 'meta de 10 por dia'}</span></div>
     <div class="passos st-progress" role="img" aria-label="Meta de hoje: ${Math.min(hn, META_STAMINA)} de ${META_STAMINA}">${passos}</div>
     <div class="st-meta st-summary"><span>${meta}</span><span>${sessao}</span></div>
@@ -2041,6 +1908,14 @@ function proximaSt() {
 $('v-stamina').addEventListener('click', async ev => {
   const materiaNav = ev.target.closest('[data-st-subject]');
   if (materiaNav) { abrirStamina(materiaNav.dataset.stSubject, 'todos'); return; }
+  const colarBtn = ev.target.closest('[data-st-colar-materia]');
+  if (colarBtn) { ev.preventDefault(); ST_COLAR_ALVO = { materia: colarBtn.dataset.stColarMateria, tema: colarBtn.dataset.stColarTema }; const inp = $('st-colar-arquivo-input'); if (inp) inp.click(); return; }
+  const imgBtn = ev.target.closest('[data-st-img-id]:not([data-acao])');
+  if (imgBtn) { ev.preventDefault(); ST_IMG = { id: imgBtn.dataset.stImgId, nome: imgBtn.dataset.stImgNome }; renderStamina(); return; }
+  const fecharImg = ev.target.closest('[data-acao="fechar-imagem"]');
+  if (fecharImg) { ST_IMG = null; renderStamina(); return; }
+  const apagarImg = ev.target.closest('[data-acao="apagar-imagem"]');
+  if (apagarImg) { if (confirm('Apagar esta imagem?')) apagarImagemStamina(ST.materia, apagarImg.dataset.stImgId); return; }
   const treinoPasta = ev.target.closest('[data-st-train]');
   if (treinoPasta) { ev.preventDefault(); ev.stopPropagation(); abrirStamina(treinoPasta.dataset.stMateria, treinoPasta.dataset.stTema); return; }
   const resumo = ev.target.closest('.st-tree details > summary');
@@ -2083,6 +1958,15 @@ $('v-stamina').addEventListener('change', ev => {
   if (ev.target.id === 'st-materia') abrirStamina(ev.target.value, 'todos');
   if (ev.target.id === 'st-tema') abrirStamina(ST.materia, ev.target.value);
   if (ev.target.id === 'st-tempo') { TEMPO_LIGADO = ev.target.checked; guardar('simulado-prf-st-tempo', TEMPO_LIGADO); renderStamina(); }
+  if (ev.target.id === 'st-colar-arquivo-input' && ev.target.files && ev.target.files[0]) {
+    const arquivo = ev.target.files[0], alvo = ST_COLAR_ALVO;
+    ev.target.value = '';
+    if (!alvo) return;
+    const nome = prompt('Nome dessa imagem (pra identificar na pasta):', '');
+    if (nome === null) return;
+    if (!nome.trim()) { alert('Precisa de um nome.'); return; }
+    colarImagemStamina(alvo.materia, alvo.tema, nome.trim(), arquivo);
+  }
 });
 
 /* ============ Desempenho da Stamina ============ */
@@ -2183,8 +2067,8 @@ document.addEventListener('keydown', ev => {
 });
 
 /* ============ Navegação ============ */
-const VIEWS = ['inicio', 'stamina', 'wiki', 'stamina-desempenho', 'simulado', 'prova', 'resultado', 'desempenho'];
-const ABA_DA_VIEW = { inicio: 'inicio', stamina: 'stamina', wiki: 'wiki', 'stamina-desempenho': 'desempenho', simulado: 'simulado', prova: 'simulado', resultado: 'simulado', desempenho: 'desempenho' };
+const VIEWS = ['inicio', 'stamina', 'stamina-desempenho', 'simulado', 'prova', 'resultado', 'desempenho'];
+const ABA_DA_VIEW = { inicio: 'inicio', stamina: 'stamina', 'stamina-desempenho': 'desempenho', simulado: 'simulado', prova: 'simulado', resultado: 'simulado', desempenho: 'desempenho' };
 function mostrarView() {
   const v = VIEWS.includes(location.hash.slice(1)) ? location.hash.slice(1) : 'inicio';
   VIEWS.forEach(n => { $('v-' + n).hidden = n !== v; });
@@ -2197,7 +2081,6 @@ function mostrarView() {
   if (v === 'resultado') renderResultado();
   if (v === 'prova') { PR && (PR.confirmar = false); renderProva(); relogio = setInterval(tickRelogio, 1000); }
   if (v === 'stamina') { if (!ST.iniciado) abrirStamina(ST.materia, ST.tema); else renderStamina(); }
-  if (v === 'wiki') renderWiki();
   if (v === 'stamina-desempenho') { renderStDesempenho(); atualizarObj().then(() => { if (document.body.dataset.view === 'stamina-desempenho') renderStDesempenho(); }); }
 }
 addEventListener('hashchange', () => { mostrarView(); scrollTo(0, 0); });

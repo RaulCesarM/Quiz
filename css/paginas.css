@@ -217,7 +217,7 @@ td.nm,th.nm{text-align:right;font-variant-numeric:tabular-nums;white-space:nowra
 
 
 /* Stamina diária */
-body[data-view=stamina],body[data-view=wiki]{background:light-dark(#fbf8f4,#100f0d)}
+body[data-view=stamina]{background:light-dark(#fbf8f4,#100f0d)}
 .banda.st{background:var(--band-st)}
 .banda.st .l1{align-items:center}
 .banda .bx{width:44px;height:44px;display:grid;place-items:center;color:#fff;margin:-10px 0 -10px -10px;text-decoration:none;border-radius:10px}
