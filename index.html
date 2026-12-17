@@ -1677,21 +1677,17 @@ function renderStTree() {
         const path = [...prefix, n.nome], associados = new Set(temasDiretosTaxonomia(n));
         const diretos = temas.filter(t => associados.has(t.tema));
         const comQuestoes = diretos.filter(t => Number(t.total || 0) > 0);
-        // Imagens coladas nesta pasta (api/imagem-tema.js) — nome exclusivo por pasta, renderizadas uma de
-        // cada vez em .st-main (ver ST_IMG em renderStamina) quando o usuário clica no nome do arquivo.
-        const imagensNo = ST_IMGS_POR_NO.get(n.id) || [];
+        // Imagens coladas nesta pasta (api/imagem-tema.js) — só fazem sentido na ÚLTIMA pasta (folha, sem
+        // subpastas): é ali que existe UMA sequência de perguntas pra imagem substituir no lugar. Uma pasta
+        // com subpastas (grupo) não tem "a pergunta" dela própria — então nunca recebe arquivo colado aqui.
+        // Nome exclusivo por pasta, renderizadas uma de cada vez em .st-main (ver ST_IMG em renderStamina)
+        // quando o usuário clica no nome do arquivo.
+        const ehFolha = !(n.filhos || []).length;
+        const imagensNo = ehFolha ? (ST_IMGS_POR_NO.get(n.id) || []) : [];
         const imagensHtml = imagensNo.map(im => '<button type="button" class="st-file st-file-imagem' + (ST_IMG && ST_IMG.id === im.id ? ' selected' : '') + '" data-st-img-id="' + esc(im.id) + '" data-st-img-nome="' + esc(im.nome) + '" title="Ver esta imagem"><span class="st-file-name">🖼️ ' + esc(im.nome) + '</span></button>').join('');
-        // Pasta-folha (sem subpastas, sem card de aprendizado, com um único grupo de perguntas e nenhuma
-        // imagem colada): não faz sentido abrir a pasta só para revelar um único arquivo "?" redundante lá
-        // dentro — a própria pasta já vira o botão que treina direto. Com imagem colada, a pasta sempre
-        // abre normal (como uma com várias subpastas), pra poder listar os nomes das imagens dentro.
-        if (!(n.filhos || []).length && !n.card && comQuestoes.length <= 1 && !imagensNo.length) {
-          const totalFolha = comQuestoes.reduce((sum, t) => sum + Number(t.total || 0), 0);
-          const temaFolha = comQuestoes.length ? comQuestoes[0].tema : n.id;
-          const selected = ST.materia === m.slug && (ST.tema === temaFolha || ST.tema === n.id);
-          const completoFolha = totalFolha > 0 && comQuestoes.every(temaCompleto);
-          return htmlPastaFolha({ selected, completo: completoFolha, dataAttrs: { 'data-st-materia': m.slug, 'data-st-tema': temaFolha }, ariaLabel: 'Treinar ' + n.nome, label: n.nome, badgeHtml: '<small class="st-count">' + totalFolha + ' questões</small>' });
-        }
+        // Pasta-folha (sem subpastas): sempre abre como pasta normal (nunca vira um botão único direto),
+        // pra sempre deixar à mostra o "+ colar imagem nesta pasta" — toda folha pode receber imagem a
+        // qualquer momento, então ela precisa estar sempre abrível, mesmo com um único grupo de perguntas.
         const filhos = (n.filhos || []).map(f => renderNo(f, path)).join('');
         const arquivos = comQuestoes.map(t => {
           const status = TOPICOS[m.slug + '|' + t.tema], selected = ST.materia === m.slug && ST.tema === t.tema;
@@ -1705,7 +1701,7 @@ function renderStTree() {
         const completo = total > 0 && diretos.every(temaCompleto) && (n.filhos || []).every(completoNo);
         const selecionado = noTaxPorId(m.slug, ST.tema);
         const open = ST.materia === m.slug && ((ST.tema === 'todos' && !prefix.length) || diretos.some(t => t.tema === ST.tema) || ST.tema === n.id || (selecionado && path.every((nome, i) => selecionado.caminho[i] === nome)) || (ST_IMG && imagensNo.some(im => im.id === ST_IMG.id)));
-        const colarBotao = '<button type="button" class="st-colar-imagem" data-st-colar-materia="' + esc(m.slug) + '" data-st-colar-tema="' + esc(n.id) + '">+ colar imagem nesta pasta</button>';
+        const colarBotao = ehFolha ? '<button type="button" class="st-colar-imagem" data-st-colar-materia="' + esc(m.slug) + '" data-st-colar-tema="' + esc(n.id) + '">+ colar imagem nesta pasta</button>' : '';
         return htmlPasta({ chave: m.slug + ':' + n.id, nome: n.nome, aberto: open, completo, resumoHtml: '<button type="button" class="st-count-action" data-st-train data-st-materia="' + esc(m.slug) + '" data-st-tema="' + esc(n.id) + '" aria-label="Treinar ' + esc(n.nome) + '">' + total + ' questões</button>', corpoHtml: imagensHtml + colarBotao + arquivos + filhos });
       };
       const contar = n => {
