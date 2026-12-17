@@ -1687,7 +1687,7 @@ function renderStTree() {
         // Ícone único e fixo de imagem por pasta-folha — é a ÚNICA porta de entrada pro mundo separado
         // das imagens (o overlay abaixo). Clicar aqui SEMPRE abre esse mundo à parte (com imagem ou
         // vazio, pra poder colar a primeira) — nunca mistura nada de imagem na página do treino.
-        const imagensHtml = ehFolha ? ('<button type="button" class="st-file st-img-slot' + (ST_IMG_PASTA && ST_IMG_PASTA.materia === m.slug && ST_IMG_PASTA.tema === n.id ? ' selected' : '') + '" data-st-abrir-imagens data-st-materia="' + esc(m.slug) + '" data-st-colar-tema="' + esc(n.id) + '" data-st-pasta-nome="' + esc(n.nome) + '" title="Imagens desta pasta"><span class="st-file-name">🖼️</span>' + (imagensNo.length ? '<small class="st-count">' + imagensNo.length + '</small>' : '') + '</button>') : '';
+        const imagensHtml = ehFolha ? ('<button type="button" class="st-file st-file-so-icone st-img-slot' + (ST_IMG_PASTA && ST_IMG_PASTA.materia === m.slug && ST_IMG_PASTA.tema === n.id ? ' selected' : '') + '" data-st-abrir-imagens data-st-materia="' + esc(m.slug) + '" data-st-colar-tema="' + esc(n.id) + '" data-st-pasta-nome="' + esc(n.nome) + '" aria-label="Imagens desta pasta" title="Imagens desta pasta"><span class="st-file-name"></span><small class="st-count">' + imagensNo.length + '</small></button>') : '';
         // Pasta-folha (sem subpastas): sempre abre como pasta normal (nunca vira um botão único direto),
         // pra sempre deixar à mostra o "+ colar imagem nesta pasta" — toda folha pode receber imagem a
         // qualquer momento, então ela precisa estar sempre abrível, mesmo com um único grupo de perguntas.
@@ -1825,25 +1825,31 @@ function expObj(q, r) {
   if (e.dica) p.push(`<p><b>Macete:</b> ${esc(e.dica)}</p>`);
   return `<div class="exp2${ok ? ' g' : ''}">${p.join('')}</div>`;
 }
-// Componente separado do treino: o "mundo" das imagens de uma pasta, um overlay por cima de tudo.
-// É o único lugar do site com botão de colar, ver ou apagar imagem — nunca aparece junto do treino.
+// Componente separado do treino: o "mundo" das imagens de uma pasta. A própria página vira um
+// visualizador de imagem em tela cheia (estilo galeria do sistema) — tira de miniaturas de um lado,
+// a imagem grande do outro. Nunca aparece junto do treino.
 function imagemOverlay() {
   if (!ST_IMG_PASTA) return '';
   const { materia, tema, nome } = ST_IMG_PASTA;
   const imagens = ST_IMGS_POR_NO.get(tema) || [];
-  const atual = imagens.length ? imagens[imagens.length - 1] : null;
-  const corpoImg = atual
-    ? `<img src="/api/imagem-tema?id=${esc(atual.id)}" alt="${esc(atual.nome)}">`
+  const selecionadaId = ST_IMG_PASTA.selecionadoId && imagens.some(im => im.id === ST_IMG_PASTA.selecionadoId) ? ST_IMG_PASTA.selecionadoId : (imagens.length ? imagens[imagens.length - 1].id : null);
+  const atual = imagens.find(im => im.id === selecionadaId) || null;
+  const miniaturas = imagens.map(im => `<button type="button" class="st-miniatura${im.id === selecionadaId ? ' selected' : ''}" data-st-escolher-imagem data-st-img-id="${esc(im.id)}" title="${esc(im.nome)}"><img src="/api/imagem-tema?id=${esc(im.id)}" alt="${esc(im.nome)}" loading="lazy"></button>`).join('');
+  const palco = atual
+    ? `<img class="st-imagem-grande" src="/api/imagem-tema?id=${esc(atual.id)}" alt="${esc(atual.nome)}">`
     : '<p class="aviso">Nenhuma imagem colada nesta pasta ainda.</p>';
   const acaoApagar = atual ? `<button type="button" class="btn cinza" data-acao="apagar-imagem" data-st-img-id="${esc(atual.id)}">🗑️ Apagar</button>` : '';
-  return `<div class="st-imagem-overlay" data-acao="fechar-imagem-fundo"><div class="card st-imagem-aberta" role="dialog" aria-label="Imagens de ${esc(nome)}">
-    <div class="st-imagem-head"><b>${esc(nome)}${atual ? ' · ' + esc(atual.nome) : ''}</b><div class="acts">
+  return `<div class="st-imagem-overlay" data-acao="fechar-imagem-fundo" role="dialog" aria-label="Imagens de ${esc(nome)}">
+    <header class="st-imagem-head"><b>${esc(nome)}${atual ? ' · ' + esc(atual.nome) : ''}</b><div class="acts">
       <button type="button" class="btn laranja" data-st-add-imagem data-st-materia="${esc(materia)}" data-st-colar-tema="${esc(tema)}">🖼️➕ ${atual ? 'Adicionar outra' : 'Colar imagem'}</button>
       ${acaoApagar}
       <button type="button" class="btn azul" data-acao="fechar-imagem">✕ Fechar</button>
-    </div></div>
-    ${corpoImg}
-  </div></div>`;
+    </div></header>
+    <div class="st-imagem-corpo">
+      ${miniaturas ? `<nav class="st-miniaturas" aria-label="Imagens desta pasta">${miniaturas}</nav>` : ''}
+      <div class="st-imagem-palco">${palco}</div>
+    </div>
+  </div>`;
 }
 function renderStamina(foco) {
   pararCron();
@@ -1864,8 +1870,12 @@ function renderStamina(foco) {
   // A imagem NUNCA substitui o treino: são dois componentes separados. O treino (corpo) sempre
   // renderiza normalmente aqui embaixo; a imagem, quando aberta, vira um overlay próprio por cima
   // de tudo (ver imagemOverlay), sem mexer no estado da pergunta.
+  // A imagem nunca cobre a tela toda (isso incluiria a árvore e o topo) — ela toma só o espaço do
+  // .st-main, exatamente onde as perguntas normalmente aparecem (os "dois componentes" são o treino
+  // de um lado e a galeria de imagens do outro, mas os dois moram dentro da mesma área do corpo).
   let corpo;
-  if (foco === 'carregando') corpo = '<p class="aviso">Carregando…</p>';
+  if (ST_IMG_PASTA) corpo = imagemOverlay();
+  else if (foco === 'carregando') corpo = '<p class="aviso">Carregando…</p>';
   else if (ST.erro) corpo = `<p class="aviso">Não consegui carregar as perguntas (${esc(ST.erro)}).</p>`;
   else if (!ST.total) corpo = `<p class="aviso">${ST.tema === 'erros' ? 'Nenhum erro para revisar. Quando errar uma pergunta, ela aparece aqui.' : ST.tema === 'naocurti' ? 'Nenhuma pergunta marcada como "Não curti" ainda.' : 'Nenhuma pergunta aqui.'}</p>`;
   else if (ST.pos >= ST.fila.length) {
@@ -1891,11 +1901,11 @@ function renderStamina(foco) {
     <aside class="st-sidebar"><h2>Matérias e pastas</h2><p class="hint">Escolha um tema para começar a treinar.</p><div class="st-tree">${renderStTree()}</div></aside>
     <input type="file" accept="image/png,image/jpeg,image/webp,image/gif" id="st-colar-arquivo-input" hidden>
     <main class="st-main"><div class="roadmap-head st-head"><div><span class="eyebrow">STAMINA DIÁRIA</span><h1 style="font-size:25px;margin-top:4px">Treino rápido</h1></div><span class="pill">${seq ? plural(seq, 'dia seguido', 'dias seguidos') : 'meta de 10 por dia'}</span></div>
-    <div class="passos st-progress" role="img" aria-label="Meta de hoje: ${Math.min(hn, META_STAMINA)} de ${META_STAMINA}">${passos}</div>
+    ${ST_IMG_PASTA ? '' : `<div class="passos st-progress" role="img" aria-label="Meta de hoje: ${Math.min(hn, META_STAMINA)} de ${META_STAMINA}">${passos}</div>
     <div class="st-meta st-summary"><span>${meta}</span><span>${sessao}</span></div>
     <div class="sel2 st-filters">${selM}${selT}</div>${tempo}
-    <p class="nota st-status" id="st-aviso" role="status"${ST.aviso ? '' : ' hidden'}>${esc(ST.aviso)}</p>${corpo}</main>
-  </div></div>${imagemOverlay()}`;
+    <p class="nota st-status" id="st-aviso" role="status"${ST.aviso ? '' : ' hidden'}>${esc(ST.aviso)}</p>`}${corpo}</main>
+  </div></div>`;
   const sidebarAtual = el.querySelector('.st-sidebar');
   if (sidebarAtual && scrollSidebar !== null) {
     sidebarAtual.scrollTop = scrollSidebar;
@@ -1936,7 +1946,9 @@ $('v-stamina').addEventListener('click', async ev => {
   // Ícone de imagem na árvore: clico — SEMPRE abre o mundo separado das imagens dessa pasta (com
   // imagem ou vazio, pra poder colar a primeira). Nunca mexe na página do treino.
   const abrirImgBtn = ev.target.closest('[data-st-abrir-imagens]');
-  if (abrirImgBtn) { ev.preventDefault(); ST_IMG_PASTA = { materia: abrirImgBtn.dataset.stMateria, tema: abrirImgBtn.dataset.stColarTema, nome: abrirImgBtn.dataset.stPastaNome }; renderStamina(); return; }
+  if (abrirImgBtn) { ev.preventDefault(); ST_IMG_PASTA = { materia: abrirImgBtn.dataset.stMateria, tema: abrirImgBtn.dataset.stColarTema, nome: abrirImgBtn.dataset.stPastaNome, selecionadoId: null }; renderStamina(); return; }
+  const miniatura = ev.target.closest('[data-st-escolher-imagem]');
+  if (miniatura) { ev.preventDefault(); if (ST_IMG_PASTA) { ST_IMG_PASTA.selecionadoId = miniatura.dataset.stImgId; renderStamina(); } return; }
   const fecharImg = ev.target.closest('[data-acao="fechar-imagem"]');
   if (fecharImg) { ST_IMG_PASTA = null; renderStamina(); return; }
   if (ev.target.classList.contains('st-imagem-overlay')) { ST_IMG_PASTA = null; renderStamina(); return; }
