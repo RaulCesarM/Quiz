@@ -1,1 +1,359 @@
-[]
+[
+  {
+    "id": "fis-0001",
+    "tema": "Cinemática escalar: equações do MRU e MRUV",
+    "enunciado": "Um veículo em movimento retilíneo uniformemente variado (MRUV) parte do repouso e atinge a velocidade de 20 m/s após 5 segundos, mantendo aceleração constante. Qual é o valor dessa aceleração?",
+    "alternativas": [
+      "2 m/s²",
+      "4 m/s²",
+      "5 m/s²",
+      "10 m/s²"
+    ],
+    "gabarito": "B",
+    "explicacao": {
+      "texto": "Na equação da velocidade do MRUV, v = v0 + a·t. Como o veículo parte do repouso, v0 = 0. Substituindo: 20 = 0 + a·5, logo a = 20/5 = 4 m/s². As demais opções surgem de divisões ou leituras incorretas dos mesmos números do enunciado (por exemplo, confundir velocidade com tempo ou inverter a razão).",
+      "exemplos": [
+        "Se o mesmo veículo levasse 10 s para atingir 20 m/s, a aceleração seria 2 m/s².",
+        "Fórmula-chave do MRUV: v = v0 + a·t."
+      ],
+      "dica": "Parte do repouso = v0 igual a zero; a aceleração é sempre a variação de velocidade dividida pelo tempo."
+    },
+    "lote": 1
+  },
+  {
+    "id": "fis-0002",
+    "tema": "Vetores",
+    "enunciado": "Um veículo se desloca sobre uma via descrevendo uma trajetória em que seu deslocamento pode ser representado por grandezas vetoriais, como velocidade e aceleração. A respeito das grandezas vetoriais, é correto afirmar que:",
+    "alternativas": [
+      "Uma grandeza vetorial fica completamente definida apenas por seu módulo (valor numérico), não sendo necessário especificar direção e sentido",
+      "Uma grandeza vetorial é definida por módulo, direção e sentido, sendo a velocidade e a aceleração exemplos típicos de grandezas vetoriais",
+      "Grandezas escalares, como a velocidade, necessitam de direção e sentido para serem completamente definidas",
+      "A soma de dois vetores perpendiculares entre si é sempre igual à soma algébrica simples de seus módulos"
+    ],
+    "gabarito": "B",
+    "explicacao": {
+      "texto": "Uma grandeza vetorial é completamente definida por três elementos: módulo (intensidade/valor numérico), direção (a reta sobre a qual o vetor atua) e sentido (para qual lado da direção o vetor aponta). A velocidade e a aceleração são exemplos clássicos de grandezas vetoriais na Física. Grandezas escalares (como massa, tempo e temperatura) são definidas apenas por um valor numérico, sem necessidade de direção e sentido — e não o contrário, como afirma a alternativa C. A soma de dois vetores perpendiculares não segue a soma algébrica simples, mas sim o Teorema de Pitágoras (resultante = raiz quadrada da soma dos quadrados dos módulos), tornando a alternativa D incorreta.",
+      "exemplos": [
+        "Dizer que um carro se move a '80 km/h para o norte' especifica módulo (80 km/h), direção (norte-sul) e sentido (norte).",
+        "Dois vetores perpendiculares de módulos 3 e 4 resultam em um vetor resultante de módulo 5, pelo Teorema de Pitágoras."
+      ],
+      "dica": "Grandeza vetorial = módulo + direção + sentido; vetores perpendiculares se somam por Pitágoras, não por soma simples."
+    },
+    "lote": 1
+  },
+  {
+    "id": "fis-0003",
+    "tema": "Cinemática escalar: conversão de unidades de velocidade",
+    "enunciado": "Um veículo trafega a uma velocidade de 72 km/h. Convertendo essa velocidade para metros por segundo (m/s), obtém-se:",
+    "alternativas": [
+      "10 m/s",
+      "20 m/s",
+      "72 m/s",
+      "7,2 m/s"
+    ],
+    "gabarito": "B",
+    "explicacao": {
+      "texto": "Para converter de km/h para m/s, divide-se o valor por 3,6 (pois 1 km/h equivale a 1000 m / 3600 s, que é igual a 1/3,6 m/s). Assim, 72 km/h ÷ 3,6 = 20 m/s. As demais alternativas resultam de erros de cálculo na conversão: 10 m/s corresponderia a 36 km/h; 72 m/s seria o valor sem qualquer conversão; e 7,2 m/s resultaria de uma divisão incorreta por 10 em vez de 3,6.",
+      "exemplos": [
+        "O limite de velocidade de 60 km/h em vias urbanas equivale a aproximadamente 16,67 m/s.",
+        "A fórmula geral é: velocidade (m/s) = velocidade (km/h) ÷ 3,6."
+      ],
+      "dica": "Para converter km/h em m/s, sempre divida por 3,6; para o caminho inverso, multiplique por 3,6."
+    },
+    "lote": 1
+  },
+  {
+    "id": "fis-0004",
+    "tema": "Cinemática escalar: velocidade média",
+    "enunciado": "Um motorista percorre uma distância de 240 km em um intervalo de tempo total de 4 horas, incluindo paradas. A velocidade média desenvolvida por esse motorista, considerando o percurso total e o tempo total, foi de:",
+    "alternativas": [
+      "40 km/h",
+      "60 km/h",
+      "120 km/h",
+      "240 km/h"
+    ],
+    "gabarito": "B",
+    "explicacao": {
+      "texto": "A velocidade média é calculada pela razão entre a distância total percorrida e o tempo total gasto no percurso, incluindo eventuais paradas: Vm = distância total / tempo total = 240 km / 4 h = 60 km/h. As demais alternativas resultam de erros de cálculo: 40 km/h seria o resultado de uma divisão incorreta (240/6), 120 km/h corresponderia ao dobro do valor correto (como se o tempo fosse 2h), e 240 km/h ignoraria completamente a divisão pelo tempo.",
+      "exemplos": [
+        "Mesmo que o motorista tenha parado para descansar durante o trajeto, a velocidade média considera o tempo total, incluindo as paradas.",
+        "A velocidade média é diferente da velocidade instantânea, que pode variar a cada momento do percurso."
+      ],
+      "dica": "Velocidade média = distância total ÷ tempo total (sempre considerando o tempo total, inclusive paradas)."
+    },
+    "lote": 1
+  },
+  {
+    "id": "fis-0005",
+    "tema": "Cinemática escalar: frenagem e distância de parada",
+    "enunciado": "Em relação à distância de parada de um veículo, é correto afirmar que ela é composta, basicamente, por:",
+    "alternativas": [
+      "Apenas a distância percorrida durante o tempo de reação do motorista, sem considerar a frenagem propriamente dita",
+      "Apenas a distância percorrida durante a frenagem do veículo, desconsiderando o tempo de reação do motorista",
+      "A soma da distância percorrida durante o tempo de reação do motorista (antes de acionar o freio) com a distância percorrida durante a frenagem efetiva do veículo (após o acionamento do freio)",
+      "Um valor fixo, independentemente da velocidade do veículo ou das condições da via"
+    ],
+    "gabarito": "C",
+    "explicacao": {
+      "texto": "A distância total de parada de um veículo é composta pela soma de duas parcelas: a distância percorrida durante o tempo de reação do motorista (intervalo entre perceber o perigo e efetivamente acionar o freio) e a distância percorrida durante a frenagem propriamente dita (após o acionamento do freio até a parada completa do veículo). Considerar apenas uma das duas parcelas, como nas alternativas A e B, resulta em subestimar a distância real de parada. A distância de parada varia conforme a velocidade do veículo, as condições da via (seca, molhada) e do próprio veículo (pneus, freios), não sendo um valor fixo (alternativa D errada).",
+      "exemplos": [
+        "Quanto maior a velocidade do veículo, maior será tanto a distância percorrida durante a reação quanto durante a frenagem.",
+        "Pista molhada aumenta a distância de frenagem em relação à pista seca, para uma mesma velocidade inicial."
+      ],
+      "dica": "Distância de parada = distância de reação + distância de frenagem (nunca considere apenas uma das duas)."
+    },
+    "lote": 1
+  },
+  {
+    "id": "fis-0006",
+    "tema": "Movimento relativo",
+    "enunciado": "Dois veículos, A e B, trafegam na mesma via, no mesmo sentido, com velocidades constantes de 80 km/h e 60 km/h, respectivamente, em relação ao solo. A velocidade do veículo A em relação ao veículo B é de:",
+    "alternativas": [
+      "140 km/h",
+      "80 km/h",
+      "60 km/h",
+      "20 km/h"
+    ],
+    "gabarito": "D",
+    "explicacao": {
+      "texto": "Em movimentos no mesmo sentido, a velocidade relativa entre dois corpos é dada pela diferença entre suas velocidades em relação ao solo: Vrel = VA - VB = 80 km/h - 60 km/h = 20 km/h. Isso significa que, para um observador no veículo B, o veículo A parece se aproximar (ou se afastar) a 20 km/h. A soma das velocidades (140 km/h, alternativa A) seria usada caso os veículos se movessem em sentidos opostos, não no mesmo sentido. As alternativas B e C apenas repetem as velocidades individuais de cada veículo, sem representar a velocidade relativa entre eles.",
+      "exemplos": [
+        "Se dois carros andam lado a lado na mesma velocidade, a velocidade relativa entre eles é zero.",
+        "Em movimentos de sentidos opostos, a velocidade relativa é a soma dos módulos das velocidades individuais."
+      ],
+      "dica": "Mesmo sentido: velocidade relativa = diferença das velocidades. Sentidos opostos: velocidade relativa = soma das velocidades."
+    },
+    "lote": 1
+  },
+  {
+    "id": "fis-0007",
+    "tema": "Gráficos do movimento",
+    "enunciado": "Em um gráfico da velocidade em função do tempo (v x t) de um veículo em Movimento Retilíneo Uniformemente Variado (MRUV), é correto afirmar que:",
+    "alternativas": [
+      "A curva representada é sempre uma reta horizontal, independentemente do valor da aceleração",
+      "A área sob a curva, entre dois instantes de tempo, corresponde ao deslocamento do veículo nesse intervalo",
+      "A inclinação (coeficiente angular) da reta no gráfico v x t não possui qualquer significado físico relevante",
+      "O gráfico v x t de um MRUV é sempre uma curva parabólica, nunca uma reta"
+    ],
+    "gabarito": "B",
+    "explicacao": {
+      "texto": "No gráfico velocidade x tempo (v x t), a área sob a curva, entre dois instantes de tempo, corresponde ao deslocamento do móvel nesse intervalo — esse é um dos principais usos desse tipo de gráfico. No MRUV, o gráfico v x t é representado por uma reta inclinada (não horizontal), já que a velocidade varia uniformemente com o tempo, tornando a alternativa A incorreta (reta horizontal representaria velocidade constante, isto é, MRU). A inclinação (coeficiente angular) da reta no gráfico v x t representa justamente a aceleração do movimento, tendo, portanto, significado físico relevante (alternativa C errada). O gráfico v x t de um MRUV é uma reta, e não uma parábola — a parábola aparece no gráfico de posição x tempo (s x t) do MRUV (alternativa D errada).",
+      "exemplos": [
+        "Calcular a área de um trapézio formado sob a reta do gráfico v x t é uma forma prática de obter o deslocamento no MRUV.",
+        "Uma reta mais inclinada no gráfico v x t indica uma aceleração maior."
+      ],
+      "dica": "Gráfico v x t: área sob a curva = deslocamento; inclinação da reta = aceleração (no MRUV, a reta é inclinada, não horizontal nem parabólica)."
+    },
+    "lote": 1
+  },
+  {
+    "id": "fis-0008",
+    "tema": "Queda livre",
+    "enunciado": "A respeito da queda livre de um corpo, desprezando-se a resistência do ar, é correto afirmar que:",
+    "alternativas": [
+      "Corpos de massas diferentes, abandonados da mesma altura e no mesmo instante, atingem o solo em tempos diferentes, pois o corpo mais pesado cai mais rápido",
+      "A aceleração da gravidade atua sobre o corpo em queda livre, fazendo com que sua velocidade aumente uniformemente com o tempo, independentemente da massa do corpo",
+      "Na queda livre, a velocidade do corpo permanece constante durante toda a queda",
+      "A queda livre é um exemplo de Movimento Retilíneo Uniforme (MRU), e não de Movimento Retilíneo Uniformemente Variado (MRUV)"
+    ],
+    "gabarito": "B",
+    "explicacao": {
+      "texto": "Na queda livre, desprezada a resistência do ar, a aceleração da gravidade (aproximadamente 9,8 m/s² ou, por simplificação, 10 m/s²) atua igualmente sobre todos os corpos, independentemente de sua massa, fazendo com que a velocidade aumente uniformemente com o tempo — trata-se, portanto, de um Movimento Retilíneo Uniformemente Variado (MRUV), e não de um MRU, o que torna a alternativa D incorreta. Desprezada a resistência do ar, corpos de massas diferentes abandonados da mesma altura e no mesmo instante atingem o solo ao mesmo tempo, contrariando a intuição comum expressa na alternativa A. A velocidade não permanece constante durante a queda livre, pois há aceleração constante atuando sobre o corpo, o que invalida a alternativa C.",
+      "exemplos": [
+        "Uma pena e uma bola de ferro, em ambiente de vácuo, caem exatamente ao mesmo tempo quando soltas da mesma altura.",
+        "A velocidade de um corpo em queda livre aumenta aproximadamente 10 m/s a cada segundo transcorrido."
+      ],
+      "dica": "Queda livre (sem ar) = MRUV com aceleração igual para todos os corpos, independente da massa."
+    },
+    "lote": 1
+  },
+  {
+    "id": "fis-0009",
+    "tema": "Lançamentos",
+    "enunciado": "Em relação ao lançamento horizontal de um projétil (desprezada a resistência do ar), é correto afirmar que:",
+    "alternativas": [
+      "O movimento do projétil pode ser decomposto em dois movimentos independentes: um horizontal, uniforme, e outro vertical, uniformemente variado (queda livre)",
+      "A componente horizontal da velocidade do projétil aumenta continuamente durante todo o trajeto, devido à ação da gravidade",
+      "A componente vertical da velocidade permanece constante durante toda a trajetória do projétil",
+      "O tempo total de queda do projétil lançado horizontalmente depende exclusivamente da velocidade horizontal de lançamento"
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "No lançamento horizontal, o movimento do projétil pode ser decomposto em dois movimentos independentes entre si: um movimento horizontal, com velocidade constante (MRU), já que não há força atuando nessa direção (desprezado o ar); e um movimento vertical, uniformemente variado (MRUV), equivalente a uma queda livre, devido à ação da gravidade. A componente horizontal da velocidade permanece constante, e não aumenta, pois não há aceleração nessa direção (alternativa B errada). A componente vertical da velocidade, ao contrário, aumenta continuamente devido à gravidade, não permanecendo constante (alternativa C errada). O tempo de queda do projétil depende exclusivamente da altura de lançamento e da aceleração da gravidade, e não da velocidade horizontal (alternativa D errada).",
+      "exemplos": [
+        "Uma bola lançada horizontalmente de uma mesa realiza, simultaneamente, um MRU na horizontal e uma queda livre na vertical.",
+        "Dois projéteis lançados da mesma altura, um apenas solto e outro lançado horizontalmente, atingem o solo ao mesmo tempo, embora percorram distâncias horizontais diferentes."
+      ],
+      "dica": "Lançamento horizontal = MRU (horizontal, velocidade constante) + MRUV (vertical, queda livre) — movimentos independentes."
+    },
+    "lote": 1
+  },
+  {
+    "id": "fis-0010",
+    "tema": "Movimento circular",
+    "enunciado": "Em relação ao Movimento Circular Uniforme (MCU), é correto afirmar que:",
+    "alternativas": [
+      "O módulo da velocidade escalar do corpo permanece constante, mas a direção do vetor velocidade varia continuamente, o que gera uma aceleração centrípeta direcionada para o centro da trajetória",
+      "No MCU, não existe qualquer tipo de aceleração atuando sobre o corpo, já que a velocidade escalar é constante",
+      "A aceleração centrípeta, no MCU, é direcionada sempre no mesmo sentido do movimento do corpo",
+      "A frequência e o período de um movimento circular são grandezas diretamente proporcionais entre si"
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "No Movimento Circular Uniforme (MCU), o módulo da velocidade escalar permanece constante, mas sua direção varia continuamente, já que o corpo percorre uma trajetória circular. Essa variação na direção da velocidade gera uma aceleração, chamada aceleração centrípeta, sempre direcionada para o centro da trajetória circular. Afirmar que não há aceleração no MCU está incorreto, justamente por essa variação de direção da velocidade (alternativa B errada). A aceleração centrípeta é perpendicular à velocidade (direcionada ao centro), e não no mesmo sentido do movimento (alternativa C errada). Frequência e período são grandezas inversamente proporcionais (uma é o inverso da outra: T = 1/f), e não diretamente proporcionais (alternativa D errada).",
+      "exemplos": [
+        "Um carro fazendo uma curva com velocidade escalar constante está sujeito a uma aceleração centrípeta, voltada para o centro da curva.",
+        "Se o período de rotação de uma roda é de 2 segundos, sua frequência é de 0,5 rotações por segundo (f = 1/T)."
+      ],
+      "dica": "MCU: velocidade escalar constante, mas direção varia → aceleração centrípeta (para o centro); frequência e período são inversos."
+    },
+    "lote": 1
+  },
+  {
+    "id": "fis-0011",
+    "tema": "Leis de Newton",
+    "enunciado": "Em relação às Leis de Newton, é correto afirmar que a Primeira Lei de Newton (Lei da Inércia) estabelece que:",
+    "alternativas": [
+      "A força resultante sobre um corpo é sempre proporcional à sua massa e à aceleração adquirida",
+      "Para toda ação, existe uma reação de mesma intensidade, mesma direção e sentido oposto",
+      "Um corpo tende a permanecer em seu estado de repouso ou de movimento retilíneo uniforme, a menos que uma força resultante externa atue sobre ele",
+      "A força peso de um corpo é sempre igual à força normal exercida pela superfície sobre ele"
+    ],
+    "gabarito": "C",
+    "explicacao": {
+      "texto": "A Primeira Lei de Newton, conhecida como Lei da Inércia, estabelece que um corpo tende a permanecer em seu estado de repouso ou de movimento retilíneo uniforme, a menos que uma força resultante externa atue sobre ele, alterando esse estado. A relação entre força resultante, massa e aceleração (F = m.a) é o conteúdo da Segunda Lei de Newton, não da Primeira (alternativa A errada). O princípio da ação e reação é o conteúdo da Terceira Lei de Newton (alternativa B errada). A igualdade entre peso e normal não é uma lei geral, mas uma situação específica (por exemplo, corpo em repouso sobre superfície horizontal, sem outras forças), não correspondendo a nenhuma das Leis de Newton diretamente (alternativa D errada).",
+      "exemplos": [
+        "Um objeto parado sobre uma mesa permanece em repouso até que uma força seja aplicada sobre ele.",
+        "Um passageiro de ônibus é 'jogado para frente' quando o veículo freia bruscamente, devido à sua inércia de continuar em movimento."
+      ],
+      "dica": "1ª Lei = Inércia (tendência a manter o estado); 2ª Lei = F=ma; 3ª Lei = Ação e Reação."
+    },
+    "lote": 1
+  },
+  {
+    "id": "fis-0012",
+    "tema": "Atrito",
+    "enunciado": "Em relação à força de atrito, é correto afirmar que:",
+    "alternativas": [
+      "A força de atrito estático máxima é sempre menor que a força de atrito cinético, para as mesmas superfícies em contato",
+      "A força de atrito sempre tem o mesmo sentido do movimento do corpo, favorecendo seu deslocamento",
+      "A força de atrito estático é a força que se opõe à tendência de movimento relativo entre duas superfícies em contato, antes de o corpo efetivamente se mover",
+      "A intensidade da força de atrito independe completamente da natureza das superfícies em contato"
+    ],
+    "gabarito": "C",
+    "explicacao": {
+      "texto": "A força de atrito estático é aquela que se opõe à tendência de movimento relativo entre duas superfícies em contato, atuando enquanto o corpo ainda não iniciou efetivamente seu deslocamento. Em geral, a força de atrito estático máxima é maior ou igual à força de atrito cinético para as mesmas superfícies, e não menor, como afirma a alternativa A. A força de atrito, em regra, se opõe ao movimento (ou à tendência de movimento) do corpo, e não o favorece, contrariando a alternativa B. A intensidade da força de atrito depende diretamente da natureza das superfícies em contato (rugosidade, material), por meio do coeficiente de atrito, o que invalida a alternativa D.",
+      "exemplos": [
+        "É mais difícil iniciar o movimento de um móvel pesado (atrito estático) do que mantê-lo já em movimento (atrito cinético).",
+        "Pneus com maior aderência ao solo apresentam maior coeficiente de atrito, o que depende da natureza das superfícies envolvidas."
+      ],
+      "dica": "Atrito estático = antes do movimento (tendência); atrito cinético = durante o movimento; estático máximo ≥ cinético, em geral."
+    },
+    "lote": 1
+  },
+  {
+    "id": "fis-0013",
+    "tema": "Atrito e plano inclinado",
+    "enunciado": "Um bloco encontra-se em repouso sobre um plano inclinado, sem deslizar, devido à existência de atrito entre o bloco e a superfície. Nessa situação, é correto afirmar que:",
+    "alternativas": [
+      "A força de atrito estático, nesse caso, deve equilibrar a componente do peso do bloco paralela ao plano inclinado, impedindo seu deslizamento",
+      "Não existe qualquer componente do peso do bloco na direção paralela ao plano inclinado",
+      "A força normal, nesse caso, é sempre igual ao peso total do bloco, independentemente da inclinação do plano",
+      "Quanto maior o ângulo de inclinação do plano, menor será a componente do peso que tende a fazer o bloco deslizar"
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "Em um plano inclinado, o peso do bloco pode ser decomposto em duas componentes: uma perpendicular ao plano (equilibrada pela força normal) e outra paralela ao plano (que tende a fazer o bloco deslizar). Para que o bloco permaneça em repouso sem deslizar, a força de atrito estático deve equilibrar exatamente essa componente paralela do peso. Afirmar que não existe componente do peso paralela ao plano está incorreto, pois é justamente essa componente que gera a tendência de deslizamento (alternativa B errada). A força normal, em um plano inclinado, é igual à componente perpendicular do peso, e não ao peso total do bloco, exceto no caso específico de plano horizontal (alternativa C errada). Quanto maior o ângulo de inclinação, maior (e não menor) é a componente do peso paralela ao plano, o que aumenta a tendência de deslizamento (alternativa D errada).",
+      "exemplos": [
+        "Um caminhão estacionado em uma rampa depende do atrito entre os pneus e o freio de estacionamento para não deslizar.",
+        "Quanto mais inclinada for uma rampa, maior a tendência de objetos sobre ela escorregarem, exigindo maior força de atrito para mantê-los parados."
+      ],
+      "dica": "No plano inclinado: componente paralela do peso tende a deslizar; atrito estático se opõe a ela; normal equilibra a componente perpendicular."
+    },
+    "lote": 1
+  },
+  {
+    "id": "fis-0014",
+    "tema": "Quantidade de movimento",
+    "enunciado": "Em relação ao conceito de quantidade de movimento (momento linear) de um corpo, é correto afirmar que:",
+    "alternativas": [
+      "A quantidade de movimento é uma grandeza escalar, calculada exclusivamente pela multiplicação da massa pela aceleração do corpo",
+      "A quantidade de movimento é uma grandeza vetorial, definida pelo produto da massa do corpo por sua velocidade, possuindo a mesma direção e sentido da velocidade",
+      "Em um sistema isolado, sem a ação de forças externas, a quantidade de movimento total do sistema não se conserva",
+      "A quantidade de movimento de um corpo em repouso é sempre igual à sua massa"
+    ],
+    "gabarito": "B",
+    "explicacao": {
+      "texto": "A quantidade de movimento (ou momento linear) é uma grandeza vetorial, definida como o produto da massa do corpo por sua velocidade (p = m.v), possuindo a mesma direção e sentido do vetor velocidade. Não se trata de uma grandeza escalar nem do produto de massa por aceleração — essa última relação (F=m.a) está associada à força, não ao momento linear (alternativa A errada). Em um sistema isolado (sem forças externas resultantes), a quantidade de movimento total se conserva, conforme o Princípio da Conservação da Quantidade de Movimento, contrariando a alternativa C. A quantidade de movimento de um corpo em repouso (velocidade zero) é sempre igual a zero, e não igual à sua massa (alternativa D errada).",
+      "exemplos": [
+        "Em uma colisão entre dois carros, a soma das quantidades de movimento antes e depois do choque se conserva, caso o sistema seja considerado isolado.",
+        "Um corpo de maior massa, à mesma velocidade, possui maior quantidade de movimento que um corpo de menor massa."
+      ],
+      "dica": "Quantidade de movimento (p = m.v): grandeza vetorial; conserva-se em sistemas isolados; corpo em repouso tem p = 0."
+    },
+    "lote": 1
+  },
+  {
+    "id": "fis-0015",
+    "tema": "Colisões",
+    "enunciado": "Em relação aos tipos de colisões estudados na Física, é correto afirmar que:",
+    "alternativas": [
+      "Em uma colisão perfeitamente elástica, a energia cinética total do sistema se conserva, além da quantidade de movimento",
+      "Em uma colisão perfeitamente inelástica, os corpos envolvidos sempre se separam após o choque, mantendo velocidades diferentes",
+      "A quantidade de movimento do sistema não se conserva em nenhum tipo de colisão, seja ela elástica ou inelástica",
+      "Em qualquer tipo de colisão, a energia cinética total do sistema permanece constante antes e depois do choque"
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "Em uma colisão perfeitamente elástica, tanto a quantidade de movimento quanto a energia cinética total do sistema se conservam antes e depois do choque. Já em uma colisão perfeitamente inelástica, os corpos permanecem unidos após a colisão, movendo-se com a mesma velocidade final, e não se separam mantendo velocidades diferentes, como afirma a alternativa B. A quantidade de movimento de um sistema isolado se conserva em qualquer tipo de colisão (elástica, inelástica ou parcialmente elástica), desde que não haja forças externas resultantes atuando sobre o sistema, contrariando a alternativa C. A energia cinética, por sua vez, só se conserva integralmente nas colisões perfeitamente elásticas, havendo perda de energia cinética (geralmente convertida em calor, deformação ou som) nas colisões inelásticas, o que torna a alternativa D incorreta.",
+      "exemplos": [
+        "A colisão entre bolas de bilhar se aproxima de uma colisão elástica, com pouca perda de energia cinética.",
+        "Quando dois veículos colidem e permanecem grudados após o choque, trata-se de uma colisão perfeitamente inelástica."
+      ],
+      "dica": "Elástica: conserva momento E energia cinética; inelástica: conserva só o momento, corpos ficam juntos após colisão perfeita."
+    },
+    "lote": 1
+  },
+  {
+    "id": "fis-0016",
+    "tema": "Energia",
+    "enunciado": "Em relação aos conceitos de energia cinética e energia potencial gravitacional, é correto afirmar que:",
+    "alternativas": [
+      "A energia cinética de um corpo depende exclusivamente de sua massa, não sendo influenciada pela velocidade",
+      "A energia potencial gravitacional de um corpo aumenta à medida que sua altura em relação a um referencial diminui",
+      "A energia cinética de um corpo é diretamente proporcional ao quadrado de sua velocidade, para uma mesma massa",
+      "A energia mecânica total de um sistema, na presença de forças dissipativas como o atrito, permanece sempre constante"
+    ],
+    "gabarito": "C",
+    "explicacao": {
+      "texto": "A energia cinética de um corpo é dada pela fórmula Ec = (m.v²)/2, sendo, portanto, diretamente proporcional ao quadrado de sua velocidade, para uma mesma massa — ou seja, se a velocidade dobra, a energia cinética quadruplica. A energia cinética depende tanto da massa quanto da velocidade do corpo, não sendo determinada exclusivamente pela massa (alternativa A errada). A energia potencial gravitacional aumenta à medida que a altura do corpo em relação a um referencial aumenta, e não diminui, como afirma a alternativa B. Na presença de forças dissipativas, como o atrito, parte da energia mecânica é convertida em outras formas de energia (como calor), de modo que a energia mecânica total do sistema não se conserva, contrariando a alternativa D.",
+      "exemplos": [
+        "Se a velocidade de um carro dobra, sua energia cinética fica 4 vezes maior, exigindo maior distância para freá-lo.",
+        "Um objeto erguido a uma altura maior possui maior energia potencial gravitacional em relação ao solo."
+      ],
+      "dica": "Ec = m.v²/2 (proporcional ao quadrado da velocidade); energia mecânica só se conserva na ausência de forças dissipativas como o atrito."
+    },
+    "lote": 1
+  },
+  {
+    "id": "fis-0017",
+    "tema": "Trabalho e potência",
+    "enunciado": "Em relação aos conceitos físicos de trabalho e potência, é correto afirmar que:",
+    "alternativas": [
+      "O trabalho realizado por uma força é uma grandeza vetorial, sempre na mesma direção da força aplicada",
+      "A potência mede a rapidez com que um trabalho é realizado, sendo definida como a razão entre o trabalho realizado e o intervalo de tempo gasto para realizá-lo",
+      "Uma força perpendicular ao deslocamento de um corpo realiza o máximo trabalho possível sobre ele",
+      "O trabalho realizado por uma força é medido, no Sistema Internacional, em watts (W)"
+    ],
+    "gabarito": "B",
+    "explicacao": {
+      "texto": "A potência mede a rapidez com que um trabalho é realizado, sendo definida como a razão entre o trabalho realizado por uma força e o intervalo de tempo gasto para realizá-lo (P = W/Δt), medida no Sistema Internacional em watts (W). O trabalho, ao contrário do afirmado na alternativa A, é uma grandeza escalar, resultante do produto escalar entre força e deslocamento, não sendo vetorial. Uma força perpendicular ao deslocamento realiza trabalho nulo, e não o máximo trabalho possível, pois o trabalho depende do cosseno do ângulo entre força e deslocamento, sendo zero quando esse ângulo é 90° (alternativa C errada). O trabalho é medido, no Sistema Internacional, em joules (J), e não em watts, que é a unidade de potência (alternativa D errada).",
+      "exemplos": [
+        "Carregar uma mala na horizontal enquanto ela é sustentada verticalmente (força perpendicular ao deslocamento) não realiza trabalho sobre ela nessa direção.",
+        "Dois motores que realizam o mesmo trabalho, mas um em menos tempo que o outro, possuem potências diferentes, sendo mais potente o que realiza o trabalho mais rapidamente."
+      ],
+      "dica": "Trabalho (J) = grandeza escalar; Potência (W) = trabalho/tempo; força perpendicular ao deslocamento realiza trabalho nulo."
+    },
+    "lote": 1
+  }
+]

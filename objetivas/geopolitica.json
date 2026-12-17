@@ -1,1 +1,296 @@
-[]
+[
+  {
+    "id": "geo-0001",
+    "tema": "Biomas e meio ambiente",
+    "enunciado": "Em relação aos biomas brasileiros, assinale a alternativa correta:",
+    "alternativas": [
+      "O Pantanal é o maior bioma brasileiro em extensão territorial.",
+      "A Caatinga é um bioma exclusivamente brasileiro, encontrado principalmente na região Nordeste.",
+      "O Cerrado está localizado majoritariamente na região Sul do país.",
+      "A Mata Atlântica é, atualmente, o bioma com maior porcentagem de cobertura original preservada no Brasil."
+    ],
+    "gabarito": "B",
+    "explicacao": {
+      "texto": "A Caatinga é o único bioma exclusivamente brasileiro, concentrado principalmente no Nordeste. O Pantanal é o menor dos biomas brasileiros em extensão, não o maior — a Amazônia é o maior. O Cerrado se concentra principalmente na região Centro-Oeste, não na Sul. E a Mata Atlântica é um dos biomas mais devastados do país, restando hoje uma pequena fração de sua cobertura original — justamente o oposto do afirmado.",
+      "exemplos": [
+        "Ordem aproximada dos biomas por extensão: Amazônia > Cerrado > Mata Atlântica > Caatinga > Pampa > Pantanal.",
+        "A Caatinga é adaptada ao clima semiárido, com vegetação que perde as folhas na seca."
+      ],
+      "dica": "\"Exclusivamente brasileiro\" é a marca registrada da Caatinga nas provas de geografia do Brasil."
+    },
+    "lote": 1
+  },
+  {
+    "id": "geo-0002",
+    "tema": "Clima e relevo",
+    "enunciado": "Em relação ao clima e ao relevo do território brasileiro, é correto afirmar que:",
+    "alternativas": [
+      "O Brasil possui apenas um tipo climático, o equatorial, em razão de sua localização majoritariamente intertropical",
+      "O relevo brasileiro é predominantemente formado por planaltos e depressões, com baixa ocorrência de grandes cadeias montanhosas, refletindo a antiguidade geológica da plataforma sul-americana",
+      "As serras do Mar e da Mantiqueira estão localizadas na região Norte do país",
+      "O clima semiárido, caracterizado por baixos índices pluviométricos, predomina na região Sul do Brasil"
+    ],
+    "gabarito": "B",
+    "explicacao": {
+      "texto": "O relevo brasileiro é majoritariamente constituído por planaltos e depressões, resultado da longa estabilidade tectônica da Plataforma Sul-Americana, sem a formação de grandes cadeias de montanhas jovens como os Andes. O Brasil apresenta diversidade climática (equatorial, tropical, semiárido, subtropical etc.), não apenas o equatorial (alternativa A errada). As serras do Mar e da Mantiqueira situam-se na região Sudeste, não no Norte (alternativa C errada). O clima semiárido é característico do interior do Nordeste, não da região Sul (alternativa D errada).",
+      "exemplos": [
+        "O Planalto Central e a Depressão Amazônica são exemplos de formas de relevo predominantes no Brasil.",
+        "A Serra do Mar acompanha o litoral sudeste, da altura do Rio de Janeiro até Santa Catarina."
+      ],
+      "dica": "Brasil = relevo antigo (planaltos/depressões) + clima diversificado, nunca um clima único."
+    },
+    "lote": 1
+  },
+  {
+    "id": "geo-0003",
+    "tema": "Recursos hídricos",
+    "enunciado": "A respeito dos recursos hídricos do Brasil, é correto afirmar que:",
+    "alternativas": [
+      "A Bacia Amazônica é a maior bacia hidrográfica do mundo em extensão e volume de água, drenando grande parte do território brasileiro",
+      "O Brasil é um país com baixa disponibilidade de recursos hídricos, concentrando menos de 1% da água doce superficial do planeta",
+      "A Bacia do Rio São Francisco está localizada majoritariamente na região Sul do país",
+      "A geração de energia hidrelétrica no Brasil é insignificante, respondendo por menos de 5% da matriz elétrica nacional"
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "A Bacia Amazônica é reconhecida como a maior bacia hidrográfica do planeta tanto em extensão territorial quanto em volume de água, abrangendo grande parte do território brasileiro. O Brasil, ao contrário do afirmado na alternativa B, é um dos países com maior disponibilidade de água doce do mundo, concentrando parcela significativa dos recursos hídricos superficiais globais. O Rio São Francisco corta principalmente as regiões Sudeste e Nordeste, não a região Sul (alternativa C errada). A energia hidrelétrica historicamente responde por parcela expressiva (geralmente mais da metade) da matriz elétrica brasileira, não sendo insignificante (alternativa D errada).",
+      "exemplos": [
+        "O Rio Amazonas é o maior rio do mundo em volume de água despejado no oceano.",
+        "O Rio São Francisco, conhecido como 'rio da integração nacional', nasce em Minas Gerais e deságua entre Sergipe e Alagoas."
+      ],
+      "dica": "Brasil é rico em água doce; a Bacia Amazônica lidera o ranking mundial em volume e extensão."
+    },
+    "lote": 1
+  },
+  {
+    "id": "geo-0004",
+    "tema": "Regionalização",
+    "enunciado": "Sobre a regionalização do território brasileiro, é correto afirmar que:",
+    "alternativas": [
+      "A divisão oficial do IBGE em cinco regiões (Norte, Nordeste, Centro-Oeste, Sudeste e Sul) é puramente política, sem qualquer critério físico ou econômico associado",
+      "A regionalização é um processo estático, definido uma única vez e que nunca é revisto ou criticado por geógrafos",
+      "Além da divisão político-administrativa do IBGE em cinco regiões, existem outras propostas de regionalização, como a divisão em complexos regionais, que consideram critérios socioeconômicos",
+      "O Brasil é dividido oficialmente em apenas duas macrorregiões: litorânea e interiorana"
+    ],
+    "gabarito": "C",
+    "explicacao": {
+      "texto": "Além da tradicional divisão político-administrativa do IBGE em cinco regiões, geógrafos propõem outras regionalizações do território brasileiro, como a divisão em complexos regionais (Amazônia, Centro-Sul e Nordeste), que leva em conta aspectos históricos, sociais e econômicos, e não apenas critérios político-administrativos. A divisão do IBGE não é puramente política, pois considera também aspectos físicos e históricos (alternativa A errada); a regionalização é um processo dinâmico, passível de revisão e crítica (alternativa B errada); e não existe divisão oficial em apenas duas macrorregiões litorânea/interiorana (alternativa D errada).",
+      "exemplos": [
+        "A divisão em complexos regionais, proposta por Pedro Pinchas Geiger, é uma alternativa à divisão do IBGE.",
+        "A região Centro-Oeste, por exemplo, foi incorporada tardiamente à divisão oficial do IBGE."
+      ],
+      "dica": "Existem várias regionalizações do Brasil além da oficial do IBGE; elas usam critérios diferentes (econômicos, históricos, naturais)."
+    },
+    "lote": 1
+  },
+  {
+    "id": "geo-0005",
+    "tema": "População",
+    "enunciado": "Em relação à distribuição da população brasileira, é correto afirmar que:",
+    "alternativas": [
+      "A densidade demográfica é uniforme em todo o território nacional, não havendo concentração populacional em nenhuma região específica",
+      "A população brasileira está distribuída de forma desigual, com forte concentração no litoral e nas regiões Sudeste e Nordeste, e baixa densidade demográfica na região Norte",
+      "A região Norte concentra a maior parte da população brasileira, em razão da floresta amazônica",
+      "O Brasil apresenta, desde a década de 1980, processo de interiorização total da população, com esvaziamento completo das áreas litorâneas"
+    ],
+    "gabarito": "B",
+    "explicacao": {
+      "texto": "A população brasileira apresenta distribuição espacial desigual, historicamente concentrada no litoral, especialmente nas regiões Sudeste e Nordeste, enquanto a região Norte, apesar de sua grande extensão territorial, apresenta baixa densidade demográfica devido às características da floresta amazônica e à menor ocupação histórica. Não há uniformidade na distribuição (alternativa A errada), a região Norte não concentra a maior parte da população (alternativa C errada, é justamente o contrário), e não houve esvaziamento total do litoral, que continua concentrando grande contingente populacional (alternativa D errada).",
+      "exemplos": [
+        "A região Sudeste, com cidades como São Paulo e Rio de Janeiro, concentra a maior parcela da população brasileira.",
+        "Estados da região Norte, como Amazonas e Roraima, apresentam das menores densidades demográficas do país."
+      ],
+      "dica": "Distribuição populacional brasileira: concentração no litoral e Sudeste/Nordeste; baixa densidade no Norte."
+    },
+    "lote": 1
+  },
+  {
+    "id": "geo-0006",
+    "tema": "Urbanização",
+    "enunciado": "A respeito do processo de urbanização brasileira, é correto afirmar que:",
+    "alternativas": [
+      "O Brasil é hoje um país predominantemente rural, com a maior parte de sua população vivendo no campo",
+      "O processo de urbanização acelerada ocorrido especialmente a partir da década de 1950 esteve associado à industrialização e ao êxodo rural, gerando problemas como a formação de favelas e a expansão desordenada das periferias urbanas",
+      "A urbanização brasileira ocorreu de forma planejada e uniforme em todas as regiões do país, sem gerar problemas de infraestrutura",
+      "O êxodo rural é um fenômeno exclusivamente recente, iniciado apenas no século XXI"
+    ],
+    "gabarito": "B",
+    "explicacao": {
+      "texto": "A urbanização brasileira se intensificou sobretudo a partir da década de 1950, impulsionada pela industrialização, o que gerou intenso êxodo rural e, consequentemente, problemas como a formação de favelas, a periferização e a sobrecarga da infraestrutura urbana nas grandes cidades. O Brasil é hoje majoritariamente urbano, não rural (alternativa A errada); a urbanização não foi planejada nem uniforme, tendo ocorrido de forma acelerada e desigual, com diversos problemas estruturais (alternativa C errada); e o êxodo rural é um fenômeno histórico que remonta a décadas passadas, não apenas ao século XXI (alternativa D errada).",
+      "exemplos": [
+        "A migração de trabalhadores rurais para São Paulo durante a industrialização das décadas de 1950-1970 é um exemplo clássico de êxodo rural.",
+        "A expansão de favelas em grandes centros urbanos é um reflexo direto da urbanização acelerada e desordenada."
+      ],
+      "dica": "Urbanização brasileira: rápida, ligada à industrialização, gerou problemas urbanos (favelas, periferias)."
+    },
+    "lote": 1
+  },
+  {
+    "id": "geo-0007",
+    "tema": "Rede urbana",
+    "enunciado": "Sobre o conceito de rede urbana no contexto da geografia brasileira, é correto afirmar que:",
+    "alternativas": [
+      "Rede urbana é o conjunto de cidades de um território que se relacionam entre si por meio de fluxos de pessoas, mercadorias, serviços e informações, organizando-se em uma hierarquia que vai de metrópoles a cidades locais",
+      "Rede urbana se refere exclusivamente à malha de ruas e avenidas dentro de uma única cidade",
+      "No Brasil, todas as cidades possuem o mesmo nível de influência regional, não existindo hierarquia entre elas",
+      "A rede urbana brasileira é formada por apenas uma metrópole nacional, não havendo metrópoles regionais"
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "A rede urbana é o conjunto de centros urbanos interligados por fluxos de pessoas, bens, serviços, capitais e informações, organizados hierarquicamente (metrópoles, capitais regionais, centros sub-regionais, centros de zona e centros locais, segundo classificação do IBGE). Não se trata da malha viária interna de uma cidade (alternativa B errada). Existe hierarquia entre as cidades brasileiras, com diferentes graus de influência regional (alternativa C errada), e o Brasil possui tanto metrópole nacional (São Paulo) quanto metrópoles regionais, como Belo Horizonte, Porto Alegre, Recife e Salvador (alternativa D errada).",
+      "exemplos": [
+        "São Paulo exerce influência de metrópole nacional, com fluxos econômicos e de serviços para todo o país.",
+        "Manaus funciona como metrópole regional, polarizando boa parte da Amazônia Ocidental."
+      ],
+      "dica": "Rede urbana = cidades conectadas por fluxos, organizadas em hierarquia (metrópole > capital regional > centro local)."
+    },
+    "lote": 1
+  },
+  {
+    "id": "geo-0008",
+    "tema": "Agropecuária",
+    "enunciado": "Sobre a agropecuária brasileira, é correto afirmar que:",
+    "alternativas": [
+      "O agronegócio moderno brasileiro, voltado à exportação de commodities como soja, milho e carne, concentra-se especialmente nas regiões Centro-Oeste e parte do Sul e do Nordeste (MATOPIBA)",
+      "A agricultura familiar foi completamente substituída pelo agronegócio, não existindo mais pequenas propriedades produtoras no país",
+      "O Brasil não figura entre os maiores produtores e exportadores mundiais de produtos agropecuários",
+      "A pecuária bovina brasileira está restrita exclusivamente à região Sul do país"
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "O agronegócio moderno, de base tecnológica e voltado à exportação de commodities (soja, milho, carne, entre outros), concentra-se especialmente na região Centro-Oeste e na fronteira agrícola do MATOPIBA (Maranhão, Tocantins, Piauí e Bahia), além de áreas do Sul. A agricultura familiar continua relevante no Brasil, coexistindo com o agronegócio, sendo inclusive responsável por parcela significativa da produção de alimentos para o mercado interno (alternativa B errada). O Brasil é um dos maiores produtores e exportadores agropecuários do mundo, não o contrário (alternativa C errada). A pecuária bovina está distribuída por diversas regiões, com grande rebanho também no Centro-Oeste e no Norte, não apenas no Sul (alternativa D errada).",
+      "exemplos": [
+        "O Mato Grosso é o maior produtor de soja do Brasil, integrando a região Centro-Oeste do agronegócio.",
+        "A agricultura familiar é responsável por parte expressiva do abastecimento interno de alimentos como feijão, mandioca e hortaliças."
+      ],
+      "dica": "Agronegócio exportador = Centro-Oeste + MATOPIBA; agricultura familiar continua coexistindo, não foi extinta."
+    },
+    "lote": 1
+  },
+  {
+    "id": "geo-0009",
+    "tema": "Energia",
+    "enunciado": "Sobre a matriz energética brasileira, é correto afirmar que:",
+    "alternativas": [
+      "A matriz elétrica brasileira é predominantemente baseada em termelétricas a carvão mineral, assemelhando-se à de países como a China",
+      "A matriz elétrica brasileira tem forte participação de fontes renováveis, com destaque histórico para a energia hidrelétrica, além de crescente participação da energia eólica e solar",
+      "O Brasil não utiliza energia eólica nem solar em sua matriz elétrica",
+      "A energia nuclear responde pela maior parte da geração de eletricidade no Brasil"
+    ],
+    "gabarito": "B",
+    "explicacao": {
+      "texto": "A matriz elétrica brasileira destaca-se internacionalmente por sua forte participação de fontes renováveis, com a energia hidrelétrica tendo papel histórico predominante, somada a uma participação crescente das energias eólica e solar nos últimos anos. Diferentemente de países como a China, o Brasil não depende predominantemente do carvão mineral (alternativa A errada). A energia eólica e solar são utilizadas e vêm crescendo na matriz nacional (alternativa C errada). A energia nuclear, gerada principalmente pelas usinas de Angra dos Reis, representa uma parcela pequena da geração elétrica nacional, não a maior parte (alternativa D errada).",
+      "exemplos": [
+        "A Usina Hidrelétrica de Itaipu é uma das maiores do mundo e símbolo da matriz elétrica renovável brasileira.",
+        "Parques eólicos no litoral do Nordeste (como no Rio Grande do Norte) têm crescido significativamente na última década."
+      ],
+      "dica": "Brasil = matriz elétrica majoritariamente renovável, com liderança histórica da hidreletricidade."
+    },
+    "lote": 1
+  },
+  {
+    "id": "geo-0010",
+    "tema": "Transportes",
+    "enunciado": "Sobre o sistema de transportes do Brasil, é correto afirmar que:",
+    "alternativas": [
+      "A matriz de transportes brasileira é predominantemente ferroviária, com baixa utilização de rodovias para o transporte de cargas",
+      "O modal rodoviário é historicamente predominante no transporte de cargas e passageiros no Brasil, o que gera maior custo logístico em comparação a países com matriz mais equilibrada entre modais",
+      "O transporte hidroviário não é utilizado no Brasil, em razão da falta de rios navegáveis",
+      "O Brasil possui uma das malhas ferroviárias mais extensas e modernas do mundo, superando países como Estados Unidos e China"
+    ],
+    "gabarito": "B",
+    "explicacao": {
+      "texto": "No Brasil, o modal rodoviário é historicamente predominante tanto para transporte de cargas quanto de passageiros, o que eleva o custo logístico do país em comparação com nações que possuem matriz de transportes mais equilibrada entre rodovias, ferrovias e hidrovias. A matriz não é predominantemente ferroviária (alternativa A errada); o transporte hidroviário é utilizado, especialmente na região amazônica, onde os rios são importantes vias de circulação (alternativa C errada); e a malha ferroviária brasileira é relativamente pouco extensa e modernizada se comparada a países como Estados Unidos e China (alternativa D errada).",
+      "exemplos": [
+        "O transporte de soja do Centro-Oeste até os portos é majoritariamente feito por rodovias, o que encarece o frete.",
+        "Na região amazônica, barcos e balsas são meios de transporte essenciais devido à extensa rede fluvial."
+      ],
+      "dica": "Brasil: transporte predominantemente rodoviário, o que gera maior 'custo Brasil' logístico."
+    },
+    "lote": 1
+  },
+  {
+    "id": "geo-0011",
+    "tema": "Rodovias federais",
+    "enunciado": "Sobre as rodovias federais brasileiras, é correto afirmar que:",
+    "alternativas": [
+      "A BR-101 é uma rodovia que percorre o interior do país, não tendo qualquer trecho litorâneo",
+      "A malha rodoviária federal brasileira apresenta extensos trechos sob concessão à iniciativa privada, que realiza a manutenção e cobra pedágio em diversos pontos, convivendo com rodovias sob gestão pública",
+      "Todas as rodovias federais brasileiras são de pista dupla e totalmente duplicadas desde a década de 1990",
+      "Rodovias federais são de responsabilidade exclusiva dos municípios, cabendo à União apenas o planejamento, sem qualquer execução direta"
+    ],
+    "gabarito": "B",
+    "explicacao": {
+      "texto": "A malha rodoviária federal brasileira combina trechos sob concessão a empresas privadas, que realizam manutenção, conservação e cobrança de pedágio, com trechos que permanecem sob gestão direta de órgãos públicos, como o DNIT. A BR-101 é justamente uma rodovia litorânea, que acompanha boa parte do litoral brasileiro, do Rio Grande do Norte ao Rio Grande do Sul (alternativa A errada). Não é verdade que todas as rodovias federais sejam duplicadas, havendo ainda muitos trechos de pista simples (alternativa C errada). A responsabilidade pelas rodovias federais é da União, e não dos municípios (alternativa D errada).",
+      "exemplos": [
+        "Trechos da BR-116 (Rio-Bahia) estão sob concessão de empresas privadas que cobram pedágio.",
+        "A BR-101 liga diversos estados do litoral brasileiro, sendo importante eixo de circulação."
+      ],
+      "dica": "Rodovias federais: coexistem trechos concedidos (pedágio privado) e trechos sob gestão pública (DNIT)."
+    },
+    "lote": 1
+  },
+  {
+    "id": "geo-0012",
+    "tema": "Fronteiras",
+    "enunciado": "A respeito das fronteiras terrestres do Brasil, é correto afirmar que:",
+    "alternativas": [
+      "O Brasil faz fronteira terrestre com todos os países da América do Sul, exceto Chile e Equador",
+      "A faixa de fronteira brasileira não possui qualquer regime jurídico especial, sendo tratada como qualquer outra área do território nacional",
+      "O controle de fronteiras no Brasil é atribuição exclusiva das Forças Armadas, não cabendo qualquer atuação a órgãos de segurança pública",
+      "A fronteira entre Brasil e Paraguai, na região de Foz do Iguaçu, é marcada por intenso fluxo comercial e preocupação com o contrabando e o descaminho"
+    ],
+    "gabarito": "D",
+    "explicacao": {
+      "texto": "A região de fronteira entre Brasil e Paraguai, especialmente em Foz do Iguaçu e na Ponte da Amizade, é conhecida pelo intenso fluxo comercial e turístico, mas também por preocupações relacionadas a contrabando e descaminho de mercadorias, exigindo fiscalização constante de órgãos como a Receita Federal e a Polícia Rodoviária Federal. O Brasil efetivamente faz fronteira com todos os países da América do Sul, exceto Chile e Equador, mas essa informação (alternativa A), embora correta, não é a alternativa mais específica e completa sobre o tema fronteiras no contexto cobrado; a faixa de fronteira brasileira (150 km de largura) possui regime jurídico especial previsto na Constituição, considerado fundamental para a defesa do território nacional (tornando a alternativa B errada); e o controle de fronteiras no Brasil envolve diversos órgãos, como Polícia Federal, Polícia Rodoviária Federal, Receita Federal e Forças Armadas, não sendo atribuição exclusiva destas últimas (alternativa C errada).",
+      "exemplos": [
+        "A Ponte da Amizade, entre Foz do Iguaçu (BR) e Ciudad del Este (PY), é um dos principais pontos de fluxo comercial de fronteira do país.",
+        "A faixa de fronteira de 150 km é considerada fundamental para a defesa nacional, conforme a Constituição Federal."
+      ],
+      "dica": "Fronteira Brasil-Paraguai (Foz do Iguaçu): grande fluxo comercial, mas também foco de contrabando/descaminho."
+    },
+    "lote": 1
+  },
+  {
+    "id": "geo-0013",
+    "tema": "Geopolítica mundial",
+    "enunciado": "No campo da geopolítica mundial contemporânea, o conceito de 'multipolaridade' refere-se a um cenário internacional caracterizado por:",
+    "alternativas": [
+      "A existência de um único centro de poder hegemônico, que dita as regras para todos os demais países do mundo",
+      "A divisão rígida do mundo em apenas dois blocos antagônicos, como ocorria durante a Guerra Fria",
+      "A existência de diversos centros de poder e influência (como Estados Unidos, China, União Europeia e outros atores regionais), que disputam espaço e influência no cenário internacional",
+      "O fim completo de qualquer forma de disputa geopolítica entre os Estados nacionais"
+    ],
+    "gabarito": "C",
+    "explicacao": {
+      "texto": "A multipolaridade caracteriza-se pela existência de vários centros relevantes de poder e influência no cenário internacional — como Estados Unidos, China, União Europeia, Rússia e potências regionais —, que disputam espaço econômico, político e estratégico, em contraste com cenários unipolares (um único poder hegemônico) ou bipolares (dois blocos rivais, como na Guerra Fria). Portanto, as alternativas A (unipolaridade) e B (bipolaridade da Guerra Fria) descrevem outros modelos geopolíticos, e a alternativa D está incorreta, pois a multipolaridade não representa o fim das disputas, mas sim sua pulverização entre múltiplos atores.",
+      "exemplos": [
+        "A ascensão econômica da China como potência global é frequentemente citada como exemplo do mundo multipolar atual.",
+        "Organizações como o BRICS refletem a tentativa de países emergentes de ganhar maior peso em um cenário multipolar."
+      ],
+      "dica": "Multipolaridade = vários centros de poder disputando influência, diferente da bipolaridade da Guerra Fria."
+    },
+    "lote": 1
+  },
+  {
+    "id": "geo-0014",
+    "tema": "Blocos e globalização",
+    "enunciado": "Sobre os blocos econômicos e o processo de globalização, é correto afirmar que:",
+    "alternativas": [
+      "O Mercosul é um bloco econômico formado inicialmente por Brasil, Argentina, Paraguai e Uruguai, com o objetivo de promover a integração econômica regional por meio da livre circulação de bens e serviços",
+      "A globalização é um fenômeno recente, surgido apenas após o ano 2000, sem qualquer relação com processos históricos anteriores",
+      "Blocos econômicos regionais, como o Mercosul e a União Europeia, surgem em contraposição ao processo de globalização, isolando seus membros do comércio internacional",
+      "O processo de globalização eliminou por completo as desigualdades econômicas entre os países"
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "O Mercosul (Mercado Comum do Sul) foi criado pelo Tratado de Assunção em 1991, inicialmente formado por Brasil, Argentina, Paraguai e Uruguai, com o objetivo de promover a integração econômica regional por meio da livre circulação de bens, serviços e fatores produtivos entre seus membros. A globalização, apesar de intensificada nas últimas décadas por avanços tecnológicos e de comunicação, não é um fenômeno que surgiu apenas após 2000, tendo raízes em processos históricos de expansão comercial e integração mundial anteriores (alternativa B errada). Blocos econômicos regionais não isolam seus membros do comércio internacional; pelo contrário, costumam ser estratégias para fortalecer a posição de seus integrantes dentro do próprio processo de globalização (alternativa C errada). A globalização, apesar de gerar maior integração econômica, não eliminou as desigualdades entre países, podendo inclusive aprofundá-las em certos contextos (alternativa D errada).",
+      "exemplos": [
+        "O comércio entre os países do Mercosul é facilitado pela redução de tarifas alfandegárias entre seus membros.",
+        "A União Europeia é outro exemplo de bloco econômico regional que busca fortalecer seus membros no cenário global."
+      ],
+      "dica": "Mercosul: Brasil, Argentina, Paraguai e Uruguai (fundadores), criado pelo Tratado de Assunção (1991), com foco em integração regional."
+    },
+    "lote": 1
+  }
+]

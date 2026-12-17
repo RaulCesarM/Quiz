@@ -1,1 +1,464 @@
-[]
+[
+  {
+    "id": "pp-0001",
+    "tema": "Prisão em flagrante",
+    "enunciado": "Considera-se em flagrante delito, segundo o Código de Processo Penal, não só quem está cometendo a infração penal ou acaba de cometê-la, mas também quem é perseguido, logo após, pela autoridade, pelo ofendido ou por qualquer pessoa, em situação que faça presumir ser autor da infração. Essa modalidade é chamada de flagrante:",
+    "alternativas": [
+      "Próprio",
+      "Impróprio (ou quase-flagrante)",
+      "Presumido (ou ficto)",
+      "Preparado"
+    ],
+    "gabarito": "B",
+    "explicacao": {
+      "texto": "O flagrante impróprio (ou quase-flagrante), previsto no art. 302, III, do CPP, caracteriza-se pela perseguição logo após o crime. O flagrante próprio (incisos I e II) é quando o agente está cometendo ou acaba de cometer a infração. O flagrante presumido ou ficto (inciso IV) ocorre quando o agente é encontrado, logo depois, com instrumentos, armas, objetos ou papéis que façam presumir ser ele o autor. Já o flagrante preparado (ou forjado) é uma situação de crime provocado por terceiro para prender o agente, considerado ilegal pela Súmula 145 do STF.",
+      "exemplos": [
+        "Um suspeito que foge do local do crime e é alcançado pela polícia 20 minutos depois, após perseguição, está em flagrante impróprio.",
+        "A Súmula 145 do STF diz que não há crime quando a polícia prepara a sua prática, impossibilitando a consumação."
+      ],
+      "dica": "A palavra-chave \"perseguido\" aponta direto para o flagrante impróprio; \"encontrado depois com objetos\" aponta para o presumido."
+    },
+    "lote": 1
+  },
+  {
+    "id": "pp-0002",
+    "tema": "Princípios e nulidades",
+    "enunciado": "Em relação aos princípios do processo penal e à teoria das nulidades, é correto afirmar que:",
+    "alternativas": [
+      "O princípio do contraditório e da ampla defesa assegura às partes o direito de participar efetivamente do processo, produzindo provas e se manifestando sobre os atos processuais, sendo garantia constitucional dos litigantes em processo judicial ou administrativo",
+      "As nulidades processuais são sempre absolutas, não havendo distinção entre nulidade absoluta e relativa no processo penal brasileiro",
+      "A nulidade relativa pode ser reconhecida de ofício pelo juiz a qualquer tempo, mesmo sem alegação da parte interessada nem comprovação de prejuízo",
+      "O princípio do juiz natural permite que a parte escolha livremente o juízo que irá processar e julgar sua causa"
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "O princípio do contraditório e da ampla defesa, previsto no art. 5º, LV, da Constituição Federal, assegura aos litigantes, em processo judicial ou administrativo, o direito de participar efetivamente do processo, produzindo provas e se manifestando sobre os atos processuais, com os meios e recursos a ela inerentes. O processo penal brasileiro distingue nulidades absolutas (que violam interesse público e podem ser reconhecidas de ofício, a qualquer tempo, dispensando a comprovação específica de prejuízo em certos casos) e nulidades relativas (que dependem de alegação tempestiva da parte interessada e de comprovação de prejuízo), não sendo todas as nulidades absolutas (alternativa B errada). A nulidade relativa, ao contrário da absoluta, depende de alegação da parte interessada no momento oportuno e de comprovação de prejuízo, não podendo ser reconhecida de ofício livremente a qualquer tempo (alternativa C errada). O princípio do juiz natural veda o chamado 'tribunal de exceção' e assegura que a causa seja processada e julgada pelo juízo constitucionalmente competente, préviamente determinado, e não escolhido livremente pela parte (alternativa D errada).",
+      "exemplos": [
+        "A ausência de intimação da defesa para um ato processual relevante pode configurar nulidade, a depender de sua natureza (absoluta ou relativa) e da comprovação de prejuízo.",
+        "A vedação ao juízo ou tribunal de exceção é uma das manifestações do princípio do juiz natural no processo penal."
+      ],
+      "dica": "Nulidade absoluta: interesse público, pode ser reconhecida de ofício, prejuízo presumido em regra; nulidade relativa: exige alegação da parte e prova de prejuízo."
+    },
+    "lote": 1
+  },
+  {
+    "id": "pp-0003",
+    "tema": "Inquérito policial",
+    "enunciado": "Em relação ao inquérito policial, previsto no Código de Processo Penal, é correto afirmar que:",
+    "alternativas": [
+      "É procedimento administrativo, de natureza inquisitorial, presidido pela autoridade policial, destinado a reunir elementos de informação para apuração de infração penal e sua autoria",
+      "É um processo judicial, presidido por juiz, no qual se assegura o contraditório pleno entre acusação e defesa",
+      "Sua instauração é sempre condição indispensável para o oferecimento de denúncia pelo Ministério Público, não podendo este dispensá-lo em nenhuma hipótese",
+      "Uma vez instaurado, o inquérito policial não pode ser arquivado, devendo necessariamente resultar em denúncia"
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "O inquérito policial é procedimento administrativo, de natureza inquisitorial (sem contraditório pleno, embora a defesa possa requerer diligências), presidido pela autoridade policial, destinado a reunir elementos de informação para a apuração de infração penal e sua autoria, servindo de base, em regra, para a propositura da ação penal. Não se trata de processo judicial, não sendo presidido por juiz, e não havendo contraditório pleno nessa fase, diferentemente do processo penal propriamente dito (alternativa B errada). O inquérito policial não é condição indispensável para a denúncia, podendo o Ministério Público oferecê-la com base em outras peças de informação (peça de informação ou investigação direta do MP, por exemplo), dispensando o inquérito em determinadas hipóteses (alternativa C errada). O inquérito policial pode ser arquivado, por exemplo, quando não houver elementos suficientes para a propositura da ação penal, mediante promoção do Ministério Público, não havendo obrigatoriedade de resultar sempre em denúncia (alternativa D errada).",
+      "exemplos": [
+        "A autoridade policial pode indiciar um suspeito ao final do inquérito, com base nos elementos de informação colhidos durante a investigação.",
+        "O Ministério Público pode requisitar diligências complementares à autoridade policial antes de decidir sobre o oferecimento da denúncia."
+      ],
+      "dica": "Inquérito policial: procedimento administrativo, inquisitorial, presidido pela autoridade policial; não é condição indispensável para denúncia; pode ser arquivado."
+    },
+    "lote": 1
+  },
+  {
+    "id": "pp-0004",
+    "tema": "Ação penal",
+    "enunciado": "Em relação às espécies de ação penal previstas no Código de Processo Penal, é correto afirmar que:",
+    "alternativas": [
+      "Na ação penal pública incondicionada, o Ministério Público pode oferecer denúncia independentemente de qualquer manifestação de vontade da vítima ou de seu representante legal",
+      "Na ação penal privada, cabe exclusivamente ao Ministério Público oferecer a denúncia contra o acusado",
+      "A ação penal pública condicionada à representação dispensa qualquer manifestação de vontade do ofendido para seu regular processamento",
+      "Todos os crimes previstos no Código Penal são, em regra, de ação penal privada, sendo a ação pública mera exceção"
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "Na ação penal pública incondicionada, regra geral no ordenamento brasileiro, o Ministério Público pode oferecer denúncia independentemente de qualquer manifestação de vontade da vítima ou de seu representante legal, bastando a existência de justa causa para a ação penal. Na ação penal privada, é a vítima (ou seu representante legal), por meio de advogado, quem oferece a queixa-crime, e não o Ministério Público, que atua apenas como fiscal da lei nessas ações (alternativa B errada). A ação penal pública condicionada à representação exige, justamente, a manifestação de vontade do ofendido (representação) como condição para que o Ministério Público possa oferecer a denúncia, não dispensando essa manifestação (alternativa C errada). A regra geral no ordenamento brasileiro é a ação penal pública (incondicionada ou condicionada), sendo a ação penal privada a exceção, aplicável apenas aos crimes expressamente previstos em lei como de iniciativa privada (alternativa D errada, pois inverte a regra e a exceção).",
+      "exemplos": [
+        "O crime de homicídio é de ação penal pública incondicionada, podendo o Ministério Público denunciar o autor independentemente da vontade da família da vítima.",
+        "O crime de injúria, em regra, é de ação penal privada, cabendo à própria vítima ofendida oferecer a queixa-crime."
+      ],
+      "dica": "Regra geral: ação penal pública (incondicionada é a regra das regras); ação penal privada é exceção, cabendo à vítima oferecer queixa."
+    },
+    "lote": 1
+  },
+  {
+    "id": "pp-0005",
+    "tema": "Competência",
+    "enunciado": "Em relação às regras de competência no processo penal, é correto afirmar que:",
+    "alternativas": [
+      "A competência em razão do lugar (ratione loci) é determinada, em regra, pelo local da consumação da infração penal",
+      "A competência em razão da matéria pode ser sempre modificada por simples acordo entre as partes do processo",
+      "A conexão e a continência nunca justificam a reunião de processos para julgamento conjunto",
+      "A prerrogativa de função nunca influencia a definição do juízo competente para julgamento de determinada autoridade"
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "A competência em razão do lugar (ratione loci), nos termos do art. 70 do Código de Processo Penal, é determinada, em regra, pelo lugar em que se consumar a infração penal, ou, no caso de tentativa, pelo lugar em que foi praticado o último ato de execução. A competência em razão da matéria, por envolver interesse público e organização judiciária, é, em regra, absoluta, não podendo ser modificada por simples acordo entre as partes (alternativa B errada). A conexão e a continência, ao contrário do afirmado na alternativa C, são justamente institutos que justificam a reunião de processos para julgamento conjunto, em prol da economia processual e da uniformidade de decisões. A prerrogativa de função (antigo foro por prerrogativa de função) influencia sim a definição do juízo competente para o julgamento de determinadas autoridades, deslocando a competência para tribunais específicos, nos casos previstos na Constituição (alternativa D errada).",
+      "exemplos": [
+        "Um crime consumado em determinada cidade, em regra, será processado e julgado no foro dessa mesma localidade.",
+        "Dois crimes conexos, praticados pelo mesmo agente em contextos relacionados, podem ser reunidos para julgamento conjunto por um único juízo."
+      ],
+      "dica": "Competência territorial: regra geral = local da consumação do crime; conexão/continência podem reunir processos; prerrogativa de função desloca competência para tribunais."
+    },
+    "lote": 1
+  },
+  {
+    "id": "pp-0006",
+    "tema": "Juiz das garantias",
+    "enunciado": "Em relação ao instituto do juiz das garantias, introduzido no Código de Processo Penal pelo chamado Pacote Anticrime, é correto afirmar que:",
+    "alternativas": [
+      "É o juiz responsável por atuar na fase de investigação, controlando a legalidade dos atos investigatórios e garantindo os direitos fundamentais do investigado, ficando impedido de funcionar no processo quando este se tornar ação penal",
+      "É o mesmo juiz que, obrigatoriamente, deverá julgar o mérito da ação penal após o oferecimento da denúncia, mantendo-se o mesmo magistrado em todas as fases",
+      "Tem competência para decidir sobre o mérito da pretensão punitiva estatal, substituindo integralmente o juiz do processo e do julgamento",
+      "Aplica-se exclusivamente aos processos de competência da Justiça Militar"
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "O juiz das garantias é o magistrado responsável por atuar na fase de investigação criminal, controlando a legalidade dos atos investigatórios e assegurando os direitos fundamentais do investigado, ficando impedido de funcionar no processo quando este se tornar ação penal, de modo a preservar a imparcialidade do juiz que irá julgar o mérito da causa, afastando contaminação decorrente do contato prévio com elementos da investigação. Justamente por esse impedimento, não é correto afirmar que o mesmo juiz das garantias deverá obrigatoriamente julgar o mérito da ação penal (alternativa B errada), pois a própria lógica do instituto é a separação entre o juiz da investigação e o juiz do processo/julgamento. O juiz das garantias não decide o mérito da pretensão punitiva, atuando apenas na fase pré-processual, cabendo o julgamento do mérito a outro magistrado (alternativa C errada). O instituto, tal como estruturado pela legislação processual penal comum, não se restringe exclusivamente a processos da Justiça Militar, havendo inclusive debates e disciplina específica quanto ao seu âmbito de aplicação (alternativa D errada).",
+      "exemplos": [
+        "O juiz das garantias pode autorizar medidas cautelares durante a investigação, como busca e apreensão, sem que isso o torne apto a julgar o mérito do processo posteriormente.",
+        "Após o recebimento da denúncia, a competência para os atos do processo passa a outro juiz, diferente daquele que atuou como juiz das garantias."
+      ],
+      "dica": "Juiz das garantias: atua só na investigação, fica impedido de julgar o mérito da ação penal posterior — separa investigação e julgamento para preservar imparcialidade."
+    },
+    "lote": 1
+  },
+  {
+    "id": "pp-0007",
+    "tema": "Acordo de não persecução penal",
+    "enunciado": "Em relação ao acordo de não persecução penal (ANPP), previsto no art. 28-A do Código de Processo Penal, é correto afirmar que:",
+    "alternativas": [
+      "Pode ser proposto pelo Ministério Público, não sendo cabível em caso de infrações penais cometidas com violência ou grave ameaça à pessoa, ressalvadas as hipóteses de menor potencial ofensivo",
+      "É cabível para qualquer tipo de crime, independentemente da pena cominada, inclusive para crimes hediondos",
+      "Depende exclusivamente da vontade do Poder Judiciário, não cabendo ao Ministério Público qualquer participação em sua celebração",
+      "Uma vez descumpridas suas condições pelo investigado, o acordo não pode ser rescindido, devendo ser mantido indefinidamente"
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "O acordo de não persecução penal (ANPP), previsto no art. 28-A do Código de Processo Penal, pode ser proposto pelo Ministério Público, não sendo cabível, em regra, nas infrações penais cometidas com violência ou grave ameaça à pessoa, ressalvadas as hipóteses em que a infração seja de menor potencial ofensivo, além de exigir o preenchimento de outros requisitos legais, como confissão formal e circunstanciada da prática do crime e pena mínima inferior a 4 anos. O ANPP não é cabível para qualquer crime independentemente da pena, havendo requisitos objetivos e vedações legais expressas, como para crimes hediondos e equiparados (alternativa B errada). A celebração do ANPP depende de proposta do Ministério Público, com posterior homologação judicial, havendo, portanto, participação tanto do Ministério Público quanto do Poder Judiciário, e não exclusividade deste último (alternativa C errada). O descumprimento das condições do ANPP pelo investigado pode acarretar sua rescisão, com o consequente prosseguimento da persecução penal, não havendo manutenção indefinida do acordo descumprido (alternativa D errada).",
+      "exemplos": [
+        "Um investigado por crime de estelionato, sem violência ou grave ameaça, com pena mínima inferior a 4 anos, pode ser beneficiado pelo ANPP, mediante confissão formal.",
+        "Se o investigado descumpre as condições acordadas, como prestação pecuniária ou comparecimento periódico em juízo, o acordo pode ser rescindido."
+      ],
+      "dica": "ANPP: proposto pelo MP, exige confissão formal, vedado para crimes com violência/grave ameaça (salvo infração de menor potencial ofensivo) e para pena mínima igual ou superior a 4 anos."
+    },
+    "lote": 1
+  },
+  {
+    "id": "pp-0008",
+    "tema": "Provas: valoração da prova e provas ilícitas",
+    "enunciado": "Em relação à valoração da prova no processo penal e às provas ilícitas, é correto afirmar que:",
+    "alternativas": [
+      "São inadmissíveis as provas obtidas por meios ilícitos, bem como as provas delas derivadas, salvo quando não evidenciado o nexo de causalidade entre umas e outras, ou quando as derivadas puderem ser obtidas por fonte independente das primeiras",
+      "O juiz deve atribuir valor absoluto e predeterminado a cada meio de prova produzido no processo, não podendo formar livremente sua convicção",
+      "As provas ilícitas, uma vez juntadas ao processo, não podem, em nenhuma hipótese, ser desentranhadas dos autos",
+      "A chamada 'prova emprestada', produzida em outro processo, nunca pode ser utilizada no processo penal"
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "O Código de Processo Penal estabelece que são inadmissíveis as provas obtidas por meios ilícitos, bem como as derivadas destas (teoria dos frutos da árvore envenenada), salvo quando não evidenciado o nexo de causalidade entre umas e outras, ou quando as derivadas puderem ser obtidas por uma fonte independente das primeiras (teoria da fonte independente). O sistema processual penal brasileiro adota, em regra, o princípio do livre convencimento motivado (persuasão racional), segundo o qual o juiz forma livremente sua convicção com base nas provas dos autos, mas deve fundamentar sua decisão, não havendo valoração predeterminada e absoluta para cada meio de prova (alternativa B errada). As provas consideradas ilícitas devem ser desentranhadas do processo, e não mantidas indefinidamente nos autos, conforme previsão do próprio Código de Processo Penal (alternativa C errada). A prova emprestada, produzida originalmente em outro processo, pode ser utilizada no processo penal, desde que respeitado o contraditório, não havendo vedação absoluta a essa utilização (alternativa D errada).",
+      "exemplos": [
+        "Uma interceptação telefônica realizada sem autorização judicial é prova ilícita, e as provas dela decorrentes, em regra, também são inadmissíveis.",
+        "Se uma prova poderia ter sido obtida por outro meio legítimo, independente da prova ilícita original, essa prova derivada pode ser aproveitada (fonte independente)."
+      ],
+      "dica": "Provas ilícitas e derivadas: inadmissíveis, salvo fonte independente ou ausência de nexo causal; livre convencimento motivado é a regra na valoração da prova; prova emprestada é admitida, respeitado o contraditório."
+    },
+    "lote": 1
+  },
+  {
+    "id": "pp-0009",
+    "tema": "Provas: cadeia de custódia e exame de corpo de delito",
+    "enunciado": "Em relação à cadeia de custódia dos vestígios de um crime e ao exame de corpo de delito, previstos no Código de Processo Penal, é correto afirmar que:",
+    "alternativas": [
+      "A cadeia de custódia é o conjunto de procedimentos destinados a manter e documentar a história cronológica do vestígio coletado em um local de crime, desde seu reconhecimento até o descarte, garantindo a idoneidade e a rastreabilidade da prova",
+      "O exame de corpo de delito é dispensável em qualquer crime que deixe vestígios, podendo sempre ser suprido pela confissão do acusado",
+      "A quebra da cadeia de custódia nunca afeta a validade da prova obtida a partir do vestígio coletado",
+      "Vestígios de um crime podem ser descartados pela autoridade policial imediatamente após sua coleta, sem qualquer formalidade"
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "A cadeia de custódia, disciplinada pelo Código de Processo Penal, é o conjunto de procedimentos destinados a manter e documentar a história cronológica do vestígio coletado em um local de crime, desde seu reconhecimento até seu descarte, garantindo a idoneidade e a rastreabilidade da prova, de modo a evitar contaminações, trocas ou adulterações. Quando a infração deixa vestígios, o exame de corpo de delito é, em regra, indispensável, não podendo a confissão do acusado suprir sua falta, nos termos do art. 158 do Código de Processo Penal (alternativa B errada). A quebra da cadeia de custódia pode, sim, afetar a validade e a credibilidade da prova derivada do vestígio, podendo gerar questionamentos sobre sua idoneidade no processo (alternativa C errada). O descarte de vestígios deve seguir procedimentos formais estabelecidos em lei, não podendo ser feito de forma imediata e sem qualquer formalidade pela autoridade policial (alternativa D errada).",
+      "exemplos": [
+        "A correta embalagem, lacração e identificação de um objeto apreendido em uma cena de crime fazem parte da cadeia de custódia.",
+        "A ausência de exame de corpo de delito em crime que deixa vestígios, substituída apenas pela confissão do réu, pode gerar nulidade processual, salvo se os vestígios houverem desaparecido."
+      ],
+      "dica": "Cadeia de custódia garante a rastreabilidade do vestígio; exame de corpo de delito é indispensável nos crimes que deixam vestígios, não suprível apenas pela confissão."
+    },
+    "lote": 1
+  },
+  {
+    "id": "pp-0010",
+    "tema": "Provas: interrogatório e confissão do acusado",
+    "enunciado": "Em relação ao interrogatório e à confissão do acusado no processo penal, é correto afirmar que:",
+    "alternativas": [
+      "O interrogatório é ato processual no qual o acusado pode exercer o direito de permanecer calado, sem que isso importe confissão ou possa ser interpretado em seu prejuízo",
+      "A confissão do acusado, mesmo isolada e desacompanhada de outros elementos de prova, deve sempre prevalecer sobre as demais provas dos autos",
+      "O silêncio do acusado durante o interrogatório pode ser livremente valorado pelo juiz como indício de culpa",
+      "O interrogatório é ato exclusivo da fase de investigação (inquérito policial), não podendo ser repetido em juízo"
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "O interrogatório é ato processual em que é assegurado ao acusado o direito ao silêncio (nemo tenetur se detegere), podendo permanecer calado sem que isso importe confissão ou possa ser interpretado em seu prejuízo, conforme previsto no Código de Processo Penal e na Constituição Federal. A confissão, ainda que seja meio de prova relevante, deve ser valorada em conjunto com as demais provas dos autos, não devendo prevalecer automaticamente de forma isolada, especialmente se contrariada por outras evidências (alternativa B errada). O silêncio do acusado não pode ser interpretado em seu prejuízo, não servindo como indício de culpa, justamente em respeito ao direito constitucional ao silêncio (alternativa C errada). O interrogatório ocorre tanto na fase de investigação (perante a autoridade policial) quanto na fase judicial (perante o juiz), podendo, portanto, ser realizado em ambas as fases, e não apenas na fase investigativa (alternativa D errada).",
+      "exemplos": [
+        "Um acusado que opta por permanecer em silêncio durante seu interrogatório judicial não pode ter essa conduta utilizada contra ele na sentença.",
+        "A confissão do acusado, para ter maior força probatória, deve ser confrontada com as demais provas produzidas durante a instrução processual."
+      ],
+      "dica": "Direito ao silêncio: não gera presunção de culpa nem equivale a confissão; confissão isolada deve ser confrontada com as demais provas, não prevalece automaticamente."
+    },
+    "lote": 1
+  },
+  {
+    "id": "pp-0011",
+    "tema": "Provas: prova testemunhal e reconhecimento de pessoas",
+    "enunciado": "Em relação à prova testemunhal e ao reconhecimento de pessoas, previstos no Código de Processo Penal, é correto afirmar que:",
+    "alternativas": [
+      "Toda pessoa poderá ser testemunha, havendo, contudo, pessoas que são proibidas de depor sobre fatos que devam guardar sigilo em razão de função, ministério, ofício ou profissão, salvo se desobrigadas pela parte interessada e quiserem dar o seu testemunho",
+      "O reconhecimento de pessoas não exige qualquer procedimento formal específico, podendo ser feito de qualquer maneira informal, sem influência na validade da prova",
+      "O Código de Processo Penal veda expressamente a oitiva de parentes do acusado como testemunhas, em qualquer hipótese",
+      "A testemunha, uma vez arrolada pelas partes, não pode ser dispensada de depor pelo juiz, em nenhuma hipótese"
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "O Código de Processo Penal estabelece, como regra geral, que toda pessoa poderá ser testemunha, prevendo, contudo, hipóteses em que determinadas pessoas são proibidas de depor sobre fatos que devam guardar sigilo em razão de função, ministério, ofício ou profissão, salvo se desobrigadas pela parte interessada e quiserem dar seu testemunho (art. 207, CPP). O reconhecimento de pessoas, ao contrário do afirmado na alternativa B, possui procedimento formal específico previsto no art. 226 do Código de Processo Penal, cuja inobservância pode comprometer a validade e a força probatória do reconhecimento. O Código de Processo Penal não veda de forma absoluta a oitiva de parentes do acusado, apenas disciplinando a dispensa do compromisso de dizer a verdade para determinadas pessoas, como ascendentes, descendentes e cônjuge, que podem ser ouvidas como informantes, mas não há vedação total à sua oitiva (alternativa C errada). O juiz pode dispensar a oitiva de testemunhas em determinadas circunstâncias, como quando o fato já estiver suficientemente provado por outros meios, não sendo vedada essa possibilidade em qualquer hipótese (alternativa D errada).",
+      "exemplos": [
+        "Um advogado pode ser dispensado de depor sobre fato sigiloso relacionado à sua profissão, salvo se desobrigado pelo próprio cliente e quiser testemunhar.",
+        "O procedimento de reconhecimento de pessoa, previsto no art. 226 do CPP, exige, sempre que possível, a colocação do reconhecido ao lado de outras pessoas com características semelhantes."
+      ],
+      "dica": "Regra: toda pessoa pode ser testemunha; exceções por sigilo profissional; reconhecimento de pessoas tem procedimento formal específico (art. 226, CPP)."
+    },
+    "lote": 1
+  },
+  {
+    "id": "pp-0012",
+    "tema": "Busca e apreensão",
+    "enunciado": "Em relação à busca domiciliar, prevista no Código de Processo Penal e na Constituição Federal, é correto afirmar que:",
+    "alternativas": [
+      "A casa é asilo inviolável do indivíduo, ninguém nela podendo penetrar sem consentimento do morador, salvo em caso de flagrante delito ou desastre, para prestar socorro, ou, durante o dia, por determinação judicial",
+      "A busca domiciliar pode ser realizada a qualquer hora do dia ou da noite, por determinação judicial, sem qualquer restrição horária",
+      "O flagrante delito não autoriza o ingresso de agentes públicos em domicílio alheio sem consentimento do morador",
+      "A busca domiciliar independe de mandado judicial em qualquer circunstância, bastando a suspeita da autoridade policial"
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "A Constituição Federal (art. 5º, XI) estabelece que a casa é asilo inviolável do indivíduo, ninguém nela podendo penetrar sem consentimento do morador, salvo em caso de flagrante delito ou desastre, ou para prestar socorro, ou, durante o dia, por determinação judicial. A execução de mandado de busca domiciliar por determinação judicial, fora das hipóteses de flagrante delito, desastre ou socorro, deve, em regra, ocorrer durante o dia, havendo, portanto, restrição horária para essa modalidade específica (alternativa B errada, pois generaliza indevidamente a ausência de restrição). O flagrante delito é justamente uma das hipóteses constitucionalmente previstas que autorizam o ingresso em domicílio alheio sem consentimento do morador e independentemente de hora, contrariando a alternativa C. A busca domiciliar, fora das hipóteses de flagrante, desastre ou socorro, depende de mandado judicial, não bastando mera suspeita da autoridade policial para seu ingresso forçado (alternativa D errada).",
+      "exemplos": [
+        "Policiais podem ingressar em uma residência, sem mandado e a qualquer hora, caso presenciem um crime em flagrante sendo cometido no local.",
+        "Para cumprir um mandado de busca e apreensão fora das hipóteses de flagrante, a diligência deve ocorrer, em regra, durante o dia."
+      ],
+      "dica": "Casa = asilo inviolável; exceções que dispensam consentimento/mandado: flagrante delito, desastre, prestar socorro; mandado judicial, fora dessas exceções, exige execução diurna."
+    },
+    "lote": 1
+  },
+  {
+    "id": "pp-0013",
+    "tema": "Busca pessoal",
+    "enunciado": "Em relação à busca pessoal, prevista no Código de Processo Penal, é correto afirmar que:",
+    "alternativas": [
+      "Poderá ser realizada independentemente de mandado, quando houver fundada suspeita de que a pessoa esteja na posse de arma proibida, ou de objetos ou papéis que constituam corpo de delito, ou quando a medida for determinada no curso de busca domiciliar",
+      "Exige sempre mandado judicial específico, não podendo ser realizada diretamente pela autoridade policial em nenhuma hipótese",
+      "A busca pessoal em mulheres não pode, em nenhuma circunstância, ser realizada por policiais homens, nem mesmo em caráter emergencial",
+      "A busca pessoal é incompatível com o princípio da dignidade da pessoa humana, sendo, por isso, vedada pelo ordenamento jurídico brasileiro"
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "O Código de Processo Penal estabelece que a busca pessoal poderá ser realizada independentemente de mandado quando houver fundada suspeita de que a pessoa esteja na posse de arma proibida, ou de objetos ou papéis que constituam corpo de delito, ou quando a medida for determinada no curso de busca domiciliar, nos termos do art. 244 do CPP. A busca pessoal, portanto, pode ser realizada diretamente pela autoridade policial, independentemente de mandado judicial, nas hipóteses legalmente previstas, contrariando a alternativa B. A legislação recomenda que a busca pessoal em mulheres seja feita por policiais femininas, mas há discussões doutrinárias e jurisprudenciais sobre situações excepcionais, não sendo correto afirmar de forma absoluta a impossibilidade em qualquer circunstância emergencial (alternativa C errada, por sua categoricidade). A busca pessoal, quando realizada nos termos e limites legais, com respeito à dignidade da pessoa revistada, não é incompatível com os direitos fundamentais, sendo instrumento legítimo de investigação criminal, e não vedada pelo ordenamento (alternativa D errada).",
+      "exemplos": [
+        "Um policial pode revistar um suspeito, sem mandado, ao ter fundada suspeita de que ele porta uma arma de fogo ilegalmente.",
+        "Durante o cumprimento de um mandado de busca domiciliar, os policiais também podem realizar busca pessoal nos indivíduos presentes no local."
+      ],
+      "dica": "Busca pessoal: dispensa mandado quando há fundada suspeita de posse de arma, objeto/papel que constitua corpo de delito, ou no curso de busca domiciliar."
+    },
+    "lote": 1
+  },
+  {
+    "id": "pp-0014",
+    "tema": "Prisão",
+    "enunciado": "Em relação às modalidades de prisão previstas no ordenamento jurídico processual penal brasileiro, é correto afirmar que:",
+    "alternativas": [
+      "A prisão pode decorrer de flagrante delito, de prisão preventiva, de prisão temporária ou de sentença condenatória transitada em julgado, entre outras hipóteses previstas em lei",
+      "Toda prisão, independentemente de sua modalidade, exige necessariamente ordem escrita de autoridade judiciária competente, sem qualquer exceção",
+      "A prisão em flagrante tem natureza de prisão cautelar definitiva, não podendo ser revista posteriormente pelo juiz",
+      "No ordenamento brasileiro, não é admitida qualquer modalidade de prisão de natureza processual (cautelar), apenas a prisão-pena decorrente de condenação"
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "No ordenamento jurídico processual penal brasileiro, a prisão pode decorrer de flagrante delito, de prisão preventiva, de prisão temporária, ou de sentença condenatória com trânsito em julgado (prisão-pena), entre outras hipóteses específicas previstas em lei, como a prisão civil por dívida alimentícia. Não é correto afirmar que toda prisão exige ordem escrita de autoridade judiciária, pois a própria Constituição ressalva a hipótese de flagrante delito como exceção a essa exigência (alternativa B errada). A prisão em flagrante tem natureza de prisão cautelar provisória, e não definitiva, devendo ser submetida a controle judicial dentro de prazo determinado (audiência de custódia), podendo o juiz relaxá-la, convertê-la em prisão preventiva ou conceder liberdade provisória, e não sendo, portanto, insuscetível de revisão (alternativa C errada). O ordenamento brasileiro admite expressamente modalidades de prisão processual (cautelar), como a prisão em flagrante, a prisão preventiva e a prisão temporária, além da prisão-pena, contrariando a alternativa D.",
+      "exemplos": [
+        "Um indivíduo pode ser preso em flagrante ao ser surpreendido cometendo um crime, e posteriormente ter essa prisão convertida em preventiva, conforme decisão judicial.",
+        "A prisão decorrente de condenação criminal transitada em julgado é modalidade de prisão-pena, distinta das prisões cautelares."
+      ],
+      "dica": "Modalidades de prisão: flagrante, preventiva, temporária (cautelares) e prisão-pena (após trânsito em julgado); flagrante é provisória, sujeita a controle judicial posterior."
+    },
+    "lote": 1
+  },
+  {
+    "id": "pp-0015",
+    "tema": "Prisão preventiva",
+    "enunciado": "Em relação à prisão preventiva, prevista no Código de Processo Penal, é correto afirmar que:",
+    "alternativas": [
+      "Poderá ser decretada como garantia da ordem pública, da ordem econômica, por conveniência da instrução criminal, ou para assegurar a aplicação da lei penal, quando houver prova da existência do crime e indício suficiente de autoria",
+      "Pode ser decretada de ofício pelo juiz, independentemente de requerimento do Ministério Público, do querelante, do assistente ou de representação da autoridade policial",
+      "É cabível para qualquer infração penal, independentemente da pena máxima cominada",
+      "Dispensa, em qualquer caso, fundamentação específica quanto à necessidade concreta da medida"
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "A prisão preventiva, nos termos do art. 312 do Código de Processo Penal, poderá ser decretada como garantia da ordem pública, da ordem econômica, por conveniência da instrução criminal, ou para assegurar a aplicação da lei penal, quando houver prova da existência do crime e indício suficiente de autoria ou de participação. Após as alterações trazidas pelo Pacote Anticrime, a prisão preventiva não pode mais ser decretada de ofício pelo juiz, exigindo-se requerimento do Ministério Público, do querelante, do assistente, ou representação da autoridade policial (alternativa B errada). A prisão preventiva não é cabível para qualquer infração penal, havendo limites relacionados à pena máxima cominada e outras condições legais, não se aplicando, por exemplo, a infrações de menor gravidade, em regra (alternativa C errada). A decretação da prisão preventiva exige fundamentação concreta e individualizada quanto à sua necessidade no caso específico, não bastando motivação genérica ou abstrata (alternativa D errada).",
+      "exemplos": [
+        "Um indiciado que ameaça testemunhas, colocando em risco a instrução criminal, pode ter sua prisão preventiva decretada por conveniência da instrução.",
+        "A prisão preventiva deve ser fundamentada em elementos concretos do caso, e não em fórmulas genéricas, sob pena de nulidade da decisão."
+      ],
+      "dica": "Prisão preventiva: só mediante requerimento/representação (não mais de ofício), fundamentação concreta obrigatória, baseada nos fundamentos do art. 312 do CPP."
+    },
+    "lote": 1
+  },
+  {
+    "id": "pp-0016",
+    "tema": "Prisão temporária",
+    "enunciado": "Em relação à prisão temporária, disciplinada pela Lei nº 7.960/1989, é correto afirmar que:",
+    "alternativas": [
+      "Tem prazo de duração determinado, sendo, em regra, de cinco dias, prorrogável por igual período em caso de extrema e comprovada necessidade, aplicando-se especialmente durante a fase de investigação criminal",
+      "Possui prazo indeterminado, podendo se estender enquanto durar o inquérito policial, sem qualquer limite temporal",
+      "Pode ser decretada de ofício pelo juiz, sem necessidade de representação da autoridade policial ou requerimento do Ministério Público",
+      "É cabível para a investigação de qualquer infração penal, independentemente de previsão em rol específico de crimes"
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "A prisão temporária, disciplinada pela Lei nº 7.960/1989, tem prazo de duração determinado, sendo, em regra, de cinco dias, prorrogável por igual período em caso de extrema e comprovada necessidade (prazo diverso para crimes hediondos e equiparados), aplicando-se especialmente durante a fase de investigação criminal, para garantir o êxito das apurações. Não possui prazo indeterminado, havendo limite temporal expresso na lei, diferentemente do afirmado na alternativa B. A prisão temporária depende de representação da autoridade policial ou de requerimento do Ministério Público, não podendo ser decretada de ofício pelo juiz, de forma semelhante ao que ocorre atualmente com a prisão preventiva (alternativa C errada). A prisão temporária é cabível apenas para as hipóteses de crimes expressamente previstos no rol do art. 1º da Lei nº 7.960/1989, não sendo aplicável a qualquer infração penal indistintamente (alternativa D errada).",
+      "exemplos": [
+        "A prisão temporária pode ser decretada durante a investigação de um sequestro, para garantir a eficácia das diligências policiais.",
+        "Encerrado o prazo da prisão temporária sem conversão em preventiva, o investigado deve ser colocado em liberdade, salvo nova decisão judicial fundamentada."
+      ],
+      "dica": "Prisão temporária: prazo de 5 dias (prorrogável por mais 5, em regra), só na fase de investigação, exige representação/requerimento, cabível apenas para crimes do rol legal específico."
+    },
+    "lote": 1
+  },
+  {
+    "id": "pp-0017",
+    "tema": "Prisão e medidas cautelares",
+    "enunciado": "Em relação às medidas cautelares diversas da prisão, previstas no art. 319 do Código de Processo Penal, é correto afirmar que:",
+    "alternativas": [
+      "Podem ser aplicadas isolada ou cumulativamente pelo juiz, como alternativa à prisão preventiva, incluindo, por exemplo, o comparecimento periódico em juízo, a proibição de acesso ou frequência a determinados lugares, e o monitoramento eletrônico",
+      "Têm natureza exclusivamente penal, não podendo ser classificadas como medidas de caráter processual ou cautelar",
+      "Não podem, em nenhuma hipótese, ser aplicadas cumulativamente com a fiança",
+      "Substituem obrigatoriamente qualquer tipo de prisão cautelar, sendo vedada a decretação de prisão preventiva quando as medidas cautelares diversas forem aplicáveis ao caso"
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "As medidas cautelares diversas da prisão, previstas no art. 319 do Código de Processo Penal, podem ser aplicadas isolada ou cumulativamente pelo juiz, como alternativa à prisão preventiva, incluindo medidas como o comparecimento periódico em juízo, a proibição de acesso ou frequência a determinados lugares, a proibição de manter contato com pessoa determinada, o monitoramento eletrônico, entre outras. Tais medidas têm natureza processual (cautelar), e não exclusivamente penal, servindo justamente como alternativa menos gravosa à prisão (alternativa B errada). A própria legislação prevê a possibilidade de cumulação de medidas cautelares diversas com a fiança, não havendo vedação absoluta (alternativa C errada). Embora as medidas cautelares diversas devam ser preferencialmente aplicadas quando suficientes para os fins da cautelaridade, o juiz pode, fundamentadamente, decretar a prisão preventiva quando entender que as medidas alternativas se mostrem inadequadas ou insuficientes ao caso concreto, não havendo substituição automática e obrigatória em todos os casos (alternativa D errada).",
+      "exemplos": [
+        "Um investigado pode ser obrigado a comparecer mensalmente em juízo e a usar tornozeleira eletrônica, como medidas cautelares alternativas à prisão.",
+        "O juiz pode cumular a fiança com outras medidas cautelares, como o recolhimento domiciliar noturno, conforme as circunstâncias do caso."
+      ],
+      "dica": "Medidas cautelares diversas da prisão (art. 319, CPP): aplicação isolada ou cumulativa, como alternativa à prisão preventiva; podem ser combinadas com fiança."
+    },
+    "lote": 1
+  },
+  {
+    "id": "pp-0018",
+    "tema": "Fiança e liberdade provisória",
+    "enunciado": "Em relação à fiança e à liberdade provisória, previstas no Código de Processo Penal, é correto afirmar que:",
+    "alternativas": [
+      "A fiança poderá ser concedida pela autoridade policial ou pelo juiz, nos casos de infração cuja pena privativa de liberdade máxima não seja superior a determinados limites legais, ou pelo juiz em outras hipóteses, sendo vedada nos crimes previstos na própria legislação, como os de racismo e tortura",
+      "A liberdade provisória é sempre incompatível com a fixação de fiança pelo juiz",
+      "A fiança, uma vez arbitrada, não pode ser cassada ou ter seu valor alterado, mesmo diante de circunstâncias supervenientes",
+      "A concessão de liberdade provisória sem fiança é vedada em qualquer hipótese pelo ordenamento jurídico brasileiro"
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "O Código de Processo Penal prevê que a fiança poderá ser concedida pela autoridade policial, nos casos de infração cuja pena privativa de liberdade máxima não seja superior a determinado limite legal, ou pelo juiz, em outras hipóteses, sendo vedada a concessão de fiança nos crimes em que a lei expressamente a restringe, como os crimes de racismo, tortura, tráfico de drogas e terrorismo, entre outros definidos como inafiançáveis pela Constituição ou pela legislação infraconstitucional. A liberdade provisória pode ser concedida com ou sem fiança, dependendo do caso, não havendo incompatibilidade absoluta entre os institutos, mas sim possibilidade de combinação (alternativa B errada). O valor da fiança pode ser reforçado, reduzido ou mesmo a fiança pode ser cassada, dependendo de circunstâncias supervenientes previstas em lei (alternativa C errada). A liberdade provisória sem fiança é expressamente admitida pela legislação processual penal brasileira, não sendo vedada em qualquer hipótese (alternativa D errada).",
+      "exemplos": [
+        "Um indiciado por crime de menor gravidade pode ser liberado mediante pagamento de fiança arbitrada pela própria autoridade policial.",
+        "Em crimes como tráfico de drogas, a fiança é vedada por expressa previsão legal, podendo o acusado, ainda assim, eventualmente obter liberdade provisória sem fiança, conforme o caso."
+      ],
+      "dica": "Fiança: pode ser arbitrada por delegado (casos de menor gravidade) ou juiz; vedada para certos crimes (racismo, tortura, tráfico, terrorismo etc.); liberdade provisória pode ser com ou sem fiança."
+    },
+    "lote": 1
+  },
+  {
+    "id": "pp-0019",
+    "tema": "Procedimentos e sentença",
+    "enunciado": "Em relação aos procedimentos e à sentença no processo penal, é correto afirmar que:",
+    "alternativas": [
+      "A sentença penal condenatória, entre outros efeitos, torna certa a obrigação de reparar o dano resultante do crime, podendo a vítima, após o trânsito em julgado, executar esse título no juízo cível",
+      "O procedimento comum ordinário é aplicável a todos os crimes, independentemente da pena máxima cominada, não existindo procedimentos sumário ou sumaríssimo",
+      "A sentença penal absolutória sempre impede qualquer discussão sobre o fato na esfera cível",
+      "A emendatio libelli e a mutatio libelli são institutos idênticos, sem qualquer distinção entre si"
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "A sentença penal condenatória, nos termos do art. 91, I, do Código Penal, torna certa a obrigação de reparar o dano resultante do crime, constituindo título executivo que pode ser executado pela vítima no juízo cível, após o trânsito em julgado da decisão condenatória. O Código de Processo Penal prevê diferentes procedimentos (comum ordinário, sumário e sumaríssimo), conforme a pena máxima cominada ao crime, não sendo aplicável um único procedimento a todos os casos indistintamente (alternativa B errada). A sentença penal absolutória nem sempre impede a discussão do fato na esfera cível, dependendo do fundamento da absolvição: se fundada na inexistência do fato ou na negativa de autoria, impede nova discussão cível; se fundada em outros motivos, como ausência de provas suficientes, não necessariamente impede a ação civil de reparação de danos (alternativa C errada). A emendatio libelli (art. 383, CPP) e a mutatio libelli (art. 384, CPP) são institutos distintos: a primeira ocorre quando o juiz atribui definição jurídica diversa ao fato narrado na denúncia, sem necessidade de alteração dos fatos; a segunda ocorre quando, no curso da instrução, surge prova de elemento ou circunstância não contida na acusação, exigindo aditamento da denúncia (alternativa D errada).",
+      "exemplos": [
+        "Uma vítima de lesão corporal pode buscar reparação civil com base na sentença penal condenatória transitada em julgado, sem necessidade de nova discussão sobre a culpa no juízo cível.",
+        "Se, durante a instrução, surgir prova de circunstância não descrita na denúncia original, pode ser necessário o aditamento, caracterizando a mutatio libelli."
+      ],
+      "dica": "Sentença penal condenatória transitada em julgado = título executivo cível para reparação do dano; emendatio ≠ mutatio libelli (mudança de capitulação x mudança da descrição fática)."
+    },
+    "lote": 1
+  },
+  {
+    "id": "pp-0020",
+    "tema": "Recursos e habeas corpus",
+    "enunciado": "Em relação ao sistema recursal no processo penal, é correto afirmar que:",
+    "alternativas": [
+      "A apelação é o recurso cabível, em regra, contra as sentenças definitivas de condenação ou absolvição proferidas por juiz singular",
+      "O recurso em sentido estrito é cabível contra qualquer sentença de mérito, substituindo integralmente a apelação em todos os casos",
+      "Os embargos de declaração servem para rediscutir amplamente o mérito da decisão, sem qualquer limitação quanto à matéria questionada",
+      "A decisão de pronúncia, no procedimento do júri, não admite qualquer recurso, sendo irrecorrível"
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "A apelação é o recurso cabível, em regra, contra as sentenças definitivas de condenação ou absolvição proferidas por juiz singular, nos termos do art. 593 do Código de Processo Penal, permitindo a reapreciação da decisão por instância superior (tribunal). O recurso em sentido estrito, diferentemente, é cabível contra decisões interlocutórias específicas, taxativamente previstas em lei (como a decisão que rejeita a denúncia, por exemplo), não substituindo integralmente a apelação em todos os casos, mas tendo hipóteses de cabimento próprias e distintas (alternativa B errada). Os embargos de declaração destinam-se a sanar obscuridade, ambiguidade, contradição ou omissão na decisão recorrida, não servindo para rediscutir amplamente o mérito da causa (alternativa C errada). A decisão de pronúncia, que remete o acusado a julgamento pelo Tribunal do Júri, é recorrível por meio de recurso em sentido estrito, não sendo irrecorrível (alternativa D errada).",
+      "exemplos": [
+        "Após a sentença condenatória de primeira instância, o réu pode interpor apelação, buscando a reforma da decisão pelo tribunal competente.",
+        "A decisão de pronúncia, no procedimento do júri, pode ser impugnada por recurso em sentido estrito, interposto pela defesa."
+      ],
+      "dica": "Apelação: contra sentença de mérito (condenação/absolvição); recurso em sentido estrito: contra decisões interlocutórias específicas (ex.: pronúncia); embargos de declaração: só para sanar vícios formais (obscuridade, omissão etc.), não rediscutem o mérito."
+    },
+    "lote": 1
+  },
+  {
+    "id": "pp-0021",
+    "tema": "Habeas corpus",
+    "enunciado": "Em relação ao habeas corpus, previsto no art. 5º, LXVIII, da Constituição Federal e no Código de Processo Penal, é correto afirmar que:",
+    "alternativas": [
+      "Será concedido sempre que alguém sofrer ou se achar na iminência de sofrer violência ou coação em sua liberdade de locomoção, por ilegalidade ou abuso de poder",
+      "É cabível exclusivamente para questionar penas de multa, não se relacionando com a liberdade de locomoção do indivíduo",
+      "Somente pode ser impetrado por advogado regularmente inscrito na OAB, sendo vedada a impetração por qualquer pessoa do povo",
+      "Não pode ser utilizado para impugnar prisão já decretada, servindo apenas de forma preventiva, antes de qualquer restrição à liberdade"
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "O habeas corpus, previsto no art. 5º, LXVIII, da Constituição Federal, será concedido sempre que alguém sofrer ou se achar na iminência de sofrer violência ou coação em sua liberdade de locomoção, por ilegalidade ou abuso de poder, podendo ser utilizado tanto de forma repressiva (liberatória, contra prisão já decretada) quanto de forma preventiva (salvo-conduto, para evitar prisão iminente). Não é cabível para questionar exclusivamente penas de multa, já que seu objeto é a tutela da liberdade de locomoção, e não de direitos patrimoniais como a multa (alternativa B errada). O habeas corpus pode ser impetrado por qualquer pessoa, em seu favor ou de terceiro, independentemente de capacidade postulatória (sem necessidade de ser advogado), em razão de sua natureza de ação constitucional de tutela da liberdade, o que contraria a exigência colocada na alternativa C. O habeas corpus pode, sim, ser utilizado tanto de forma preventiva quanto repressiva, servindo também para impugnar prisão já decretada (modalidade liberatória), contrariando a alternativa D.",
+      "exemplos": [
+        "Um advogado pode impetrar habeas corpus em favor de seu cliente preso ilegalmente, buscando sua soltura imediata.",
+        "Uma pessoa ameaçada de prisão ilegal iminente pode obter salvo-conduto por meio de habeas corpus preventivo, mesmo antes de ser efetivamente presa."
+      ],
+      "dica": "Habeas corpus: protege a liberdade de locomoção; pode ser preventivo (salvo-conduto) ou repressivo (liberatório); qualquer pessoa pode impetrar, sem exigência de advogado."
+    },
+    "lote": 1
+  },
+  {
+    "id": "pp-0022",
+    "tema": "Juizados especiais",
+    "enunciado": "Em relação ao procedimento sumaríssimo dos Juizados Especiais Criminais, previsto na Lei nº 9.099/1995, é correto afirmar que:",
+    "alternativas": [
+      "Deve ser orientado pelos critérios da oralidade, informalidade, economia processual e celeridade, buscando, sempre que possível, a reparação dos danos sofridos pela vítima e a aplicação de pena não privativa de liberdade",
+      "Não admite, em nenhuma hipótese, a composição civil dos danos entre autor do fato e vítima",
+      "É aplicável exclusivamente a crimes de ação penal privada, não se estendendo a crimes de ação penal pública",
+      "Veda expressamente a aplicação de transação penal, mesmo em infrações de menor potencial ofensivo"
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "O procedimento sumaríssimo dos Juizados Especiais Criminais, previsto na Lei nº 9.099/1995, deve ser orientado pelos critérios da oralidade, informalidade, economia processual e celeridade, buscando, sempre que possível, a reparação dos danos sofridos pela vítima e a aplicação de pena não privativa de liberdade, conforme art. 62 da referida lei. A composição civil dos danos é um dos institutos despenalizadores centrais do sistema dos Juizados Especiais Criminais, sendo admitida e incentivada, e não vedada (alternativa B errada). O procedimento é aplicável às infrações penais de menor potencial ofensivo em geral, incluindo tanto crimes de ação penal pública quanto privada, desde que se enquadrem nesse conceito legal, não se restringindo apenas à ação penal privada (alternativa C errada). A transação penal é justamente um dos institutos centrais do sistema dos Juizados Especiais, sendo admitida nas infrações de menor potencial ofensivo quando preenchidos os requisitos legais, e não vedada, como erroneamente afirma a alternativa D.",
+      "exemplos": [
+        "Em uma audiência preliminar no Juizado Especial Criminal, pode-se buscar a composição civil dos danos entre as partes antes mesmo do oferecimento da denúncia.",
+        "A transação penal pode ser oferecida pelo Ministério Público ao autor do fato, evitando a instauração de processo criminal, em infrações de menor potencial ofensivo."
+      ],
+      "dica": "Juizados Especiais Criminais: oralidade, informalidade, economia processual, celeridade; priorizam reparação do dano e institutos despenalizadores (composição civil, transação penal)."
+    },
+    "lote": 1
+  }
+]

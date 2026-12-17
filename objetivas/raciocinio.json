@@ -1,1 +1,401 @@
-[]
+[
+  {
+    "id": "rac-0001",
+    "tema": "Condicional",
+    "enunciado": "Considere a proposição condicional: \"Se um motorista está embriagado, então ele representa risco no trânsito.\" A negação dessa proposição é logicamente equivalente a:",
+    "alternativas": [
+      "O motorista está embriagado e ele não representa risco no trânsito.",
+      "Se o motorista não está embriagado, então ele não representa risco no trânsito.",
+      "O motorista não está embriagado ou ele representa risco no trânsito.",
+      "O motorista não está embriagado e ele não representa risco no trânsito."
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "A negação de uma condicional p → q é sempre p ∧ ~q (a condição acontece, mas a consequência, não). Aqui p = \"está embriagado\" e q = \"representa risco\"; a negação correta é \"está embriagado e não representa risco\". A opção B é a contrapositiva de outra condicional, não a negação. A opção C é a própria equivalência de p → q (~p ∨ q), e não sua negação. A opção D nega os dois lados com \"e\", mas nega também a hipótese p, o que a condicional original não afirma nem pede.",
+      "exemplos": [
+        "Negação de \"Se chove, então a rua molha\": \"Chove e a rua não molha\" — nunca \"Se não chove, então a rua não molha\".",
+        "Regra fixa: ¬(p → q) ≡ p ∧ ¬q."
+      ],
+      "dica": "Para negar \"se...então\", mantenha a primeira parte e negue só a segunda, trocando por \"e\"."
+    },
+    "lote": 1
+  },
+  {
+    "id": "rac-0002",
+    "tema": "Proposições e tabela-verdade",
+    "enunciado": "Considere a proposição simples p: \"O guarda está de plantão\". Em relação ao conceito de proposição lógica e tabela-verdade, é correto afirmar que:",
+    "alternativas": [
+      "Uma proposição lógica é toda sentença declarativa que pode ser julgada como verdadeira ou falsa, mas nunca ambas ao mesmo tempo",
+      "Frases exclamativas e interrogativas também são consideradas proposições lógicas, pois expressam ideias completas",
+      "A tabela-verdade de uma proposição simples como p possui quatro linhas possíveis",
+      "Uma proposição simples pode ser, ao mesmo tempo, verdadeira e falsa, dependendo do contexto"
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "Uma proposição lógica é toda sentença declarativa à qual se pode atribuir um único valor lógico, verdadeiro (V) ou falso (F), nunca os dois simultaneamente (princípio da não contradição) nem nenhum deles (princípio do terceiro excluído). Frases exclamativas, interrogativas e imperativas não são proposições lógicas, pois não podem ser julgadas como verdadeiras ou falsas (alternativa B errada). A tabela-verdade de uma proposição simples possui apenas duas linhas possíveis (V ou F), e não quatro — quatro linhas aparecem em tabelas-verdade de proposições compostas por duas proposições simples (alternativa C errada). Uma proposição não pode ser verdadeira e falsa ao mesmo tempo, conforme o princípio da não contradição (alternativa D errada).",
+      "exemplos": [
+        "\"O guarda está de plantão\" é uma proposição, pois pode ser avaliada como verdadeira ou falsa.",
+        "\"Você está de plantão?\" não é uma proposição lógica, pois é uma pergunta, não uma afirmação."
+      ],
+      "dica": "Proposição = frase declarativa com valor lógico único (V ou F); perguntas, exclamações e ordens nunca são proposições."
+    },
+    "lote": 1
+  },
+  {
+    "id": "rac-0003",
+    "tema": "Conjunção",
+    "enunciado": "Considere as proposições p: \"O policial está no posto\" e q: \"O policial está armado\". A conjunção \"p ∧ q\" (p e q) será considerada verdadeira quando:",
+    "alternativas": [
+      "Pelo menos uma das proposições p ou q for verdadeira",
+      "Ambas as proposições, p e q, forem simultaneamente verdadeiras",
+      "Ambas as proposições, p e q, forem simultaneamente falsas",
+      "Apenas a proposição p for verdadeira, independentemente do valor de q"
+    ],
+    "gabarito": "B",
+    "explicacao": {
+      "texto": "A conjunção \"p ∧ q\" (lida como 'p e q') só é verdadeira quando ambas as proposições envolvidas, p e q, são simultaneamente verdadeiras. Se pelo menos uma delas for falsa, toda a conjunção é falsa. A alternativa A descreve, na verdade, a condição de verdade da disjunção (p ∨ q), não da conjunção. A alternativa C descreveria uma conjunção sempre falsa (pois pelo menos uma proposição é falsa), e a alternativa D ignora o valor de q, que é indispensável para avaliar a conjunção.",
+      "exemplos": [
+        "Se p é verdadeira ('o policial está no posto') e q é verdadeira ('o policial está armado'), então 'p ∧ q' é verdadeira.",
+        "Se p é verdadeira mas q é falsa, a conjunção 'p ∧ q' já é falsa, mesmo que apenas uma das proposições seja falsa."
+      ],
+      "dica": "Conjunção (e): só é verdadeira quando TODAS as proposições envolvidas forem verdadeiras."
+    },
+    "lote": 1
+  },
+  {
+    "id": "rac-0004",
+    "tema": "Disjunção",
+    "enunciado": "Considere as proposições p: \"O motorista será multado\" e q: \"O veículo será apreendido\". A disjunção \"p ∨ q\" (p ou q) será falsa somente quando:",
+    "alternativas": [
+      "Pelo menos uma das proposições, p ou q, for verdadeira",
+      "Ambas as proposições, p e q, forem verdadeiras simultaneamente",
+      "Ambas as proposições, p e q, forem falsas simultaneamente",
+      "Apenas uma das proposições, p ou q, for verdadeira, mas não ambas"
+    ],
+    "gabarito": "C",
+    "explicacao": {
+      "texto": "A disjunção inclusiva \"p ∨ q\" (lida como 'p ou q') somente é falsa quando ambas as proposições envolvidas são falsas simultaneamente; em qualquer outra combinação (uma ou ambas verdadeiras), a disjunção é verdadeira. A alternativa A descreve justamente a condição em que a disjunção é verdadeira, não falsa. A alternativa B descreve um caso em que a disjunção também é verdadeira (basta uma ser verdadeira para a disjunção ser verdadeira). A alternativa D descreve a condição de verdade da disjunção exclusiva (ou...ou), não da disjunção inclusiva comum.",
+      "exemplos": [
+        "Se p é falsa ('o motorista não será multado') e q é falsa ('o veículo não será apreendido'), então 'p ∨ q' é falsa.",
+        "Se apenas uma das proposições for verdadeira, a disjunção inclusiva já é considerada verdadeira."
+      ],
+      "dica": "Disjunção (ou): só é falsa quando TODAS as proposições envolvidas forem falsas; basta uma verdadeira para ser verdadeira."
+    },
+    "lote": 1
+  },
+  {
+    "id": "rac-0005",
+    "tema": "Disjunção exclusiva",
+    "enunciado": "Considere as proposições p: \"O candidato será aprovado na prova objetiva\" e q: \"O candidato será eliminado do concurso\". A disjunção exclusiva \"p ⊻ q\" (ou p, ou q) é verdadeira quando:",
+    "alternativas": [
+      "Exatamente uma das proposições, p ou q, for verdadeira, e a outra for falsa",
+      "Ambas as proposições, p e q, forem verdadeiras simultaneamente",
+      "Ambas as proposições, p e q, forem falsas simultaneamente",
+      "Pelo menos uma das proposições, p ou q, for verdadeira, incluindo o caso de ambas serem verdadeiras"
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "A disjunção exclusiva (ou...ou) é verdadeira apenas quando exatamente uma das proposições envolvidas é verdadeira e a outra é falsa — ou seja, as duas proposições devem ter valores lógicos diferentes entre si. Se ambas forem verdadeiras simultaneamente (alternativa B) ou ambas falsas (alternativa C), a disjunção exclusiva é falsa. A alternativa D descreve, na verdade, a condição de verdade da disjunção inclusiva comum (p ∨ q), que admite ambas serem verdadeiras, diferentemente da exclusiva.",
+      "exemplos": [
+        "Se p é verdadeira e q é falsa, 'ou p, ou q' é verdadeira, pois apenas uma delas se verifica.",
+        "Se ambas as proposições forem verdadeiras ao mesmo tempo, a disjunção exclusiva é falsa, diferentemente da disjunção inclusiva."
+      ],
+      "dica": "Disjunção exclusiva (ou...ou): verdadeira só quando os valores lógicos das proposições forem diferentes (uma V e outra F)."
+    },
+    "lote": 1
+  },
+  {
+    "id": "rac-0006",
+    "tema": "Bicondicional",
+    "enunciado": "Considere as proposições p: \"O veículo está licenciado\" e q: \"O veículo pode circular legalmente\". A proposição bicondicional \"p ↔ q\" (p se e somente se q) é verdadeira quando:",
+    "alternativas": [
+      "p e q possuem o mesmo valor lógico, ou seja, ambas verdadeiras ou ambas falsas",
+      "p é verdadeira e q é falsa",
+      "p é falsa e q é verdadeira",
+      "Apenas quando p e q forem ambas verdadeiras, sendo falsa em qualquer outra combinação"
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "A bicondicional \"p ↔ q\" (lida como 'p se e somente se q') é verdadeira quando as proposições p e q possuem o mesmo valor lógico, ou seja, quando ambas são verdadeiras ou quando ambas são falsas. Ela é falsa apenas quando os valores lógicos de p e q são diferentes entre si (uma V e outra F). As alternativas B e C descrevem justamente casos em que a bicondicional é falsa, por apresentarem valores lógicos diferentes para p e q. A alternativa D está incompleta, pois ignora o caso em que ambas são falsas, que também torna a bicondicional verdadeira.",
+      "exemplos": [
+        "Se p é verdadeira ('veículo licenciado') e q também é verdadeira ('pode circular legalmente'), a bicondicional é verdadeira.",
+        "Se p é falsa e q também é falsa, a bicondicional também é verdadeira, pois ambas possuem o mesmo valor lógico."
+      ],
+      "dica": "Bicondicional (se e somente se): verdadeira quando as proposições têm o MESMO valor lógico (VV ou FF)."
+    },
+    "lote": 1
+  },
+  {
+    "id": "rac-0007",
+    "tema": "Tautologia, contradição e contingência",
+    "enunciado": "Em relação à classificação de proposições compostas quanto ao resultado de sua tabela-verdade, é correto afirmar que:",
+    "alternativas": [
+      "Uma tautologia é uma proposição composta cujo resultado na tabela-verdade é sempre verdadeiro, independentemente dos valores lógicos das proposições simples que a compõem",
+      "Uma contradição é uma proposição composta cujo resultado na tabela-verdade é sempre verdadeiro, em qualquer combinação de valores lógicos",
+      "Uma contingência é uma proposição composta cujo resultado na tabela-verdade é sempre o mesmo, seja sempre verdadeiro ou sempre falso",
+      "Tautologias, contradições e contingências são conceitos aplicáveis apenas a proposições simples, nunca a proposições compostas"
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "Uma tautologia é uma proposição composta cujo resultado na tabela-verdade é sempre verdadeiro (V), independentemente dos valores lógicos atribuídos às proposições simples que a compõem. A contradição, ao contrário do afirmado na alternativa B, é uma proposição composta cujo resultado é sempre falso (F) em qualquer combinação de valores lógicos. A contingência é justamente a proposição composta que não é nem tautologia nem contradição, apresentando tanto resultados verdadeiros quanto falsos na tabela-verdade, dependendo da combinação de valores lógicos das proposições simples — e não um resultado sempre igual, como descrito incorretamente na alternativa C. Esses conceitos se aplicam especificamente a proposições compostas, e não a proposições simples isoladas (alternativa D errada).",
+      "exemplos": [
+        "A proposição 'p ∨ ~p' (p ou não p) é um exemplo clássico de tautologia, sendo sempre verdadeira.",
+        "A proposição 'p ∧ ~p' (p e não p) é um exemplo clássico de contradição, sendo sempre falsa."
+      ],
+      "dica": "Tautologia = sempre V; contradição = sempre F; contingência = varia entre V e F (nem sempre igual)."
+    },
+    "lote": 1
+  },
+  {
+    "id": "rac-0008",
+    "tema": "Negações",
+    "enunciado": "Considere a proposição: \"Todos os policiais do batalhão estão armados\". A negação lógica correta dessa proposição é:",
+    "alternativas": [
+      "Nenhum policial do batalhão está armado",
+      "Pelo menos um policial do batalhão não está armado",
+      "Todos os policiais do batalhão não estão armados",
+      "Alguns policiais do batalhão estão armados"
+    ],
+    "gabarito": "B",
+    "explicacao": {
+      "texto": "A negação de uma proposição universal afirmativa do tipo 'Todo A é B' é uma proposição particular negativa: 'Existe pelo menos um A que não é B' (ou 'Algum A não é B'). Assim, a negação de 'Todos os policiais do batalhão estão armados' é 'Pelo menos um policial do batalhão não está armado' (equivalente a 'Algum policial do batalhão não está armado'). As alternativas A e C transformam a proposição universal afirmativa em universal negativa ('Nenhum...' ou 'Todos... não...'), o que não corresponde à negação lógica correta, mas sim a uma proposição distinta. A alternativa D mantém a ideia de afirmação para 'alguns', mas não nega a característica 'armado', não representando a negação correta da proposição original.",
+      "exemplos": [
+        "Negar 'Todo aluno passou na prova' resulta em 'Pelo menos um aluno não passou na prova', e não 'Nenhum aluno passou'.",
+        "A negação de proposições com quantificador universal ('todo') sempre gera uma proposição com quantificador existencial ('algum... não')."
+      ],
+      "dica": "Negação de 'Todo A é B' = 'Algum A não é B' (nunca é 'Nenhum A é B', que é outra proposição diferente)."
+    },
+    "lote": 1
+  },
+  {
+    "id": "rac-0009",
+    "tema": "Equivalências",
+    "enunciado": "A proposição condicional \"Se chove, então a pista fica escorregadia\" é logicamente equivalente a qual das proposições abaixo?",
+    "alternativas": [
+      "Se a pista não fica escorregadia, então não chove",
+      "Se não chove, então a pista não fica escorregadia",
+      "Se a pista fica escorregadia, então chove",
+      "Chove e a pista não fica escorregadia"
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "Uma proposição condicional \"Se p, então q\" é logicamente equivalente à sua contrapositiva \"Se não q, então não p\". Assim, \"Se chove, então a pista fica escorregadia\" é equivalente a \"Se a pista não fica escorregadia, então não chove\". A alternativa B apresenta a chamada 'inversa' da condicional (se não p, então não q), que não é logicamente equivalente à condicional original. A alternativa C apresenta a 'recíproca' da condicional (se q, então p), que também não é equivalente. A alternativa D representa a negação da condicional (p e não q), que tem valor lógico oposto ao da condicional original, e não equivalente a ela.",
+      "exemplos": [
+        "A condicional 'Se é cachorro, então é mamífero' é equivalente a 'Se não é mamífero, então não é cachorro' (contrapositiva).",
+        "A recíproca 'Se é mamífero, então é cachorro' não tem o mesmo valor lógico da condicional original, pois nem todo mamífero é cachorro."
+      ],
+      "dica": "Condicional 'se p, então q' é equivalente apenas à sua contrapositiva 'se não q, então não p'; recíproca e inversa NÃO são equivalentes à original."
+    },
+    "lote": 1
+  },
+  {
+    "id": "rac-0010",
+    "tema": "Argumentação",
+    "enunciado": "Em relação aos argumentos lógicos, é correto afirmar que um argumento é considerado válido quando:",
+    "alternativas": [
+      "Todas as suas premissas são necessariamente verdadeiras na realidade, independentemente da estrutura lógica do raciocínio",
+      "Sempre que as premissas forem verdadeiras, a conclusão também será necessariamente verdadeira, em razão da estrutura lógica do argumento",
+      "A conclusão é sempre falsa, mesmo quando as premissas são verdadeiras",
+      "Existe pelo menos uma situação em que as premissas são verdadeiras e a conclusão é falsa"
+    ],
+    "gabarito": "B",
+    "explicacao": {
+      "texto": "Um argumento lógico é considerado válido quando, sempre que suas premissas forem verdadeiras, a conclusão também será necessariamente verdadeira, em razão da estrutura lógica (forma) do raciocínio, independentemente do conteúdo específico das premissas. A validade de um argumento não exige que as premissas sejam de fato verdadeiras na realidade (pode-se avaliar a validade de um argumento com premissas falsas, desde que a estrutura garanta a conclusão a partir delas), tornando a alternativa A incorreta como definição de validade. Um argumento cuja conclusão é sempre falsa mesmo com premissas verdadeiras não seria válido, mas sim inválido (alternativa C errada). A existência de uma situação em que as premissas são verdadeiras e a conclusão é falsa é justamente a definição de um argumento inválido, e não válido (alternativa D errada).",
+      "exemplos": [
+        "O argumento 'Todo A é B; x é A; logo, x é B' é válido, pois a conclusão decorre necessariamente das premissas, por sua estrutura lógica.",
+        "Um argumento pode ser válido mesmo com premissas falsas, desde que a estrutura garanta que, SE as premissas fossem verdadeiras, a conclusão também seria."
+      ],
+      "dica": "Validade do argumento = estrutura lógica garante a conclusão a partir das premissas, não depende do conteúdo ser verdadeiro na prática."
+    },
+    "lote": 1
+  },
+  {
+    "id": "rac-0011",
+    "tema": "Conjuntos",
+    "enunciado": "Em uma delegacia, há 50 policiais. Desses, 30 atuam na área de trânsito, 25 atuam na área de investigação, e 10 atuam simultaneamente em ambas as áreas. O número de policiais que não atuam em nenhuma dessas duas áreas é:",
+    "alternativas": [
+      "5",
+      "15",
+      "10",
+      "20"
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "Pelo princípio da inclusão-exclusão, o número de policiais que atuam em pelo menos uma das áreas (trânsito ou investigação) é dado por: n(Trânsito ∪ Investigação) = n(Trânsito) + n(Investigação) - n(Trânsito ∩ Investigação) = 30 + 25 - 10 = 45. Como o total de policiais na delegacia é 50, o número de policiais que não atuam em nenhuma das duas áreas é: 50 - 45 = 5. As demais alternativas resultam de erros no cálculo da união dos conjuntos ou na subtração do total.",
+      "exemplos": [
+        "Esse tipo de problema é resolvido com diagramas de Venn, representando a interseção entre os dois grupos.",
+        "A fórmula n(A ∪ B) = n(A) + n(B) - n(A ∩ B) evita a contagem duplicada dos elementos comuns às duas áreas."
+      ],
+      "dica": "Sempre subtraia a interseção ao somar dois conjuntos (A ∪ B = A + B - interseção), para não contar os elementos comuns duas vezes."
+    },
+    "lote": 1
+  },
+  {
+    "id": "rac-0012",
+    "tema": "Sequências",
+    "enunciado": "Considere a sequência numérica: 3, 7, 11, 15, 19, ... Seguindo o mesmo padrão lógico, qual é o oitavo termo dessa sequência?",
+    "alternativas": [
+      "23",
+      "27",
+      "31",
+      "35"
+    ],
+    "gabarito": "C",
+    "explicacao": {
+      "texto": "A sequência apresentada é uma progressão aritmética (PA) de razão 4 (cada termo é obtido somando 4 ao termo anterior: 3, 7, 11, 15, 19, 23, 27, 31...). Usando a fórmula do termo geral de uma PA: an = a1 + (n-1).r, com a1 = 3, r = 4 e n = 8, temos: a8 = 3 + (8-1).4 = 3 + 28 = 31. As demais alternativas correspondem a outros termos da sequência (23 é o sexto termo, 27 é o sétimo termo) ou a um cálculo incorreto (35).",
+      "exemplos": [
+        "Cada termo dessa sequência é obtido somando-se 4 unidades ao termo anterior, caracterizando uma progressão aritmética.",
+        "Para encontrar qualquer termo de uma PA, pode-se usar a fórmula an = a1 + (n-1).r, sem precisar escrever todos os termos anteriores."
+      ],
+      "dica": "Identifique o padrão (razão) da sequência e use a fórmula do termo geral da PA para encontrar termos distantes sem escrever todos eles."
+    },
+    "lote": 1
+  },
+  {
+    "id": "rac-0013",
+    "tema": "Funções",
+    "enunciado": "Uma função f é definida por f(x) = 2x + 3. Qual é o valor de f(5)?",
+    "alternativas": [
+      "10",
+      "13",
+      "15",
+      "8"
+    ],
+    "gabarito": "B",
+    "explicacao": {
+      "texto": "Para calcular o valor da função f(x) = 2x + 3 quando x = 5, basta substituir o valor de x pela expressão: f(5) = 2.(5) + 3 = 10 + 3 = 13. As demais alternativas resultam de erros de cálculo: 10 corresponderia a considerar apenas o termo '2x' sem somar 3; 15 e 8 correspondem a outros erros aritméticos na aplicação da fórmula.",
+      "exemplos": [
+        "Uma função matemática associa, a cada valor de entrada (x), um único valor de saída (f(x)), por meio de uma regra definida.",
+        "Funções lineares, como f(x) = 2x + 3, representam retas quando representadas graficamente em um plano cartesiano."
+      ],
+      "dica": "Para calcular f(valor), basta substituir 'x' pelo valor informado na fórmula da função e resolver a expressão numérica resultante."
+    },
+    "lote": 1
+  },
+  {
+    "id": "rac-0014",
+    "tema": "Proporcionalidade",
+    "enunciado": "Se 3 operários constroem um muro em 12 dias, trabalhando no mesmo ritmo, quantos dias serão necessários para que 6 operários, trabalhando no mesmo ritmo, construam o mesmo muro?",
+    "alternativas": [
+      "24 dias",
+      "6 dias",
+      "4 dias",
+      "12 dias"
+    ],
+    "gabarito": "B",
+    "explicacao": {
+      "texto": "O número de operários e o número de dias necessários para concluir a obra são grandezas inversamente proporcionais: quanto mais operários trabalhando, menos dias são necessários para concluir a mesma tarefa, mantido o ritmo de trabalho. Assim: 3 operários → 12 dias; 6 operários → x dias. Como as grandezas são inversamente proporcionais: 3 x 12 = 6 x X, logo X = 36/6 = 6 dias. As demais alternativas resultam de erros ao tratar a proporcionalidade como direta (24 dias) ou de outros erros de cálculo (4 e 12 dias).",
+      "exemplos": [
+        "Dobrar o número de trabalhadores, mantendo o mesmo ritmo individual, tende a reduzir pela metade o tempo necessário para concluir a tarefa.",
+        "Grandezas inversamente proporcionais têm o produto constante: ao multiplicar uma, divide-se a outra na mesma proporção."
+      ],
+      "dica": "Operários x dias = grandezas inversamente proporcionais: mais trabalhadores, menos tempo (produto constante)."
+    },
+    "lote": 1
+  },
+  {
+    "id": "rac-0015",
+    "tema": "Porcentagem",
+    "enunciado": "Em uma operação de fiscalização, 400 veículos foram abordados, e 15% deles foram autuados por alguma infração de trânsito. Quantos veículos foram autuados nessa operação?",
+    "alternativas": [
+      "40",
+      "60",
+      "15",
+      "80"
+    ],
+    "gabarito": "B",
+    "explicacao": {
+      "texto": "Para calcular 15% de 400, basta multiplicar 400 por 0,15 (ou por 15/100): 400 x 0,15 = 60. Portanto, 60 veículos foram autuados na operação. As demais alternativas decorrem de erros de cálculo: 40 corresponderia a 10% de 400; 15 seria apenas a repetição do percentual, sem o cálculo correto; e 80 corresponderia a 20% de 400.",
+      "exemplos": [
+        "Calcular porcentagens é comum em estatísticas de fiscalização de trânsito, como taxas de autuação ou de acidentes.",
+        "Para calcular x% de um valor V, basta multiplicar V por (x/100)."
+      ],
+      "dica": "Para calcular x% de um valor, multiplique o valor pela fração x/100 (ou pelo decimal equivalente)."
+    },
+    "lote": 1
+  },
+  {
+    "id": "rac-0016",
+    "tema": "Matemática financeira",
+    "enunciado": "Um capital de R$ 2.000,00 é aplicado a uma taxa de juros simples de 5% ao mês, durante 4 meses. O valor total dos juros obtidos ao final desse período é de:",
+    "alternativas": [
+      "R$ 100,00",
+      "R$ 200,00",
+      "R$ 400,00",
+      "R$ 500,00"
+    ],
+    "gabarito": "C",
+    "explicacao": {
+      "texto": "No regime de juros simples, os juros são calculados pela fórmula J = C x i x t, em que C é o capital, i é a taxa de juros (em forma decimal) e t é o tempo. Assim: J = 2000 x 0,05 x 4 = 400. Portanto, o valor total dos juros obtidos é R$ 400,00. As demais alternativas resultam de erros no cálculo: R$ 100,00 corresponderia a apenas um mês de juros; R$ 200,00 corresponderia a dois meses; e R$ 500,00 não corresponde a nenhuma etapa correta do cálculo apresentado.",
+      "exemplos": [
+        "Nos juros simples, o valor dos juros de cada período é sempre o mesmo, calculado sobre o capital inicial.",
+        "Em 4 meses, a 5% ao mês sobre R$ 2.000,00, cada mês gera R$ 100,00 de juros, totalizando R$ 400,00 ao final do período."
+      ],
+      "dica": "Juros simples: J = C x i x t (capital x taxa decimal x tempo); não há juros sobre juros, diferentemente dos juros compostos."
+    },
+    "lote": 1
+  },
+  {
+    "id": "rac-0017",
+    "tema": "Análise combinatória",
+    "enunciado": "Uma equipe de fiscalização é formada por 3 policiais, escolhidos entre um grupo de 6 policiais disponíveis, sem considerar a ordem de escolha. De quantas formas distintas essa equipe pode ser formada?",
+    "alternativas": [
+      "20",
+      "120",
+      "18",
+      "6"
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "Como a ordem de escolha dos policiais não importa (trata-se apenas de formar um grupo, não de atribuir funções específicas), o problema deve ser resolvido por meio de uma combinação simples: C(6,3) = 6! / [3! x (6-3)!] = 6! / (3! x 3!) = 720 / (6 x 6) = 720/36 = 20. Portanto, existem 20 formas distintas de formar a equipe. A alternativa B (120) corresponderia a um arranjo (ordem importando), o que não é o caso aqui. As alternativas C e D resultam de erros de cálculo na aplicação da fórmula de combinação.",
+      "exemplos": [
+        "Quando a ordem não importa (apenas formar um grupo), utiliza-se a combinação; quando a ordem importa (como definir cargos distintos), utiliza-se o arranjo.",
+        "A fórmula de combinação é C(n,p) = n! / [p! x (n-p)!], em que n é o total de elementos e p é o número de elementos escolhidos."
+      ],
+      "dica": "Se a ordem NÃO importa, use combinação (C); se a ordem importa, use arranjo (A) ou permutação (P)."
+    },
+    "lote": 1
+  },
+  {
+    "id": "rac-0018",
+    "tema": "Probabilidade",
+    "enunciado": "Em uma urna há 10 bolas numeradas de 1 a 10. Retirando-se uma bola ao acaso, qual é a probabilidade de que o número sorteado seja par?",
+    "alternativas": [
+      "1/2",
+      "1/5",
+      "3/10",
+      "1/10"
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "Entre os números de 1 a 10, existem 5 números pares (2, 4, 6, 8 e 10) e 5 números ímpares (1, 3, 5, 7 e 9), totalizando 10 números possíveis. A probabilidade de um evento é calculada pela razão entre o número de casos favoráveis e o número de casos possíveis: P = 5/10 = 1/2. As demais alternativas (1/5, 3/10, 1/10) não correspondem a esse cálculo correto.",
+      "exemplos": [
+        "A probabilidade de sortear um número par entre 1 e 10 é a mesma de sortear um número ímpar, pois há 5 pares e 5 ímpares.",
+        "Problemas de probabilidade simples sempre seguem a razão: número de casos favoráveis dividido pelo número de casos possíveis."
+      ],
+      "dica": "Probabilidade = casos favoráveis / casos possíveis; conte com cuidado quantos números atendem à condição pedida."
+    },
+    "lote": 1
+  },
+  {
+    "id": "rac-0019",
+    "tema": "Estatística",
+    "enunciado": "Em uma pesquisa com 5 policiais sobre o número de abordagens realizadas em um plantão, foram registrados os seguintes valores: 4, 6, 7, 8, 10. A média aritmética do número de abordagens realizadas por esses policiais é:",
+    "alternativas": [
+      "6",
+      "6,8",
+      "7",
+      "8"
+    ],
+    "gabarito": "C",
+    "explicacao": {
+      "texto": "A média aritmética é calculada pela soma de todos os valores dividida pelo número total de elementos: (4 + 6 + 7 + 8 + 10) / 5 = 35 / 5 = 7. Portanto, a média aritmética correta é 7. As demais alternativas (6, 6,8 e 8) resultam de erros no somatório ou na divisão pelo número de elementos do conjunto.",
+      "exemplos": [
+        "A média aritmética simples soma todos os valores de um conjunto e divide pelo número de elementos desse conjunto.",
+        "Diferente da mediana (valor central) ou da moda (valor mais frequente), a média considera o valor de todos os elementos do conjunto."
+      ],
+      "dica": "Média aritmética = soma de todos os valores ÷ número de valores do conjunto."
+    },
+    "lote": 1
+  }
+]

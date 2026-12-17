@@ -369,6 +369,65 @@ o slot de imagem funcionando normalmente). Três pontos exatos:
 independentes — uma tela não deveria esconder a estrutura inteira só porque o conteúdo ainda não
 existe, principalmente quando a estrutura serve pra outra coisa também (aqui: colar imagem).**
 
+## Campo `tema` de um item: nem sempre é o `id` do nó (dezembro/2026)
+
+Ao criar 1 pergunta de teste pra cada uma das 12 matérias recém-habilitadas na Stamina, usei o `id`
+do nó-folha da taxonomia como valor do campo `"tema"` do item (ex.: `"constitucional-remedios-constitucionais"`).
+Resultado: a pergunta não apareceu na pasta certa, caiu toda num balde genérico "Outros assuntos" —
+porque `temasDiretosTaxonomia(n)` só usa `n.id` quando o nó **não** tem a propriedade `temas` (array)
+definida; quando o nó **tem** `temas: [...]`, é esse(s) texto(s) — não o id — que o item precisa usar no
+campo `tema`. Muitos nós-folha das taxonomias (especialmente as mais antigas/`questoes`) têm esse
+`temas: ["Nome legível"]` em vez de contar só com o id.
+
+**Regra: antes de escrever o campo `tema` de qualquer item novo (objetivas ou questoes), ler o nó-folha
+de destino na `TAXONOMIA_<SIGLA>` e checar se ele tem `temas: [...]` — se tiver, usar exatamente essa
+string (não o `id`); só usar o `id` quando o nó não tiver `temas` definido.** Dá pra extrair isso com um
+script Node pequeno (ver histórico desta sessão) em vez de supor.
+
+## Uma questão por nó-folha nas 12 matérias novas da Stamina (dezembro/2026)
+
+Completando o trabalho da seção anterior: o usuário pediu "uma questão em cada nó-folha, em cada
+matéria" — ou seja, toda pasta-folha da taxonomia das 12 matérias recém-habilitadas (que tinham só 1
+questão-semente cada) passou a ter pelo menos 1 item de múltipla escolha. `portugues.json` (180) e
+`transito.json` (97) não foram tocados, como pedido.
+
+Contagem de itens por matéria (nós-folha = itens, 1:1), antes → depois:
+
+| Matéria | Antes | Depois |
+|---|---|---|
+| raciocinio | 1 | 19 |
+| informatica | 1 | 15 |
+| fisica | 1 | 17 |
+| etica | 1 | 12 |
+| geopolitica | 1 | 14 |
+| ingles | 1 | 15 |
+| administrativo | 1 | 21 |
+| constitucional | 1 | 22 |
+| penal | 1 | 21 |
+| processo-penal | 1 | 22 |
+| leg-especial | 1 | 14 |
+| direitos-humanos | 1 | 22 |
+
+Processo usado:
+
+1. Script Node (o mesmo da sessão anterior, ver seção "Campo `tema` de um item") extraiu, de cada
+   `TAXONOMIA_<SIGLA>` em `index.html`, a lista de nós-folha (`id`, `nome`, `temas`, `path`). Nas 12
+   matérias, todo nó-folha já tinha `temas: ["..."]` definido — nenhum precisou cair no fallback do
+   `id` nesta leva, mas a checagem foi feita nó a nó mesmo assim.
+2. Para cada nó-folha sem questão ainda, uma questão nova foi escrita no mesmo formato de
+   `portugues.json` (`id`, `tema`, `enunciado`, `alternativas` com 4 strings, `gabarito`,
+   `explicacao: {texto, exemplos, dica}`, `lote: 1`), com o campo `tema` igual à string de `temas[0]`
+   do nó (nunca o `id`), continuando a numeração de `id` da questão-semente de cada matéria (ex.:
+   `con-0002` em diante para `constitucional.json`).
+3. Verificação com script Node dedicado: para as 12 matérias, 100% dos itens têm `tema` batendo com
+   exatamente um nó-folha da taxonomia (nenhum caiu no balde "Outros assuntos"), e a contagem de itens
+   bate exatamente com a contagem de nós-folha (sem id/tema duplicado).
+4. Build isolado (`cp -r` para `/tmp`, `node ferramentas/montar-site.mjs`) rodou sem erro, confirmando
+   que nada em `public/`, `index.html` ou no site quebrou.
+
+Nenhum arquivo fora de `objetivas/<slug>.json` das 12 matérias foi alterado (nem `questoes/*.json`,
+nem `index.html`, nem `css/`, `api/` ou `db/`).
+
 ## Combinado para depois (ainda não implementado)
 
 - **Olho no CTB:** ícone que abre um modal com o texto do artigo, a explicação e, quando houver, uma imagem. O conteúdo fica salvo uma vez por artigo; as questões apontam para ele pelo campo `ref`. Falta decidir se o modal fica disponível antes de responder (consulta) ou só depois (correção).

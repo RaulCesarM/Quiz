@@ -1,1 +1,443 @@
-[]
+[
+  {
+    "id": "pen-0001",
+    "tema": "Crimes contra a administração pública: peculato",
+    "enunciado": "O funcionário público que se apropria de dinheiro, valor ou qualquer outro bem móvel, público ou particular, de que tem a posse em razão do cargo, ou o desvia, em proveito próprio ou de outrem, pratica o crime de:",
+    "alternativas": [
+      "Concussão",
+      "Peculato",
+      "Corrupção passiva",
+      "Prevaricação"
+    ],
+    "gabarito": "B",
+    "explicacao": {
+      "texto": "Essa é a descrição literal do crime de peculato-apropriação (art. 312, caput, do Código Penal). Concussão (art. 316) é exigir vantagem indevida para si ou para outrem. Corrupção passiva (art. 317) é solicitar ou receber vantagem indevida em razão da função. Prevaricação (art. 319) é retardar ou deixar de praticar ato de ofício, ou praticá-lo contra disposição legal, para satisfazer interesse ou sentimento pessoal — nenhuma delas envolve a apropriação de bem que já estava na posse do funcionário.",
+      "exemplos": [
+        "Um servidor que recebe dinheiro público para repasse e o utiliza para pagar despesas pessoais comete peculato-apropriação.",
+        "Peculato-desvio ocorre quando o bem é desviado em proveito de terceiro, e não do próprio agente."
+      ],
+      "dica": "Peculato sempre envolve bem que já estava na posse do funcionário por causa do cargo — é isso que o diferencia da concussão e da corrupção passiva."
+    },
+    "lote": 1
+  },
+  {
+    "id": "pen-0002",
+    "tema": "Princípios",
+    "enunciado": "Em relação aos princípios do Direito Penal, o princípio da legalidade, previsto no art. 1º do Código Penal, estabelece que:",
+    "alternativas": [
+      "Não há crime sem lei anterior que o defina, nem pena sem prévia cominação legal",
+      "A lei penal pode ser aplicada por analogia para criar novos tipos penais incriminadores, em prol da segurança pública",
+      "Os costumes sociais podem, por si só, criar crimes e penas, independentemente de lei formal",
+      "A pena pode ser aplicada mesmo sem previsão legal, desde que o fato seja socialmente reprovável"
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "O princípio da legalidade (também chamado de reserva legal), previsto no art. 1º do Código Penal e no art. 5º, XXXIX, da Constituição Federal, estabelece que não há crime sem lei anterior que o defina, nem pena sem prévia cominação legal. Esse princípio veda expressamente a analogia in malam partem, ou seja, a utilização de analogia para criar tipos penais incriminadores ou agravar a situação do réu, o que torna a alternativa B incorreta. Os costumes, por si só, não têm força para criar crimes e penas, sendo exigida lei em sentido formal e estrito para tanto (alternativa C errada). A aplicação de pena sem previsão legal, fundamentada apenas na reprovabilidade social do fato, violaria diretamente o princípio da legalidade (alternativa D errada).",
+      "exemplos": [
+        "Um comportamento socialmente reprovável, mas não previsto como crime em lei, não pode ser punido penalmente, por força do princípio da legalidade.",
+        "A criação de novos tipos penais depende de lei aprovada pelo Poder Legislativo, não podendo ser feita por analogia ou costume."
+      ],
+      "dica": "Legalidade penal: nullum crimen, nulla poena sine lege — sem lei prévia, não há crime nem pena; veda analogia para prejudicar o réu."
+    },
+    "lote": 1
+  },
+  {
+    "id": "pen-0003",
+    "tema": "Aplicação da lei penal",
+    "enunciado": "Em relação à aplicação da lei penal no tempo, é correto afirmar que:",
+    "alternativas": [
+      "A lei penal, em regra, não retroage, salvo para beneficiar o réu, hipótese em que a retroatividade é admitida mesmo após o trânsito em julgado da sentença condenatória",
+      "A lei penal posterior que de qualquer modo prejudique o réu pode ser aplicada retroativamente, desde que haja interesse público relevante",
+      "A abolitio criminis (quando uma lei posterior deixa de considerar crime um fato antes incriminado) não produz qualquer efeito sobre condenações já transitadas em julgado",
+      "A novatio legis incriminadora, que cria um novo tipo penal, pode ser aplicada a fatos praticados antes de sua vigência"
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "A lei penal, em regra, não retroage (irretroatividade da lei penal), salvo para beneficiar o réu (retroatividade da lei penal mais benéfica), hipótese em que a retroatividade é admitida mesmo após o trânsito em julgado da sentença condenatória, nos termos do art. 2º, parágrafo único, do Código Penal, e do art. 5º, XL, da Constituição Federal. A lei penal mais severa (novatio legis in pejus), que de qualquer modo prejudique o réu, não pode retroagir, mesmo que haja alegado interesse público, pois isso violaria a garantia constitucional da irretroatividade da lei penal mais gravosa (alternativa B errada). A abolitio criminis, ao contrário do afirmado na alternativa C, faz cessar todos os efeitos penais da condenação, inclusive após o trânsito em julgado, embora os efeitos civis possam persistir. A novatio legis incriminadora (lei nova que cria crime antes inexistente) não pode ser aplicada a fatos anteriores à sua vigência, em respeito ao princípio da irretroatividade da lei penal mais gravosa (alternativa D errada).",
+      "exemplos": [
+        "Se uma lei posterior reduz a pena de um crime, essa redução deve ser aplicada retroativamente, mesmo a quem já foi condenado anteriormente.",
+        "Caso uma conduta deixe de ser crime por lei posterior (abolitio criminis), cessam a execução e os efeitos penais da condenação, mesmo transitada em julgado."
+      ],
+      "dica": "Lei penal mais benéfica sempre retroage (mesmo após trânsito em julgado); lei penal mais severa nunca retroage."
+    },
+    "lote": 1
+  },
+  {
+    "id": "pen-0004",
+    "tema": "Teoria do crime",
+    "enunciado": "Segundo a teoria analítica do crime, adotada predominantemente pela doutrina brasileira (teoria finalista), o crime é composto pelos seguintes elementos estruturais:",
+    "alternativas": [
+      "Fato típico, ilicitude e culpabilidade",
+      "Apenas o fato típico, sendo os demais elementos irrelevantes para a configuração do crime",
+      "Dolo, culpa e preterdolo, exclusivamente",
+      "Imputabilidade, potencial consciência da ilicitude e exigibilidade de conduta diversa, apenas"
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "Segundo a teoria analítica (ou tripartida) do crime, majoritariamente adotada pela doutrina e jurisprudência brasileiras, o crime é composto por três elementos estruturais: fato típico, ilicitude (antijuridicidade) e culpabilidade. A ausência de qualquer um desses elementos afasta a configuração do crime. A alternativa B está incorreta, pois reduz o crime a apenas um dos três elementos (fato típico), ignorando a ilicitude e a culpabilidade. A alternativa C apresenta apenas espécies de elemento subjetivo do tipo (dolo, culpa e preterdolo), que são parte do fato típico, não correspondendo à estrutura completa do crime. A alternativa D apresenta apenas elementos que compõem a culpabilidade (imputabilidade, potencial consciência da ilicitude e exigibilidade de conduta diversa), que é apenas um dos três elementos do crime, e não sua totalidade.",
+      "exemplos": [
+        "Um fato que se enquadra na descrição legal de um crime (fato típico), mas praticado em legítima defesa (excludente de ilicitude), não configura crime.",
+        "Mesmo havendo fato típico e ilícito, a ausência de culpabilidade (por exemplo, inimputabilidade por doença mental) pode afastar a punição penal."
+      ],
+      "dica": "Crime (teoria tripartida/finalista) = fato típico + ilicitude + culpabilidade; faltando qualquer um, não há crime."
+    },
+    "lote": 1
+  },
+  {
+    "id": "pen-0005",
+    "tema": "Excludentes de ilicitude",
+    "enunciado": "São causas de exclusão da ilicitude previstas no art. 23 do Código Penal:",
+    "alternativas": [
+      "O erro de tipo e o erro de proibição",
+      "A legítima defesa, o estado de necessidade, o estrito cumprimento de dever legal e o exercício regular de direito",
+      "A coação moral irresistível e a obediência hierárquica",
+      "A menoridade penal e a doença mental"
+    ],
+    "gabarito": "B",
+    "explicacao": {
+      "texto": "O art. 23 do Código Penal prevê como causas de exclusão da ilicitude (antijuridicidade) a legítima defesa, o estado de necessidade, o estrito cumprimento de dever legal e o exercício regular de direito. O erro de tipo e o erro de proibição (alternativa A) são institutos relacionados à exclusão do dolo/culpa ou da potencial consciência da ilicitude, afetando a tipicidade ou a culpabilidade, e não a ilicitude diretamente. A coação moral irresistível e a obediência hierárquica (alternativa C) são causas que excluem a culpabilidade (por inexigibilidade de conduta diversa), e não a ilicitude. A menoridade penal e a doença mental (alternativa D) são causas relacionadas à inimputabilidade, elemento da culpabilidade, não da ilicitude.",
+      "exemplos": [
+        "Um policial que utiliza força proporcional para repelir injusta agressão atual contra sua vida age em legítima defesa, excludente de ilicitude.",
+        "Um agente de trânsito que, cumprindo determinação legal, apreende um veículo, age em estrito cumprimento de dever legal."
+      ],
+      "dica": "Excludentes de ilicitude (art. 23, CP): legítima defesa, estado de necessidade, estrito cumprimento de dever legal, exercício regular de direito."
+    },
+    "lote": 1
+  },
+  {
+    "id": "pen-0006",
+    "tema": "Culpabilidade",
+    "enunciado": "Segundo a teoria normativa pura (finalista) da culpabilidade, adotada pela doutrina majoritária brasileira, são elementos da culpabilidade:",
+    "alternativas": [
+      "Imputabilidade, potencial consciência da ilicitude e exigibilidade de conduta diversa",
+      "Dolo e culpa, exclusivamente, que seriam os únicos elementos da culpabilidade",
+      "Tipicidade formal e tipicidade material",
+      "Ilicitude e punibilidade, apenas"
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "Segundo a teoria normativa pura (finalista) da culpabilidade, adotada majoritariamente pela doutrina brasileira, são elementos da culpabilidade: a imputabilidade (capacidade de entender o caráter ilícito do fato e de se determinar conforme esse entendimento), a potencial consciência da ilicitude (possibilidade de o agente conhecer que o fato é ilícito) e a exigibilidade de conduta diversa (possibilidade de o agente, nas circunstâncias, ter agido de forma diferente, conforme o direito). O dolo e a culpa, na teoria finalista, migraram para o fato típico (como elementos subjetivos da conduta), e não permaneceram como elementos exclusivos da culpabilidade (alternativa B errada). Tipicidade formal e material (alternativa C) são conceitos relacionados ao fato típico, não à culpabilidade. Ilicitude e punibilidade (alternativa D) são elementos distintos da culpabilidade na estrutura do crime.",
+      "exemplos": [
+        "Um agente inimputável, como um doente mental grave, pode ter excluída sua culpabilidade por ausência de imputabilidade.",
+        "A coação moral irresistível pode excluir a culpabilidade por afastar a exigibilidade de conduta diversa."
+      ],
+      "dica": "Culpabilidade (teoria finalista): imputabilidade + potencial consciência da ilicitude + exigibilidade de conduta diversa (dolo/culpa migraram para o fato típico)."
+    },
+    "lote": 1
+  },
+  {
+    "id": "pen-0007",
+    "tema": "Imputabilidade",
+    "enunciado": "Em relação à imputabilidade penal, é correto afirmar que, nos termos do Código Penal:",
+    "alternativas": [
+      "É isento de pena o agente que, por doença mental ou desenvolvimento mental incompleto ou retardado, era, ao tempo da ação ou omissão, inteiramente incapaz de entender o caráter ilícito do fato ou de determinar-se de acordo com esse entendimento",
+      "Os menores de 18 anos respondem penalmente da mesma forma que os maiores de idade, sujeitos às mesmas penas previstas no Código Penal",
+      "A embriaguez, mesmo quando completa e proveniente de caso fortuito ou força maior, jamais exclui a imputabilidade penal",
+      "A emoção e a paixão sempre excluem a imputabilidade penal, isentando o agente de qualquer responsabilidade"
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "O Código Penal (art. 26) estabelece que é isento de pena o agente que, por doença mental ou desenvolvimento mental incompleto ou retardado, era, ao tempo da ação ou omissão, inteiramente incapaz de entender o caráter ilícito do fato ou de determinar-se de acordo com esse entendimento (inimputabilidade). Os menores de 18 anos são considerados penalmente inimputáveis, sujeitos à legislação especial (Estatuto da Criança e do Adolescente), e não às mesmas penas do Código Penal aplicáveis a adultos (alternativa B errada). A embriaguez completa, proveniente de caso fortuito ou força maior, pode sim excluir a imputabilidade, quando o agente, em razão dela, for inteiramente incapaz de entender o caráter ilícito do fato (alternativa C errada, pois afirma categoricamente o contrário). A emoção e a paixão, nos termos do art. 28, I, do Código Penal, não excluem a imputabilidade penal, ressalvadas hipóteses específicas de atenuação de pena previstas em lei, não isentando o agente de responsabilidade (alternativa D errada).",
+      "exemplos": [
+        "Um agente com grave transtorno mental, incapaz de compreender a ilicitude de seus atos no momento do crime, pode ser considerado inimputável.",
+        "A embriaguez voluntária, em regra, não exclui a imputabilidade, diferentemente da embriaguez completa decorrente de caso fortuito ou força maior."
+      ],
+      "dica": "Inimputabilidade (art. 26, CP): doença mental/desenvolvimento incompleto + incapacidade TOTAL de entender ou se determinar; emoção/paixão NÃO excluem imputabilidade."
+    },
+    "lote": 1
+  },
+  {
+    "id": "pen-0008",
+    "tema": "Erro",
+    "enunciado": "Em relação ao erro de tipo e ao erro de proibição, previstos no Código Penal, é correto afirmar que:",
+    "alternativas": [
+      "O erro de tipo essencial e inevitável exclui o dolo e a culpa, afastando a tipicidade do fato",
+      "O erro de proibição afeta exclusivamente o dolo do agente, nunca sua culpabilidade",
+      "O erro de tipo evitável (vencível) sempre exclui tanto o dolo quanto a culpa, isentando o agente de qualquer responsabilidade penal",
+      "O erro sobre a ilicitude do fato (erro de proibição), quando inevitável, nunca produz qualquer efeito sobre a culpabilidade do agente"
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "O erro de tipo essencial e inevitável (invencível), previsto no art. 20 do Código Penal, exclui o dolo e a culpa, afastando a própria tipicidade do fato, de modo que o agente não responde nem a título de dolo nem de culpa. O erro de proibição, previsto no art. 21 do Código Penal, não afeta o dolo, mas sim a potencial consciência da ilicitude, elemento da culpabilidade — por isso, quando inevitável, isenta o agente de pena (exclui a culpabilidade), e quando evitável, apenas reduz a pena, não afetando diretamente o dolo (alternativa B errada). O erro de tipo evitável (vencível), diferentemente do que afirma a alternativa C, exclui apenas o dolo, permitindo a punição do agente a título de culpa, se prevista a modalidade culposa para o crime em questão. O erro de proibição inevitável, ao contrário do que afirma a alternativa D, isenta o agente de pena justamente por excluir a potencial consciência da ilicitude, elemento da culpabilidade.",
+      "exemplos": [
+        "Um caçador que atira em um colega de caça, supondo tratar-se de um animal, e esse erro era inevitável, pode ter excluído o dolo e a culpa, por erro de tipo.",
+        "Um estrangeiro que desconhece totalmente, de forma escusável, que determinada conduta é proibida no Brasil pode se beneficiar do erro de proibição inevitável."
+      ],
+      "dica": "Erro de tipo: afeta dolo/culpa (fato típico); erro de proibição: afeta a consciência da ilicitude (culpabilidade). Inevitável = isenta; evitável = reduz pena ou permite punição por culpa."
+    },
+    "lote": 1
+  },
+  {
+    "id": "pen-0009",
+    "tema": "Iter criminis e tentativa",
+    "enunciado": "Em relação às fases de realização do crime (iter criminis) e à tentativa, prevista no art. 14, II, do Código Penal, é correto afirmar que:",
+    "alternativas": [
+      "A cogitação, fase inicial do iter criminis, em que o agente apenas idealiza mentalmente o crime, é, em regra, impunível",
+      "A tentativa ocorre quando o agente não inicia a execução do crime, permanecendo apenas na fase de cogitação",
+      "Na tentativa, o crime é sempre consumado, havendo apenas atraso na produção do resultado",
+      "O Código Penal prevê, para o crime tentado, pena idêntica à do crime consumado, sem qualquer redução"
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "A cogitação, primeira fase do iter criminis (caminho do crime), em que o agente apenas idealiza mentalmente a prática do delito, sem exteriorizar qualquer ato, é, em regra, impunível, pois o Direito Penal não pune o pensamento isolado, mas apenas condutas exteriorizadas. A tentativa, nos termos do art. 14, II, do Código Penal, ocorre quando o agente inicia a execução do crime, mas este não se consuma por circunstâncias alheias à vontade do agente, e não quando o agente sequer inicia a execução, permanecendo na cogitação (alternativa B errada). Na tentativa, por definição, o crime não se consuma, havendo apenas início de execução sem produção do resultado pretendido, diferentemente do afirmado na alternativa C. O Código Penal prevê, para o crime tentado, pena correspondente à do crime consumado, diminuída de um a dois terços, salvo disposição em contrário, não sendo idêntica à pena do crime consumado (alternativa D errada).",
+      "exemplos": [
+        "Planejar mentalmente um assalto, sem qualquer ato exterior, não é punível, por se tratar de mera cogitação.",
+        "Um agente que efetua disparos contra a vítima, visando matá-la, mas que é impedido de concluir o crime por intervenção de terceiros, pode responder por tentativa de homicídio."
+      ],
+      "dica": "Iter criminis: cogitação (impunível) → preparação (em regra impunível) → execução → consumação; tentativa = iniciada a execução, sem consumação por circunstâncias alheias à vontade do agente."
+    },
+    "lote": 1
+  },
+  {
+    "id": "pen-0010",
+    "tema": "Concurso de pessoas",
+    "enunciado": "Em relação ao concurso de pessoas, previsto no art. 29 do Código Penal, é correto afirmar que:",
+    "alternativas": [
+      "Quem, de qualquer modo, concorre para o crime incide nas penas a este cominadas, na medida de sua culpabilidade",
+      "A coautoria e a participação produzem exatamente os mesmos efeitos jurídicos, sem qualquer distinção quanto à responsabilidade penal",
+      "O partícipe de um crime sempre responde com a mesma pena do autor principal, independentemente do grau de sua contribuição",
+      "O Código Penal não admite a figura da participação de menor importância como causa de diminuição de pena"
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "O art. 29, caput, do Código Penal estabelece que quem, de qualquer modo, concorre para o crime incide nas penas a este cominadas, na medida de sua culpabilidade, consagrando a chamada teoria monista (ou unitária) mitigada, segundo a qual todos que concorrem para o crime respondem pelo mesmo tipo penal, mas a pena é individualizada conforme a culpabilidade de cada concorrente. Embora coautoria e participação sejam ambas formas de concurso de pessoas, a lei estabelece distinções e possibilidades de tratamento diferenciado, como a participação de menor importância, não produzindo exatamente os mesmos efeitos jurídicos automaticamente (alternativa B errada). O partícipe não responde necessariamente com a mesma pena do autor principal, já que o § 1º do art. 29 prevê a redução de pena para o caso de participação de menor importância (alternativa C errada, e essa mesma previsão contradiz diretamente a alternativa D, que nega a existência desse instituto).",
+      "exemplos": [
+        "Um motorista que, sem saber do plano criminoso detalhado, apenas transporta os autores de um roubo até o local, pode ter sua participação considerada de menor importância, com redução de pena.",
+        "Dois indivíduos que planejam e executam juntos um furto são considerados coautores do crime."
+      ],
+      "dica": "Concurso de pessoas (art. 29, CP): todos respondem pelo mesmo crime, mas a pena é individualizada conforme a culpabilidade; participação de menor importância reduz a pena."
+    },
+    "lote": 1
+  },
+  {
+    "id": "pen-0011",
+    "tema": "Concurso de crimes",
+    "enunciado": "Em relação ao concurso de crimes, previsto no Código Penal, é correto afirmar que o concurso material (ou real) ocorre quando o agente:",
+    "alternativas": [
+      "Mediante mais de uma ação ou omissão, pratica dois ou mais crimes, idênticos ou não, aplicando-se cumulativamente as penas correspondentes",
+      "Pratica dois ou mais crimes mediante uma única ação ou omissão, aplicando-se apenas a pena mais grave, aumentada de um sexto até a metade",
+      "Pratica uma pluralidade de condutas da mesma espécie, em condições de tempo, lugar e maneira de execução semelhantes, considerando-se os crimes subsequentes como continuação do primeiro",
+      "Comete um único crime, com uma única conduta e um único resultado, não havendo que se falar em concurso de crimes nessa hipótese"
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "O concurso material (ou real) de crimes, previsto no art. 69 do Código Penal, ocorre quando o agente, mediante mais de uma ação ou omissão, pratica dois ou mais crimes, idênticos ou não, aplicando-se cumulativamente as penas correspondentes a cada um deles (sistema do cúmulo material). A alternativa B descreve o concurso formal (ou ideal) de crimes, previsto no art. 70 do Código Penal, em que uma única conduta produz dois ou mais resultados criminosos, aplicando-se, em regra, a pena mais grave aumentada. A alternativa C descreve o crime continuado, previsto no art. 71 do Código Penal, em que crimes da mesma espécie, cometidos em condições semelhantes de tempo, lugar e modo de execução, são considerados, por ficção jurídica, como continuação do primeiro. A alternativa D não descreve hipótese de concurso de crimes, já que trata de crime único, sem pluralidade de condutas ou resultados.",
+      "exemplos": [
+        "Um indivíduo que, em ocasiões distintas, pratica um furto e, dias depois, uma lesão corporal contra outra pessoa, responde por concurso material de crimes.",
+        "No concurso material, as penas de cada crime praticado são somadas (cúmulo material), diferentemente do que ocorre no concurso formal."
+      ],
+      "dica": "Concurso material: mais de uma conduta, mais de um crime, penas somadas (cúmulo material); concurso formal: uma conduta, dois ou mais crimes; crime continuado: crimes da mesma espécie, em condições semelhantes."
+    },
+    "lote": 1
+  },
+  {
+    "id": "pen-0012",
+    "tema": "Penas",
+    "enunciado": "Em relação às espécies de penas previstas no Código Penal, é correto afirmar que:",
+    "alternativas": [
+      "As penas privativas de liberdade compreendem a reclusão e a detenção, podendo ser substituídas, em determinadas hipóteses legais, por penas restritivas de direitos",
+      "A pena de multa não pode, em nenhuma hipótese, ser aplicada cumulativamente com pena privativa de liberdade",
+      "As penas restritivas de direitos são sempre mais gravosas que as penas privativas de liberdade, substituindo-as apenas em casos excepcionais de maior gravidade",
+      "O Código Penal brasileiro admite a pena de morte para crimes hediondos, em caráter excepcional"
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "O Código Penal brasileiro prevê, como penas privativas de liberdade, a reclusão e a detenção, que podem ser substituídas por penas restritivas de direitos quando preenchidos determinados requisitos legais (como crimes culposos ou crimes dolosos com pena não superior a 4 anos, cometidos sem violência ou grave ameaça à pessoa, entre outros critérios previstos no art. 44 do Código Penal). A pena de multa pode, sim, ser aplicada cumulativamente com a pena privativa de liberdade, quando a lei expressamente previr essa cumulação para determinado crime (alternativa B errada). As penas restritivas de direitos são consideradas, em regra, penas alternativas e menos gravosas que as privativas de liberdade, sendo aplicadas justamente para evitar o encarceramento em casos de menor gravidade, e não o contrário (alternativa C errada). O ordenamento jurídico brasileiro não admite a pena de morte, salvo em caso de guerra declarada, nos termos restritos do Código Penal Militar, não sendo admitida para crimes hediondos em tempos de paz (alternativa D errada).",
+      "exemplos": [
+        "Um condenado por furto simples, sem antecedentes e sem violência, pode ter sua pena privativa de liberdade substituída por prestação de serviços à comunidade.",
+        "A multa cumulada com reclusão é prevista, por exemplo, para o crime de peculato."
+      ],
+      "dica": "Penas privativas de liberdade: reclusão e detenção; podem ser substituídas por restritivas de direitos, que são MENOS gravosas, não mais."
+    },
+    "lote": 1
+  },
+  {
+    "id": "pen-0013",
+    "tema": "Extinção da punibilidade",
+    "enunciado": "São causas de extinção da punibilidade previstas no art. 107 do Código Penal, entre outras:",
+    "alternativas": [
+      "A morte do agente, a anistia, a graça, o indulto e a prescrição",
+      "A legítima defesa e o estado de necessidade",
+      "A imputabilidade e a potencial consciência da ilicitude",
+      "A tipicidade e a ilicitude do fato"
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "O art. 107 do Código Penal prevê, entre as causas de extinção da punibilidade, a morte do agente, a anistia, a graça, o indulto, a abolitio criminis, a decadência, a perempção, a renúncia do direito de queixa ou perdão aceito, a retratação do agente (quando a lei a admite) e a prescrição. A legítima defesa e o estado de necessidade (alternativa A da pergunta anterior, mas aqui alternativa B) são causas excludentes de ilicitude, não de extinção da punibilidade. A imputabilidade e a potencial consciência da ilicitude (alternativa C) são elementos da culpabilidade, não causas extintivas da punibilidade. A tipicidade e a ilicitude (alternativa D) são elementos estruturais do próprio crime, e sua ausência afasta a existência do crime, o que é diferente de extinguir a punibilidade de um crime já configurado.",
+      "exemplos": [
+        "Se o agente falece antes do trânsito em julgado da condenação, extingue-se a punibilidade pela morte, encerrando o processo.",
+        "A prescrição extingue a punibilidade quando o Estado não exerce seu direito de punir dentro do prazo legal estabelecido."
+      ],
+      "dica": "Extinção da punibilidade (art. 107, CP): morte do agente, anistia, graça, indulto, prescrição, abolitio criminis, entre outras — não confundir com excludentes de ilicitude ou elementos do crime."
+    },
+    "lote": 1
+  },
+  {
+    "id": "pen-0014",
+    "tema": "Crimes contra a pessoa",
+    "enunciado": "Em relação aos crimes contra a vida, previstos no Código Penal, é correto afirmar que:",
+    "alternativas": [
+      "O homicídio simples, previsto no art. 121, caput, do Código Penal, consiste em matar alguém, sendo julgado pelo Tribunal do Júri, por se tratar de crime doloso contra a vida",
+      "O homicídio culposo é julgado pelo Tribunal do Júri, da mesma forma que o homicídio doloso",
+      "O infanticídio é crime mais gravemente apenado que o homicídio simples",
+      "A participação em suicídio ou em automutilação não é tipificada como crime pelo Código Penal brasileiro"
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "O homicídio simples, previsto no art. 121, caput, do Código Penal, consiste em matar alguém, sendo um crime doloso contra a vida, cuja competência para julgamento é do Tribunal do Júri, nos termos do art. 5º, XXXVIII, 'd', da Constituição Federal. O homicídio culposo, por não se tratar de crime doloso contra a vida, não é julgado pelo Tribunal do Júri, mas sim por juiz singular (alternativa B errada). O infanticídio (matar o próprio filho, sob influência do estado puerperal, durante ou logo após o parto), apesar de também ser crime contra a vida, é apenado de forma mais branda do que o homicídio simples, justamente por essa circunstância especial reconhecida pelo legislador (alternativa C errada). O Código Penal tipifica expressamente, no art. 122, a induzimento, instigação ou auxílio a suicídio ou a automutilação, sendo, portanto, conduta criminalizada, contrariando a alternativa D.",
+      "exemplos": [
+        "Um réu acusado de matar outra pessoa dolosamente será submetido a julgamento pelo Tribunal do Júri, composto por jurados leigos.",
+        "Instigar outra pessoa a se automutilar gravemente pode configurar o crime do art. 122 do Código Penal."
+      ],
+      "dica": "Crimes dolosos contra a vida (homicídio doloso, infanticídio, aborto, instigação/induzimento ao suicídio) = competência do Tribunal do Júri; homicídio culposo não vai a júri."
+    },
+    "lote": 1
+  },
+  {
+    "id": "pen-0015",
+    "tema": "Crimes contra o patrimônio",
+    "enunciado": "Em relação à distinção entre furto e roubo, previstos no Código Penal, é correto afirmar que:",
+    "alternativas": [
+      "O furto consiste em subtrair, para si ou para outrem, coisa alheia móvel, sem emprego de violência ou grave ameaça à pessoa, enquanto o roubo exige, além da subtração, o emprego de violência, grave ameaça ou qualquer outro meio que reduza a possibilidade de resistência da vítima",
+      "O roubo e o furto são crimes idênticos, com exatamente a mesma pena cominada pelo Código Penal",
+      "O furto, diferentemente do roubo, exige sempre o emprego de violência contra a vítima",
+      "O roubo é crime de menor gravidade que o furto, por não envolver, em regra, violência contra a pessoa"
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "O furto, previsto no art. 155 do Código Penal, consiste em subtrair, para si ou para outrem, coisa alheia móvel, sem o emprego de violência ou grave ameaça à pessoa. Já o roubo, previsto no art. 157, exige, além da subtração da coisa, o emprego de violência, grave ameaça ou qualquer outro meio que reduza a possibilidade de resistência da vítima, tornando-o crime mais grave e apenado com pena significativamente superior à do furto. Furto e roubo não são crimes idênticos, possuindo penas distintas, com o roubo sendo mais severamente apenado em razão da violência ou grave ameaça empregada (alternativa B errada). É justamente o contrário do afirmado na alternativa C: o furto, por definição, não envolve violência ou grave ameaça, diferenciando-se do roubo exatamente por essa ausência. O roubo é crime de maior gravidade que o furto, e não de menor, justamente por envolver violência, grave ameaça ou outro meio que reduza a resistência da vítima (alternativa D errada).",
+      "exemplos": [
+        "Subtrair um celular do bolso de alguém sem que a vítima perceba, sem uso de violência, caracteriza furto.",
+        "Subtrair o mesmo celular mediante ameaça com arma de fogo caracteriza roubo, crime mais grave."
+      ],
+      "dica": "Furto = subtração sem violência/grave ameaça; roubo = subtração COM violência, grave ameaça ou meio que reduza a resistência da vítima (pena bem mais alta)."
+    },
+    "lote": 1
+  },
+  {
+    "id": "pen-0016",
+    "tema": "Crimes contra a fé pública",
+    "enunciado": "Em relação aos crimes contra a fé pública, previstos no Código Penal, o crime de falsificação de documento público, previsto no art. 297, consiste em:",
+    "alternativas": [
+      "Falsificar, no todo ou em parte, documento público, ou alterar documento público verdadeiro",
+      "Apropriar-se de coisa alheia móvel de que tem a posse em razão de cargo público",
+      "Exigir, para si ou para outrem, vantagem indevida, em razão da função pública exercida",
+      "Deixar de praticar, indevidamente, ato de ofício, para satisfazer interesse ou sentimento pessoal"
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "O crime de falsificação de documento público, previsto no art. 297 do Código Penal, consiste em falsificar, no todo ou em parte, documento público, ou alterar documento público verdadeiro, atingindo a fé pública, isto é, a confiança que a sociedade deposita na autenticidade e veracidade de documentos e sinais públicos. A alternativa B descreve o crime de peculato-apropriação, que é crime contra a administração pública, não contra a fé pública. A alternativa C descreve o crime de concussão, também crime contra a administração pública. A alternativa D descreve o crime de prevaricação, igualmente um crime contra a administração pública, e não contra a fé pública.",
+      "exemplos": [
+        "Produzir uma carteira de identidade falsa, com dados fictícios, configura falsificação de documento público.",
+        "Alterar informações em um documento público verdadeiro, como mudar a data de validade de uma CNH, também se enquadra no tipo penal do art. 297."
+      ],
+      "dica": "Crimes contra a fé pública (ex.: falsificação de documentos) protegem a confiança pública em documentos/sinais; não confundir com crimes contra a administração pública (peculato, concussão, prevaricação)."
+    },
+    "lote": 1
+  },
+  {
+    "id": "pen-0017",
+    "tema": "Crimes contra a administração pública: corrupção e concussão",
+    "enunciado": "Em relação aos crimes de corrupção passiva e concussão, previstos no Código Penal, é correto afirmar que:",
+    "alternativas": [
+      "Na corrupção passiva, o funcionário público solicita ou recebe, para si ou para outrem, direta ou indiretamente, vantagem indevida, ou aceita promessa de tal vantagem, em razão da função; na concussão, o funcionário exige, e não apenas solicita, vantagem indevida, utilizando-se de sua posição de autoridade para intimidar a vítima",
+      "Corrupção passiva e concussão são exatamente o mesmo crime, apenas com nomes diferentes",
+      "A concussão exige que a iniciativa da conduta parta sempre do particular, nunca do próprio funcionário público",
+      "Na corrupção passiva, é necessário que o funcionário efetivamente pratique o ato de ofício para o qual recebeu a vantagem, sob pena de atipicidade"
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "Na corrupção passiva (art. 317, CP), o funcionário público solicita ou recebe, para si ou para outrem, direta ou indiretamente, vantagem indevida, ou aceita promessa de tal vantagem, em razão da função, havendo uma relação de certa 'negociação' entre as partes. Já na concussão (art. 316, CP), o funcionário exige (e não apenas solicita) vantagem indevida, utilizando-se de sua posição de autoridade para intimidar a vítima, numa conduta mais incisiva e impositiva. Os crimes são distintos, com nomes e características próprias, não sendo sinônimos (alternativa B errada). Na concussão, a iniciativa da conduta parte do próprio funcionário público, que exige a vantagem, e não do particular (alternativa C errada, pois inverte os papéis). A corrupção passiva se consuma com a simples solicitação, recebimento ou aceitação de promessa de vantagem indevida, independentemente de o funcionário efetivamente praticar o ato de ofício, bastando o nexo com a função (alternativa D errada).",
+      "exemplos": [
+        "Um fiscal que solicita propina para não autuar uma empresa comete corrupção passiva.",
+        "Um agente público que exige, de forma intimidadora, pagamento de um cidadão para não instaurar um processo contra ele pratica concussão."
+      ],
+      "dica": "Corrupção passiva: solicita/recebe/aceita promessa de vantagem; concussão: EXIGE vantagem, com postura de intimidação/autoridade."
+    },
+    "lote": 1
+  },
+  {
+    "id": "pen-0018",
+    "tema": "Crimes contra a administração pública: prevaricação",
+    "enunciado": "O crime de prevaricação, previsto no art. 319 do Código Penal, consiste em:",
+    "alternativas": [
+      "Retardar ou deixar de praticar, indevidamente, ato de ofício, ou praticá-lo contra disposição expressa de lei, para satisfazer interesse ou sentimento pessoal",
+      "Exigir, para si ou para outrem, direta ou indiretamente, vantagem indevida, em razão da função, mediante intimidação",
+      "Apropriar-se de dinheiro, valor ou qualquer outro bem móvel, público ou particular, de que tem a posse em razão do cargo",
+      "Facilitar, com infração de dever funcional, a prática de contrabando ou descaminho"
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "O crime de prevaricação, previsto no art. 319 do Código Penal, consiste em retardar ou deixar de praticar, indevidamente, ato de ofício, ou praticá-lo contra disposição expressa de lei, para satisfazer interesse ou sentimento pessoal, exigindo-se, portanto, esse elemento subjetivo específico (interesse ou sentimento pessoal) para sua configuração. A alternativa B descreve o crime de concussão (art. 316, CP). A alternativa C descreve o crime de peculato-apropriação (art. 312, CP). A alternativa D descreve o crime de facilitação de contrabando ou descaminho (art. 318, CP).",
+      "exemplos": [
+        "Um servidor que deixa de autuar uma infração, por amizade pessoal com o infrator, pode responder por prevaricação, caso comprovado o elemento subjetivo específico.",
+        "Diferentemente de outros crimes contra a administração, a prevaricação exige a satisfação de interesse ou sentimento pessoal do agente, não bastando a mera omissão."
+      ],
+      "dica": "Prevaricação: retardar/omitir/praticar contra a lei o ato de ofício, POR interesse ou sentimento pessoal (elemento subjetivo específico indispensável)."
+    },
+    "lote": 1
+  },
+  {
+    "id": "pen-0019",
+    "tema": "Crimes contra a administração pública: conceito de funcionário público para fins penais",
+    "enunciado": "Nos termos do art. 327 do Código Penal, considera-se funcionário público, para os efeitos penais:",
+    "alternativas": [
+      "Apenas aquele que ocupa cargo público efetivo, excluindo-se os ocupantes de cargo em comissão e os que exercem função pública transitória",
+      "Quem exerce cargo, emprego ou função pública, ainda que transitoriamente ou sem remuneração",
+      "Exclusivamente os servidores de carreira do Poder Executivo federal",
+      "Apenas os agentes políticos eleitos, como Presidente, Governadores e Prefeitos"
+    ],
+    "gabarito": "B",
+    "explicacao": {
+      "texto": "O art. 327 do Código Penal estabelece um conceito amplo de funcionário público para fins penais, considerando como tal quem exerce cargo, emprego ou função pública, ainda que transitoriamente ou sem remuneração, abrangendo, inclusive, situações de jurados, mesários eleitorais e outras formas de colaboração com o Poder Público. Esse conceito não se restringe a ocupantes de cargo efetivo, abrangendo também cargos em comissão e funções transitórias (alternativa A errada). O conceito não se limita aos servidores de carreira do Poder Executivo federal, abrangendo também os demais Poderes, entes federativos e até particulares em colaboração com o Poder Público em determinadas circunstâncias (alternativa C errada). O conceito também não se restringe a agentes políticos eleitos, sendo muito mais amplo, de modo a abranger qualquer pessoa que exerça função pública, ainda que de forma transitória (alternativa D errada).",
+      "exemplos": [
+        "Um jurado que atua no Tribunal do Júri, mesmo sem remuneração e por período transitório, é considerado funcionário público para fins penais.",
+        "Um estagiário que exerce função em um órgão público também pode se enquadrar no conceito amplo do art. 327 do Código Penal."
+      ],
+      "dica": "Conceito penal de funcionário público (art. 327, CP) é amplo: inclui quem exerce função pública mesmo sem remuneração ou de forma transitória."
+    },
+    "lote": 1
+  },
+  {
+    "id": "pen-0020",
+    "tema": "Crimes contra a administração pública: crimes praticados por particular contra a administração",
+    "enunciado": "Entre os crimes praticados por particular contra a administração pública, previstos no Código Penal, está o crime de:",
+    "alternativas": [
+      "Peculato, que exige necessariamente a qualidade de funcionário público do agente",
+      "Corrupção ativa, que consiste em oferecer ou prometer vantagem indevida a funcionário público, para determiná-lo a praticar, omitir ou retardar ato de ofício",
+      "Concussão, que também exige necessariamente a qualidade de funcionário público",
+      "Prevaricação, que da mesma forma exige a qualidade de funcionário público"
+    ],
+    "gabarito": "B",
+    "explicacao": {
+      "texto": "A corrupção ativa, prevista no art. 333 do Código Penal, é um exemplo clássico de crime praticado por particular contra a administração pública, consistindo em oferecer ou prometer vantagem indevida a funcionário público, para determiná-lo a praticar, omitir ou retardar ato de ofício. Diferentemente, o peculato (alternativa A), a concussão (alternativa C) e a prevaricação (alternativa D) são crimes próprios, que exigem a qualidade de funcionário público do agente para sua configuração, sendo, portanto, crimes praticados pelo próprio funcionário público contra a administração, e não por particular.",
+      "exemplos": [
+        "Um motorista que oferece dinheiro a um policial para não ser multado por excesso de velocidade pratica corrupção ativa.",
+        "Diferentemente, um policial que exige essa mesma vantagem do motorista pratica concussão, crime próprio de funcionário público."
+      ],
+      "dica": "Corrupção ativa é crime de particular contra a administração (quem oferece/promete a vantagem); peculato, concussão e prevaricação são crimes próprios de funcionário público."
+    },
+    "lote": 1
+  },
+  {
+    "id": "pen-0021",
+    "tema": "Crimes contra a paz pública",
+    "enunciado": "O crime de incitação ao crime, previsto no art. 286 do Código Penal, consiste em:",
+    "alternativas": [
+      "Incitar, publicamente, a prática de crime",
+      "Participar de associação de três ou mais pessoas para o fim específico de cometer crimes",
+      "Fazer apologia de fato criminoso ou de autor de crime",
+      "Associar-se a quadrilha ou bando para a prática de crimes"
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "O crime de incitação ao crime, previsto no art. 286 do Código Penal, consiste em incitar, publicamente, a prática de crime, ou seja, estimular ou provocar, de forma pública, terceiros a praticarem infrações penais, sendo um dos crimes contra a paz pública. A alternativa B descreve o crime de associação criminosa (art. 288, CP), que também é crime contra a paz pública, mas com conduta distinta (associar-se, e não incitar publicamente). A alternativa C descreve o crime de apologia de crime ou criminoso (art. 287, CP), que consiste em fazer, publicamente, apologia de fato criminoso ou de autor de crime, conduta distinta da incitação. A alternativa D, embora semelhante à associação criminosa, utiliza nomenclatura antiga ('quadrilha ou bando'), substituída pela denominação atual 'associação criminosa' desde a Lei nº 12.850/2013, mas ainda descreve conduta distinta da incitação ao crime, que é o foco da pergunta.",
+      "exemplos": [
+        "Publicar em uma rede social mensagem estimulando outras pessoas a praticarem um crime específico pode configurar incitação ao crime.",
+        "Diferentemente, elogiar publicamente um criminoso já condenado por um crime cometido no passado configura apologia de crime ou criminoso, não incitação."
+      ],
+      "dica": "Incitação (art. 286): estimular a prática FUTURA de crime; apologia (art. 287): enaltecer crime/criminoso JÁ ocorrido; associação criminosa (art. 288): juntar-se em grupo para praticar crimes."
+    },
+    "lote": 1
+  }
+]

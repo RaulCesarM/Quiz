@@ -1,1 +1,443 @@
-[]
+[
+  {
+    "id": "adm-0001",
+    "tema": "Princípios",
+    "enunciado": "O princípio da Administração Pública que impõe o dever de tornar públicos os atos, contratos e demais instrumentos administrativos, ressalvadas as hipóteses de sigilo previstas em lei, denomina-se princípio da:",
+    "alternativas": [
+      "Legalidade",
+      "Publicidade",
+      "Autotutela",
+      "Continuidade"
+    ],
+    "gabarito": "B",
+    "explicacao": {
+      "texto": "A publicidade é o princípio expresso no caput do art. 37 da Constituição Federal que exige a divulgação dos atos administrativos, permitindo o controle pela sociedade, salvo as exceções de sigilo previstas em lei (como segurança do Estado ou intimidade). Legalidade exige que a Administração só faça o que a lei permite. Autotutela é o poder-dever de a Administração rever e anular seus próprios atos ilegais. Continuidade garante que o serviço público não seja interrompido.",
+      "exemplos": [
+        "A Lei de Acesso à Informação (Lei 12.527/2011) é uma aplicação concreta do princípio da publicidade.",
+        "Editais de licitação e contratos administrativos devem, em regra, ser publicados."
+      ],
+      "dica": "Publicidade = tornar público; é sempre a resposta quando a questão fala em \"dar transparência\" ou \"divulgar atos\"."
+    },
+    "lote": 1
+  },
+  {
+    "id": "adm-0002",
+    "tema": "Atos administrativos",
+    "enunciado": "Em relação aos atributos do ato administrativo, é correto afirmar que a autoexecutoriedade consiste na possibilidade de a Administração Pública:",
+    "alternativas": [
+      "Impor obrigações a terceiros unilateralmente, sem necessidade de concordância prévia do administrado",
+      "Executar diretamente suas decisões, inclusive mediante o uso da força, quando necessário, sem depender de prévia autorização judicial",
+      "Presumir verdadeiros os fatos alegados pela própria Administração em seus atos, até prova em contrário",
+      "Alterar ou revogar seus próprios atos a qualquer tempo, mesmo quando já tiverem gerado direitos adquiridos a terceiros de boa-fé"
+    ],
+    "gabarito": "B",
+    "explicacao": {
+      "texto": "A autoexecutoriedade é o atributo pelo qual a Administração Pública pode executar diretamente suas decisões, inclusive com o uso de meios coercitivos quando necessário, sem depender de prévia autorização do Poder Judiciário, desde que haja previsão legal expressa ou se trate de situação de urgência. A alternativa A descreve o atributo da imperatividade (coercibilidade), não da autoexecutoriedade. A alternativa C descreve o atributo da presunção de legitimidade/veracidade. A alternativa D trata da possibilidade de revogação dos atos administrativos, que esbarra justamente nos direitos adquiridos, não podendo ocorrer de forma irrestrita a qualquer tempo quando há direito adquirido de terceiro de boa-fé.",
+      "exemplos": [
+        "A apreensão de mercadorias contrabandeadas pela fiscalização aduaneira é um exemplo de autoexecutoriedade.",
+        "A interdição de um estabelecimento por risco à saúde pública, realizada diretamente pela vigilância sanitária, também ilustra esse atributo."
+      ],
+      "dica": "Autoexecutoriedade = a Administração executa suas próprias decisões sem precisar de ordem judicial prévia."
+    },
+    "lote": 1
+  },
+  {
+    "id": "adm-0003",
+    "tema": "Poderes administrativos",
+    "enunciado": "O poder administrativo que permite à Administração Pública fiscalizar, orientar e corrigir a atuação de seus órgãos e agentes subordinados, podendo rever e, se necessário, anular ou revogar seus próprios atos, é denominado:",
+    "alternativas": [
+      "Poder de polícia",
+      "Poder disciplinar",
+      "Poder hierárquico",
+      "Poder regulamentar"
+    ],
+    "gabarito": "C",
+    "explicacao": {
+      "texto": "O poder hierárquico é aquele que permite à Administração Pública organizar, distribuir e escalonar as funções de seus órgãos, fiscalizar, orientar e corrigir a atuação de seus agentes subordinados, podendo rever os atos praticados por inferiores hierárquicos, anulando-os ou revogando-os quando necessário. O poder de polícia refere-se à faculdade da Administração de restringir e condicionar o exercício de direitos e liberdades individuais em prol do interesse público (alternativa A errada). O poder disciplinar é a faculdade de apurar infrações e aplicar sanções a servidores e demais pessoas sujeitas à disciplina administrativa (alternativa B errada). O poder regulamentar é a competência do Chefe do Poder Executivo de editar decretos e regulamentos para a fiel execução das leis (alternativa D errada).",
+      "exemplos": [
+        "Um chefe de departamento que revisa e anula um ato praticado irregularmente por um subordinado exerce o poder hierárquico.",
+        "A distribuição de tarefas entre servidores de um mesmo órgão também decorre do poder hierárquico."
+      ],
+      "dica": "Poder hierárquico = organizar, fiscalizar e rever atos de subordinados dentro da própria estrutura administrativa."
+    },
+    "lote": 1
+  },
+  {
+    "id": "adm-0004",
+    "tema": "Organização administrativa",
+    "enunciado": "Em relação à organização da Administração Pública, é correto afirmar que a descentralização administrativa ocorre quando:",
+    "alternativas": [
+      "A atividade administrativa é exercida pelo próprio ente político, por meio de seus órgãos internos, sem criação de nova pessoa jurídica",
+      "A atividade administrativa é transferida para outra pessoa jurídica, distinta do ente político central, como uma autarquia, fundação pública, empresa pública ou sociedade de economia mista",
+      "Há apenas a distribuição interna de competências entre os órgãos de uma mesma pessoa jurídica, sem criação de nova entidade",
+      "Ocorre exclusivamente por meio de delegação de competência a agentes públicos de um mesmo órgão"
+    ],
+    "gabarito": "B",
+    "explicacao": {
+      "texto": "A descentralização administrativa ocorre quando a atividade administrativa é transferida para outra pessoa jurídica, distinta do ente político central, que pode ser de direito público (como as autarquias e fundações públicas de direito público) ou de direito privado (como as empresas públicas, sociedades de economia mista e fundações públicas de direito privado), integrando a Administração Pública indireta. A alternativa A descreve, na verdade, a desconcentração administrativa, que ocorre dentro da mesma pessoa jurídica, sem criação de nova entidade. A alternativa C também descreve a desconcentração, e não a descentralização. A alternativa D trata de uma hipótese específica de delegação de competência, que não se confunde com a descentralização, pois não implica necessariamente a criação ou transferência a outra pessoa jurídica.",
+      "exemplos": [
+        "A criação de uma autarquia, como o INSS, para exercer atividade antes desempenhada diretamente pela União, é um exemplo de descentralização.",
+        "A divisão de um ministério em diferentes secretarias internas, sem criação de nova pessoa jurídica, é um exemplo de desconcentração, não de descentralização."
+      ],
+      "dica": "Descentralização = cria/transfere para outra pessoa jurídica; desconcentração = divide competências dentro da mesma pessoa jurídica."
+    },
+    "lote": 1
+  },
+  {
+    "id": "adm-0005",
+    "tema": "Bens públicos",
+    "enunciado": "Em relação à classificação dos bens públicos quanto à sua destinação, é correto afirmar que os bens de uso comum do povo são aqueles:",
+    "alternativas": [
+      "Destinados à execução dos serviços administrativos e dos serviços públicos em geral, como os prédios onde funcionam repartições públicas",
+      "Que constituem o patrimônio disponível das pessoas jurídicas de direito público, podendo ser objeto de alienação, nas condições previstas em lei",
+      "Utilizados pela coletividade em geral, de forma livre e gratuita (ou mediante remuneração módica), como ruas, praças, estradas e mares",
+      "Pertencentes exclusivamente a empresas públicas e sociedades de economia mista, sem qualquer vinculação com o Poder Público"
+    ],
+    "gabarito": "C",
+    "explicacao": {
+      "texto": "Os bens de uso comum do povo são aqueles destinados à utilização geral da coletividade, de forma livre (ou mediante remuneração módica, como pedágios), tais como ruas, praças, estradas, rios e mares. A alternativa A descreve os bens de uso especial, afetados à prestação de serviços administrativos ou públicos (como prédios de repartições públicas). A alternativa B descreve os bens dominicais, que constituem o patrimônio disponível do Estado e podem ser alienados conforme a lei. A alternativa D não corresponde à classificação legal dos bens públicos, que se aplica às pessoas jurídicas de direito público em geral, e não exclusivamente a empresas estatais.",
+      "exemplos": [
+        "Uma praça pública aberta à livre circulação da população é um exemplo de bem de uso comum do povo.",
+        "Uma rodovia pedagiada continua sendo bem de uso comum do povo, ainda que exija pagamento de pedágio para seu uso."
+      ],
+      "dica": "Uso comum do povo = aberto à coletividade (ruas, praças); uso especial = serviço público (prédios públicos); dominical = patrimônio disponível."
+    },
+    "lote": 1
+  },
+  {
+    "id": "adm-0006",
+    "tema": "Serviços públicos",
+    "enunciado": "Em relação aos serviços públicos, é correto afirmar que a concessão de serviço público:",
+    "alternativas": [
+      "É a transferência da prestação de um serviço público a pessoa jurídica ou consórcio de empresas, mediante licitação, na modalidade concorrência, por sua conta e risco, por prazo determinado",
+      "Pode ser outorgada sem licitação prévia, a critério exclusivo e discricionário da autoridade administrativa",
+      "Transfere, além da execução do serviço, a titularidade do serviço público ao concessionário, que passa a ser o novo titular",
+      "É incompatível com a cobrança de tarifa dos usuários pelo serviço prestado"
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "A concessão de serviço público é a delegação de sua prestação, mediante licitação na modalidade concorrência, a pessoa jurídica ou consórcio de empresas que demonstre capacidade para seu desempenho, por sua conta e risco, por prazo determinado, conforme a Lei nº 8.987/1995. A concessão exige licitação prévia, não podendo ser outorgada de forma discricionária sem esse procedimento (alternativa B errada). Na concessão, transfere-se apenas a execução do serviço, permanecendo a titularidade com o Poder Público concedente, que mantém a fiscalização e pode retomar o serviço (alternativa C errada). A concessão é, em regra, remunerada mediante a cobrança de tarifa dos usuários, sendo compatível com essa forma de remuneração, e não incompatível (alternativa D errada).",
+      "exemplos": [
+        "A concessão de rodovias a empresas privadas, que cobram pedágio dos usuários, é um exemplo clássico de concessão de serviço público.",
+        "O serviço de distribuição de energia elétrica em diversas regiões do Brasil é prestado por meio de concessão."
+      ],
+      "dica": "Concessão: exige licitação (concorrência), transfere só a execução (não a titularidade), remunerada por tarifa do usuário."
+    },
+    "lote": 1
+  },
+  {
+    "id": "adm-0007",
+    "tema": "Intervenção na propriedade",
+    "enunciado": "Em relação às modalidades de intervenção do Estado na propriedade privada, a desapropriação caracteriza-se por:",
+    "alternativas": [
+      "Ser uma restrição parcial ao uso da propriedade, sem transferência de domínio, decorrente de necessidade de obra ou serviço público",
+      "Ser a modalidade mais drástica de intervenção, implicando a transferência compulsória da propriedade do particular para o Poder Público (ou seu delegatário), mediante prévia e justa indenização, em regra em dinheiro",
+      "Não exigir qualquer tipo de indenização ao proprietário, por se tratar de medida de polícia administrativa",
+      "Ser aplicável exclusivamente a bens móveis, não podendo recair sobre bens imóveis"
+    ],
+    "gabarito": "B",
+    "explicacao": {
+      "texto": "A desapropriação é considerada a modalidade mais drástica de intervenção do Estado na propriedade privada, pois implica a transferência compulsória do bem (via de regra imóvel, mas também pode recair sobre bens móveis) do particular para o Poder Público ou seu delegatário, mediante prévia e justa indenização, em regra paga em dinheiro (ressalvadas exceções constitucionais específicas, como a desapropriação para fins de reforma agrária, paga em títulos). A alternativa A descreve, na verdade, outras modalidades de intervenção restritiva, como a servidão administrativa ou a limitação administrativa, que não retiram a propriedade do particular. A desapropriação exige indenização prévia e justa, não sendo gratuita (alternativa C errada). Embora seja mais comum em bens imóveis, a desapropriação pode também recair sobre bens móveis, direitos e até semoventes, não se restringindo a bens móveis exclusivamente — e muito menos sendo vedada para bens imóveis, como erroneamente sugere a alternativa D.",
+      "exemplos": [
+        "A desapropriação de um terreno para a construção de uma rodovia federal é um exemplo clássico dessa modalidade de intervenção.",
+        "A indenização paga ao proprietário desapropriado deve ser, em regra, prévia, justa e em dinheiro."
+      ],
+      "dica": "Desapropriação = perda da propriedade + indenização prévia, justa e (em regra) em dinheiro; é a intervenção mais radical."
+    },
+    "lote": 1
+  },
+  {
+    "id": "adm-0008",
+    "tema": "Licitações (Lei 14.133)",
+    "enunciado": "Nos termos da Lei nº 14.133/2021 (nova Lei de Licitações e Contratos Administrativos), é correto afirmar que:",
+    "alternativas": [
+      "O pregão é a modalidade de licitação obrigatória para a contratação de bens e serviços comuns e comuns de engenharia, sendo preferencialmente realizado na forma eletrônica",
+      "A concorrência é a única modalidade de licitação prevista na nova lei, tendo substituído integralmente todas as demais modalidades anteriores",
+      "A dispensa de licitação é sinônimo de inexigibilidade de licitação, não havendo distinção entre os dois institutos",
+      "Contratos administrativos regidos pela nova lei não podem conter cláusulas exorbitantes em favor da Administração Pública"
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "A Lei nº 14.133/2021 estabelece o pregão como modalidade obrigatória para a contratação de bens e serviços comuns e comuns de engenharia, devendo ser realizado preferencialmente na forma eletrônica, em busca de maior eficiência, transparência e competitividade. A nova lei prevê diversas modalidades de licitação (como pregão, concorrência, concurso, leilão e diálogo competitivo), não sendo a concorrência a única modalidade existente (alternativa B errada). Dispensa e inexigibilidade de licitação são institutos distintos: na dispensa, a licitação é viável, mas a lei permite sua não realização em hipóteses específicas; na inexigibilidade, a licitação é inviável, por inviabilidade de competição (alternativa C errada). Os contratos administrativos regidos pela nova lei podem, sim, conter cláusulas exorbitantes em favor da Administração, como a possibilidade de alteração e rescisão unilateral do contrato, dentro dos limites legais (alternativa D errada).",
+      "exemplos": [
+        "A contratação de material de escritório padronizado, por ser bem comum, costuma ser feita por meio de pregão eletrônico.",
+        "O diálogo competitivo é uma modalidade inovadora trazida pela Lei 14.133/2021, voltada a contratações mais complexas."
+      ],
+      "dica": "Nova Lei de Licitações: pregão é obrigatório para bens/serviços comuns, preferencialmente eletrônico; dispensa ≠ inexigibilidade."
+    },
+    "lote": 1
+  },
+  {
+    "id": "adm-0009",
+    "tema": "Contratos administrativos",
+    "enunciado": "Entre as denominadas cláusulas exorbitantes presentes nos contratos administrativos, está a prerrogativa da Administração Pública de:",
+    "alternativas": [
+      "Alterar unilateralmente as cláusulas contratuais regulamentares ou de serviço, respeitados os direitos do contratado, observados os limites legais",
+      "Transferir ao contratado a prerrogativa de rescindir o contrato de forma unilateral, sempre que lhe convier",
+      "Renunciar, de forma irrestrita, à fiscalização da execução do contrato administrativo",
+      "Ser impedida de aplicar sanções ao contratado em caso de inadimplemento contratual, cabendo apenas ao Poder Judiciário tal competência"
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "Entre as cláusulas exorbitantes típicas dos contratos administrativos, está a prerrogativa da Administração Pública de alterar unilateralmente as cláusulas regulamentares ou de serviço do contrato, respeitados os direitos do contratado (como o reequilíbrio econômico-financeiro) e observados os limites legais. A prerrogativa de rescisão unilateral é exercida pela Administração, e não transferida ao contratado, que normalmente não possui essa prerrogativa unilateral (alternativa B errada). A Administração detém o poder-dever de fiscalizar a execução do contrato, não podendo a ele renunciar de forma irrestrita (alternativa C errada). A Administração Pública possui a prerrogativa de aplicar diretamente sanções administrativas ao contratado em caso de inadimplemento, sem depender de prévia decisão judicial, o que é justamente uma manifestação da autoexecutoriedade (alternativa D errada).",
+      "exemplos": [
+        "A Administração pode alterar unilateralmente a quantidade de um serviço contratado, dentro dos limites legais, mantendo o equilíbrio econômico-financeiro do contrato.",
+        "A aplicação de multa por atraso na entrega de um serviço contratado pode ser feita diretamente pela Administração, sem necessidade de ação judicial prévia."
+      ],
+      "dica": "Cláusulas exorbitantes = prerrogativas da Administração (alteração e rescisão unilateral, fiscalização, aplicação direta de sanções), sempre respeitando direitos do contratado."
+    },
+    "lote": 1
+  },
+  {
+    "id": "adm-0010",
+    "tema": "Agentes públicos",
+    "enunciado": "Em relação à classificação dos agentes públicos, é correto afirmar que os agentes políticos são aqueles que:",
+    "alternativas": [
+      "Exercem funções de direção e orientação superior do Estado, investidos geralmente por meio de eleição, nomeação ou designação para cargos de chefia dos Poderes, como Chefes do Executivo, Ministros de Estado e membros do Legislativo",
+      "São contratados exclusivamente pelo regime celetista, sem qualquer vínculo estatutário com o Poder Público",
+      "Exercem função pública de forma gratuita e transitória, sem qualquer vínculo empregatício ou remuneratório com o Estado, como os mesários eleitorais e jurados",
+      "São selecionados exclusivamente mediante concurso público, não podendo ser nomeados por outros meios"
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "Os agentes políticos exercem funções de direção e orientação superior do Estado, correspondentes às funções de governo e às atividades políticas, sendo investidos geralmente por meio de eleição (como Presidente, Governadores, Prefeitos e parlamentares) ou nomeação para cargos de alta direção (como Ministros de Estado e Secretários), nos termos previstos na Constituição. A alternativa B descreve os empregados públicos, regidos pela CLT. A alternativa C descreve os chamados particulares em colaboração com o Poder Público (como mesários e jurados), categoria distinta dos agentes políticos. A alternativa D não corresponde à realidade, pois os agentes políticos, em regra, não ingressam por concurso público, mas por eleição ou nomeação para cargos de confiança de natureza política.",
+      "exemplos": [
+        "O Presidente da República e os Deputados Federais são exemplos de agentes políticos, investidos por eleição.",
+        "Um Ministro de Estado, nomeado pelo Presidente da República para integrar o alto escalão do Poder Executivo, também é considerado agente político."
+      ],
+      "dica": "Agentes políticos = alta direção do Estado (eleitos ou nomeados para cargos de governo), distintos de servidores estatutários, empregados públicos e particulares em colaboração."
+    },
+    "lote": 1
+  },
+  {
+    "id": "adm-0011",
+    "tema": "Agentes públicos (Lei 8.112): provimento e posse",
+    "enunciado": "Nos termos da Lei nº 8.112/1990, após a nomeação do candidato aprovado em concurso público, a posse no cargo público deverá ocorrer no prazo de:",
+    "alternativas": [
+      "15 dias, contados da publicação do ato de provimento",
+      "30 dias, contados da publicação do ato de provimento",
+      "60 dias, contados da publicação do ato de provimento",
+      "90 dias, contados da publicação do ato de provimento"
+    ],
+    "gabarito": "B",
+    "explicacao": {
+      "texto": "A Lei nº 8.112/1990 estabelece que a posse ocorrerá no prazo de 30 (trinta) dias, contados da publicação do ato de provimento. Caso o servidor não tome posse nesse prazo, o ato de provimento será tornado sem efeito, salvo justificativas legalmente admitidas. Os demais prazos apresentados (15, 60 e 90 dias) não correspondem ao estabelecido pela lei para a posse.",
+      "exemplos": [
+        "Um candidato nomeado para o cargo de Policial Rodoviário Federal deve tomar posse dentro de 30 dias contados da publicação da nomeação.",
+        "Após a posse, o servidor terá, em regra, 15 dias para entrar em exercício, contados da data da posse."
+      ],
+      "dica": "Lei 8.112/90: posse = até 30 dias da nomeação; exercício = até 15 dias da posse (não confunda os dois prazos)."
+    },
+    "lote": 1
+  },
+  {
+    "id": "adm-0012",
+    "tema": "Agentes públicos (Lei 8.112): reintegração, recondução e readaptação",
+    "enunciado": "De acordo com a Lei nº 8.112/1990, a reintegração do servidor público consiste:",
+    "alternativas": [
+      "Na investidura do servidor estável no cargo anteriormente ocupado, em decorrência de sua demissão ter sido invalidada por decisão administrativa ou judicial, com ressarcimento de todas as vantagens",
+      "No retorno do servidor estável ao cargo anteriormente ocupado, em decorrência da inabilitação em estágio probatório relativo a outro cargo",
+      "Na investidura do servidor em cargo de atribuições e responsabilidades compatíveis com a limitação que tenha sofrido em sua capacidade física ou mental",
+      "No retorno à atividade de servidor aposentado, por interesse da Administração"
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "A reintegração, conforme a Lei nº 8.112/1990, é a reinvestidura do servidor estável no cargo anteriormente ocupado (ou no cargo resultante de sua transformação), quando sua demissão for invalidada por decisão administrativa ou judicial, com ressarcimento de todas as vantagens decorrentes do afastamento. A alternativa B descreve a recondução, que ocorre, entre outras hipóteses, quando o servidor estável é inabilitado em estágio probatório relativo a outro cargo, retornando ao cargo anteriormente ocupado. A alternativa C descreve a readaptação, que é a investidura do servidor em cargo compatível com limitação sofrida em sua capacidade física ou mental. A alternativa D descreve a reversão, hipótese de retorno à atividade do servidor aposentado, nos termos legais.",
+      "exemplos": [
+        "Se a Justiça anula a demissão de um servidor por reconhecer que o processo disciplinar foi irregular, ele é reintegrado ao cargo.",
+        "Diferentemente, a recondução ocorre, por exemplo, quando o servidor reprovado no estágio probatório de outro cargo retorna ao cargo de origem."
+      ],
+      "dica": "Reintegração = demissão invalidada (retorno ao cargo com ressarcimento); recondução = reprovação em estágio probatório de outro cargo ou reintegração do anterior ocupante; readaptação = limitação física/mental."
+    },
+    "lote": 1
+  },
+  {
+    "id": "adm-0013",
+    "tema": "Agentes públicos (Lei 8.112): vacância do cargo público",
+    "enunciado": "São formas de vacância de cargo público previstas na Lei nº 8.112/1990, EXCETO:",
+    "alternativas": [
+      "Exoneração",
+      "Demissão",
+      "Posse",
+      "Falecimento"
+    ],
+    "gabarito": "C",
+    "explicacao": {
+      "texto": "A Lei nº 8.112/1990 prevê, como formas de vacância do cargo público, a exoneração, a demissão, a promoção, a readaptação, a aposentadoria, a posse em outro cargo inacumulável e o falecimento. A posse, ao contrário das demais alternativas, não é forma de vacância, mas sim forma de provimento de cargo público, representando justamente o início do exercício no cargo, e não o seu esvaziamento.",
+      "exemplos": [
+        "Quando um servidor toma posse em outro cargo inacumulável, o cargo anteriormente ocupado por ele fica vago (vacância por posse em outro cargo).",
+        "O falecimento do servidor é uma das causas de vacância do cargo que ele ocupava."
+      ],
+      "dica": "Vacância = cargo fica vago (exoneração, demissão, falecimento etc.); posse (isolada) é forma de PROVIMENTO, não de vacância."
+    },
+    "lote": 1
+  },
+  {
+    "id": "adm-0014",
+    "tema": "Agentes públicos (Lei 8.112): férias do servidor",
+    "enunciado": "Segundo a Lei nº 8.112/1990, o servidor público federal fará jus, em regra, a férias anuais de:",
+    "alternativas": [
+      "20 dias corridos",
+      "30 dias corridos",
+      "45 dias corridos",
+      "15 dias corridos"
+    ],
+    "gabarito": "B",
+    "explicacao": {
+      "texto": "A Lei nº 8.112/1990 estabelece que o servidor fará jus a 30 (trinta) dias corridos de férias, que podem ser parceladas em até três etapas, desde que assim requeridas pelo servidor e no interesse da Administração. As demais durações apresentadas (20, 45 e 15 dias) não correspondem ao período regular de férias previsto na legislação.",
+      "exemplos": [
+        "Um servidor pode optar por dividir seus 30 dias de férias em três períodos de 10 dias cada, mediante requerimento.",
+        "No primeiro ano de exercício, é exigido o cumprimento de 12 meses de exercício para que o servidor possa usufruir integralmente do período de férias."
+      ],
+      "dica": "Lei 8.112/90: férias = 30 dias corridos por ano, podendo ser parceladas em até 3 etapas."
+    },
+    "lote": 1
+  },
+  {
+    "id": "adm-0015",
+    "tema": "Agentes públicos (Lei 8.112): proibições do servidor",
+    "enunciado": "Nos termos da Lei nº 8.112/1990, é vedado ao servidor público federal:",
+    "alternativas": [
+      "Participar de gerência ou administração de sociedade privada, personificada ou não personificada, ou exercer o comércio, exceto na qualidade de acionista, cotista ou comanditário",
+      "Atender com presteza ao público em geral",
+      "Representar contra ilegalidade, omissão ou abuso de poder perante a autoridade competente",
+      "Levar ao conhecimento da autoridade superior irregularidades de que tenha ciência em razão do cargo"
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "A Lei nº 8.112/1990 veda expressamente ao servidor participar de gerência ou administração de sociedade privada, personificada ou não, ou exercer o comércio, exceto na qualidade de acionista, cotista ou comanditário. As demais alternativas (B, C e D) descrevem, na verdade, deveres do servidor previstos no mesmo diploma legal, e não vedações: atender com presteza ao público, representar contra ilegalidades e levar irregularidades ao conhecimento da autoridade superior são condutas exigidas, não proibidas.",
+      "exemplos": [
+        "Um servidor que atua como diretor de uma empresa privada enquanto exerce cargo público pode estar violando essa vedação legal.",
+        "Ser apenas acionista de uma empresa, sem participar de sua gestão, não configura violação a essa vedação."
+      ],
+      "dica": "Fique atento à inversão clássica: a banca mistura deveres e vedações do servidor; releia o verbo da alternativa (deve x é vedado)."
+    },
+    "lote": 1
+  },
+  {
+    "id": "adm-0016",
+    "tema": "Regime disciplinar",
+    "enunciado": "Em relação ao regime disciplinar dos servidores públicos federais, previsto na Lei nº 8.112/1990, é correto afirmar que a pena de demissão será aplicada, entre outras hipóteses, nos casos de:",
+    "alternativas": [
+      "Inassiduidade habitual, caracterizada pela falta ao serviço, sem causa justificada, por 60 (sessenta) dias interpoladamente, durante o período de 12 meses",
+      "Atraso injustificado ao serviço por 3 vezes em um mesmo mês",
+      "Acumulação ilegal de cargos públicos, desde que comprovada a boa-fé do servidor",
+      "Ausência ao serviço por 1 dia, sem comunicação prévia ao superior hierárquico"
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "A Lei nº 8.112/1990 prevê, entre as hipóteses que ensejam a pena de demissão, a inassiduidade habitual, caracterizada pela falta ao serviço, sem causa justificada, por 60 (sessenta) dias, interpoladamente, durante o período de 12 meses. As demais alternativas descrevem situações de menor gravidade, que isoladamente não configuram, por si só, a hipótese de demissão por inassiduidade habitual nos termos da lei: atrasos pontuais, acumulação de cargos comprovadamente de boa-fé (que em regra gera apenas a opção por um dos cargos, sem demissão) e uma única falta não justificada não se enquadram automaticamente nessa hipótese específica.",
+      "exemplos": [
+        "Um servidor que falta ao trabalho, sem justificativa, por 60 dias intercalados ao longo de um ano, pode ser demitido por inassiduidade habitual.",
+        "Faltas justificadas, como as decorrentes de atestado médico, não são contabilizadas para fins de inassiduidade habitual."
+      ],
+      "dica": "Inassiduidade habitual = 60 dias de falta injustificada, interpolados, em 12 meses — hipótese de demissão prevista na Lei 8.112/90."
+    },
+    "lote": 1
+  },
+  {
+    "id": "adm-0017",
+    "tema": "Responsabilidades do servidor",
+    "enunciado": "Em relação às responsabilidades do servidor público, previstas na Lei nº 8.112/1990, é correto afirmar que:",
+    "alternativas": [
+      "As responsabilidades civil, penal e administrativa do servidor são sempre cumulativas e devem necessariamente ser apuradas em um único processo conjunto",
+      "As sanções civis, penais e administrativas podem ser aplicadas cumulativamente, pois são independentes entre si, podendo o servidor responder nas três esferas em razão do mesmo fato, ressalvadas as hipóteses de repercussão da decisão penal nas demais instâncias",
+      "A absolvição criminal, em qualquer hipótese, afasta automaticamente a responsabilidade administrativa do servidor pelo mesmo fato",
+      "A responsabilidade civil do servidor nunca pode decorrer de ato omissivo, mas apenas de atos comissivos (ações)"
+    ],
+    "gabarito": "B",
+    "explicacao": {
+      "texto": "As responsabilidades civil, penal e administrativa do servidor público são, em regra, independentes entre si, podendo as respectivas sanções ser aplicadas cumulativamente em razão do mesmo fato, ressalvadas as hipóteses em que a decisão penal repercute nas demais instâncias, como a absolvição criminal por negativa de autoria ou inexistência do fato, que afasta as demais responsabilidades. Não há exigência de apuração conjunta em um único processo, podendo tramitar em esferas distintas (alternativa A errada). A absolvição criminal só afasta a responsabilidade administrativa em hipóteses específicas (negativa de autoria ou inexistência do fato), e não em qualquer hipótese, como por exemplo quando a absolvição decorre de insuficiência de provas (alternativa C errada). A responsabilidade civil do servidor pode decorrer tanto de atos comissivos quanto omissivos, desde que causem dano e haja nexo causal (alternativa D errada).",
+      "exemplos": [
+        "Um servidor pode ser demitido administrativamente e, ao mesmo tempo, responder a processo criminal pelo mesmo fato.",
+        "Se a Justiça reconhece que o servidor não praticou o fato (negativa de autoria), a esfera administrativa fica vinculada a essa decisão."
+      ],
+      "dica": "Regra: instâncias civil, penal e administrativa são independentes; exceção: absolvição penal por negativa de autoria ou inexistência do fato repercute nas demais."
+    },
+    "lote": 1
+  },
+  {
+    "id": "adm-0018",
+    "tema": "Processo administrativo",
+    "enunciado": "Em relação ao processo administrativo disciplinar (PAD), regulado pela Lei nº 8.112/1990, é correto afirmar que ele se desenvolve, em regra, nas seguintes fases:",
+    "alternativas": [
+      "Instauração, inquérito administrativo (instrução, defesa e relatório) e julgamento",
+      "Apenas instauração e julgamento, sem fase de instrução ou defesa",
+      "Investigação preliminar sigilosa, seguida diretamente de aplicação da penalidade, sem contraditório",
+      "Exclusivamente a fase de sindicância, sem necessidade de constituição de comissão disciplinar"
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "O processo administrativo disciplinar, nos termos da Lei nº 8.112/1990, desenvolve-se, em regra, em três fases: instauração (com a publicação do ato que constitui a comissão processante), inquérito administrativo (que compreende instrução, defesa e relatório) e julgamento, no qual a autoridade competente profere a decisão final. Não há dispensa das fases de instrução e defesa (alternativa B errada), tampouco se admite a aplicação de penalidade sem observância do contraditório e da ampla defesa, garantias constitucionais asseguradas também no âmbito administrativo (alternativa C errada). A sindicância é um procedimento distinto, que pode anteceder o PAD ou, em certos casos, resultar diretamente em penalidade de advertência ou suspensão de até 30 dias, mas não substitui as fases do PAD quando este é instaurado (alternativa D errada).",
+      "exemplos": [
+        "A comissão processante, composta por servidores estáveis, conduz a fase de inquérito administrativo, com produção de provas e oitiva de testemunhas.",
+        "Ao final do inquérito, a comissão elabora relatório conclusivo, que subsidiará o julgamento pela autoridade competente."
+      ],
+      "dica": "PAD: instauração → inquérito (instrução + defesa + relatório) → julgamento; sempre com contraditório e ampla defesa."
+    },
+    "lote": 1
+  },
+  {
+    "id": "adm-0019",
+    "tema": "Responsabilidade civil do Estado",
+    "enunciado": "Em relação à responsabilidade civil do Estado por danos causados a terceiros, adotada pelo ordenamento jurídico brasileiro, é correto afirmar que:",
+    "alternativas": [
+      "A responsabilidade civil do Estado, em regra, é subjetiva, exigindo-se a comprovação de dolo ou culpa do agente público causador do dano",
+      "A responsabilidade civil do Estado, em regra, é objetiva, dispensando-se a comprovação de dolo ou culpa do agente, bastando a demonstração do dano, da conduta estatal e do nexo de causalidade entre eles",
+      "O Estado nunca responde por danos causados por seus agentes no exercício de suas funções, cabendo a responsabilidade exclusivamente ao agente causador do dano",
+      "A teoria adotada pela Constituição Federal é a do risco integral, não se admitindo qualquer excludente de responsabilidade estatal"
+    ],
+    "gabarito": "B",
+    "explicacao": {
+      "texto": "A Constituição Federal (art. 37, § 6º) adota, em regra, a teoria da responsabilidade civil objetiva do Estado, baseada na teoria do risco administrativo, que dispensa a comprovação de dolo ou culpa do agente público, bastando a demonstração do dano, da conduta estatal e do nexo de causalidade entre ambos. A exigência de dolo ou culpa é característica da responsabilidade subjetiva, regra geral do direito privado, não da responsabilidade estatal (alternativa A errada). O Estado responde objetivamente pelos danos causados por seus agentes, nessa qualidade, assegurado o direito de regresso contra o responsável nos casos de dolo ou culpa, não sendo correto afirmar que o Estado nunca responde (alternativa C errada). A teoria adotada é a do risco administrativo, que admite excludentes de responsabilidade (como caso fortuito, força maior e culpa exclusiva da vítima), diferentemente da teoria do risco integral, que não admite excludentes e é aplicada apenas em hipóteses excepcionais específicas previstas em lei (alternativa D errada).",
+      "exemplos": [
+        "Se um policial, em serviço, causa dano a um cidadão, o Estado responde objetivamente, independentemente de prova de culpa do agente.",
+        "Mesmo respondendo objetivamente, o Estado pode acionar o agente público em ação de regresso, caso comprovado dolo ou culpa deste."
+      ],
+      "dica": "Responsabilidade do Estado: regra = objetiva (teoria do risco administrativo, admite excludentes); direito de regresso contra o agente exige dolo ou culpa."
+    },
+    "lote": 1
+  },
+  {
+    "id": "adm-0020",
+    "tema": "Controle da administração",
+    "enunciado": "Em relação às formas de controle da Administração Pública, é correto afirmar que o controle exercido pelo Poder Legislativo sobre os atos do Poder Executivo, com o auxílio do Tribunal de Contas, é classificado como:",
+    "alternativas": [
+      "Controle interno",
+      "Controle externo",
+      "Autotutela",
+      "Controle jurisdicional"
+    ],
+    "gabarito": "B",
+    "explicacao": {
+      "texto": "O controle externo é aquele exercido por um Poder sobre os atos administrativos praticados por outro Poder, como ocorre quando o Poder Legislativo fiscaliza os atos do Poder Executivo, com o auxílio técnico do Tribunal de Contas, nos termos do art. 70 e seguintes da Constituição Federal. O controle interno, ao contrário, é aquele exercido pela própria Administração sobre seus atos, dentro de um mesmo Poder (alternativa A errada). A autotutela é o poder-dever da Administração de rever seus próprios atos, anulando-os quando ilegais e revogando-os quando inconvenientes ou inoportunos, não se confundindo com o controle externo (alternativa C errada). O controle jurisdicional é aquele exercido pelo Poder Judiciário sobre os atos administrativos, mediante provocação, e não pelo Legislativo (alternativa D errada).",
+      "exemplos": [
+        "O julgamento das contas anuais do Presidente da República pelo Congresso Nacional, com parecer prévio do TCU, é exemplo de controle externo.",
+        "A auditoria realizada por um órgão de controle interno de um ministério sobre seus próprios atos é exemplo de controle interno."
+      ],
+      "dica": "Controle externo = um Poder fiscalizando outro (ex.: Legislativo + Tribunal de Contas sobre o Executivo); controle interno = dentro do próprio Poder/órgão."
+    },
+    "lote": 1
+  },
+  {
+    "id": "adm-0021",
+    "tema": "Improbidade administrativa",
+    "enunciado": "Nos termos da Lei nº 8.429/1992 (Lei de Improbidade Administrativa, com as alterações da Lei nº 14.230/2021), constituem atos de improbidade administrativa, entre outras hipóteses, aqueles que:",
+    "alternativas": [
+      "Importam enriquecimento ilícito, causam prejuízo ao erário ou atentam contra os princípios da Administração Pública, exigindo-se, em qualquer caso, a comprovação de dolo do agente",
+      "Podem ser praticados independentemente de dolo do agente, bastando a mera culpa (negligência, imprudência ou imperícia), em qualquer das modalidades previstas na lei",
+      "Não admitem a aplicação de sanções como a perda da função pública e a suspensão dos direitos políticos, restritas apenas ao ressarcimento do dano",
+      "São aplicáveis exclusivamente a servidores públicos efetivos, não alcançando agentes políticos nem particulares que concorram para o ato"
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "A Lei de Improbidade Administrativa, após as alterações promovidas pela Lei nº 14.230/2021, passou a exigir a comprovação do dolo do agente para a configuração de qualquer das modalidades de improbidade administrativa (enriquecimento ilícito, dano ao erário ou atentado aos princípios da Administração), afastando-se expressamente a modalidade culposa, antes admitida para o dano ao erário. Assim, não basta mais a mera culpa (negligência, imprudência ou imperícia) para configurar improbidade, contrariando a alternativa B. A lei prevê sanções como a perda da função pública, a suspensão dos direitos políticos, o pagamento de multa civil e o ressarcimento do dano, não se limitando a este último (alternativa C errada). A lei se aplica a agentes públicos em geral, incluindo agentes políticos (observadas peculiaridades) e também a terceiros (particulares) que induzam, concorram ou se beneficiem direta ou indiretamente do ato de improbidade (alternativa D errada).",
+      "exemplos": [
+        "Um agente público que se apropria de verba pública para benefício próprio pratica ato de improbidade por enriquecimento ilícito.",
+        "Um particular que, em conluio com um agente público, se beneficia de um contrato fraudulento também pode responder por improbidade administrativa."
+      ],
+      "dica": "Após a reforma de 2021: toda improbidade exige DOLO (não basta culpa); sanções vão além do ressarcimento (perda de função, suspensão de direitos políticos etc.)."
+    },
+    "lote": 1
+  }
+]

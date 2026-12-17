@@ -1,1 +1,317 @@
-[]
+[
+  {
+    "id": "inf-0001",
+    "tema": "Malwares",
+    "enunciado": "Um tipo de malware que criptografa os arquivos do usuário e exige pagamento (resgate) para restabelecer o acesso aos dados é conhecido como:",
+    "alternativas": [
+      "Spyware",
+      "Ransomware",
+      "Adware",
+      "Worm"
+    ],
+    "gabarito": "B",
+    "explicacao": {
+      "texto": "Ransomware é o malware que sequestra os dados da vítima, normalmente criptografando arquivos, e cobra um resgate (ransom, em inglês) para devolver o acesso. Spyware apenas espiona e coleta dados do usuário sem seu conhecimento, sem exigir pagamento. Adware exibe propagandas indesejadas. Worm é um malware que se autorreplica e se espalha pela rede sozinho, sem necessariamente criptografar arquivos ou cobrar resgate.",
+      "exemplos": [
+        "O ataque mundial WannaCry (2017) é um exemplo famoso de ransomware.",
+        "Um antivírus atualizado e backups regulares são as principais defesas contra ransomware."
+      ],
+      "dica": "Resgate → ransomware: a própria palavra em inglês (\"ransom\") já entrega a resposta."
+    },
+    "lote": 1
+  },
+  {
+    "id": "inf-0002",
+    "tema": "Sistema operacional",
+    "enunciado": "Em relação aos sistemas operacionais, é correto afirmar que:",
+    "alternativas": [
+      "O sistema operacional é um tipo de aplicativo opcional, podendo o computador funcionar normalmente sem ele instalado",
+      "O sistema operacional é o software responsável por gerenciar os recursos de hardware do computador e fornecer uma interface para que o usuário execute outros programas",
+      "Windows, Linux e macOS são exemplos de editores de texto, não de sistemas operacionais",
+      "Um computador pode ter, ao mesmo tempo, apenas um único programa em execução, por limitação do sistema operacional"
+    ],
+    "gabarito": "B",
+    "explicacao": {
+      "texto": "O sistema operacional é o software básico responsável por gerenciar os recursos de hardware (processador, memória, dispositivos de entrada e saída) e fornecer a interface necessária para que o usuário interaja com o computador e execute outros programas (aplicativos). O computador não funciona sem um sistema operacional instalado, pois é ele quem possibilita a execução de qualquer outro software (alternativa A errada). Windows, Linux e macOS são exemplos clássicos de sistemas operacionais, não de editores de texto (alternativa C errada). Sistemas operacionais modernos permitem multitarefa, ou seja, a execução simultânea de diversos programas (alternativa D errada).",
+      "exemplos": [
+        "O Windows gerencia o acesso de diferentes programas à memória RAM e ao processador do computador.",
+        "O Linux é um sistema operacional de código aberto amplamente utilizado em servidores."
+      ],
+      "dica": "Sistema operacional = 'gerente' do hardware; sem ele, nenhum outro programa roda no computador."
+    },
+    "lote": 1
+  },
+  {
+    "id": "inf-0003",
+    "tema": "Editores de texto",
+    "enunciado": "Em relação aos editores de texto, como o Microsoft Word e o LibreOffice Writer, é correto afirmar que:",
+    "alternativas": [
+      "A ferramenta de 'Localizar e substituir' permite encontrar um termo no documento e, opcionalmente, substituí-lo por outro, em todas as ocorrências ou individualmente",
+      "O recurso de 'Controle de alterações' (track changes) impede qualquer edição posterior do documento por outros usuários",
+      "Arquivos salvos em formato .docx não podem, em nenhuma hipótese, ser abertos por outros editores de texto além do Microsoft Word",
+      "A opção de 'Marca d'água' serve exclusivamente para proteger o documento com senha"
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "A ferramenta de 'Localizar e substituir' (Find and Replace) permite localizar um termo específico no texto e substituí-lo por outro, seja em todas as ocorrências de uma vez, seja individualmente, conforme a escolha do usuário. O 'Controle de alterações' não impede edições; pelo contrário, permite que múltiplos usuários editem o documento registrando as alterações feitas, para posterior revisão e aceitação ou rejeição (alternativa B errada). Arquivos .docx podem ser abertos por diversos editores compatíveis, como o LibreOffice Writer e o Google Docs, não apenas pelo Word (alternativa C errada). A 'Marca d'água' é um recurso visual (geralmente texto ou imagem sobreposta de forma transparente) e não está relacionada à proteção por senha (alternativa D errada).",
+      "exemplos": [
+        "Usar 'Localizar e substituir' para trocar todas as ocorrências da palavra 'antigo' por 'novo' em um documento extenso.",
+        "Ativar o 'Controle de alterações' antes de enviar um documento para revisão de um colega."
+      ],
+      "dica": "Localizar e substituir = busca + troca de termos; Controle de alterações = rastreia edições, não impede."
+    },
+    "lote": 1
+  },
+  {
+    "id": "inf-0004",
+    "tema": "Planilhas",
+    "enunciado": "Em uma planilha eletrônica, como o Microsoft Excel ou o LibreOffice Calc, a função que soma os valores de um intervalo de células, desde que atendam a um critério específico, é:",
+    "alternativas": [
+      "SOMA (ou SUM)",
+      "SOMASE (ou SUMIF)",
+      "MÉDIA (ou AVERAGE)",
+      "CONT.SE (ou COUNTIF)"
+    ],
+    "gabarito": "B",
+    "explicacao": {
+      "texto": "A função SOMASE (SUMIF, em inglês) soma os valores de um intervalo de células que atendam a um determinado critério, como somar apenas os valores de uma coluna que sejam maiores que determinado número ou que correspondam a uma categoria específica. A função SOMA (SUM) apenas soma todos os valores de um intervalo, sem aplicar critério (alternativa A errada). A função MÉDIA (AVERAGE) calcula a média aritmética dos valores de um intervalo (alternativa C errada). A função CONT.SE (COUNTIF) conta quantas células atendem a um critério, mas não soma seus valores (alternativa D errada).",
+      "exemplos": [
+        "=SOMASE(A1:A10;\">100\") soma apenas os valores da coluna A que sejam maiores que 100.",
+        "=SOMASE(B1:B10;\"Aprovado\";C1:C10) soma os valores da coluna C quando a célula correspondente da coluna B for 'Aprovado'."
+      ],
+      "dica": "SOMASE = soma COM critério; SOMA = soma simples, sem critério; CONT.SE = conta, não soma."
+    },
+    "lote": 1
+  },
+  {
+    "id": "inf-0005",
+    "tema": "Internet e navegadores",
+    "enunciado": "Em relação aos navegadores de internet (como Google Chrome, Mozilla Firefox e Microsoft Edge), é correto afirmar que:",
+    "alternativas": [
+      "A 'navegação anônima' (ou privada) impede completamente que o endereço IP do usuário seja identificado por sites visitados",
+      "O recurso de 'navegação anônima' evita que o histórico de navegação, cookies e dados de formulário sejam salvos localmente no computador após o encerramento da sessão",
+      "Favoritos (ou marcadores) são recursos exclusivos do Google Chrome, não disponíveis em outros navegadores",
+      "Extensões de navegador não podem, em nenhuma hipótese, modificar o comportamento ou a aparência de páginas web"
+    ],
+    "gabarito": "B",
+    "explicacao": {
+      "texto": "A navegação anônima (ou privada) tem como principal função evitar que o histórico de navegação, cookies e dados de formulário preenchidos sejam salvos localmente no dispositivo após o encerramento da janela/sessão. Ela não torna o usuário completamente anônimo na internet, pois o endereço IP ainda pode ser identificado por sites e provedores de internet (alternativa A errada). O recurso de favoritos/marcadores está disponível em praticamente todos os navegadores modernos, não sendo exclusivo do Chrome (alternativa C errada). Extensões de navegador frequentemente modificam o comportamento e a aparência de páginas, como bloqueadores de anúncios e tradutores automáticos (alternativa D errada).",
+      "exemplos": [
+        "Ao usar a navegação anônima no Chrome, o histórico daquela sessão não fica salvo no computador após fechar a janela.",
+        "Extensões como bloqueadores de anúncios alteram visualmente as páginas visitadas, removendo propagandas."
+      ],
+      "dica": "Navegação anônima = não salva histórico/cookies localmente; não torna o usuário invisível na internet (IP continua visível)."
+    },
+    "lote": 1
+  },
+  {
+    "id": "inf-0006",
+    "tema": "Redes",
+    "enunciado": "Em relação a conceitos de redes de computadores, é correto afirmar que:",
+    "alternativas": [
+      "Uma rede local (LAN) conecta computadores em uma área geográfica restrita, como uma residência ou um escritório, enquanto uma rede de longa distância (WAN) conecta redes em áreas geograficamente mais amplas, como cidades ou países",
+      "O Wi-Fi é um tipo de conexão que exige obrigatoriamente cabos físicos entre os dispositivos conectados",
+      "Um roteador tem como única função armazenar arquivos compartilhados em uma rede local",
+      "A internet é um exemplo de rede do tipo LAN (Local Area Network)"
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "Uma rede local (LAN - Local Area Network) conecta computadores em uma área geográfica restrita, como uma casa, escritório ou prédio, enquanto uma rede de longa distância (WAN - Wide Area Network) interliga redes distribuídas em áreas geográficas mais amplas, como cidades, países ou continentes — sendo a própria internet o maior exemplo de WAN. O Wi-Fi é justamente uma tecnologia de conexão sem fio, dispensando cabos físicos entre os dispositivos (alternativa B errada). O roteador tem como função principal encaminhar pacotes de dados entre redes e dispositivos, não armazenar arquivos compartilhados — essa função é mais associada a servidores de arquivos (alternativa C errada). A internet, por conectar redes ao redor do mundo, é um exemplo de WAN, não de LAN (alternativa D errada).",
+      "exemplos": [
+        "A rede Wi-Fi de uma residência conectando computador, celular e smart TV é um exemplo de LAN.",
+        "A internet, que conecta redes de todo o mundo, é o maior exemplo de WAN existente."
+      ],
+      "dica": "LAN = rede pequena/local; WAN = rede ampla/geograficamente distribuída (a internet é a maior WAN)."
+    },
+    "lote": 1
+  },
+  {
+    "id": "inf-0007",
+    "tema": "Busca na internet",
+    "enunciado": "Em relação a técnicas de busca na internet utilizando mecanismos de pesquisa como o Google, é correto afirmar que:",
+    "alternativas": [
+      "O uso de aspas em torno de uma expressão, como \"segurança pública\", faz com que o mecanismo de busca procure exatamente por essa sequência de palavras, na ordem especificada",
+      "O operador \"site:\" não pode ser utilizado para restringir resultados de busca a um domínio específico",
+      "Utilizar o sinal de menos (-) antes de uma palavra inclui obrigatoriamente essa palavra em todos os resultados",
+      "Mecanismos de busca não conseguem filtrar resultados por tipo de arquivo, como PDF ou DOCX"
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "O uso de aspas em torno de uma expressão de busca instrui o mecanismo de pesquisa a procurar exatamente aquela sequência de palavras, na ordem especificada, em vez de buscar as palavras separadamente. O operador 'site:' é amplamente utilizado para restringir os resultados a um domínio ou site específico (por exemplo, 'site:gov.br'), contrariando a alternativa B. O sinal de menos (-) antes de uma palavra serve para excluir resultados que contenham aquele termo, e não para incluí-lo obrigatoriamente (alternativa C errada). Mecanismos de busca como o Google permitem filtrar resultados por tipo de arquivo usando o operador 'filetype:', por exemplo 'filetype:pdf' (alternativa D errada).",
+      "exemplos": [
+        "Pesquisar \"Lei de Acesso à Informação\" entre aspas retorna páginas com essa expressão exata.",
+        "Pesquisar 'concurso PRF -edital' exclui resultados que contenham a palavra 'edital'."
+      ],
+      "dica": "Aspas = busca exata; sinal de menos = exclui termo; 'site:' e 'filetype:' são operadores válidos de restrição."
+    },
+    "lote": 1
+  },
+  {
+    "id": "inf-0008",
+    "tema": "Correio eletrônico",
+    "enunciado": "Em relação ao uso de correio eletrônico (e-mail), é correto afirmar que:",
+    "alternativas": [
+      "O campo 'Cco' (cópia oculta/carbono oculto) permite enviar uma cópia do e-mail a um destinatário sem que os demais destinatários visualizem esse endereço na mensagem",
+      "O campo 'Cc' (cópia/carbono) oculta o endereço dos destinatários incluídos nele, impedindo que outros destinatários os vejam",
+      "Um anexo de e-mail não pode, em nenhuma hipótese, conter vírus ou malware",
+      "O protocolo utilizado exclusivamente para o envio de e-mails (sem recebimento) é o POP3"
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "O campo 'Cco' (cópia carbono oculta, ou 'Bcc' em inglês) permite enviar uma cópia da mensagem a um destinatário sem que os demais destinatários (incluídos em 'Para' ou 'Cc') vejam esse endereço de e-mail. Diferentemente, o campo 'Cc' (cópia carbono) exibe para todos os destinatários os endereços de e-mail incluídos nesse campo, não os ocultando (alternativa B errada). Anexos de e-mail são uma das formas mais comuns de propagação de vírus e malwares, podendo sim conter código malicioso (alternativa C errada). O protocolo SMTP é o utilizado para o envio de e-mails, enquanto o POP3 e o IMAP são usados para o recebimento/acesso às mensagens (alternativa D errada, pois inverte os protocolos).",
+      "exemplos": [
+        "Enviar um e-mail em 'Cco' para o chefe, sem que os colegas destinatários diretos saibam que ele recebeu cópia.",
+        "Um anexo .exe recebido de remetente desconhecido pode conter malware, por isso deve ser evitado."
+      ],
+      "dica": "Cco = destinatário oculto dos demais; Cc = destinatário visível a todos; SMTP envia, POP3/IMAP recebem."
+    },
+    "lote": 1
+  },
+  {
+    "id": "inf-0009",
+    "tema": "Segurança da informação",
+    "enunciado": "Em relação aos pilares da segurança da informação, é correto afirmar que o princípio da disponibilidade refere-se:",
+    "alternativas": [
+      "À garantia de que a informação seja acessada apenas por pessoas autorizadas",
+      "À garantia de que a informação permaneça íntegra e não seja alterada de forma indevida",
+      "À garantia de que a informação e os sistemas estejam acessíveis e funcionando sempre que forem necessários, para os usuários autorizados",
+      "À garantia de que o autor de uma informação não possa negar sua autoria"
+    ],
+    "gabarito": "C",
+    "explicacao": {
+      "texto": "A disponibilidade, um dos pilares clássicos da segurança da informação (junto com confidencialidade, integridade e autenticidade), refere-se à garantia de que a informação e os sistemas estejam acessíveis e em pleno funcionamento sempre que forem necessários pelos usuários autorizados. A alternativa A descreve o princípio da confidencialidade. A alternativa B descreve o princípio da integridade. A alternativa D descreve o princípio do não repúdio (ou irretratabilidade).",
+      "exemplos": [
+        "Um ataque de negação de serviço (DDoS) visa justamente comprometer a disponibilidade de um sistema.",
+        "Manter servidores com redundância é uma estratégia para garantir a disponibilidade dos serviços."
+      ],
+      "dica": "Disponibilidade = acesso garantido quando necessário; não confunda com confidencialidade (sigilo) ou integridade (dados intactos)."
+    },
+    "lote": 1
+  },
+  {
+    "id": "inf-0010",
+    "tema": "Backup",
+    "enunciado": "Em relação às estratégias de backup (cópia de segurança), é correto afirmar que:",
+    "alternativas": [
+      "O backup completo (full backup) copia todos os dados selecionados, independentemente de terem sido alterados desde o último backup",
+      "O backup incremental copia todos os arquivos do sistema, sem considerar se houve alterações anteriores",
+      "O backup diferencial é idêntico ao backup incremental em todos os aspectos, não havendo distinção prática entre eles",
+      "Realizar backups é desnecessário quando os dados estão armazenados em um único disco rígido local"
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "O backup completo (full backup) copia todos os dados selecionados integralmente, independentemente de terem sido alterados ou não desde o backup anterior. O backup incremental, ao contrário do afirmado na alternativa B, copia apenas os arquivos alterados desde o último backup (completo ou incremental), economizando tempo e espaço. O backup diferencial copia todos os arquivos alterados desde o último backup completo (não desde o último backup de qualquer tipo, como no incremental), havendo sim diferença prática entre os dois métodos (alternativa C errada). Manter dados em um único disco rígido local, sem backup, é justamente uma prática de risco, pois a perda ou dano desse disco pode acarretar perda definitiva dos dados (alternativa D errada).",
+      "exemplos": [
+        "Um backup completo semanal, combinado com backups incrementais diários, é uma estratégia comum para otimizar tempo e espaço.",
+        "Perder o único HD onde os dados estão armazenados, sem nenhuma cópia de segurança, pode significar perda total das informações."
+      ],
+      "dica": "Completo = copia tudo; incremental = copia só o que mudou desde o último backup (de qualquer tipo); diferencial = copia tudo que mudou desde o último completo."
+    },
+    "lote": 1
+  },
+  {
+    "id": "inf-0011",
+    "tema": "Criptografia",
+    "enunciado": "Em relação aos conceitos de criptografia, é correto afirmar que, na criptografia assimétrica (ou de chave pública):",
+    "alternativas": [
+      "A mesma chave é utilizada tanto para cifrar quanto para decifrar a mensagem",
+      "São utilizadas duas chaves diferentes, uma pública (para cifrar) e outra privada (para decifrar), mantendo-se esta última em sigilo pelo destinatário",
+      "Não é possível garantir a autenticidade do remetente de uma mensagem",
+      "É um método exclusivamente utilizado para armazenamento de senhas, sem aplicação em comunicações pela internet"
+    ],
+    "gabarito": "B",
+    "explicacao": {
+      "texto": "Na criptografia assimétrica (de chave pública), são utilizadas duas chaves matematicamente relacionadas, porém distintas: uma pública, que pode ser amplamente divulgada e usada para cifrar a mensagem, e uma privada, mantida em sigilo pelo destinatário, usada para decifrar a mensagem recebida. A utilização de uma única chave para cifrar e decifrar é característica da criptografia simétrica, não da assimétrica (alternativa A errada). A criptografia assimétrica, através do uso de assinaturas digitais, permite justamente garantir a autenticidade do remetente (alternativa C errada). Ela é amplamente utilizada em comunicações seguras pela internet, como no protocolo HTTPS, não se restringindo ao armazenamento de senhas (alternativa D errada).",
+      "exemplos": [
+        "O protocolo HTTPS utiliza criptografia assimétrica para estabelecer uma conexão segura entre navegador e servidor.",
+        "Uma assinatura digital é gerada com a chave privada do remetente e verificada com sua chave pública."
+      ],
+      "dica": "Assimétrica = duas chaves (pública para cifrar, privada para decifrar); simétrica = uma única chave compartilhada."
+    },
+    "lote": 1
+  },
+  {
+    "id": "inf-0012",
+    "tema": "Computação em nuvem",
+    "enunciado": "Em relação aos modelos de serviço de computação em nuvem, o modelo em que o provedor disponibiliza apenas a infraestrutura básica (servidores, armazenamento e rede), cabendo ao usuário instalar e gerenciar o sistema operacional e as aplicações, é conhecido como:",
+    "alternativas": [
+      "SaaS (Software as a Service)",
+      "PaaS (Platform as a Service)",
+      "IaaS (Infrastructure as a Service)",
+      "DaaS (Desktop as a Service), exclusivamente"
+    ],
+    "gabarito": "C",
+    "explicacao": {
+      "texto": "O modelo IaaS (Infrastructure as a Service) disponibiliza ao usuário apenas a infraestrutura básica — servidores virtuais, armazenamento e redes —, cabendo a ele instalar e gerenciar o sistema operacional, os aplicativos e as configurações necessárias. No modelo SaaS (Software as a Service), o usuário acessa diretamente um software/aplicativo pronto para uso, sem se preocupar com infraestrutura ou plataforma (alternativa A errada). No modelo PaaS (Platform as a Service), o provedor oferece uma plataforma de desenvolvimento, incluindo sistema operacional e ferramentas, cabendo ao usuário apenas desenvolver e gerenciar suas aplicações, sem se preocupar com a infraestrutura subjacente (alternativa B errada). DaaS não é o modelo descrito na questão (alternativa D errada).",
+      "exemplos": [
+        "Serviços como Amazon EC2 e Microsoft Azure Virtual Machines são exemplos de IaaS.",
+        "O Gmail é um exemplo de SaaS, pois o usuário apenas utiliza o serviço pronto, sem gerenciar servidores."
+      ],
+      "dica": "IaaS = infraestrutura crua (você gerencia o SO e os apps); PaaS = plataforma pronta para desenvolver; SaaS = software pronto para usar."
+    },
+    "lote": 1
+  },
+  {
+    "id": "inf-0013",
+    "tema": "Banco de dados",
+    "enunciado": "Em relação a conceitos de banco de dados, é correto afirmar que:",
+    "alternativas": [
+      "Um Sistema Gerenciador de Banco de Dados (SGBD) é o software responsável por armazenar, organizar e permitir o acesso controlado aos dados de um banco de dados",
+      "Uma chave primária de uma tabela pode conter valores duplicados e nulos, sem restrição",
+      "A linguagem SQL não permite a realização de consultas (SELECT) em bancos de dados relacionais",
+      "Um banco de dados relacional organiza os dados exclusivamente em arquivos de texto simples, sem qualquer estrutura de tabelas"
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "O Sistema Gerenciador de Banco de Dados (SGBD) é o software responsável por armazenar, organizar, gerenciar e controlar o acesso aos dados de um banco de dados, garantindo integridade, segurança e desempenho. A chave primária de uma tabela, por definição, deve ser única e não nula, não podendo conter valores duplicados ou nulos (alternativa B errada). A linguagem SQL (Structured Query Language) é justamente a linguagem padrão utilizada para realizar consultas, inserções, atualizações e exclusões em bancos de dados relacionais, incluindo o comando SELECT para consultas (alternativa C errada). Bancos de dados relacionais organizam os dados em tabelas estruturadas, compostas por linhas e colunas, e não em arquivos de texto simples sem estrutura (alternativa D errada).",
+      "exemplos": [
+        "MySQL, PostgreSQL e Oracle Database são exemplos de Sistemas Gerenciadores de Banco de Dados.",
+        "Um comando como 'SELECT * FROM clientes' é um exemplo de consulta SQL em um banco de dados relacional."
+      ],
+      "dica": "SGBD = software que gerencia o banco; chave primária = única e não nula; SQL = linguagem de consulta e manipulação de dados."
+    },
+    "lote": 1
+  },
+  {
+    "id": "inf-0014",
+    "tema": "Big data e inteligência artificial",
+    "enunciado": "Em relação aos conceitos de Big Data e Inteligência Artificial, é correto afirmar que:",
+    "alternativas": [
+      "Big Data refere-se exclusivamente a bancos de dados pequenos, que podem ser processados facilmente por planilhas eletrônicas tradicionais",
+      "O conceito de Big Data é frequentemente associado às características de volume, velocidade e variedade dos dados gerados e processados",
+      "A Inteligência Artificial não pode ser utilizada para auxiliar na análise de grandes volumes de dados",
+      "Machine Learning (aprendizado de máquina) é um conceito totalmente independente e sem relação com a Inteligência Artificial"
+    ],
+    "gabarito": "B",
+    "explicacao": {
+      "texto": "O conceito de Big Data é frequentemente associado a características como volume (grande quantidade de dados), velocidade (rapidez na geração e processamento dos dados) e variedade (diferentes formatos e fontes de dados), muitas vezes complementadas por outros 'Vs', como veracidade e valor. Big Data, ao contrário do afirmado na alternativa A, trata justamente de volumes de dados tão grandes e complexos que extrapolam a capacidade de ferramentas tradicionais, como planilhas eletrônicas comuns. A Inteligência Artificial é amplamente utilizada para analisar e extrair padrões de grandes volumes de dados, sendo uma ferramenta complementar ao Big Data (alternativa C errada). O Machine Learning é, na verdade, um subcampo da Inteligência Artificial, e não um conceito independente dela (alternativa D errada).",
+      "exemplos": [
+        "Empresas de comércio eletrônico utilizam Big Data para analisar o comportamento de milhões de consumidores.",
+        "Algoritmos de Machine Learning são aplicados para identificar padrões de fraude em grandes bases de dados financeiros."
+      ],
+      "dica": "Big Data = volume + velocidade + variedade de dados; Machine Learning é um subcampo da Inteligência Artificial."
+    },
+    "lote": 1
+  },
+  {
+    "id": "inf-0015",
+    "tema": "Tecnologias emergentes",
+    "enunciado": "Em relação às tecnologias emergentes, o conceito de 'Internet das Coisas' (IoT - Internet of Things) refere-se:",
+    "alternativas": [
+      "À rede exclusiva utilizada por grandes corporações para troca de documentos sigilosos",
+      "À interconexão de objetos físicos do dia a dia (como eletrodomésticos, veículos e sensores) à internet, permitindo que coletem e troquem dados entre si",
+      "A um tipo específico de vírus de computador que se propaga por meio de dispositivos móveis",
+      "A uma tecnologia já obsoleta, sem aplicação prática nos dias atuais"
+    ],
+    "gabarito": "B",
+    "explicacao": {
+      "texto": "A Internet das Coisas (IoT) refere-se à interconexão de objetos físicos do cotidiano — como eletrodomésticos, veículos, sensores e wearables — à internet, permitindo que esses dispositivos coletem, processem e troquem dados entre si e com sistemas centrais, de forma frequentemente automatizada. Não se trata de uma rede exclusiva de corporações para documentos sigilosos (alternativa A errada), nem de um tipo de vírus (alternativa C errada). Pelo contrário, é uma tecnologia em plena expansão e crescente aplicação prática, não sendo obsoleta (alternativa D errada).",
+      "exemplos": [
+        "Uma geladeira inteligente conectada à internet, capaz de informar ao usuário quando um produto está em falta, é um exemplo de IoT.",
+        "Sensores de trânsito conectados que enviam dados em tempo real para centrais de monitoramento também ilustram o conceito de IoT."
+      ],
+      "dica": "IoT = objetos físicos conectados à internet, trocando dados entre si (ex.: eletrodomésticos inteligentes, sensores)."
+    },
+    "lote": 1
+  }
+]

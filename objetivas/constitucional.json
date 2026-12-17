@@ -1,1 +1,464 @@
-[]
+[
+  {
+    "id": "con-0001",
+    "tema": "Remédios constitucionais",
+    "enunciado": "O remédio constitucional cabível para proteger direito líquido e certo, não amparado por habeas corpus ou habeas data, quando alguém sofrer violação ou houver justo receio de sofrê-la por ilegalidade ou abuso de poder praticado por autoridade pública, é:",
+    "alternativas": [
+      "Mandado de injunção",
+      "Ação popular",
+      "Mandado de segurança",
+      "Habeas corpus"
+    ],
+    "gabarito": "C",
+    "explicacao": {
+      "texto": "O mandado de segurança (art. 5º, LXIX, CF) protege direito líquido e certo não amparado por habeas corpus ou habeas data, contra ilegalidade ou abuso de poder de autoridade pública. O mandado de injunção é cabível quando falta norma regulamentadora que torne inviável o exercício de direitos e liberdades constitucionais. A ação popular serve para anular ato lesivo ao patrimônio público, à moralidade administrativa, ao meio ambiente ou ao patrimônio histórico e cultural. O habeas corpus protege especificamente a liberdade de locomoção.",
+      "exemplos": [
+        "Um servidor que tem um direito líquido e certo negado por ato ilegal de uma autoridade pode impetrar mandado de segurança.",
+        "Qualquer cidadão pode propor ação popular para anular um ato lesivo ao patrimônio público."
+      ],
+      "dica": "\"Direito líquido e certo\" + \"autoridade pública\" é a combinação clássica que aponta para mandado de segurança."
+    },
+    "lote": 1
+  },
+  {
+    "id": "con-0002",
+    "tema": "Controle de constitucionalidade",
+    "enunciado": "Em relação ao controle de constitucionalidade exercido no Brasil, é correto afirmar que:",
+    "alternativas": [
+      "O controle difuso de constitucionalidade pode ser exercido por qualquer juiz ou tribunal, no julgamento de um caso concreto, produzindo efeitos, em regra, apenas entre as partes do processo (inter partes)",
+      "O controle concentrado de constitucionalidade é exercido exclusivamente por juízes de primeira instância, nunca pelo Supremo Tribunal Federal",
+      "A Ação Direta de Inconstitucionalidade (ADI) é um instrumento de controle difuso, julgado em qualquer grau de jurisdição",
+      "As decisões proferidas em controle concentrado pelo STF nunca produzem efeitos vinculantes em relação aos demais órgãos do Poder Judiciário"
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "O controle difuso de constitucionalidade (também chamado de controle por via de exceção ou defesa) pode ser exercido por qualquer juiz ou tribunal, no julgamento de um caso concreto, produzindo efeitos, em regra, apenas entre as partes do processo (efeito inter partes), salvo hipóteses de atribuição de efeitos mais amplos pelo Senado Federal ou pelo próprio STF, em situações específicas. O controle concentrado é exercido, no âmbito federal, precipuamente pelo Supremo Tribunal Federal, e não por juízes de primeira instância (alternativa B errada). A Ação Direta de Inconstitucionalidade é instrumento típico do controle concentrado, de competência originária do STF, e não do controle difuso (alternativa C errada). As decisões de mérito proferidas pelo STF em ações de controle concentrado (como ADI, ADC e ADPF) produzem, em regra, eficácia contra todos (erga omnes) e efeito vinculante em relação aos demais órgãos do Poder Judiciário e à Administração Pública (alternativa D errada).",
+      "exemplos": [
+        "Um juiz de primeira instância pode, incidentalmente, declarar a inconstitucionalidade de uma lei ao julgar um processo específico, exercendo controle difuso.",
+        "A ADI ajuizada diretamente no STF contra uma lei federal é exemplo de controle concentrado de constitucionalidade."
+      ],
+      "dica": "Controle difuso: qualquer juiz, caso concreto, efeito inter partes; controle concentrado: STF (via de regra), efeito erga omnes e vinculante."
+    },
+    "lote": 1
+  },
+  {
+    "id": "con-0003",
+    "tema": "Princípios fundamentais",
+    "enunciado": "Em relação aos princípios fundamentais previstos no Título I da Constituição Federal de 1988, é correto afirmar que:",
+    "alternativas": [
+      "A soberania, a cidadania e a dignidade da pessoa humana estão entre os fundamentos da República Federativa do Brasil, nos termos do art. 1º da Constituição",
+      "A separação dos Poderes não é considerada princípio fundamental, sendo tratada apenas em capítulo específico sobre organização administrativa",
+      "O Brasil constitui-se em Estado unitário, e não em República Federativa, segundo a Constituição vigente",
+      "Os objetivos fundamentais da República Federativa do Brasil não incluem a erradicação da pobreza e a redução das desigualdades sociais e regionais"
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "O art. 1º da Constituição Federal estabelece que a República Federativa do Brasil tem como fundamentos, entre outros, a soberania, a cidadania, a dignidade da pessoa humana, os valores sociais do trabalho e da livre iniciativa e o pluralismo político. A separação dos Poderes é também considerada princípio fundamental, previsto no art. 2º da Constituição, dentro do próprio Título I (Dos Princípios Fundamentais), e não apenas em capítulo de organização administrativa (alternativa B errada). A Constituição estabelece que o Brasil constitui-se em República Federativa, formada pela união indissolúvel dos Estados, Municípios e Distrito Federal, e não em Estado unitário (alternativa C errada). Entre os objetivos fundamentais da República, previstos no art. 3º, está expressamente a erradicação da pobreza e a redução das desigualdades sociais e regionais (alternativa D errada).",
+      "exemplos": [
+        "A dignidade da pessoa humana é frequentemente invocada como fundamento para a proteção de diversos direitos individuais na Constituição.",
+        "A separação dos Poderes (Executivo, Legislativo e Judiciário), prevista no art. 2º da CF, é considerada cláusula pétrea."
+      ],
+      "dica": "Art. 1º = fundamentos (soberania, cidadania, dignidade, valores sociais, pluralismo); art. 3º = objetivos (erradicar pobreza, reduzir desigualdades etc.)."
+    },
+    "lote": 1
+  },
+  {
+    "id": "con-0004",
+    "tema": "Direitos e garantias fundamentais: liberdades de expressão, associação e reunião",
+    "enunciado": "Em relação às liberdades de expressão, reunião e associação, previstas no art. 5º da Constituição Federal, é correto afirmar que:",
+    "alternativas": [
+      "É livre a manifestação do pensamento, sendo vedado o anonimato, assegurado o direito de resposta proporcional ao agravo, além de indenização por dano material, moral ou à imagem",
+      "A liberdade de reunião pacífica, mesmo em locais abertos ao público, exige autorização prévia do Poder Público para sua realização",
+      "A liberdade de associação para fins lícitos depende sempre de autorização estatal prévia, sob pena de dissolução compulsória",
+      "As associações, uma vez constituídas, não podem ser compulsoriamente dissolvidas nem ter suas atividades suspensas, em nenhuma hipótese"
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "A Constituição Federal assegura que é livre a manifestação do pensamento, sendo vedado o anonimato, garantido o direito de resposta proporcional ao agravo, além da indenização por dano material, moral ou à imagem (art. 5º, IV e V). Quanto à liberdade de reunião, a Constituição assegura o direito de reunir-se pacificamente, em locais abertos ao público, independentemente de autorização, exigindo apenas prévio aviso à autoridade competente, e não autorização prévia (alternativa B errada). A liberdade de associação para fins lícitos independe de autorização estatal, sendo vedada a interferência estatal em seu funcionamento, ressalvada a hipótese de fins ilícitos (alternativa C errada). As associações só podem ser compulsoriamente dissolvidas ou ter suas atividades suspensas por decisão judicial, exigindo-se trânsito em julgado no caso de dissolução compulsória — não se trata, portanto, de vedação absoluta, mas de proteção condicionada à via judicial (alternativa D errada).",
+      "exemplos": [
+        "Um jornal pode noticiar fatos de interesse público, mas deve se responsabilizar por eventuais danos causados por informações incorretas, não podendo publicar de forma anônima.",
+        "Uma manifestação pacífica em praça pública não exige autorização prévia do poder público, apenas aviso prévio à autoridade competente."
+      ],
+      "dica": "Liberdade de expressão: vedado anonimato + direito de resposta; reunião: sem autorização, só aviso prévio; associação: livre, sem autorização estatal; dissolução só por via judicial."
+    },
+    "lote": 1
+  },
+  {
+    "id": "con-0005",
+    "tema": "Direitos e garantias fundamentais: sigilo das comunicações",
+    "enunciado": "Em relação ao sigilo das comunicações, previsto no art. 5º, XII, da Constituição Federal, é correto afirmar que:",
+    "alternativas": [
+      "É inviolável o sigilo da correspondência e das comunicações telegráficas, de dados e das comunicações telefônicas, admitindo-se a interceptação das comunicações telefônicas apenas por ordem judicial, nas hipóteses e na forma que a lei estabelecer, para fins de investigação criminal ou instrução processual penal",
+      "O sigilo das comunicações telefônicas é absoluto, não admitindo nenhuma exceção, mesmo mediante ordem judicial",
+      "A interceptação de comunicações telefônicas pode ser determinada diretamente pela autoridade policial, sem necessidade de autorização judicial, em qualquer investigação criminal",
+      "O sigilo bancário e fiscal não guarda qualquer relação com a proteção constitucional ao sigilo de dados prevista no art. 5º, XII, não podendo ser flexibilizado por decisão judicial"
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "A Constituição Federal assegura, como regra, a inviolabilidade do sigilo da correspondência e das comunicações telegráficas, de dados e das comunicações telefônicas, admitindo-se, no último caso, a interceptação das comunicações telefônicas apenas por ordem judicial, nas hipóteses e na forma que a lei estabelecer, para fins de investigação criminal ou instrução processual penal (regulamentada pela Lei nº 9.296/1996). Não se trata, portanto, de sigilo absoluto, pois a própria Constituição prevê a exceção da interceptação telefônica mediante ordem judicial (alternativa B errada). A interceptação de comunicações telefônicas exige expressamente autorização judicial, não podendo ser determinada diretamente pela autoridade policial (alternativa C errada). O sigilo bancário e fiscal, segundo entendimento doutrinário e jurisprudencial, relaciona-se à proteção de dados prevista no art. 5º, XII, podendo ser afastado mediante decisão judicial fundamentada, e também em hipóteses específicas previstas em lei (alternativa D errada).",
+      "exemplos": [
+        "Uma interceptação telefônica autorizada judicialmente para investigar um esquema de corrupção é exemplo da exceção prevista no texto constitucional.",
+        "O acesso direto da autoridade policial a conteúdo de ligações telefônicas, sem ordem judicial, viola o sigilo constitucionalmente protegido."
+      ],
+      "dica": "Sigilo das comunicações: regra geral inviolável; única exceção expressa é a interceptação telefônica, mediante ordem judicial e para fins de investigação/instrução penal."
+    },
+    "lote": 1
+  },
+  {
+    "id": "con-0006",
+    "tema": "Direitos e garantias fundamentais: prisão e direitos do preso",
+    "enunciado": "Em relação aos direitos do preso, previstos no art. 5º da Constituição Federal, é correto afirmar que:",
+    "alternativas": [
+      "Ninguém será preso senão em flagrante delito ou por ordem escrita e fundamentada de autoridade judiciária competente, salvo nos casos de transgressão militar ou crime propriamente militar, definidos em lei",
+      "A prisão de qualquer pessoa, e o local onde se encontre, não precisam ser comunicados ao juiz competente, bastando comunicação à família do preso",
+      "O preso não tem direito à identificação dos responsáveis por sua prisão ou por seu interrogatório policial",
+      "A prisão civil por dívida é admitida amplamente no ordenamento jurídico brasileiro, em qualquer hipótese de inadimplemento contratual"
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "A Constituição Federal estabelece que ninguém será preso senão em flagrante delito ou por ordem escrita e fundamentada de autoridade judiciária competente, salvo nos casos de transgressão militar ou crime propriamente militar, definidos em lei (art. 5º, LXI). A prisão de qualquer pessoa e o local onde se encontre devem ser comunicados imediatamente ao juiz competente e à família do preso ou à pessoa por ele indicada, e não apenas à família (alternativa B errada). O preso tem direito à identificação dos responsáveis por sua prisão ou por seu interrogatório policial, nos termos do art. 5º, LXIV (alternativa C errada). A prisão civil por dívida, em regra, é vedada pela Constituição, sendo admitida apenas excepcionalmente no caso do responsável pelo inadimplemento voluntário e inescusável de obrigação alimentícia, não se admitindo de forma ampla para qualquer inadimplemento contratual (alternativa D errada).",
+      "exemplos": [
+        "A prisão em flagrante de um suspeito de roubo, seguida de comunicação imediata ao juiz competente, atende à exigência constitucional.",
+        "A vedação à prisão por dívida, salvo a exceção da pensão alimentícia, afasta, por exemplo, a prisão civil de devedor de contrato de financiamento comum."
+      ],
+      "dica": "Prisão: só flagrante ou ordem judicial escrita e fundamentada (exceto crime militar); comunicação imediata ao juiz E à família; prisão civil só por dívida alimentícia."
+    },
+    "lote": 1
+  },
+  {
+    "id": "con-0007",
+    "tema": "Direitos e garantias fundamentais: crimes inafiançáveis, imprescritíveis e extradição",
+    "enunciado": "Em relação aos crimes inafiançáveis e imprescritíveis e à extradição, nos termos do art. 5º da Constituição Federal, é correto afirmar que:",
+    "alternativas": [
+      "A prática do racismo constitui crime inafiançável e imprescritível, sujeito à pena de reclusão, nos termos da lei",
+      "Nenhum brasileiro será extraditado, exceto o naturalizado, em caso de crime comum, praticado antes da naturalização, ou de comprovado envolvimento em tráfico ilícito de entorpecentes, na forma da lei, mesmo que a naturalização seja posterior ao crime comum",
+      "O estrangeiro não pode, em nenhuma hipótese, ser extraditado por crime político ou de opinião",
+      "A ação de grupos armados, civis ou militares, contra a ordem constitucional e o Estado democrático é tratada como crime afiançável, embora imprescritível"
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "A Constituição Federal (art. 5º, XLII) estabelece que a prática do racismo constitui crime inafiançável e imprescritível, sujeito à pena de reclusão, nos termos da lei. Em relação à extradição, a Constituição estabelece que nenhum brasileiro será extraditado, salvo o naturalizado, em caso de crime comum praticado antes da naturalização ou de comprovado envolvimento em tráfico ilícito de entorpecentes, na forma da lei — mas a extradição do naturalizado por crime comum exige que o fato tenha ocorrido antes da naturalização, e não depois, o que torna a alternativa B equivocada em sua redação completa. O estrangeiro, em regra, não é extraditado por crime político ou de opinião, mas a Constituição não veda de forma absoluta e incondicional a extradição em qualquer hipótese sem qualquer ressalva, dependendo de avaliação do caso concreto, o que torna a afirmação da alternativa C excessivamente categórica para o texto constitucional. A ação de grupos armados, civis ou militares, contra a ordem constitucional e o Estado democrático é também crime inafiançável e imprescritível, nos termos do art. 5º, XLIV, e não meramente afiançável, como erroneamente descreve a alternativa D.",
+      "exemplos": [
+        "A imprescritibilidade do racismo permite que o Estado persiga a punição do crime mesmo após longo decurso de tempo.",
+        "Um brasileiro naturalizado pode ser extraditado se comprovado seu envolvimento em tráfico de entorpecentes, mesmo após a naturalização."
+      ],
+      "dica": "Crimes inafiançáveis e imprescritíveis (CF, art. 5º): racismo e ação de grupos armados contra a ordem constitucional/Estado democrático."
+    },
+    "lote": 1
+  },
+  {
+    "id": "con-0008",
+    "tema": "Direitos e garantias fundamentais: tratados internacionais e vedações específicas",
+    "enunciado": "Em relação aos tratados internacionais sobre direitos humanos e à sua incorporação ao ordenamento jurídico brasileiro, é correto afirmar que:",
+    "alternativas": [
+      "Os tratados e convenções internacionais sobre direitos humanos, quando aprovados em cada Casa do Congresso Nacional, em dois turnos, por três quintos dos votos dos respectivos membros, serão equivalentes às emendas constitucionais",
+      "Todo tratado internacional incorporado ao ordenamento jurídico brasileiro adquire automaticamente status de emenda constitucional, independentemente do quórum de aprovação",
+      "O Brasil não se submete à jurisdição de Tribunal Penal Internacional a cuja criação tenha manifestado adesão",
+      "Tratados internacionais sobre direitos humanos têm, em qualquer hipótese, status hierárquico inferior às leis ordinárias"
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "A Constituição Federal (art. 5º, § 3º, incluído pela EC nº 45/2004) estabelece que os tratados e convenções internacionais sobre direitos humanos que forem aprovados em cada Casa do Congresso Nacional, em dois turnos, por três quintos dos votos dos respectivos membros, serão equivalentes às emendas constitucionais. Não é todo e qualquer tratado internacional que adquire automaticamente esse status, mas apenas aqueles aprovados pelo quórum qualificado específico (alternativa B errada). A própria Constituição prevê, no art. 5º, § 4º, que o Brasil se submete à jurisdição de Tribunal Penal Internacional a cuja criação tenha manifestado adesão, contrariando a alternativa C. Segundo entendimento consolidado do STF, tratados de direitos humanos não aprovados pelo rito especial do § 3º possuem, ao menos, status supralegal (abaixo da Constituição, mas acima das leis ordinárias), e não necessariamente inferior às leis ordinárias (alternativa D errada).",
+      "exemplos": [
+        "A Convenção Internacional sobre os Direitos das Pessoas com Deficiência foi aprovada no Brasil com o quórum qualificado do art. 5º, § 3º, tendo status de emenda constitucional.",
+        "O Pacto de San José da Costa Rica, embora não aprovado pelo rito especial, é reconhecido pelo STF com status supralegal."
+      ],
+      "dica": "Tratados de direitos humanos aprovados por 3/5, em 2 turnos, em cada Casa = status de emenda constitucional; os demais = status supralegal (regra geral, segundo o STF)."
+    },
+    "lote": 1
+  },
+  {
+    "id": "con-0009",
+    "tema": "Direitos fundamentais",
+    "enunciado": "Em relação às características dos direitos fundamentais, é correto afirmar que o princípio da aplicabilidade imediata, previsto no art. 5º, § 1º, da Constituição Federal, estabelece que:",
+    "alternativas": [
+      "As normas definidoras dos direitos e garantias fundamentais dependem sempre de regulamentação por lei ordinária para produzirem quaisquer efeitos jurídicos",
+      "As normas definidoras dos direitos e garantias fundamentais têm aplicação imediata, não sendo necessária, em regra, intermediação do legislador ordinário para que produzam efeitos",
+      "Apenas os direitos sociais previstos na Constituição possuem aplicação imediata, excluindo-se os direitos individuais",
+      "Os direitos fundamentais podem ser suprimidos por emenda constitucional, desde que aprovada por maioria simples do Congresso Nacional"
+    ],
+    "gabarito": "B",
+    "explicacao": {
+      "texto": "O art. 5º, § 1º, da Constituição Federal estabelece que as normas definidoras dos direitos e garantias fundamentais têm aplicação imediata, não dependendo, em regra, de intermediação do legislador ordinário para produzirem efeitos jurídicos, embora algumas normas de eficácia limitada ainda dependam de regulamentação específica em determinados aspectos. Não é correto afirmar que todas essas normas dependem sempre de lei ordinária para produzir efeitos, pois isso contrariaria o próprio princípio da aplicabilidade imediata (alternativa A errada). O princípio da aplicabilidade imediata se aplica aos direitos e garantias fundamentais em geral, não apenas aos direitos sociais, excluindo os individuais, como sugere incorretamente a alternativa C. Os direitos e garantias individuais são expressamente protegidos como cláusulas pétreas (art. 60, § 4º, IV, CF), não podendo ser objeto de emenda tendente a aboli-los, de modo que não podem ser suprimidos por emenda constitucional, mesmo por maioria qualificada, muito menos por maioria simples (alternativa D errada).",
+      "exemplos": [
+        "O direito à liberdade de expressão é diretamente aplicável, independentemente de lei que o regulamente detalhadamente.",
+        "Direitos e garantias individuais, por serem cláusulas pétreas, não podem ser abolidos nem mesmo por emenda à Constituição."
+      ],
+      "dica": "Aplicabilidade imediata (art. 5º, §1º): direitos fundamentais não dependem, em regra, de lei para produzir efeitos; são cláusulas pétreas, protegidos contra emendas abolitivas."
+    },
+    "lote": 1
+  },
+  {
+    "id": "con-0010",
+    "tema": "Direitos sociais",
+    "enunciado": "Em relação aos direitos sociais previstos no art. 6º da Constituição Federal, é correto afirmar que:",
+    "alternativas": [
+      "São direitos sociais, entre outros, a educação, a saúde, a alimentação, o trabalho, a moradia, o transporte, o lazer, a segurança, a previdência social, a proteção à maternidade e à infância, e a assistência aos desamparados",
+      "Os direitos sociais não integram o rol de direitos fundamentais previstos na Constituição Federal",
+      "O direito à saúde é assegurado exclusivamente aos trabalhadores formalmente empregados, não se estendendo aos demais cidadãos",
+      "A Constituição Federal de 1988 não prevê o direito à moradia como direito social"
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "O art. 6º da Constituição Federal elenca como direitos sociais a educação, a saúde, a alimentação, o trabalho, a moradia, o transporte, o lazer, a segurança, a previdência social, a proteção à maternidade e à infância, e a assistência aos desamparados. Os direitos sociais integram o Título II da Constituição (Dos Direitos e Garantias Fundamentais), sendo, portanto, espécie do gênero direitos fundamentais, contrariando a alternativa B. O direito à saúde é assegurado a todos, e não apenas aos trabalhadores formalmente empregados, sendo dever do Estado garanti-lo universalmente, conforme o art. 196 da Constituição (alternativa C errada). O direito à moradia foi expressamente incluído no rol do art. 6º pela Emenda Constitucional nº 26/2000, estando presente na redação atual do dispositivo (alternativa D errada).",
+      "exemplos": [
+        "O acesso a hospitais públicos pelo Sistema Único de Saúde (SUS) é uma concretização do direito social à saúde, extensivo a todos os cidadãos.",
+        "Programas de habitação popular são exemplos de políticas públicas voltadas à concretização do direito social à moradia."
+      ],
+      "dica": "Direitos sociais (art. 6º): educação, saúde, alimentação, trabalho, moradia, transporte, lazer, segurança, previdência, proteção à maternidade/infância, assistência aos desamparados."
+    },
+    "lote": 1
+  },
+  {
+    "id": "con-0011",
+    "tema": "Direitos políticos",
+    "enunciado": "Em relação aos direitos políticos previstos na Constituição Federal, é correto afirmar que:",
+    "alternativas": [
+      "O alistamento eleitoral e o voto são obrigatórios para os maiores de dezoito anos, sendo facultativos para os analfabetos, os maiores de setenta anos e os maiores de dezesseis e menores de dezoito anos",
+      "O voto é sempre facultativo no Brasil, independentemente da idade do eleitor",
+      "Os estrangeiros residentes no Brasil podem alistar-se como eleitores e votar normalmente nas eleições brasileiras",
+      "A perda ou suspensão dos direitos políticos pode ocorrer por qualquer motivo, a critério do Poder Executivo, sem necessidade de previsão constitucional"
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "A Constituição Federal estabelece que o alistamento eleitoral e o voto são obrigatórios para os maiores de dezoito anos, sendo facultativos para os analfabetos, os maiores de setenta anos e os maiores de dezesseis e menores de dezoito anos. Não é correto afirmar que o voto é sempre facultativo, pois a regra geral, para a maioria da população maior de idade e alfabetizada, é a obrigatoriedade (alternativa B errada). Os estrangeiros, em regra, não podem alistar-se como eleitores nem votar nas eleições brasileiras, sendo o alistamento eleitoral e o voto privativos de brasileiros natos e naturalizados (ressalvada a situação peculiar dos portugueses com reciprocidade de tratamento, em hipóteses específicas) (alternativa C errada). A perda ou suspensão dos direitos políticos somente pode ocorrer nas hipóteses taxativamente previstas no art. 15 da Constituição Federal, não cabendo ao Poder Executivo decidir livremente sobre o tema (alternativa D errada).",
+      "exemplos": [
+        "Um jovem de 17 anos pode votar se quiser, mas não é obrigado, já que o voto é facultativo entre 16 e 18 anos incompletos.",
+        "Uma pessoa com 75 anos de idade pode optar por não votar, pois o voto é facultativo para maiores de 70 anos."
+      ],
+      "dica": "Voto: obrigatório de 18 a 70 anos (alfabetizados); facultativo para analfabetos, maiores de 70 e de 16 a 18 anos; vedado a estrangeiros e conscritos."
+    },
+    "lote": 1
+  },
+  {
+    "id": "con-0012",
+    "tema": "Nacionalidade",
+    "enunciado": "Em relação às hipóteses de nacionalidade brasileira previstas na Constituição Federal, são considerados brasileiros natos, entre outras hipóteses:",
+    "alternativas": [
+      "Os nascidos na República Federativa do Brasil, ainda que de pais estrangeiros, desde que estes não estejam a serviço de seu país",
+      "Apenas os filhos de pai ou mãe brasileiros, nascidos em território nacional, sendo excluídos os nascidos no Brasil de pais estrangeiros, em qualquer hipótese",
+      "Os estrangeiros que residam no Brasil por mais de dez anos consecutivos, sem necessidade de qualquer outro requisito",
+      "Apenas os nascidos no estrangeiro, filhos de pai ou mãe brasileiros, desde que venham a residir no Brasil antes de completar cinco anos de idade"
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "São considerados brasileiros natos, entre outras hipóteses previstas no art. 12, I, da Constituição Federal, os nascidos na República Federativa do Brasil, ainda que de pais estrangeiros, desde que estes não estejam a serviço de seu país (critério do jus soli, com a exceção da hipótese de pais estrangeiros a serviço de seu país de origem). A Constituição não exclui, em qualquer hipótese, os nascidos no Brasil de pais estrangeiros, pois justamente essa é uma das hipóteses de nacionalidade nata, tornando a alternativa B incorreta. A hipótese descrita na alternativa C não corresponde a nenhuma das formas de aquisição de nacionalidade nata previstas na Constituição, mas sim a um requisito eventualmente aplicável à naturalização. A hipótese de nascidos no estrangeiro, filhos de pai ou mãe brasileiros, prevê outras possibilidades de aquisição da nacionalidade nata além da descrita na alternativa D, como o registro em repartição brasileira competente, ou mediante opção pela nacionalidade brasileira a qualquer tempo, após atingida a maioridade, não se limitando exclusivamente à hipótese de vir residir no Brasil antes dos cinco anos de idade.",
+      "exemplos": [
+        "O filho de pais argentinos, nascido no Brasil, é brasileiro nato, salvo se os pais estiverem a serviço da Argentina no Brasil.",
+        "O filho de brasileiros nascido no exterior pode se tornar brasileiro nato ao optar pela nacionalidade brasileira, a qualquer tempo, depois de atingida a maioridade, desde que venha a residir no Brasil."
+      ],
+      "dica": "Brasileiro nato (jus soli): nascido no Brasil, mesmo de pais estrangeiros, salvo se estes estiverem a serviço de seu país de origem."
+    },
+    "lote": 1
+  },
+  {
+    "id": "con-0013",
+    "tema": "Organização do Estado",
+    "enunciado": "Em relação à organização político-administrativa da República Federativa do Brasil, prevista no art. 18 da Constituição Federal, é correto afirmar que:",
+    "alternativas": [
+      "Compreende a União, os Estados, o Distrito Federal e os Municípios, todos autônomos, nos termos da Constituição",
+      "O Distrito Federal pode ser dividido em Municípios, conforme autoriza expressamente a Constituição",
+      "Os Territórios Federais, atualmente existentes, integram a organização político-administrativa como entes federativos autônomos",
+      "Os Municípios não possuem autonomia política, sendo meras divisões administrativas dos Estados aos quais pertencem"
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "O art. 18 da Constituição Federal estabelece que a organização político-administrativa da República Federativa do Brasil compreende a União, os Estados, o Distrito Federal e os Municípios, todos autônomos, nos termos da Constituição. O Distrito Federal, ao contrário do afirmado na alternativa B, é vedado de ser dividido em Municípios, conforme o § 1º do mesmo artigo. Atualmente, não existem Territórios Federais no Brasil (os que existiram foram extintos ou transformados em Estados), de modo que a afirmação da alternativa C não corresponde à realidade constitucional vigente. Os Municípios possuem autonomia política, administrativa e financeira, sendo entes federativos dotados de governo próprio (eleição de prefeito e vereadores) e competências próprias, e não meras divisões administrativas dos Estados (alternativa D errada).",
+      "exemplos": [
+        "Cada Município brasileiro elege seu próprio prefeito e câmara de vereadores, exercendo autonomia política própria.",
+        "O Distrito Federal, sede de Brasília, não pode ser dividido em Municípios, sendo organizado em regiões administrativas."
+      ],
+      "dica": "Entes federativos autônomos: União, Estados, DF e Municípios; DF não pode ser dividido em Municípios; não há mais Territórios Federais atualmente."
+    },
+    "lote": 1
+  },
+  {
+    "id": "con-0014",
+    "tema": "Poder Legislativo",
+    "enunciado": "Em relação à estrutura do Poder Legislativo federal brasileiro, é correto afirmar que:",
+    "alternativas": [
+      "O Congresso Nacional é bicameral, composto pela Câmara dos Deputados e pelo Senado Federal",
+      "O Congresso Nacional é unicameral, composto exclusivamente pela Câmara dos Deputados",
+      "Os Senadores são eleitos pelo sistema proporcional, assim como os Deputados Federais",
+      "O mandato dos Deputados Federais é de oito anos, igual ao mandato dos Senadores"
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "O Poder Legislativo federal brasileiro é bicameral, composto pela Câmara dos Deputados (representantes do povo, eleitos pelo sistema proporcional) e pelo Senado Federal (representantes dos Estados e do Distrito Federal, eleitos pelo sistema majoritário), nos termos do art. 44 da Constituição Federal. Não se trata, portanto, de um sistema unicameral, restrito apenas à Câmara dos Deputados (alternativa B errada). Os Senadores são eleitos pelo sistema majoritário, e não pelo sistema proporcional (utilizado para a eleição dos Deputados), o que torna a alternativa C incorreta. O mandato dos Deputados Federais é de 4 (quatro) anos, enquanto o mandato dos Senadores é de 8 (oito) anos, não havendo igualdade entre eles (alternativa D errada).",
+      "exemplos": [
+        "Cada Estado e o Distrito Federal elegem três Senadores, representando a unidade federativa no Senado Federal.",
+        "A Câmara dos Deputados é composta por representantes do povo, eleitos proporcionalmente à população de cada Estado."
+      ],
+      "dica": "Congresso Nacional = Câmara (povo, proporcional, mandato de 4 anos) + Senado (Estados, majoritário, mandato de 8 anos)."
+    },
+    "lote": 1
+  },
+  {
+    "id": "con-0015",
+    "tema": "Processo legislativo",
+    "enunciado": "Em relação ao processo legislativo previsto na Constituição Federal, é correto afirmar que:",
+    "alternativas": [
+      "A iniciativa das leis complementares e ordinárias cabe, entre outros legitimados, a qualquer membro ou Comissão da Câmara dos Deputados, do Senado Federal ou do Congresso Nacional, ao Presidente da República, ao Supremo Tribunal Federal, aos Tribunais Superiores, ao Procurador-Geral da República e aos cidadãos, na forma e nos casos previstos na Constituição",
+      "As emendas constitucionais podem ser aprovadas por maioria simples dos votos, em um único turno de votação, em cada Casa do Congresso Nacional",
+      "As medidas provisórias, uma vez editadas pelo Presidente da República, têm vigência permanente, não havendo necessidade de conversão em lei pelo Congresso Nacional",
+      "As leis delegadas podem versar livremente sobre qualquer matéria, inclusive aquelas vedadas à delegação, como os atos de competência exclusiva do Congresso Nacional"
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "A Constituição Federal (art. 61) estabelece que a iniciativa das leis complementares e ordinárias cabe a qualquer membro ou Comissão da Câmara dos Deputados, do Senado Federal ou do Congresso Nacional, ao Presidente da República, ao Supremo Tribunal Federal, aos Tribunais Superiores, ao Procurador-Geral da República e aos cidadãos, na forma e nos casos previstos na Constituição (iniciativa popular). As emendas constitucionais exigem aprovação em dois turnos de votação, em cada Casa do Congresso Nacional, por três quintos dos votos dos respectivos membros, e não maioria simples em turno único (alternativa B errada). As medidas provisórias têm força de lei apenas temporariamente, perdendo eficácia desde a edição se não forem convertidas em lei pelo Congresso Nacional no prazo constitucional (inicialmente de 60 dias, prorrogável por igual período) (alternativa C errada). As leis delegadas não podem versar sobre matérias de competência exclusiva do Congresso Nacional, nem sobre outras matérias vedadas expressamente pela Constituição, como atos de competência privativa da Câmara ou do Senado, matéria reservada a lei complementar, entre outras (alternativa D errada).",
+      "exemplos": [
+        "Um projeto de lei de iniciativa popular pode ser apresentado por cidadãos, desde que cumpridos os requisitos constitucionais de assinaturas.",
+        "Uma medida provisória não convertida em lei no prazo constitucional perde sua eficácia desde a edição (efeito ex tunc)."
+      ],
+      "dica": "Emenda constitucional: 2 turnos, 3/5 dos votos, em cada Casa; medida provisória: força de lei temporária, exige conversão; lei delegada: há matérias vedadas à delegação."
+    },
+    "lote": 1
+  },
+  {
+    "id": "con-0016",
+    "tema": "Poder Executivo",
+    "enunciado": "Em relação ao Poder Executivo federal, previsto na Constituição Federal, é correto afirmar que:",
+    "alternativas": [
+      "O Presidente da República é eleito para mandato de quatro anos, permitida uma única reeleição para o período subsequente",
+      "O Vice-Presidente da República não possui qualquer atribuição constitucional além de substituir o Presidente em caso de impedimento ou vacância",
+      "Os Ministros de Estado são escolhidos exclusivamente entre membros do Congresso Nacional, sendo vedada a nomeação de pessoas estranhas ao parlamento",
+      "O Presidente da República não pode, em nenhuma hipótese, delegar atribuições a Ministros de Estado, ao Procurador-Geral da República ou ao Advogado-Geral da União"
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "O Presidente da República é eleito para mandato de quatro anos, sendo permitida uma única reeleição para o período subsequente, nos termos da Constituição Federal e da Emenda Constitucional nº 16/1997. O Vice-Presidente da República possui outras atribuições além de substituir o Presidente, como auxiliá-lo sempre que por ele convocado para missões especiais, conforme lei complementar (alternativa B errada). Os Ministros de Estado são escolhidos entre brasileiros maiores de vinte e um anos e no exercício dos direitos políticos, não sendo exigida vinculação ao Congresso Nacional, podendo ser pessoas estranhas ao parlamento (alternativa C errada). O Presidente da República pode delegar determinadas atribuições a Ministros de Estado, ao Procurador-Geral da República e ao Advogado-Geral da União, nos termos do parágrafo único do art. 84 da Constituição, contrariando a alternativa D.",
+      "exemplos": [
+        "Um Presidente da República eleito em determinado ano pode concorrer à reeleição para o mandato seguinte, mas não a um terceiro mandato consecutivo.",
+        "O Presidente pode delegar a edição de decretos sobre organização e funcionamento da administração federal a Ministros de Estado, nos termos constitucionais."
+      ],
+      "dica": "Presidente: mandato de 4 anos, uma reeleição permitida; pode delegar atribuições específicas a Ministros, PGR e AGU."
+    },
+    "lote": 1
+  },
+  {
+    "id": "con-0017",
+    "tema": "Poder Judiciário",
+    "enunciado": "Em relação à estrutura do Poder Judiciário brasileiro, é correto afirmar que:",
+    "alternativas": [
+      "O Supremo Tribunal Federal é o órgão de cúpula do Poder Judiciário, tendo como função precípua a guarda da Constituição Federal",
+      "O Superior Tribunal de Justiça tem como função precípua a guarda da Constituição Federal, cabendo ao STF apenas o julgamento de recursos em matéria infraconstitucional",
+      "Os juízes de primeiro grau não gozam de qualquer garantia constitucional de independência, podendo ser removidos livremente pelo Poder Executivo",
+      "O Conselho Nacional de Justiça (CNJ) possui competência para controlar a atuação administrativa e financeira do Poder Judiciário, mas integra o Poder Executivo, e não o Poder Judiciário"
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "O Supremo Tribunal Federal é o órgão de cúpula do Poder Judiciário brasileiro, tendo como função precípua a guarda da Constituição Federal, cabendo-lhe processar e julgar, originariamente ou em grau de recurso, as questões de natureza constitucional, nos termos do art. 102 da Constituição. O Superior Tribunal de Justiça, por sua vez, tem como função precípua uniformizar a interpretação da legislação infraconstitucional federal, e não a guarda da Constituição, que é atribuição do STF (alternativa B errada, pois inverte as funções dos tribunais). Os juízes gozam de garantias constitucionais de independência, como a vitaliciedade, a inamovibilidade e a irredutibilidade de subsídio, não podendo ser removidos livremente (alternativa C errada). O Conselho Nacional de Justiça (CNJ) é órgão que integra a estrutura do próprio Poder Judiciário, nos termos do art. 92 da Constituição, e não do Poder Executivo, tendo como função o controle da atuação administrativa e financeira do Judiciário e o cumprimento dos deveres funcionais dos juízes (alternativa D errada).",
+      "exemplos": [
+        "Uma ação que discute diretamente a constitucionalidade de uma lei federal tende a chegar, em última instância, ao STF.",
+        "O CNJ pode instaurar processo administrativo disciplinar contra juízes, no exercício de seu poder de controle sobre o Judiciário."
+      ],
+      "dica": "STF = guarda da Constituição; STJ = uniformiza lei federal infraconstitucional; CNJ integra o próprio Poder Judiciário, não o Executivo."
+    },
+    "lote": 1
+  },
+  {
+    "id": "con-0018",
+    "tema": "Funções essenciais à Justiça",
+    "enunciado": "Em relação às funções essenciais à Justiça, previstas na Constituição Federal, é correto afirmar que:",
+    "alternativas": [
+      "O Ministério Público é instituição permanente, essencial à função jurisdicional do Estado, incumbindo-lhe a defesa da ordem jurídica, do regime democrático e dos interesses sociais e individuais indisponíveis",
+      "A Advocacia Pública e a Defensoria Pública não são consideradas funções essenciais à Justiça pela Constituição Federal",
+      "O Ministério Público integra formalmente a estrutura do Poder Judiciário, estando a ele subordinado hierarquicamente",
+      "A Defensoria Pública destina-se exclusivamente à defesa judicial e extrajudicial de interesses do próprio Estado, e não dos cidadãos hipossuficientes"
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "A Constituição Federal (art. 127) estabelece que o Ministério Público é instituição permanente, essencial à função jurisdicional do Estado, incumbindo-lhe a defesa da ordem jurídica, do regime democrático e dos interesses sociais e individuais indisponíveis. A Advocacia Pública e a Defensoria Pública são, sim, consideradas funções essenciais à Justiça pela Constituição, estando tratadas no mesmo capítulo que trata do Ministério Público e da Advocacia (alternativa B errada). O Ministério Público não integra o Poder Judiciário, tratando-se de instituição autônoma e independente, não subordinada hierarquicamente a nenhum dos três Poderes (alternativa C errada). A Defensoria Pública destina-se, nos termos do art. 134 da Constituição, à orientação jurídica e à defesa, em todos os graus, dos necessitados, e não à defesa de interesses do próprio Estado, que é função típica da Advocacia Pública (alternativa D errada).",
+      "exemplos": [
+        "O Ministério Público atua, por exemplo, oferecendo denúncia em processos criminais, na defesa do interesse público.",
+        "A Defensoria Pública presta assistência jurídica gratuita a pessoas que comprovem insuficiência de recursos."
+      ],
+      "dica": "Ministério Público: defende ordem jurídica, não integra o Judiciário; Defensoria Pública: defende os necessitados, não o próprio Estado."
+    },
+    "lote": 1
+  },
+  {
+    "id": "con-0019",
+    "tema": "Defesa do Estado",
+    "enunciado": "Em relação ao sistema constitucional de defesa do Estado, é correto afirmar que o estado de defesa, previsto na Constituição Federal:",
+    "alternativas": [
+      "É decretado pelo Presidente da República, ouvidos o Conselho da República e o Conselho de Defesa Nacional, para preservar ou prontamente restabelecer, em locais restritos e determinados, a ordem pública ou a paz social ameaçadas por grave e iminente instabilidade institucional ou atingidas por calamidades de grandes proporções na natureza",
+      "É decretado diretamente pelo Congresso Nacional, sem necessidade de qualquer participação do Presidente da República",
+      "É uma medida mais gravosa que o estado de sítio, podendo restringir direitos fundamentais de forma mais ampla que este último",
+      "Não admite qualquer restrição a direitos fundamentais, sendo medida de caráter meramente simbólico"
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "O estado de defesa, previsto no art. 136 da Constituição Federal, é decretado pelo Presidente da República, ouvidos o Conselho da República e o Conselho de Defesa Nacional, para preservar ou prontamente restabelecer, em locais restritos e determinados, a ordem pública ou a paz social ameaçadas por grave e iminente instabilidade institucional ou atingidas por calamidades de grandes proporções na natureza. A decretação cabe ao Presidente da República, e não ao Congresso Nacional diretamente, embora o ato decretado deva ser submetido ao Congresso para apreciação (alternativa B errada). O estado de defesa é considerado medida menos gravosa que o estado de sítio, sendo este último aplicável a situações mais graves e permitindo restrições mais amplas a direitos fundamentais (alternativa C errada). O estado de defesa admite, sim, restrições a determinados direitos fundamentais, como o direito de reunião e o sigilo de correspondência e de comunicação, dentro dos limites e condições estabelecidos no próprio decreto presidencial, não sendo medida meramente simbólica, sem efeitos práticos (alternativa D errada).",
+      "exemplos": [
+        "A decretação do estado de defesa em determinada região, em razão de calamidade natural grave, pode restringir temporariamente certos direitos individuais na área atingida.",
+        "O estado de sítio, diferentemente do estado de defesa, pode ser decretado em situações ainda mais graves, como guerra declarada ou resposta a agressão armada estrangeira."
+      ],
+      "dica": "Estado de defesa: decretado pelo Presidente, situação localizada e menos grave; estado de sítio: situação mais grave, com restrições mais amplas."
+    },
+    "lote": 1
+  },
+  {
+    "id": "con-0020",
+    "tema": "Segurança pública",
+    "enunciado": "Nos termos do art. 144 da Constituição Federal, a segurança pública, dever do Estado, direito e responsabilidade de todos, é exercida para a preservação da ordem pública e da incolumidade das pessoas e do patrimônio, por meio, entre outros, dos seguintes órgãos:",
+    "alternativas": [
+      "Polícia Federal, Polícia Rodoviária Federal, Polícia Ferroviária Federal, Polícias Civis, Polícias Militares e Corpos de Bombeiros Militares, além das polícias penais federal, estaduais e distrital",
+      "Exclusivamente as Forças Armadas (Marinha, Exército e Aeronáutica), não sendo a segurança pública atribuição de órgãos policiais civis",
+      "Somente a Polícia Federal, não cabendo às Polícias Militares estaduais qualquer competência constitucional em matéria de segurança pública",
+      "Apenas órgãos de âmbito municipal, já que a segurança pública seria, nos termos constitucionais, competência exclusiva dos Municípios"
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "O art. 144 da Constituição Federal estabelece que a segurança pública é exercida, para a preservação da ordem pública e da incolumidade das pessoas e do patrimônio, por meio dos seguintes órgãos: Polícia Federal, Polícia Rodoviária Federal, Polícia Ferroviária Federal, Polícias Civis, Polícias Militares e Corpos de Bombeiros Militares, além das polícias penais federal, estaduais e distrital. As Forças Armadas, embora também tenham papel relevante na defesa nacional e, eventualmente, possam atuar em apoio à garantia da lei e da ordem, não são o órgão exclusivo de segurança pública elencado no art. 144 (alternativa B errada). As Polícias Militares estaduais, ao contrário do afirmado na alternativa C, possuem expressa previsão constitucional como órgãos de segurança pública, exercendo o policiamento ostensivo e a preservação da ordem pública. A segurança pública não é atribuição exclusiva dos Municípios, mas envolve órgãos federais, estaduais e, no caso das guardas municipais, também órgãos municipais, de forma complementar (alternativa D errada).",
+      "exemplos": [
+        "A Polícia Rodoviária Federal é responsável pelo patrolamento das rodovias federais, integrando o rol de órgãos de segurança pública do art. 144.",
+        "As Polícias Militares estaduais realizam o policiamento ostensivo nas ruas das cidades, sendo órgão constitucionalmente previsto de segurança pública."
+      ],
+      "dica": "Art. 144, CF: PF, PRF, Polícia Ferroviária Federal, Polícias Civis, Polícias Militares, Corpos de Bombeiros Militares e polícias penais — memorize o rol completo."
+    },
+    "lote": 1
+  },
+  {
+    "id": "con-0021",
+    "tema": "Administração pública",
+    "enunciado": "Em relação aos princípios constitucionais expressos da Administração Pública, previstos no art. 37, caput, da Constituição Federal, é correto afirmar que:",
+    "alternativas": [
+      "São princípios expressos a legalidade, a impessoalidade, a moralidade, a publicidade e a eficiência",
+      "São princípios expressos apenas a legalidade e a publicidade, sendo os demais princípios meramente implícitos e sem força normativa",
+      "O princípio da eficiência foi previsto desde a redação originária da Constituição de 1988, sem qualquer alteração posterior",
+      "O princípio da publicidade admite exceções, mas nunca em relação a atos que envolvam segurança da sociedade e do Estado, hipótese em que a publicidade é sempre obrigatória"
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "O art. 37, caput, da Constituição Federal estabelece expressamente, como princípios da Administração Pública direta e indireta de qualquer dos Poderes, a legalidade, a impessoalidade, a moralidade, a publicidade e a eficiência (conhecidos pelo mnemônico LIMPE). Embora a alternativa B mencione corretamente dois desses princípios, está errada ao afirmar que os demais são meramente implícitos, já que todos os cinco (legalidade, impessoalidade, moralidade, publicidade e eficiência) são expressos no caput do art. 37. O princípio da eficiência não constava da redação originária da Constituição de 1988, tendo sido incluído expressamente pela Emenda Constitucional nº 19/1998 (alternativa C errada). O próprio texto constitucional admite exceções ao princípio da publicidade, inclusive quando imprescindível à segurança da sociedade e do Estado, hipótese em que o sigilo é que pode prevalecer, e não a publicidade obrigatória, como erroneamente afirma a alternativa D.",
+      "exemplos": [
+        "A exigência de concurso público para ingresso no serviço público decorre, entre outros, do princípio da impessoalidade.",
+        "A divulgação de atos administrativos em diário oficial é uma manifestação do princípio da publicidade."
+      ],
+      "dica": "LIMPE: Legalidade, Impessoalidade, Moralidade, Publicidade e Eficiência — todos expressos no art. 37, caput, da CF (eficiência incluída pela EC 19/1998)."
+    },
+    "lote": 1
+  },
+  {
+    "id": "con-0022",
+    "tema": "Servidores públicos",
+    "enunciado": "Em relação às normas constitucionais sobre servidores públicos, previstas no art. 37 da Constituição Federal, é correto afirmar que:",
+    "alternativas": [
+      "A investidura em cargo ou emprego público depende de aprovação prévia em concurso público de provas ou de provas e títulos, ressalvadas as nomeações para cargo em comissão declarado em lei de livre nomeação e exoneração",
+      "O concurso público pode ser dispensado livremente pela autoridade administrativa, sempre que esta entender conveniente, mesmo para cargos efetivos",
+      "A acumulação remunerada de cargos públicos é sempre vedada, sem qualquer exceção constitucional",
+      "Os cargos em comissão destinam-se exclusivamente ao atendimento de funções de confiança exercidas por servidores ocupantes de cargo efetivo, sendo vedada a nomeação de pessoas estranhas ao serviço público"
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "O art. 37, II, da Constituição Federal estabelece que a investidura em cargo ou emprego público depende de aprovação prévia em concurso público de provas ou de provas e títulos, ressalvadas as nomeações para cargo em comissão declarado em lei de livre nomeação e exoneração. O concurso público é, em regra, exigência obrigatória para o provimento de cargos efetivos, não podendo ser dispensado livremente pela autoridade administrativa fora das hipóteses excepcionais previstas na própria Constituição (alternativa B errada). A acumulação remunerada de cargos públicos é vedada como regra geral, mas a própria Constituição prevê exceções expressas, como a acumulação de dois cargos de professor, ou de um cargo de professor com outro técnico ou científico, e de dois cargos privativos de profissionais de saúde, desde que haja compatibilidade de horários (alternativa C errada). Os cargos em comissão, nos termos do art. 37, V, destinam-se apenas às atribuições de direção, chefia e assessoramento, mas a Constituição não veda a nomeação de pessoas estranhas ao serviço público para tais cargos, desde que a lei preveja percentual mínimo de cargos reservados a servidores de carreira (alternativa D errada, ao afirmar vedação absoluta a pessoas estranhas ao serviço público).",
+      "exemplos": [
+        "A posse em cargo de Policial Rodoviário Federal, por se tratar de cargo efetivo, exige aprovação prévia em concurso público.",
+        "Um professor universitário pode acumular legalmente dois cargos de magistério, desde que haja compatibilidade de horários entre eles."
+      ],
+      "dica": "Regra: cargo efetivo exige concurso; exceção: cargo em comissão de livre nomeação/exoneração; acumulação: vedada, salvo exceções constitucionais expressas (ex.: dois cargos de professor)."
+    },
+    "lote": 1
+  }
+]

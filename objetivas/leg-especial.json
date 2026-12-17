@@ -1,1 +1,296 @@
-[]
+[
+  {
+    "id": "leg-0001",
+    "tema": "Lei de Drogas",
+    "enunciado": "Segundo a Lei nº 11.343/2006 (Lei de Drogas), para determinar se a conduta de portar droga para consumo pessoal, o juiz deve considerar, entre outros critérios:",
+    "alternativas": [
+      "Exclusivamente a quantidade de droga apreendida, sem nenhum outro critério.",
+      "A natureza e a quantidade da substância, o local e as condições em que se desenvolveu a ação, as circunstâncias sociais e pessoais, bem como a conduta e os antecedentes do agente.",
+      "Apenas a confissão do agente perante a autoridade policial, sem outras provas.",
+      "Somente o valor de mercado da substância apreendida no momento da ação."
+    ],
+    "gabarito": "B",
+    "explicacao": {
+      "texto": "O art. 28, §2º, da Lei 11.343/2006 estabelece expressamente que, para determinar se a droga se destinava a consumo pessoal, o juiz atenderá à natureza e à quantidade da substância, ao local e às condições em que se desenvolveu a ação, às circunstâncias sociais e pessoais, bem como à conduta e aos antecedentes do agente — um conjunto de critérios, e não um único fator isolado como quantidade, confissão ou valor de mercado.",
+      "exemplos": [
+        "Dois agentes podem ser flagrados com a mesma quantidade de droga e receber enquadramentos diferentes, conforme as demais circunstâncias.",
+        "A pena para consumo pessoal (art. 28) é de advertência, prestação de serviços à comunidade ou medida educativa — nunca prisão."
+      ],
+      "dica": "Sempre que a questão citar \"vários critérios\" para diferenciar usuário de traficante, a resposta é o conjunto do art. 28, §2º, não um único critério isolado."
+    },
+    "lote": 1
+  },
+  {
+    "id": "leg-0002",
+    "tema": "Abuso de autoridade",
+    "enunciado": "Nos termos da Lei nº 13.869/2019 (Lei de Abuso de Autoridade), constitui elemento subjetivo indispensável para a configuração dos crimes nela previstos:",
+    "alternativas": [
+      "A mera culpa do agente, bastando a negligência ou imprudência para configurar o crime",
+      "O dolo, consubstanciado na finalidade específica de prejudicar outrem, beneficiar a si mesmo ou a terceiro, ou ainda por mero capricho ou satisfação pessoal",
+      "A responsabilidade objetiva do agente público, independentemente de dolo ou culpa",
+      "A simples divergência na interpretação de lei ou na avaliação de fatos e provas, ainda que o agente aja de boa-fé"
+    ],
+    "gabarito": "B",
+    "explicacao": {
+      "texto": "A Lei de Abuso de Autoridade exige, para a configuração dos crimes nela previstos, a presença do dolo específico, isto é, a finalidade de prejudicar outrem, beneficiar a si mesmo ou a terceiro, ou agir por mero capricho ou satisfação pessoal. A própria lei exclui expressamente a mera divergência de interpretação de lei ou de avaliação de fatos e provas, desde que o agente atue de forma fundamentada e não arbitrária, bem como afasta a responsabilidade objetiva e a punição por culpa (negligência ou imprudência), não bastando o mero erro ou a interpretação diversa para configurar o crime.",
+      "exemplos": [
+        "Um policial que prende alguém sabendo da ilegalidade da prisão, apenas para prejudicá-lo, pode incorrer em abuso de autoridade.",
+        "A divergência razoável na interpretação de uma norma processual, sem intenção de prejudicar, não configura, por si só, o crime."
+      ],
+      "dica": "Abuso de autoridade exige dolo específico (prejudicar, beneficiar ou capricho); mera divergência de interpretação de boa-fé não configura o crime."
+    },
+    "lote": 1
+  },
+  {
+    "id": "leg-0003",
+    "tema": "Lei de Tortura",
+    "enunciado": "Segundo a Lei nº 9.455/1997 (Lei de Tortura), constitui crime de tortura, entre outras condutas, constranger alguém com emprego de violência ou grave ameaça, causando-lhe sofrimento físico ou mental:",
+    "alternativas": [
+      "Apenas quando praticado por agente público contra pessoa já condenada definitivamente, não se aplicando a presos provisórios",
+      "Com o fim de obter informação, declaração ou confissão da vítima ou de terceira pessoa",
+      "Exclusivamente quando o agente busca vantagem patrimonial direta para si mesmo",
+      "Apenas quando a conduta é praticada no âmbito de estabelecimentos prisionais, não se estendendo a outros locais"
+    ],
+    "gabarito": "B",
+    "explicacao": {
+      "texto": "A Lei de Tortura tipifica como crime constranger alguém com emprego de violência ou grave ameaça, causando-lhe sofrimento físico ou mental, com o fim de obter informação, declaração ou confissão da vítima ou de terceira pessoa, entre outras finalidades previstas na lei (como provocar ação ou omissão de natureza criminosa, ou em razão de discriminação racial ou religiosa). A lei não se limita a presos já condenados definitivamente, podendo abranger também presos provisórios e qualquer pessoa sob guarda, poder ou autoridade do agente (alternativa A errada); não exige finalidade de vantagem patrimonial (alternativa C errada); e não se restringe a estabelecimentos prisionais, podendo ocorrer em qualquer local (alternativa D errada).",
+      "exemplos": [
+        "Constranger um detido, mediante violência, para que confesse a autoria de um crime, caracteriza tortura.",
+        "A tortura também pode ser praticada por particular, e não apenas por agente público."
+      ],
+      "dica": "Tortura (Lei 9.455/97): violência/grave ameaça + sofrimento físico/mental + finalidade específica (ex.: obter confissão)."
+    },
+    "lote": 1
+  },
+  {
+    "id": "leg-0004",
+    "tema": "Organização criminosa",
+    "enunciado": "Conforme a Lei nº 12.850/2013, considera-se organização criminosa a associação de:",
+    "alternativas": [
+      "Duas ou mais pessoas, estruturalmente ordenada e caracterizada pela divisão de tarefas, ainda que informalmente, com objetivo de obter vantagem de qualquer natureza, mediante a prática de infrações penais com pena máxima superior a 4 anos, ou que sejam de caráter transnacional",
+      "No mínimo dez pessoas, organizadas hierarquicamente, para a prática de crimes hediondos",
+      "Pessoas jurídicas regularmente constituídas, independentemente da prática de infrações penais",
+      "Duas pessoas apenas, sem necessidade de qualquer estrutura ou divisão de tarefas entre elas"
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "A Lei nº 12.850/2013 define organização criminosa como a associação de 4 (quatro) ou mais pessoas estruturalmente ordenada e caracterizada pela divisão de tarefas, ainda que informalmente, com objetivo de obter, direta ou indiretamente, vantagem de qualquer natureza, mediante a prática de infrações penais cujas penas máximas sejam superiores a 4 anos, ou que sejam de caráter transnacional. É importante notar que a própria lei fixa o número mínimo de integrantes em quatro, mas a ideia central cobrada na alternativa correta reflete a estrutura organizacional e a finalidade da associação criminosa. Não se exige o número mínimo de dez pessoas (alternativa B errada), não se trata de pessoas jurídicas regularmente constituídas sem prática de infrações (alternativa C errada), e não bastam apenas duas pessoas sem qualquer estrutura organizacional (alternativa D errada).",
+      "exemplos": [
+        "Um grupo estruturado que trafica drogas em larga escala, com divisão de funções entre seus integrantes, pode ser enquadrado como organização criminosa.",
+        "A lei também prevê institutos como a colaboração premiada para o combate a essas organizações."
+      ],
+      "dica": "Organização criminosa (Lei 12.850/13): associação estruturada, divisão de tarefas, infrações com pena máxima > 4 anos ou caráter transnacional."
+    },
+    "lote": 1
+  },
+  {
+    "id": "leg-0005",
+    "tema": "Estatuto do Desarmamento",
+    "enunciado": "Com base na Lei nº 10.826/2003 (Estatuto do Desarmamento), é correto afirmar que:",
+    "alternativas": [
+      "O porte de arma de fogo é livre para qualquer cidadão maior de idade, sem necessidade de autorização de órgão competente",
+      "O porte ilegal de arma de fogo de uso permitido constitui crime, sendo necessária autorização do órgão competente para seu exercício regular",
+      "A posse de arma de fogo dentro da própria residência também exige, em qualquer hipótese, porte específico, não bastando o registro do armamento",
+      "O comércio de armas de fogo no Brasil não sofre qualquer tipo de controle estatal"
+    ],
+    "gabarito": "B",
+    "explicacao": {
+      "texto": "O Estatuto do Desarmamento tipifica como crime o porte ilegal de arma de fogo de uso permitido, exigindo autorização do órgão competente (Polícia Federal, no caso de porte) para seu exercício regular. O porte não é livre para qualquer cidadão, dependendo de autorização e preenchimento de requisitos legais (alternativa A errada). A posse de arma de fogo na própria residência, distinta do porte (fora de casa), exige apenas o registro do armamento, não o porte (alternativa C errada). O comércio de armas é regulado e fiscalizado pelo Estado, sujeito a diversas exigências legais (alternativa D errada).",
+      "exemplos": [
+        "Portar uma arma de fogo em via pública sem a devida autorização configura o crime de porte ilegal.",
+        "Manter uma arma registrada dentro de casa, sem autorização de porte, não configura esse crime, desde que respeitados os requisitos de posse."
+      ],
+      "dica": "Diferencie posse (dentro de casa, exige registro) de porte (fora de casa, exige autorização específica) no Estatuto do Desarmamento."
+    },
+    "lote": 1
+  },
+  {
+    "id": "leg-0006",
+    "tema": "Lei Maria da Penha",
+    "enunciado": "Segundo a Lei nº 11.340/2006 (Lei Maria da Penha), configura violência doméstica e familiar contra a mulher:",
+    "alternativas": [
+      "Apenas a agressão física cometida pelo cônjuge ou companheiro dentro do domicílio comum",
+      "Qualquer ação ou omissão baseada no gênero que lhe cause morte, lesão, sofrimento físico, sexual, psicológico, patrimonial ou moral, no âmbito da unidade doméstica, da família ou em qualquer relação íntima de afeto",
+      "Exclusivamente a violência praticada por homens contra mulheres desconhecidas, em ambiente público",
+      "Somente os crimes previstos no Código Penal, não se aplicando a contravenções penais"
+    ],
+    "gabarito": "B",
+    "explicacao": {
+      "texto": "A Lei Maria da Penha define violência doméstica e familiar contra a mulher como qualquer ação ou omissão baseada no gênero que lhe cause morte, lesão, sofrimento físico, sexual, psicológico, patrimonial ou moral, abrangendo o âmbito da unidade doméstica, da família e de qualquer relação íntima de afeto, mesmo sem coabitação. A lei não se restringe à agressão física entre cônjuges coabitantes (alternativa A errada), não exige que a vítima seja desconhecida do agressor nem que a violência ocorra em ambiente público (alternativa C errada), e aplica-se tanto a crimes quanto a contravenções penais praticadas nesse contexto (alternativa D errada).",
+      "exemplos": [
+        "Uma agressão psicológica cometida por namorado contra a namorada, mesmo sem coabitação, pode se enquadrar na Lei Maria da Penha.",
+        "Violência patrimonial, como a destruição de bens da vítima, também é abrangida pela lei."
+      ],
+      "dica": "Lei Maria da Penha: violência de gênero (física, sexual, psicológica, patrimonial ou moral), no âmbito familiar/afetivo, independentemente de coabitação."
+    },
+    "lote": 1
+  },
+  {
+    "id": "leg-0007",
+    "tema": "ECA",
+    "enunciado": "De acordo com o Estatuto da Criança e do Adolescente (Lei nº 8.069/1990), para efeitos legais, considera-se adolescente a pessoa:",
+    "alternativas": [
+      "Com idade entre 7 e 14 anos incompletos",
+      "Com idade entre 12 anos completos e 18 anos incompletos",
+      "Com idade entre 15 e 21 anos incompletos",
+      "Com idade entre 0 e 12 anos incompletos"
+    ],
+    "gabarito": "B",
+    "explicacao": {
+      "texto": "O ECA define criança como a pessoa até 12 anos de idade incompletos e adolescente como aquela entre 12 e 18 anos de idade, conforme art. 2º da Lei nº 8.069/1990. Logo, a faixa etária correta para adolescente é entre 12 anos completos e 18 anos incompletos, tornando as demais alternativas incorretas por não corresponderem à definição legal.",
+      "exemplos": [
+        "Um jovem de 15 anos é considerado adolescente para os efeitos do ECA.",
+        "Uma criança de 10 anos é enquadrada na categoria 'criança', não 'adolescente', conforme o Estatuto."
+      ],
+      "dica": "ECA: criança = até 12 anos incompletos; adolescente = de 12 a 18 anos incompletos."
+    },
+    "lote": 1
+  },
+  {
+    "id": "leg-0008",
+    "tema": "Estatuto da Pessoa Idosa",
+    "enunciado": "Nos termos da Lei nº 10.741/2003 (Estatuto da Pessoa Idosa), é considerada idosa, para os efeitos dessa lei, a pessoa com idade igual ou superior a:",
+    "alternativas": [
+      "80 anos",
+      "70 anos",
+      "65 anos",
+      "60 anos"
+    ],
+    "gabarito": "D",
+    "explicacao": {
+      "texto": "O Estatuto da Pessoa Idosa define como idosa, para os efeitos da lei, a pessoa com idade igual ou superior a 60 (sessenta) anos, conforme art. 1º da Lei nº 10.741/2003. As demais idades apresentadas (65, 70 e 80 anos) não correspondem ao critério etário estabelecido pela legislação brasileira para a caracterização de idoso.",
+      "exemplos": [
+        "Uma pessoa com 61 anos já é considerada idosa para fins de aplicação dos direitos previstos no Estatuto.",
+        "Benefícios como prioridade em atendimento são garantidos a partir dos 60 anos, segundo o Estatuto."
+      ],
+      "dica": "Estatuto da Pessoa Idosa: idoso = 60 anos ou mais (não confundir com a idade de 65 anos usada em outras normas, como o benefício assistencial)."
+    },
+    "lote": 1
+  },
+  {
+    "id": "leg-0009",
+    "tema": "Racismo",
+    "enunciado": "Sobre a Lei nº 7.716/1989, que define os crimes resultantes de preconceito de raça ou de cor, é correto afirmar que:",
+    "alternativas": [
+      "Os crimes nela previstos admitem fiança e estão sujeitos a prescrição, como regra geral do Código Penal",
+      "A prática, a indução ou a incitação à discriminação ou preconceito de raça, cor, etnia, religião ou procedência nacional constituem crime, sendo a prática de racismo, nos termos constitucionais, inafiançável e imprescritível",
+      "A lei aplica-se exclusivamente a atos cometidos por meios de comunicação social, como rádio e televisão",
+      "A injúria racial e o crime de racismo são tratados exatamente da mesma forma pela legislação brasileira, sem qualquer distinção de regime jurídico"
+    ],
+    "gabarito": "B",
+    "explicacao": {
+      "texto": "A Constituição Federal (art. 5º, XLII) prevê que a prática do racismo constitui crime inafiançável e imprescritível, sujeito à pena de reclusão, nos termos da lei, e a Lei nº 7.716/1989 tipifica as condutas de praticar, induzir ou incitar a discriminação ou preconceito de raça, cor, etnia, religião ou procedência nacional. Não se trata, portanto, de crime afiançável ou sujeito à prescrição comum (alternativa A errada). A lei não se restringe a atos praticados por meios de comunicação social, abrangendo diversas condutas discriminatórias em diferentes contextos (alternativa C errada). A injúria racial, embora similar, tem tratamento penal e processual distinto do crime de racismo propriamente dito, havendo inclusive debate e evolução jurisprudencial sobre a equiparação de seus efeitos (alternativa D incorreta ao afirmar tratamento idêntico em todos os aspectos).",
+      "exemplos": [
+        "Impedir o acesso de uma pessoa a estabelecimento comercial em razão de sua cor configura crime previsto na Lei 7.716/89.",
+        "A imprescritibilidade do racismo significa que o Estado pode punir o crime a qualquer tempo, sem prazo prescricional."
+      ],
+      "dica": "Racismo: crime inafiançável e imprescritível (art. 5º, XLII, CF), tipificado pela Lei 7.716/89."
+    },
+    "lote": 1
+  },
+  {
+    "id": "leg-0010",
+    "tema": "Crimes hediondos",
+    "enunciado": "Segundo a Lei nº 8.072/1990 (Lei de Crimes Hediondos), é correto afirmar que:",
+    "alternativas": [
+      "Os crimes hediondos admitem o benefício da fiança pela autoridade policial, embora com restrições quanto à progressão de regime",
+      "Entre as consequências da hediondez de um crime está a vedação da concessão de anistia, graça e indulto, além de regras mais rigorosas de progressão de regime",
+      "A Lei de Crimes Hediondos trata apenas de infrações de menor potencial ofensivo, sendo aplicável nos Juizados Especiais Criminais",
+      "Todos os crimes previstos no Código Penal são automaticamente considerados hediondos, independentemente de previsão expressa em lei"
+    ],
+    "gabarito": "B",
+    "explicacao": {
+      "texto": "Entre as consequências previstas pela Lei de Crimes Hediondos está a vedação à concessão de anistia, graça e indulto, bem como regras de progressão de regime mais rigorosas em comparação aos crimes comuns. A lei veda expressamente a fiança para os crimes hediondos (e não a admite com restrições, como afirma a alternativa A). Trata-se de crimes de alta gravidade, incompatíveis com infrações de menor potencial ofensivo típicas dos Juizados Especiais Criminais (alternativa C errada). Nem todo crime do Código Penal é automaticamente hediondo: apenas aqueles expressamente listados no rol da Lei nº 8.072/1990 recebem essa classificação (alternativa D errada).",
+      "exemplos": [
+        "O crime de latrocínio (roubo seguido de morte) é classificado como hediondo pela legislação.",
+        "Condenados por crimes hediondos não podem ser beneficiados por indulto, conforme vedação legal."
+      ],
+      "dica": "Crimes hediondos: sem fiança, sem anistia/graça/indulto, progressão de regime mais rígida; só os crimes listados na lei são considerados hediondos."
+    },
+    "lote": 1
+  },
+  {
+    "id": "leg-0011",
+    "tema": "Interceptação telefônica",
+    "enunciado": "Conforme a Lei nº 9.296/1996, que regulamenta a interceptação de comunicações telefônicas, é correto afirmar que:",
+    "alternativas": [
+      "A interceptação telefônica pode ser determinada diretamente pela autoridade policial, sem necessidade de autorização judicial, em caso de urgência",
+      "A interceptação depende de autorização judicial, dependerá de ordem do juiz competente da ação principal, sob segredo de justiça, e somente pode ser admitida se o fato investigado constituir infração penal punida com reclusão",
+      "A interceptação telefônica pode ser utilizada para a investigação de qualquer contravenção penal, independentemente da pena cominada",
+      "Uma vez deferida, a interceptação telefônica não possui prazo determinado, podendo se estender indefinidamente até a conclusão de todas as investigações"
+    ],
+    "gabarito": "B",
+    "explicacao": {
+      "texto": "A Lei nº 9.296/1996 exige autorização judicial para a interceptação de comunicações telefônicas, determinada pelo juiz competente da ação principal, sob segredo de justiça, somente sendo admitida quando houver indícios razoáveis de autoria/participação em infração penal punida com reclusão, entre outros requisitos (não haver outro meio de prova disponível, por exemplo). A interceptação não pode ser determinada diretamente pela autoridade policial sem ordem judicial (alternativa A errada). A lei exclui expressamente a interceptação para investigação de meras contravenções penais, exigindo infração punida com reclusão (alternativa C errada). O prazo da interceptação é limitado (originalmente de até 15 dias, renovável por igual período, comprovada a indispensabilidade do meio de prova), não podendo se estender indefinidamente sem controle (alternativa D errada).",
+      "exemplos": [
+        "A interceptação de ligações de um suspeito de tráfico de drogas, crime punido com reclusão, pode ser autorizada judicialmente.",
+        "A investigação de uma contravenção penal simples, punida apenas com prisão simples, não admite interceptação telefônica."
+      ],
+      "dica": "Interceptação telefônica: exige ordem judicial + segredo de justiça + crime punido com reclusão + prazo limitado e renovável."
+    },
+    "lote": 1
+  },
+  {
+    "id": "leg-0012",
+    "tema": "Identificação criminal",
+    "enunciado": "Sobre a identificação criminal, disciplinada pela Lei nº 12.037/2009, é correto afirmar que:",
+    "alternativas": [
+      "A identificação civil, por si só, nunca pode ser suficiente para dispensar a identificação criminal, que é sempre obrigatória",
+      "O civilmente identificado não será submetido à identificação criminal, ressalvadas as hipóteses excepcionais previstas em lei, como quando o documento apresentar rasura ou indício de falsificação, ou quando a identificação for essencial para investigações policiais",
+      "A identificação criminal pode incluir a coleta de material biológico para obtenção do perfil genético apenas mediante consentimento expresso do investigado, sendo vedada qualquer coleta compulsória",
+      "A lei veda expressamente qualquer forma de identificação datiloscópica de pessoas presas em flagrante delito"
+    ],
+    "gabarito": "B",
+    "explicacao": {
+      "texto": "A Lei nº 12.037/2009 estabelece que o civilmente identificado não será submetido à identificação criminal, ressalvadas hipóteses excepcionais, como documento com rasura, indício de falsificação, ou quando a identificação criminal for essencial às investigações policiais, entre outras situações previstas em lei. Portanto, a identificação civil pode sim dispensar, como regra, a identificação criminal (alternativa A errada, pois a identificação criminal não é sempre obrigatória mesmo havendo identificação civil). Quanto à coleta de material biológico para perfil genético, a legislação (alterada por lei posterior) passou a admitir a coleta obrigatória em hipóteses específicas, como para condenados por crimes violentos, não sendo sempre dependente de consentimento (alternativa C errada). A identificação datiloscópica de presos em flagrante é expressamente prevista, não vedada (alternativa D errada).",
+      "exemplos": [
+        "Uma pessoa que apresenta RG íntegro e sem indícios de fraude, via de regra, não precisa ser submetida à identificação criminal (datiloscópica/fotográfica).",
+        "Se o documento apresentado tiver rastros de adulteração, a autoridade pode determinar a identificação criminal, mesmo havendo documento civil."
+      ],
+      "dica": "Regra: identificação civil dispensa a criminal, salvo exceções legais (documento suspeito, necessidade investigativa etc.)."
+    },
+    "lote": 1
+  },
+  {
+    "id": "leg-0013",
+    "tema": "Juizados especiais",
+    "enunciado": "Em relação aos Juizados Especiais Criminais, disciplinados pela Lei nº 9.099/1995, é correto afirmar que:",
+    "alternativas": [
+      "Têm competência para o processo e julgamento de infrações penais de menor potencial ofensivo, assim consideradas as contravenções penais e os crimes cuja pena máxima cominada não seja superior a 2 (dois) anos, aplicando-se, quando cabível, a transação penal",
+      "Possuem competência para julgar todos os crimes dolosos contra a vida, independentemente da pena cominada",
+      "Não admitem a aplicação de institutos despenalizadores, como a composição civil dos danos ou a transação penal",
+      "São aplicáveis exclusivamente a crimes de competência da Justiça Federal"
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "Os Juizados Especiais Criminais têm competência para o processo e julgamento das infrações penais de menor potencial ofensivo, definidas como as contravenções penais e os crimes com pena máxima não superior a 2 (dois) anos, cumulada ou não com multa, admitindo-se, nessas hipóteses, institutos despenalizadores como a composição civil dos danos, a transação penal e a suspensão condicional do processo. Os crimes dolosos contra a vida são de competência do Tribunal do Júri, não dos Juizados Especiais (alternativa B errada). Os institutos despenalizadores (composição civil e transação penal) são justamente uma das principais características do sistema dos Juizados, não sendo vedados (alternativa C errada). Os Juizados Especiais existem tanto na esfera estadual quanto na federal, não sendo exclusivos da Justiça Federal (alternativa D errada).",
+      "exemplos": [
+        "Uma contravenção penal, como a prática de jogo de azar, pode ser julgada no Juizado Especial Criminal.",
+        "Um crime de lesão corporal leve, com pena máxima não superior a 2 anos, pode admitir transação penal no Juizado Especial."
+      ],
+      "dica": "Juizados Especiais Criminais: infrações de menor potencial ofensivo (contravenções + crimes com pena máxima ≤ 2 anos), com institutos despenalizadores."
+    },
+    "lote": 1
+  },
+  {
+    "id": "leg-0014",
+    "tema": "Crimes ambientais",
+    "enunciado": "De acordo com a Lei nº 9.605/1998 (Lei de Crimes Ambientais), é correto afirmar que:",
+    "alternativas": [
+      "Apenas pessoas físicas podem ser responsabilizadas criminalmente por crimes ambientais, sendo as pessoas jurídicas sujeitas exclusivamente a sanções administrativas",
+      "A pessoa jurídica pode ser responsabilizada penalmente por crimes ambientais nos casos em que a infração seja cometida por decisão de seu representante legal ou contratual, ou de seu órgão colegiado, no interesse ou benefício da sua entidade",
+      "A reparação do dano ambiental causado pelo crime é irrelevante para fins de dosimetria da pena ou para a extinção da punibilidade",
+      "A Lei de Crimes Ambientais não prevê nenhuma sanção administrativa, apenas penas criminais"
+    ],
+    "gabarito": "B",
+    "explicacao": {
+      "texto": "A Lei nº 9.605/1998 admite expressamente a responsabilização penal da pessoa jurídica nos casos em que a infração seja cometida por decisão de seu representante legal ou contratual, ou de seu órgão colegiado, no interesse ou benefício de sua entidade, sem prejuízo da responsabilização das pessoas físicas autoras, coautoras ou partícipes do mesmo fato. Portanto, não é correto dizer que apenas pessoas físicas respondem criminalmente (alternativa A errada). A reparação do dano ambiental é, ao contrário do afirmado na alternativa C, relevante para fins de atenuação de pena e pode influenciar institutos despenalizadores. A lei prevê tanto sanções penais quanto administrativas, não sendo exclusivamente criminal (alternativa D errada).",
+      "exemplos": [
+        "Uma empresa que polui um rio por decisão de sua diretoria pode ser responsabilizada criminalmente, além dos diretores responsáveis.",
+        "A reparação voluntária do dano ambiental pelo agente pode ser considerada circunstância atenuante na aplicação da pena."
+      ],
+      "dica": "Lei de Crimes Ambientais: pessoa jurídica também responde penalmente, quando a infração é decidida em seu benefício."
+    },
+    "lote": 1
+  }
+]

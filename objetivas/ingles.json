@@ -1,1 +1,317 @@
-[]
+[
+  {
+    "id": "ing-0001",
+    "tema": "Gramática",
+    "enunciado": "Choose the correct option to complete the sentence: \"The police officer told the driver _____ his documents immediately.\"",
+    "alternativas": [
+      "show",
+      "to show",
+      "showing",
+      "shown"
+    ],
+    "gabarito": "B",
+    "explicacao": {
+      "texto": "The verb \"tell\" follows the pattern tell + object + to + infinitive when reporting an instruction (tell somebody to do something). So the correct form is \"told the driver to show\". \"Show\" (bare infinitive) would be used after modal verbs or in different structures, not after \"tell + object\". \"Showing\" (gerund) and \"shown\" (past participle) do not fit this grammatical pattern after \"tell someone\".",
+      "exemplos": [
+        "She told him to wait outside.",
+        "They told us to slow down near the school."
+      ],
+      "dica": "Depois de \"tell + pessoa\", o verbo que vem a seguir quase sempre leva \"to\" antes dele."
+    },
+    "lote": 1
+  },
+  {
+    "id": "ing-0002",
+    "tema": "Compreensão de texto: radares de velocidade",
+    "enunciado": "Read the text below.\n\n\"Speed cameras, also known as radars, are widely used by traffic authorities to detect vehicles that exceed the speed limit. When a car passes the camera faster than allowed, the device automatically records the vehicle's plate, speed, and the exact time of the violation. Studies show that areas monitored by speed cameras tend to have fewer accidents, since drivers slow down to avoid fines.\"\n\nAccording to the text, it is correct to state that:",
+    "alternativas": [
+      "Speed cameras require a police officer to be present in order to record a violation",
+      "Areas with speed cameras tend to have fewer accidents because drivers reduce their speed to avoid being fined",
+      "Speed cameras can only detect the vehicle's plate, but not its speed",
+      "Drivers who exceed the speed limit are never identified by speed cameras"
+    ],
+    "gabarito": "B",
+    "explicacao": {
+      "texto": "O texto afirma que áreas monitoradas por radares tendem a ter menos acidentes, pois os motoristas reduzem a velocidade para evitar multas ('drivers slow down to avoid fines'). A alternativa A está errada porque o texto diz que o dispositivo registra automaticamente, sem necessidade de presença policial. A alternativa C está errada porque o texto afirma que o radar registra tanto a placa quanto a velocidade. A alternativa D contraria o texto, que afirma justamente que o radar identifica a placa do veículo.",
+      "exemplos": [
+        "'Automatically records the vehicle's plate, speed, and the exact time' mostra que o registro é automático, sem necessidade de agente presente.",
+        "'Fewer accidents, since drivers slow down to avoid fines' relaciona diretamente a redução de acidentes à redução de velocidade."
+      ],
+      "dica": "Busque no texto a relação de causa e efeito: radar → motorista reduz velocidade → menos acidentes."
+    },
+    "lote": 1
+  },
+  {
+    "id": "ing-0003",
+    "tema": "Compreensão de texto: fiscalização de cargas na fronteira",
+    "enunciado": "Read the text below.\n\n\"Border control agents are responsible for inspecting cargo trucks that cross international borders. Their main goal is to prevent the entry of illegal goods, such as drugs and counterfeit products, while also making sure that legitimate trade flows smoothly. Modern scanning technology allows agents to check the contents of a truck without having to unload all the cargo, which saves time for both authorities and drivers.\"\n\nBased on the text, it is correct to affirm that:",
+    "alternativas": [
+      "Scanning technology makes it necessary to unload all the cargo before inspection",
+      "Border agents only deal with counterfeit products, not drugs",
+      "Modern technology allows agents to inspect cargo contents without unloading everything, saving time for everyone involved",
+      "The main goal of border agents is exclusively to slow down legitimate trade"
+    ],
+    "gabarito": "C",
+    "explicacao": {
+      "texto": "O texto afirma que a tecnologia moderna de escaneamento permite verificar o conteúdo do caminhão sem a necessidade de descarregar toda a carga, o que economiza tempo tanto para as autoridades quanto para os motoristas ('without having to unload all the cargo, which saves time for both authorities and drivers'). A alternativa A inverte o sentido do texto. A alternativa B está incorreta, pois o texto menciona tanto drogas quanto produtos falsificados. A alternativa D contraria o texto, que afirma que o objetivo também é garantir que o comércio legítimo flua de forma tranquila ('making sure that legitimate trade flows smoothly').",
+      "exemplos": [
+        "'Without having to unload all the cargo' indica que não é necessário descarregar tudo para a inspeção.",
+        "'Saves time for both authorities and drivers' mostra o benefício da tecnologia para ambas as partes."
+      ],
+      "dica": "Preste atenção às palavras 'without' e 'saves time': elas indicam o benefício da tecnologia de escaneamento."
+    },
+    "lote": 1
+  },
+  {
+    "id": "ing-0004",
+    "tema": "Compreensão de texto: fadiga em motoristas profissionais",
+    "enunciado": "Read the text below.\n\n\"Professional truck drivers often spend long hours behind the wheel, which can lead to fatigue. Fatigue reduces reaction time and impairs judgment, making it one of the leading causes of accidents involving heavy vehicles. Experts recommend regular breaks, proper sleep, and strict compliance with maximum driving hour regulations to reduce the risk of fatigue-related crashes.\"\n\nIt can be concluded from the text that:",
+    "alternativas": [
+      "Fatigue has no significant effect on a driver's reaction time",
+      "Fatigue is one of the main causes of accidents involving heavy vehicles, and experts recommend breaks and proper sleep to reduce this risk",
+      "Truck drivers are advised to avoid taking breaks in order to arrive faster at their destination",
+      "Maximum driving hour regulations are irrelevant for preventing fatigue-related accidents"
+    ],
+    "gabarito": "B",
+    "explicacao": {
+      "texto": "O texto afirma explicitamente que a fadiga é uma das principais causas de acidentes envolvendo veículos pesados ('one of the leading causes of accidents involving heavy vehicles') e que especialistas recomendam pausas regulares, sono adequado e cumprimento das normas de horas máximas de direção. A alternativa A contraria o texto, que diz que a fadiga reduz o tempo de reação. A alternativa C é o oposto do recomendado pelo texto. A alternativa D também contraria o texto, que menciona a importância do cumprimento das regulações de horas de direção.",
+      "exemplos": [
+        "'Reduces reaction time and impairs judgment' explica por que a fadiga é perigosa ao volante.",
+        "'Regular breaks, proper sleep, and strict compliance' resume as recomendações dos especialistas."
+      ],
+      "dica": "O texto segue uma estrutura de problema (fadiga) + solução (pausas, sono, cumprimento de normas)."
+    },
+    "lote": 1
+  },
+  {
+    "id": "ing-0005",
+    "tema": "Compreensão de texto: incêndio em baterias de veículos elétricos",
+    "enunciado": "Read the text below.\n\n\"Fires caused by lithium-ion batteries in electric vehicles are rare, but they tend to be more difficult to extinguish than conventional fuel fires. This happens because the battery cells can reignite even after the flames appear to be out, a phenomenon known as thermal runaway. For this reason, firefighters often need much larger amounts of water and more time to make sure an electric vehicle fire is completely extinguished.\"\n\nAccording to the text, it is correct to state that:",
+    "alternativas": [
+      "Electric vehicle fires are more common than conventional fuel fires",
+      "Lithium-ion battery fires are easier to put out than conventional fuel fires",
+      "Battery cells can reignite even after the fire seems to be extinguished, which is why firefighters often need more water and time",
+      "Firefighters never need extra water to deal with electric vehicle fires"
+    ],
+    "gabarito": "C",
+    "explicacao": {
+      "texto": "O texto afirma que as células da bateria podem reacender mesmo depois de as chamas parecerem apagadas (fenômeno chamado 'thermal runaway'), razão pela qual os bombeiros frequentemente precisam de mais água e tempo. A alternativa A contraria o texto, que afirma que incêndios em veículos elétricos são raros ('rare'). A alternativa B também contraria o texto, que diz que esses incêndios são mais difíceis de apagar que os convencionais. A alternativa D é o oposto do que o texto afirma, já que ele menciona a necessidade de mais água.",
+      "exemplos": [
+        "'The battery cells can reignite even after the flames appear to be out' explica o fenômeno do reacendimento.",
+        "'Firefighters often need much larger amounts of water and more time' mostra a dificuldade extra enfrentada pelos bombeiros."
+      ],
+      "dica": "Fique atento a palavras como 'reignite' e 'thermal runaway': elas indicam a particularidade desse tipo de incêndio."
+    },
+    "lote": 1
+  },
+  {
+    "id": "ing-0006",
+    "tema": "Compreensão de texto: mortes no trânsito no mundo",
+    "enunciado": "Read the text below.\n\n\"According to the World Health Organization, approximately 1.19 million people die every year as a result of road traffic crashes. Most of these deaths occur in low- and middle-income countries, even though these countries have fewer registered vehicles than high-income countries. Pedestrians, cyclists, and motorcyclists are considered particularly vulnerable road users, accounting for a significant share of global traffic deaths.\"\n\nBased on the text, it is correct to affirm that:",
+    "alternativas": [
+      "Most traffic deaths occur in high-income countries, which also have the largest number of registered vehicles",
+      "Pedestrians, cyclists, and motorcyclists are considered vulnerable road users and represent a significant portion of global traffic deaths",
+      "Low- and middle-income countries have more registered vehicles than high-income countries, which explains the high number of deaths",
+      "Traffic deaths worldwide have become extremely rare according to the World Health Organization"
+    ],
+    "gabarito": "B",
+    "explicacao": {
+      "texto": "O texto afirma expressamente que pedestres, ciclistas e motociclistas são considerados usuários vulneráveis das vias e representam parte significativa das mortes de trânsito globais ('accounting for a significant share of global traffic deaths'). A alternativa A inverte o sentido do texto, que diz que a maioria das mortes ocorre em países de renda baixa e média, apesar de terem menos veículos registrados. A alternativa C também contraria essa informação. A alternativa D contradiz o texto, que menciona quase 1,19 milhão de mortes anuais, número expressivo e não raro.",
+      "exemplos": [
+        "'Approximately 1.19 million people die every year' mostra a magnitude do problema.",
+        "'Even though these countries have fewer registered vehicles' reforça que a quantidade de veículos não é proporcional ao número de mortes."
+      ],
+      "dica": "Repare na contradição aparente do texto: menos veículos, porém mais mortes, nos países de renda baixa e média."
+    },
+    "lote": 1
+  },
+  {
+    "id": "ing-0007",
+    "tema": "Compreensão de texto: campanhas contra álcool ao volante",
+    "enunciado": "Read the text below.\n\n\"Public awareness campaigns against drunk driving aim to reduce the number of accidents caused by alcohol consumption. These campaigns often combine television advertisements, social media content, and partnerships with bars and restaurants to encourage designated drivers. Research suggests that combining strict law enforcement with these awareness campaigns is more effective than relying on either strategy alone.\"\n\nAccording to the text, it is correct to state that:",
+    "alternativas": [
+      "Awareness campaigns against drunk driving rely solely on television advertisements",
+      "Combining strict law enforcement with awareness campaigns tends to be more effective than using only one of these strategies",
+      "Research shows that awareness campaigns alone are always more effective than law enforcement",
+      "Bars and restaurants are never involved in anti-drunk-driving initiatives"
+    ],
+    "gabarito": "B",
+    "explicacao": {
+      "texto": "O texto afirma que a pesquisa sugere que combinar aplicação rigorosa da lei com campanhas de conscientização é mais eficaz do que depender de apenas uma das estratégias isoladamente ('more effective than relying on either strategy alone'). A alternativa A está incorreta, pois o texto menciona múltiplos canais, não apenas televisão. A alternativa C inverte o sentido do texto, que não afirma que as campanhas sozinhas são sempre mais eficazes. A alternativa D contraria o texto, que menciona parcerias com bares e restaurantes.",
+      "exemplos": [
+        "'Combining strict law enforcement with these awareness campaigns is more effective' resume a conclusão central do texto.",
+        "'Partnerships with bars and restaurants to encourage designated drivers' mostra um exemplo de ação das campanhas."
+      ],
+      "dica": "O texto defende a combinação de estratégias (lei + conscientização), não uma estratégia isolada."
+    },
+    "lote": 1
+  },
+  {
+    "id": "ing-0008",
+    "tema": "Compreensão de texto: carros elétricos e desgaste de pneus",
+    "enunciado": "Read the text below.\n\n\"Electric vehicles tend to be heavier than conventional cars because of their large battery packs. This extra weight, combined with the instant torque provided by electric motors, can lead to faster tire wear compared to traditional gasoline-powered vehicles. For this reason, tire manufacturers have started developing specific tires designed to handle the particular demands of electric vehicles.\"\n\nIt can be concluded from the text that:",
+    "alternativas": [
+      "Electric vehicles are lighter than conventional cars, which reduces tire wear",
+      "The extra weight and instant torque of electric vehicles can cause tires to wear out faster, leading manufacturers to develop specific tires for them",
+      "Tire manufacturers have decided not to create any special tires for electric vehicles",
+      "Electric motors provide less torque than traditional combustion engines"
+    ],
+    "gabarito": "B",
+    "explicacao": {
+      "texto": "O texto afirma que o peso extra combinado com o torque instantâneo dos motores elétricos pode levar a um desgaste mais rápido dos pneus, o que motivou fabricantes a desenvolverem pneus específicos para veículos elétricos. A alternativa A contraria o texto, que afirma que os veículos elétricos tendem a ser mais pesados. A alternativa C também contraria o texto, que diz justamente que os fabricantes começaram a desenvolver pneus específicos. A alternativa D é o oposto do mencionado no texto, que fala em torque instantâneo dos motores elétricos, geralmente superior ao de motores a combustão em resposta imediata.",
+      "exemplos": [
+        "'Tend to be heavier than conventional cars because of their large battery packs' explica a causa do peso extra.",
+        "'Tire manufacturers have started developing specific tires' mostra a resposta da indústria a esse desgaste."
+      ],
+      "dica": "Relacione causa (peso + torque) e efeito (desgaste de pneus) para entender a lógica do texto."
+    },
+    "lote": 1
+  },
+  {
+    "id": "ing-0009",
+    "tema": "Compreensão de texto: drones na polícia rodoviária",
+    "enunciado": "Read the text below.\n\n\"Highway patrol units have increasingly adopted drones to monitor traffic and assist in emergency situations. Drones can quickly reach accident sites, providing real-time images to officers before they arrive, which helps them prepare an appropriate response. They are also used to monitor traffic flow during large events and to identify vehicles involved in high-speed chases.\"\n\nAccording to the text, drones used by highway patrol units:",
+    "alternativas": [
+      "Are only used for identifying vehicles involved in high-speed chases, with no other function",
+      "Cannot provide real-time images, only recorded footage after the event has ended",
+      "Help officers by quickly reaching accident sites and providing real-time images before officers arrive at the scene",
+      "Are not used to monitor traffic flow during large public events"
+    ],
+    "gabarito": "C",
+    "explicacao": {
+      "texto": "O texto afirma que os drones conseguem chegar rapidamente aos locais de acidentes, fornecendo imagens em tempo real aos policiais antes mesmo de eles chegarem, o que ajuda a preparar uma resposta adequada. A alternativa A está incorreta, pois o texto menciona múltiplos usos, não apenas a identificação de veículos em perseguições. A alternativa B contraria o texto, que menciona explicitamente 'real-time images'. A alternativa D também contraria o texto, que afirma que os drones são usados para monitorar o fluxo de trânsito durante grandes eventos.",
+      "exemplos": [
+        "'Providing real-time images to officers before they arrive' mostra a vantagem imediata do uso de drones.",
+        "'Monitor traffic flow during large events' é outro uso mencionado no texto."
+      ],
+      "dica": "O texto lista vários usos dos drones: acidentes, eventos e perseguições — não apenas um único uso exclusivo."
+    },
+    "lote": 1
+  },
+  {
+    "id": "ing-0010",
+    "tema": "Compreensão de texto: fadiga ao volante e tecnologia",
+    "enunciado": "Read the text below.\n\n\"Several car manufacturers have developed technologies designed to detect driver fatigue before it becomes dangerous. These systems monitor behaviors such as steering patterns, eye movement, and the time spent driving without a break. When signs of fatigue are detected, the system usually issues an audible alert and suggests that the driver take a rest.\"\n\nBased on the text, it is correct to affirm that:",
+    "alternativas": [
+      "Fatigue detection systems only analyze how long a driver has been driving, ignoring other factors",
+      "These systems can issue an alert and suggest a rest break when they detect signs of driver fatigue",
+      "Car manufacturers have abandoned the development of fatigue detection technologies",
+      "Eye movement is never used as a factor to detect driver fatigue"
+    ],
+    "gabarito": "B",
+    "explicacao": {
+      "texto": "O texto afirma que, quando sinais de fadiga são detectados, o sistema geralmente emite um alerta sonoro e sugere que o motorista descanse ('issues an audible alert and suggests that the driver take a rest'). A alternativa A está incorreta, pois o texto menciona vários fatores analisados (padrões de direção, movimento ocular e tempo de condução), não apenas um. A alternativa C contraria diretamente o texto, que descreve o desenvolvimento ativo dessas tecnologias. A alternativa D também contraria o texto, que cita explicitamente o movimento ocular como um dos fatores monitorados.",
+      "exemplos": [
+        "'Monitor behaviors such as steering patterns, eye movement, and the time spent driving' lista os fatores analisados pelo sistema.",
+        "'Issues an audible alert and suggests that the driver take a rest' descreve a ação do sistema ao detectar fadiga."
+      ],
+      "dica": "Observe que o texto menciona múltiplos fatores de monitoramento, não apenas o tempo de direção."
+    },
+    "lote": 1
+  },
+  {
+    "id": "ing-0011",
+    "tema": "Compreensão de texto: estratégias de contrabando na fronteira",
+    "enunciado": "Read the text below.\n\n\"Smugglers often use creative methods to hide illegal goods while crossing international borders, such as concealing products inside hollowed-out furniture, vehicle compartments, or everyday items. Border authorities rely on scanning equipment, trained dogs, and intelligence gathered from informants to counter these strategies. Despite technological advances, smugglers constantly adapt their methods, making border control an ongoing challenge.\"\n\nAccording to the text, it is correct to state that:",
+    "alternativas": [
+      "Smugglers never change their methods, always using the same strategy to avoid detection",
+      "Border authorities only rely on trained dogs to detect smuggled goods, without using any other tool",
+      "Smugglers adapt their methods constantly, which makes border control an ongoing challenge despite technological advances",
+      "Scanning equipment has completely eliminated the problem of smuggling at borders"
+    ],
+    "gabarito": "C",
+    "explicacao": {
+      "texto": "O texto afirma que, apesar dos avanços tecnológicos, os contrabandistas adaptam constantemente seus métodos, tornando o controle de fronteiras um desafio contínuo ('smugglers constantly adapt their methods, making border control an ongoing challenge'). A alternativa A contraria diretamente essa informação. A alternativa B está incorreta, pois o texto menciona múltiplas ferramentas usadas pelas autoridades (equipamentos de escaneamento, cães treinados e inteligência de informantes). A alternativa D também contraria o texto, que afirma que o contrabando continua sendo um desafio mesmo com a tecnologia disponível.",
+      "exemplos": [
+        "'Concealing products inside hollowed-out furniture, vehicle compartments, or everyday items' exemplifica métodos criativos de ocultação.",
+        "'Smugglers constantly adapt their methods' reforça a ideia de desafio contínuo mencionada no texto."
+      ],
+      "dica": "A palavra 'despite' ('apesar de') no fim do texto indica que o problema persiste mesmo com a tecnologia."
+    },
+    "lote": 1
+  },
+  {
+    "id": "ing-0012",
+    "tema": "Tipologia textual",
+    "enunciado": "Regarding text typology (tipologia textual) in English reading comprehension, a text whose main purpose is to present facts, data, and explanations about a given topic in an objective and informative way, typically following a logical structure of general-to-specific information, is best classified as:",
+    "alternativas": [
+      "A narrative text, structured as a sequence of fictional events involving characters",
+      "An expository (informative) text, aimed at explaining or presenting information on a subject in an objective manner",
+      "A poetic text, structured in verses with strong emphasis on rhythm and figurative language",
+      "An injunctive text, whose main purpose is to give commands or instructions to the reader"
+    ],
+    "gabarito": "B",
+    "explicacao": {
+      "texto": "O texto expositivo (informativo) tem como finalidade apresentar fatos, dados e explicações sobre determinado tema de forma objetiva, buscando informar o leitor, frequentemente seguindo uma estrutura lógica. O texto narrativo (alternativa A) organiza uma sequência de eventos, geralmente fictícios, envolvendo personagens. O texto poético (alternativa C) tem ênfase em ritmo, sonoridade e linguagem figurada. O texto injuntivo (alternativa D) tem como objetivo dar instruções ou comandos ao leitor, como em manuais e receitas, não sendo o foco a apresentação objetiva de fatos.",
+      "exemplos": [
+        "Um artigo jornalístico que explica estatísticas de acidentes de trânsito é um exemplo de texto expositivo/informativo.",
+        "Um manual de instruções de uso de um equipamento é um exemplo de texto injuntivo."
+      ],
+      "dica": "Texto expositivo = informar/explicar fatos de forma objetiva; não confunda com narrativo (conta uma história) ou injuntivo (dá instruções)."
+    },
+    "lote": 1
+  },
+  {
+    "id": "ing-0013",
+    "tema": "Vocabulário",
+    "enunciado": "In the sentence \"The driver was fined for failing to comply with the speed limit\", the word \"comply\" is closest in meaning to:",
+    "alternativas": [
+      "To ignore",
+      "To obey or follow a rule",
+      "To exceed or surpass",
+      "To criticize"
+    ],
+    "gabarito": "B",
+    "explicacao": {
+      "texto": "O verbo 'comply (with)' significa obedecer, cumprir ou seguir uma regra, norma ou instrução. No contexto da frase, 'failing to comply with the speed limit' significa 'não cumprir/obedecer ao limite de velocidade'. As demais alternativas apresentam sentidos opostos ou distintos: 'to ignore' (ignorar) é o oposto de cumprir; 'to exceed' (exceder/ultrapassar) tem sentido diferente, embora relacionado ao contexto de velocidade; e 'to criticize' (criticar) não tem relação semântica com 'comply'.",
+      "exemplos": [
+        "'All drivers must comply with traffic regulations' significa que todos os motoristas devem obedecer às normas de trânsito.",
+        "'Failure to comply' é uma expressão comum que significa 'não cumprimento' de uma regra."
+      ],
+      "dica": "'Comply (with)' = obedecer/cumprir; associe à palavra em português 'cumprir', que tem som parecido."
+    },
+    "lote": 1
+  },
+  {
+    "id": "ing-0014",
+    "tema": "Conectivos",
+    "enunciado": "Choose the connective that correctly completes the sentence: \"The driver was tired; _______, he decided to stop at a rest area before continuing the trip.\"",
+    "alternativas": [
+      "therefore",
+      "although",
+      "despite",
+      "unless"
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "O conectivo 'therefore' (portanto/por isso) indica uma relação de consequência lógica entre as duas orações: o motorista estava cansado, 'portanto' decidiu parar em uma área de descanso. 'Although' (embora) e 'despite' (apesar de) indicam relação de concessão/contraste, o que não se encaixa no sentido da frase, pois não há contradição entre estar cansado e parar para descansar. 'Unless' (a menos que) indica condição negativa, também incompatível com o sentido da frase.",
+      "exemplos": [
+        "'It was raining; therefore, the match was postponed' mostra o uso de 'therefore' para indicar consequência.",
+        "'Although he was tired, he kept driving' seria o uso correto de 'although' para indicar contraste, mas com sentido oposto ao da frase original."
+      ],
+      "dica": "'Therefore' = conectivo de consequência ('portanto'); usado quando a segunda oração é resultado lógico da primeira."
+    },
+    "lote": 1
+  },
+  {
+    "id": "ing-0015",
+    "tema": "Referência pronominal",
+    "enunciado": "Read the sentence: \"The officers stopped the truck because they suspected it was carrying illegal cargo.\" In this sentence, the pronoun \"it\" refers to:",
+    "alternativas": [
+      "The officers",
+      "The truck",
+      "The cargo",
+      "The suspicion"
+    ],
+    "gabarito": "B",
+    "explicacao": {
+      "texto": "O pronome 'it' retoma o termo 'the truck' (o caminhão), mencionado anteriormente na frase, indicando que era o caminhão que supostamente carregava carga ilegal. Não se refere aos policiais ('the officers', plural, que seria retomado por 'they'), nem à carga em si ('the cargo', que é o objeto suspeito de estar dentro do caminhão, e não o termo retomado pelo pronome), nem à suspeita ('the suspicion', substantivo que não aparece explicitamente na frase como tal).",
+      "exemplos": [
+        "'The car broke down because it was old' - aqui 'it' se refere a 'the car'.",
+        "Identificar o antecedente correto de um pronome é essencial para a compreensão de textos em inglês."
+      ],
+      "dica": "Para identificar a referência pronominal, procure o substantivo mais próximo e coerente, em número e sentido, que o pronome possa substituir."
+    },
+    "lote": 1
+  }
+]

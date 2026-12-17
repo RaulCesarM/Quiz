@@ -1,1 +1,254 @@
-[]
+[
+  {
+    "id": "eti-0001",
+    "tema": "Código de Ética: deveres do servidor",
+    "enunciado": "De acordo com o Código de Ética Profissional do Servidor Público Civil do Poder Executivo Federal (Decreto nº 1.171/1994), é dever fundamental do servidor público:",
+    "alternativas": [
+      "Resolver o processo administrativo em prol do interesse pessoal, sempre que isso não prejudicar terceiros diretamente.",
+      "Ser probo, reto, leal e justo, demonstrando toda a integridade do caráter, escolhendo sempre, diante de duas opções, a mais vantajosa para o bem comum.",
+      "Tratar com descaso os assuntos afetos à sua repartição quando estes não lhe trouxerem vantagem pessoal.",
+      "Usar os avanços técnicos e científicos de que tem conhecimento para satisfazer exclusivamente interesses pessoais."
+    ],
+    "gabarito": "B",
+    "explicacao": {
+      "texto": "O Decreto 1.171/1994 lista, na Seção I do Capítulo I, os deveres fundamentais do servidor público, entre eles ser probo, reto, leal e justo e, diante de duas opções, escolher sempre a mais vantajosa para o bem comum. As demais alternativas descrevem justamente condutas vedadas pelo próprio Código: priorizar o interesse pessoal em detrimento do público, tratar com descaso os assuntos da repartição e usar conhecimentos técnicos para fins exclusivamente pessoais são todas vedações, não deveres.",
+      "exemplos": [
+        "O Código também veda ser \"desidioso\" no exercício do cargo e \"adulador, mentiroso e simulador\".",
+        "A Comissão de Ética é o órgão responsável por orientar e julgar condutas relacionadas a esse Código."
+      ],
+      "dica": "No Decreto 1.171, sempre que uma alternativa descrever uma vantagem pessoal em detrimento do bem comum, ela está entre as vedações, não entre os deveres."
+    },
+    "lote": 1
+  },
+  {
+    "id": "eti-0002",
+    "tema": "Ética e moral",
+    "enunciado": "Em relação à distinção entre ética e moral, é correto afirmar que:",
+    "alternativas": [
+      "Moral e ética são sinônimos perfeitos e podem ser usados sem qualquer distinção em qualquer contexto",
+      "A moral se refere a um conjunto de regras de conduta aceitas em determinada época ou sociedade, enquanto a ética é a reflexão filosófica sobre essas regras e sobre o agir humano",
+      "A ética é sempre imposta por lei, ao passo que a moral decorre exclusivamente de normas religiosas",
+      "A moral é individual e varia de pessoa para pessoa, enquanto a ética é universal e imutável em todas as culturas"
+    ],
+    "gabarito": "B",
+    "explicacao": {
+      "texto": "A moral corresponde ao conjunto de costumes, valores e regras de conduta vigentes em um grupo social em determinado momento histórico. A ética, por sua vez, é a ciência/reflexão filosófica que estuda esses valores, questionando seus fundamentos e buscando critérios racionais para o agir humano. Não são sinônimos perfeitos (alternativa A errada): a moral não decorre necessariamente de lei ou religião (alternativa C errada), e tampouco a moral é puramente individual enquanto a ética seria universal e imutável — ambas podem variar conforme a cultura e o tempo (alternativa D errada).",
+      "exemplos": [
+        "A moral de uma sociedade pode considerar certo ou errado determinado comportamento conforme sua tradição.",
+        "A ética, como disciplina filosófica, analisa criticamente por que certas condutas são consideradas corretas."
+      ],
+      "dica": "Pense: moral = o conjunto de regras vigentes; ética = a reflexão sobre essas regras."
+    },
+    "lote": 1
+  },
+  {
+    "id": "eti-0003",
+    "tema": "Código de Ética: moralidade, conceito e finalidade",
+    "enunciado": "De acordo com o Decreto nº 1.171/1994 (Código de Ética Profissional do Servidor Público Civil do Poder Executivo Federal), a moralidade da Administração Pública:",
+    "alternativas": [
+      "É um valor dispensável, bastando ao servidor observar a legalidade estrita de seus atos",
+      "Não se integra ao conceito de ato administrativo, sendo tratada apenas como recomendação ética sem efeito jurídico",
+      "Deve ser entendida como pressuposto de validade de todo ato da Administração Pública, inseparável do conceito de legalidade e finalidade",
+      "Somente é exigida dos servidores ocupantes de cargos de chefia e direção"
+    ],
+    "gabarito": "C",
+    "explicacao": {
+      "texto": "O Código de Ética estabelece, em sua Seção I, que a moralidade administrativa integra o próprio conceito de ato administrativo, constituindo pressuposto de validade, de modo que legalidade e moralidade se somam na definição do que é lícito e do que é ilícito. Não basta a legalidade estrita (alternativa A errada); a moralidade tem sim efeito jurídico, não sendo mera recomendação (alternativa B errada); e aplica-se a todo servidor público, não apenas a chefias (alternativa D errada).",
+      "exemplos": [
+        "Um ato formalmente legal, mas que viole a moralidade administrativa, pode ser considerado inválido.",
+        "A honestidade e a boa-fé devem estar presentes em toda a atuação do servidor público."
+      ],
+      "dica": "O Código de Ética une moralidade e legalidade como requisitos conjuntos de validade do ato administrativo."
+    },
+    "lote": 1
+  },
+  {
+    "id": "eti-0004",
+    "tema": "Código de Ética: conduta ética no exercício da função",
+    "enunciado": "Segundo o Código de Ética Profissional do Servidor Público Civil do Poder Executivo Federal (Decreto nº 1.171/1994), a conduta do servidor no exercício de suas funções deve pautar-se, entre outros aspectos, por:",
+    "alternativas": [
+      "Priorizar o atendimento de interesses pessoais sempre que não houver prejuízo direto e comprovado a terceiros",
+      "Tratar o usuário do serviço público com toda a atenção e respeito devidos à dignidade da pessoa humana, zelando pela economia do material e pela conservação do patrimônio público",
+      "Evitar o esclarecimento sobre assuntos de sua área de atuação sob o argumento de preservar sigilo funcional, mesmo quando a informação não é sigilosa",
+      "Buscar vantagens pessoais em razão do cargo exercido, desde que de forma discreta"
+    ],
+    "gabarito": "B",
+    "explicacao": {
+      "texto": "O Código de Ética determina que é dever fundamental do servidor tratar cuidadosamente os usuários dos serviços, aprimorando o processo de comunicação, agindo com respeito à dignidade da pessoa humana e zelando pelo patrimônio público. As demais alternativas descrevem condutas vedadas pelo próprio Código: priorizar interesses pessoais, negar informações não sigilosas e buscar vantagens pessoais em razão do cargo são expressamente contrárias à ética funcional.",
+      "exemplos": [
+        "Atender bem o cidadão e prestar informações claras sobre o serviço público é dever ético do servidor.",
+        "Zelar pelo uso correto de materiais e bens públicos também compõe a conduta ética exigida."
+      ],
+      "dica": "Lembre-se: tratamento respeitoso ao cidadão e zelo com o patrimônio público são a essência da conduta ética esperada."
+    },
+    "lote": 1
+  },
+  {
+    "id": "eti-0005",
+    "tema": "Código de Ética: vedações ao servidor",
+    "enunciado": "Conforme o Código de Ética Profissional do Servidor Público Civil do Poder Executivo Federal, é vedado ao servidor público:",
+    "alternativas": [
+      "Usar de artifícios para procrastinar ou dificultar o exercício regular de direito por qualquer pessoa, causando-lhe dano moral ou material",
+      "Resolver prontamente as situações que estejam sob sua responsabilidade",
+      "Ser assíduo e pontual ao serviço, exercendo suas atribuições com rapidez",
+      "Comunicar imediatamente a seus superiores todo e qualquer ato ou fato contrário ao interesse público"
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "O Código de Ética veda expressamente ao servidor o uso de artifícios para procrastinar ou dificultar o exercício regular de direito por qualquer pessoa, pois isso causa dano moral ou material ao usuário do serviço público. As demais alternativas (B, C e D) descrevem, ao contrário, deveres positivos do servidor previstos no mesmo Código, e não vedações.",
+      "exemplos": [
+        "Negar-se a receber um requerimento sem justificativa, para atrasar o atendimento de um cidadão, é vedado pelo Código de Ética.",
+        "Ser assíduo e comunicar irregularidades aos superiores são condutas exigidas, não proibidas."
+      ],
+      "dica": "Cuidado com a 'pegadinha' de inverter deveres em vedações: leia a alternativa com atenção ao verbo (vedar x dever)."
+    },
+    "lote": 1
+  },
+  {
+    "id": "eti-0006",
+    "tema": "Código de Ética: Comissão de Ética",
+    "enunciado": "Sobre a Comissão de Ética prevista no Decreto nº 1.171/1994, é correto afirmar que:",
+    "alternativas": [
+      "Deve ser instituída em cada órgão ou entidade da Administração Pública Federal direta, indireta autárquica e fundacional, para orientar e aconselhar sobre a ética profissional do servidor",
+      "Tem competência exclusiva para aplicar sanções penais aos servidores que praticarem crimes funcionais",
+      "Substitui integralmente a Corregedoria do órgão em todos os processos disciplinares",
+      "Só pode ser acionada mediante decisão judicial prévia"
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "O Código de Ética determina a criação da Comissão de Ética em cada órgão ou entidade da Administração Pública Federal, com a atribuição de orientar e aconselhar sobre a ética profissional do servidor, podendo inclusive aplicar a pena de censura ética em caso de violação das normas éticas. Ela não tem competência penal (isso é atribuição do Poder Judiciário), não substitui a Corregedoria (que trata de infrações disciplinares) e não depende de decisão judicial prévia para atuar.",
+      "exemplos": [
+        "Um servidor pode procurar a Comissão de Ética de seu órgão para esclarecer dúvidas sobre conduta ética.",
+        "A pena de censura ética aplicada pela Comissão é distinta de sanções disciplinares ou penais."
+      ],
+      "dica": "Comissão de Ética = orientação + censura ética; não se confunde com punição penal ou disciplinar."
+    },
+    "lote": 1
+  },
+  {
+    "id": "eti-0007",
+    "tema": "Sistema de Gestão da Ética (Decreto 6.029/2007)",
+    "enunciado": "O Decreto nº 6.029/2007, que institui o Sistema de Gestão da Ética do Poder Executivo Federal, tem como uma de suas finalidades:",
+    "alternativas": [
+      "Extinguir as Comissões de Ética de cada órgão, centralizando toda a competência ética em um único tribunal",
+      "Promover atividades que conduzam à interiorização de valores éticos e ao aprimoramento da conduta dos agentes públicos, articulando as ações das Comissões de Ética setoriais",
+      "Regulamentar exclusivamente o processo administrativo disciplinar de servidores públicos federais",
+      "Substituir a Controladoria-Geral da União nas atividades de controle interno"
+    ],
+    "gabarito": "B",
+    "explicacao": {
+      "texto": "O Sistema de Gestão da Ética do Poder Executivo Federal, instituído pelo Decreto nº 6.029/2007, tem como finalidade promover atividades que conduzam à interiorização de valores éticos e articular as diversas Comissões de Ética setoriais, sob a coordenação da Comissão de Ética Pública (CEP). Ele não extingue as comissões setoriais (pelo contrário, as articula), não trata de processo disciplinar (que é regido por outra norma) e não substitui a CGU, que tem atribuições de controle interno distintas.",
+      "exemplos": [
+        "As Comissões de Ética de diferentes ministérios integram o Sistema de Gestão da Ética, atuando de forma coordenada.",
+        "Campanhas de capacitação ética promovidas nos órgãos federais fazem parte das atividades do Sistema."
+      ],
+      "dica": "Sistema de Gestão da Ética = articulação e integração das Comissões de Ética, não substituição de órgãos de controle ou disciplina."
+    },
+    "lote": 1
+  },
+  {
+    "id": "eti-0008",
+    "tema": "Nepotismo (Decreto 7.203/2010)",
+    "enunciado": "O Decreto nº 7.203/2010 dispõe sobre a vedação do nepotismo no âmbito da Administração Pública Federal direta e indireta. Nos termos desse decreto, é vedada a nomeação para cargo em comissão ou função de confiança de:",
+    "alternativas": [
+      "Qualquer pessoa aprovada em concurso público, ainda que seja parente de servidor do órgão",
+      "Cônjuge, companheiro ou parente em linha reta, colateral ou por afinidade, até o terceiro grau, da autoridade nomeante ou de servidor ocupante de cargo de direção, chefia ou assessoramento no mesmo órgão",
+      "Apenas o cônjuge da autoridade máxima do órgão, sendo permitida a nomeação de outros parentes",
+      "Servidores de carreira que já integrem o quadro efetivo do órgão, independentemente de parentesco"
+    ],
+    "gabarito": "B",
+    "explicacao": {
+      "texto": "O Decreto nº 7.203/2010 veda a prática de nepotismo, proibindo a nomeação para cargo em comissão ou função de confiança de cônjuge, companheiro ou parente em linha reta, colateral ou por afinidade, até o terceiro grau, da autoridade nomeante ou de servidor que ocupe cargo de direção, chefia ou assessoramento no mesmo órgão (nepotismo cruzado inclusive). A vedação não se aplica a quem foi aprovado em concurso público para cargo efetivo (alternativa A é hipótese distinta), não se restringe apenas ao cônjuge da autoridade máxima (alternativa C) e não trata de servidores efetivos sem vínculo de parentesco (alternativa D).",
+      "exemplos": [
+        "É vedado nomear o irmão do secretário de um ministério para cargo de chefia de gabinete no mesmo órgão.",
+        "O chamado 'nepotismo cruzado', em que autoridades de órgãos diferentes nomeiam parentes uma da outra, também é vedado."
+      ],
+      "dica": "Guarde o grau de parentesco: até o 3º grau, por linha reta, colateral ou afinidade, inclusive o nepotismo cruzado."
+    },
+    "lote": 1
+  },
+  {
+    "id": "eti-0009",
+    "tema": "Governança (Decreto 9.203/2017)",
+    "enunciado": "O Decreto nº 9.203/2017 dispõe sobre a política de governança da Administração Pública federal direta, autárquica e fundacional. Segundo esse decreto, governança pública é definida como:",
+    "alternativas": [
+      "O conjunto de mecanismos de liderança, estratégia e controle postos em prática para avaliar, direcionar e monitorar a gestão, com vistas à condução de políticas públicas e à prestação de serviços de interesse da sociedade",
+      "Sinônimo exato de gestão pública, sem qualquer diferença conceitual entre os dois termos",
+      "Apenas o conjunto de normas de controle interno aplicadas pela Controladoria-Geral da União",
+      "A fiscalização exclusivamente financeira exercida pelo Tribunal de Contas da União sobre os órgãos públicos"
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "O Decreto nº 9.203/2017 conceitua governança pública como o conjunto de mecanismos de liderança, estratégia e controle postos em prática para avaliar, direcionar e monitorar a gestão, com vistas à condução de políticas públicas e à prestação de serviços de interesse da sociedade. Governança não é sinônimo de gestão (a gestão é o conjunto de processos para executar as políticas definidas pela governança), não se limita ao controle interno da CGU, nem se resume à fiscalização financeira do TCU, que são apenas atores/mecanismos específicos dentro do sistema mais amplo.",
+      "exemplos": [
+        "A definição de diretrizes estratégicas por um órgão superior é um mecanismo de governança.",
+        "O monitoramento de resultados de políticas públicas é um dos princípios da política de governança."
+      ],
+      "dica": "Governança = avaliar, direcionar e monitorar (nível estratégico); gestão = executar (nível operacional)."
+    },
+    "lote": 1
+  },
+  {
+    "id": "eti-0010",
+    "tema": "Acesso à informação (Lei 12.527/2011)",
+    "enunciado": "Nos termos da Lei de Acesso à Informação (Lei nº 12.527/2011), o acesso à informação pública observa, entre outros, o princípio segundo o qual:",
+    "alternativas": [
+      "O sigilo é a regra geral e a publicidade é a exceção, exigindo-se sempre justificativa para divulgar qualquer dado",
+      "A publicidade é a regra geral e o sigilo é exceção, devendo ser observado apenas em hipóteses legalmente previstas",
+      "Somente os órgãos do Poder Executivo estão sujeitos às obrigações de transparência ativa e passiva",
+      "O pedido de informação deve necessariamente apresentar os motivos do requerimento, sob pena de indeferimento"
+    ],
+    "gabarito": "B",
+    "explicacao": {
+      "texto": "A Lei de Acesso à Informação consagra o princípio da publicidade como regra geral e o sigilo como exceção, de modo que a informação produzida ou custodiada pelo poder público deve ser, em regra, acessível, ressalvadas as hipóteses legalmente previstas de informações sigilosas e pessoais. A lei aplica-se aos três Poderes e a todos os entes federativos (não só ao Executivo federal), e expressamente dispensa a motivação do pedido de acesso à informação, bastando a identificação do requerente.",
+      "exemplos": [
+        "Um cidadão pode solicitar informações sobre gastos públicos sem precisar justificar o motivo do pedido.",
+        "Informações classificadas como sigilosas por lei (ex.: segurança nacional) constituem exceção ao princípio da publicidade."
+      ],
+      "dica": "LAI: publicidade é regra, sigilo é exceção; o pedido de acesso dispensa motivação."
+    },
+    "lote": 1
+  },
+  {
+    "id": "eti-0011",
+    "tema": "Acesso à informação (Decreto 7.724/2012)",
+    "enunciado": "O Decreto nº 7.724/2012, que regulamenta a Lei de Acesso à Informação no âmbito do Poder Executivo federal, prevê que o prazo para resposta ao pedido de acesso à informação é de:",
+    "alternativas": [
+      "5 dias, prorrogável por mais 5 dias, mediante justificativa expressa",
+      "20 dias, prorrogável por mais 10 dias, mediante justificativa expressa comunicada ao requerente",
+      "30 dias, improrrogáveis, independentemente da complexidade da informação",
+      "60 dias, prorrogável por igual período, sem necessidade de comunicação ao requerente"
+    ],
+    "gabarito": "B",
+    "explicacao": {
+      "texto": "O Decreto nº 7.724/2012 estabelece que o órgão ou entidade deve responder ao pedido de acesso à informação imediatamente, caso disponível, ou no prazo de até 20 dias, prorrogável por mais 10 dias mediante justificativa expressa, da qual o requerente será comunicado. Os demais prazos apontados (5+5, 30 improrrogáveis, 60+60 sem comunicação) não correspondem ao previsto na norma.",
+      "exemplos": [
+        "Se um órgão não possui a informação prontamente disponível, pode levar até 20 dias para responder, prorrogáveis por mais 10.",
+        "A prorrogação do prazo deve ser sempre justificada e comunicada ao cidadão que fez o pedido."
+      ],
+      "dica": "Prazo de resposta da LAI (regulamentação federal): 20 dias + 10 dias de prorrogação justificada."
+    },
+    "lote": 1
+  },
+  {
+    "id": "eti-0012",
+    "tema": "Cidadania",
+    "enunciado": "No contexto da ética no serviço público, o conceito de cidadania relacionado à atuação do servidor público está mais bem representado por:",
+    "alternativas": [
+      "A ideia de que apenas os agentes políticos eleitos exercem funções de interesse da cidadania, não cabendo esse papel a servidores de carreira",
+      "O reconhecimento de que o servidor público, como agente do Estado, deve atuar para garantir e ampliar o exercício dos direitos e deveres dos cidadãos, tratando o usuário do serviço público com respeito à sua dignidade",
+      "A noção de que cidadania se resume ao direito de votar e ser votado, sem relação com a prestação de serviços públicos",
+      "A premissa de que o atendimento ao público deve priorizar a celeridade, ainda que em detrimento da qualidade da informação prestada ao cidadão"
+    ],
+    "gabarito": "B",
+    "explicacao": {
+      "texto": "No âmbito da ética no serviço público, a cidadania está ligada ao papel do servidor como agente que viabiliza e amplia o exercício dos direitos dos cidadãos, atuando com respeito e zelo no atendimento ao público, em consonância com o Código de Ética Profissional. Essa visão não se restringe a agentes políticos eleitos (alternativa A), não se resume ao direito de votar (alternativa C) e não admite sacrificar a qualidade do atendimento em nome da celeridade (alternativa D), pois o atendimento de qualidade é parte do exercício da cidadania.",
+      "exemplos": [
+        "Um servidor que orienta corretamente um cidadão sobre seus direitos está exercendo sua função em prol da cidadania.",
+        "A facilitação do acesso a serviços públicos essenciais fortalece o exercício da cidadania pela população."
+      ],
+      "dica": "Cidadania no serviço público = o servidor como agente que garante e amplia direitos dos cidadãos, com respeito e qualidade no atendimento."
+    },
+    "lote": 1
+  }
+]
