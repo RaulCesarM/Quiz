@@ -105,7 +105,7 @@ const api = {
 
 const H_KEY = 'simulado-prf-historico-v1', LOG_KEY = 'simulado-prf-log-v1', HO_KEY = 'simulado-prf-objetivo-v1', HOD_KEY = 'simulado-prf-objetivo-dias-v1', SIM_KEY = 'simulado-prf-simulados-v1', RM_KEY = 'simulado-prf-roadmap-v1';
 const local = {
-  ind: null, cache: new Map(), H: ler(H_KEY, {}), LOG: ler(LOG_KEY, []), HO: ler(HO_KEY, {}), HOD: ler(HOD_KEY, {}), SIM: ler(SIM_KEY, { seq: 0, lista: [], itens: [] }), TOPICOS: ler(RM_KEY, {}), objCache: null, rodadaObj: null,
+  ind: null, cache: new Map(), H: ler(H_KEY, {}), LOG: ler(LOG_KEY, []), HO: ler(HO_KEY, {}), HOD: ler(HOD_KEY, {}), SIM: ler(SIM_KEY, { seq: 0, lista: [], itens: [] }), TOPICOS: ler(RM_KEY, {}), rodadaObj: null,
   async indice() { if (!this.ind) { const r = await fetch('questoes/indice.json', { cache: 'no-cache' }); if (!r.ok) throw new Error('sem índice'); this.ind = await r.json(); } return this.ind; },
   async arquivo(m) {
     if (!this.cache.has(m.slug)) this.cache.set(m.slug, fetch('questoes/' + m.arquivo).then(r => { if (!r.ok) throw new Error(r.status); return r.json(); }).then(a => a.map(q => ({ ...q, materia: m.slug, materia_nome: m.nome }))).catch(e => { this.cache.delete(m.slug); throw e; }));
@@ -165,15 +165,38 @@ const local = {
   },
   async historico() { return { simulados: this.SIM.lista.slice(0, 60), itens: this.SIM.itens.slice(0, 3000) }; },
   // Um arquivo por matéria (objetivas/<matéria>.json); matéria sem arquivo fica de fora.
-  async objArquivo() {
-    if (!this.objCache) this.objCache = Promise.all(ORDEM.map(slug => fetch(`objetivas/${slug}.json`, { cache: 'no-cache' }).then(r => r.ok ? r.json() : []).then(a => a.map(q => ({ ...q, materia: slug }))).catch(() => [])))
-      .then(listas => { const todas = listas.flat(); if (!todas.length) { this.objCache = null; throw new Error('sem perguntas'); } return todas; });
-    return this.objCache;
+  // Carregamento sob demanda: só busca o arquivo da matéria pedida (rápido pra abrir a Stamina pela
+  // primeira vez); os arquivos já buscados ficam em cache e se somam aos próximos, nunca refazendo o
+  // fetch. "todas"/sem matéria busca tudo (precisa mesmo de tudo pra "Todas misturadas").
+  async objArquivo(apenasMateria) {
+    if (!this.objItens) this.objItens = new Map();
+    const buscar = slug => {
+      if (this.objItens.has(slug)) return this.objItens.get(slug);
+      const p = fetch(`objetivas/${slug}.json`, { cache: 'no-cache' }).then(r => r.ok ? r.json() : []).then(a => a.map(q => ({ ...q, materia: slug }))).catch(() => []);
+      this.objItens.set(slug, p);
+      return p;
+    };
+    if (apenasMateria && apenasMateria !== 'todas') await buscar(apenasMateria);
+    else await Promise.all(ORDEM.map(buscar));
+    const todas = (await Promise.all([...this.objItens.values()])).flat();
+    if (!todas.length) throw new Error('sem perguntas');
+    return todas;
+  },
+  // Pega (ou busca, se ainda faltar) o conjunto de temas de todas as matérias já carregadas até agora —
+  // usado pelo aquecimento em segundo plano pra completar os contadores das pastas sem bloquear ninguém.
+  async temasDeTudoJaCarregado() {
+    const todas = (await this.objArquivo()).map(q => { const h = this.HO[q.id] || {}; return { ...q, ultimo_acerto: h.u ? h.u === 'c' : null, dificuldade: h.v || null }; });
+    const temas = [];
+    for (const q of todas) {
+      let t = temas.find(x => x.materia === q.materia && x.tema === q.tema); if (!t) temas.push(t = { materia: q.materia, tema: q.tema, total: 0, tentativas: 0, certas: 0, respondidas: 0, erradas_agora: 0, curti: 0, amei: 0, nao_curti: 0 });
+      const h = this.HO[q.id] || {}; t.total++; t.tentativas += (h.c || 0) + (h.e || 0); t.certas += h.c || 0; if (h.u) t.respondidas++; if (q.ultimo_acerto === false) t.erradas_agora++; if (q.dificuldade === 'g') t.curti++; if (q.dificuldade === 'a') t.amei++; if (q.dificuldade === 'n') t.nao_curti++;
+    }
+    return temas;
   },
   async objetivas({ materia, tema, temas: temasJson, seed, offset, limite }) {
     materia = materia || 'portugues';
     let temasFiltro = []; try { const a = JSON.parse(temasJson || '[]'); if (Array.isArray(a)) temasFiltro = a; } catch {}
-    const todas = (await this.objArquivo()).map(q => { const h = this.HO[q.id] || {}; return { ...q, ultimo_acerto: h.u ? h.u === 'c' : null, dificuldade: h.v || null }; });
+    const todas = (await this.objArquivo(materia)).map(q => { const h = this.HO[q.id] || {}; return { ...q, ultimo_acerto: h.u ? h.u === 'c' : null, dificuldade: h.v || null }; });
     const k = materia + '|' + tema + '|' + temasFiltro.join('|') + '|' + seed;
     if (offset === 0 || !this.rodadaObj || this.rodadaObj.k !== k) {
       // A ordem é calculada uma vez por rodada; responder ou votar no meio dela não embaralha as páginas seguintes.
@@ -1875,6 +1898,28 @@ async function abrirStamina(materia, tema) {
   const noTaxonomia = taxonomiaMateria(materia) && noTaxPorId(materia, tema);
   if (!ST.total && !['todos', 'erros', 'naocurti'].includes(tema) && !OBJ.temas.some(t => t.materia === materia && t.tema === tema) && !(noTaxonomia && temasDaTaxonomia(materia, tema).length)) return abrirStamina(materia, 'todos');
   renderStamina('en');
+  aquecerObjetivasEmSegundoPlano();
+}
+// Carrega as demais matérias da Stamina em segundo plano (sem travar quem já está treinando), só pra
+// completar os contadores de pasta das matérias que ainda não foram abertas — abrir a Stamina pela
+// primeira vez só espera o arquivo da matéria atual, não os 14 de uma vez (isso é que causava o atraso
+// grande com o conteúdo novo). Roda uma única vez por sessão.
+let AQUECENDO_OBJ = false;
+async function aquecerObjetivasEmSegundoPlano() {
+  if (AQUECENDO_OBJ) return; AQUECENDO_OBJ = true;
+  try {
+    const novos = await dados.temasDeTudoJaCarregado();
+    const antigos = new Map(OBJ.temas.map(t => [t.materia + '|' + t.tema, t]));
+    OBJ.temas = novos.map(t => {
+      const antigo = antigos.get(t.materia + '|' + t.tema);
+      if (!antigo) return t;
+      return { ...t,
+        tentativas: Math.max(Number(t.tentativas || 0), Number(antigo.tentativas || 0)),
+        certas: Math.max(Number(t.certas || 0), Number(antigo.certas || 0)),
+        respondidas: Math.max(Number(t.respondidas || 0), Number(antigo.respondidas || 0)) };
+    });
+    if (document.body.dataset.view === 'stamina') renderStamina();
+  } catch (e) { AQUECENDO_OBJ = false; /* silencioso: tenta de novo na próxima vez que abrir a Stamina */ }
 }
 // Explicação da Stamina: a mesma para quem acertou e quem errou; muda só o “Isso!” ou “Errou!” e a cor.
 function expObj(q, r) {
