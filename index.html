@@ -1668,6 +1668,13 @@ async function apagarImagemStamina(materia, id) {
   try { await fetch('/api/imagem-tema?id=' + encodeURIComponent(id), { method: 'DELETE' }); } catch (e) {}
   await carregarImagensStamina(materia);
 }
+async function renomearImagemStamina(materia, id, nome) {
+  try {
+    const r = await fetch('/api/imagem-tema?id=' + encodeURIComponent(id), { method: 'PATCH', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ nome }) });
+    if (!r.ok) { const j = await r.json().catch(() => ({})); alert(j.erro || 'Não consegui renomear a imagem.'); }
+  } catch (e) { alert('Não consegui renomear a imagem (sem conexão com o servidor?).'); }
+  await carregarImagensStamina(materia);
+}
 function renderStTree() {
   const ms = MATERIAS.length ? MATERIAS : ORDEM.map(s => ({ slug: s, curto: curto(s) }));
   return ms.map(m => {
@@ -1838,12 +1845,13 @@ function imagemOverlay() {
   const palco = atual
     ? `<img class="st-imagem-grande" src="/api/imagem-tema?id=${esc(atual.id)}" alt="${esc(atual.nome)}">`
     : '<p class="aviso">Nenhuma imagem colada nesta pasta ainda.</p>';
-  const acaoApagar = atual ? `<button type="button" class="btn cinza" data-acao="apagar-imagem" data-st-img-id="${esc(atual.id)}">🗑️ Apagar</button>` : '';
+  const acaoApagar = atual ? `<button type="button" class="st-imagem-acao" data-acao="apagar-imagem" data-st-img-id="${esc(atual.id)}">Apagar</button>` : '';
+  const nomeAtualHtml = atual ? ` · <button type="button" class="st-imagem-nome" data-st-renomear data-st-img-id="${esc(atual.id)}" title="Clique para renomear">${esc(atual.nome)}</button>` : '';
   return `<div class="st-imagem-overlay" data-acao="fechar-imagem-fundo" role="dialog" aria-label="Imagens de ${esc(nome)}">
-    <header class="st-imagem-head"><b>${esc(nome)}${atual ? ' · ' + esc(atual.nome) : ''}</b><div class="acts">
-      <button type="button" class="btn laranja" data-st-add-imagem data-st-materia="${esc(materia)}" data-st-colar-tema="${esc(tema)}">🖼️➕ ${atual ? 'Adicionar outra' : 'Colar imagem'}</button>
+    <header class="st-imagem-head"><b>${esc(nome)}${nomeAtualHtml}</b><div class="acts">
+      <button type="button" class="st-imagem-acao" data-st-add-imagem data-st-materia="${esc(materia)}" data-st-colar-tema="${esc(tema)}">${atual ? 'Adicionar outra' : 'Colar imagem'}</button>
       ${acaoApagar}
-      <button type="button" class="btn azul" data-acao="fechar-imagem">✕ Fechar</button>
+      <button type="button" class="st-imagem-acao fechar" data-acao="fechar-imagem">Fechar</button>
     </div></header>
     <div class="st-imagem-corpo">
       ${miniaturas ? `<nav class="st-miniaturas" aria-label="Imagens desta pasta">${miniaturas}</nav>` : ''}
@@ -1958,6 +1966,28 @@ $('v-stamina').addEventListener('click', async ev => {
   }
   const miniatura = ev.target.closest('[data-st-escolher-imagem]');
   if (miniatura) { ev.preventDefault(); if (ST_IMG_PASTA) { ST_IMG_PASTA.selecionadoId = miniatura.dataset.stImgId; renderStamina(); } return; }
+  // Clicar no nome da imagem renomeia ali mesmo (sem prompt): vira um campo de texto no lugar do nome.
+  const renomearBtn = ev.target.closest('[data-st-renomear]');
+  if (renomearBtn) {
+    ev.preventDefault();
+    const id = renomearBtn.dataset.stImgId, nomeAtual = renomearBtn.textContent, materiaAlvo = ST_IMG_PASTA && ST_IMG_PASTA.materia;
+    const input = document.createElement('input');
+    input.type = 'text'; input.className = 'st-imagem-nome-input'; input.value = nomeAtual; input.maxLength = 120;
+    renomearBtn.replaceWith(input); input.focus(); input.select();
+    let feito = false;
+    const salvar = () => {
+      if (feito) return; feito = true;
+      const novo = input.value.trim();
+      if (novo && novo !== nomeAtual && materiaAlvo) renomearImagemStamina(materiaAlvo, id, novo);
+      else renderStamina();
+    };
+    input.addEventListener('blur', salvar);
+    input.addEventListener('keydown', e => {
+      if (e.key === 'Enter') input.blur();
+      if (e.key === 'Escape') { feito = true; renderStamina(); }
+    });
+    return;
+  }
   const fecharImg = ev.target.closest('[data-acao="fechar-imagem"]');
   if (fecharImg) { ST_IMG_PASTA = null; renderStamina(); return; }
   if (ev.target.classList.contains('st-imagem-overlay')) { ST_IMG_PASTA = null; renderStamina(); return; }
@@ -2009,10 +2039,9 @@ $('v-stamina').addEventListener('change', ev => {
     const arquivo = ev.target.files[0], alvo = ST_COLAR_ALVO;
     ev.target.value = '';
     if (!alvo) return;
-    const nome = prompt('Nome dessa imagem (pra identificar na pasta):', '');
-    if (nome === null) return;
-    if (!nome.trim()) { alert('Precisa de um nome.'); return; }
-    colarImagemStamina(alvo.materia, alvo.tema, nome.trim(), arquivo);
+    // Usa o próprio nome do arquivo (sem precisar perguntar) — dá pra renomear depois clicando no nome.
+    const nomeArquivo = arquivo.name.replace(/\.[^.]+$/, '') || arquivo.name;
+    colarImagemStamina(alvo.materia, alvo.tema, nomeArquivo, arquivo);
   }
 });
 

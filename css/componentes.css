@@ -68,12 +68,18 @@
 .st-miniatura.selected{border-color:var(--blue)}
 .st-imagem-palco{flex:1 1 auto;min-width:0;display:flex;align-items:center;justify-content:center;padding:24px;overflow:auto}
 .st-imagem-grande{display:block;max-width:100%;max-height:70vh;object-fit:contain;border-radius:10px}
-.st-add-imagem{min-height:36px;padding:0 14px;font-size:13px}
+.st-imagem-acao{min-height:30px;padding:0 12px;border-radius:7px;border:1px solid #2b3545;background:transparent;color:#aeb9c9;font:500 12px/1 inherit;cursor:pointer}
+.st-imagem-acao:hover{border-color:#44536a;color:#f0f4fa}
+.st-imagem-acao.fechar{color:#7c899c}
+.st-imagem-nome{background:none;border:0;border-bottom:1px dashed transparent;color:var(--ink);font:inherit;font-weight:700;cursor:text;padding:0}
+.st-imagem-nome:hover{border-bottom-color:#44536a}
+.st-imagem-nome-input{font:inherit;font-weight:700;background:#101722;border:1px solid var(--blue);border-radius:6px;color:var(--ink);padding:2px 6px}
 
 
 .st-tree button.st-file-so-icone{justify-content:flex-start;gap:7px}
 .st-tree button.st-file-so-icone .st-file-name{flex:0 0 auto}
-.st-tree button.st-file-so-icone .st-file-name:before{content:'❔'}
+.st-tree button.st-file-so-icone .st-file-name:before{content:'❔';font-size:11px;display:inline-block;width:14px}
+.st-tree button.st-img-slot .st-file-name:before{content:'🖼';font-size:11px;display:inline-block;width:14px}
 .st-tree a.st-file,.st-tree a.st-file:visited{width:100%;border:0;background:transparent;color:#bac5d5;text-align:left;padding:7px 9px 7px 17px;border-radius:8px;font-size:12px;cursor:pointer;display:flex;justify-content:flex-start;gap:6px;box-sizing:border-box;text-decoration:none}
 .st-tree a.st-file:hover{background:#202a39;color:#f0f4fa}
 .st-tree button.st-leaf-folha{padding:8px;border-radius:9px;color:#dce3ed;font-weight:600;font-size:13px;justify-content:flex-start;gap:3px}

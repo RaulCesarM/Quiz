@@ -3,6 +3,7 @@
 // GET  /api/imagem-tema?materia=X&tema=Y         -> lista só dessa pasta
 // GET  /api/imagem-tema?id=123                   -> serve a imagem (bytes), pra usar direto num <img src="...">
 // POST /api/imagem-tema { materia, tema, nome, mime, dados (base64, sem o prefixo "data:...;base64,") } -> cola uma imagem nova
+// PATCH /api/imagem-tema?id=123 { nome }          -> renomeia uma imagem já colada
 // DELETE /api/imagem-tema?id=123                 -> apaga uma imagem colada
 //
 // Imagem colada pelo usuário numa pasta da Stamina (Ctrl+V/arquivo de um card ou print), com nome próprio —
@@ -48,14 +49,24 @@ export default async function handler(req, res) {
         returning id, tema, nome, mime, criada_em`;
       return json(res, 200, { item });
     }
+    if (req.method === 'PATCH') {
+      const { id } = req.query || {};
+      const { nome } = req.body || {};
+      const n = String(nome || '').trim();
+      if (!id) return json(res, 400, { erro: 'Envie o id da imagem.' });
+      if (!n || n.length > 120) return json(res, 400, { erro: 'Envie um nome válido (até 120 caracteres).' });
+      const [item] = await sql`update imagens_tema set nome = ${n} where id = ${Number(id) || 0} returning id, tema, nome, mime, criada_em`;
+      if (!item) return json(res, 404, { erro: 'Imagem não encontrada.' });
+      return json(res, 200, { item });
+    }
     if (req.method === 'DELETE') {
       const { id } = req.query || {};
       if (!id) return json(res, 400, { erro: 'Envie o id da imagem.' });
       await sql`delete from imagens_tema where id = ${Number(id) || 0}`;
       return json(res, 200, { ok: true });
     }
-    res.setHeader('Allow', 'GET, POST, DELETE');
-    return json(res, 405, { erro: 'Use GET, POST ou DELETE.' });
+    res.setHeader('Allow', 'GET, POST, PATCH, DELETE');
+    return json(res, 405, { erro: 'Use GET, POST, PATCH ou DELETE.' });
   } catch (e) {
     return falha(res, e);
   }
