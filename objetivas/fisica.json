@@ -1,6 +1,6 @@
 [
   {
-    "id": "fis-0001",
+    "id": "ofs-0001",
     "tema": "Cinemática escalar: equações do MRU e MRUV",
     "enunciado": "Um veículo em movimento retilíneo uniformemente variado (MRUV) parte do repouso e atinge a velocidade de 20 m/s após 5 segundos, mantendo aceleração constante. Qual é o valor dessa aceleração?",
     "alternativas": [
@@ -21,7 +21,7 @@
     "lote": 1
   },
   {
-    "id": "fis-0002",
+    "id": "ofs-0002",
     "tema": "Vetores",
     "enunciado": "Um veículo se desloca sobre uma via descrevendo uma trajetória em que seu deslocamento pode ser representado por grandezas vetoriais, como velocidade e aceleração. A respeito das grandezas vetoriais, é correto afirmar que:",
     "alternativas": [
@@ -42,7 +42,7 @@
     "lote": 1
   },
   {
-    "id": "fis-0003",
+    "id": "ofs-0003",
     "tema": "Cinemática escalar: conversão de unidades de velocidade",
     "enunciado": "Um veículo trafega a uma velocidade de 72 km/h. Convertendo essa velocidade para metros por segundo (m/s), obtém-se:",
     "alternativas": [
@@ -63,7 +63,7 @@
     "lote": 1
   },
   {
-    "id": "fis-0004",
+    "id": "ofs-0004",
     "tema": "Cinemática escalar: velocidade média",
     "enunciado": "Um motorista percorre uma distância de 240 km em um intervalo de tempo total de 4 horas, incluindo paradas. A velocidade média desenvolvida por esse motorista, considerando o percurso total e o tempo total, foi de:",
     "alternativas": [
@@ -84,7 +84,7 @@
     "lote": 1
   },
   {
-    "id": "fis-0005",
+    "id": "ofs-0005",
     "tema": "Cinemática escalar: frenagem e distância de parada",
     "enunciado": "Em relação à distância de parada de um veículo, é correto afirmar que ela é composta, basicamente, por:",
     "alternativas": [
@@ -105,7 +105,7 @@
     "lote": 1
   },
   {
-    "id": "fis-0006",
+    "id": "ofs-0006",
     "tema": "Movimento relativo",
     "enunciado": "Dois veículos, A e B, trafegam na mesma via, no mesmo sentido, com velocidades constantes de 80 km/h e 60 km/h, respectivamente, em relação ao solo. A velocidade do veículo A em relação ao veículo B é de:",
     "alternativas": [
@@ -126,7 +126,7 @@
     "lote": 1
   },
   {
-    "id": "fis-0007",
+    "id": "ofs-0007",
     "tema": "Gráficos do movimento",
     "enunciado": "Em um gráfico da velocidade em função do tempo (v x t) de um veículo em Movimento Retilíneo Uniformemente Variado (MRUV), é correto afirmar que:",
     "alternativas": [
@@ -147,7 +147,7 @@
     "lote": 1
   },
   {
-    "id": "fis-0008",
+    "id": "ofs-0008",
     "tema": "Queda livre",
     "enunciado": "A respeito da queda livre de um corpo, desprezando-se a resistência do ar, é correto afirmar que:",
     "alternativas": [
@@ -168,7 +168,7 @@
     "lote": 1
   },
   {
-    "id": "fis-0009",
+    "id": "ofs-0009",
     "tema": "Lançamentos",
     "enunciado": "Em relação ao lançamento horizontal de um projétil (desprezada a resistência do ar), é correto afirmar que:",
     "alternativas": [
@@ -189,7 +189,7 @@
     "lote": 1
   },
   {
-    "id": "fis-0010",
+    "id": "ofs-0010",
     "tema": "Movimento circular",
     "enunciado": "Em relação ao Movimento Circular Uniforme (MCU), é correto afirmar que:",
     "alternativas": [
@@ -210,7 +210,7 @@
     "lote": 1
   },
   {
-    "id": "fis-0011",
+    "id": "ofs-0011",
     "tema": "Leis de Newton",
     "enunciado": "Em relação às Leis de Newton, é correto afirmar que a Primeira Lei de Newton (Lei da Inércia) estabelece que:",
     "alternativas": [
@@ -231,7 +231,7 @@
     "lote": 1
   },
   {
-    "id": "fis-0012",
+    "id": "ofs-0012",
     "tema": "Atrito",
     "enunciado": "Em relação à força de atrito, é correto afirmar que:",
     "alternativas": [
@@ -252,7 +252,7 @@
     "lote": 1
   },
   {
-    "id": "fis-0013",
+    "id": "ofs-0013",
     "tema": "Atrito e plano inclinado",
     "enunciado": "Um bloco encontra-se em repouso sobre um plano inclinado, sem deslizar, devido à existência de atrito entre o bloco e a superfície. Nessa situação, é correto afirmar que:",
     "alternativas": [
@@ -273,7 +273,7 @@
     "lote": 1
   },
   {
-    "id": "fis-0014",
+    "id": "ofs-0014",
     "tema": "Quantidade de movimento",
     "enunciado": "Em relação ao conceito de quantidade de movimento (momento linear) de um corpo, é correto afirmar que:",
     "alternativas": [
@@ -294,7 +294,7 @@
     "lote": 1
   },
   {
-    "id": "fis-0015",
+    "id": "ofs-0015",
     "tema": "Colisões",
     "enunciado": "Em relação aos tipos de colisões estudados na Física, é correto afirmar que:",
     "alternativas": [
@@ -315,7 +315,7 @@
     "lote": 1
   },
   {
-    "id": "fis-0016",
+    "id": "ofs-0016",
     "tema": "Energia",
     "enunciado": "Em relação aos conceitos de energia cinética e energia potencial gravitacional, é correto afirmar que:",
     "alternativas": [
@@ -336,7 +336,7 @@
     "lote": 1
   },
   {
-    "id": "fis-0017",
+    "id": "ofs-0017",
     "tema": "Trabalho e potência",
     "enunciado": "Em relação aos conceitos físicos de trabalho e potência, é correto afirmar que:",
     "alternativas": [

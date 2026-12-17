@@ -501,19 +501,29 @@ Verificação final (Passo 4 do pedido):
   `objetivas/transito.json` foi alterado (outros arquivos apareceram como já modificados antes desta
   tarefa começar, sem relação com este trabalho).
 
-## Formato do `id`: exatamente 3 letras minúsculas (dezembro/2026)
+## Ids de `questoes/` e `objetivas/` são UM namespace só (dezembro/2026)
 
-O deploy na Vercel falhou (`node ferramentas/sincronizar.mjs` saiu com código 1) porque dois arquivos novos
-de `objetivas/` usaram prefixo de `id` com só 2 letras: `dh-0001...` (direitos-humanos) e `pp-0001...`
-(processo-penal). O `ferramentas/sincronizar.mjs` valida todo item (de `questoes/` e de `objetivas/`) contra
-`ID_VALIDO = /^[a-z]{3}-\d{4}$/` — **exatamente 3 letras minúsculas**, hífen, 4 dígitos — e se um único item
-falhar, a publicação inteira é abortada (nada é gravado no banco). Corrigido renomeando os ids para `dih-` e
-`ppn-` (prefixos de 3 letras, conferidos contra todos os outros já em uso pra não colidir).
+O deploy na Vercel falhou duas vezes seguidas (`node ferramentas/sincronizar.mjs` saindo com código 1).
 
-**Regra: todo `id` novo, em qualquer `questoes/*.json` ou `objetivas/*.json`, tem que casar com
-`^[a-z]{3}-\d{4}$` — nunca inventar um prefixo de 2 letras (ex.: a sigla de "processo penal" não é "pp",
-tem que virar algo com 3 letras, tipo "ppn"). Antes de gravar ids em massa, rodar esse regex em Python/Node
-contra o próprio arquivo pra pegar o erro ANTES do deploy, não depois.**
+**Primeira causa:** dois arquivos novos de `objetivas/` usaram prefixo de `id` com só 2 letras —
+`dh-0001...` (direitos-humanos) e `pp-0001...` (processo-penal) — e o script exige
+`ID_VALIDO = /^[a-z]{3}-\d{4}$/` (exatamente 3 letras minúsculas). Renomeado pra `dih-`/`ppn-`.
+
+**Segunda causa, mais importante e menos óbvia:** o `ferramentas/sincronizar.mjs` valida TODOS os ids —
+de `questoes/*.json` e de `objetivas/*.json` — contra o MESMO `Set` (`vistos`), na mesma passada, antes de
+gravar qualquer coisa. Ou seja, **o id é um namespace único entre as duas pastas inteiras**, não só dentro
+de cada arquivo. 8 matérias novas de `objetivas/` reusaram o mesmo prefixo que `questoes/<mesma-matéria>.json`
+já usa (conferido em `questoes/indice.json`, campo `prefixo`): `con`, `adm`, `pen`, `eti`, `inf`, `fis`,
+`geo`, `ing` apareciam idênticos nos dois lados (ex.: `con-0001` existia tanto em `questoes/constitucional.json`
+quanto em `objetivas/constitucional.json`), e um único id repetido aborta a publicação inteira. Renomeado só
+o lado `objetivas/` desses 8 arquivos pra prefixos exclusivos: `ocs`, `oad`, `ope`, `oet`, `oin`, `ofs`,
+`oge`, `oig`.
+
+**Regra: antes de escrever ids em massa em `objetivas/*.json`, nunca reusar o `prefixo` que
+`questoes/indice.json` já define pra aquela matéria — e, de forma geral, checar a unicidade do id contra
+TODOS os arquivos de `questoes/` e `objetivas/` juntos (não só dentro do arquivo que você está editando),
+além do formato `^[a-z]{3}-\d{4}$`. Um script que varre as duas pastas numa passada só, comparando contra um
+único `set`, é a forma de pegar isso antes do deploy.**
 
 ## Combinado para depois (ainda não implementado)
 
