@@ -501,6 +501,20 @@ Verificação final (Passo 4 do pedido):
   `objetivas/transito.json` foi alterado (outros arquivos apareceram como já modificados antes desta
   tarefa começar, sem relação com este trabalho).
 
+## Formato do `id`: exatamente 3 letras minúsculas (dezembro/2026)
+
+O deploy na Vercel falhou (`node ferramentas/sincronizar.mjs` saiu com código 1) porque dois arquivos novos
+de `objetivas/` usaram prefixo de `id` com só 2 letras: `dh-0001...` (direitos-humanos) e `pp-0001...`
+(processo-penal). O `ferramentas/sincronizar.mjs` valida todo item (de `questoes/` e de `objetivas/`) contra
+`ID_VALIDO = /^[a-z]{3}-\d{4}$/` — **exatamente 3 letras minúsculas**, hífen, 4 dígitos — e se um único item
+falhar, a publicação inteira é abortada (nada é gravado no banco). Corrigido renomeando os ids para `dih-` e
+`ppn-` (prefixos de 3 letras, conferidos contra todos os outros já em uso pra não colidir).
+
+**Regra: todo `id` novo, em qualquer `questoes/*.json` ou `objetivas/*.json`, tem que casar com
+`^[a-z]{3}-\d{4}$` — nunca inventar um prefixo de 2 letras (ex.: a sigla de "processo penal" não é "pp",
+tem que virar algo com 3 letras, tipo "ppn"). Antes de gravar ids em massa, rodar esse regex em Python/Node
+contra o próprio arquivo pra pegar o erro ANTES do deploy, não depois.**
+
 ## Combinado para depois (ainda não implementado)
 
 - **Olho no CTB:** ícone que abre um modal com o texto do artigo, a explicação e, quando houver, uma imagem. O conteúdo fica salvo uma vez por artigo; as questões apontam para ele pelo campo `ref`. Falta decidir se o modal fica disponível antes de responder (consulta) ou só depois (correção).
