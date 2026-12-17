@@ -265,6 +265,72 @@ Ao separar o `<style>` único em `css/*.css`, dois bugs apareceram que vale lemb
 
 3. **Stamina tem um modo "desktop denso" (`.app.web-density`, dentro de `@media(min-width:851px){ body{overflow-y:auto} ... }` em `css/responsivo.css`) que a Wiki nunca ganhou.** Esse bloco é incondicional (não depende de altura da janela) e redefine, só para `body[data-view=stamina]`: o body volta a rolar normal (`overflow-y:auto`, desfazendo o travamento de altura declarado antes no mesmo arquivo — quem vier depois no CSS vence), `.app.web-density` ganha `max-width:1760px` e `padding:10px 28px 14px` (bem diferente do genérico `padding:18px 28px 28px` usado por qualquer outra página), e `.st-sidebar` vira `position:sticky;top:64px;max-height:calc(100vh - 106px);overflow-y:auto` — ou seja, o "scroll só dentro da pasta, com rodapé sempre visível" da Stamina não vem do travamento de altura (`overflow:hidden` no body), vem desse modo denso com sidebar sticky. Como a Wiki ficou de fora desse bloco, ela tinha medidas diferentes (padding-top 18 em vez de 10, sem o `margin-top:-10px` do `.st-layout` que compensa o título da página) e dependia só do travamento de altura — por isso espaçamento e alinhamento com a Stamina ficavam sempre um pouco diferentes. Correção: adicionar, no mesmo bloco incondicional, as mesmas regras para `body[data-view=wiki]` (body, `.app.web-density`, `#v-wiki>.pag`, `.st-layout` com o `margin-top:-10px`, `.st-sidebar`, `.st-main`) — pulando só o que é exclusivo da UI de pergunta/resposta da Stamina (`.st-question`, `.exp2`, `.st-progress`, `.sel2` etc., que a Wiki não tem). **Regra geral: qualquer seletor novo em `body[data-view=stamina] ...` dentro de `css/responsivo.css` que não seja sobre pergunta/resposta precisa do par `body[data-view=wiki] ...` idêntico (trocando só o id do contêiner, `#v-stamina`→`#v-wiki`) — e vice-versa — ou as duas páginas voltam a desalinhar.**
 
+## Imagens coladas nas pastas da Stamina (dezembro/2026) — lições de design iterativo
+
+Recurso: cada pasta-folha da Stamina pode ter imagens coladas pelo usuário (prints, flashcards), guardadas
+em `imagens_tema` (`db/schema.sql`) via `api/imagem-tema.js` (GET/POST/PATCH/DELETE). O design passou por
+várias voltas até assentar, e cada uma corrigiu uma suposição errada; vale registrar para não repetir:
+
+1. **Existiu uma Wiki antes disso, foi removida por completo.** A primeira tentativa foi um conteúdo
+   explicativo estático (`WIKI_CONTEUDO`/`wikiExp()`, uma aba própria `#wiki`) — o usuário achou as
+   explicações e os cards ruins e pediu pra trocar tudo por imagem colada pelo usuário, depois pediu pra
+   tirar a Wiki inteira (aba, rota, código, CSS `.wiki-*`) e mover a ideia de imagem para dentro da própria
+   árvore da Stamina. **Se o pedido for "adicionar imagem/anexo numa pasta existente", considere direto
+   fazer isso dentro da estrutura que já existe (Stamina) em vez de criar uma seção paralela nova.**
+
+2. **Arquivo (imagem ou pergunta) só existe na pasta-folha — nunca num nó-grupo.** Uma pasta com
+   subpastas (`n.filhos.length > 0`) não tem "a pergunta dela"; só a folha tem uma sequência única de
+   perguntas pra uma imagem fazer sentido "no lugar". Por isso `ST_IMGS_POR_NO`/o botão de colar só
+   existem quando `ehFolha = !(n.filhos||[]).length`. Um bug real: o código inicial anexava imagem em
+   qualquer nó, inclusive grupos como "Crase" (que tem subpastas) — só foi pego porque o usuário apontou
+   a imagem aparecendo numa pasta errada no screenshot.
+
+3. **Toda pasta-folha deve ficar sempre "abrível"** (nunca colapsar num botão único de treino direto),
+   porque até uma folha com uma única pergunta pode ganhar uma imagem a qualquer momento — e o controle
+   de colar/ver imagem precisa estar sempre alcançável. A otimização antiga de "colapsar pasta-folha com
+   1 pergunta num botão só" teve que ser removida de vez.
+
+4. **Imagem e pergunta são dois componentes de verdade, nunca um substituindo o outro no mesmo slot.**
+   Primeira tentativa: abrir uma imagem trocava o conteúdo de `.st-main` (a pergunta sumia). Pareceu
+   razoável mas o usuário rejeitou com força — o motivo real é que, se os dois dividem o mesmo `corpo`,
+   qualquer re-render (responder, trocar de pergunta) também precisa lembrar de preservar/revalidar o
+   estado da imagem, e qualquer lugar que mexa num mexe sem querer no outro. Projeto final: `corpo`
+   **sempre** reflete o treino; a imagem é um componente à parte (`imagemOverlay()`), cujo estado
+   (`ST_IMG_PASTA`) e botões (colar/apagar/fechar/renomear) nunca aparecem misturados com a UI de treino.
+   **Regra geral ao adicionar um "segundo modo de visualização" a uma tela existente: não torne isso um
+   `if/else` dentro do mesmo bloco de render — isole em sua própria função/estado, e remova desse bloco
+   qualquer controle exclusivo do outro modo (o bug mais repetido aqui foi deixar um botão da imagem
+   dentro do cabeçalho do treino, ou os seletores de matéria/tema visíveis junto da galeria).**
+
+5. **"Página inteira" pode significar `.st-main`, não o viewport.** Pedido "a própria página vira um
+   visualizador de imagem" foi implementado primeiro como `position:fixed;inset:0` (cobrindo até a árvore
+   de pastas e o topo) — errado; o usuário quis dizer só a área de conteúdo onde as perguntas aparecem.
+   **Ao ouvir "tela cheia"/"página inteira" num app com sidebar fixa, perguntar (ou inferir pelo contexto)
+   se é o viewport todo ou só a área de conteúdo principal, antes de usar `position:fixed`.**
+
+6. **Qualquer estado de "pasta atual" (treino, imagem, dropdown, árvore) tem que ser uma referência só.**
+   Bug real: `ST_IMG_PASTA` era setado sem nunca tocar `ST.materia`/`ST.tema` — dava pra abrir a galeria de
+   uma pasta de Português enquanto o dropdown/árvore ainda mostravam Trânsito (resto de uma navegação
+   anterior). Corrigido fazendo o clique no ícone de imagem chamar `abrirStamina(materia, tema)` primeiro
+   (só se a pasta for diferente da atual, pra não resetar a rodada à toa) e só depois abrir
+   `ST_IMG_PASTA`. **Regra geral: quando uma tela tem mais de um controle de navegação apontando pro
+   "mesmo lugar" (aqui: árvore, dropdown, estado do componente de imagem), qualquer ação que mude um
+   precisa sincronizar todos — nunca ter dois estados "de pasta atual" independentes.**
+
+7. **Minimalismo pedido explicitamente, mais de uma vez.** Depois de pronto, o usuário pediu primeiro pra
+   tirar o ícone de imagem (texto "+ colar imagem" e nome do arquivo) e usar só contagem no mesmo padrão
+   do contador de perguntas (`.st-file-so-icone`, ícone `❔`) — depois voltou atrás e pediu um ícone
+   diferente só pra imagem (ficou `🖼`, mesmo tamanho/estilo do `❔`). E os botões de ação da galeria
+   ("Colar imagem"/"Fechar"), inicialmente em laranja/azul cheios com emoji, foram trocados por botões
+   discretos (`.st-imagem-acao`: borda fina cinza, fundo transparente, sem emoji) depois de reclamação
+   direta ("parece coisa de homem das cavernas"). **Nessa base, prefira sempre o visual mais discreto
+   (cores neutras, sem emoji nos botões de ação, ícones pequenos) e só destaque com cor quando pedido.**
+
+8. **Nome de arquivo colado: nunca perguntar com `prompt()` se dá pra usar um padrão razoável.** Primeira
+   versão pedia o nome com `prompt()` antes de colar; trocado para usar o nome do próprio arquivo
+   (`arquivo.name` sem extensão) automaticamente, com rename inline depois (clicar no nome mostra um
+   `<input>` no lugar, salva no blur/Enter, `Escape` cancela — sem modal, sem prompt).
+
 ## Combinado para depois (ainda não implementado)
 
 - **Olho no CTB:** ícone que abre um modal com o texto do artigo, a explicação e, quando houver, uma imagem. O conteúdo fica salvo uma vez por artigo; as questões apontam para ele pelo campo `ref`. Falta decidir se o modal fica disponível antes de responder (consulta) ou só depois (correção).
