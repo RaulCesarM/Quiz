@@ -1684,7 +1684,10 @@ function renderStTree() {
         // quando o usuário clica no nome do arquivo.
         const ehFolha = !(n.filhos || []).length;
         const imagensNo = ehFolha ? (ST_IMGS_POR_NO.get(n.id) || []) : [];
-        const imagensHtml = imagensNo.map(im => '<button type="button" class="st-file st-file-imagem' + (ST_IMG && ST_IMG.id === im.id ? ' selected' : '') + '" data-st-img-id="' + esc(im.id) + '" data-st-img-nome="' + esc(im.nome) + '" title="Ver esta imagem"><span class="st-file-name">🖼️ ' + esc(im.nome) + '</span></button>').join('');
+        // Ícone único e fixo de imagem por pasta-folha (nunca some, nunca vira "+"): clico nele — se já
+        // tem imagem, mostra ela; se não tem nenhuma ainda, abre o seletor de arquivo pra colar a primeira.
+        const imagemRecente = imagensNo.length ? imagensNo[imagensNo.length - 1] : null;
+        const imagensHtml = ehFolha ? ('<button type="button" class="st-file st-img-slot' + (ST_IMG && imagemRecente && ST_IMG.id === imagemRecente.id ? ' selected' : '') + '" data-st-materia="' + esc(m.slug) + '" data-st-colar-tema="' + esc(n.id) + '"' + (imagemRecente ? ' data-st-img-id="' + esc(imagemRecente.id) + '" data-st-img-nome="' + esc(imagemRecente.nome) + '"' : '') + ' title="' + (imagemRecente ? 'Ver imagem' : 'Colar uma imagem nesta pasta') + '"><span class="st-file-name">🖼️</span>' + (imagensNo.length ? '<small class="st-count">' + imagensNo.length + '</small>' : '') + '</button>') : '';
         // Pasta-folha (sem subpastas): sempre abre como pasta normal (nunca vira um botão único direto),
         // pra sempre deixar à mostra o "+ colar imagem nesta pasta" — toda folha pode receber imagem a
         // qualquer momento, então ela precisa estar sempre abrível, mesmo com um único grupo de perguntas.
@@ -1701,8 +1704,8 @@ function renderStTree() {
         const completo = total > 0 && diretos.every(temaCompleto) && (n.filhos || []).every(completoNo);
         const selecionado = noTaxPorId(m.slug, ST.tema);
         const open = ST.materia === m.slug && ((ST.tema === 'todos' && !prefix.length) || diretos.some(t => t.tema === ST.tema) || ST.tema === n.id || (selecionado && path.every((nome, i) => selecionado.caminho[i] === nome)) || (ST_IMG && imagensNo.some(im => im.id === ST_IMG.id)));
-        const colarBotao = ehFolha ? '<button type="button" class="st-colar-imagem" data-st-colar-materia="' + esc(m.slug) + '" data-st-colar-tema="' + esc(n.id) + '">+ colar imagem nesta pasta</button>' : '';
-        return htmlPasta({ chave: m.slug + ':' + n.id, nome: n.nome, aberto: open, completo, resumoHtml: '<button type="button" class="st-count-action" data-st-train data-st-materia="' + esc(m.slug) + '" data-st-tema="' + esc(n.id) + '" aria-label="Treinar ' + esc(n.nome) + '">' + total + ' questões</button>', corpoHtml: imagensHtml + colarBotao + arquivos + filhos });
+
+        return htmlPasta({ chave: m.slug + ':' + n.id, nome: n.nome, aberto: open, completo, resumoHtml: '<button type="button" class="st-count-action" data-st-train data-st-materia="' + esc(m.slug) + '" data-st-tema="' + esc(n.id) + '" aria-label="Treinar ' + esc(n.nome) + '">' + total + ' questões</button>', corpoHtml: imagensHtml + arquivos + filhos });
       };
       const contar = n => {
         const nomes = new Set(temasDiretosTaxonomia(n));
@@ -1862,10 +1865,14 @@ function renderStamina(foco) {
     corpo = `<article class="oq st-question" data-id="${esc(q.id)}"><div class="st-prompt"><span class="st-tag">${tag}</span>${barra}<p class="en" id="st-en" tabindex="-1">${esc(q.enunciado)}</p><div class="alts" role="group" aria-label="Alternativas">${alts}</div>${r ? '' : '<p class="nota st-instruction">Toque na alternativa. A correção aparece na hora. No teclado: A a D e Enter.</p>'}</div><div class="st-feedback" aria-live="polite">${r ? depois : ''}</div></article>`;
   }
   const seq = sequencia();
+  // Ícone de "adicionar imagem" sempre na página (não na árvore): só faz sentido numa pasta-folha
+  // específica já selecionada (nunca em "todos os temas", "todas as matérias", "meus erros" etc.).
+  const podeColarAqui = ST.materia !== 'todas' && !['todos', 'erros', 'naocurti'].includes(ST.tema);
+  const addImagemBtn = podeColarAqui ? `<button type="button" class="btn cinza st-add-imagem" data-st-add-imagem data-st-materia="${esc(ST.materia)}" data-st-colar-tema="${esc(ST.tema)}" title="Adicionar imagem a este tema">🖼️➕ Adicionar imagem</button>` : '';
   el.innerHTML = bandaSt('stamina') + `<div class="pag">${menuMaterias}<div class="st-layout">
     <aside class="st-sidebar"><h2>Matérias e pastas</h2><p class="hint">Escolha um tema para começar a treinar.</p><div class="st-tree">${renderStTree()}</div></aside>
     <input type="file" accept="image/png,image/jpeg,image/webp,image/gif" id="st-colar-arquivo-input" hidden>
-    <main class="st-main"><div class="roadmap-head st-head"><div><span class="eyebrow">STAMINA DIÁRIA</span><h1 style="font-size:25px;margin-top:4px">Treino rápido</h1></div><span class="pill">${seq ? plural(seq, 'dia seguido', 'dias seguidos') : 'meta de 10 por dia'}</span></div>
+    <main class="st-main"><div class="roadmap-head st-head"><div><span class="eyebrow">STAMINA DIÁRIA</span><h1 style="font-size:25px;margin-top:4px">Treino rápido</h1></div><div style="display:flex;align-items:center;gap:10px">${addImagemBtn}<span class="pill">${seq ? plural(seq, 'dia seguido', 'dias seguidos') : 'meta de 10 por dia'}</span></div></div>
     <div class="passos st-progress" role="img" aria-label="Meta de hoje: ${Math.min(hn, META_STAMINA)} de ${META_STAMINA}">${passos}</div>
     <div class="st-meta st-summary"><span>${meta}</span><span>${sessao}</span></div>
     <div class="sel2 st-filters">${selM}${selT}</div>${tempo}
@@ -1904,8 +1911,10 @@ function proximaSt() {
 $('v-stamina').addEventListener('click', async ev => {
   const materiaNav = ev.target.closest('[data-st-subject]');
   if (materiaNav) { abrirStamina(materiaNav.dataset.stSubject, 'todos'); return; }
-  const colarBtn = ev.target.closest('[data-st-colar-materia]');
-  if (colarBtn) { ev.preventDefault(); ST_COLAR_ALVO = { materia: colarBtn.dataset.stColarMateria, tema: colarBtn.dataset.stColarTema }; const inp = $('st-colar-arquivo-input'); if (inp) inp.click(); return; }
+  // Botão "Adicionar imagem" fica só na página (.st-main), nunca na árvore — a árvore só mostra/abre.
+  const addImgBtn = ev.target.closest('[data-st-add-imagem]');
+  if (addImgBtn) { ev.preventDefault(); ST_COLAR_ALVO = { materia: addImgBtn.dataset.stMateria, tema: addImgBtn.dataset.stColarTema }; const inp = $('st-colar-arquivo-input'); if (inp) inp.click(); return; }
+  // Ícone de imagem na árvore: clico — se a pasta já tem imagem, mostra ela; se não tem nenhuma, não faz nada.
   const imgBtn = ev.target.closest('[data-st-img-id]:not([data-acao])');
   if (imgBtn) { ev.preventDefault(); ST_IMG = { id: imgBtn.dataset.stImgId, nome: imgBtn.dataset.stImgNome }; renderStamina(); return; }
   const fecharImg = ev.target.closest('[data-acao="fechar-imagem"]');

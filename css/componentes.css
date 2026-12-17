@@ -62,6 +62,10 @@
 .st-imagem-head b{font-size:16px;color:var(--ink)}
 .st-imagem-head .acts{display:flex;gap:8px;flex-wrap:wrap}
 .st-imagem-aberta img{display:block;width:100%;height:auto;border-radius:10px;border:1px solid var(--rule)}
+.st-add-imagem{min-height:36px;padding:0 14px;font-size:13px}
+.st-tree button.st-img-slot{flex:0 0 auto;width:auto;padding:5px 9px}
+.st-tree button.st-img-slot .st-file-name{margin-right:0}
+
 
 .st-tree button.st-file-so-icone{justify-content:flex-start;gap:7px}
 .st-tree button.st-file-so-icone .st-file-name{flex:0 0 auto}
