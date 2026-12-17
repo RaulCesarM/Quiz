@@ -1974,8 +1974,14 @@ function renderStamina(foco) {
   // único jeito de abrir uma pasta é por este dropdown de Tema, então o ícone de imagem precisa de uma
   // segunda porta de entrada aqui, não só na árvore. Só aparece quando a pasta atual é uma pasta-folha
   // de verdade (não "todos"/"erros"/"não curti"/"todas" nem uma pasta-grupo com subpastas).
-  const pastaFolhaAtual = pastaSelecionada && !(pastaSelecionada.filhos || []).length ? pastaSelecionada : null;
-  const botaoImagens = pastaFolhaAtual ? `<button type="button" class="st-imagem-atalho" data-st-abrir-imagens data-st-materia="${esc(ST.materia)}" data-st-colar-tema="${esc(pastaFolhaAtual.id)}" data-st-pasta-nome="${esc(pastaFolhaAtual.nome)}">Imagens${(ST_IMGS_POR_NO.get(pastaFolhaAtual.id) || []).length ? ` (${(ST_IMGS_POR_NO.get(pastaFolhaAtual.id) || []).length})` : ''}</button>` : '';
+  // Em "Todos os temas"/"Meus erros"/"Não curti" o dropdown não aponta pra uma pasta específica, mas
+  // CADA pergunta ainda pertence a uma (a etiqueta laranja acima do enunciado mostra qual) — então o
+  // botão segue a pergunta que está na tela agora, não só o dropdown; sem pergunta na tela (ex. "Rodada
+  // completa"), cai de volta pro que o dropdown tiver selecionado.
+  const pastaDaQuestaoAtual = q ? noTaxPorTema(q.materia, q.tema) : null;
+  const pastaFolhaAtual = pastaDaQuestaoAtual && !(pastaDaQuestaoAtual.filhos || []).length ? pastaDaQuestaoAtual
+    : (pastaSelecionada && !(pastaSelecionada.filhos || []).length ? pastaSelecionada : null);
+  const botaoImagens = pastaFolhaAtual ? `<button type="button" class="st-imagem-atalho" data-st-abrir-imagens data-st-manter-rodada data-st-materia="${esc(pastaDaQuestaoAtual ? q.materia : ST.materia)}" data-st-colar-tema="${esc(pastaFolhaAtual.id)}" data-st-pasta-nome="${esc(pastaFolhaAtual.nome)}">Imagens${(ST_IMGS_POR_NO.get(pastaFolhaAtual.id) || []).length ? ` (${(ST_IMGS_POR_NO.get(pastaFolhaAtual.id) || []).length})` : ''}</button>` : '';
   const menuMaterias = `<nav class="st-subject-nav" aria-label="Matérias da Stamina">${ms.map(s => `<button type="button" data-st-subject="${esc(s)}" aria-current="${ST.materia === s ? 'page' : 'false'}">${esc(curto(s))}</button>`).join('')}</nav>`;
   const tempo = `<label class="chk-mini st-timer"><input type="checkbox" id="st-tempo"${TEMPO_LIGADO ? ' checked' : ''}> 20 segundos por pergunta (sem resposta, pula)</label>`;
   // A imagem NUNCA substitui o treino: são dois componentes separados. O treino (corpo) sempre
@@ -2062,7 +2068,8 @@ $('v-stamina').addEventListener('click', async ev => {
   if (abrirImgBtn) {
     ev.preventDefault();
     const materia = abrirImgBtn.dataset.stMateria, tema = abrirImgBtn.dataset.stColarTema, nome = abrirImgBtn.dataset.stPastaNome;
-    if (ST.materia !== materia || ST.tema !== tema) await abrirStamina(materia, tema);
+    if (!('stManterRodada' in abrirImgBtn.dataset) && (ST.materia !== materia || ST.tema !== tema)) await abrirStamina(materia, tema);
+    else if (ST_IMGS_MATERIA_CARREGADA !== materia) await carregarImagensStamina(materia);
     ST_IMG_PASTA = { materia, tema, nome, selecionadoId: null };
     renderStamina();
     return;
