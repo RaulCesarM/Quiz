@@ -602,3 +602,63 @@ aqui.
 - **Português por texto-base:** textos com 8 a 12 itens, em painel recolhível, com destaque do trecho citado.
 - **Raciocínio lógico e Física com números sorteados:** modelos em que o site sorteia os valores e calcula o gabarito.
 - **PWA offline:** manifesto e service worker para instalar na tela inicial e estudar sem internet.
+
+## Rodada 3 — continuação da varredura artigo-por-artigo (honesta, PARCIAL)
+
+Pedido do usuário: percorrer **todos os 321 artigos vigentes** (não só os 11 de listas longas de incisos já
+tratados na rodada 2: 162, 179, 181, 230, 302, 303, 306, 308, 309), um por um, avaliando se cada um tem mais
+de um sub-assunto testável, respeitando teto de 10 questões/artigo, com persistência a cada ~10 itens novos.
+
+**O que foi feito nesta sessão (muito aquém do pedido completo — registrado para não fingir conclusão):**
+
+- Confirmado o estado inicial: `objetivas/transito.json` tinha 500 itens (`otr-0001`..`otr-0500`), cobrindo
+  314 números de artigo citados explicitamente no enunciado (os ~7 restantes dos 321 "vigentes" citados no
+  pedido são artigos cujo texto é referenciado sem o padrão regex `art\.?\s*\d+`, não uma lacuna real).
+- Verificado por busca na web que o **art. 56 do CTB é VETADO** (assim como o 56-A) — não é um artigo
+  vigente faltando questão, é um artigo sem texto em vigor, corretamente fora do escopo.
+- Revisado em profundidade o **art. 29** (regras gerais de circulação e conduta, caput + 12 incisos + 2
+  parágrafos), que tinha só 2 questões (incisos IV e VII) apesar de ser um dos artigos com mais sub-temas
+  distintos do capítulo III. Adicionadas 3 questões novas, cada uma sobre um sub-assunto ainda não coberto:
+  - `otr-0501` (tema `ctb-preferencia`): inciso III — preferência em cruzamento não sinalizado (rotatória
+    vs. regra da direita).
+  - `otr-0502` (tema `ctb-seguranca-pedestres`): §2º — hierarquia de responsabilidade pela segurança
+    (maior porte protege o menor, motorizado protege o não motorizado, todos protegem o pedestre).
+  - `otr-0503` (tema `ctb-via-pista-faixa`): inciso V — uso de acostamento/calçada restrito a emergência
+    ou acesso imediato a imóvel/vaga.
+  Art. 29 ficou com 5 questões no total — ainda abaixo do teto de 10, mas cobrindo agora os sub-assuntos
+  mais citados em prova desse artigo.
+- Spot-check (não revisão completa) de mais alguns artigos citados no pedido como exemplo (47, 58, 65, 92,
+  136, 148, 169): cada um já tem 1 a 3 questões cobrindo seu(s) assunto(s) principal(is) e, pela leitura do
+  texto de cada um, não pareceu haver sub-assunto relevante extra óbvio para adicionar sem forçar
+  quantidade — mas isso foi uma checagem pontual, não uma varredura artigo a artigo como o pedido exige.
+
+**O que NÃO foi feito (a esmagadora maioria da tarefa continua em aberto):**
+
+- Dos 321 artigos vigentes, **apenas o art. 29 recebeu revisão de verdade com decisão "precisa reforço,
+  aqui estão as questões"**. Os outros ~320 artigos (incluindo os 314 que já apareceram no regex de
+  cobertura) **não foram revisados um a um nesta sessão** — nem mesmo os 11 já tratados na rodada 2 foram
+  reconferidos quanto ao teto de 10.
+- Não foi percorrida nenhuma lista sistemática capítulo a capítulo (ex.: capítulo I a III já citados aqui,
+  capítulos de infrações gravíssimas 162-168, 173-175 etc.) decidindo artigo por artigo "precisa de reforço
+  ou não".
+- **Para a próxima rodada continuar exatamente daqui:** comece pelo capítulo III (normas gerais de
+  circulação, arts. 26 a 67), que é rico em sub-assuntos e tem vários artigos ainda só com 1 questão (ex.:
+  arts. 47, 58, 61, 65 — conferir cada um com o texto oficial do Planalto antes de decidir se precisa de
+  reforço), depois avance capítulo a capítulo até o XX. Mantenha o padrão de persistir a cada ~10 itens
+  novos.
+
+## Totais após esta sessão
+
+- Itens novos: **3** (`otr-0501` a `otr-0503`).
+- Novo total do arquivo: **503** itens.
+- Artigos efetivamente revisados nesta rodada (decisão tomada, com ou sem reforço): **1** (art. 29).
+- Artigos que ganharam questão extra: **1** (art. 29, +3 questões).
+- Tarefa **NÃO está completa** — muito longe disso. Precisa de várias rodadas futuras para cobrir os 321
+  artigos de verdade, artigo por artigo.
+
+Validação rodada nesta sessão (igual à rodada anterior): unicidade de id (arquivo + namespace global
+`questoes/`+`objetivas/`), tema batendo com nó real da `TAXONOMIA_CTB`, build isolado
+(`node ferramentas/montar-site.mjs` em cópia em `/tmp`) sem erro, `git diff --stat` mostrando só
+`objetivas/transito.json` alterado nesta etapa (o SKILL.md também muda, nesta mesma rodada, para
+documentar), e as regras de formato (id/alternativas/gabarito/explicação) rodadas contra todos os 503
+itens do arquivo — 0 problemas.
