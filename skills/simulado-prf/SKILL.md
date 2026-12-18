@@ -525,6 +525,75 @@ TODOS os arquivos de `questoes/` e `objetivas/` juntos (não só dentro do arqui
 além do formato `^[a-z]{3}-\d{4}$`. Um script que varre as duas pastas numa passada só, comparando contra um
 único `set`, é a forma de pegar isso antes do deploy.**
 
+## Mais de 1 questão por artigo do CTB em transito.json (dezembro/2026, continuação)
+
+Depois da leva "1 questão por artigo" (seção acima, 97 → 480 itens), o usuário pediu mais uma rodada:
+*"todos os artigos, pois os artigos podem ter mais de um assunto, pode-se elaborar várias questões por
+assunto quando possível, se limitando a 10 [por artigo], só que escreva (persista no arquivo) a cada 10
+perguntas"*.
+
+**Nesta sessão foram criados 20 itens novos** (`otr-0481` a `otr-0500`, `lote: 3`), gravados em 2 lotes de
+10 (persistência real em disco a cada lote, lendo e reescrevendo `objetivas/transito.json` — não ficou
+nada só em memória). `480 → 500` itens.
+
+Escopo coberto nesta rodada (não é exaustivo — ver "Limitação" abaixo):
+
+- **Confirmação de que os ~341 artigos continuam 100% cobertos** (nenhum artigo "perdeu" a única questão
+  que tinha): rodado o mesmo script de varredura por regex `art(?:igo)?s?\.?\s*(\d{1,3})` da rodada
+  anterior sobre `enunciado`/`explicacao.texto`/`explicacao.dica`; os únicos dois "faltando" apontados pela
+  regex (arts. 164 e 172) são falso-positivo confirmado por grep manual (citados só dentro de "arts. 163 e
+  164" / "arts. 171 e 172", onde a regex global pega o primeiro número da combinação duas vezes, mas o
+  segundo número aparece como match isolado também — ambos já têm questão própria).
+- **Sub-assuntos adicionais** cobertos, com a lista de incisos/parágrafos já citados no arquivo checada por
+  grep antes de escrever cada item novo (pra não duplicar cobertura):
+  - **Art. 162** (dirigir sem habilitação adequada): incisos III (categoria errada), VI (sem
+    lentes/prótese/aparelho exigido na CNH) e VII (sem curso especializado) — o I (sem CNH/PPD/ACC) e a
+    combinação II+V (cassada/suspensa/vencida) já estavam cobertos.
+  - **Art. 181** (estacionar): incisos V (pista de rodovia/via de trânsito rápido ou local proibido por
+    sinalização) e XIX (vaga de transporte escolar) — I, VIII e XX já cobertos.
+  - **Art. 230** (conduzir em desacordo): incisos II (passageiro na carroceria), III (anti-radar), IV
+    (sem nenhuma placa), XV (propaganda no para-brisa/vidros), XVI (vidro com película/adesivo que
+    prejudica visibilidade) e XXIII (jornada de motorista profissional, art. 67-C) — XIX e XX já cobertos.
+  - **Art. 179** (reparo na via): inciso II (demais vias, leve) — o I (rodovia/via rápida, grave) já
+    estava coberto.
+  - **Arts. 302, 303, 306 e 308** (crimes): causas de aumento de pena do homicídio/lesão culposos
+    (art. 302, §1º, II e III; art. 303, §2º), a forma qualificada por álcool/droga (art. 302, §3º; art.
+    303, §2º), o modo de constatação da capacidade psicomotora alterada (art. 306, §1º) e o resultado
+    morte do racha (art. 308, §2º) — os caputs desses artigos já estavam cobertos.
+  - **Art. 309** (dirigir sem habilitação gerando perigo de dano): questão nova diferenciando o crime
+    (exige risco concreto) da infração administrativa do art. 162, I (não exige).
+
+Texto de todos os dispositivos novos pesquisado via `WebFetch` em planalto.gov.br/ccivil_03/leis/l9503.htm
+(mesma restrição da rodada anterior: a ferramenta recusa reprodução literal longa, só paráfrase técnica
+preservando número/prazo/percentual; `curl` direto é bloqueado pelo agent-proxy).
+
+Verificação feita (replicando o método da rodada anterior):
+
+1. **Unicidade de id**: dentro do arquivo (500 itens, 500 ids distintos) e no namespace global de
+   `questoes/*.json` + `objetivas/*.json` juntos (2.310 ids no total, 0 duplicados).
+2. **Tema**: script Node que extrai `TAXONOMIA_CTB` de `index.html` e confirma, para os 500 itens, que o
+   `tema` bate com um nó-folha real (usando `temas[0]` quando o nó tem `temas`, senão o `id` do nó) — 0
+   itens fora da árvore.
+3. **Build isolado** (`cp -r` para `/tmp`, `node ferramentas/montar-site.mjs`) rodou sem erro.
+4. **`git diff --stat`** mostrou só `objetivas/transito.json` alterado (2 inserções/1 remoção — só o
+   array sendo reescrito; nenhum outro arquivo do repositório tocado por esta tarefa).
+5. **Validação de formato** rodada contra TODOS os 500 itens do arquivo (não só os novos): id no formato
+   `^[a-z]{3}-\d{4}$` com prefixo `otr`, 3 a 5 alternativas distintas e não vazias, gabarito dentro do
+   intervalo, `explicacao.texto`/`explicacao.dica` não vazios, `explicacao.exemplos` com exatamente 2
+   strings não vazias — tudo passou.
+
+**Limitação desta sessão (importante, para quem for continuar):** o pedido original é "todos os artigos,
+limite de 10 por artigo" — isto é, em tese cada um dos 321 artigos vigentes poderia ganhar mais perguntas,
+até o teto de 10. Nesta sessão só 11 artigos (162, 165→indiretamente via crimes, 179, 181, 230, 302, 303,
+306, 308, 309 — e o 165 não recebeu item novo) receberam reforço, escolhidos por serem os que têm mais
+sub-assuntos testáveis (listas longas de incisos ou parágrafos com penas diferentes) — não foi uma
+varredura exaustiva dos 321 artigos perguntando "este tem mais de um assunto?" um por um. Ou seja, **ainda
+há bastante espaço dentro do limite de 10/artigo que não foi usado** — a maioria dos 321 artigos continua
+com só 1 questão. Quem continuar deve: (a) rodar de novo o script de cobertura por artigo (regex +
+checagem manual) contado por artigo (não só "tem pelo menos 1"), (b) escolher os próximos artigos com mais
+incisos/parágrafos ainda não explorados, (c) manter o lote de 10 com persistência a cada lote, como feito
+aqui.
+
 ## Combinado para depois (ainda não implementado)
 
 - **Olho no CTB:** ícone que abre um modal com o texto do artigo, a explicação e, quando houver, uma imagem. O conteúdo fica salvo uma vez por artigo; as questões apontam para ele pelo campo `ref`. Falta decidir se o modal fica disponível antes de responder (consulta) ou só depois (correção).
