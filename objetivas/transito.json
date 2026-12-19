@@ -10561,5 +10561,530 @@
       "dica": "Acostamento e calçada: só emergência ou acesso imediato a imóvel/vaga, nunca para 'furar fila' de trânsito."
     },
     "lote": 4
+  },
+  {
+    "id": "otr-0504",
+    "tema": "ctb-cap1",
+    "enunciado": "O art. 1º, §1º, do CTB define \"trânsito\" como a utilização das vias por pessoas, veículos e animais, isolados ou em grupos, para fins de:",
+    "alternativas": [
+      "circulação, parada, estacionamento e operação de carga ou descarga.",
+      "apenas circulação de veículos automotores licenciados.",
+      "exclusivamente o deslocamento de pedestres em vias urbanas.",
+      "fiscalização de tributos sobre veículos."
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "O §1º do art. 1º traz o conceito legal de trânsito: é a utilização das vias por pessoas, veículos e animais, isolados ou em grupos, para fins de circulação, parada, estacionamento e operação de carga ou descarga. Esse conceito é amplo: inclui tanto o deslocamento quanto a parada/estacionamento e a carga/descarga, e não se restringe a veículos automotores nem a pedestres.",
+      "exemplos": [
+        "Um caminhão parado na via descarregando mercadoria está, para o CTB, em situação de trânsito.",
+        "Um grupo de ciclistas circulando por uma via também se enquadra no conceito legal de trânsito."
+      ],
+      "dica": "Trânsito (art. 1º, §1º) = uso da via por pessoas/veículos/animais para circular, parar, estacionar OU carga/descarga."
+    },
+    "lote": 4
+  },
+  {
+    "id": "otr-0505",
+    "tema": "ctb-cap1",
+    "enunciado": "Conforme o art. 1º, §2º, do CTB, o trânsito, em condições seguras, é um direito de todos e dever dos órgãos e entidades componentes do Sistema Nacional de Trânsito, aos quais cabe, no âmbito das respectivas competências:",
+    "alternativas": [
+      "adotar medidas para assegurar esse direito.",
+      "apenas fiscalizar e aplicar multas.",
+      "repassar a responsabilidade exclusivamente aos municípios.",
+      "garantir o direito somente nas rodovias federais."
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "O §2º do art. 1º consagra o trânsito seguro como direito de todos e dever do Poder Público, cabendo a cada órgão do Sistema Nacional de Trânsito, dentro de sua competência, adotar as medidas necessárias para assegurar esse direito (sinalização, fiscalização, engenharia de tráfego, educação, etc.) — não se resume a fiscalizar/multar, nem é dever só de um ente específico.",
+      "exemplos": [
+        "Um órgão municipal que instala sinalização adequada numa via perigosa está cumprindo esse dever legal.",
+        "A falta de manutenção de um semáforo que gera acidentes pode configurar descumprimento desse dever."
+      ],
+      "dica": "Trânsito seguro = direito de todos e dever de CADA órgão do SNT, dentro da sua competência — não só fiscalizar."
+    },
+    "lote": 4
+  },
+  {
+    "id": "otr-0506",
+    "tema": "ctb-cap1",
+    "enunciado": "De acordo com o art. 2º, caput, do CTB, são consideradas vias terrestres urbanas e rurais, para os efeitos do Código:",
+    "alternativas": [
+      "as ruas, as avenidas, os logradouros, os caminhos, as passagens, as estradas e as rodovias, que terão seu uso regulamentado pelo órgão ou entidade com circunscrição sobre elas.",
+      "somente as rodovias federais pavimentadas.",
+      "apenas vias localizadas dentro do perímetro urbano dos municípios.",
+      "exclusivamente as vias sinalizadas pelo órgão de trânsito."
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "O caput do art. 2º relaciona, de forma ampla, o que conta como via terrestre urbana e rural para o CTB: ruas, avenidas, logradouros, caminhos, passagens, estradas e rodovias, cujo uso é regulamentado pelo órgão ou entidade com circunscrição sobre elas. Não se limita a rodovias federais, nem só ao perímetro urbano, nem depende de sinalização prévia (o parágrafo único, à parte, ainda estende o conceito a praias abertas ao público, vias internas de condomínio e estacionamentos privados de uso coletivo).",
+      "exemplos": [
+        "Uma estrada rural de terra, aberta à circulação, é via terrestre para efeitos do CTB.",
+        "Uma avenida urbana municipal tem seu uso regulamentado pelo órgão municipal de trânsito."
+      ],
+      "dica": "Art. 2º, caput: via = ruas/avenidas/logradouros/caminhos/passagens/estradas/rodovias — regulada por quem tem circunscrição sobre ela."
+    },
+    "lote": 4
+  },
+  {
+    "id": "otr-0507",
+    "tema": "ctb-snt-executivos",
+    "enunciado": "Nos termos do art. 21 do CTB, compete aos órgãos e entidades executivos rodoviários da União, dos Estados, do Distrito Federal e dos Municípios, no âmbito de sua circunscrição, entre outras atribuições:",
+    "alternativas": [
+      "cumprir e fazer cumprir a legislação de trânsito e implantar, manter e operar a sinalização e os equipamentos de controle viário.",
+      "julgar, em caráter definitivo, os recursos contra multas aplicadas pelos próprios órgãos rodoviários.",
+      "expedir a Carteira Nacional de Habilitação em todo o território nacional.",
+      "normatizar, com exclusividade nacional, os critérios técnicos de sinalização de trânsito."
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "O art. 21 atribui aos órgãos executivos rodoviários (não confundir com os órgãos executivos de trânsito do art. 22) competências como cumprir/fazer cumprir a legislação, planejar e operar o trânsito nas vias sob sua circunscrição, e implantar/manter a sinalização e os equipamentos de controle viário, entre várias outras (coleta de dados de sinistros, fiscalização de peso/dimensão, educação de trânsito etc.). Julgar recursos é função da JARI, expedir CNH é do órgão executivo de trânsito (por delegação da União), e normatizar nacionalmente é função do CONTRAN.",
+      "exemplos": [
+        "O DER de um Estado, como órgão executivo rodoviário, implanta a sinalização nas rodovias estaduais.",
+        "O DNIT, como órgão executivo rodoviário federal, fiscaliza o excesso de peso em rodovias federais."
+      ],
+      "dica": "Art. 21: órgãos executivos RODOVIÁRIOS (não de trânsito) cuidam da via em si — sinalização, operação, fiscalização de peso."
+    },
+    "lote": 5
+  },
+  {
+    "id": "otr-0508",
+    "tema": "ctb-snt-executivos",
+    "enunciado": "O inciso XV do art. 21 do CTB, incluído pela Lei nº 14.071/2020, atribui aos órgãos e entidades executivos rodoviários a competência para:",
+    "alternativas": [
+      "aplicar a penalidade de suspensão do direito de dirigir, quando prevista especificamente para a infração, e comunicá-la ao órgão máximo executivo de trânsito da União.",
+      "revogar, por iniciativa própria, qualquer Carteira Nacional de Habilitação em território nacional.",
+      "substituir o CONTRAN na edição de resoluções de trânsito.",
+      "arrecadar, com exclusividade nacional, todas as multas de trânsito do país."
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "O inciso XV do art. 21 (incluído pela Lei nº 14.071/2020) dá aos órgãos executivos rodoviários competência para aplicar a suspensão do direito de dirigir, quando essa penalidade estiver especificamente prevista para a infração cometida, comunicando a aplicação ao órgão máximo executivo de trânsito da União (hoje SENATRAN). Não se trata de revogar CNH por iniciativa própria, nem de substituir o CONTRAN, nem de arrecadação exclusiva de multas.",
+      "exemplos": [
+        "Um condutor flagrado em infração com suspensão prevista especificamente pode ter essa penalidade aplicada pelo órgão rodoviário competente.",
+        "A aplicação da suspensão, nesse caso, deve ser comunicada ao órgão máximo federal, para fins de registro nacional."
+      ],
+      "dica": "Art. 21, XV (Lei 14.071/2020): órgão rodoviário pode aplicar suspensão do direito de dirigir quando a infração previr especificamente essa pena."
+    },
+    "lote": 5
+  },
+  {
+    "id": "otr-0509",
+    "tema": "ctb-snt-fiscalizadores",
+    "enunciado": "Entre as competências da Polícia Rodoviária Federal previstas no art. 20, inciso II, do CTB, está:",
+    "alternativas": [
+      "realizar o patrulhamento ostensivo, bem como executar operações relacionadas à segurança pública, para preservar a ordem e a incolumidade das pessoas e do patrimônio nas rodovias federais.",
+      "expedir o licenciamento anual de veículos registrados em qualquer unidade da federação.",
+      "presidir as reuniões ordinárias do CONTRAN.",
+      "aplicar, com exclusividade, as penalidades de advertência verbal."
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "O art. 20, II, atribui à PRF realizar patrulhamento ostensivo e operações de segurança pública nas rodovias federais, visando preservar a ordem pública e a incolumidade de pessoas e patrimônio — competência distinta da fiscalização de trânsito propriamente dita (inciso III). Licenciamento de veículo é do órgão executivo de trânsito estadual, presidir o CONTRAN não é atribuição da PRF, e não existe penalidade de 'advertência verbal' no CTB (há advertência por escrito).",
+      "exemplos": [
+        "A PRF realiza patrulhamento ostensivo numa rodovia federal para prevenir assaltos a caminhoneiros.",
+        "Em uma operação de segurança pública numa BR, a PRF atua para preservar a incolumidade dos usuários da via."
+      ],
+      "dica": "Art. 20, II: PRF também faz patrulhamento ostensivo/segurança pública, não só fiscalização de trânsito."
+    },
+    "lote": 5
+  },
+  {
+    "id": "otr-0510",
+    "tema": "ctb-snt-fiscalizadores",
+    "enunciado": "Pelo art. 20, inciso XII, do CTB, compete à Polícia Rodoviária Federal, nas rodovias federais:",
+    "alternativas": [
+      "aplicar a penalidade de suspensão do direito de dirigir, quando prevista especificamente para a infração, comunicando-a ao órgão máximo executivo de trânsito da União.",
+      "conceder, em definitivo, a primeira habilitação a condutores.",
+      "fixar, nacionalmente, os valores de todas as multas de trânsito.",
+      "substituir o DNIT na conservação das rodovias federais."
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "Assim como o art. 21, XV, faz para os órgãos rodoviários, o art. 20, XII, dá à PRF competência para aplicar a suspensão do direito de dirigir quando essa pena estiver prevista especificamente para a infração, comunicando ao órgão máximo executivo federal. Conceder a primeira habilitação é do órgão executivo de trânsito estadual, fixar valores de multas é do CTB/CONTRAN (não da PRF), e a conservação de rodovias é do DNIT, não da PRF.",
+      "exemplos": [
+        "Em rodovia federal, a PRF pode aplicar suspensão do direito de dirigir numa infração que preveja especificamente essa penalidade.",
+        "A PRF comunica a suspensão aplicada ao órgão federal responsável pelo registro nacional de penalidades."
+      ],
+      "dica": "Art. 20, XII: PRF também aplica suspensão do direito de dirigir quando prevista especificamente — igual ao órgão rodoviário do art. 21, XV."
+    },
+    "lote": 5
+  },
+  {
+    "id": "otr-0511",
+    "tema": "ctb-snt-executivos",
+    "enunciado": "Entre as atribuições do órgão máximo executivo de trânsito da União previstas no art. 19 do CTB está:",
+    "alternativas": [
+      "elaborar e fazer publicar os manuais de procedimentos relativos à sinalização de trânsito e às normas de segurança veicular.",
+      "julgar, com exclusividade, os recursos administrativos contra autuações de trânsito em todo o país.",
+      "executar diretamente a fiscalização de velocidade em todas as rodovias federais.",
+      "exercer, isoladamente, a titularidade de todos os fundos municipais de trânsito."
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "Entre as muitas atribuições do art. 19 está elaborar e publicar os manuais de procedimentos de sinalização de trânsito e as normas de segurança veicular, além de atualizar a codificação nacional (código marca-modelo). Julgar recursos é da JARI/CETRAN, fiscalização direta de velocidade nas rodovias federais é da PRF, e fundos municipais não são geridos pelo órgão federal.",
+      "exemplos": [
+        "O Manual Brasileiro de Sinalização de Trânsito é elaborado e atualizado pelo órgão máximo executivo federal (SENATRAN).",
+        "Uma norma técnica de segurança veicular para um novo tipo de equipamento também passa por esse órgão."
+      ],
+      "dica": "Art. 19 também cobre manuais de sinalização e normas de segurança veicular — não só CNH/CRV/RENACH."
+    },
+    "lote": 5
+  },
+  {
+    "id": "otr-0512",
+    "tema": "ctb-snt-executivos",
+    "enunciado": "Entre as atribuições do órgão máximo executivo de trânsito da União previstas no art. 19 do CTB está administrar:",
+    "alternativas": [
+      "o fundo de âmbito nacional de segurança e educação de trânsito.",
+      "diretamente, o patrimônio viário de todas as rodovias estaduais.",
+      "com exclusividade, a arrecadação de IPVA de todo o país.",
+      "o orçamento interno das Polícias Militares estaduais."
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "O art. 19 atribui ao órgão máximo executivo federal administrar o fundo de âmbito nacional de segurança e educação de trânsito, usado para financiar ações como campanhas educativas e melhorias de segurança viária. Não administra patrimônio viário estadual (isso é do órgão rodoviário estadual), não trata de IPVA (tributo estadual, fora do CTB) e não administra orçamento de Polícia Militar.",
+      "exemplos": [
+        "Recursos do fundo nacional de trânsito podem financiar uma campanha de educação sobre uso do cinto de segurança.",
+        "Parte da arrecadação de multas pode ser direcionada a esse fundo, conforme regras do CTB."
+      ],
+      "dica": "Art. 19 também administra o fundo nacional de segurança e educação de trânsito."
+    },
+    "lote": 5
+  },
+  {
+    "id": "otr-0513",
+    "tema": "ctb-snt-fiscalizadores",
+    "enunciado": "Além de julgar os recursos interpostos pelos infratores, o art. 17 do CTB atribui às JARI a competência para:",
+    "alternativas": [
+      "solicitar aos órgãos executivos de trânsito e rodoviários informações complementares sobre os recursos, e informar-lhes sobre problemas observados na autuação e no julgamento de recursos.",
+      "aplicar, diretamente, a penalidade de cassação da CNH, dispensado o processo administrativo.",
+      "expedir, em substituição ao órgão estadual, o Certificado de Registro de Veículo.",
+      "fiscalizar o trânsito nas rodovias federais, em conjunto com a PRF."
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "Além de julgar recursos (inciso I), o art. 17 atribui à JARI solicitar aos órgãos executivos informações complementares relacionadas aos recursos (inciso II) e informar-lhes sobre problemas observados na autuação e no julgamento de recursos, para orientar ações corretivas (inciso III). A JARI não aplica cassação de CNH diretamente, não expede CRV e não fiscaliza trânsito nas rodovias — essas são competências de outros órgãos do Sistema.",
+      "exemplos": [
+        "Se a JARI perceber que um radar gera autuações sistematicamente equivocadas, deve informar o órgão responsável.",
+        "A JARI pode pedir ao órgão autuador informações adicionais antes de julgar um recurso específico."
+      ],
+      "dica": "Art. 17: JARI não só julga — também pede informações complementares e aponta problemas recorrentes aos órgãos."
+    },
+    "lote": 5
+  },
+  {
+    "id": "otr-0514",
+    "tema": "ctb-acidentes",
+    "enunciado": "Além de não obstruir a via com objetos ou substâncias (inciso II), o art. 26 do CTB também exige, em seu inciso I, que os usuários das vias terrestres:",
+    "alternativas": [
+      "abstenham-se de todo ato que possa constituir perigo ou obstáculo para o trânsito de veículos, de pessoas ou de animais, ou ainda causar danos a propriedades públicas ou privadas.",
+      "comuniquem previamente ao órgão de trânsito qualquer deslocamento que façam pela via.",
+      "obtenham autorização prévia do órgão rodoviário para circular em qualquer via pública.",
+      "paguem uma taxa de uso por cada via terrestre que utilizarem."
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "O inciso I do art. 26 traz um dever geral de conduta: abster-se de qualquer ato que crie perigo ou obstáculo ao trânsito de veículos, pessoas ou animais, ou cause dano a propriedades — é mais amplo que o inciso II (que trata especificamente de objetos/substâncias na via). Não há dever de comunicação prévia de deslocamento, autorização prévia para circular ou taxa de uso da via no CTB.",
+      "exemplos": [
+        "Deixar um veículo quebrado atravessado na pista, sem sinalização, pode violar esse dever geral do inciso I.",
+        "Derrubar destroços de uma carga mal fixada sobre o para-brisa de terceiros também se enquadra nesse dever."
+      ],
+      "dica": "Art. 26, I: dever GERAL de não criar perigo/obstáculo/dano — diferente do inciso II, que é específico sobre objetos/substâncias na via."
+    },
+    "lote": 6
+  },
+  {
+    "id": "otr-0515",
+    "tema": "ctb-ultrapassagem",
+    "enunciado": "O parágrafo único do art. 30 do CTB estabelece que os condutores de veículos mais lentos, quando em fila:",
+    "alternativas": [
+      "devem manter distância suficiente entre o seu veículo e o que vai à frente, de forma a possibilitar, em condições de segurança, a entrada de veículos que queiram se intercalar na fila.",
+      "podem reduzir essa distância livremente para impedir que outros veículos se intercalem.",
+      "são dispensados de qualquer distância mínima quando trafegam em rodovias de pista dupla.",
+      "devem obrigatoriamente utilizar a faixa da esquerda até o próximo cruzamento."
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "O parágrafo único do art. 30 complementa a regra de ceder a faixa (incisos I e II): veículos mais lentos, formando fila, devem manter distância suficiente do veículo da frente para permitir que outros se intercalem na fila com segurança. Não se trata de reduzir distância para impedir intercalação, nem de dispensa em pista dupla, nem de obrigação de usar a faixa da esquerda.",
+      "exemplos": [
+        "Numa subida de serra, caminhões em fila devem deixar espaço suficiente para que carros mais rápidos se intercalem com segurança.",
+        "Um condutor que 'cola' no veículo da frente numa fila de veículos lentos pode estar descumprindo esse parágrafo único."
+      ],
+      "dica": "Art. 30, parágrafo único: veículo lento em fila deve deixar espaço pra outros se intercalarem com segurança."
+    },
+    "lote": 6
+  },
+  {
+    "id": "otr-0516",
+    "tema": "ctb-mudanca-direcao",
+    "enunciado": "Para os efeitos do art. 35 do CTB, o parágrafo único define \"deslocamento lateral\" como a manobra que compreende:",
+    "alternativas": [
+      "a mudança de faixa ou movimento lateral do veículo dentro da mesma faixa, bem como as conversões à direita, à esquerda e o retorno.",
+      "apenas a mudança de faixa em rodovias de pista dupla.",
+      "exclusivamente manobras de conversão à esquerda em cruzamentos sinalizados.",
+      "qualquer redução de velocidade do veículo, mesmo sem mudança de trajetória."
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "O parágrafo único do art. 35 esclarece o alcance do caput: 'deslocamento lateral' abrange tanto a mudança de faixa (ou movimento lateral dentro da própria faixa) quanto as conversões à direita, à esquerda e o retorno — todas exigem sinalização prévia e clara do condutor. Não se limita a pista dupla, não é só conversão à esquerda, e reduzir velocidade sem mudar de trajetória não é, por si só, deslocamento lateral.",
+      "exemplos": [
+        "Um condutor que vai fazer o retorno numa avenida deve sinalizar com antecedência, pois isso é deslocamento lateral pelo art. 35.",
+        "Mudar de faixa para ultrapassar também exige a mesma sinalização prévia exigida pelo art. 35."
+      ],
+      "dica": "Art. 35, parágrafo único: deslocamento lateral = mudança de faixa/movimento lateral NA faixa + conversões (dir./esq.) + retorno."
+    },
+    "lote": 6
+  },
+  {
+    "id": "otr-0517",
+    "tema": "ctb-mudanca-direcao",
+    "enunciado": "Antes de executar a manobra de saída de uma via ou de lote lindeiro, o art. 38 do CTB determina que o condutor se posicione, com antecedência, junto ao:",
+    "alternativas": [
+      "bordo direito da pista, se a saída se der para a direita, ou junto ao eixo (via de mão dupla) ou ao bordo esquerdo (via de mão única), se a saída se der para a esquerda.",
+      "centro exato da via, independentemente do lado para o qual vai sair.",
+      "bordo esquerdo, em qualquer caso, antes de sair para a direita ou para a esquerda.",
+      "acostamento, mesmo quando a saída for pelo lado esquerdo da via."
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "Os incisos I e II do art. 38 tratam do posicionamento prévio do condutor: saindo pela direita, deve se aproximar do bordo direito da pista; saindo pela esquerda, deve se aproximar do eixo da via (se de mão dupla) ou do bordo esquerdo (se de mão única). Isso é anterior e distinto do parágrafo único do mesmo artigo, que trata de ceder passagem durante a manobra.",
+      "exemplos": [
+        "Um condutor que vai sair à direita para um posto de gasolina deve antes se posicionar junto ao bordo direito da pista.",
+        "Numa via de mão única, quem vai sair à esquerda se posiciona junto ao bordo esquerdo, não ao eixo da via."
+      ],
+      "dica": "Art. 38, I e II: antes de sair, posicionar-se no bordo do lado da saída (ou no eixo, se mão dupla e saída à esquerda)."
+    },
+    "lote": 6
+  },
+  {
+    "id": "otr-0518",
+    "tema": "ctb-luzes-buzina",
+    "enunciado": "Pelo art. 40, § 1º, do CTB, devem manter o farol de luz baixa aceso, permanentemente, durante o dia e a noite, mesmo fora das hipóteses do inciso I:",
+    "alternativas": [
+      "os ônibus e os demais veículos em faixa exclusiva à sua direita, e as motocicletas, motonetas e ciclomotores.",
+      "exclusivamente os veículos de transporte escolar, em qualquer faixa de rolamento.",
+      "apenas os veículos de carga, em rodovias de pista simples.",
+      "somente as viaturas de órgãos de fiscalização de trânsito."
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "O § 1º do art. 40 impõe farol baixo aceso permanentemente (de dia e de noite) a ônibus e demais veículos que circulem em faixa à direita exclusiva para esse fim, e a motocicletas, motonetas e ciclomotores, independente das condições gerais do inciso I (noite, túneis, chuva etc.). Não é restrito a escolares, a veículos de carga ou a viaturas de fiscalização.",
+      "exemplos": [
+        "Uma motocicleta deve trafegar com farol baixo aceso mesmo em pleno dia e sol forte, por força do § 1º.",
+        "Um ônibus que circula na faixa exclusiva à direita deve manter o farol baixo aceso o tempo todo, de dia ou de noite."
+      ],
+      "dica": "Art. 40, §1º: moto/motoneta/ciclomotor e ônibus/veículo em faixa exclusiva à direita = farol baixo SEMPRE aceso."
+    },
+    "lote": 6
+  },
+  {
+    "id": "otr-0519",
+    "tema": "ctb-luzes-buzina",
+    "enunciado": "Pelo art. 40, § 2º, do CTB, nas rodovias de pista simples, fora do perímetro urbano, durante o dia, devem usar os faróis acesos:",
+    "alternativas": [
+      "os veículos que não dispuserem de luzes de rodagem diurna.",
+      "todos os veículos, sem exceção, inclusive os que já têm luz diurna.",
+      "apenas os veículos de transporte de passageiros interestadual.",
+      "somente as motocicletas e ciclomotores, com os demais veículos dispensados."
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "O § 2º do art. 40 exige faróis acesos, de dia, nas rodovias de pista simples fora do perímetro urbano, apenas para veículos que não possuem luzes de rodagem diurna (DRL) — quem já tem esse equipamento aceso automaticamente já atende à exigência, sem precisar ligar o farol baixo manualmente. Não é regra geral para 'todos sem exceção', nem restrita a ônibus interestadual, nem só para motos (essas já têm farol baixo sempre aceso pelo §1º, em qualquer via).",
+      "exemplos": [
+        "Um carro sem luz diurna, numa rodovia estadual de pista simples, deve ligar o farol baixo mesmo de dia.",
+        "Um carro com luz de rodagem diurna (DRL) já instalada não precisa ligar manualmente o farol baixo nessa mesma rodovia."
+      ],
+      "dica": "Art. 40, §2º: farol aceso de DIA, rodovia de pista simples fora da cidade — só pra quem NÃO tem luz diurna (DRL)."
+    },
+    "lote": 6
+  },
+  {
+    "id": "otr-0520",
+    "tema": "ctb-velocidade",
+    "enunciado": "Além de considerar as características do veículo, da via e do clima (caput), o art. 43 do CTB também exige que o condutor, salvo por motivo de segurança, antes de reduzir a velocidade:",
+    "alternativas": [
+      "certifique-se de que pode fazê-lo sem risco de provocar acidente, e indique com antecedência aos demais condutores o seu propósito, por meio dos sinais indicativos de freio.",
+      "pare imediatamente o veículo, mesmo sem necessidade, sempre que houver outro veículo atrás.",
+      "acelere brevemente antes de reduzir, para sinalizar sua intenção aos demais condutores.",
+      "obtenha anuência do condutor de trás antes de reduzir a marcha."
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "Os incisos do art. 43 complementam o caput: o condutor não deve obstruir a marcha normal dos demais veículos sem motivo justificado, e, antes de reduzir a velocidade, deve certificar-se de que pode fazê-lo sem risco e indicar com antecedência essa intenção (luz de freio), salvo perigo iminente. Não há dever de parar sem necessidade, acelerar antes de frear, ou pedir anuência de quem vem atrás.",
+      "exemplos": [
+        "Antes de reduzir bruscamente para entrar numa rua, o condutor deve verificar o retrovisor e sinalizar a frenagem.",
+        "Reduzir a velocidade sem checar o trânsito de trás pode causar colisão traseira — por isso a certificação prévia é exigida."
+      ],
+      "dica": "Art. 43: além do caput (fatores de velocidade segura), os incisos exigem certificar-se e sinalizar ANTES de reduzir a marcha."
+    },
+    "lote": 6
+  },
+  {
+    "id": "otr-0521",
+    "tema": "ctb-parada-estacionamento",
+    "enunciado": "O parágrafo único do art. 47 do CTB estabelece que a carga e a descarga serão reguladas pelo órgão ou entidade de trânsito com circunscrição sobre a via e, enquanto durarem, serão:",
+    "alternativas": [
+      "entendidas como estacionamento, sujeitando-se às mesmas restrições aplicáveis a ele.",
+      "equiparadas à parada rápida, sem qualquer tipo de restrição de tempo ou local.",
+      "permitidas em qualquer local, mesmo onde o estacionamento for expressamente proibido por sinalização.",
+      "dispensadas de qualquer regulamentação do órgão de trânsito."
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "O parágrafo único do art. 47 complementa o caput (que trata da parada em local de estacionamento proibido): enquanto durar, a carga e a descarga são entendidas e tratadas como estacionamento, sujeitando-se às mesmas restrições — não é uma 'parada rápida' livre de regras, nem é permitida onde o estacionamento é proibido só por ser carga/descarga, e a regulamentação pelo órgão de trânsito é obrigatória, não dispensada.",
+      "exemplos": [
+        "Um caminhão fazendo descarga numa vaga onde o estacionamento é proibido por sinalização está em situação irregular, da mesma forma que um carro estacionado ali.",
+        "O horário e o local da carga/descarga numa rua comercial são definidos pelo órgão de trânsito municipal."
+      ],
+      "dica": "Art. 47, parágrafo único: carga/descarga = estacionamento, pras mesmas regras e restrições."
+    },
+    "lote": 6
+  },
+  {
+    "id": "otr-0522",
+    "tema": "ctb-parada-estacionamento",
+    "enunciado": "Pelo art. 48, § 1º, do CTB, nas vias providas de acostamento, a parada e o estacionamento, inclusive para carga e descarga, devem ocorrer:",
+    "alternativas": [
+      "fora da pista de rolamento, e, quando não houver acostamento, o mais próximo possível da guia da calçada ou da margem da pista, no sentido do fluxo.",
+      "sempre na pista de rolamento, junto à faixa da esquerda.",
+      "indiferentemente na pista ou no acostamento, sem preferência estabelecida em lei.",
+      "exclusivamente no acostamento, sendo vedada a parada em qualquer outro ponto da via."
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "O § 1º do art. 48 exige que, havendo acostamento, a parada e o estacionamento ocorram fora da pista de rolamento (ou seja, no acostamento); não havendo acostamento, o mais próximo possível da guia da calçada ou da margem da pista. Não há indiferença entre pista e acostamento, não é sempre na faixa da esquerda, e a regra não proíbe parada fora do acostamento quando este simplesmente não existe.",
+      "exemplos": [
+        "Numa rodovia com acostamento, um carro com pneu furado deve parar no acostamento, não na pista de rolamento.",
+        "Numa rua sem acostamento, o estacionamento deve ficar o mais próximo possível do meio-fio."
+      ],
+      "dica": "Art. 48, §1º: tendo acostamento, parar/estacionar FORA da pista de rolamento (no acostamento)."
+    },
+    "lote": 6
+  },
+  {
+    "id": "otr-0523",
+    "tema": "ctb-parada-estacionamento",
+    "enunciado": "Pelo art. 48, § 2º, do CTB, as motocicletas, motonetas e ciclomotores, para estacionar, devem ficar posicionados:",
+    "alternativas": [
+      "em sentido transversal à via, com a roda dianteira voltada para o meio-fio, salvo sinalização em contrário.",
+      "no mesmo sentido e paralelamente ao fluxo, exatamente como os demais veículos automotores.",
+      "em qualquer ângulo e posição, por não haver regra específica para esses veículos.",
+      "obrigatoriamente na pista de rolamento, nunca sobre o acostamento ou a calçada."
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "O § 2º do art. 48 traz uma regra específica para motos, motonetas e ciclomotores: devem estacionar transversalmente à via, com a roda dianteira voltada para o meio-fio (perpendicular à guia da calçada), salvo quando a sinalização determinar posição diferente. Não é o mesmo regime paralelo dos demais veículos, não é posição livre, e a regra trata justamente de como ficar fora da pista, não de permanecer nela.",
+      "exemplos": [
+        "Numa vaga própria para motos, elas ficam enfileiradas perpendicularmente à guia, roda da frente voltada pra calçada.",
+        "Se a sinalização da vaga indicar outro ângulo, prevalece a sinalização sobre a regra geral do § 2º."
+      ],
+      "dica": "Art. 48, §2º: moto estaciona TRANSVERSAL à via, roda dianteira pro meio-fio — diferente do carro, que fica paralelo."
+    },
+    "lote": 6
+  },
+  {
+    "id": "otr-0524",
+    "tema": "ctb-parada-estacionamento",
+    "enunciado": "O parágrafo único do art. 49 do CTB determina que o embarque e o desembarque de passageiros devem ser feitos:",
+    "alternativas": [
+      "sempre do lado da via destinado à circulação de pedestres (calçada), exceto em relação ao condutor.",
+      "sempre do lado da via oposto à calçada, para preservar a fluidez do trânsito.",
+      "indiferentemente de qualquer lado, inclusive para o condutor.",
+      "apenas do lado da calçada, sem exceção nem mesmo para o condutor."
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "O parágrafo único do art. 49 complementa o caput (que exige verificar a ausência de perigo antes de abrir a porta): o embarque e o desembarque devem ocorrer sempre do lado da calçada, exceto em relação ao próprio condutor, que pode, se necessário e com segurança, desembarcar pelo lado da via. Não é o lado oposto à calçada, não é indiferente, e a exceção do condutor existe sim.",
+      "exemplos": [
+        "Um passageiro do banco de trás deve descer pelo lado da calçada, nunca pelo lado do trânsito.",
+        "O condutor, ao estacionar junto ao meio-fio, normalmente também desembarca do lado da calçada, mas a regra abre exceção para ele quando necessário."
+      ],
+      "dica": "Art. 49, parágrafo único: embarque/desembarque pelo lado da calçada — só o condutor tem exceção."
+    },
+    "lote": 6
+  },
+  {
+    "id": "otr-0525",
+    "tema": "ctb-mudanca-direcao",
+    "enunciado": "Pelo art. 53, inciso I, do CTB, os rebanhos que circularem pelas vias devem ser divididos em:",
+    "alternativas": [
+      "grupos de tamanho moderado, observado o espaçamento suficiente para não obstruir o trânsito.",
+      "um único grupo, independentemente do tamanho do rebanho.",
+      "grupos de, no máximo, três animais cada.",
+      "grupos conduzidos apenas durante o período noturno."
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "O inciso I do art. 53 exige que rebanhos sejam divididos em grupos de tamanho moderado, com espaçamento suficiente entre eles para não obstruir o trânsito — distinto do inciso II (já testado em outra questão), que trata do posicionamento dos animais que estão na pista (junto ao bordo). Não há limite fixo de três animais por grupo, nem exigência de circulação exclusivamente noturna.",
+      "exemplos": [
+        "Um grande rebanho sendo conduzido por uma estrada rural deve ser dividido em grupos menores, com espaço entre eles.",
+        "Isso permite que veículos consigam ultrapassar com segurança entre um grupo e outro do rebanho."
+      ],
+      "dica": "Art. 53, I: rebanho = grupos MODERADOS com espaço entre eles (diferente do inciso II, sobre o bordo da pista)."
+    },
+    "lote": 6
+  },
+  {
+    "id": "otr-0526",
+    "tema": "ctb-acidentes",
+    "enunciado": "Pelo art. 54, inciso II, do CTB, o condutor de motocicleta, motoneta e ciclomotor deve conduzir o veículo:",
+    "alternativas": [
+      "segurando o guidom com as duas mãos, salvo quando for indicar mudança de direção com o braço.",
+      "segurando o guidom com apenas uma das mãos, para poder sinalizar manobras com a outra.",
+      "sem necessidade de segurar o guidom com as mãos em trechos retos e sem tráfego.",
+      "com qualquer uma das mãos, a critério do condutor, independentemente da situação."
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "O inciso II do art. 54 exige que o condutor de motocicleta, motoneta e ciclomotor conduza o veículo segurando o guidom com as duas mãos, exceto no momento em que precisar indicar, com o braço, uma mudança de direção (quando a moto não tiver seta, ou para reforçar o sinal). Não é permitido guiar com uma mão por conveniência, nem dispensar as duas mãos em trechos sem tráfego.",
+      "exemplos": [
+        "Um motociclista deve manter as duas mãos no guidom ao trafegar normalmente pela via.",
+        "Momentaneamente, pode soltar uma mão apenas para indicar com o braço uma conversão, voltando logo em seguida a segurar com as duas."
+      ],
+      "dica": "Art. 54, II: duas mãos no guidom sempre, só solta uma pra sinalizar manobra com o braço."
+    },
+    "lote": 6
+  },
+  {
+    "id": "otr-0527",
+    "tema": "ctb-velocidade",
+    "enunciado": "Pelo art. 61, § 2º, do CTB, o órgão ou entidade de trânsito com circunscrição sobre a via pode regulamentar, por meio de sinalização, velocidades:",
+    "alternativas": [
+      "superiores ou inferiores às fixadas no § 1º para os casos de ausência de sinalização regulamentadora.",
+      "apenas inferiores às do § 1º, nunca superiores, mesmo que a via comporte velocidade maior com segurança.",
+      "apenas superiores às do § 1º, nunca inferiores, para não prejudicar a fluidez do trânsito.",
+      "iguais, em qualquer hipótese, às fixadas no § 1º, sem possibilidade de alteração local."
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "O § 2º do art. 61 permite que o órgão com circunscrição sobre a via regulamente, via sinalização, velocidades diferentes das do § 1º — podendo ser tanto superiores quanto inferiores, conforme as condições de segurança do trecho. Os limites do § 1º só valem na AUSÊNCIA de sinalização regulamentadora; havendo sinalização, ela prevalece, podendo fixar valor maior ou menor.",
+      "exemplos": [
+        "Uma via de trânsito rápido pode ter placa reduzindo a velocidade para 60 km/h num trecho perigoso, mesmo o padrão sendo 80 km/h.",
+        "Um trecho de rodovia de pista dupla pode ter sinalização elevando o limite acima de 110 km/h, se as condições técnicas permitirem."
+      ],
+      "dica": "Art. 61, §2º: sinalização pode mudar o limite do §1º pra cima OU pra baixo — o §1º só vale sem sinalização."
+    },
+    "lote": 6
+  },
+  {
+    "id": "otr-0528",
+    "tema": "ctb-acidentes",
+    "enunciado": "O parágrafo único do art. 64 do CTB estabelece que compete ao CONTRAN:",
+    "alternativas": [
+      "disciplinar o uso excepcional de dispositivo de retenção para crianças no banco dianteiro, bem como estabelecer as especificações técnicas desses dispositivos.",
+      "autorizar, sem qualquer restrição, que toda criança vá sempre no banco dianteiro.",
+      "proibir, em qualquer hipótese, o uso de dispositivo de retenção no banco dianteiro.",
+      "delegar aos municípios a definição da idade mínima para uso do banco dianteiro."
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "O parágrafo único do art. 64 atribui ao CONTRAN disciplinar as hipóteses excepcionais em que o dispositivo de retenção da criança pode ir no banco dianteiro (em vez do traseiro, regra geral do caput), além de fixar as especificações técnicas desses dispositivos (cadeirinha, bebê-conforto, assento de elevação etc.). Não se trata de autorização irrestrita, nem de proibição absoluta, nem de delegação a municípios — a competência é do CONTRAN, nacionalmente.",
+      "exemplos": [
+        "Em veículos sem banco traseiro (ex.: alguns utilitários de duas portas), o CONTRAN pode prever o uso excepcional do banco dianteiro.",
+        "As especificações técnicas de uma cadeirinha infantil vendida no Brasil seguem normas fixadas pelo CONTRAN."
+      ],
+      "dica": "Art. 64, parágrafo único: CONTRAN disciplina exceção do banco dianteiro + specs técnicas dos dispositivos de retenção."
+    },
+    "lote": 6
   }
 ]
