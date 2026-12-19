@@ -21,8 +21,8 @@ portanto aproximada: 110 itens do arquivo não tiveram nenhum artigo detectado p
 | Cap. I | `ctb-cap1` | 1–4 (4) | 4 | 0 | **Verificado e reforçado** (+3: otr-0504..0506) |
 | Cap. II | `ctb-cap2` | 5–25 (21) | 10 | 4 | **Verificado e reforçado** (+7: otr-0507..0513) |
 | Cap. III | `ctb-cap3` | 26–67 (42) | 21 | 3 (todos vetados, não eram gap) | **Verificado e reforçado** (+22 no total) |
-| Cap. III-A | `ctb-cap3a` | — | — | — | Pendente — faixa com letras, levantar manualmente |
-| Cap. IV | `ctb-cap4` | 68–71 (4) | 3 | 0 | Pendente |
+| Cap. III-A | `ctb-cap3a` | 67-A a 67-E | — | — | **Verificado e reforçado** (+5) |
+| Cap. IV | `ctb-cap4` | 68–71 (4) | 3 | 0 | **Verificado e reforçado** (+4) |
 | Cap. V | `ctb-cap5` | 72–73 (2) | 1 | 0 | Pendente |
 | Cap. VI | `ctb-cap6` | 74–79 (6) | 4 | 0 | Pendente |
 | Cap. VII | `ctb-cap7` | 80–90 (11) | 9 | 0 | Pendente |
@@ -117,10 +117,30 @@ portanto aproximada: 110 itens do arquivo não tiveram nenhum artigo detectado p
 - 64: +1 (parágrafo único, CONTRAN disciplina exceção do banco dianteiro — otr-0528).
 - Itens novos: otr-0527, otr-0528 (lote 6). Validado (id, tema, build, diff).
 
+### Cap. III-A — Motoristas profissionais (arts. 67-A a 67-E) (2026-12-18)
+- 67-B e 67-D: confirmados VETADOS (planalto.gov.br) — corretamente sem questão.
+- 67-A: coberto (aplicação a passageiros e cargas). 67-C (caput + 9 parágrafos) e 67-E (caput + 4 parágrafos)
+  já tinham caput/§3º/registro cobertos; reforçados com os parágrafos distintos que faltavam:
+  67-C §1º/§1º-A (ciclo de pausa: cargas a cada 6h vs passageiros a cada 4h — nuance importante e antes
+  tratada de forma genérica), §2º (exceção justificada pra alcançar local seguro), §§6º-7º (viagem só
+  começa após descanso; toda a cadeia logística responde, não só o motorista); 67-E §1º-A (exceção de
+  penalidade do motorista de carga em situação excepcional do §8º) e §3º (registrador autônomo e inviolável).
+- Itens novos: otr-0529 a otr-0533 (lote 6, 5 itens). Validado: id único (global 2343, 0 duplicado),
+  tema bate com `ctb-mp-tempo`/`ctb-mp-intervalos`/`ctb-mp-controle`, build isolado ok, só
+  `objetivas/transito.json` alterado.
+- Status: **Verificado e reforçado**.
+
 ### Cap. IV — Pedestres e veículos não motorizados (arts. 68–71)
 - Sem nenhuma questão detectada (0): (nenhum)
 - Com só 1 questão, candidatos a reforço (3): [68, 69, 71]
-- Status: Pendente
+- Status: **Verificado e reforçado** (2026-12-18)
+  - 68: tinha caput (§2/§3 combinados); +1 §1º (ciclista empurrando bike = pedestre — otr-0534).
+  - 69: tinha só inciso I (regra geral); +2: inciso II (semáforo de pedestre — otr-0535) e inciso III
+    (não aumentar percurso/demorar ao atravessar sem faixa — otr-0536).
+  - 70: tinha só o caput (prioridade geral); +1 parágrafo único (pedestre que não concluiu travessia
+    mantém prioridade mesmo com sinal mudando — otr-0537).
+  - 71: único, já coberto — sem reforço.
+  - Itens novos: otr-0534 a otr-0537 (lote 6). Validado (id, tema, build, diff).
 
 ### Cap. V — Do cidadão (arts. 72–73)
 - Sem nenhuma questão detectada (0): (nenhum)

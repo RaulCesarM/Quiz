@@ -11086,5 +11086,194 @@
       "dica": "Art. 64, parágrafo único: CONTRAN disciplina exceção do banco dianteiro + specs técnicas dos dispositivos de retenção."
     },
     "lote": 6
+  },
+  {
+    "id": "otr-0529",
+    "tema": "ctb-mp-intervalos",
+    "enunciado": "Pelo art. 67-C, §§ 1º e 1º-A, do CTB, o intervalo de 30 minutos de descanso deve ocorrer:",
+    "alternativas": [
+      "a cada 6 horas de direção no transporte rodoviário de cargas, e a cada 4 horas de direção no transporte rodoviário de passageiros, podendo ser fracionado em ambos os casos.",
+      "a cada 4 horas de direção, igualmente, tanto para cargas quanto para passageiros, sem possibilidade de fracionamento.",
+      "a cada 8 horas de direção, apenas para o transporte de cargas, sendo o de passageiros dispensado dessa pausa.",
+      "a cada 2 horas de direção, para ambas as modalidades, de forma obrigatoriamente ininterrupta."
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "O art. 67-C distingue os ciclos de pausa conforme a modalidade: no transporte de CARGAS, 30 minutos de descanso a cada 6 horas de direção (§1º); no transporte de PASSAGEIROS, 30 minutos a cada 4 horas (§1º-A) — em ambos os casos, o intervalo pode ser fracionado, desde que respeitado o limite de 5h30 de direção ininterrupta (caput). Não são iguais entre si, nem dispensados para nenhuma modalidade.",
+      "exemplos": [
+        "Um caminhoneiro de carga pode dirigir até 6 horas (respeitado o limite de 5h30 ininterruptas) antes de precisar da pausa de 30 min.",
+        "Um motorista de ônibus interestadual de passageiros deve fazer a pausa de 30 min a cada 4 horas de direção."
+      ],
+      "dica": "Art. 67-C, §1º/§1º-A: carga = pausa a cada 6h; passageiro = pausa a cada 4h. Ambos fracionáveis."
+    },
+    "lote": 6
+  },
+  {
+    "id": "otr-0530",
+    "tema": "ctb-mp-tempo",
+    "enunciado": "Pelo art. 67-C, § 2º, do CTB, o tempo de direção do motorista profissional poderá ser excedido, excepcionalmente:",
+    "alternativas": [
+      "quando necessário para que o veículo chegue a um local seguro que ofereça a infraestrutura necessária, com a devida justificativa e registro, desde que não comprometida a segurança rodoviária.",
+      "sempre que o motorista julgar conveniente, sem necessidade de justificativa.",
+      "apenas mediante autorização prévia por escrito do órgão de trânsito local, antes de cada viagem.",
+      "somente em rodovias federais, sendo vedado em qualquer outra via."
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "O § 2º do art. 67-C permite exceder o tempo de direção apenas em situação excepcional, justificada e registrada, para alcançar um local seguro com a infraestrutura necessária (ex.: posto de descanso), desde que isso não comprometa a segurança rodoviária. Não é uma decisão livre do motorista, não depende de autorização prévia específica por viagem, e não é restrita a rodovias federais.",
+      "exemplos": [
+        "Se não houver ponto de parada seguro nas proximidades ao fim do tempo permitido, o motorista pode seguir um pouco mais até encontrar um local adequado, registrando o motivo.",
+        "Essa extensão excepcional não dispensa o registro e a justificativa, exigidos para não configurar infração."
+      ],
+      "dica": "Art. 67-C, §2º: só pode exceder o tempo de direção em situação excepcional, justificada e registrada, pra chegar a local seguro."
+    },
+    "lote": 6
+  },
+  {
+    "id": "otr-0531",
+    "tema": "ctb-mp-controle",
+    "enunciado": "Pelo art. 67-C, §§ 6º e 7º, do CTB, o motorista profissional só pode iniciar uma viagem após completar o período de descanso do § 3º, sendo que transportadores, embarcadores, destinatários de carga e operadores de terminais ou multimodais:",
+    "alternativas": [
+      "não podem determinar ao motorista que inicie viagem sem o cumprimento desse período de descanso.",
+      "podem determinar livremente o início da viagem, pois a responsabilidade é exclusiva do motorista.",
+      "só respondem por essa exigência quando o transporte for de passageiros, não de cargas.",
+      "estão dispensados de qualquer responsabilidade sobre o cumprimento desse descanso."
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "O § 6º condiciona o início de cada viagem ao cumprimento do período de descanso do § 3º (11h em 24h). O § 7º estende a responsabilidade a toda a cadeia logística — transportadores, empresas de passageiros, embarcadores, destinatários, operadores de terminais e multimodais, e agentes de carga —, proibindo-os de determinar o início de viagem sem esse descanso. A responsabilidade, portanto, não é exclusiva do motorista, e vale tanto para cargas quanto para passageiros.",
+      "exemplos": [
+        "Uma transportadora que escala um motorista para sair sem o descanso mínimo cumprido também pode ser responsabilizada.",
+        "Um embarcador que pressiona o motorista a sair antes do descanso, para não atrasar a entrega, descumpre o § 7º."
+      ],
+      "dica": "Art. 67-C, §§6º-7º: viagem só começa após o descanso do §3º — e toda a cadeia (não só o motorista) responde por isso."
+    },
+    "lote": 6
+  },
+  {
+    "id": "otr-0532",
+    "tema": "ctb-mp-controle",
+    "enunciado": "Pelo art. 67-E, § 1º-A, do CTB, o motorista profissional de transporte de cargas NÃO se sujeita às penalidades por descumprimento dos tempos de direção e descanso quando:",
+    "alternativas": [
+      "estiver em uma das situações excepcionais previstas pelo CONTRAN nos termos do art. 67-C, § 8º (como ausência de pontos de parada cadastrados na rota ou lotação desses locais).",
+      "simplesmente alegar cansaço no momento da fiscalização, sem mais nenhuma condição.",
+      "o transporte for de curta distância, independentemente de qualquer outra circunstância.",
+      "a empresa transportadora autorizar informalmente o descumprimento."
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "O § 1º-A do art. 67-E afasta a penalidade do motorista de cargas apenas quando configurada uma das situações excepcionais previstas pelo CONTRAN (art. 67-C, § 8º), como a inexistência de local apropriado de parada na rota planejada ou a lotação desses locais. Simples alegação de cansaço, curta distância ou autorização informal da empresa não afastam a penalidade — só as hipóteses regulamentadas pelo CONTRAN.",
+      "exemplos": [
+        "Se todos os pontos de parada cadastrados na rota estiverem lotados, o motorista de carga pode seguir um pouco mais sem ser penalizado, se registrar a situação.",
+        "Alegar apenas estar com pressa para entregar a carga não é motivo que afasta a penalidade do art. 67-E."
+      ],
+      "dica": "Art. 67-E, §1º-A: exceção à penalidade só nas hipóteses do CONTRAN (67-C, §8º) — não vale alegação genérica."
+    },
+    "lote": 6
+  },
+  {
+    "id": "otr-0533",
+    "tema": "ctb-mp-controle",
+    "enunciado": "Pelo art. 67-E, § 3º, do CTB, o equipamento ou sistema utilizado para o registro do tempo de direção e descanso do motorista profissional deve:",
+    "alternativas": [
+      "funcionar de forma autônoma e estar protegido contra qualquer interferência do condutor ou de terceiros.",
+      "poder ser pausado ou reiniciado livremente pelo motorista, a seu critério.",
+      "depender de ativação manual do motorista a cada início e fim de pausa.",
+      "ser de uso facultativo, cabendo à empresa decidir se instala ou não o dispositivo."
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "O § 3º do art. 67-E exige que o sistema de registro (tacógrafo, diário de bordo eletrônico ou meio idôneo equivalente) opere de forma autônoma e inviolável, sem possibilidade de interferência do condutor ou de terceiros — justamente para garantir a confiabilidade dos dados de tempo de direção e descanso. Não pode ser pausado livremente pelo motorista, não depende de ativação manual a cada pausa, e não é de uso facultativo para a empresa.",
+      "exemplos": [
+        "Um tacógrafo adulterado para mascarar o tempo real de direção viola diretamente essa exigência do § 3º.",
+        "O sistema deve continuar registrando independentemente de o motorista tentar desligá-lo ou burlá-lo."
+      ],
+      "dica": "Art. 67-E, §3º: o registrador tem que ser autônomo e à prova de adulteração pelo motorista."
+    },
+    "lote": 6
+  },
+  {
+    "id": "otr-0534",
+    "tema": "ctb-pedestres-circulacao",
+    "enunciado": "Pelo art. 68, § 1º, do CTB, o ciclista que empurra sua bicicleta:",
+    "alternativas": [
+      "equipara-se, nessa condição, ao pedestre, em direitos e deveres.",
+      "deve sempre utilizar a ciclovia, mesmo empurrando a bicicleta.",
+      "perde qualquer direito de circular na calçada, nessa condição.",
+      "fica sujeito às mesmas regras de um ciclista pedalando, sem qualquer distinção."
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "O § 1º do art. 68 equipara o ciclista que empurra a bicicleta ao pedestre, para fins de direitos e deveres — podendo, por exemplo, circular na calçada como qualquer pedestre, o que não seria permitido se estivesse pedalando. Não há obrigação de usar ciclovia nessa condição, nem perda do direito de circular na calçada, e as regras aplicáveis deixam de ser as de ciclista em movimento.",
+      "exemplos": [
+        "Um ciclista que desce da bicicleta e a empurra pela calçada está, para o CTB, na condição de pedestre.",
+        "Nessa condição, ele não precisa buscar a ciclovia, diferentemente de quando está pedalando."
+      ],
+      "dica": "Art. 68, §1º: ciclista empurrando a bike = pedestre, pros efeitos legais."
+    },
+    "lote": 6
+  },
+  {
+    "id": "otr-0535",
+    "tema": "ctb-seguranca-pedestres",
+    "enunciado": "Pelo art. 69, inciso II, do CTB, ao atravessar a via em local sinalizado ou demarcado como travessia de pedestres, o pedestre deve:",
+    "alternativas": [
+      "obedecer à sinalização semafórica específica para pedestres, quando houver, e, não havendo, aguardar que o semáforo ou o agente de trânsito interrompam a circulação de veículos.",
+      "atravessar a qualquer momento, independentemente da sinalização semafórica existente.",
+      "aguardar apenas o semáforo destinado aos veículos, ignorando qualquer sinal específico para pedestres.",
+      "atravessar somente quando autorizado verbalmente por outro pedestre que já esteja na faixa."
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "O inciso II do art. 69 detalha a travessia em local sinalizado: havendo semáforo específico para pedestres, o pedestre deve obedecer às suas luzes (alínea a); não havendo, deve aguardar que o semáforo geral ou um agente de trânsito interrompam a passagem dos veículos (alínea b). Não é travessia livre a qualquer momento, nem se ignora o semáforo de pedestres quando existir, nem depende de autorização de terceiros.",
+      "exemplos": [
+        "Numa faixa com semáforo próprio para pedestres (bonequinho verde/vermelho), o pedestre segue essas luzes, não as dos veículos.",
+        "Numa faixa sem semáforo de pedestres, ele espera o sinal dos veículos fechar ou um agente parar o trânsito."
+      ],
+      "dica": "Art. 69, II: com semáforo de pedestre, segue ele; sem semáforo de pedestre, espera o agente ou o sinal geral fechar."
+    },
+    "lote": 6
+  },
+  {
+    "id": "otr-0536",
+    "tema": "ctb-seguranca-pedestres",
+    "enunciado": "Pelo art. 69, inciso III, do CTB, ao atravessar a via numa interseção sem faixa ou passagem demarcada, uma vez iniciada a travessia, o pedestre:",
+    "alternativas": [
+      "não deve aumentar seu percurso, demorar-se ou parar sobre a via sem necessidade.",
+      "pode interromper a travessia livremente, para conversar com outro pedestre no meio da via.",
+      "deve sempre retornar à calçada de origem, caso encontre qualquer veículo se aproximando.",
+      "fica dispensado de qualquer cuidado adicional, já que está formalmente protegido pela lei."
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "O inciso III do art. 69 exige que, ao atravessar numa interseção sem faixa demarcada, o pedestre só entre na pista após se certificar de que não obstruirá o trânsito de veículos (alínea a) e, uma vez iniciada a travessia, não aumente o percurso, não se demore nem pare sem necessidade sobre a via (alínea b). Não há autorização para parar livremente no meio da via, nem dever de retornar à calçada de origem diante de qualquer veículo, e o cuidado do pedestre continua sendo exigido mesmo com a prioridade legal.",
+      "exemplos": [
+        "Um pedestre que inicia a travessia numa esquina sem faixa deve seguir direto, sem fazer caminho maior do que o necessário.",
+        "Parar no meio da via para olhar o celular, sem necessidade, descumpre essa regra do inciso III."
+      ],
+      "dica": "Art. 69, III: iniciada a travessia sem faixa, ir direto — sem aumentar percurso, se demorar ou parar à toa."
+    },
+    "lote": 6
+  },
+  {
+    "id": "otr-0537",
+    "tema": "ctb-seguranca-pedestres",
+    "enunciado": "Pelo parágrafo único do art. 70 do CTB, nos locais com sinalização semafórica, o pedestre que ainda não concluiu a travessia da faixa quando o sinal libera os veículos:",
+    "alternativas": [
+      "mantém a prioridade de passagem até concluir a travessia.",
+      "perde imediatamente a prioridade, devendo ceder passagem aos veículos.",
+      "deve retornar à calçada de origem, interrompendo a travessia.",
+      "passa a dividir igualmente a via com os veículos, sem prioridade de nenhuma das partes."
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "O parágrafo único do art. 70 garante que, mesmo em local com semáforo, o pedestre que ainda está na faixa quando o sinal muda para liberar os veículos mantém sua prioridade de passagem até concluir a travessia. Os veículos devem aguardar — não é correto dizer que o pedestre perde a prioridade, que deve voltar, ou que a via passa a ser dividida sem prioridade definida.",
+      "exemplos": [
+        "Um idoso que ainda está na faixa quando o sinal libera os carros continua tendo prioridade até terminar de atravessar.",
+        "O condutor deve aguardar o pedestre concluir a travessia, mesmo com o sinal verde para os veículos."
+      ],
+      "dica": "Art. 70, parágrafo único: pedestre ainda na faixa quando o sinal muda continua com prioridade até terminar."
+    },
+    "lote": 6
   }
 ]
