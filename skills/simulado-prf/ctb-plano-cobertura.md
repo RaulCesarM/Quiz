@@ -23,7 +23,7 @@ portanto aproximada: 110 itens do arquivo não tiveram nenhum artigo detectado p
 | Cap. III | `ctb-cap3` | 26–67 (42) | 21 | 3 (todos vetados, não eram gap) | **Verificado e reforçado** (+22 no total) |
 | Cap. III-A | `ctb-cap3a` | 67-A a 67-E | — | — | **Verificado e reforçado** (+5) |
 | Cap. IV | `ctb-cap4` | 68–71 (4) | 3 | 0 | **Verificado e reforçado** (+4) |
-| Cap. V | `ctb-cap5` | 72–73 (2) | 1 | 0 | Pendente |
+| Cap. V | `ctb-cap5` | 72–73 (2) | 1 | 0 | **Verificado e reforçado** (+1) |
 | Cap. VI | `ctb-cap6` | 74–79 (6) | 4 | 0 | Pendente |
 | Cap. VII | `ctb-cap7` | 80–90 (11) | 9 | 0 | Pendente |
 | Cap. VIII | `ctb-cap8` | 91–95 (5) | 3 | 0 | Pendente |
@@ -145,7 +145,10 @@ portanto aproximada: 110 itens do arquivo não tiveram nenhum artigo detectado p
 ### Cap. V — Do cidadão (arts. 72–73)
 - Sem nenhuma questão detectada (0): (nenhum)
 - Com só 1 questão, candidatos a reforço (1): [73]
-- Status: Pendente
+- Status: **Verificado e reforçado** (2026-12-18)
+  - 72: único, sem incisos/parágrafos — já coberto, sem reforço.
+  - 73: tinha só o caput; +1 parágrafo único (campanhas de trânsito explicam atribuições/como solicitar — otr-0538).
+  - Item novo: otr-0538 (lote 6). Validado (id, tema, build, diff).
 
 ### Cap. VI — Educação para o trânsito (arts. 74–79)
 - Sem nenhuma questão detectada (0): (nenhum)
