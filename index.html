@@ -65,10 +65,10 @@ const ICO = {
 
 /* ============ A prova da PRF (edital de 2021, Cebraspe) ============ */
 // Ordem das matérias no caderno e itens de cada uma numa prova completa (contagem de cursinhos; o edital não fixa).
-const ORDEM = ['portugues', 'raciocinio', 'informatica', 'fisica', 'etica', 'geopolitica', 'ingles', 'transito', 'administrativo', 'constitucional', 'penal', 'processo-penal', 'leg-especial', 'direitos-humanos'];
-const PESOS = { portugues: 18, raciocinio: 6, informatica: 7, fisica: 5, etica: 6, geopolitica: 5, ingles: 8, transito: 30, administrativo: 7, constitucional: 7, penal: 5, 'processo-penal': 5, 'leg-especial': 6, 'direitos-humanos': 5 };
-const BLOCO_DE = { portugues: 'I', raciocinio: 'I', informatica: 'I', fisica: 'I', etica: 'I', geopolitica: 'I', ingles: 'I', transito: 'II', administrativo: 'III', constitucional: 'III', penal: 'III', 'processo-penal': 'III', 'leg-especial': 'III', 'direitos-humanos': 'III' };
-const CURTO = { portugues: 'Português', raciocinio: 'Raciocínio', informatica: 'Informática', fisica: 'Física', etica: 'Ética', geopolitica: 'Geopolítica', ingles: 'Inglês', transito: 'Trânsito', administrativo: 'Administrativo', constitucional: 'Constitucional', penal: 'Penal', 'processo-penal': 'Processo Penal', 'leg-especial': 'Leg. Especial', 'direitos-humanos': 'Dir. Humanos' };
+const ORDEM = ['portugues', 'raciocinio', 'informatica', 'fisica', 'etica', 'geopolitica', 'ingles', 'transito', 'ferrovias', 'hidrovias', 'administrativo', 'constitucional', 'penal', 'processo-penal', 'leg-especial', 'direitos-humanos'];
+const PESOS = { portugues: 18, raciocinio: 6, informatica: 7, fisica: 5, etica: 6, geopolitica: 5, ingles: 8, transito: 30, ferrovias: 5, hidrovias: 5, administrativo: 7, constitucional: 7, penal: 5, 'processo-penal': 5, 'leg-especial': 6, 'direitos-humanos': 5 }; // ferrovias/hidrovias: peso provisório (5) — ainda não há edital oficial com o SNT ferroviário/aquaviário publicado; ajustar quando sair.
+const BLOCO_DE = { portugues: 'I', raciocinio: 'I', informatica: 'I', fisica: 'I', etica: 'I', geopolitica: 'I', ingles: 'I', transito: 'II', ferrovias: 'II', hidrovias: 'II', administrativo: 'III', constitucional: 'III', penal: 'III', 'processo-penal': 'III', 'leg-especial': 'III', 'direitos-humanos': 'III' };
+const CURTO = { portugues: 'Português', raciocinio: 'Raciocínio', informatica: 'Informática', fisica: 'Física', etica: 'Ética', geopolitica: 'Geopolítica', ingles: 'Inglês', transito: 'Trânsito', ferrovias: 'Ferrovias', hidrovias: 'Hidrovias', administrativo: 'Administrativo', constitucional: 'Constitucional', penal: 'Penal', 'processo-penal': 'Processo Penal', 'leg-especial': 'Leg. Especial', 'direitos-humanos': 'Dir. Humanos' };
 // Mínimos do edital de 2021 e metas de folga (85 no total, cerca de 71% líquido em cada bloco).
 const BLOCOS = [
   { id: 'I', nome: 'Bloco I', sub: 'Básicas', itens: 55, min: 15, meta: 39 },
@@ -1465,6 +1465,44 @@ const TAXONOMIA_RAC = [
     { id: 'raciocinio-estatistica', nome: 'Estatística', temas: ['Estatística'] },
   ] },
 ];
+const TAXONOMIA_FERROVIAS = [{ id: 'fer-root', nome: 'Ferrovias · Regulamento dos Transportes Ferroviários (Decreto 1.832/1996)', filhos: [
+  { id: 'fer-contexto', nome: '0. Contexto constitucional · PRF em ferrovias (EC 142/2026)' },
+  { id: 'fer-cap1', nome: 'Cap. I · Disposições gerais (arts. 1º–16)' },
+  { id: 'fer-cap2', nome: 'Cap. II · Transporte de carga (arts. 17–33)', filhos: [
+    { id: 'fer-carga-precos', nome: 'Preços dos serviços (arts. 17–18)' },
+    { id: 'fer-carga-contrato', nome: 'Contrato de transporte (arts. 19–20)' },
+    { id: 'fer-carga-expedicao', nome: 'Expedição (arts. 21–24)' },
+    { id: 'fer-carga-armazenagem', nome: 'Armazenagem e estadia (arts. 25–28)' },
+    { id: 'fer-carga-deveres', nome: 'Deveres, obrigações e responsabilidades (arts. 29–33)' }
+  ] },
+  { id: 'fer-cap3', nome: 'Cap. III · Transporte de passageiros (arts. 34–53)', filhos: [
+    { id: 'fer-pass-condicoes', nome: 'Condições gerais (arts. 34–49)' },
+    { id: 'fer-pass-bagagens', nome: 'Transporte de bagagens (arts. 50–53)' }
+  ] },
+  { id: 'fer-cap4', nome: 'Cap. IV · Da segurança (arts. 54–57)' },
+  { id: 'fer-cap5', nome: 'Cap. V · Infrações e penalidades (arts. 58–64)' },
+  { id: 'fer-cap6', nome: 'Cap. VI · Disposições finais (arts. 65–68)' }
+] }];
+const TAXONOMIA_HIDROVIAS = [{ id: 'hid-root', nome: 'Hidrovias · Segurança do Tráfego Aquaviário (Lei 9.537/1997 e Decreto 2.596/1998)', filhos: [
+  { id: 'hid-contexto', nome: '0. Contexto constitucional · PRF em hidrovias (EC 142/2026)' },
+  { id: 'hid-lesta', nome: '1. LESTA · Lei 9.537/1997', filhos: [
+    { id: 'hid-lesta-gerais', nome: 'Disposições gerais (arts. 1º–6º)' },
+    { id: 'hid-lesta-pessoal', nome: 'Do pessoal (arts. 7º–11)' },
+    { id: 'hid-lesta-praticagem', nome: 'Serviço de praticagem (arts. 12–15-C)' },
+    { id: 'hid-lesta-medidas', nome: 'Medidas administrativas (arts. 16–21)' },
+    { id: 'hid-lesta-penalidades', nome: 'Penalidades (arts. 22–35)' },
+    { id: 'hid-lesta-finais', nome: 'Disposições finais e transitórias (arts. 36–42)' }
+  ] },
+  { id: 'hid-rlesta', nome: '2. RLESTA · Decreto 2.596/1998', filhos: [
+    { id: 'hid-rlesta-pessoal', nome: 'Do pessoal (arts. 1º–2º)' },
+    { id: 'hid-rlesta-navegacao', nome: 'Navegação e embarcações (arts. 3º–5º)' },
+    { id: 'hid-rlesta-praticagem', nome: 'Serviço de praticagem (art. 6º)' },
+    { id: 'hid-rlesta-infr-gerais', nome: 'Infrações — disposições gerais (arts. 7º–10)' },
+    { id: 'hid-rlesta-infr-autores', nome: 'Infrações imputáveis aos autores materiais (arts. 11–28)' },
+    { id: 'hid-rlesta-medidas', nome: 'Medidas administrativas (art. 29)' },
+    { id: 'hid-rlesta-finais', nome: 'Disposições finais e transitórias (arts. 30–33)' }
+  ] }
+] }];
 function percorrerTaxonomiaPt(nos = TAXONOMIA_PT, caminho = []) {
   return nos.flatMap(n => {
     const atual = [...caminho, n.nome];
@@ -1487,6 +1525,8 @@ const NOS_CTB = percorrerTaxonomiaPt(TAXONOMIA_CTB);
 const TAXONOMIAS_POR_MATERIA = {
   portugues: TAXONOMIA_PT,
   transito: TAXONOMIA_CTB,
+  ferrovias: TAXONOMIA_FERROVIAS,
+  hidrovias: TAXONOMIA_HIDROVIAS,
   administrativo: TAXONOMIA_ADM,
   constitucional: TAXONOMIA_CONST,
   'direitos-humanos': TAXONOMIA_DH,
@@ -1751,7 +1791,7 @@ async function renomearImagemStamina(materia, id, nome) {
   await carregarImagensStamina(materia);
 }
 function renderStTree() {
-  const ms = MATERIAS.length ? MATERIAS : ORDEM.map(s => ({ slug: s, curto: curto(s) }));
+  const presentes = new Set(MATERIAS.map(m => m.slug)); const ms = MATERIAS.concat(ORDEM.filter(s => !presentes.has(s)).map(s => ({ slug: s, curto: curto(s) })));
   return ms.map(m => {
     const temas = OBJ.temas.filter(t => t.materia === m.slug);
     const taxonomia = taxonomiaMateria(m.slug);
@@ -2204,7 +2244,7 @@ function renderStDesempenho() {
     <div class="eixo-st pc" aria-hidden="true">${S.map(x => `<span>${x.n ? pc(x) : ''}</span>`).join('')}</div></div>`;
   // Matérias: barras empilhadas no mesmo padrão do gráfico por data.
   const PM = porMateriaSt(), maxPM = Math.max(10, ...PM.map(m => m.tentativas)), hPM = v => (v / maxPM * 58).toFixed(1);
-  const siglaMateria = { portugues: 'Port.', transito: 'Trânsito', raciocinio: 'Racioc.', informatica: 'Inform.', fisica: 'Física', etica: 'Ética', geopolitica: 'Geopol.', ingles: 'Inglês', administrativo: 'Admin.', constitucional: 'Const.', penal: 'Penal', 'processo-penal': 'Proc. Penal', 'leg-especial': 'Leg. Esp.', 'direitos-humanos': 'Dir. Hum.' };
+  const siglaMateria = { portugues: 'Port.', transito: 'Trânsito', ferrovias: 'Ferrovias', hidrovias: 'Hidrovias', raciocinio: 'Racioc.', informatica: 'Inform.', fisica: 'Física', etica: 'Ética', geopolitica: 'Geopol.', ingles: 'Inglês', administrativo: 'Admin.', constitucional: 'Const.', penal: 'Penal', 'processo-penal': 'Proc. Penal', 'leg-especial': 'Leg. Esp.', 'direitos-humanos': 'Dir. Hum.' };
   const colPM = PM.map(m => `<div class="col" title="${esc(curto(m.slug))}: ${m.tentativas} respostas, ${m.certas} certas e ${m.tentativas - m.certas} erradas"><span>${m.tentativas || ''}</span><span class="pilha">${m.certas ? `<i class="c" style="height:${hPM(m.certas)}px"></i>` : ''}${m.tentativas > m.certas ? `<i class="e" style="height:${hPM(m.tentativas - m.certas)}px"></i>` : ''}</span></div>`).join('');
   const pmCard = `<div class="card sd-chart-card sd-chart-materia"><b style="font-size:16px">Acertos e erros por matéria</b><p class="leg2"><span><i style="background:var(--sc)"></i>certas</span><span><i style="background:var(--se)"></i>erradas</span></p><div class="materias-chart-scroll"><div class="cols-st materias-chart" role="img" aria-label="${esc(PM.map(m => `${curto(m.slug)}: ${m.certas} certas e ${m.tentativas - m.certas} erradas`).join('; '))}">${colPM}</div><div class="eixo-st materias-eixo" aria-hidden="true">${PM.map(m => `<span title="${esc(curto(m.slug))}">${esc(siglaMateria[m.slug] || curto(m.slug))}</span>`).join('')}</div><div class="eixo-st pc materias-eixo" aria-hidden="true">${PM.map(m => `<span>${m.tentativas ? pct(m.certas / m.tentativas) + '%' : '–'}</span>`).join('')}</div></div></div>`;
   el.innerHTML = bandaSt('stamina-desempenho') + `<div class="pag">
