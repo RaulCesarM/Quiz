@@ -49,7 +49,10 @@ async function main() {
   // Stamina (objetivas/<matéria>.json): múltipla escolha, gabarito de A a E. A matéria vem do nome do arquivo.
   // Explicação (igual para quem acertou e quem errou): texto (a explicação inteira, com a regra, o caso e por que
   // as alternativas que confundem não servem), exemplos (dois) e dica (o macete).
-  const objetivas = [], slugs = new Set(indice.materias.map(m => m.slug));
+  // Matérias que existem só na Stamina (objetivas/), sem modo Simulado/Prova — por isso não aparecem
+  // em questoes/indice.json. Mantidas aqui à parte para a checagem abaixo não as rejeitar como erro.
+  const MATERIAS_SO_STAMINA = new Set(['ferrovias', 'hidrovias']);
+  const objetivas = [], slugs = new Set([...indice.materias.map(m => m.slug), ...MATERIAS_SO_STAMINA]);
   let arquivosObj = [];
   try { arquivosObj = (await readdir(new URL('objetivas/', RAIZ))).filter(n => n.endsWith('.json')).sort(); } catch { /* pasta opcional */ }
   for (const arquivo of arquivosObj) {
