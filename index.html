@@ -1752,6 +1752,44 @@ const TAXONOMIA_HIDROVIAS = [{ id: 'hid-root', nome: 'Hidrovias · Segurança do
     { id: 'hid-rlesta-finais', nome: 'Disposições finais e transitórias (arts. 30–33)' }
   ] }
 ] }];
+const TAXONOMIA_HIST = [{ id: 'hist-root', nome: 'História da PRF · fichas (Revisão de Concursos)', filhos: [
+  { id: 'hist-cap01', nome: '1. Antecedentes e criação', filhos: [
+    { id: 'hist-001', nome: 'Automóvel, estradas e modernização do Brasil no início do século XX', codigo: 'HPRF-001', imagens: ['imagens/historia/HPRF-001.jpg'] },
+    { id: 'hist-002', nome: 'Primeiras normas rodoviárias: 1910 e 1922', codigo: 'HPRF-002', imagens: ['imagens/historia/HPRF-002.jpg'] },
+    { id: 'hist-003', nome: 'Rodoviarismo no governo Washington Luís', codigo: 'HPRF-003', imagens: ['imagens/historia/HPRF-003.jpg'] },
+    { id: 'hist-004', nome: 'Decreto nº 18.323/1928: marco de criação', codigo: 'HPRF-004', imagens: ['imagens/historia/HPRF-004.jpg'] },
+    { id: 'hist-005', nome: 'Polícia das Estradas: missão e fiscalização inicial', codigo: 'HPRF-005', imagens: ['imagens/historia/HPRF-005.jpg'] },
+    { id: 'hist-006', nome: '24 de julho: data de criação da PRF', codigo: 'HPRF-006', imagens: ['imagens/historia/HPRF-006.jpg'] },
+  ] },
+  { id: 'hist-cap02', nome: '2. Primeira organização operacional', filhos: [
+    { id: 'hist-007', nome: 'Antônio Félix Filho, o “Turquinho”', codigo: 'HPRF-007', imagens: ['imagens/historia/HPRF-007.jpg'] },
+    { id: 'hist-008', nome: 'Primeiras rodovias patrulhadas em 1935', codigo: 'HPRF-008', imagens: ['imagens/historia/HPRF-008.jpg'] },
+    { id: 'hist-009', nome: 'Primeiro quadro de Inspetores de Tráfego', codigo: 'HPRF-009', imagens: ['imagens/historia/HPRF-009.jpg'] },
+    { id: 'hist-010', nome: '23 de julho: Dia do Policial Rodoviário Federal', codigo: 'HPRF-010', imagens: ['imagens/historia/HPRF-010.jpg'] },
+    { id: 'hist-011', nome: 'Motocicletas, vigilância e rotina dos primeiros patrulheiros', codigo: 'HPRF-011', imagens: ['imagens/historia/HPRF-011.jpg'] },
+  ] },
+  { id: 'hist-cap03', nome: '3. DNER, expansão e capilaridade', filhos: [
+    { id: 'hist-012', nome: 'DNER e a reorganização rodoviária de 1945', codigo: 'HPRF-012', imagens: ['imagens/historia/HPRF-012.jpg'] },
+    { id: 'hist-013', nome: 'A denominação Polícia Rodoviária Federal', codigo: 'HPRF-013', imagens: ['imagens/historia/HPRF-013.jpg'] },
+    { id: 'hist-014', nome: 'Expansão da malha rodoviária e da atuação da PRF', codigo: 'HPRF-014', imagens: ['imagens/historia/HPRF-014.jpg'] },
+    { id: 'hist-015', nome: 'Postos, delegacias e presença regional', codigo: 'HPRF-015', imagens: ['imagens/historia/HPRF-015.jpg'] },
+  ] },
+  { id: 'hist-cap04', nome: '4. Constitucionalização e bases legais', filhos: [
+    { id: 'hist-016', nome: 'Constituição de 1988 e o Sistema de Segurança Pública', codigo: 'HPRF-016', imagens: ['imagens/historia/HPRF-016.jpg'] },
+    { id: 'hist-017', nome: 'Art. 144, §2º: missão constitucional da PRF', codigo: 'HPRF-017', imagens: ['imagens/historia/HPRF-017.jpg'] },
+    { id: 'hist-018', nome: 'Vinculação ao Ministério da Justiça em 1991', codigo: 'HPRF-018', imagens: ['imagens/historia/HPRF-018.jpg'] },
+    { id: 'hist-019', nome: 'Decreto nº 1.655/1995: competências da PRF', codigo: 'HPRF-019', imagens: ['imagens/historia/HPRF-019.jpg'] },
+    { id: 'hist-020', nome: 'Código de Trânsito Brasileiro e a PRF', codigo: 'HPRF-020', imagens: ['imagens/historia/HPRF-020.jpg'] },
+    { id: 'hist-021', nome: 'Lei nº 9.654/1998 e a carreira de Policial Rodoviário Federal', codigo: 'HPRF-021', imagens: ['imagens/historia/HPRF-021.jpg'] },
+  ] },
+  { id: 'hist-cap05', nome: '5. Formação e evolução institucional', filhos: [
+    { id: 'hist-022', nome: 'Evolução da carreira e exigência de nível superior', codigo: 'HPRF-022', imagens: ['imagens/historia/HPRF-022.jpg'] },
+    { id: 'hist-023', nome: 'Centros de treinamento e formação policial', codigo: 'HPRF-023', imagens: ['imagens/historia/HPRF-023.jpg'] },
+    { id: 'hist-024', nome: 'Academia Nacional da PRF em 2014', codigo: 'HPRF-024', imagens: ['imagens/historia/HPRF-024.jpg'] },
+    { id: 'hist-025', nome: 'UniPRF: formação, capacitação e especialização', codigo: 'HPRF-025', imagens: ['imagens/historia/HPRF-025.jpg'] },
+    { id: 'hist-026', nome: 'Da fiscalização rodoviária à segurança pública integrada', codigo: 'HPRF-026', imagens: ['imagens/historia/HPRF-026.jpg'] },
+  ] },
+] }];
 function percorrerTaxonomiaPt(nos = TAXONOMIA_PT, caminho = []) {
   return nos.flatMap(n => {
     const atual = [...caminho, n.nome];
@@ -1774,6 +1812,7 @@ const NOS_CTB = percorrerTaxonomiaPt(TAXONOMIA_CTB);
 const TAXONOMIAS_POR_MATERIA = {
   portugues: TAXONOMIA_PT,
   transito: TAXONOMIA_CTB,
+  historia: TAXONOMIA_HIST,
   ferrovias: TAXONOMIA_FERROVIAS,
   hidrovias: TAXONOMIA_HIDROVIAS,
   administrativo: TAXONOMIA_ADM,
@@ -2020,22 +2059,29 @@ async function carregarArtigosCTB() {
   })();
   return CTB_ARTIGOS_CARREGANDO;
 }
-// Pe da letra de Portugues: uma regra/explicacao original por ficha (nao e texto de lei, e um resumo
-// didatico escrito pra esse app), carregado uma unica vez sob demanda, mesmo esquema do CTB acima.
-let PT_REGRAS_CACHE = null; // {"por-001": "texto da regra...", ...} ou null se ainda nao carregou
-let PT_REGRAS_CARREGANDO = null;
-async function carregarRegrasPT() {
-  if (PT_REGRAS_CACHE) return PT_REGRAS_CACHE;
-  if (PT_REGRAS_CARREGANDO) return PT_REGRAS_CARREGANDO;
-  PT_REGRAS_CARREGANDO = (async () => {
+// Pe da letra "regra unica": uma explicacao original por ficha (nao e texto de lei, e um resumo
+// didatico escrito pra esse app), carregado uma unica vez sob demanda, por materia. Cada materia usa
+// seu proprio arquivo em dados/ (comecou com Portugues, generalizado pra outras materias sem artigo).
+const PE_DA_LETRA_REGRA_UNICA = {
+  portugues: 'dados/pt_regras.json',
+  historia: 'dados/hist_fichas.json',
+};
+const REGRA_UNICA_CACHE = {}; // materia -> {"por-001": "texto..."} ou undefined se ainda nao carregou
+const REGRA_UNICA_CARREGANDO = {};
+async function carregarRegraUnica(materia) {
+  const arquivo = PE_DA_LETRA_REGRA_UNICA[materia];
+  if (!arquivo) return {};
+  if (REGRA_UNICA_CACHE[materia]) return REGRA_UNICA_CACHE[materia];
+  if (REGRA_UNICA_CARREGANDO[materia]) return REGRA_UNICA_CARREGANDO[materia];
+  REGRA_UNICA_CARREGANDO[materia] = (async () => {
     try {
-      const r = await fetch('dados/pt_regras.json');
-      PT_REGRAS_CACHE = await r.json();
-    } catch (e) { PT_REGRAS_CACHE = {}; }
-    PT_REGRAS_CARREGANDO = null;
-    return PT_REGRAS_CACHE;
+      const r = await fetch(arquivo);
+      REGRA_UNICA_CACHE[materia] = await r.json();
+    } catch (e) { REGRA_UNICA_CACHE[materia] = {}; }
+    delete REGRA_UNICA_CARREGANDO[materia];
+    return REGRA_UNICA_CACHE[materia];
   })();
-  return PT_REGRAS_CARREGANDO;
+  return REGRA_UNICA_CARREGANDO[materia];
 }
 async function carregarImagensStamina(materia) {
   if (!taxonomiaMateria(materia)) { ST_IMGS_POR_NO = new Map(); ST_IMGS_MATERIA_CARREGADA = materia; return; }
@@ -2295,19 +2341,20 @@ function imagemOverlay() {
   // Texto oficial do(s) artigo(s) do CTB mapeados pra essa ficha (domínio público, Lei 9.503/97) — é
   // consulta, não galeria: por isso vive dentro do mesmo overlay, sem ícone nem navegação própria.
   const artigos = (noDaPasta && noDaPasta.artigos) || [];
-  const ehPortugues = materia === 'portugues';
-  const temPeDaLetra = artigos.length > 0 || ehPortugues;
+  const regraUnicaArquivo = PE_DA_LETRA_REGRA_UNICA[materia];
+  const temPeDaLetra = artigos.length > 0 || !!regraUnicaArquivo;
   const botaoTextoHtml = temPeDaLetra
     ? `<button type="button" class="st-imagem-acao" data-st-toggle-texto-lei>${ST_IMG_PASTA.verTexto ? 'Ocultar pé da letra' : 'Ver pé da letra'}</button>`
     : '';
   let textoLeiHtml = '';
   if (temPeDaLetra && ST_IMG_PASTA.verTexto) {
-    if (ehPortugues) {
-      // Portugues nao tem "artigo de lei": e uma unica regra/explicacao original por ficha.
-      if (!PT_REGRAS_CACHE) {
+    if (regraUnicaArquivo) {
+      // Regra unica por ficha (nao e texto de lei): mesmo esquema de Portugues, generalizado por materia.
+      const cache = REGRA_UNICA_CACHE[materia];
+      if (!cache) {
         textoLeiHtml = '<div class="st-texto-lei"><p class="aviso">Carregando pé da letra…</p></div>';
       } else {
-        const texto = PT_REGRAS_CACHE[tema] || null;
+        const texto = cache[tema] || null;
         textoLeiHtml = texto
           ? `<div class="st-texto-lei"><article class="st-texto-artigo">${formatarTextoLegal(texto)}</article></div>`
           : '<div class="st-texto-lei"><p class="aviso">Pé da letra ainda não disponível para esta ficha.</p></div>';
@@ -2485,7 +2532,7 @@ $('v-stamina').addEventListener('click', async ev => {
     else if (ST_IMGS_MATERIA_CARREGADA !== materia) await carregarImagensStamina(materia);
     ST_IMG_PASTA = { materia, tema, nome, selecionadoId: null, cheio: false, verTexto: false, artigoAberto: null };
     if (!CTB_ARTIGOS_CACHE) carregarArtigosCTB().then(() => { if (ST_IMG_PASTA) renderStamina(); });
-    if (materia === 'portugues' && !PT_REGRAS_CACHE) carregarRegrasPT().then(() => { if (ST_IMG_PASTA) renderStamina(); });
+    if (PE_DA_LETRA_REGRA_UNICA[materia] && !REGRA_UNICA_CACHE[materia]) carregarRegraUnica(materia).then(() => { if (ST_IMG_PASTA) renderStamina(); });
     renderStamina();
     return;
   }
