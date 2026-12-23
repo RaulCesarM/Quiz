@@ -409,6 +409,43 @@
         "esp-027": 1,
         "esp-028": 1
       }
+    },
+    {
+      "slug": "historia",
+      "prefixo": "hpr",
+      "nome": "História da PRF",
+      "curto": "História",
+      "bloco": "I",
+      "arquivo": "historia.json",
+      "total": 104,
+      "temas": {
+        "hist-001": 4,
+        "hist-002": 4,
+        "hist-003": 4,
+        "hist-004": 4,
+        "hist-005": 4,
+        "hist-006": 4,
+        "hist-007": 4,
+        "hist-008": 4,
+        "hist-009": 4,
+        "hist-010": 4,
+        "hist-011": 4,
+        "hist-012": 4,
+        "hist-013": 4,
+        "hist-014": 4,
+        "hist-015": 4,
+        "hist-016": 4,
+        "hist-017": 4,
+        "hist-018": 4,
+        "hist-019": 4,
+        "hist-020": 4,
+        "hist-021": 4,
+        "hist-022": 4,
+        "hist-023": 4,
+        "hist-024": 4,
+        "hist-025": 4,
+        "hist-026": 4
+      }
     }
   ]
 }
