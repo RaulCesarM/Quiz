@@ -1,0 +1,380 @@
+[
+  {
+    "id": "oes-0001",
+    "tema": "esp-001",
+    "enunciado": "Um policial rodoviário precisa ler rapidamente um comunicado interno em espanhol para localizar apenas a data da próxima operação na fronteira. Qual estratégia de leitura é a mais adequada nesse caso?",
+    "alternativas": [
+      "Scanning (leitura de varredura), buscando diretamente números e palavras-chave relacionadas a datas",
+      "Leitura palavra por palavra, traduzindo mentalmente cada termo para o português",
+      "Skimming (leitura geral), tentando captar apenas o tema central do texto",
+      "Leitura analítica profunda, interpretando todas as intenções do autor do comunicado"
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "Quando o objetivo é encontrar uma informação pontual e específica dentro de um texto (como uma data, um número ou um nome), a estratégia mais eficiente é o 'scanning', que consiste em percorrer o texto visualmente em busca apenas do dado procurado, ignorando o restante do conteúdo. O skimming é usado para captar a ideia geral do texto, não um dado específico. A tradução palavra por palavra é lenta e desnecessária para esse objetivo. A leitura analítica profunda é usada quando se precisa compreender argumentos e intenções, não para localizar um dado isolado.",
+      "exemplos": [
+        "Para saber a que horas sai o ônibus, basta passar os olhos pelo quadro de horários procurando o número.",
+        "Ao procurar o preço de um produto num anúncio, o leitor ignora o texto publicitário e vai direto ao valor."
+      ],
+      "dica": "Procurar um dado específico = scanning; captar a ideia geral = skimming."
+    },
+    "lote": 1
+  },
+  {
+    "id": "oes-0002",
+    "tema": "esp-007",
+    "enunciado": "Leia o trecho: \"El conductor frenó bruscamente al ver el control policial, pero ya era demasiado tarde: la multa estaba hecha.\" Pode-se inferir do contexto que:",
+    "alternativas": [
+      "O motorista parou a tempo de evitar qualquer problema com a polícia",
+      "O motorista cometeu alguma infração antes de avistar o controle policial",
+      "O controle policial não estava autorizado a multar motoristas",
+      "A multa havia sido aplicada antes mesmo de o motorista ver o controle"
+    ],
+    "gabarito": "B",
+    "explicacao": {
+      "texto": "A inferência é a capacidade de deduzir uma informação que não está dita explicitamente, mas que decorre logicamente do texto. A expressão 'ya era demasiado tarde: la multa estaba hecha' indica que a infração (provavelmente excesso de velocidade, já que ele freou bruscamente ao ver o controle) já havia sido cometida antes de o motorista perceber a fiscalização, e por isso a multa foi inevitável. As demais opções contradizem essa leitura lógica do contexto.",
+      "exemplos": [
+        "Cuando ella apagó rápido el cigarrillo al ver a su jefe, quedó claro que no debía estar fumando allí.",
+        "Él escondió el teléfono apenas sonó la alarma, lo que sugiere que lo usaba sin permiso."
+      ],
+      "dica": "Inferir é concluir algo que o texto sugere, mas não afirma diretamente."
+    },
+    "lote": 1
+  },
+  {
+    "id": "oes-0003",
+    "tema": "esp-015",
+    "enunciado": "\"La patrulla detuvo el vehículo porque sus faros delanteros estaban apagados.\" No trecho, a quem se refere o pronome possessivo \"sus\"?",
+    "alternativas": [
+      "À patrulha (la patrulla)",
+      "Ao veículo (el vehículo)",
+      "Aos faróis (los faros)",
+      "A um elemento que não aparece no texto"
+    ],
+    "gabarito": "B",
+    "explicacao": {
+      "texto": "Na referenciação pronominal, é preciso identificar corretamente o antecedente de um pronome dentro do texto. Em espanhol, 'sus' é um possessivo que concorda em número com o que é possuído (faros, plural), mas remete ao possuidor, que no contexto é o veículo (el vehículo), já que são os faróis do carro que estavam apagados. 'La patrulla' é quem realizou a ação de deter o carro, não a dona dos faróis mencionados na oração subordinada.",
+      "exemplos": [
+        "El camión perdió el control porque sus frenos fallaron en la bajada.",
+        "La moto no pudo adelantar porque su motor se había recalentado."
+      ],
+      "dica": "Para achar o antecedente de um pronome, pergunte: de quem são os faróis/frenos/etc.?"
+    },
+    "lote": 1
+  },
+  {
+    "id": "oes-0004",
+    "tema": "esp-019",
+    "enunciado": "Complete a frase com o conector adequado: \"El agente revisó la documentación del camión; _____, verificó el estado de los neumáticos.\"",
+    "alternativas": [
+      "sin embargo",
+      "además",
+      "aunque",
+      "a pesar de"
+    ],
+    "gabarito": "B",
+    "explicacao": {
+      "texto": "O contexto exige um conector de adição, pois o agente realizou duas ações complementares (revisou a documentação E verificou os pneus), sem nenhuma ideia de oposição entre elas. 'Además' (além disso) é o conector de adição adequado. 'Sin embargo' e 'aunque' e 'a pesar de' introduzem ideias de contraste ou concessão, o que não se encaixa no sentido da frase, já que não há contradição entre as duas ações descritas.",
+      "exemplos": [
+        "El inspector midió la velocidad del auto; además, fotografió la placa.",
+        "La oficial llamó a la grúa; además, avisó a los otros conductores sobre el accidente."
+      ],
+      "dica": "Duas ideias que se somam pedem 'además'; ideias que se opõem pedem 'sin embargo' ou 'aunque'."
+    },
+    "lote": 1
+  },
+  {
+    "id": "oes-0005",
+    "tema": "esp-021",
+    "enunciado": "A palavra espanhola \"accidente\" é um exemplo claro de:",
+    "alternativas": [
+      "Falso cognato, pois tem significado totalmente diferente do português",
+      "Cognato, pois mantém forma e significado semelhantes ao português \"acidente\"",
+      "Heterogenérico, pois muda de gênero em relação ao português",
+      "Heterotônico, pois a sílaba tônica muda em relação ao português"
+    ],
+    "gabarito": "B",
+    "explicacao": {
+      "texto": "Cognatos são palavras que possuem grafia/forma semelhante e também o mesmo significado nos dois idiomas, facilitando a compreensão. 'Accidente' em espanhol significa exatamente o mesmo que 'acidente' em português, sendo, portanto, um cognato verdadeiro. Não se trata de falso cognato (que teria significado diferente), nem envolve mudança de gênero gramatical ou de sílaba tônica entre os dois idiomas nesse caso.",
+      "exemplos": [
+        "El hospital atendió a los heridos del choque con rapidez.",
+        "La ambulancia llegó al lugar en pocos minutos."
+      ],
+      "dica": "Cognato verdadeiro: parece e significa a mesma coisa nos dois idiomas."
+    },
+    "lote": 1
+  },
+  {
+    "id": "oes-0006",
+    "tema": "esp-022",
+    "enunciado": "Na frase \"El policía pidió al conductor que mostrara su carnet de conducir\", a palavra \"carnet\" corresponde, em sentido, a:",
+    "alternativas": [
+      "Carnê (livro de pagamento em prestações)",
+      "Carteira de habilitação (documento de motorista)",
+      "Caderno de anotações",
+      "Carnaval"
+    ],
+    "gabarito": "B",
+    "explicacao": {
+      "texto": "Trata-se de um falso cognato (heterossemântico): embora 'carnet' se pareça com 'carnê' em português, na expressão 'carnet de conducir' o termo significa carteira de habilitação/documento de motorista, e não um livro de pagamentos parcelados. Esse tipo de palavra engana o leitor justamente por lembrar um termo português com significado diferente.",
+      "exemplos": [
+        "Olvidó el carnet en casa y tuvo que volver a buscarlo antes del viaje.",
+        "Para sacar el carnet de conducir, el joven rindió un examen teórico y uno práctico."
+      ],
+      "dica": "'Carnet' em espanhol de trânsito é documento pessoal, não é carnê de pagamento."
+    },
+    "lote": 1
+  },
+  {
+    "id": "oes-0007",
+    "tema": "esp-027",
+    "enunciado": "Assinale a alternativa em que o substantivo espanhol apresenta gênero gramatical diferente do seu equivalente em português:",
+    "alternativas": [
+      "la sangre (o sangue)",
+      "el libro (o livro)",
+      "la mesa (a mesa)",
+      "el perro (o cachorro)"
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "Os substantivos heterogenéricos são aqueles cujo gênero gramatical difere entre o espanhol e o português. 'La sangre' é feminino em espanhol, enquanto 'o sangue' é masculino em português, configurando um caso clássico de heterogenérico. Nas demais opções, o gênero coincide nos dois idiomas: 'el libro/o livro' (masculino), 'la mesa/a mesa' (feminino) e 'el perro/o cachorro' (masculino).",
+      "exemplos": [
+        "La sangre del herido manchó el asfalto después del choque.",
+        "Es importante donar sangre regularmente para ayudar a los hospitales."
+      ],
+      "dica": "Heterogenérico muda de gênero entre espanhol e português: decore os clássicos como 'la sangre', 'la leche', 'el equipo'."
+    },
+    "lote": 1
+  },
+  {
+    "id": "oes-0008",
+    "tema": "esp-028",
+    "enunciado": "Em relação à acentuação tônica, a palavra espanhola \"fútbol\" é classificada como heterotônica em relação à palavra portuguesa \"futebol\" porque:",
+    "alternativas": [
+      "Em espanhol a sílaba tônica é a penúltima (fút-bol), enquanto em português é a última (fu-te-BOL)",
+      "Em espanhol não existe acento tônico nessa palavra",
+      "As duas palavras têm exatamente a mesma pronúncia e acentuação",
+      "Em português a palavra é proparoxítona e em espanhol é paroxítona"
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "Palavras heterotônicas são aquelas cognatas que, apesar de semelhantes na escrita, têm a sílaba tônica (mais forte na pronúncia) em posição diferente nos dois idiomas. Em espanhol, 'fútbol' é paroxítona, com acento gráfico marcando a sílaba tônica em 'fút'; em português, 'futebol' é oxítona, com força tônica na última sílaba 'bol'. Essa diferença de posição da sílaba tônica, mantendo grafia semelhante, é exatamente o que define o heterotonismo.",
+      "exemplos": [
+        "A los aficionados les encanta ver un buen partido de fútbol los domingos.",
+        "El entrenador pidió más entrega durante el segundo tiempo del partido."
+      ],
+      "dica": "Heterotônica: escrita parecida, mas a força da pronúncia cai em sílaba diferente."
+    },
+    "lote": 1
+  },
+  {
+    "id": "oes-0009",
+    "tema": "esp-033",
+    "enunciado": "Complete corretamente: \"_____ agua del río estaba contaminada después del derrame del camión cisterna.\"",
+    "alternativas": [
+      "La",
+      "El",
+      "Las",
+      "Los"
+    ],
+    "gabarito": "B",
+    "explicacao": {
+      "texto": "Em espanhol, substantivos femininos singulares que começam por 'a' ou 'ha' tônico (com acento de intensidade na primeira sílaba) utilizam o artigo masculino 'el' no singular, por razões fonéticas, mesmo continuando femininos na concordância (por isso se diz 'el agua contaminada', e não 'contaminado'). 'Agua' é um desses casos clássicos. No plural, usa-se normalmente o artigo feminino: 'las aguas'. As opções 'la' e 'los' não se aplicam a esse caso específico.",
+      "exemplos": [
+        "El hambre de los sobrevivientes del naufragio era evidente tras tantas horas en el mar.",
+        "El águila sobrevoló la autopista antes de posarse cerca del puente."
+      ],
+      "dica": "Substantivo feminino com 'a' tônica no início pede 'el' no singular: el agua, el hambre, el águila."
+    },
+    "lote": 1
+  },
+  {
+    "id": "oes-0010",
+    "tema": "esp-036",
+    "enunciado": "Assinale o plural correto de \"el peatón\" (o pedestre):",
+    "alternativas": [
+      "los peatons",
+      "los peatónes",
+      "los peatones",
+      "los peatoness"
+    ],
+    "gabarito": "C",
+    "explicacao": {
+      "texto": "Em espanhol, os substantivos terminados em consoante (exceto 's' em palavras já plurais invariáveis) formam o plural acrescentando '-es'. Como 'peatón' termina em 'n', o plural correto é 'peatones', perdendo o acento gráfico porque a sílaba tônica passa a ser a penúltima naturalmente (regra de acentuação das palavras terminadas em 's', 'n' ou vogal). As demais formas apresentadas não seguem a regra correta de formação de plural do espanhol.",
+      "exemplos": [
+        "Los camiones circulaban despacio por la zona escolar.",
+        "Las conversaciones entre los oficiales duraron varios minutos en el puesto de control."
+      ],
+      "dica": "Palavra terminada em consoante geralmente forma plural com '-es': peatón → peatones."
+    },
+    "lote": 1
+  },
+  {
+    "id": "oes-0011",
+    "tema": "esp-037",
+    "enunciado": "Assinale a opção que completa corretamente a frase: \"Fue un _____ accidente en la autopista, con varios vehículos involucrados.\"",
+    "alternativas": [
+      "grande",
+      "gran",
+      "grandes",
+      "grandísimo"
+    ],
+    "gabarito": "B",
+    "explicacao": {
+      "texto": "O adjetivo 'grande' sofre apócope (perda da sílaba final) quando precede um substantivo singular, masculino ou feminino, transformando-se em 'gran'. Assim, diz-se 'un gran accidente' e não 'un grande accidente'. A forma apocopada só ocorre antes do substantivo no singular; depois do substantivo ou no plural, usa-se a forma completa 'grande(s)'. A grafia 'grande' (sem apócope) está incorreta nesse contexto antes do substantivo.",
+      "exemplos": [
+        "Fue un gran error cruzar la vía sin mirar a ambos lados.",
+        "La ciudad construyó un gran puente para descongestionar el tránsito."
+      ],
+      "dica": "'Grande' vira 'gran' antes de substantivo singular, seja masculino ou feminino."
+    },
+    "lote": 1
+  },
+  {
+    "id": "oes-0012",
+    "tema": "esp-040",
+    "enunciado": "Complete: \"El agente vio al motociclista y _____ hizo una señal para que se detuviera.\"",
+    "alternativas": [
+      "le",
+      "lo",
+      "la",
+      "les"
+    ],
+    "gabarito": "B",
+    "explicacao": {
+      "texto": "O verbo 'hacer' nessa construção ('hacerle una señal a alguien' = fazer um sinal para alguém) admite tanto o complemento direto quanto, em alguns usos, o indireto, mas quando o pronome substitui diretamente a pessoa que recebe a ação de ser sinalizada (objeto direto masculino singular - 'al motociclista'), a forma mais recomendada pela norma geral (não leísta) é 'lo'. Como 'motociclista' é masculino singular e funciona como complemento direto de 'ver/hacer señal a alguien' em uso padrão não leísta, usa-se 'lo'. 'Le' seria leísmo (aceito em certas variantes, mas não a forma padrão cobrada em provas), 'la' é feminino e 'les' é plural, não condizendo com o singular masculino do contexto.",
+      "exemplos": [
+        "El oficial detuvo al conductor y lo multó por exceso de velocidad.",
+        "La patrulla siguió al camión y lo escoltó hasta la frontera."
+      ],
+      "dica": "Para objeto direto masculino singular de pessoa, a forma padrão (não leísta) é 'lo', não 'le'."
+    },
+    "lote": 1
+  },
+  {
+    "id": "oes-0013",
+    "tema": "esp-042",
+    "enunciado": "Complete com a forma correta do presente do indicativo: \"Yo _____ con mucho cuidado quando atravieso un puesto de control policial.\"",
+    "alternativas": [
+      "conduzco",
+      "conduco",
+      "condusco",
+      "conduzo"
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "O verbo 'conducir' é irregular no presente do indicativo na primeira pessoa do singular, sofrendo a alteração ortográfica de 'c' para 'zc' diante de 'o', resultando em 'yo conduzco'. Essa mudança ocorre em diversos verbos terminados em '-ucir' (como 'traducir' → 'traduzco', 'producir' → 'produzco'), para manter o som correto diante da vogal 'o'. As demais grafias apresentadas não correspondem à forma correta do verbo.",
+      "exemplos": [
+        "Yo traduzco los documentos oficiales del español al portugués todos los días.",
+        "Ella produce informes semanales sobre los accidentes de tránsito en la región."
+      ],
+      "dica": "Verbos em '-ucir' trocam 'c' por 'zc' na 1ª pessoa do presente: conducir → conduzco."
+    },
+    "lote": 1
+  },
+  {
+    "id": "oes-0014",
+    "tema": "esp-044",
+    "enunciado": "Complete com a forma correta do pretérito indefinido: \"Ayer, el camión _____ un control de la Policía Federal de Carreteras.\"",
+    "alternativas": [
+      "evitaba",
+      "evitó",
+      "evitará",
+      "evite"
+    ],
+    "gabarito": "B",
+    "explicacao": {
+      "texto": "O advérbio 'ayer' (ontem) indica uma ação pontual e concluída no passado, exigindo o uso do pretérito indefinido (pretérito perfecto simple), e não do pretérito imperfeito ('evitaba'), que expressaria uma ação habitual ou em desenvolvimento. A forma correta de 'evitar' na terceira pessoa do singular do indefinido é 'evitó'. 'Evitará' é futuro e 'evite' é subjuntivo, ambos incompatíveis com uma ação já concluída ontem.",
+      "exemplos": [
+        "La semana pasada, el conductor pagó la multa en la oficina de tránsito.",
+        "Anoche, dos vehículos chocaron cerca del peaje de la autopista."
+      ],
+      "dica": "Marcadores como 'ayer', 'anoche', 'la semana pasada' pedem o pretérito indefinido, ação pontual concluída."
+    },
+    "lote": 1
+  },
+  {
+    "id": "oes-0015",
+    "tema": "esp-046",
+    "enunciado": "Complete com a forma correta do futuro do indicativo: \"Si continúa la lluvia, los agentes _____ que cerrar la carretera por seguridad.\"",
+    "alternativas": [
+      "tendrán",
+      "teneran",
+      "tendrían",
+      "tenerán"
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "O verbo 'tener' é irregular no futuro do indicativo: a vogal temática 'e' do infinitivo é suprimida e substituída por 'd', formando o radical irregular 'tendr-', ao qual se acrescentam as terminações regulares do futuro (-é, -ás, -á, -emos, -éis, -án). Assim, a terceira pessoa do plural correta é 'tendrán'. 'Teneran' e 'tenerán' não existem na conjugação padrão, e 'tendrían' é a forma do condicional, não do futuro, o que não se encaixa no contexto de uma consequência futura certa diante da condição apresentada.",
+      "exemplos": [
+        "Si el tránsito empeora, los conductores tendrán que buscar una ruta alternativa.",
+        "Mañana saldremos temprano para evitar el tráfico en la ciudad."
+      ],
+      "dica": "'Tener' no futuro troca o 'e' por 'd': tendré, tendrás, tendrá, tendremos, tendrán."
+    },
+    "lote": 1
+  },
+  {
+    "id": "oes-0016",
+    "tema": "esp-047",
+    "enunciado": "Complete com a forma correta do presente do subjuntivo: \"Es necesario que todos los conductores _____ el cinturón de seguridad.\"",
+    "alternativas": [
+      "usan",
+      "usen",
+      "usarán",
+      "usaron"
+    ],
+    "gabarito": "B",
+    "explicacao": {
+      "texto": "Expressões impessoais de necessidade ou obrigação, como 'es necesario que', exigem o uso do presente do subjuntivo na oração subordinada, pois introduzem uma ideia de exigência, desejo ou recomendação, e não um fato certo e objetivo. O verbo 'usar' (regular, terminação '-ar') forma o presente do subjuntivo trocando a vogal temática 'a' por 'e': usen. 'Usan' é presente do indicativo, 'usarán' é futuro e 'usaron' é pretérito indefinido, nenhum deles adequado após uma expressão de necessidade.",
+      "exemplos": [
+        "Es importante que los motociclistas lleven siempre el casco reglamentario.",
+        "El reglamento exige que los pasajeros respeten las señales de tránsito."
+      ],
+      "dica": "Expressões como 'es necesario/importante que' sempre pedem subjuntivo na oração seguinte."
+    },
+    "lote": 1
+  },
+  {
+    "id": "oes-0017",
+    "tema": "esp-049",
+    "enunciado": "Complete corretamente: \"En la ruta _____ mucha niebla esta mañana, por lo que los agentes recomendaron reducir la velocidad.\"",
+    "alternativas": [
+      "era",
+      "estaba",
+      "había",
+      "tenía"
+    ],
+    "gabarito": "C",
+    "explicacao": {
+      "texto": "O verbo 'haber' na forma impessoal 'había' (pretérito imperfeito) é usado para indicar a existência de algo em determinado lugar, correspondendo ao 'havia' do português ('havia muita neblina'). 'Ser' e 'estar' não são usados para expressar existência de forma impessoal dessa maneira, e 'tenía' exigiria um sujeito possuidor explícito, o que não é o caso de uma frase impessoal sobre condições climáticas na estrada.",
+      "exemplos": [
+        "En la plaza había demasiados vehículos estacionados de forma irregular.",
+        "Durante el verano hay más accidentes por el exceso de velocidad en las rutas."
+      ],
+      "dica": "Para dizer que algo 'existe' em um lugar, use 'haber' (hay/había), nunca 'ser' ou 'estar'."
+    },
+    "lote": 1
+  },
+  {
+    "id": "oes-0018",
+    "tema": "esp-050",
+    "enunciado": "Complete corretamente: \"Los agentes viajaron _____ la frontera para reforzar la fiscalización durante el feriado.\"",
+    "alternativas": [
+      "para",
+      "por",
+      "por para",
+      "para por"
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "A preposição 'para' é usada para indicar destino, finalidade ou direção de um deslocamento, como no caso de 'viajar para a fronteira' (ir em direção a um destino específico com um propósito). Já 'por' indicaria um percurso, uma causa ou um meio (por exemplo, 'viajaron por la carretera', passando por ali), não o destino final da viagem. As demais opções combinam incorretamente as duas preposições, o que não é gramatical em espanhol.",
+      "exemplos": [
+        "El inspector salió para la capital a presentar el informe anual de accidentes.",
+        "Compraron un nuevo radar para controlar mejor la velocidad en la zona escolar."
+      ],
+      "dica": "'Para' indica destino/finalidade; 'por' indica percurso, causa ou meio."
+    },
+    "lote": 1
+  }
+]

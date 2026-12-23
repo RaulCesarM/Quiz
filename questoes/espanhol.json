@@ -1,0 +1,1588 @@
+[
+  {
+    "id": "esp-0001",
+    "tema": "esp-004",
+    "ref": "Texto 1",
+    "texto": "Los radares de velocidad se han convertido en una herramienta habitual en las carreteras de muchos países para reducir los accidentes de tránsito. Sus defensores sostienen que, al advertir a los conductores sobre su velocidad, logran que muchos de ellos reduzcan la marcha antes de llegar a zonas peligrosas, como cruces escolares o curvas cerradas. Sin embargo, algunos críticos afirman que ciertos radares se instalan en lugares donde generan más recaudación, y no necesariamente donde se salvan más vidas.\nUn estudio reciente realizado en varias carreteras europeas descubrió que los accidentes fatales disminuyeron casi un tercio en las zonas cercanas a radares fijos. No obstante, el mismo estudio señaló que muchos conductores frenan bruscamente justo antes del radar y aceleran de nuevo después de pasarlo. Por esa razón, algunas autoridades de tránsito ahora prefieren los sistemas de velocidad media, que miden el tiempo que un vehículo tarda en recorrer la distancia entre dos puntos fijos.",
+    "enunciado": "Según el texto, los radares de velocidad buscan reducir los accidentes de tránsito.",
+    "gabarito": "C",
+    "mecanica": "totalizacao",
+    "explicacao": {
+      "porque": "O texto afirma diretamente que os radares são uma ferramenta para reduzir os acidentes de trânsito.",
+      "fundamento": "§1, primeiro período.",
+      "pegadinha": "Não há pegadinha: a informação é direta.",
+      "dica": "Releia a primeira frase do texto — ela sempre traz o tema central."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "esp-0002",
+    "tema": "esp-007",
+    "ref": "Texto 1",
+    "texto": "Los radares de velocidad se han convertido en una herramienta habitual en las carreteras de muchos países para reducir los accidentes de tránsito. Sus defensores sostienen que, al advertir a los conductores sobre su velocidad, logran que muchos de ellos reduzcan la marcha antes de llegar a zonas peligrosas, como cruces escolares o curvas cerradas. Sin embargo, algunos críticos afirman que ciertos radares se instalan en lugares donde generan más recaudación, y no necesariamente donde se salvan más vidas.\nUn estudio reciente realizado en varias carreteras europeas descubrió que los accidentes fatales disminuyeron casi un tercio en las zonas cercanas a radares fijos. No obstante, el mismo estudio señaló que muchos conductores frenan bruscamente justo antes del radar y aceleran de nuevo después de pasarlo. Por esa razón, algunas autoridades de tránsito ahora prefieren los sistemas de velocidad media, que miden el tiempo que un vehículo tarda en recorrer la distancia entre dos puntos fijos.",
+    "enunciado": "El texto afirma que todos los radares se instalan únicamente para generar recaudación.",
+    "gabarito": "E",
+    "mecanica": "totalizacao",
+    "explicacao": {
+      "porque": "O texto diz que \"algunos\" (não todos) radares são criticados por gerar arrecadação; a afirmação generaliza indevidamente.",
+      "fundamento": "§1, terceiro período.",
+      "pegadinha": "A troca de \"algunos\" por \"todos\" transforma uma crítica parcial em regra absoluta.",
+      "dica": "Fique atento a quantificadores: algunos ≠ todos."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "esp-0003",
+    "tema": "esp-006",
+    "ref": "Texto 1",
+    "texto": "Los radares de velocidad se han convertido en una herramienta habitual en las carreteras de muchos países para reducir los accidentes de tránsito. Sus defensores sostienen que, al advertir a los conductores sobre su velocidad, logran que muchos de ellos reduzcan la marcha antes de llegar a zonas peligrosas, como cruces escolares o curvas cerradas. Sin embargo, algunos críticos afirman que ciertos radares se instalan en lugares donde generan más recaudación, y no necesariamente donde se salvan más vidas.\nUn estudio reciente realizado en varias carreteras europeas descubrió que los accidentes fatales disminuyeron casi un tercio en las zonas cercanas a radares fijos. No obstante, el mismo estudio señaló que muchos conductores frenan bruscamente justo antes del radar y aceleran de nuevo después de pasarlo. Por esa razón, algunas autoridades de tránsito ahora prefieren los sistemas de velocidad media, que miden el tiempo que un vehículo tarda en recorrer la distancia entre dos puntos fijos.",
+    "enunciado": "El estudio europeo constató que los accidentes fatales cayeron casi un tercio cerca de radares fijos.",
+    "gabarito": "C",
+    "mecanica": "totalizacao",
+    "explicacao": {
+      "porque": "O texto traz esse dado exatamente: quase um terço de redução nos acidentes fatais perto de radares fixos.",
+      "fundamento": "§2, primeiro período.",
+      "pegadinha": "Não há pegadinha: a informação é direta.",
+      "dica": "Números específicos no texto costumam virar questões literais — confira-os com atenção."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "esp-0004",
+    "tema": "esp-006",
+    "ref": "Texto 1",
+    "texto": "Los radares de velocidad se han convertido en una herramienta habitual en las carreteras de muchos países para reducir los accidentes de tránsito. Sus defensores sostienen que, al advertir a los conductores sobre su velocidad, logran que muchos de ellos reduzcan la marcha antes de llegar a zonas peligrosas, como cruces escolares o curvas cerradas. Sin embargo, algunos críticos afirman que ciertos radares se instalan en lugares donde generan más recaudación, y no necesariamente donde se salvan más vidas.\nUn estudio reciente realizado en varias carreteras europeas descubrió que los accidentes fatales disminuyeron casi un tercio en las zonas cercanas a radares fijos. No obstante, el mismo estudio señaló que muchos conductores frenan bruscamente justo antes del radar y aceleran de nuevo después de pasarlo. Por esa razón, algunas autoridades de tránsito ahora prefieren los sistemas de velocidad media, que miden el tiempo que un vehículo tarda en recorrer la distancia entre dos puntos fijos.",
+    "enunciado": "De acuerdo con el texto, los conductores mantienen la misma velocidad antes y después de pasar por el radar.",
+    "gabarito": "E",
+    "mecanica": "totalizacao",
+    "explicacao": {
+      "porque": "O texto afirma o oposto: os motoristas freiam bruscamente antes do radar e aceleram de novo depois.",
+      "fundamento": "§2, segundo período.",
+      "pegadinha": "A questão inverte o comportamento descrito, sugerindo constância onde há variação.",
+      "dica": "Busque o verbo de ação exato: frenar e acelerar são opostos, não sinônimos de \"manter\"."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "esp-0005",
+    "tema": "esp-006",
+    "ref": "Texto 1",
+    "texto": "Los radares de velocidad se han convertido en una herramienta habitual en las carreteras de muchos países para reducir los accidentes de tránsito. Sus defensores sostienen que, al advertir a los conductores sobre su velocidad, logran que muchos de ellos reduzcan la marcha antes de llegar a zonas peligrosas, como cruces escolares o curvas cerradas. Sin embargo, algunos críticos afirman que ciertos radares se instalan en lugares donde generan más recaudación, y no necesariamente donde se salvan más vidas.\nUn estudio reciente realizado en varias carreteras europeas descubrió que los accidentes fatales disminuyeron casi un tercio en las zonas cercanas a radares fijos. No obstante, el mismo estudio señaló que muchos conductores frenan bruscamente justo antes del radar y aceleran de nuevo después de pasarlo. Por esa razón, algunas autoridades de tránsito ahora prefieren los sistemas de velocidad media, que miden el tiempo que un vehículo tarda en recorrer la distancia entre dos puntos fijos.",
+    "enunciado": "Los sistemas de velocidad media calculan el tiempo que un vehículo tarda en recorrer la distancia entre dos puntos.",
+    "gabarito": "C",
+    "mecanica": "totalizacao",
+    "explicacao": {
+      "porque": "O texto define exatamente assim o funcionamento desses sistemas.",
+      "fundamento": "§2, último período.",
+      "pegadinha": "Não há pegadinha: é uma definição literal do texto.",
+      "dica": "Definições técnicas no fim do parágrafo costumam ser cobradas ao pé da letra."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "esp-0006",
+    "tema": "esp-007",
+    "ref": "Texto 1",
+    "texto": "Los radares de velocidad se han convertido en una herramienta habitual en las carreteras de muchos países para reducir los accidentes de tránsito. Sus defensores sostienen que, al advertir a los conductores sobre su velocidad, logran que muchos de ellos reduzcan la marcha antes de llegar a zonas peligrosas, como cruces escolares o curvas cerradas. Sin embargo, algunos críticos afirman que ciertos radares se instalan en lugares donde generan más recaudación, y no necesariamente donde se salvan más vidas.\nUn estudio reciente realizado en varias carreteras europeas descubrió que los accidentes fatales disminuyeron casi un tercio en las zonas cercanas a radares fijos. No obstante, el mismo estudio señaló que muchos conductores frenan bruscamente justo antes del radar y aceleran de nuevo después de pasarlo. Por esa razón, algunas autoridades de tránsito ahora prefieren los sistemas de velocidad media, que miden el tiempo que un vehículo tarda en recorrer la distancia entre dos puntos fijos.",
+    "enunciado": "El texto afirma que los sistemas de velocidad media sustituyeron por completo a los radares fijos en todas las carreteras.",
+    "gabarito": "E",
+    "mecanica": "totalizacao",
+    "explicacao": {
+      "porque": "O texto diz apenas que \"algunas autoridades\" agora preferem esses sistemas, não que eles substituíram totalmente os radares fixos em toda parte.",
+      "fundamento": "§2, último período.",
+      "pegadinha": "Extrapolação: de uma preferência parcial de algumas autoridades para uma substituição total e universal.",
+      "dica": "Preferência de alguns não é substituição de todos."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "esp-0007",
+    "tema": "esp-012",
+    "ref": "Texto 1",
+    "texto": "Los radares de velocidad se han convertido en una herramienta habitual en las carreteras de muchos países para reducir los accidentes de tránsito. Sus defensores sostienen que, al advertir a los conductores sobre su velocidad, logran que muchos de ellos reduzcan la marcha antes de llegar a zonas peligrosas, como cruces escolares o curvas cerradas. Sin embargo, algunos críticos afirman que ciertos radares se instalan en lugares donde generan más recaudación, y no necesariamente donde se salvan más vidas.\nUn estudio reciente realizado en varias carreteras europeas descubrió que los accidentes fatales disminuyeron casi un tercio en las zonas cercanas a radares fijos. No obstante, el mismo estudio señaló que muchos conductores frenan bruscamente justo antes del radar y aceleran de nuevo después de pasarlo. Por esa razón, algunas autoridades de tránsito ahora prefieren los sistemas de velocidad media, que miden el tiempo que un vehículo tarda en recorrer la distancia entre dos puntos fijos.",
+    "enunciado": "El texto reconoce que existen tanto defensores como críticos de los radares de velocidad.",
+    "gabarito": "C",
+    "mecanica": "totalizacao",
+    "explicacao": {
+      "porque": "O texto apresenta explicitamente os dois lados: defensores e críticos dos radares.",
+      "fundamento": "§1, segundo e terceiro períodos.",
+      "pegadinha": "Não há pegadinha: a informação é direta.",
+      "dica": "Textos de prova costumam apresentar prós e contras — identifique os dois lados."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "esp-0008",
+    "tema": "esp-007",
+    "ref": "Texto 1",
+    "texto": "Los radares de velocidad se han convertido en una herramienta habitual en las carreteras de muchos países para reducir los accidentes de tránsito. Sus defensores sostienen que, al advertir a los conductores sobre su velocidad, logran que muchos de ellos reduzcan la marcha antes de llegar a zonas peligrosas, como cruces escolares o curvas cerradas. Sin embargo, algunos críticos afirman que ciertos radares se instalan en lugares donde generan más recaudación, y no necesariamente donde se salvan más vidas.\nUn estudio reciente realizado en varias carreteras europeas descubrió que los accidentes fatales disminuyeron casi un tercio en las zonas cercanas a radares fijos. No obstante, el mismo estudio señaló que muchos conductores frenan bruscamente justo antes del radar y aceleran de nuevo después de pasarlo. Por esa razón, algunas autoridades de tránsito ahora prefieren los sistemas de velocidad media, que miden el tiempo que un vehículo tarda en recorrer la distancia entre dos puntos fijos.",
+    "enunciado": "Según el texto, los críticos sostienen que ningún radar contribuye a salvar vidas.",
+    "gabarito": "E",
+    "mecanica": "totalizacao",
+    "explicacao": {
+      "porque": "Os críticos dizem apenas que alguns radares ficam onde arrecadam mais, \"y no necesariamente donde se salvan más vidas\" — isso não equivale a dizer que nenhum radar salva vidas.",
+      "fundamento": "§1, terceiro período.",
+      "pegadinha": "Nega de forma absoluta (\"ningún\") o que o texto apresenta apenas como dúvida pontual.",
+      "dica": "\"No necesariamente\" é diferente de \"nunca\"."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "esp-0009",
+    "tema": "esp-023",
+    "ref": "Texto 1",
+    "texto": "Los radares de velocidad se han convertido en una herramienta habitual en las carreteras de muchos países para reducir los accidentes de tránsito. Sus defensores sostienen que, al advertir a los conductores sobre su velocidad, logran que muchos de ellos reduzcan la marcha antes de llegar a zonas peligrosas, como cruces escolares o curvas cerradas. Sin embargo, algunos críticos afirman que ciertos radares se instalan en lugares donde generan más recaudación, y no necesariamente donde se salvan más vidas.\nUn estudio reciente realizado en varias carreteras europeas descubrió que los accidentes fatales disminuyeron casi un tercio en las zonas cercanas a radares fijos. No obstante, el mismo estudio señaló que muchos conductores frenan bruscamente justo antes del radar y aceleran de nuevo después de pasarlo. Por esa razón, algunas autoridades de tránsito ahora prefieren los sistemas de velocidad media, que miden el tiempo que un vehículo tarda en recorrer la distancia entre dos puntos fijos.",
+    "enunciado": "La palabra \"recaudación\" en el texto se refiere al dinero obtenido mediante las multas de los radares.",
+    "gabarito": "C",
+    "mecanica": "totalizacao",
+    "explicacao": {
+      "porque": "Pelo contexto, \"recaudación\" junto à crítica sobre localização dos radares remete à arrecadação financeira gerada pelas multas.",
+      "fundamento": "§1, terceiro período.",
+      "pegadinha": "Não há pegadinha: é inferência direta do contexto.",
+      "dica": "Quando uma palavra parece cognata, confirme o sentido pelo contexto da frase."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "esp-0010",
+    "tema": "esp-026",
+    "ref": "Texto 1",
+    "texto": "Los radares de velocidad se han convertido en una herramienta habitual en las carreteras de muchos países para reducir los accidentes de tránsito. Sus defensores sostienen que, al advertir a los conductores sobre su velocidad, logran que muchos de ellos reduzcan la marcha antes de llegar a zonas peligrosas, como cruces escolares o curvas cerradas. Sin embargo, algunos críticos afirman que ciertos radares se instalan en lugares donde generan más recaudación, y no necesariamente donde se salvan más vidas.\nUn estudio reciente realizado en varias carreteras europeas descubrió que los accidentes fatales disminuyeron casi un tercio en las zonas cercanas a radares fijos. No obstante, el mismo estudio señaló que muchos conductores frenan bruscamente justo antes del radar y aceleran de nuevo después de pasarlo. Por esa razón, algunas autoridades de tránsito ahora prefieren los sistemas de velocidad media, que miden el tiempo que un vehículo tarda en recorrer la distancia entre dos puntos fijos.",
+    "enunciado": "El vocablo \"frenan\" podría sustituirse, sin alterar el sentido, por \"aceleran\".",
+    "gabarito": "E",
+    "mecanica": "totalizacao",
+    "explicacao": {
+      "porque": "\"Frenan\" e \"aceleran\" são ações opostas no próprio texto (os motoristas freiam antes do radar e aceleram depois).",
+      "fundamento": "§2, segundo período.",
+      "pegadinha": "Troca de um verbo pelo seu antônimo, invertendo o sentido da frase.",
+      "dica": "Verifique sempre se a suposta \"sinonímia\" não é, na verdade, uma antonímia."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "esp-0011",
+    "tema": "esp-020",
+    "ref": "Texto 1",
+    "texto": "Los radares de velocidad se han convertido en una herramienta habitual en las carreteras de muchos países para reducir los accidentes de tránsito. Sus defensores sostienen que, al advertir a los conductores sobre su velocidad, logran que muchos de ellos reduzcan la marcha antes de llegar a zonas peligrosas, como cruces escolares o curvas cerradas. Sin embargo, algunos críticos afirman que ciertos radares se instalan en lugares donde generan más recaudación, y no necesariamente donde se salvan más vidas.\nUn estudio reciente realizado en varias carreteras europeas descubrió que los accidentes fatales disminuyeron casi un tercio en las zonas cercanas a radares fijos. No obstante, el mismo estudio señaló que muchos conductores frenan bruscamente justo antes del radar y aceleran de nuevo después de pasarlo. Por esa razón, algunas autoridades de tránsito ahora prefieren los sistemas de velocidad media, que miden el tiempo que un vehículo tarda en recorrer la distancia entre dos puntos fijos.",
+    "enunciado": "La expresión \"Por esa razón\" indica una relación de consecuencia entre el comportamiento de los conductores y la preferencia de las autoridades por nuevos sistemas.",
+    "gabarito": "C",
+    "mecanica": "totalizacao",
+    "explicacao": {
+      "porque": "\"Por esa razón\" liga o comportamento dos motoristas (causa) à preferência das autoridades por sistemas de velocidade média (consequência).",
+      "fundamento": "§2, último período.",
+      "pegadinha": "Não há pegadinha: é o uso padrão do conectivo.",
+      "dica": "Conectivos de causa/consequência ligam sempre um fato anterior a um efeito posterior."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "esp-0012",
+    "tema": "esp-019",
+    "ref": "Texto 1",
+    "texto": "Los radares de velocidad se han convertido en una herramienta habitual en las carreteras de muchos países para reducir los accidentes de tránsito. Sus defensores sostienen que, al advertir a los conductores sobre su velocidad, logran que muchos de ellos reduzcan la marcha antes de llegar a zonas peligrosas, como cruces escolares o curvas cerradas. Sin embargo, algunos críticos afirman que ciertos radares se instalan en lugares donde generan más recaudación, y no necesariamente donde se salvan más vidas.\nUn estudio reciente realizado en varias carreteras europeas descubrió que los accidentes fatales disminuyeron casi un tercio en las zonas cercanas a radares fijos. No obstante, el mismo estudio señaló que muchos conductores frenan bruscamente justo antes del radar y aceleran de nuevo después de pasarlo. Por esa razón, algunas autoridades de tránsito ahora prefieren los sistemas de velocidad media, que miden el tiempo que un vehículo tarda en recorrer la distancia entre dos puntos fijos.",
+    "enunciado": "El conectivo \"sin embargo\" en el primer párrafo introduce una idea que confirma plenamente lo dicho antes.",
+    "gabarito": "E",
+    "mecanica": "totalizacao",
+    "explicacao": {
+      "porque": "\"Sin embargo\" é um conectivo de contraste/oposição, não de confirmação; ele introduz a crítica dos opositores dos radares.",
+      "fundamento": "§1, terceiro período.",
+      "pegadinha": "Inverte a função do conectivo: de oposição para confirmação.",
+      "dica": "\"Sin embargo\" = \"porém\"; sempre marca contraste, nunca reforço."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "esp-0013",
+    "tema": "esp-003",
+    "ref": "Texto 2",
+    "texto": "El control de fronteras es una de las funciones más importantes de los organismos de seguridad en América del Sur, especialmente en los puntos donde convergen varios países, como la Triple Frontera entre Brasil, Paraguay y Argentina. Allí, miles de vehículos y personas cruzan diariamente los puentes internacionales, lo que exige una vigilancia constante por parte de las autoridades.\nPara agilizar ese control, algunos países han implementado sistemas de lectura automática de placas, capaces de identificar en segundos si un vehículo tiene antecedentes de robo o irregularidades. Aun así, los especialistas advierten que ninguna tecnología sustituye por completo el trabajo humano, pues ciertas situaciones, como documentos falsificados de manera sofisticada, todavía requieren el análisis atento de un agente capacitado. Además, la cooperación entre los países vecinos resulta fundamental, ya que el intercambio de información permite anticipar movimientos sospechosos antes de que el vehículo llegue físicamente al puesto fronterizo.",
+    "enunciado": "El texto menciona la Triple Frontera entre Brasil, Paraguay y Argentina como ejemplo de punto donde convergen varios países.",
+    "gabarito": "C",
+    "mecanica": "totalizacao",
+    "explicacao": {
+      "porque": "O texto cita exatamente esse exemplo ao falar dos pontos de convergência de vários países.",
+      "fundamento": "§1, primeiro período.",
+      "pegadinha": "Não há pegadinha: é uma citação literal.",
+      "dica": "Nomes próprios no texto (lugares, países) são ótimos pontos de localização de informação."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "esp-0014",
+    "tema": "esp-006",
+    "ref": "Texto 2",
+    "texto": "El control de fronteras es una de las funciones más importantes de los organismos de seguridad en América del Sur, especialmente en los puntos donde convergen varios países, como la Triple Frontera entre Brasil, Paraguay y Argentina. Allí, miles de vehículos y personas cruzan diariamente los puentes internacionales, lo que exige una vigilancia constante por parte de las autoridades.\nPara agilizar ese control, algunos países han implementado sistemas de lectura automática de placas, capaces de identificar en segundos si un vehículo tiene antecedentes de robo o irregularidades. Aun así, los especialistas advierten que ninguna tecnología sustituye por completo el trabajo humano, pues ciertas situaciones, como documentos falsificados de manera sofisticada, todavía requieren el análisis atento de un agente capacitado. Además, la cooperación entre los países vecinos resulta fundamental, ya que el intercambio de información permite anticipar movimientos sospechosos antes de que el vehículo llegue físicamente al puesto fronterizo.",
+    "enunciado": "Según el texto, solo unas pocas decenas de vehículos cruzan diariamente los puentes internacionales de la región.",
+    "gabarito": "E",
+    "mecanica": "totalizacao",
+    "explicacao": {
+      "porque": "O texto afirma que \"miles\" (milhares) de veículos e pessoas cruzam diariamente, não dezenas.",
+      "fundamento": "§1, segundo período.",
+      "pegadinha": "Troca uma quantidade grande (\"miles\") por uma pequena (\"pocas decenas\").",
+      "dica": "Fique atento a números e quantificadores: milhares ≠ dezenas."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "esp-0015",
+    "tema": "esp-006",
+    "ref": "Texto 2",
+    "texto": "El control de fronteras es una de las funciones más importantes de los organismos de seguridad en América del Sur, especialmente en los puntos donde convergen varios países, como la Triple Frontera entre Brasil, Paraguay y Argentina. Allí, miles de vehículos y personas cruzan diariamente los puentes internacionales, lo que exige una vigilancia constante por parte de las autoridades.\nPara agilizar ese control, algunos países han implementado sistemas de lectura automática de placas, capaces de identificar en segundos si un vehículo tiene antecedentes de robo o irregularidades. Aun así, los especialistas advierten que ninguna tecnología sustituye por completo el trabajo humano, pues ciertas situaciones, como documentos falsificados de manera sofisticada, todavía requieren el análisis atento de un agente capacitado. Además, la cooperación entre los países vecinos resulta fundamental, ya que el intercambio de información permite anticipar movimientos sospechosos antes de que el vehículo llegue físicamente al puesto fronterizo.",
+    "enunciado": "Los sistemas de lectura automática de placas permiten identificar rápidamente irregularidades en los vehículos.",
+    "gabarito": "C",
+    "mecanica": "totalizacao",
+    "explicacao": {
+      "porque": "O texto diz que esses sistemas identificam em segundos se há antecedentes de roubo ou irregularidades.",
+      "fundamento": "§2, primeiro período.",
+      "pegadinha": "Não há pegadinha: a informação é direta.",
+      "dica": "\"En segundos\" no texto equivale a \"rápidamente\" na questão — paráfrase simples."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "esp-0016",
+    "tema": "esp-008",
+    "ref": "Texto 2",
+    "texto": "El control de fronteras es una de las funciones más importantes de los organismos de seguridad en América del Sur, especialmente en los puntos donde convergen varios países, como la Triple Frontera entre Brasil, Paraguay y Argentina. Allí, miles de vehículos y personas cruzan diariamente los puentes internacionales, lo que exige una vigilancia constante por parte de las autoridades.\nPara agilizar ese control, algunos países han implementado sistemas de lectura automática de placas, capaces de identificar en segundos si un vehículo tiene antecedentes de robo o irregularidades. Aun así, los especialistas advierten que ninguna tecnología sustituye por completo el trabajo humano, pues ciertas situaciones, como documentos falsificados de manera sofisticada, todavía requieren el análisis atento de un agente capacitado. Además, la cooperación entre los países vecinos resulta fundamental, ya que el intercambio de información permite anticipar movimientos sospechosos antes de que el vehículo llegue físicamente al puesto fronterizo.",
+    "enunciado": "El texto afirma que la tecnología de lectura de placas sustituye completamente el trabajo de los agentes humanos.",
+    "gabarito": "E",
+    "mecanica": "totalizacao",
+    "explicacao": {
+      "porque": "O texto afirma o oposto: nenhuma tecnologia substitui por completo o trabalho humano.",
+      "fundamento": "§2, segundo período.",
+      "pegadinha": "Inverte a negação do texto (\"ninguna tecnología sustituye\") em afirmação.",
+      "dica": "Cuidado com a negação escondida: \"ninguna... sustituye\" nega completamente a ideia da questão."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "esp-0017",
+    "tema": "esp-006",
+    "ref": "Texto 2",
+    "texto": "El control de fronteras es una de las funciones más importantes de los organismos de seguridad en América del Sur, especialmente en los puntos donde convergen varios países, como la Triple Frontera entre Brasil, Paraguay y Argentina. Allí, miles de vehículos y personas cruzan diariamente los puentes internacionales, lo que exige una vigilancia constante por parte de las autoridades.\nPara agilizar ese control, algunos países han implementado sistemas de lectura automática de placas, capaces de identificar en segundos si un vehículo tiene antecedentes de robo o irregularidades. Aun así, los especialistas advierten que ninguna tecnología sustituye por completo el trabajo humano, pues ciertas situaciones, como documentos falsificados de manera sofisticada, todavía requieren el análisis atento de un agente capacitado. Además, la cooperación entre los países vecinos resulta fundamental, ya que el intercambio de información permite anticipar movimientos sospechosos antes de que el vehículo llegue físicamente al puesto fronterizo.",
+    "enunciado": "De acuerdo con el texto, algunos documentos falsificados son tan sofisticados que requieren el análisis de un agente capacitado.",
+    "gabarito": "C",
+    "mecanica": "totalizacao",
+    "explicacao": {
+      "porque": "O texto afirma exatamente isso: documentos falsificados de maneira sofisticada ainda exigem análise atenta de um agente capacitado.",
+      "fundamento": "§2, segundo período.",
+      "pegadinha": "Não há pegadinha: a informação é direta.",
+      "dica": "Situações excepcionais mencionadas no texto (\"ciertas situaciones\") costumam virar questões literais."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "esp-0018",
+    "tema": "esp-004",
+    "ref": "Texto 2",
+    "texto": "El control de fronteras es una de las funciones más importantes de los organismos de seguridad en América del Sur, especialmente en los puntos donde convergen varios países, como la Triple Frontera entre Brasil, Paraguay y Argentina. Allí, miles de vehículos y personas cruzan diariamente los puentes internacionales, lo que exige una vigilancia constante por parte de las autoridades.\nPara agilizar ese control, algunos países han implementado sistemas de lectura automática de placas, capaces de identificar en segundos si un vehículo tiene antecedentes de robo o irregularidades. Aun así, los especialistas advierten que ninguna tecnología sustituye por completo el trabajo humano, pues ciertas situaciones, como documentos falsificados de manera sofisticada, todavía requieren el análisis atento de un agente capacitado. Además, la cooperación entre los países vecinos resulta fundamental, ya que el intercambio de información permite anticipar movimientos sospechosos antes de que el vehículo llegue físicamente al puesto fronterizo.",
+    "enunciado": "El texto sostiene que la cooperación entre países vecinos es irrelevante para el control fronterizo.",
+    "gabarito": "E",
+    "mecanica": "totalizacao",
+    "explicacao": {
+      "porque": "O texto diz o contrário: a cooperação entre países vizinhos é fundamental para o controle fronteiriço.",
+      "fundamento": "§2, terceiro período.",
+      "pegadinha": "Troca \"fundamental\" pelo seu oposto, \"irrelevante\".",
+      "dica": "Procure o adjetivo-chave da frase antes de julgar a afirmação."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "esp-0019",
+    "tema": "esp-020",
+    "ref": "Texto 2",
+    "texto": "El control de fronteras es una de las funciones más importantes de los organismos de seguridad en América del Sur, especialmente en los puntos donde convergen varios países, como la Triple Frontera entre Brasil, Paraguay y Argentina. Allí, miles de vehículos y personas cruzan diariamente los puentes internacionales, lo que exige una vigilancia constante por parte de las autoridades.\nPara agilizar ese control, algunos países han implementado sistemas de lectura automática de placas, capaces de identificar en segundos si un vehículo tiene antecedentes de robo o irregularidades. Aun así, los especialistas advierten que ninguna tecnología sustituye por completo el trabajo humano, pues ciertas situaciones, como documentos falsificados de manera sofisticada, todavía requieren el análisis atento de un agente capacitado. Además, la cooperación entre los países vecinos resulta fundamental, ya que el intercambio de información permite anticipar movimientos sospechosos antes de que el vehículo llegue físicamente al puesto fronterizo.",
+    "enunciado": "El intercambio de información entre países permite anticipar movimientos sospechosos antes de la llegada física del vehículo.",
+    "gabarito": "C",
+    "mecanica": "totalizacao",
+    "explicacao": {
+      "porque": "O texto afirma exatamente essa relação de causa e efeito entre o intercâmbio de informações e a antecipação de movimentos suspeitos.",
+      "fundamento": "§2, último período.",
+      "pegadinha": "Não há pegadinha: é uma relação de causa/efeito direta do texto.",
+      "dica": "Conectivos como \"ya que\" costumam introduzir a justificativa de uma afirmação anterior."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "esp-0020",
+    "tema": "esp-007",
+    "ref": "Texto 2",
+    "texto": "El control de fronteras es una de las funciones más importantes de los organismos de seguridad en América del Sur, especialmente en los puntos donde convergen varios países, como la Triple Frontera entre Brasil, Paraguay y Argentina. Allí, miles de vehículos y personas cruzan diariamente los puentes internacionales, lo que exige una vigilancia constante por parte de las autoridades.\nPara agilizar ese control, algunos países han implementado sistemas de lectura automática de placas, capaces de identificar en segundos si un vehículo tiene antecedentes de robo o irregularidades. Aun así, los especialistas advierten que ninguna tecnología sustituye por completo el trabajo humano, pues ciertas situaciones, como documentos falsificados de manera sofisticada, todavía requieren el análisis atento de un agente capacitado. Además, la cooperación entre los países vecinos resulta fundamental, ya que el intercambio de información permite anticipar movimientos sospechosos antes de que el vehículo llegue físicamente al puesto fronterizo.",
+    "enunciado": "Según el texto, solo Brasil ha implementado sistemas de lectura automática de placas.",
+    "gabarito": "E",
+    "mecanica": "totalizacao",
+    "explicacao": {
+      "porque": "O texto diz que \"algunos países\" implementaram esses sistemas, sem especificar que seja apenas o Brasil.",
+      "fundamento": "§2, primeiro período.",
+      "pegadinha": "Extrapola uma informação genérica (\"algunos países\") para um país específico não citado.",
+      "dica": "Quando o texto não nomeia o país, não assuma que é um específico."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "esp-0021",
+    "tema": "esp-023",
+    "ref": "Texto 2",
+    "texto": "El control de fronteras es una de las funciones más importantes de los organismos de seguridad en América del Sur, especialmente en los puntos donde convergen varios países, como la Triple Frontera entre Brasil, Paraguay y Argentina. Allí, miles de vehículos y personas cruzan diariamente los puentes internacionales, lo que exige una vigilancia constante por parte de las autoridades.\nPara agilizar ese control, algunos países han implementado sistemas de lectura automática de placas, capaces de identificar en segundos si un vehículo tiene antecedentes de robo o irregularidades. Aun así, los especialistas advierten que ninguna tecnología sustituye por completo el trabajo humano, pues ciertas situaciones, como documentos falsificados de manera sofisticada, todavía requieren el análisis atento de un agente capacitado. Además, la cooperación entre los países vecinos resulta fundamental, ya que el intercambio de información permite anticipar movimientos sospechosos antes de que el vehículo llegue físicamente al puesto fronterizo.",
+    "enunciado": "La palabra \"agilizar\" en el texto está relacionada con la idea de hacer algo más rápido o eficiente.",
+    "gabarito": "C",
+    "mecanica": "totalizacao",
+    "explicacao": {
+      "porque": "Pelo contexto (\"para agilizar ese control\"), a palavra remete a tornar o controle mais rápido e eficiente.",
+      "fundamento": "§2, primeiro período.",
+      "pegadinha": "Não há pegadinha: inferência direta do contexto.",
+      "dica": "\"Agilizar\" é cognata parcial do português — confirme pelo contexto que o sentido é o mesmo."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "esp-0022",
+    "tema": "esp-026",
+    "ref": "Texto 2",
+    "texto": "El control de fronteras es una de las funciones más importantes de los organismos de seguridad en América del Sur, especialmente en los puntos donde convergen varios países, como la Triple Frontera entre Brasil, Paraguay y Argentina. Allí, miles de vehículos y personas cruzan diariamente los puentes internacionales, lo que exige una vigilancia constante por parte de las autoridades.\nPara agilizar ese control, algunos países han implementado sistemas de lectura automática de placas, capaces de identificar en segundos si un vehículo tiene antecedentes de robo o irregularidades. Aun así, los especialistas advierten que ninguna tecnología sustituye por completo el trabajo humano, pues ciertas situaciones, como documentos falsificados de manera sofisticada, todavía requieren el análisis atento de un agente capacitado. Además, la cooperación entre los países vecinos resulta fundamental, ya que el intercambio de información permite anticipar movimientos sospechosos antes de que el vehículo llegue físicamente al puesto fronterizo.",
+    "enunciado": "\"Sospechosos\" es sinónimo de \"confiables\" en el contexto del texto.",
+    "gabarito": "E",
+    "mecanica": "totalizacao",
+    "explicacao": {
+      "porque": "No contexto, \"movimientos sospechosos\" são movimentos suspeitos, o oposto de confiáveis/seguros.",
+      "fundamento": "§2, último período.",
+      "pegadinha": "Apresenta como sinônimos duas palavras de sentido oposto.",
+      "dica": "\"Sospechoso\" é falso cognato de cuidado: significa \"suspeito\", nunca \"confiável\"."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "esp-0023",
+    "tema": "esp-015",
+    "ref": "Texto 2",
+    "texto": "El control de fronteras es una de las funciones más importantes de los organismos de seguridad en América del Sur, especialmente en los puntos donde convergen varios países, como la Triple Frontera entre Brasil, Paraguay y Argentina. Allí, miles de vehículos y personas cruzan diariamente los puentes internacionales, lo que exige una vigilancia constante por parte de las autoridades.\nPara agilizar ese control, algunos países han implementado sistemas de lectura automática de placas, capaces de identificar en segundos si un vehículo tiene antecedentes de robo o irregularidades. Aun así, los especialistas advierten que ninguna tecnología sustituye por completo el trabajo humano, pues ciertas situaciones, como documentos falsificados de manera sofisticada, todavía requieren el análisis atento de un agente capacitado. Además, la cooperación entre los países vecinos resulta fundamental, ya que el intercambio de información permite anticipar movimientos sospechosos antes de que el vehículo llegue físicamente al puesto fronterizo.",
+    "enunciado": "El pronombre \"allí\" en el primer párrafo hace referencia a la Triple Frontera mencionada anteriormente.",
+    "gabarito": "C",
+    "mecanica": "totalizacao",
+    "explicacao": {
+      "porque": "\"Allí\" retoma o lugar citado na frase anterior, a Triple Frontera.",
+      "fundamento": "§1, primeiro e segundo períodos.",
+      "pegadinha": "Não há pegadinha: é o uso padrão do pronome locativo.",
+      "dica": "Pronomes como \"allí\", \"aquí\" sempre retomam um lugar já mencionado antes."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "esp-0024",
+    "tema": "esp-019",
+    "ref": "Texto 2",
+    "texto": "El control de fronteras es una de las funciones más importantes de los organismos de seguridad en América del Sur, especialmente en los puntos donde convergen varios países, como la Triple Frontera entre Brasil, Paraguay y Argentina. Allí, miles de vehículos y personas cruzan diariamente los puentes internacionales, lo que exige una vigilancia constante por parte de las autoridades.\nPara agilizar ese control, algunos países han implementado sistemas de lectura automática de placas, capaces de identificar en segundos si un vehículo tiene antecedentes de robo o irregularidades. Aun así, los especialistas advierten que ninguna tecnología sustituye por completo el trabajo humano, pues ciertas situaciones, como documentos falsificados de manera sofisticada, todavía requieren el análisis atento de un agente capacitado. Además, la cooperación entre los países vecinos resulta fundamental, ya que el intercambio de información permite anticipar movimientos sospechosos antes de que el vehículo llegue físicamente al puesto fronterizo.",
+    "enunciado": "El conector \"aun así\" introduce una idea que refuerza, sin ninguna restricción, la eficacia total de la tecnología.",
+    "gabarito": "E",
+    "mecanica": "totalizacao",
+    "explicacao": {
+      "porque": "\"Aun así\" é um conectivo de contraste/concessão: ele introduz uma ressalva (a tecnologia não substitui o trabalho humano), não um reforço total.",
+      "fundamento": "§2, segundo período.",
+      "pegadinha": "Inverte a função concessiva do conectivo, tratando-o como reforço absoluto.",
+      "dica": "\"Aun así\" = \"mesmo assim\"; sempre introduz uma ressalva, não uma confirmação plena."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "esp-0025",
+    "tema": "esp-006",
+    "ref": "Texto 3",
+    "texto": "Los vehículos autónomos, equipados con sensores, cámaras y algoritmos capaces de interpretar el entorno, representan uno de los mayores avances de la tecnología vehicular en las últimas décadas. Estos sistemas pueden frenar automáticamente ante un obstáculo, mantener la distancia de seguridad respecto al vehículo de adelante y, en algunos modelos, estacionar sin intervención del conductor.\nA pesar de los avances, los fabricantes insisten en que ningún vehículo disponible actualmente en el mercado es completamente autónomo en todas las condiciones, ya que lluvias intensas, señales de tránsito dañadas o carreteras sin marcación clara pueden confundir a los sensores. Por ello, la mayoría de los sistemas exige que el conductor permanezca atento y listo para retomar el control en cualquier momento. Las autoridades de tránsito de varios países todavía debaten cómo adaptar la legislación vigente a esta nueva realidad, pues las normas actuales fueron pensadas para vehículos conducidos exclusivamente por seres humanos.",
+    "enunciado": "El texto afirma que los vehículos autónomos utilizan sensores, cámaras y algoritmos para interpretar el entorno.",
+    "gabarito": "C",
+    "mecanica": "totalizacao",
+    "explicacao": {
+      "porque": "O texto descreve exatamente esses componentes como parte dos veículos autônomos.",
+      "fundamento": "§1, primeiro período.",
+      "pegadinha": "Não há pegadinha: a informação é direta.",
+      "dica": "Enumerações no início do texto costumam ser cobradas literalmente."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "esp-0026",
+    "tema": "esp-007",
+    "ref": "Texto 3",
+    "texto": "Los vehículos autónomos, equipados con sensores, cámaras y algoritmos capaces de interpretar el entorno, representan uno de los mayores avances de la tecnología vehicular en las últimas décadas. Estos sistemas pueden frenar automáticamente ante un obstáculo, mantener la distancia de seguridad respecto al vehículo de adelante y, en algunos modelos, estacionar sin intervención del conductor.\nA pesar de los avances, los fabricantes insisten en que ningún vehículo disponible actualmente en el mercado es completamente autónomo en todas las condiciones, ya que lluvias intensas, señales de tránsito dañadas o carreteras sin marcación clara pueden confundir a los sensores. Por ello, la mayoría de los sistemas exige que el conductor permanezca atento y listo para retomar el control en cualquier momento. Las autoridades de tránsito de varios países todavía debaten cómo adaptar la legislación vigente a esta nueva realidad, pues las normas actuales fueron pensadas para vehículos conducidos exclusivamente por seres humanos.",
+    "enunciado": "Según el texto, todos los vehículos autónomos disponibles en el mercado funcionan de manera completamente autónoma en cualquier condición climática.",
+    "gabarito": "E",
+    "mecanica": "totalizacao",
+    "explicacao": {
+      "porque": "O texto diz o oposto: nenhum veículo disponível no mercado é completamente autônomo em todas as condições, pois chuvas intensas podem confundir os sensores.",
+      "fundamento": "§2, primeiro período.",
+      "pegadinha": "Generaliza (\"todos\"/\"cualquier condición\") o que o texto nega expressamente (\"ningún vehículo... es completamente autónomo en todas las condiciones\").",
+      "dica": "Procure negações fortes como \"ningún\" — elas costumam ser invertidas na questão."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "esp-0027",
+    "tema": "esp-006",
+    "ref": "Texto 3",
+    "texto": "Los vehículos autónomos, equipados con sensores, cámaras y algoritmos capaces de interpretar el entorno, representan uno de los mayores avances de la tecnología vehicular en las últimas décadas. Estos sistemas pueden frenar automáticamente ante un obstáculo, mantener la distancia de seguridad respecto al vehículo de adelante y, en algunos modelos, estacionar sin intervención del conductor.\nA pesar de los avances, los fabricantes insisten en que ningún vehículo disponible actualmente en el mercado es completamente autónomo en todas las condiciones, ya que lluvias intensas, señales de tránsito dañadas o carreteras sin marcación clara pueden confundir a los sensores. Por ello, la mayoría de los sistemas exige que el conductor permanezca atento y listo para retomar el control en cualquier momento. Las autoridades de tránsito de varios países todavía debaten cómo adaptar la legislación vigente a esta nueva realidad, pues las normas actuales fueron pensadas para vehículos conducidos exclusivamente por seres humanos.",
+    "enunciado": "Algunos modelos de vehículos autónomos son capaces de estacionar sin que el conductor intervenga.",
+    "gabarito": "C",
+    "mecanica": "totalizacao",
+    "explicacao": {
+      "porque": "O texto afirma que, em alguns modelos, o veículo pode estacionar sem intervenção do condutor.",
+      "fundamento": "§1, último período.",
+      "pegadinha": "Não há pegadinha: a informação é direta.",
+      "dica": "\"En algunos modelos\" indica exceção, não regra geral — releia com atenção."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "esp-0028",
+    "tema": "esp-006",
+    "ref": "Texto 3",
+    "texto": "Los vehículos autónomos, equipados con sensores, cámaras y algoritmos capaces de interpretar el entorno, representan uno de los mayores avances de la tecnología vehicular en las últimas décadas. Estos sistemas pueden frenar automáticamente ante un obstáculo, mantener la distancia de seguridad respecto al vehículo de adelante y, en algunos modelos, estacionar sin intervención del conductor.\nA pesar de los avances, los fabricantes insisten en que ningún vehículo disponible actualmente en el mercado es completamente autónomo en todas las condiciones, ya que lluvias intensas, señales de tránsito dañadas o carreteras sin marcación clara pueden confundir a los sensores. Por ello, la mayoría de los sistemas exige que el conductor permanezca atento y listo para retomar el control en cualquier momento. Las autoridades de tránsito de varios países todavía debaten cómo adaptar la legislación vigente a esta nueva realidad, pues las normas actuales fueron pensadas para vehículos conducidos exclusivamente por seres humanos.",
+    "enunciado": "El texto sostiene que la lluvia intensa nunca afecta el funcionamiento de los sensores.",
+    "gabarito": "E",
+    "mecanica": "totalizacao",
+    "explicacao": {
+      "porque": "O texto diz o oposto: chuvas intensas podem confundir os sensores dos veículos autônomos.",
+      "fundamento": "§2, primeiro período.",
+      "pegadinha": "Nega algo que o texto afirma expressamente como possível.",
+      "dica": "\"Nunca\" é a inversão exata do que o texto afirma."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "esp-0029",
+    "tema": "esp-006",
+    "ref": "Texto 3",
+    "texto": "Los vehículos autónomos, equipados con sensores, cámaras y algoritmos capaces de interpretar el entorno, representan uno de los mayores avances de la tecnología vehicular en las últimas décadas. Estos sistemas pueden frenar automáticamente ante un obstáculo, mantener la distancia de seguridad respecto al vehículo de adelante y, en algunos modelos, estacionar sin intervención del conductor.\nA pesar de los avances, los fabricantes insisten en que ningún vehículo disponible actualmente en el mercado es completamente autónomo en todas las condiciones, ya que lluvias intensas, señales de tránsito dañadas o carreteras sin marcación clara pueden confundir a los sensores. Por ello, la mayoría de los sistemas exige que el conductor permanezca atento y listo para retomar el control en cualquier momento. Las autoridades de tránsito de varios países todavía debaten cómo adaptar la legislación vigente a esta nueva realidad, pues las normas actuales fueron pensadas para vehículos conducidos exclusivamente por seres humanos.",
+    "enunciado": "Las legislaciones de tránsito vigentes en varios países fueron elaboradas pensando en conductores humanos.",
+    "gabarito": "C",
+    "mecanica": "totalizacao",
+    "explicacao": {
+      "porque": "O texto afirma que as normas atuais foram pensadas para veículos conduzidos exclusivamente por seres humanos.",
+      "fundamento": "§2, último período.",
+      "pegadinha": "Não há pegadinha: é uma paráfrase direta do texto.",
+      "dica": "\"Conducidos exclusivamente por seres humanos\" equivale a \"pensadas para conductores humanos\"."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "esp-0030",
+    "tema": "esp-007",
+    "ref": "Texto 3",
+    "texto": "Los vehículos autónomos, equipados con sensores, cámaras y algoritmos capaces de interpretar el entorno, representan uno de los mayores avances de la tecnología vehicular en las últimas décadas. Estos sistemas pueden frenar automáticamente ante un obstáculo, mantener la distancia de seguridad respecto al vehículo de adelante y, en algunos modelos, estacionar sin intervención del conductor.\nA pesar de los avances, los fabricantes insisten en que ningún vehículo disponible actualmente en el mercado es completamente autónomo en todas las condiciones, ya que lluvias intensas, señales de tránsito dañadas o carreteras sin marcación clara pueden confundir a los sensores. Por ello, la mayoría de los sistemas exige que el conductor permanezca atento y listo para retomar el control en cualquier momento. Las autoridades de tránsito de varios países todavía debaten cómo adaptar la legislación vigente a esta nueva realidad, pues las normas actuales fueron pensadas para vehículos conducidos exclusivamente por seres humanos.",
+    "enunciado": "De acuerdo con el texto, las autoridades ya han concluido la adaptación de las leyes a los vehículos autónomos.",
+    "gabarito": "E",
+    "mecanica": "totalizacao",
+    "explicacao": {
+      "porque": "O texto diz que as autoridades \"todavía debaten\" (ainda debatem) como adaptar a legislação, ou seja, o processo não foi concluído.",
+      "fundamento": "§2, último período.",
+      "pegadinha": "Troca um processo em andamento (\"todavía debaten\") por um processo já concluído.",
+      "dica": "\"Todavía\" sinaliza continuidade, nunca conclusão."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "esp-0031",
+    "tema": "esp-006",
+    "ref": "Texto 3",
+    "texto": "Los vehículos autónomos, equipados con sensores, cámaras y algoritmos capaces de interpretar el entorno, representan uno de los mayores avances de la tecnología vehicular en las últimas décadas. Estos sistemas pueden frenar automáticamente ante un obstáculo, mantener la distancia de seguridad respecto al vehículo de adelante y, en algunos modelos, estacionar sin intervención del conductor.\nA pesar de los avances, los fabricantes insisten en que ningún vehículo disponible actualmente en el mercado es completamente autónomo en todas las condiciones, ya que lluvias intensas, señales de tránsito dañadas o carreteras sin marcación clara pueden confundir a los sensores. Por ello, la mayoría de los sistemas exige que el conductor permanezca atento y listo para retomar el control en cualquier momento. Las autoridades de tránsito de varios países todavía debaten cómo adaptar la legislación vigente a esta nueva realidad, pues las normas actuales fueron pensadas para vehículos conducidos exclusivamente por seres humanos.",
+    "enunciado": "El texto indica que la mayoría de los sistemas autónomos exige que el conductor esté atento.",
+    "gabarito": "C",
+    "mecanica": "totalizacao",
+    "explicacao": {
+      "porque": "O texto afirma que a maioria dos sistemas exige que o condutor permaneça atento e pronto para retomar o controle.",
+      "fundamento": "§2, segundo período.",
+      "pegadinha": "Não há pegadinha: a informação é direta.",
+      "dica": "\"La mayoría\" no texto permite questões que usem o mesmo quantificador sem distorção."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "esp-0032",
+    "tema": "esp-012",
+    "ref": "Texto 3",
+    "texto": "Los vehículos autónomos, equipados con sensores, cámaras y algoritmos capaces de interpretar el entorno, representan uno de los mayores avances de la tecnología vehicular en las últimas décadas. Estos sistemas pueden frenar automáticamente ante un obstáculo, mantener la distancia de seguridad respecto al vehículo de adelante y, en algunos modelos, estacionar sin intervención del conductor.\nA pesar de los avances, los fabricantes insisten en que ningún vehículo disponible actualmente en el mercado es completamente autónomo en todas las condiciones, ya que lluvias intensas, señales de tránsito dañadas o carreteras sin marcación clara pueden confundir a los sensores. Por ello, la mayoría de los sistemas exige que el conductor permanezca atento y listo para retomar el control en cualquier momento. Las autoridades de tránsito de varios países todavía debaten cómo adaptar la legislación vigente a esta nueva realidad, pues las normas actuales fueron pensadas para vehículos conducidos exclusivamente por seres humanos.",
+    "enunciado": "Según el texto, los fabricantes garantizan que sus vehículos nunca necesitarán intervención humana.",
+    "gabarito": "E",
+    "mecanica": "totalizacao",
+    "explicacao": {
+      "porque": "O texto diz o oposto: os fabricantes insistem que nenhum veículo é completamente autônomo em todas as condições, o que implica a necessidade eventual de intervenção humana.",
+      "fundamento": "§2, primeiro e segundo períodos.",
+      "pegadinha": "Inverte a posição dos fabricantes, de reconhecimento de limites para garantia de autonomia total.",
+      "dica": "Fabricantes reconhecem limites; a questão inverte isso em garantia absoluta."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "esp-0033",
+    "tema": "esp-019",
+    "ref": "Texto 3",
+    "texto": "Los vehículos autónomos, equipados con sensores, cámaras y algoritmos capaces de interpretar el entorno, representan uno de los mayores avances de la tecnología vehicular en las últimas décadas. Estos sistemas pueden frenar automáticamente ante un obstáculo, mantener la distancia de seguridad respecto al vehículo de adelante y, en algunos modelos, estacionar sin intervención del conductor.\nA pesar de los avances, los fabricantes insisten en que ningún vehículo disponible actualmente en el mercado es completamente autónomo en todas las condiciones, ya que lluvias intensas, señales de tránsito dañadas o carreteras sin marcación clara pueden confundir a los sensores. Por ello, la mayoría de los sistemas exige que el conductor permanezca atento y listo para retomar el control en cualquier momento. Las autoridades de tránsito de varios países todavía debaten cómo adaptar la legislación vigente a esta nueva realidad, pues las normas actuales fueron pensadas para vehículos conducidos exclusivamente por seres humanos.",
+    "enunciado": "La expresión \"a pesar de\" introduce una idea de contraste respecto a los avances mencionados antes.",
+    "gabarito": "C",
+    "mecanica": "totalizacao",
+    "explicacao": {
+      "porque": "\"A pesar de\" é conectivo concessivo/de contraste, introduzindo uma ressalva aos avanços tecnológicos citados antes.",
+      "fundamento": "§2, primeiro período.",
+      "pegadinha": "Não há pegadinha: é o uso padrão do conectivo.",
+      "dica": "\"A pesar de\" = \"apesar de\"; sempre marca contraste ou concessão."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "esp-0034",
+    "tema": "esp-025",
+    "ref": "Texto 3",
+    "texto": "Los vehículos autónomos, equipados con sensores, cámaras y algoritmos capaces de interpretar el entorno, representan uno de los mayores avances de la tecnología vehicular en las últimas décadas. Estos sistemas pueden frenar automáticamente ante un obstáculo, mantener la distancia de seguridad respecto al vehículo de adelante y, en algunos modelos, estacionar sin intervención del conductor.\nA pesar de los avances, los fabricantes insisten en que ningún vehículo disponible actualmente en el mercado es completamente autónomo en todas las condiciones, ya que lluvias intensas, señales de tránsito dañadas o carreteras sin marcación clara pueden confundir a los sensores. Por ello, la mayoría de los sistemas exige que el conductor permanezca atento y listo para retomar el control en cualquier momento. Las autoridades de tránsito de varios países todavía debaten cómo adaptar la legislación vigente a esta nueva realidad, pues las normas actuales fueron pensadas para vehículos conducidos exclusivamente por seres humanos.",
+    "enunciado": "El verbo \"exige\" podría reemplazarse, sin cambio de sentido, por \"permite\".",
+    "gabarito": "E",
+    "mecanica": "totalizacao",
+    "explicacao": {
+      "porque": "\"Exige\" indica obrigatoriedade (o sistema exige atenção do condutor), enquanto \"permite\" indica apenas possibilidade — os sentidos não são equivalentes.",
+      "fundamento": "§2, segundo período.",
+      "pegadinha": "Troca um verbo de obrigação por um de mera permissão, alterando o sentido da frase.",
+      "dica": "Verbos de obrigação (exigir, requerer) não equivalem a verbos de permissão (permitir)."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "esp-0035",
+    "tema": "esp-016",
+    "ref": "Texto 3",
+    "texto": "Los vehículos autónomos, equipados con sensores, cámaras y algoritmos capaces de interpretar el entorno, representan uno de los mayores avances de la tecnología vehicular en las últimas décadas. Estos sistemas pueden frenar automáticamente ante un obstáculo, mantener la distancia de seguridad respecto al vehículo de adelante y, en algunos modelos, estacionar sin intervención del conductor.\nA pesar de los avances, los fabricantes insisten en que ningún vehículo disponible actualmente en el mercado es completamente autónomo en todas las condiciones, ya que lluvias intensas, señales de tránsito dañadas o carreteras sin marcación clara pueden confundir a los sensores. Por ello, la mayoría de los sistemas exige que el conductor permanezca atento y listo para retomar el control en cualquier momento. Las autoridades de tránsito de varios países todavía debaten cómo adaptar la legislación vigente a esta nueva realidad, pues las normas actuales fueron pensadas para vehículos conducidos exclusivamente por seres humanos.",
+    "enunciado": "El demostrativo \"esta nueva realidad\" se refiere a la existencia de los vehículos autónomos y sus desafíos legales.",
+    "gabarito": "C",
+    "mecanica": "totalizacao",
+    "explicacao": {
+      "porque": "A expressão retoma o contexto anterior sobre os veículos autônomos e a necessidade de adaptar a legislação.",
+      "fundamento": "§2, último período.",
+      "pegadinha": "Não há pegadinha: é o uso padrão do demonstrativo retomando o parágrafo anterior.",
+      "dica": "Demonstrativos como \"esta\" geralmente retomam toda uma ideia do período anterior, não só uma palavra."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "esp-0036",
+    "tema": "esp-008",
+    "ref": "Texto 3",
+    "texto": "Los vehículos autónomos, equipados con sensores, cámaras y algoritmos capaces de interpretar el entorno, representan uno de los mayores avances de la tecnología vehicular en las últimas décadas. Estos sistemas pueden frenar automáticamente ante un obstáculo, mantener la distancia de seguridad respecto al vehículo de adelante y, en algunos modelos, estacionar sin intervención del conductor.\nA pesar de los avances, los fabricantes insisten en que ningún vehículo disponible actualmente en el mercado es completamente autónomo en todas las condiciones, ya que lluvias intensas, señales de tránsito dañadas o carreteras sin marcación clara pueden confundir a los sensores. Por ello, la mayoría de los sistemas exige que el conductor permanezca atento y listo para retomar el control en cualquier momento. Las autoridades de tránsito de varios países todavía debaten cómo adaptar la legislación vigente a esta nueva realidad, pues las normas actuales fueron pensadas para vehículos conducidos exclusivamente por seres humanos.",
+    "enunciado": "El texto afirma que las señales de tránsito dañadas jamás generan dificultades para los sensores de los vehículos autónomos.",
+    "gabarito": "E",
+    "mecanica": "totalizacao",
+    "explicacao": {
+      "porque": "O texto afirma o oposto: sinais de trânsito danificados podem confundir os sensores.",
+      "fundamento": "§2, primeiro período.",
+      "pegadinha": "Nega algo que o texto apresenta como possível dificuldade real.",
+      "dica": "\"Jamás\" inverte totalmente a possibilidade afirmada no texto."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "esp-0037",
+    "tema": "esp-006",
+    "ref": "Texto 4",
+    "texto": "El uso del cinturón de seguridad sigue siendo una de las medidas más eficaces para reducir la gravedad de las lesiones en accidentes de tránsito. Campañas educativas realizadas en distintos países muestran que, cuando el conductor utiliza el cinturón correctamente, el riesgo de muerte en caso de colisión frontal disminuye de manera considerable.\nNo obstante, encuestas recientes revelan que una parte de los conductores todavía considera innecesario el uso del cinturón en trayectos cortos dentro de la ciudad, pues creen que la baja velocidad reduce el peligro. Los especialistas en seguridad vial advierten que esa creencia es engañosa, ya que buena parte de los accidentes graves ocurre precisamente en vías urbanas, a velocidades moderadas. Además, el cinturón no solo protege al propio conductor, sino también a los pasajeros del asiento trasero, quienes, sin este dispositivo, pueden proyectarse hacia adelante y herir a quienes van en los asientos delanteros.",
+    "enunciado": "El texto afirma que el uso correcto del cinturón de seguridad reduce de manera considerable el riesgo de muerte en una colisión frontal.",
+    "gabarito": "C",
+    "mecanica": "totalizacao",
+    "explicacao": {
+      "porque": "O texto afirma exatamente isso: o uso correto do cinto reduz consideravelmente o risco de morte em colisão frontal.",
+      "fundamento": "§1, segundo período.",
+      "pegadinha": "Não há pegadinha: a informação é direta.",
+      "dica": "Relação cinto-redução de risco é a ideia central do primeiro parágrafo."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "esp-0038",
+    "tema": "esp-007",
+    "ref": "Texto 4",
+    "texto": "El uso del cinturón de seguridad sigue siendo una de las medidas más eficaces para reducir la gravedad de las lesiones en accidentes de tránsito. Campañas educativas realizadas en distintos países muestran que, cuando el conductor utiliza el cinturón correctamente, el riesgo de muerte en caso de colisión frontal disminuye de manera considerable.\nNo obstante, encuestas recientes revelan que una parte de los conductores todavía considera innecesario el uso del cinturón en trayectos cortos dentro de la ciudad, pues creen que la baja velocidad reduce el peligro. Los especialistas en seguridad vial advierten que esa creencia es engañosa, ya que buena parte de los accidentes graves ocurre precisamente en vías urbanas, a velocidades moderadas. Además, el cinturón no solo protege al propio conductor, sino también a los pasajeros del asiento trasero, quienes, sin este dispositivo, pueden proyectarse hacia adelante y herir a quienes van en los asientos delanteros.",
+    "enunciado": "Según el texto, todos los conductores consideran indispensable usar el cinturón en trayectos cortos.",
+    "gabarito": "E",
+    "mecanica": "totalizacao",
+    "explicacao": {
+      "porque": "O texto afirma que apenas uma parte dos condutores considera desnecessário o cinto em trajetos curtos — não que todos o considerem indispensável.",
+      "fundamento": "§2, primeiro período.",
+      "pegadinha": "Generaliza para \"todos\" uma opinião atribuída a apenas \"una parte\" dos condutores, além de inverter o sentido da opinião.",
+      "dica": "\"Una parte\" nunca equivale a \"todos\"."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "esp-0039",
+    "tema": "esp-006",
+    "ref": "Texto 4",
+    "texto": "El uso del cinturón de seguridad sigue siendo una de las medidas más eficaces para reducir la gravedad de las lesiones en accidentes de tránsito. Campañas educativas realizadas en distintos países muestran que, cuando el conductor utiliza el cinturón correctamente, el riesgo de muerte en caso de colisión frontal disminuye de manera considerable.\nNo obstante, encuestas recientes revelan que una parte de los conductores todavía considera innecesario el uso del cinturón en trayectos cortos dentro de la ciudad, pues creen que la baja velocidad reduce el peligro. Los especialistas en seguridad vial advierten que esa creencia es engañosa, ya que buena parte de los accidentes graves ocurre precisamente en vías urbanas, a velocidades moderadas. Además, el cinturón no solo protege al propio conductor, sino también a los pasajeros del asiento trasero, quienes, sin este dispositivo, pueden proyectarse hacia adelante y herir a quienes van en los asientos delanteros.",
+    "enunciado": "De acuerdo con el texto, buena parte de los accidentes graves ocurre en vías urbanas, a velocidades moderadas.",
+    "gabarito": "C",
+    "mecanica": "totalizacao",
+    "explicacao": {
+      "porque": "O texto afirma exatamente isso ao explicar por que a crença dos condutores é enganosa.",
+      "fundamento": "§2, segundo período.",
+      "pegadinha": "Não há pegadinha: a informação é direta.",
+      "dica": "Dados sobre local/velocidade dos acidentes costumam ser cobrados literalmente."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "esp-0040",
+    "tema": "esp-012",
+    "ref": "Texto 4",
+    "texto": "El uso del cinturón de seguridad sigue siendo una de las medidas más eficaces para reducir la gravedad de las lesiones en accidentes de tránsito. Campañas educativas realizadas en distintos países muestran que, cuando el conductor utiliza el cinturón correctamente, el riesgo de muerte en caso de colisión frontal disminuye de manera considerable.\nNo obstante, encuestas recientes revelan que una parte de los conductores todavía considera innecesario el uso del cinturón en trayectos cortos dentro de la ciudad, pues creen que la baja velocidad reduce el peligro. Los especialistas en seguridad vial advierten que esa creencia es engañosa, ya que buena parte de los accidentes graves ocurre precisamente en vías urbanas, a velocidades moderadas. Además, el cinturón no solo protege al propio conductor, sino también a los pasajeros del asiento trasero, quienes, sin este dispositivo, pueden proyectarse hacia adelante y herir a quienes van en los asientos delanteros.",
+    "enunciado": "El texto sostiene que la baja velocidad en la ciudad elimina por completo el riesgo de accidentes graves.",
+    "gabarito": "E",
+    "mecanica": "totalizacao",
+    "explicacao": {
+      "porque": "Os especialistas dizem que essa crença é enganosa, já que boa parte dos acidentes graves ocorre justamente em velocidades moderadas nas vias urbanas.",
+      "fundamento": "§2, segundo período.",
+      "pegadinha": "Apresenta como verdade do texto uma crença que o próprio texto classifica como enganosa.",
+      "dica": "Separe o que é \"creencia\" dos condutores do que o texto confirma como fato."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "esp-0041",
+    "tema": "esp-006",
+    "ref": "Texto 4",
+    "texto": "El uso del cinturón de seguridad sigue siendo una de las medidas más eficaces para reducir la gravedad de las lesiones en accidentes de tránsito. Campañas educativas realizadas en distintos países muestran que, cuando el conductor utiliza el cinturón correctamente, el riesgo de muerte en caso de colisión frontal disminuye de manera considerable.\nNo obstante, encuestas recientes revelan que una parte de los conductores todavía considera innecesario el uso del cinturón en trayectos cortos dentro de la ciudad, pues creen que la baja velocidad reduce el peligro. Los especialistas en seguridad vial advierten que esa creencia es engañosa, ya que buena parte de los accidentes graves ocurre precisamente en vías urbanas, a velocidades moderadas. Además, el cinturón no solo protege al propio conductor, sino también a los pasajeros del asiento trasero, quienes, sin este dispositivo, pueden proyectarse hacia adelante y herir a quienes van en los asientos delanteros.",
+    "enunciado": "Según el texto, los pasajeros del asiento trasero sin cinturón pueden proyectarse hacia adelante y herir a los ocupantes delanteros.",
+    "gabarito": "C",
+    "mecanica": "totalizacao",
+    "explicacao": {
+      "porque": "O texto descreve exatamente esse risco para os passageiros do banco traseiro sem cinto.",
+      "fundamento": "§2, último período.",
+      "pegadinha": "Não há pegadinha: a informação é direta.",
+      "dica": "Consequências físicas descritas no texto costumam ser cobradas ao pé da letra."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "esp-0042",
+    "tema": "esp-007",
+    "ref": "Texto 4",
+    "texto": "El uso del cinturón de seguridad sigue siendo una de las medidas más eficaces para reducir la gravedad de las lesiones en accidentes de tránsito. Campañas educativas realizadas en distintos países muestran que, cuando el conductor utiliza el cinturón correctamente, el riesgo de muerte en caso de colisión frontal disminuye de manera considerable.\nNo obstante, encuestas recientes revelan que una parte de los conductores todavía considera innecesario el uso del cinturón en trayectos cortos dentro de la ciudad, pues creen que la baja velocidad reduce el peligro. Los especialistas en seguridad vial advierten que esa creencia es engañosa, ya que buena parte de los accidentes graves ocurre precisamente en vías urbanas, a velocidades moderadas. Además, el cinturón no solo protege al propio conductor, sino también a los pasajeros del asiento trasero, quienes, sin este dispositivo, pueden proyectarse hacia adelante y herir a quienes van en los asientos delanteros.",
+    "enunciado": "El texto afirma que el cinturón de seguridad protege exclusivamente al conductor.",
+    "gabarito": "E",
+    "mecanica": "totalizacao",
+    "explicacao": {
+      "porque": "O texto diz o oposto: o cinto protege não só o condutor, mas também os passageiros do banco traseiro.",
+      "fundamento": "§2, último período.",
+      "pegadinha": "A palavra \"exclusivamente\" contradiz o \"no solo... sino también\" do texto.",
+      "dica": "\"No solo... sino también\" sempre indica abrangência, nunca exclusividade."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "esp-0043",
+    "tema": "esp-012",
+    "ref": "Texto 4",
+    "texto": "El uso del cinturón de seguridad sigue siendo una de las medidas más eficaces para reducir la gravedad de las lesiones en accidentes de tránsito. Campañas educativas realizadas en distintos países muestran que, cuando el conductor utiliza el cinturón correctamente, el riesgo de muerte en caso de colisión frontal disminuye de manera considerable.\nNo obstante, encuestas recientes revelan que una parte de los conductores todavía considera innecesario el uso del cinturón en trayectos cortos dentro de la ciudad, pues creen que la baja velocidad reduce el peligro. Los especialistas en seguridad vial advierten que esa creencia es engañosa, ya que buena parte de los accidentes graves ocurre precisamente en vías urbanas, a velocidades moderadas. Además, el cinturón no solo protege al propio conductor, sino también a los pasajeros del asiento trasero, quienes, sin este dispositivo, pueden proyectarse hacia adelante y herir a quienes van en los asientos delanteros.",
+    "enunciado": "Los especialistas en seguridad vial consideran engañosa la creencia de que la baja velocidad reduce el peligro.",
+    "gabarito": "C",
+    "mecanica": "totalizacao",
+    "explicacao": {
+      "porque": "O texto atribui exatamente essa opinião aos especialistas em segurança viária.",
+      "fundamento": "§2, segundo período.",
+      "pegadinha": "Não há pegadinha: é uma citação direta da opinião dos especialistas.",
+      "dica": "Identifique sempre quem emite a opinião: aqui, são os especialistas, não os condutores."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "esp-0044",
+    "tema": "esp-008",
+    "ref": "Texto 4",
+    "texto": "El uso del cinturón de seguridad sigue siendo una de las medidas más eficaces para reducir la gravedad de las lesiones en accidentes de tránsito. Campañas educativas realizadas en distintos países muestran que, cuando el conductor utiliza el cinturón correctamente, el riesgo de muerte en caso de colisión frontal disminuye de manera considerable.\nNo obstante, encuestas recientes revelan que una parte de los conductores todavía considera innecesario el uso del cinturón en trayectos cortos dentro de la ciudad, pues creen que la baja velocidad reduce el peligro. Los especialistas en seguridad vial advierten que esa creencia es engañosa, ya que buena parte de los accidentes graves ocurre precisamente en vías urbanas, a velocidades moderadas. Además, el cinturón no solo protege al propio conductor, sino también a los pasajeros del asiento trasero, quienes, sin este dispositivo, pueden proyectarse hacia adelante y herir a quienes van en los asientos delanteros.",
+    "enunciado": "El texto indica que las encuestas citadas se realizaron hace décadas y ya están desactualizadas.",
+    "gabarito": "E",
+    "mecanica": "totalizacao",
+    "explicacao": {
+      "porque": "O texto apenas menciona \"encuestas recientes\", sem indicar que sejam antigas ou estejam desatualizadas — isso é uma informação inventada.",
+      "fundamento": "§2, primeiro período.",
+      "pegadinha": "Extrapola informação não presente no texto, contradizendo o adjetivo \"recientes\".",
+      "dica": "\"Recientes\" é o oposto direto de \"hace décadas\"."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "esp-0045",
+    "tema": "esp-019",
+    "ref": "Texto 4",
+    "texto": "El uso del cinturón de seguridad sigue siendo una de las medidas más eficaces para reducir la gravedad de las lesiones en accidentes de tránsito. Campañas educativas realizadas en distintos países muestran que, cuando el conductor utiliza el cinturón correctamente, el riesgo de muerte en caso de colisión frontal disminuye de manera considerable.\nNo obstante, encuestas recientes revelan que una parte de los conductores todavía considera innecesario el uso del cinturón en trayectos cortos dentro de la ciudad, pues creen que la baja velocidad reduce el peligro. Los especialistas en seguridad vial advierten que esa creencia es engañosa, ya que buena parte de los accidentes graves ocurre precisamente en vías urbanas, a velocidades moderadas. Además, el cinturón no solo protege al propio conductor, sino también a los pasajeros del asiento trasero, quienes, sin este dispositivo, pueden proyectarse hacia adelante y herir a quienes van en los asientos delanteros.",
+    "enunciado": "El conector \"no obstante\" introduce una información que contrasta con la eficacia del cinturón mencionada antes.",
+    "gabarito": "C",
+    "mecanica": "totalizacao",
+    "explicacao": {
+      "porque": "\"No obstante\" introduz o contraste entre a eficácia comprovada do cinto e o fato de parte dos condutores não o usar em trajetos curtos.",
+      "fundamento": "§2, primeiro período.",
+      "pegadinha": "Não há pegadinha: é o uso padrão do conectivo de contraste.",
+      "dica": "\"No obstante\" = \"não obstante/contudo\"; sempre marca oposição entre ideias."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "esp-0046",
+    "tema": "esp-016",
+    "ref": "Texto 4",
+    "texto": "El uso del cinturón de seguridad sigue siendo una de las medidas más eficaces para reducir la gravedad de las lesiones en accidentes de tránsito. Campañas educativas realizadas en distintos países muestran que, cuando el conductor utiliza el cinturón correctamente, el riesgo de muerte en caso de colisión frontal disminuye de manera considerable.\nNo obstante, encuestas recientes revelan que una parte de los conductores todavía considera innecesario el uso del cinturón en trayectos cortos dentro de la ciudad, pues creen que la baja velocidad reduce el peligro. Los especialistas en seguridad vial advierten que esa creencia es engañosa, ya que buena parte de los accidentes graves ocurre precisamente en vías urbanas, a velocidades moderadas. Además, el cinturón no solo protege al propio conductor, sino también a los pasajeros del asiento trasero, quienes, sin este dispositivo, pueden proyectarse hacia adelante y herir a quienes van en los asientos delanteros.",
+    "enunciado": "La expresión \"esa creencia\" se refiere a la opinión de los especialistas en seguridad vial.",
+    "gabarito": "E",
+    "mecanica": "totalizacao",
+    "explicacao": {
+      "porque": "\"Esa creencia\" retoma a opinião dos condutores (de que a baixa velocidade reduz o perigo), não a opinião dos especialistas, que a classificam como enganosa.",
+      "fundamento": "§2, primeiro e segundo períodos.",
+      "pegadinha": "Troca o referente do demonstrativo, atribuindo aos especialistas a crença que é, na verdade, dos condutores.",
+      "dica": "Antes de definir o referente, identifique de quem é a crença mencionada."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "esp-0047",
+    "tema": "esp-023",
+    "ref": "Texto 4",
+    "texto": "El uso del cinturón de seguridad sigue siendo una de las medidas más eficaces para reducir la gravedad de las lesiones en accidentes de tránsito. Campañas educativas realizadas en distintos países muestran que, cuando el conductor utiliza el cinturón correctamente, el riesgo de muerte en caso de colisión frontal disminuye de manera considerable.\nNo obstante, encuestas recientes revelan que una parte de los conductores todavía considera innecesario el uso del cinturón en trayectos cortos dentro de la ciudad, pues creen que la baja velocidad reduce el peligro. Los especialistas en seguridad vial advierten que esa creencia es engañosa, ya que buena parte de los accidentes graves ocurre precisamente en vías urbanas, a velocidades moderadas. Además, el cinturón no solo protege al propio conductor, sino también a los pasajeros del asiento trasero, quienes, sin este dispositivo, pueden proyectarse hacia adelante y herir a quienes van en los asientos delanteros.",
+    "enunciado": "La palabra \"engañosa\" indica que la creencia mencionada no corresponde a la realidad de los hechos.",
+    "gabarito": "C",
+    "mecanica": "totalizacao",
+    "explicacao": {
+      "porque": "\"Engañosa\" (enganosa) indica que a crença é falsa ou ilusória, não correspondendo à realidade descrita em seguida pelo texto.",
+      "fundamento": "§2, segundo período.",
+      "pegadinha": "Não há pegadinha: inferência direta do sentido da palavra pelo contexto.",
+      "dica": "\"Engañoso\" é cognato direto do português \"enganoso\" — mesmo sentido em ambas as línguas."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "esp-0048",
+    "tema": "esp-006",
+    "ref": "Texto 5",
+    "texto": "El transporte de cargas peligrosas, como combustibles, productos químicos y materiales inflamables, exige un conjunto de normas específicas de seguridad vial. Los vehículos destinados a este tipo de transporte deben llevar señalización visible que informe sobre la naturaleza del producto transportado, de modo que, en caso de accidente, los equipos de emergencia sepan de inmediato cómo actuar.\nAdemás de la señalización, los conductores de este tipo de carga necesitan una capacitación especial, distinta de la exigida para los conductores de vehículos comunes. Durante esa capacitación aprenden, entre otras cosas, a mantener distancias de seguridad mayores, a evitar frenadas bruscas y a conocer los procedimientos correctos en caso de derrame o incendio. Las autoridades de tránsito recomiendan, incluso, rutas alternativas para estos vehículos, alejadas de zonas densamente pobladas, siempre que exista esa posibilidad. Cuando no existe una ruta alternativa viable, se establecen horarios específicos de circulación para reducir el riesgo en caso de un eventual incidente.",
+    "enunciado": "Según el texto, los vehículos que transportan cargas peligrosas deben llevar señalización visible sobre el producto transportado.",
+    "gabarito": "C",
+    "mecanica": "totalizacao",
+    "explicacao": {
+      "porque": "O texto afirma exatamente essa exigência de sinalização visível para informar sobre o produto transportado.",
+      "fundamento": "§1, segundo período.",
+      "pegadinha": "Não há pegadinha: a informação é direta.",
+      "dica": "Exigências normativas citadas no texto costumam ser cobradas literalmente."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "esp-0049",
+    "tema": "esp-007",
+    "ref": "Texto 5",
+    "texto": "El transporte de cargas peligrosas, como combustibles, productos químicos y materiales inflamables, exige un conjunto de normas específicas de seguridad vial. Los vehículos destinados a este tipo de transporte deben llevar señalización visible que informe sobre la naturaleza del producto transportado, de modo que, en caso de accidente, los equipos de emergencia sepan de inmediato cómo actuar.\nAdemás de la señalización, los conductores de este tipo de carga necesitan una capacitación especial, distinta de la exigida para los conductores de vehículos comunes. Durante esa capacitación aprenden, entre otras cosas, a mantener distancias de seguridad mayores, a evitar frenadas bruscas y a conocer los procedimientos correctos en caso de derrame o incendio. Las autoridades de tránsito recomiendan, incluso, rutas alternativas para estos vehículos, alejadas de zonas densamente pobladas, siempre que exista esa posibilidad. Cuando no existe una ruta alternativa viable, se establecen horarios específicos de circulación para reducir el riesgo en caso de un eventual incidente.",
+    "enunciado": "El texto afirma que la capacitación de los conductores de carga peligrosa es idéntica a la de los conductores comunes.",
+    "gabarito": "E",
+    "mecanica": "totalizacao",
+    "explicacao": {
+      "porque": "O texto diz o oposto: a capacitação exigida para esses condutores é diferente (\"distinta\") da exigida para condutores de veículos comuns.",
+      "fundamento": "§2, primeiro período.",
+      "pegadinha": "Troca \"distinta\" por \"idéntica\", invertendo o sentido da comparação.",
+      "dica": "\"Distinta de\" é sinal claro de diferença, nunca de igualdade."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "esp-0050",
+    "tema": "esp-006",
+    "ref": "Texto 5",
+    "texto": "El transporte de cargas peligrosas, como combustibles, productos químicos y materiales inflamables, exige un conjunto de normas específicas de seguridad vial. Los vehículos destinados a este tipo de transporte deben llevar señalización visible que informe sobre la naturaleza del producto transportado, de modo que, en caso de accidente, los equipos de emergencia sepan de inmediato cómo actuar.\nAdemás de la señalización, los conductores de este tipo de carga necesitan una capacitación especial, distinta de la exigida para los conductores de vehículos comunes. Durante esa capacitación aprenden, entre otras cosas, a mantener distancias de seguridad mayores, a evitar frenadas bruscas y a conocer los procedimientos correctos en caso de derrame o incendio. Las autoridades de tránsito recomiendan, incluso, rutas alternativas para estos vehículos, alejadas de zonas densamente pobladas, siempre que exista esa posibilidad. Cuando no existe una ruta alternativa viable, se establecen horarios específicos de circulación para reducir el riesgo en caso de un eventual incidente.",
+    "enunciado": "Durante la capacitación especial, los conductores aprenden a mantener distancias de seguridad mayores y a evitar frenadas bruscas.",
+    "gabarito": "C",
+    "mecanica": "totalizacao",
+    "explicacao": {
+      "porque": "O texto lista exatamente esses conteúdos entre os aprendidos durante a capacitação especial.",
+      "fundamento": "§2, segundo período.",
+      "pegadinha": "Não há pegadinha: a informação é direta.",
+      "dica": "Listas de itens no texto (distâncias, freadas, procedimentos) costumam virar questões literais separadas."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "esp-0051",
+    "tema": "esp-020",
+    "ref": "Texto 5",
+    "texto": "El transporte de cargas peligrosas, como combustibles, productos químicos y materiales inflamables, exige un conjunto de normas específicas de seguridad vial. Los vehículos destinados a este tipo de transporte deben llevar señalización visible que informe sobre la naturaleza del producto transportado, de modo que, en caso de accidente, los equipos de emergencia sepan de inmediato cómo actuar.\nAdemás de la señalización, los conductores de este tipo de carga necesitan una capacitación especial, distinta de la exigida para los conductores de vehículos comunes. Durante esa capacitación aprenden, entre otras cosas, a mantener distancias de seguridad mayores, a evitar frenadas bruscas y a conocer los procedimientos correctos en caso de derrame o incendio. Las autoridades de tránsito recomiendan, incluso, rutas alternativas para estos vehículos, alejadas de zonas densamente pobladas, siempre que exista esa posibilidad. Cuando no existe una ruta alternativa viable, se establecen horarios específicos de circulación para reducir el riesgo en caso de un eventual incidente.",
+    "enunciado": "De acuerdo con el texto, las autoridades siempre logran establecer rutas alternativas para todos los vehículos de carga peligrosa.",
+    "gabarito": "E",
+    "mecanica": "totalizacao",
+    "explicacao": {
+      "porque": "O texto condiciona a recomendação de rotas alternativas à existência dessa possibilidade (\"siempre que exista esa posibilidad\"), não garantindo que isso sempre ocorra para todos os veículos.",
+      "fundamento": "§2, terceiro período.",
+      "pegadinha": "Transforma uma recomendação condicional em garantia absoluta e universal.",
+      "dica": "\"Siempre que\" introduz uma condição, não uma certeza."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "esp-0052",
+    "tema": "esp-006",
+    "ref": "Texto 5",
+    "texto": "El transporte de cargas peligrosas, como combustibles, productos químicos y materiales inflamables, exige un conjunto de normas específicas de seguridad vial. Los vehículos destinados a este tipo de transporte deben llevar señalización visible que informe sobre la naturaleza del producto transportado, de modo que, en caso de accidente, los equipos de emergencia sepan de inmediato cómo actuar.\nAdemás de la señalización, los conductores de este tipo de carga necesitan una capacitación especial, distinta de la exigida para los conductores de vehículos comunes. Durante esa capacitación aprenden, entre otras cosas, a mantener distancias de seguridad mayores, a evitar frenadas bruscas y a conocer los procedimientos correctos en caso de derrame o incendio. Las autoridades de tránsito recomiendan, incluso, rutas alternativas para estos vehículos, alejadas de zonas densamente pobladas, siempre que exista esa posibilidad. Cuando no existe una ruta alternativa viable, se establecen horarios específicos de circulación para reducir el riesgo en caso de un eventual incidente.",
+    "enunciado": "Cuando no existe una ruta alternativa viable, se establecen horarios específicos de circulación.",
+    "gabarito": "C",
+    "mecanica": "totalizacao",
+    "explicacao": {
+      "porque": "O texto afirma exatamente essa medida alternativa quando não há rota viável.",
+      "fundamento": "§2, último período.",
+      "pegadinha": "Não há pegadinha: a informação é direta.",
+      "dica": "Estruturas condicionais do tipo \"cuando... se establecen\" costumam ser cobradas ao pé da letra."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "esp-0053",
+    "tema": "esp-005",
+    "ref": "Texto 5",
+    "texto": "El transporte de cargas peligrosas, como combustibles, productos químicos y materiales inflamables, exige un conjunto de normas específicas de seguridad vial. Los vehículos destinados a este tipo de transporte deben llevar señalización visible que informe sobre la naturaleza del producto transportado, de modo que, en caso de accidente, los equipos de emergencia sepan de inmediato cómo actuar.\nAdemás de la señalización, los conductores de este tipo de carga necesitan una capacitación especial, distinta de la exigida para los conductores de vehículos comunes. Durante esa capacitación aprenden, entre otras cosas, a mantener distancias de seguridad mayores, a evitar frenadas bruscas y a conocer los procedimientos correctos en caso de derrame o incendio. Las autoridades de tránsito recomiendan, incluso, rutas alternativas para estos vehículos, alejadas de zonas densamente pobladas, siempre que exista esa posibilidad. Cuando no existe una ruta alternativa viable, se establecen horarios específicos de circulación para reducir el riesgo en caso de un eventual incidente.",
+    "enunciado": "El texto sostiene que la señalización de los vehículos sirve únicamente para fines estéticos.",
+    "gabarito": "E",
+    "mecanica": "totalizacao",
+    "explicacao": {
+      "porque": "O texto afirma que a sinalização serve para que as equipes de emergência saibam de imediato como agir em caso de acidente, não para fins estéticos.",
+      "fundamento": "§1, segundo período.",
+      "pegadinha": "Substitui a finalidade real (informar as equipes de emergência) por uma finalidade inventada (estética).",
+      "dica": "Busque sempre a finalidade explícita no texto antes de aceitar outra proposta na questão."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "esp-0054",
+    "tema": "esp-005",
+    "ref": "Texto 5",
+    "texto": "El transporte de cargas peligrosas, como combustibles, productos químicos y materiales inflamables, exige un conjunto de normas específicas de seguridad vial. Los vehículos destinados a este tipo de transporte deben llevar señalización visible que informe sobre la naturaleza del producto transportado, de modo que, en caso de accidente, los equipos de emergencia sepan de inmediato cómo actuar.\nAdemás de la señalización, los conductores de este tipo de carga necesitan una capacitación especial, distinta de la exigida para los conductores de vehículos comunes. Durante esa capacitación aprenden, entre otras cosas, a mantener distancias de seguridad mayores, a evitar frenadas bruscas y a conocer los procedimientos correctos en caso de derrame o incendio. Las autoridades de tránsito recomiendan, incluso, rutas alternativas para estos vehículos, alejadas de zonas densamente pobladas, siempre que exista esa posibilidad. Cuando no existe una ruta alternativa viable, se establecen horarios específicos de circulación para reducir el riesgo en caso de un eventual incidente.",
+    "enunciado": "La finalidad de la señalización es permitir que los equipos de emergencia sepan de inmediato cómo actuar en caso de accidente.",
+    "gabarito": "C",
+    "mecanica": "totalizacao",
+    "explicacao": {
+      "porque": "O texto apresenta exatamente essa finalidade para a sinalização dos veículos de carga perigosa.",
+      "fundamento": "§1, segundo período.",
+      "pegadinha": "Não há pegadinha: a informação é direta.",
+      "dica": "A finalidade comunicativa costuma vir logo após a descrição de uma exigência ou norma."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "esp-0055",
+    "tema": "esp-007",
+    "ref": "Texto 5",
+    "texto": "El transporte de cargas peligrosas, como combustibles, productos químicos y materiales inflamables, exige un conjunto de normas específicas de seguridad vial. Los vehículos destinados a este tipo de transporte deben llevar señalización visible que informe sobre la naturaleza del producto transportado, de modo que, en caso de accidente, los equipos de emergencia sepan de inmediato cómo actuar.\nAdemás de la señalización, los conductores de este tipo de carga necesitan una capacitación especial, distinta de la exigida para los conductores de vehículos comunes. Durante esa capacitación aprenden, entre otras cosas, a mantener distancias de seguridad mayores, a evitar frenadas bruscas y a conocer los procedimientos correctos en caso de derrame o incendio. Las autoridades de tránsito recomiendan, incluso, rutas alternativas para estos vehículos, alejadas de zonas densamente pobladas, siempre que exista esa posibilidad. Cuando no existe una ruta alternativa viable, se establecen horarios específicos de circulación para reducir el riesgo en caso de un eventual incidente.",
+    "enunciado": "Según el texto, los horarios específicos de circulación se aplican a todos los vehículos de carga peligrosa, independientemente de la existencia de rutas alternativas.",
+    "gabarito": "E",
+    "mecanica": "totalizacao",
+    "explicacao": {
+      "porque": "O texto condiciona os horários específicos apenas aos casos em que não existe rota alternativa viável, não a todos os veículos indistintamente.",
+      "fundamento": "§2, último período.",
+      "pegadinha": "Ignora a condição (\"cuando no existe una ruta alternativa viable\") e generaliza a medida para todos os casos.",
+      "dica": "Condições (\"cuando\") limitam o alcance da regra; não ignore essa limitação."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "esp-0056",
+    "tema": "esp-016",
+    "ref": "Texto 5",
+    "texto": "El transporte de cargas peligrosas, como combustibles, productos químicos y materiales inflamables, exige un conjunto de normas específicas de seguridad vial. Los vehículos destinados a este tipo de transporte deben llevar señalización visible que informe sobre la naturaleza del producto transportado, de modo que, en caso de accidente, los equipos de emergencia sepan de inmediato cómo actuar.\nAdemás de la señalización, los conductores de este tipo de carga necesitan una capacitación especial, distinta de la exigida para los conductores de vehículos comunes. Durante esa capacitación aprenden, entre otras cosas, a mantener distancias de seguridad mayores, a evitar frenadas bruscas y a conocer los procedimientos correctos en caso de derrame o incendio. Las autoridades de tránsito recomiendan, incluso, rutas alternativas para estos vehículos, alejadas de zonas densamente pobladas, siempre que exista esa posibilidad. Cuando no existe una ruta alternativa viable, se establecen horarios específicos de circulación para reducir el riesgo en caso de un eventual incidente.",
+    "enunciado": "La expresión \"este tipo de carga\" se refiere a las cargas peligrosas mencionadas al inicio del texto.",
+    "gabarito": "C",
+    "mecanica": "totalizacao",
+    "explicacao": {
+      "porque": "A expressão retoma as cargas perigosas (combustíveis, produtos químicos, materiais inflamáveis) citadas no início do texto.",
+      "fundamento": "§1, primeiro período; §2, primeiro período.",
+      "pegadinha": "Não há pegadinha: é o uso padrão do demonstrativo retomando o tema inicial.",
+      "dica": "Expressões como \"este tipo de\" sempre retomam uma categoria já definida antes no texto."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "esp-0057",
+    "tema": "esp-024",
+    "ref": "Texto 5",
+    "texto": "El transporte de cargas peligrosas, como combustibles, productos químicos y materiales inflamables, exige un conjunto de normas específicas de seguridad vial. Los vehículos destinados a este tipo de transporte deben llevar señalización visible que informe sobre la naturaleza del producto transportado, de modo que, en caso de accidente, los equipos de emergencia sepan de inmediato cómo actuar.\nAdemás de la señalización, los conductores de este tipo de carga necesitan una capacitación especial, distinta de la exigida para los conductores de vehículos comunes. Durante esa capacitación aprenden, entre otras cosas, a mantener distancias de seguridad mayores, a evitar frenadas bruscas y a conocer los procedimientos correctos en caso de derrame o incendio. Las autoridades de tránsito recomiendan, incluso, rutas alternativas para estos vehículos, alejadas de zonas densamente pobladas, siempre que exista esa posibilidad. Cuando no existe una ruta alternativa viable, se establecen horarios específicos de circulación para reducir el riesgo en caso de un eventual incidente.",
+    "enunciado": "El vocablo \"derrame\" en el contexto del texto significa lo mismo que \"incendio\".",
+    "gabarito": "E",
+    "mecanica": "totalizacao",
+    "explicacao": {
+      "porque": "No texto, \"derrame\" (vazamento/derramamento de produto) e \"incendio\" (incêndio) são mencionados como duas situações distintas de emergência, não sinônimos.",
+      "fundamento": "§2, segundo período.",
+      "pegadinha": "Apresenta como sinônimas duas palavras que designam ocorrências diferentes, listadas lado a lado no texto.",
+      "dica": "Quando duas palavras aparecem unidas por \"o\" no texto, geralmente indicam alternativas distintas, não sinônimos."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "esp-0058",
+    "tema": "esp-019",
+    "ref": "Texto 5",
+    "texto": "El transporte de cargas peligrosas, como combustibles, productos químicos y materiales inflamables, exige un conjunto de normas específicas de seguridad vial. Los vehículos destinados a este tipo de transporte deben llevar señalización visible que informe sobre la naturaleza del producto transportado, de modo que, en caso de accidente, los equipos de emergencia sepan de inmediato cómo actuar.\nAdemás de la señalización, los conductores de este tipo de carga necesitan una capacitación especial, distinta de la exigida para los conductores de vehículos comunes. Durante esa capacitación aprenden, entre otras cosas, a mantener distancias de seguridad mayores, a evitar frenadas bruscas y a conocer los procedimientos correctos en caso de derrame o incendio. Las autoridades de tránsito recomiendan, incluso, rutas alternativas para estos vehículos, alejadas de zonas densamente pobladas, siempre que exista esa posibilidad. Cuando no existe una ruta alternativa viable, se establecen horarios específicos de circulación para reducir el riesgo en caso de un eventual incidente.",
+    "enunciado": "El conector \"además de\" en el segundo párrafo indica que se añade una nueva información a la ya mencionada.",
+    "gabarito": "C",
+    "mecanica": "totalizacao",
+    "explicacao": {
+      "porque": "\"Además de\" é conectivo de adição, somando a exigência de capacitação especial à exigência de sinalização já mencionada.",
+      "fundamento": "§2, primeiro período.",
+      "pegadinha": "Não há pegadinha: é o uso padrão do conectivo de adição.",
+      "dica": "\"Además de\" = \"além de\"; sempre soma uma nova informação à anterior."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "esp-0061",
+    "tema": "esp-033",
+    "enunciado": "En la oración \"Necesito un ordenador nuevo para trabajar desde casa\", el artículo indefinido \"un\" se usa correctamente porque se refiere a un objeto no específico, cualquier computadora que cumpla la función.",
+    "gabarito": "C",
+    "mecanica": "totalizacao",
+    "explicacao": {
+      "porque": "O artigo indefinido 'un' é usado corretamente porque indica um objeto genérico, ainda não identificado, e não um computador específico já conhecido.",
+      "fundamento": "Artigo indefinido (un/una) para algo não específico ou mencionado pela primeira vez.",
+      "pegadinha": "Não há pegadinha: o uso está correto.",
+      "dica": "Un/una = 'um/uma' não específico; el/la = algo já conhecido."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "esp-0062",
+    "tema": "esp-034",
+    "enunciado": "En la oración \"Lo difícil del examen fue la parte de gramática\", el artículo neutro \"lo\" se combina con un adjetivo para sustantivar una idea abstracta, equivalente a \"a parte difícil\".",
+    "gabarito": "C",
+    "mecanica": "totalizacao",
+    "explicacao": {
+      "porque": "O artigo neutro 'lo' seguido de adjetivo cria uma expressão abstrata que se refere a uma qualidade ou ideia, exatamente como descrito.",
+      "fundamento": "Lo + adjetivo = substantivação abstrata (lo bueno, lo malo, lo difícil).",
+      "pegadinha": "Não há pegadinha: o uso está correto.",
+      "dica": "LO + adjetivo = 'a parte/coisa + adjetivo', nunca acompanha substantivo direto."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "esp-0063",
+    "tema": "esp-035",
+    "enunciado": "En la frase \"Voy a el médico porque me siento mal\", la preposición \"a\" no se contrae con el artículo \"el\", ya que la palabra \"médico\" los separa.",
+    "gabarito": "E",
+    "mecanica": "totalizacao",
+    "explicacao": {
+      "porque": "A contração a+el=al é obrigatória sempre que a preposição 'a' encontra o artigo masculino singular 'el', independentemente de qualquer palavra intermediária aparente. O correto é 'Voy al médico'.",
+      "fundamento": "Contração obrigatória: a + el = al; de + el = del.",
+      "pegadinha": "Pensar que a contração depende da proximidade das palavras na frase, quando na verdade é sempre obrigatória com o artigo 'el' masculino singular (exceto em nomes próprios).",
+      "dica": "a+el=AL, de+el=DEL — sem exceção (fora nomes próprios como 'El Salvador')."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "esp-0064",
+    "tema": "esp-036",
+    "enunciado": "La palabra \"el mapa\" es masculina a pesar de terminar en \"a\", porque pertenece a un grupo de sustantivos de origen griego terminados en \"-ma\" (el mapa, el problema, el día).",
+    "gabarito": "C",
+    "mecanica": "totalizacao",
+    "explicacao": {
+      "porque": "De fato, 'mapa' pertence ao grupo de palavras de origem grega terminadas em -ma que são masculinas em espanhol, apesar da terminação em 'a' sugerir feminino.",
+      "fundamento": "Substantivos de origem grega terminados em -ma/-ta geralmente são masculinos.",
+      "pegadinha": "Não há pegadinha: o uso está correto.",
+      "dica": "El mapa, el problema, el día, el programa — masculinos apesar do final em 'a/-ia'."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "esp-0065",
+    "tema": "esp-036",
+    "enunciado": "En la frase \"Las fotos están viejas\", la palabra \"fotos\" es femenina porque es la forma apocopada de \"fotocopia\", y por eso concuerda con el artículo \"las\".",
+    "gabarito": "E",
+    "mecanica": "totalizacao",
+    "explicacao": {
+      "porque": "O gênero feminino de 'foto' está correto, mas a justificativa etimológica apresentada é falsa: 'foto' é a forma apocopada de 'fotografía', e não de 'fotocopia'.",
+      "fundamento": "Foto = apócope de 'fotografía', substantivo feminino de origem grega.",
+      "pegadinha": "Confundir a origem etimológica correta (fotografía) com outra palavra parecida (fotocopia), ambas de fato femininas, mas de origens diferentes.",
+      "dica": "Foto vem de FOTografía, não de fotocopia — mas as duas são femininas mesmo."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "esp-0066",
+    "tema": "esp-037",
+    "enunciado": "En la oración \"Es un buen amigo\", el adjetivo \"bueno\" sufre apócope delante de sustantivo masculino singular, perdiendo la \"-o\" final.",
+    "gabarito": "C",
+    "mecanica": "totalizacao",
+    "explicacao": {
+      "porque": "A frase ilustra corretamente a regra da apócope: 'bueno' perde o 'o' final e vira 'buen' antes de substantivo masculino singular.",
+      "fundamento": "Apócope: bueno→buen, malo→mal, primero→primer, uno→un, delante de substantivo masculino singular.",
+      "pegadinha": "Não há pegadinha: o uso está correto.",
+      "dica": "Buen, mal, primer, un — perdem o -O antes de substantivo masculino singular."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "esp-0067",
+    "tema": "esp-037",
+    "enunciado": "En la frase \"Es el primero día del mes\", el adjetivo \"primero\" mantiene su forma completa porque \"día\" es un sustantivo que comienza con vocal.",
+    "gabarito": "E",
+    "mecanica": "totalizacao",
+    "explicacao": {
+      "porque": "A apócope de 'primero' para 'primer' ocorre sempre antes de substantivo masculino singular, independentemente de este começar com vogal ou consoante; o correto é 'el primer día'.",
+      "fundamento": "Apócope de 'primero'→'primer' antes de substantivo masculino singular, independente da letra inicial.",
+      "pegadinha": "Achar que a apócope só ocorre antes de consoante, por analogia com fenômenos do português.",
+      "dica": "Primer día, primer amor — sempre apocopa antes de masculino singular, com vogal ou consoante."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "esp-0068",
+    "tema": "esp-038",
+    "enunciado": "En la oración \"Este es mi coche y aquel es el suyo\", el posesivo \"suyo\" sustituye correctamente a \"de él/de ella/de usted\", funcionando como pronombre posesivo.",
+    "gabarito": "C",
+    "mecanica": "totalizacao",
+    "explicacao": {
+      "porque": "'Suyo' é a forma tônica do possessivo que substitui o substantivo, equivalendo a 'o dele/dela/de você', uso corretamente ilustrado na frase.",
+      "fundamento": "Pronome possessivo tônico (mío, tuyo, suyo) substitui 'artigo + substantivo + possessivo'.",
+      "pegadinha": "Não há pegadinha: o uso está correto.",
+      "dica": "Suyo/suya = dele(a)/de você(s) — o contexto resolve a ambiguidade."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "esp-0069",
+    "tema": "esp-038",
+    "enunciado": "En la frase \"Él perdió su lápiz y yo encontré el mío lápiz\", el posesivo \"mío\" se usa correctamente delante del sustantivo para indicar posesión.",
+    "gabarito": "E",
+    "mecanica": "totalizacao",
+    "explicacao": {
+      "porque": "A forma tônica 'mío' não pode ser usada diretamente antes do substantivo; antes do substantivo usa-se a forma átona 'mi'. O correto seria 'mi lápiz' ou 'el lápiz mío'.",
+      "fundamento": "Possessivos átonos (mi, tu, su) vêm antes do substantivo; os tônicos (mío, tuyo, suyo) vêm depois do substantivo ou sozinhos.",
+      "pegadinha": "Tentar usar a forma tônica (mío) na posição do possessivo átono (mi), por interferência do português 'o meu lápis'.",
+      "dica": "Antes do substantivo: mi, tu, su. Depois ou sozinho: mío, tuyo, suyo."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "esp-0070",
+    "tema": "esp-039",
+    "enunciado": "En la oración \"Esos libros que tienes ahí son interesantes\", el demostrativo \"esos\" se refiere a objetos cercanos al oyente, no al hablante.",
+    "gabarito": "C",
+    "mecanica": "totalizacao",
+    "explicacao": {
+      "porque": "'Esos' refere-se corretamente a objetos próximos de quem ouve (marcado por 'ahí'), diferente de 'estos' (perto de quem fala) e 'aquellos' (longe de ambos).",
+      "fundamento": "Ese/esa/esos/esas = perto do ouvinte; este = perto de quem fala; aquel = distante de ambos.",
+      "pegadinha": "Não há pegadinha: o uso está correto.",
+      "dica": "Este (aqui), ese (aí), aquel (lá) — três distâncias, diferente do português que só tem duas noções claras."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "esp-0071",
+    "tema": "esp-039",
+    "enunciado": "En la frase \"Aquello libro que está en la estantería es mío\", el demostrativo \"aquello\" concuerda correctamente en género y número con el sustantivo masculino \"libro\".",
+    "gabarito": "E",
+    "mecanica": "totalizacao",
+    "explicacao": {
+      "porque": "'Aquello' é a forma demonstrativa neutra e nunca acompanha um substantivo; para concordar com 'libro' (masculino), o correto é 'aquel libro'.",
+      "fundamento": "Demonstrativos neutros (esto, eso, aquello) nunca acompanham substantivo; usam-se sozinhos para ideias ou situações.",
+      "pegadinha": "Confundir a forma neutra 'aquello' com a masculina 'aquel', ambas parecidas com 'aquilo/aquele' em português.",
+      "dica": "Neutro (esto/eso/aquello) nunca junto de substantivo — só sozinho."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "esp-0072",
+    "tema": "esp-040",
+    "enunciado": "En la oración \"Le di el regalo a María\", el pronombre \"le\" funciona como complemento indirecto, incluso estando presente también \"a María\", en un caso de duplicación típico del español.",
+    "gabarito": "C",
+    "mecanica": "totalizacao",
+    "explicacao": {
+      "porque": "A duplicação do complemento indireto (le... a María) é uma estrutura normal e frequente em espanhol, diferente do português, que tende a evitar essa repetição.",
+      "fundamento": "Duplicação do objeto indireto (le...a alguien) é normal e frequente em espanhol.",
+      "pegadinha": "Não há pegadinha: o uso está correto.",
+      "dica": "Le/les + 'a + pessoa' pode coexistir — é reforço, não erro (ao contrário do que ocorre em português)."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "esp-0073",
+    "tema": "esp-040",
+    "enunciado": "En la frase \"Lo escribí una carta a mi madre\", el pronombre \"lo\" se usa correctamente como complemento indirecto, equivalente a \"le\".",
+    "gabarito": "E",
+    "mecanica": "totalizacao",
+    "explicacao": {
+      "porque": "'Lo' é pronome de complemento direto, não indireto. Para 'a mi madre' (complemento indireto), o correto é 'le': 'Le escribí una carta a mi madre'.",
+      "fundamento": "Complemento direto: lo/la/los/las. Complemento indireto: le/les.",
+      "pegadinha": "Confundir lo (direto) com le (indireto), erro comum de quem traduz diretamente o 'lhe' do português.",
+      "dica": "LE/LES = indireto (a quem); LO/LA = direto (o quê)."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "esp-0074",
+    "tema": "esp-041",
+    "enunciado": "En la oración \"La casa en la que vivo es muy antigua\", el relativo \"la que\" se usa después de preposición para referirse a un antecedente femenino.",
+    "gabarito": "C",
+    "mecanica": "totalizacao",
+    "explicacao": {
+      "porque": "Após preposição, o relativo 'que' é precedido de artigo que concorda com o antecedente, neste caso feminino singular ('la casa' → 'en la que').",
+      "fundamento": "Após preposição, usa-se el/la que, los/las que, concordando com o antecedente.",
+      "pegadinha": "Não há pegadinha: o uso está correto.",
+      "dica": "Preposição + artigo + que (en la que, con el que) concorda em gênero/número com o antecedente."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "esp-0075",
+    "tema": "esp-041",
+    "enunciado": "En la frase \"El hombre que su hijo estudia conmigo es médico\", el relativo \"que\" introduce correctamente una oración posesiva, equivalente a \"cujo\".",
+    "gabarito": "E",
+    "mecanica": "totalizacao",
+    "explicacao": {
+      "porque": "A construção 'que su' não existe em espanhol padrão para expressar posse; o relativo possessivo correto é 'cuyo': 'El hombre cuyo hijo estudia conmigo es médico'.",
+      "fundamento": "Relativo possessivo é 'cuyo/cuya/cuyos/cuyas', nunca a combinação 'que su'.",
+      "pegadinha": "Pegadinha clássica de brasileiro: traduzir 'cujo' literalmente como 'que seu/sua', construção inexistente em espanhol.",
+      "dica": "Cujo(a) = CUYO(A), nunca 'que su'."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "esp-0076",
+    "tema": "esp-041",
+    "enunciado": "En la oración \"No entiendo lo que dices\", el relativo neutro \"lo que\" se refiere a una idea o situación, no a un sustantivo concreto.",
+    "gabarito": "C",
+    "mecanica": "totalizacao",
+    "explicacao": {
+      "porque": "'Lo que' é o relativo neutro usado para se referir a algo abstrato, uma ideia ou um fato, e não a um substantivo específico, como corretamente descrito.",
+      "fundamento": "Lo que = relativo neutro para ideias/fatos abstratos.",
+      "pegadinha": "Não há pegadinha: o uso está correto.",
+      "dica": "Lo que = 'aquilo que/o que' — ideia ou fato, não objeto específico."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "esp-0077",
+    "tema": "esp-042",
+    "enunciado": "En la frase \"Yo pienso que ella tiene razón\", el verbo \"pensar\" se conjuga de forma irregular en primera persona porque sigue el modelo de los verbos en \"-AR\" sin ningún cambio vocálico.",
+    "gabarito": "E",
+    "mecanica": "totalizacao",
+    "explicacao": {
+      "porque": "A afirmação está errada: 'pensar' é irregular justamente por causa da diptongação e→ie (pienso), ou seja, há sim uma mudança vocálica na raiz, contrariando o que diz o enunciado.",
+      "fundamento": "Verbos com diptongação e→ie (pensar, querer, cerrar) mudam a vogal da raiz nas formas tônicas do presente.",
+      "pegadinha": "Achar que a irregularidade e→ie não é uma 'mudança vocálica', quando é exatamente isso que caracteriza esse grupo de verbos.",
+      "dica": "Pensar→pienso, querer→quiero: o 'e' vira 'ie' quando a sílaba é tônica."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "esp-0078",
+    "tema": "esp-042",
+    "enunciado": "En la oración \"Nosotros pedimos la cuenta al final de la cena\", la forma verbal \"pedimos\" no presenta diptongación porque en la primera persona del plural el acento no recae en la raíz del verbo.",
+    "gabarito": "C",
+    "mecanica": "totalizacao",
+    "explicacao": {
+      "porque": "Nos verbos com mudança e→i, como 'pedir', as formas de 'nosotros' e 'vosotros' não diptongam porque o acento tônico recai na terminação, não na raiz.",
+      "fundamento": "Verbos e→i (pedir) não diptongam em nosotros/vosotros pois o acento recai na terminação.",
+      "pegadinha": "Não há pegadinha: o uso está correto.",
+      "dica": "Nosotros e vosotros nunca diptongam (pedimos, queremos — nunca 'piedimos/quieremos')."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "esp-0079",
+    "tema": "esp-043",
+    "enunciado": "En la frase \"Estoy deciendo la verdad\", el gerundio del verbo \"decir\" se forma añadiendo \"-iendo\" a la raíz sin ninguna alteración.",
+    "gabarito": "E",
+    "mecanica": "totalizacao",
+    "explicacao": {
+      "porque": "O verbo 'decir' tem gerúndio irregular com mudança e→i na raiz, resultando em 'diciendo', e não 'deciendo' como afirma o enunciado.",
+      "fundamento": "Verbos irregulares em -ir com mudança e→i no gerúndio: decir→diciendo, pedir→pidiendo, sentir→sintiendo.",
+      "pegadinha": "Aplicar a regra regular (-iendo) sem considerar a mudança da vogal da raiz nesses verbos irregulares.",
+      "dica": "Decir→diciendo, dormir→durmiendo: a raiz muda no gerúndio irregular."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "esp-0080",
+    "tema": "esp-043",
+    "enunciado": "En la oración \"Los niños están jugando en el parque\", la perífrasis \"estar + gerundio\" expresa una acción en desarrollo en el momento presente.",
+    "gabarito": "C",
+    "mecanica": "totalizacao",
+    "explicacao": {
+      "porque": "A perífrase 'estar + gerundio' indica uma ação em progresso no momento da fala, exatamente como descrito na afirmação.",
+      "fundamento": "Estar + gerundio = ação em progresso, equivalente ao presente contínuo.",
+      "pegadinha": "Não há pegadinha: o uso está correto.",
+      "dica": "Estar + gerúndio = ação acontecendo agora, igual ao 'estar + -ndo' do português."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "esp-0081",
+    "tema": "esp-044",
+    "enunciado": "En España, en la frase \"Esta mañana desayuné muy temprano\", lo más habitual es usar el pretérito indefinido porque la acción, aunque reciente, ya se considera totalmente terminada y desconectada del presente.",
+    "gabarito": "E",
+    "mecanica": "totalizacao",
+    "explicacao": {
+      "porque": "No espanhol peninsular, marcadores de um período de tempo ainda não concluído (esta mañana, hoy, este año) pedem o pretérito perfecto composto: o mais habitual seria 'he desayunado', não o indefinido.",
+      "fundamento": "Pretérito perfecto composto (he + particípio) para ações num período de tempo ainda não concluído (hoy, esta mañana, este año) — uso predominante na Espanha.",
+      "pegadinha": "Achar que 'esta mañana' sempre pede pretérito simples, ignorando a diferença de uso entre a Espanha e a Hispano-América.",
+      "dica": "Esta mañana/hoy/este año → HE + particípio (perfecto) na Espanha."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "esp-0082",
+    "tema": "esp-044",
+    "enunciado": "En la oración \"Ayer estuve en el médico\", se usa el pretérito indefinido porque \"ayer\" marca un período de tiempo ya terminado, sin conexión con el presente.",
+    "gabarito": "C",
+    "mecanica": "totalizacao",
+    "explicacao": {
+      "porque": "Marcadores como 'ayer' indicam um período de tempo fechado e concluído, por isso exigem o pretérito indefinido, como corretamente usado na frase.",
+      "fundamento": "Marcadores como ayer, anoche, el mes pasado pedem pretérito indefinido (ação concluída e desconectada do presente).",
+      "pegadinha": "Não há pegadinha: o uso está correto.",
+      "dica": "Ayer, anoche, la semana pasada = indefinido (período fechado)."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "esp-0083",
+    "tema": "esp-044",
+    "enunciado": "En la frase \"Yo he nacido en 1998\", el uso del pretérito perfecto compuesto está correcto porque se refiere a un hecho puntual y ya terminado del pasado, sin ninguna relación con marcadores temporales abiertos.",
+    "gabarito": "E",
+    "mecanica": "totalizacao",
+    "explicacao": {
+      "porque": "Nascer em uma data fechada do passado (1998) é um fato pontual e concluído, que exige o pretérito indefinido: o correto é 'Nací en 1998', não 'he nacido'.",
+      "fundamento": "Fatos pontuais com data fechada no passado usam pretérito indefinido: nací, nos casamos, se mudó.",
+      "pegadinha": "Usar 'he + participio' por interferência do português 'eu nasci', quando a regra exige o indefinido para datas fechadas e concluídas.",
+      "dica": "Nací en 1998 (nunca 'he nacido en 1998') — fato datado e fechado."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "esp-0084",
+    "tema": "esp-045",
+    "enunciado": "En la oración \"Cuando yo era niño, vivíamos en el campo\", el pretérito imperfecto se usa para describir una situación habitual o de fondo en el pasado.",
+    "gabarito": "C",
+    "mecanica": "totalizacao",
+    "explicacao": {
+      "porque": "O imperfecto é usado corretamente para descrever uma situação de fundo, habitual, sem marcar início ou fim definidos, como na infância da pessoa.",
+      "fundamento": "Imperfecto para descrições, hábitos e situações de fundo no passado.",
+      "pegadinha": "Não há pegadinha: o uso está correto.",
+      "dica": "Imperfecto = 'cenário' do passado: descrição, hábito, repetição sem fim marcado."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "esp-0085",
+    "tema": "esp-045",
+    "enunciado": "En la frase \"Mientras yo cociné, sonó el teléfono\", el pretérito indefinido \"cociné\" se usa correctamente para expresar la acción de fondo interrumpida por otra acción puntual.",
+    "gabarito": "E",
+    "mecanica": "totalizacao",
+    "explicacao": {
+      "porque": "A ação de fundo, contínua, que é interrompida por outra ação pontual deve estar no imperfecto: o correto seria 'Mientras yo cocinaba, sonó el teléfono'.",
+      "fundamento": "Ação em andamento interrompida por outra = imperfecto; a ação pontual que interrompe = indefinido.",
+      "pegadinha": "Usar o indefinido na ação de fundo, trocando os papéis das duas ações na frase.",
+      "dica": "Ação contínua (fundo) = imperfecto; ação pontual (interrupção) = indefinido."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "esp-0086",
+    "tema": "esp-045",
+    "enunciado": "En la oración \"De joven, yo jugaba al fútbol todos los domingos\", el imperfecto expresa una acción habitual y repetida en el pasado, sin indicar cuándo terminó.",
+    "gabarito": "C",
+    "mecanica": "totalizacao",
+    "explicacao": {
+      "porque": "O imperfecto 'jugaba' expressa corretamente um hábito repetido no passado, marcado por 'todos los domingos', sem indicar quando essa repetição terminou.",
+      "fundamento": "Imperfecto para hábitos repetidos no passado sem marco de início/fim definido.",
+      "pegadinha": "Não há pegadinha: o uso está correto.",
+      "dica": "Todos los días/domingos + imperfecto = hábito no passado."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "esp-0087",
+    "tema": "esp-046",
+    "enunciado": "En la frase \"Si tuviera dinero, viajaré por todo el mundo\", el uso del futuro simple en la oración condicional está gramaticalmente correcto.",
+    "gabarito": "E",
+    "mecanica": "totalizacao",
+    "explicacao": {
+      "porque": "Com 'si + pretérito imperfecto de subjuntivo' (tuviera), a oração principal deve estar no condicional simples: o correto é 'viajaría', e não o futuro 'viajaré'.",
+      "fundamento": "Estrutura condicional irreal: Si + imperfecto de subjuntivo, + condicional simples.",
+      "pegadinha": "Misturar o futuro do indicativo com uma oração condicional hipotética, que exige o condicional na oração principal.",
+      "dica": "Si tuviera... + viajaría (condicional), nunca 'viajaré' (futuro)."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "esp-0088",
+    "tema": "esp-046",
+    "enunciado": "En la oración \"Serán las diez de la noche\", el futuro simple se usa para expresar una suposición o probabilidad sobre el presente, no una acción futura.",
+    "gabarito": "C",
+    "mecanica": "totalizacao",
+    "explicacao": {
+      "porque": "O futuro de probabilidade é um uso comum do futuro simples em espanhol, servindo para expressar uma conjectura sobre o presente, como no exemplo dado.",
+      "fundamento": "Futuro de probabilidade/conjectura sobre o presente é um uso comum do futuro simples.",
+      "pegadinha": "Não há pegadinha: o uso está correto.",
+      "dica": "Futuro também expressa 'deve ser' (suposição), não só ação futura."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "esp-0089",
+    "tema": "esp-047",
+    "enunciado": "En la frase \"Espero que tú vienes a la fiesta\", el verbo en presente de indicativo se usa correctamente después de la expresión de deseo \"espero que\".",
+    "gabarito": "E",
+    "mecanica": "totalizacao",
+    "explicacao": {
+      "porque": "Expressões de desejo/esperança como 'esperar que' exigem o subjuntivo na oração subordinada; o correto é 'Espero que tú vengas a la fiesta'.",
+      "fundamento": "Verbos de desejo, dúvida e emoção (esperar, querer, alegrarse de) seguidos de 'que' exigem subjuntivo na oração subordinada.",
+      "pegadinha": "Usar o indicativo por influência do português, que muitas vezes aceita indicativo onde o espanhol exige subjuntivo.",
+      "dica": "Espero que + subjuntivo (vengas, estés, puedas) — sempre."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "esp-0090",
+    "tema": "esp-047",
+    "enunciado": "En la oración \"Es posible que ellos lleguen tarde\", el presente de subjuntivo se usa porque la expresión impersonal de posibilidad exige este modo verbal en la subordinada.",
+    "gabarito": "C",
+    "mecanica": "totalizacao",
+    "explicacao": {
+      "porque": "Expressões impessoais de possibilidade, como 'es posible que', exigem o uso do subjuntivo na oração subordinada, como corretamente ilustrado.",
+      "fundamento": "Expressões impessoais de possibilidade/dúvida (es posible que, es probable que) exigem subjuntivo.",
+      "pegadinha": "Não há pegadinha: o uso está correto.",
+      "dica": "Es posible/probable que + subjuntivo, sempre."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "esp-0091",
+    "tema": "esp-047",
+    "enunciado": "En la frase \"Busco un empleado que sabe hablar inglés\", el presente de indicativo \"sabe\" está correcto porque se refiere a un empleado específico que ya conozco.",
+    "gabarito": "E",
+    "mecanica": "totalizacao",
+    "explicacao": {
+      "porque": "'Busco un empleado que...' refere-se a alguém indeterminado, ainda não encontrado, o que exige o subjuntivo: o correto é 'que sepa hablar inglés'.",
+      "fundamento": "Orações relativas com antecedente indeterminado ou inexistente pedem subjuntivo (busco algo/alguien que sea/tenga/sepa...).",
+      "pegadinha": "Tratar o antecedente como conhecido quando a frase indica a busca de algo ou alguém ainda não identificado.",
+      "dica": "Busco algo/alguien que + subjuntivo, quando ainda não existe ou não é certo."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "esp-0092",
+    "tema": "esp-048",
+    "enunciado": "En la orden negativa \"No hables tan alto\", se usa el presente de subjuntivo para formar el imperativo negativo en la segunda persona del singular.",
+    "gabarito": "C",
+    "mecanica": "totalizacao",
+    "explicacao": {
+      "porque": "O imperativo negativo em espanhol sempre utiliza as formas do presente do subjuntivo, como corretamente exemplificado com 'no hables'.",
+      "fundamento": "Imperativo negativo sempre usa as formas do presente de subjuntivo.",
+      "pegadinha": "Não há pegadinha: o uso está correto.",
+      "dica": "Imperativo negativo = subjuntivo sempre (no hables, no comas, no vivas)."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "esp-0093",
+    "tema": "esp-048",
+    "enunciado": "En la orden \"¡No te preocupes!\", la forma verbal corresponde al imperativo afirmativo de la segunda persona del singular.",
+    "gabarito": "E",
+    "mecanica": "totalizacao",
+    "explicacao": {
+      "porque": "A presença da partícula 'no' antes do verbo indica imperativo NEGATIVO, e não afirmativo, independentemente do sentido geral da frase.",
+      "fundamento": "Presença de 'no' antes do verbo indica imperativo negativo, formado com as formas do subjuntivo.",
+      "pegadinha": "Ignorar a partícula 'no' e classificar erroneamente a forma como afirmativa pela aparência geral da frase.",
+      "dica": "Tem 'no' antes do verbo = sempre imperativo negativo (usa subjuntivo)."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "esp-0094",
+    "tema": "esp-049",
+    "enunciado": "En la oración \"Hay tres libros sobre la mesa\", el verbo \"haber\" se usa en forma impersonal, sin concordar en número con el sustantivo plural \"libros\".",
+    "gabarito": "C",
+    "mecanica": "totalizacao",
+    "explicacao": {
+      "porque": "O verbo 'haber' na forma impessoal ('hay') é invariável e não concorda em número com o substantivo que o segue, mesmo quando este está no plural.",
+      "fundamento": "Haber impessoal (hay/había) é invariável, não concorda em número — erro comum seria flexioná-lo no plural.",
+      "pegadinha": "Não há pegadinha: o uso está correto.",
+      "dica": "Hay/había = sempre singular, nunca formas como 'hayn' ou 'habían' no impessoal."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "esp-0095",
+    "tema": "esp-049",
+    "enunciado": "En la frase \"Mi madre está profesora de español\", el verbo \"estar\" se usa correctamente para indicar la profesión, una característica permanente de la persona.",
+    "gabarito": "E",
+    "mecanica": "totalizacao",
+    "explicacao": {
+      "porque": "Profissão é uma característica permanente/identitária, exigindo o verbo 'ser': o correto é 'Mi madre es profesora de español', não 'está'.",
+      "fundamento": "Ser para profissão, identidade e características permanentes; estar para estados temporários e localização.",
+      "pegadinha": "Interferência do português, onde 'estar' pode soar aceitável em contextos onde o espanhol exige 'ser'.",
+      "dica": "Profissão, nacionalidade, identidade = SER, nunca ESTAR."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "esp-0096",
+    "tema": "esp-050",
+    "enunciado": "En la oración \"Este regalo es para ti\", la preposición \"para\" indica el destinatario o beneficiario de la acción.",
+    "gabarito": "C",
+    "mecanica": "totalizacao",
+    "explicacao": {
+      "porque": "'Para' seguido de pessoa indica corretamente o destinatário ou beneficiário, como exemplificado na frase.",
+      "fundamento": "Para + pessoa = destinatário/beneficiário da ação.",
+      "pegadinha": "Não há pegadinha: o uso está correto.",
+      "dica": "Para + destinatário/finalidade; Por + causa/motivo."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "esp-0097",
+    "tema": "esp-050",
+    "enunciado": "En la frase \"Te doy las gracias para tu ayuda\", la preposición \"para\" se usa correctamente para indicar la causa o el motivo del agradecimiento.",
+    "gabarito": "E",
+    "mecanica": "totalizacao",
+    "explicacao": {
+      "porque": "Para indicar causa ou motivo, usa-se 'por': o correto é 'Te doy las gracias por tu ayuda', e não 'para tu ayuda'.",
+      "fundamento": "Por indica causa/motivo (gracias por, por tu culpa); para indica finalidade/destinatário.",
+      "pegadinha": "Erro clássico: usar 'para' em contextos de causa, confundindo-o com o 'para' de finalidade.",
+      "dica": "Gracias POR algo (causa), nunca 'gracias para algo'."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "esp-0098",
+    "tema": "esp-050",
+    "enunciado": "En la oración \"Caminamos por el parque toda la tarde\", la preposición \"por\" indica el lugar de movimiento o tránsito, no un destino final.",
+    "gabarito": "C",
+    "mecanica": "totalizacao",
+    "explicacao": {
+      "porque": "'Por' é usado corretamente para indicar o trânsito/movimento através de um lugar, diferente de 'para', que indicaria um destino final.",
+      "fundamento": "Por = trânsito/movimento através de um lugar; para = destino final.",
+      "pegadinha": "Não há pegadinha: o uso está correto.",
+      "dica": "Por = atravessar/passar por; Para = destino final (voy para Madrid vs. paso por Madrid)."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "esp-0099",
+    "tema": "esp-027",
+    "enunciado": "La palabra \"la leche\" es femenina en español, igual que en portugués, por lo que un brasileño no encuentra ninguna dificultad con esta palabra heterogenérica.",
+    "gabarito": "E",
+    "mecanica": "totalizacao",
+    "explicacao": {
+      "porque": "Os gêneros não coincidem: em português 'leite' é masculino ('o leite'), enquanto em espanhol 'leche' é feminino ('la leche'), configurando justamente um caso clássico de heterogenérico.",
+      "fundamento": "Heterogenéricos são palavras que mudam de gênero entre português e espanhol; 'leche' (fem.) vs. 'leite' (masc.) é um exemplo clássico.",
+      "pegadinha": "Afirmar que os gêneros coincidem quando na verdade divergem — justamente a armadilha típica dos heterogenéricos.",
+      "dica": "O LEITE (masculino em português) vira LA LECHE (feminino em espanhol) — gêneros opostos."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "esp-0100",
+    "tema": "esp-028",
+    "enunciado": "La palabra \"fútbol\" es heterotónica en relación con el portugués \"futebol\", porque el acento tónico recae en la primera sílaba (FÚT-bol), a diferencia del portugués, donde recae en la sílaba final.",
+    "gabarito": "C",
+    "mecanica": "totalizacao",
+    "explicacao": {
+      "porque": "'Fútbol' é de fato paroxítona em espanhol (acento na penúltima sílaba), enquanto 'futebol' é oxítona em português (acento na última sílaba), caracterizando um par heterotônico.",
+      "fundamento": "Heterotônicos: palavras semelhantes com sílaba tônica diferente entre os dois idiomas; fútbol (esp., paroxítona) vs. futebol (port., oxítona).",
+      "pegadinha": "Não há pegadinha: o uso está correto.",
+      "dica": "FÚTbol (esp.) é paroxítona; fuTEBOL (port.) é oxítona — cuidado na pronúncia."
+    },
+    "lote": 1,
+    "origem": "banca"
+  }
+]

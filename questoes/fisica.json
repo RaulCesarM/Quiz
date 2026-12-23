@@ -1,7 +1,7 @@
 [
   {
     "id": "fis-0001",
-    "tema": "Cinemática escalar: frenagem e distância de parada",
+    "tema": "fis-020",
     "ref": "",
     "texto": "Um veículo trafega a 108 km/h (30 m/s) em pista reta. Ao avistar um obstáculo, o condutor aciona os freios, e o veículo passa a sofrer desaceleração constante de 6 m/s² até parar.",
     "enunciado": "O veículo para 5 segundos após o início da frenagem.",
@@ -18,7 +18,7 @@
   },
   {
     "id": "fis-0002",
-    "tema": "Cinemática escalar: frenagem e distância de parada",
+    "tema": "fis-020",
     "ref": "",
     "texto": "Um veículo trafega a 108 km/h (30 m/s) em pista reta. Ao avistar um obstáculo, o condutor aciona os freios, e o veículo passa a sofrer desaceleração constante de 6 m/s² até parar.",
     "enunciado": "A distância percorrida desde o início da frenagem até a parada é superior a 80 metros.",
@@ -35,7 +35,7 @@
   },
   {
     "id": "fis-0003",
-    "tema": "Cinemática escalar: frenagem e distância de parada",
+    "tema": "fis-020",
     "ref": "",
     "texto": "Um veículo trafega a 108 km/h (30 m/s) em pista reta. Ao avistar um obstáculo, o condutor aciona os freios, e o veículo passa a sofrer desaceleração constante de 6 m/s² até parar.",
     "enunciado": "Se a velocidade inicial fosse o dobro, mantida a mesma desaceleração, a distância de frenagem também dobraria.",
@@ -52,7 +52,7 @@
   },
   {
     "id": "fis-0004",
-    "tema": "Cinemática escalar: frenagem e distância de parada",
+    "tema": "fis-020",
     "ref": "",
     "texto": "Um veículo trafega a 108 km/h (30 m/s) em pista reta. Ao avistar um obstáculo, o condutor aciona os freios, e o veículo passa a sofrer desaceleração constante de 6 m/s² até parar.",
     "enunciado": "Considerando um tempo de reação de 1 segundo antes de o condutor acionar os freios, a distância total percorrida desde que ele avista o obstáculo até a parada é de 105 metros.",
@@ -69,7 +69,7 @@
   },
   {
     "id": "fis-0005",
-    "tema": "Cinemática escalar: velocidade média",
+    "tema": "fis-005",
     "ref": "",
     "texto": "Uma viatura percorre 150 km em 1 hora e 30 minutos, com velocidade constante.",
     "enunciado": "A velocidade da viatura é de 100 km/h.",
@@ -86,7 +86,7 @@
   },
   {
     "id": "fis-0006",
-    "tema": "Cinemática escalar: velocidade média",
+    "tema": "fis-005",
     "ref": "",
     "texto": "Uma viatura percorre 150 km em 1 hora e 30 minutos, com velocidade constante.",
     "enunciado": "Em 45 minutos, a viatura percorre 70 km.",
@@ -103,7 +103,7 @@
   },
   {
     "id": "fis-0007",
-    "tema": "Cinemática escalar: equações do MRU e MRUV",
+    "tema": "fis-012",
     "ref": "",
     "enunciado": "Partindo do repouso com aceleração constante de 2 m/s², um corpo atinge a velocidade de 20 m/s após percorrer 100 m.",
     "gabarito": "C",
@@ -119,7 +119,7 @@
   },
   {
     "id": "fis-0008",
-    "tema": "Cinemática escalar: equações do MRU e MRUV",
+    "tema": "fis-012",
     "ref": "",
     "enunciado": "Um corpo que parte do repouso com aceleração constante de 4 m/s² percorre 100 m nos primeiros 5 segundos.",
     "gabarito": "E",
@@ -135,7 +135,7 @@
   },
   {
     "id": "fis-0009",
-    "tema": "Cinemática escalar: equações do MRU e MRUV",
+    "tema": "fis-012",
     "ref": "",
     "enunciado": "No movimento retilíneo uniforme, a aceleração é constante e diferente de zero.",
     "gabarito": "E",
@@ -151,7 +151,7 @@
   },
   {
     "id": "fis-0010",
-    "tema": "Cinemática escalar: equações do MRU e MRUV",
+    "tema": "fis-012",
     "ref": "",
     "enunciado": "Um veículo que aumenta sua velocidade de 0 a 108 km/h em 10 segundos tem aceleração média de 10,8 m/s².",
     "gabarito": "E",
@@ -167,7 +167,7 @@
   },
   {
     "id": "fis-0011",
-    "tema": "Queda livre",
+    "tema": "fis-015",
     "ref": "",
     "enunciado": "Um objeto abandonado de uma altura de 45 m, desprezando a resistência do ar e considerando g = 10 m/s², atinge o solo após 3 segundos.",
     "gabarito": "C",
@@ -183,7 +183,7 @@
   },
   {
     "id": "fis-0012",
-    "tema": "Queda livre",
+    "tema": "fis-015",
     "ref": "",
     "enunciado": "Um objeto abandonado de uma altura de 45 m, desprezando a resistência do ar e considerando g = 10 m/s², atinge o solo com velocidade de 45 m/s.",
     "gabarito": "E",
@@ -199,7 +199,7 @@
   },
   {
     "id": "fis-0013",
-    "tema": "Queda livre",
+    "tema": "fis-015",
     "ref": "",
     "enunciado": "Desprezando a resistência do ar, um corpo mais pesado cai mais rapidamente que um corpo mais leve abandonado da mesma altura.",
     "gabarito": "E",
@@ -215,7 +215,7 @@
   },
   {
     "id": "fis-0014",
-    "tema": "Lançamentos",
+    "tema": "fis-016",
     "ref": "",
     "enunciado": "Em um lançamento horizontal, desprezando a resistência do ar, o tempo de queda depende apenas da altura de lançamento, e não da velocidade horizontal.",
     "gabarito": "C",
@@ -231,7 +231,7 @@
   },
   {
     "id": "fis-0015",
-    "tema": "Lançamentos",
+    "tema": "fis-016",
     "ref": "",
     "enunciado": "No ponto mais alto da trajetória de um lançamento oblíquo, desprezando a resistência do ar, a velocidade do projétil é nula.",
     "gabarito": "E",
@@ -247,7 +247,7 @@
   },
   {
     "id": "fis-0016",
-    "tema": "Lançamentos",
+    "tema": "fis-016",
     "ref": "",
     "enunciado": "Durante todo o lançamento oblíquo, sem resistência do ar, a aceleração do projétil é constante e igual à aceleração da gravidade.",
     "gabarito": "C",
@@ -263,7 +263,7 @@
   },
   {
     "id": "fis-0017",
-    "tema": "Lançamentos",
+    "tema": "fis-016",
     "ref": "",
     "enunciado": "Desprezando a resistência do ar, o alcance horizontal máximo de um lançamento oblíquo ocorre para um ângulo de 60° com a horizontal.",
     "gabarito": "E",
@@ -279,7 +279,7 @@
   },
   {
     "id": "fis-0018",
-    "tema": "Lançamentos",
+    "tema": "fis-016",
     "ref": "",
     "enunciado": "Lançamentos com ângulos complementares, como 30° e 60°, com a mesma velocidade inicial e sem resistência do ar, têm o mesmo alcance horizontal.",
     "gabarito": "C",
@@ -295,7 +295,7 @@
   },
   {
     "id": "fis-0019",
-    "tema": "Movimento circular",
+    "tema": "fis-025",
     "ref": "",
     "enunciado": "No movimento circular uniforme, a aceleração do corpo é nula, pois o módulo da velocidade é constante.",
     "gabarito": "E",
@@ -311,7 +311,7 @@
   },
   {
     "id": "fis-0020",
-    "tema": "Movimento circular",
+    "tema": "fis-025",
     "ref": "",
     "enunciado": "No movimento circular uniforme, a aceleração centrípeta aponta para o centro da trajetória.",
     "gabarito": "C",
@@ -327,7 +327,7 @@
   },
   {
     "id": "fis-0021",
-    "tema": "Movimento circular",
+    "tema": "fis-025",
     "ref": "",
     "enunciado": "Um veículo que percorre uma curva de raio 100 m a 20 m/s tem aceleração centrípeta de 4 m/s².",
     "gabarito": "C",
@@ -343,7 +343,7 @@
   },
   {
     "id": "fis-0022",
-    "tema": "Movimento circular",
+    "tema": "fis-025",
     "ref": "",
     "enunciado": "Dobrando-se a velocidade de um veículo em uma curva de mesmo raio, a força centrípeta necessária para mantê-lo na curva também dobra.",
     "gabarito": "E",
@@ -359,7 +359,7 @@
   },
   {
     "id": "fis-0023",
-    "tema": "Leis de Newton",
+    "tema": "fis-030",
     "ref": "",
     "enunciado": "Segundo a primeira lei de Newton, um corpo em movimento retilíneo uniforme tende a permanecer nesse estado se a resultante das forças sobre ele for nula.",
     "gabarito": "C",
@@ -375,7 +375,7 @@
   },
   {
     "id": "fis-0024",
-    "tema": "Leis de Newton",
+    "tema": "fis-030",
     "ref": "",
     "enunciado": "O uso do cinto de segurança é explicado pela primeira lei de Newton, pois, em uma frenagem brusca, os ocupantes tendem a manter o movimento que tinham.",
     "gabarito": "C",
@@ -391,7 +391,7 @@
   },
   {
     "id": "fis-0025",
-    "tema": "Leis de Newton",
+    "tema": "fis-030",
     "ref": "",
     "enunciado": "Pela terceira lei de Newton, as forças de ação e reação se anulam, pois atuam sobre o mesmo corpo.",
     "gabarito": "E",
@@ -407,7 +407,7 @@
   },
   {
     "id": "fis-0026",
-    "tema": "Leis de Newton",
+    "tema": "fis-030",
     "ref": "",
     "enunciado": "Uma força resultante de 2.000 N aplicada a um veículo de 1.000 kg produz aceleração de 2 m/s².",
     "gabarito": "C",
@@ -423,7 +423,7 @@
   },
   {
     "id": "fis-0027",
-    "tema": "Leis de Newton",
+    "tema": "fis-030",
     "ref": "",
     "enunciado": "Massa e peso são a mesma grandeza física, ambas medidas em quilogramas.",
     "gabarito": "E",
@@ -439,7 +439,7 @@
   },
   {
     "id": "fis-0028",
-    "tema": "Leis de Newton",
+    "tema": "fis-030",
     "ref": "",
     "enunciado": "Um corpo de massa 80 kg, na superfície da Terra, onde g = 10 m/s², tem peso de 80 N.",
     "gabarito": "E",
@@ -455,7 +455,7 @@
   },
   {
     "id": "fis-0029",
-    "tema": "Atrito",
+    "tema": "fis-036",
     "ref": "",
     "enunciado": "A força de atrito cinético entre os pneus e o asfalto independe do coeficiente de atrito entre as superfícies.",
     "gabarito": "E",
@@ -471,7 +471,7 @@
   },
   {
     "id": "fis-0030",
-    "tema": "Atrito",
+    "tema": "fis-036",
     "ref": "",
     "enunciado": "Em uma pista molhada, a redução do coeficiente de atrito entre pneus e asfalto aumenta a distância de frenagem.",
     "gabarito": "C",
@@ -487,7 +487,7 @@
   },
   {
     "id": "fis-0031",
-    "tema": "Atrito",
+    "tema": "fis-036",
     "ref": "",
     "enunciado": "Para um veículo que freia com as rodas travadas em pista horizontal, com coeficiente de atrito cinético de 0,5 e g = 10 m/s², a desaceleração é de 5 m/s².",
     "gabarito": "C",
@@ -503,7 +503,7 @@
   },
   {
     "id": "fis-0032",
-    "tema": "Energia",
+    "tema": "fis-051",
     "ref": "",
     "enunciado": "A energia cinética de um veículo de 1.000 kg a 20 m/s é de 200.000 J.",
     "gabarito": "C",
@@ -519,7 +519,7 @@
   },
   {
     "id": "fis-0033",
-    "tema": "Energia",
+    "tema": "fis-051",
     "ref": "",
     "enunciado": "Se a velocidade de um veículo dobra, sua energia cinética também dobra.",
     "gabarito": "E",
@@ -535,7 +535,7 @@
   },
   {
     "id": "fis-0034",
-    "tema": "Energia",
+    "tema": "fis-051",
     "ref": "",
     "enunciado": "Um corpo de 10 kg elevado a 5 m de altura, com g = 10 m/s², adquire energia potencial gravitacional de 50 J.",
     "gabarito": "E",
@@ -551,7 +551,7 @@
   },
   {
     "id": "fis-0035",
-    "tema": "Energia",
+    "tema": "fis-051",
     "ref": "",
     "enunciado": "Na ausência de forças dissipativas, a energia mecânica de um sistema se conserva.",
     "gabarito": "C",
@@ -567,7 +567,7 @@
   },
   {
     "id": "fis-0036",
-    "tema": "Energia",
+    "tema": "fis-051",
     "ref": "",
     "enunciado": "Um corpo abandonado a 20 m de altura, sem resistência do ar e com g = 10 m/s², chega ao solo com velocidade de 20 m/s.",
     "gabarito": "C",
@@ -583,7 +583,7 @@
   },
   {
     "id": "fis-0037",
-    "tema": "Trabalho e potência",
+    "tema": "fis-041",
     "ref": "",
     "enunciado": "O trabalho realizado pela força peso depende da trajetória percorrida pelo corpo.",
     "gabarito": "E",
@@ -599,7 +599,7 @@
   },
   {
     "id": "fis-0038",
-    "tema": "Trabalho e potência",
+    "tema": "fis-041",
     "ref": "",
     "enunciado": "Potência é a razão entre o trabalho realizado e o tempo gasto para realizá-lo.",
     "gabarito": "C",
@@ -615,7 +615,7 @@
   },
   {
     "id": "fis-0039",
-    "tema": "Trabalho e potência",
+    "tema": "fis-041",
     "ref": "",
     "enunciado": "Um motor que realiza trabalho de 6.000 J em 2 segundos desenvolve potência de 12.000 W.",
     "gabarito": "E",
@@ -631,7 +631,7 @@
   },
   {
     "id": "fis-0040",
-    "tema": "Trabalho e potência",
+    "tema": "fis-041",
     "ref": "",
     "enunciado": "Um cavalo-vapor (cv) equivale exatamente a 1.000 W.",
     "gabarito": "E",
@@ -647,7 +647,7 @@
   },
   {
     "id": "fis-0041",
-    "tema": "Quantidade de movimento",
+    "tema": "fis-056",
     "ref": "",
     "enunciado": "A quantidade de movimento de um corpo é o produto de sua massa por sua velocidade, sendo uma grandeza escalar.",
     "gabarito": "E",
@@ -663,7 +663,7 @@
   },
   {
     "id": "fis-0042",
-    "tema": "Quantidade de movimento",
+    "tema": "fis-056",
     "ref": "",
     "enunciado": "O impulso de uma força resultante é igual à variação da quantidade de movimento do corpo.",
     "gabarito": "C",
@@ -679,7 +679,7 @@
   },
   {
     "id": "fis-0043",
-    "tema": "Quantidade de movimento",
+    "tema": "fis-056",
     "ref": "",
     "enunciado": "O air bag reduz a força média sobre o ocupante ao aumentar o tempo de interação na colisão, embora a variação da quantidade de movimento seja a mesma.",
     "gabarito": "C",
@@ -695,7 +695,7 @@
   },
   {
     "id": "fis-0044",
-    "tema": "Colisões",
+    "tema": "fis-063",
     "ref": "",
     "enunciado": "Em uma colisão perfeitamente inelástica, os corpos seguem juntos após o choque, e a energia cinética total do sistema se conserva.",
     "gabarito": "E",
@@ -711,7 +711,7 @@
   },
   {
     "id": "fis-0045",
-    "tema": "Colisões",
+    "tema": "fis-063",
     "ref": "",
     "enunciado": "Em qualquer colisão de um sistema isolado, a quantidade de movimento total se conserva.",
     "gabarito": "C",
@@ -727,7 +727,7 @@
   },
   {
     "id": "fis-0046",
-    "tema": "Colisões",
+    "tema": "fis-063",
     "ref": "",
     "texto": "Um carro de 1.000 kg a 20 m/s colide com outro carro de 1.000 kg que estava parado. Após a colisão, os dois veículos seguem juntos, e o sistema pode ser considerado isolado durante o choque.",
     "enunciado": "Imediatamente após a colisão, o conjunto se move a 10 m/s.",
@@ -744,7 +744,7 @@
   },
   {
     "id": "fis-0047",
-    "tema": "Colisões",
+    "tema": "fis-063",
     "ref": "",
     "texto": "Um carro de 1.000 kg a 20 m/s colide com outro carro de 1.000 kg que estava parado. Após a colisão, os dois veículos seguem juntos, e o sistema pode ser considerado isolado durante o choque.",
     "enunciado": "A energia cinética do sistema após a colisão corresponde à metade da energia cinética antes da colisão.",
@@ -761,7 +761,7 @@
   },
   {
     "id": "fis-0048",
-    "tema": "Colisões",
+    "tema": "fis-063",
     "ref": "",
     "texto": "Um carro de 1.000 kg a 20 m/s colide com outro carro de 1.000 kg que estava parado. Após a colisão, os dois veículos seguem juntos, e o sistema pode ser considerado isolado durante o choque.",
     "enunciado": "Como o sistema é isolado, não houve perda de energia cinética na colisão.",
@@ -778,7 +778,7 @@
   },
   {
     "id": "fis-0049",
-    "tema": "Vetores",
+    "tema": "fis-003",
     "ref": "",
     "enunciado": "Duas forças perpendiculares entre si, de 30 N e 40 N, têm resultante de 70 N.",
     "gabarito": "E",
@@ -794,7 +794,7 @@
   },
   {
     "id": "fis-0050",
-    "tema": "Vetores",
+    "tema": "fis-003",
     "ref": "",
     "enunciado": "A velocidade escalar média de um percurso pode ser diferente do módulo da velocidade vetorial média, pois esta considera o deslocamento, e não a distância percorrida.",
     "gabarito": "C",
@@ -810,7 +810,7 @@
   },
   {
     "id": "fis-0051",
-    "tema": "Cinemática escalar: conversão de unidades de velocidade",
+    "tema": "fis-001",
     "ref": "",
     "enunciado": "Uma velocidade de 72 km/h corresponde a 20 m/s.",
     "gabarito": "C",
@@ -826,7 +826,7 @@
   },
   {
     "id": "fis-0052",
-    "tema": "Cinemática escalar: conversão de unidades de velocidade",
+    "tema": "fis-001",
     "ref": "",
     "enunciado": "Uma velocidade de 108 km/h corresponde a 25 m/s.",
     "gabarito": "E",
@@ -842,7 +842,7 @@
   },
   {
     "id": "fis-0053",
-    "tema": "Cinemática escalar: frenagem e distância de parada",
+    "tema": "fis-020",
     "ref": "",
     "enunciado": "Um carro a 20 m/s que freia com desaceleração constante de 5 m/s² percorre 40 m até parar.",
     "gabarito": "C",
@@ -858,7 +858,7 @@
   },
   {
     "id": "fis-0054",
-    "tema": "Cinemática escalar: frenagem e distância de parada",
+    "tema": "fis-020",
     "ref": "",
     "enunciado": "Um carro a 20 m/s que freia com desaceleração constante de 5 m/s² leva 5 s para parar.",
     "gabarito": "E",
@@ -874,7 +874,7 @@
   },
   {
     "id": "fis-0055",
-    "tema": "Cinemática escalar: frenagem e distância de parada",
+    "tema": "fis-020",
     "ref": "",
     "enunciado": "Mantida a mesma desaceleração, dobrar a velocidade inicial de um veículo quadruplica a distância de frenagem.",
     "gabarito": "C",
@@ -890,7 +890,7 @@
   },
   {
     "id": "fis-0056",
-    "tema": "Cinemática escalar: frenagem e distância de parada",
+    "tema": "fis-020",
     "ref": "",
     "enunciado": "Durante 1 s de tempo de reação, um motorista a 30 m/s percorre 15 m antes de começar a frear.",
     "gabarito": "E",
@@ -906,7 +906,7 @@
   },
   {
     "id": "fis-0057",
-    "tema": "Movimento relativo",
+    "tema": "fis-010",
     "ref": "",
     "enunciado": "Um carro a 25 m/s está 100 m atrás de outro que segue no mesmo sentido a 20 m/s. Mantidas as velocidades, ele o alcança em 20 s.",
     "gabarito": "C",
@@ -922,7 +922,7 @@
   },
   {
     "id": "fis-0058",
-    "tema": "Movimento relativo",
+    "tema": "fis-010",
     "ref": "",
     "enunciado": "Dois veículos separados por 1.000 m seguem em sentidos opostos, um em direção ao outro, a 20 m/s e 30 m/s. Eles se encontram após 50 s.",
     "gabarito": "E",
@@ -938,7 +938,7 @@
   },
   {
     "id": "fis-0059",
-    "tema": "Vetores",
+    "tema": "fis-003",
     "ref": "",
     "enunciado": "Uma força de 10 N inclinada 60° em relação à horizontal tem componente horizontal de 5 N.",
     "gabarito": "C",
@@ -954,7 +954,7 @@
   },
   {
     "id": "fis-0060",
-    "tema": "Vetores",
+    "tema": "fis-003",
     "ref": "",
     "enunciado": "Duas forças de 6 N e 8 N, de mesma direção e sentidos opostos, têm resultante de 14 N.",
     "gabarito": "E",
@@ -970,7 +970,7 @@
   },
   {
     "id": "fis-0061",
-    "tema": "Vetores",
+    "tema": "fis-003",
     "ref": "",
     "enunciado": "Energia e massa são grandezas escalares, enquanto força e aceleração são grandezas vetoriais.",
     "gabarito": "C",
@@ -986,7 +986,7 @@
   },
   {
     "id": "fis-0062",
-    "tema": "Leis de Newton",
+    "tema": "fis-030",
     "ref": "",
     "enunciado": "Para acelerar um carro de 1.000 kg a 2 m/s², é necessária uma força resultante de 2.000 N.",
     "gabarito": "C",
@@ -1002,7 +1002,7 @@
   },
   {
     "id": "fis-0063",
-    "tema": "Leis de Newton",
+    "tema": "fis-030",
     "ref": "",
     "enunciado": "As forças de ação e reação se anulam porque atuam no mesmo corpo.",
     "gabarito": "E",
@@ -1018,7 +1018,7 @@
   },
   {
     "id": "fis-0064",
-    "tema": "Leis de Newton",
+    "tema": "fis-030",
     "ref": "",
     "enunciado": "Quando o veículo freia bruscamente, o passageiro sem cinto tende a continuar em movimento para a frente, por inércia.",
     "gabarito": "C",
@@ -1034,7 +1034,7 @@
   },
   {
     "id": "fis-0065",
-    "tema": "Leis de Newton",
+    "tema": "fis-030",
     "ref": "",
     "enunciado": "Um corpo em movimento retilíneo uniforme tem força resultante não nula na direção do movimento.",
     "gabarito": "E",
@@ -1050,7 +1050,7 @@
   },
   {
     "id": "fis-0066",
-    "tema": "Leis de Newton",
+    "tema": "fis-030",
     "ref": "",
     "enunciado": "Um agente de 80 kg tem peso de 800 N. Considere g = 10 m/s² e despreze a resistência do ar.",
     "gabarito": "C",
@@ -1066,7 +1066,7 @@
   },
   {
     "id": "fis-0067",
-    "tema": "Atrito e plano inclinado",
+    "tema": "fis-038",
     "ref": "",
     "enunciado": "Um bloco de 10 kg está em repouso sobre uma rampa inclinada de 30°. A força de atrito sobre ele vale 50 N. Considere g = 10 m/s² e despreze a resistência do ar.",
     "gabarito": "C",
@@ -1082,7 +1082,7 @@
   },
   {
     "id": "fis-0068",
-    "tema": "Atrito e plano inclinado",
+    "tema": "fis-038",
     "ref": "",
     "enunciado": "Um bloco de 10 kg está em repouso sobre uma rampa inclinada de 30°. A força normal que a rampa exerce sobre ele vale 100 N. Considere g = 10 m/s² e despreze a resistência do ar.",
     "gabarito": "E",
@@ -1098,7 +1098,7 @@
   },
   {
     "id": "fis-0069",
-    "tema": "Atrito e plano inclinado",
+    "tema": "fis-038",
     "ref": "",
     "enunciado": "Um bloco de 20 kg desliza sobre superfície horizontal com coeficiente de atrito cinético 0,3. A força de atrito tem módulo de 60 N. Considere g = 10 m/s² e despreze a resistência do ar.",
     "gabarito": "C",
@@ -1114,7 +1114,7 @@
   },
   {
     "id": "fis-0070",
-    "tema": "Atrito e plano inclinado",
+    "tema": "fis-038",
     "ref": "",
     "enunciado": "No modelo usual de atrito, a força de atrito cinético depende da área de contato entre as superfícies.",
     "gabarito": "E",
@@ -1130,7 +1130,7 @@
   },
   {
     "id": "fis-0071",
-    "tema": "Movimento circular",
+    "tema": "fis-025",
     "ref": "",
     "enunciado": "Um carro de 1.000 kg faz uma curva de raio 100 m a 20 m/s. A força centrípeta necessária vale 4.000 N.",
     "gabarito": "C",
@@ -1146,7 +1146,7 @@
   },
   {
     "id": "fis-0072",
-    "tema": "Movimento circular",
+    "tema": "fis-025",
     "ref": "",
     "enunciado": "Se um carro dobrar a velocidade na mesma curva, a força centrípeta necessária também dobra.",
     "gabarito": "E",
@@ -1162,7 +1162,7 @@
   },
   {
     "id": "fis-0073",
-    "tema": "Movimento circular",
+    "tema": "fis-025",
     "ref": "",
     "enunciado": "Em uma curva plana, sem inclinação, a força de atrito lateral entre os pneus e a pista faz o papel de força centrípeta.",
     "gabarito": "C",
@@ -1178,7 +1178,7 @@
   },
   {
     "id": "fis-0074",
-    "tema": "Movimento circular",
+    "tema": "fis-025",
     "ref": "",
     "enunciado": "Uma roda que dá 120 voltas por minuto tem frequência de 120 Hz.",
     "gabarito": "E",
@@ -1194,7 +1194,7 @@
   },
   {
     "id": "fis-0075",
-    "tema": "Movimento circular",
+    "tema": "fis-025",
     "ref": "",
     "enunciado": "Um ponto da borda de uma roda de raio 0,5 m que gira a 10 rad/s tem velocidade linear de 5 m/s.",
     "gabarito": "C",
@@ -1210,7 +1210,7 @@
   },
   {
     "id": "fis-0076",
-    "tema": "Trabalho e potência",
+    "tema": "fis-041",
     "ref": "",
     "enunciado": "Um veículo que se move a 20 m/s com força de tração de 2.000 N desenvolve potência de 4 kW.",
     "gabarito": "E",
@@ -1226,7 +1226,7 @@
   },
   {
     "id": "fis-0077",
-    "tema": "Energia",
+    "tema": "fis-051",
     "ref": "",
     "enunciado": "Um corpo de 2 kg a 5 m de altura tem energia potencial gravitacional de 100 J em relação ao solo. Considere g = 10 m/s² e despreze a resistência do ar.",
     "gabarito": "C",
@@ -1242,7 +1242,7 @@
   },
   {
     "id": "fis-0078",
-    "tema": "Energia",
+    "tema": "fis-051",
     "ref": "",
     "enunciado": "Um objeto solto do repouso de 20 m de altura atinge o solo a 10 m/s. Considere g = 10 m/s² e despreze a resistência do ar.",
     "gabarito": "E",
@@ -1258,7 +1258,7 @@
   },
   {
     "id": "fis-0079",
-    "tema": "Trabalho e potência",
+    "tema": "fis-041",
     "ref": "",
     "enunciado": "Para frear um carro de 1.000 kg de 20 m/s até parar, a força de atrito realiza trabalho de módulo 200 kJ.",
     "gabarito": "C",
@@ -1274,7 +1274,7 @@
   },
   {
     "id": "fis-0080",
-    "tema": "Trabalho e potência",
+    "tema": "fis-041",
     "ref": "",
     "enunciado": "Um motor que ergue uma carga de 500 kg a 10 m de altura em 10 s, com velocidade constante, desenvolve potência de 500 W. Considere g = 10 m/s² e despreze a resistência do ar.",
     "gabarito": "E",
@@ -1290,7 +1290,7 @@
   },
   {
     "id": "fis-0081",
-    "tema": "Trabalho e potência",
+    "tema": "fis-041",
     "ref": "",
     "enunciado": "O trabalho da força peso em um deslocamento horizontal é nulo.",
     "gabarito": "C",
@@ -1306,7 +1306,7 @@
   },
   {
     "id": "fis-0082",
-    "tema": "Energia",
+    "tema": "fis-051",
     "ref": "",
     "enunciado": "A energia mecânica de um corpo se conserva mesmo na presença de atrito.",
     "gabarito": "E",
@@ -1322,7 +1322,7 @@
   },
   {
     "id": "fis-0083",
-    "tema": "Quantidade de movimento",
+    "tema": "fis-056",
     "ref": "",
     "enunciado": "Um veículo de 1.500 kg a 20 m/s tem quantidade de movimento de 30.000 kg·m/s.",
     "gabarito": "C",
@@ -1338,7 +1338,7 @@
   },
   {
     "id": "fis-0084",
-    "tema": "Quantidade de movimento",
+    "tema": "fis-056",
     "ref": "",
     "enunciado": "Uma força constante de 500 N aplicada durante 4 s produz impulso de 125 N·s.",
     "gabarito": "E",
@@ -1354,7 +1354,7 @@
   },
   {
     "id": "fis-0085",
-    "tema": "Energia",
+    "tema": "fis-051",
     "ref": "",
     "enunciado": "Uma mola de constante elástica 200 N/m, comprimida 0,1 m, armazena energia potencial elástica de 1 J.",
     "gabarito": "C",
@@ -1370,7 +1370,7 @@
   },
   {
     "id": "fis-0086",
-    "tema": "Colisões",
+    "tema": "fis-063",
     "ref": "",
     "enunciado": "Um carro de 1.000 kg a 20 m/s colide com outro de 1.000 kg parado, e os dois seguem juntos. Logo após a colisão, a velocidade do conjunto é de 15 m/s.",
     "gabarito": "E",
@@ -1386,7 +1386,7 @@
   },
   {
     "id": "fis-0087",
-    "tema": "Colisões",
+    "tema": "fis-063",
     "ref": "",
     "enunciado": "Um carro de 1.000 kg a 20 m/s colide com outro de 1.000 kg parado, e os dois seguem juntos. Nessa colisão, metade da energia cinética inicial é dissipada.",
     "gabarito": "C",
@@ -1402,7 +1402,7 @@
   },
   {
     "id": "fis-0088",
-    "tema": "Colisões",
+    "tema": "fis-063",
     "ref": "",
     "enunciado": "Na colisão perfeitamente elástica, a quantidade de movimento se conserva, mas a energia cinética não.",
     "gabarito": "E",
@@ -1418,7 +1418,7 @@
   },
   {
     "id": "fis-0089",
-    "tema": "Colisões",
+    "tema": "fis-063",
     "ref": "",
     "enunciado": "O coeficiente de restituição vale 1 na colisão perfeitamente elástica e 0 na perfeitamente inelástica.",
     "gabarito": "C",
@@ -1434,7 +1434,7 @@
   },
   {
     "id": "fis-0090",
-    "tema": "Leis de Newton",
+    "tema": "fis-030",
     "ref": "",
     "enunciado": "Uma mola de constante elástica 200 N/m, distendida 0,1 m, exerce força de 2 N.",
     "gabarito": "E",
@@ -1450,7 +1450,7 @@
   },
   {
     "id": "fis-0091",
-    "tema": "Lançamentos",
+    "tema": "fis-016",
     "ref": "",
     "enunciado": "Um objeto lançado horizontalmente de 5 m de altura leva 1 s para atingir o solo, qualquer que seja sua velocidade horizontal. Considere g = 10 m/s² e despreze a resistência do ar.",
     "gabarito": "C",
@@ -1466,7 +1466,7 @@
   },
   {
     "id": "fis-0092",
-    "tema": "Lançamentos",
+    "tema": "fis-016",
     "ref": "",
     "enunciado": "Um corpo lançado verticalmente para cima a 30 m/s atinge a altura máxima de 90 m. Considere g = 10 m/s² e despreze a resistência do ar.",
     "gabarito": "E",
@@ -1482,7 +1482,7 @@
   },
   {
     "id": "fis-0093",
-    "tema": "Lançamentos",
+    "tema": "fis-016",
     "ref": "",
     "enunciado": "No ponto mais alto de um lançamento vertical para cima, a velocidade do corpo é nula, e sua aceleração é igual à da gravidade.",
     "gabarito": "C",
@@ -1498,7 +1498,7 @@
   },
   {
     "id": "fis-0094",
-    "tema": "Queda livre",
+    "tema": "fis-015",
     "ref": "",
     "enunciado": "Um objeto solto do repouso de 80 m de altura atinge o solo em 8 s. Considere g = 10 m/s² e despreze a resistência do ar.",
     "gabarito": "E",
@@ -1514,7 +1514,7 @@
   },
   {
     "id": "fis-0095",
-    "tema": "Gráficos do movimento",
+    "tema": "fis-007",
     "ref": "",
     "enunciado": "No gráfico velocidade × tempo, a área sob a curva representa o deslocamento.",
     "gabarito": "C",
@@ -1530,7 +1530,7 @@
   },
   {
     "id": "fis-0096",
-    "tema": "Gráficos do movimento",
+    "tema": "fis-007",
     "ref": "",
     "enunciado": "No gráfico posição × tempo, a inclinação da reta representa a aceleração.",
     "gabarito": "E",
@@ -1546,7 +1546,7 @@
   },
   {
     "id": "fis-0097",
-    "tema": "Cinemática escalar: velocidade média",
+    "tema": "fis-005",
     "ref": "",
     "enunciado": "Um veículo que percorre 120 km em 1 h 30 min tem velocidade média de 80 km/h.",
     "gabarito": "C",
@@ -1562,7 +1562,7 @@
   },
   {
     "id": "fis-0098",
-    "tema": "Cinemática escalar: velocidade média",
+    "tema": "fis-005",
     "ref": "",
     "enunciado": "Um carro percorre 60 km a 60 km/h e, em seguida, mais 60 km a 120 km/h. Sua velocidade média no percurso total é de 90 km/h.",
     "gabarito": "E",
@@ -1578,7 +1578,7 @@
   },
   {
     "id": "fis-0099",
-    "tema": "Cinemática escalar: equações do MRU e MRUV",
+    "tema": "fis-012",
     "ref": "",
     "enunciado": "Um veículo que parte do repouso com aceleração constante de 2 m/s² percorre 100 m em 10 s.",
     "gabarito": "C",
@@ -1594,7 +1594,7 @@
   },
   {
     "id": "fis-0100",
-    "tema": "Cinemática escalar: equações do MRU e MRUV",
+    "tema": "fis-012",
     "ref": "",
     "enunciado": "Um veículo que parte do repouso com aceleração constante de 2 m/s² atinge 72 km/h após 5 s.",
     "gabarito": "E",

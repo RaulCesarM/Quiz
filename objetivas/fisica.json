@@ -1,7 +1,7 @@
 [
   {
     "id": "ofs-0001",
-    "tema": "Cinemática escalar: equações do MRU e MRUV",
+    "tema": "fis-012",
     "enunciado": "Um veículo em movimento retilíneo uniformemente variado (MRUV) parte do repouso e atinge a velocidade de 20 m/s após 5 segundos, mantendo aceleração constante. Qual é o valor dessa aceleração?",
     "alternativas": [
       "2 m/s²",
@@ -22,7 +22,7 @@
   },
   {
     "id": "ofs-0002",
-    "tema": "Vetores",
+    "tema": "fis-003",
     "enunciado": "Um veículo se desloca sobre uma via descrevendo uma trajetória em que seu deslocamento pode ser representado por grandezas vetoriais, como velocidade e aceleração. A respeito das grandezas vetoriais, é correto afirmar que:",
     "alternativas": [
       "Uma grandeza vetorial fica completamente definida apenas por seu módulo (valor numérico), não sendo necessário especificar direção e sentido",
@@ -43,7 +43,7 @@
   },
   {
     "id": "ofs-0003",
-    "tema": "Cinemática escalar: conversão de unidades de velocidade",
+    "tema": "fis-001",
     "enunciado": "Um veículo trafega a uma velocidade de 72 km/h. Convertendo essa velocidade para metros por segundo (m/s), obtém-se:",
     "alternativas": [
       "10 m/s",
@@ -64,7 +64,7 @@
   },
   {
     "id": "ofs-0004",
-    "tema": "Cinemática escalar: velocidade média",
+    "tema": "fis-005",
     "enunciado": "Um motorista percorre uma distância de 240 km em um intervalo de tempo total de 4 horas, incluindo paradas. A velocidade média desenvolvida por esse motorista, considerando o percurso total e o tempo total, foi de:",
     "alternativas": [
       "40 km/h",
@@ -85,7 +85,7 @@
   },
   {
     "id": "ofs-0005",
-    "tema": "Cinemática escalar: frenagem e distância de parada",
+    "tema": "fis-020",
     "enunciado": "Em relação à distância de parada de um veículo, é correto afirmar que ela é composta, basicamente, por:",
     "alternativas": [
       "Apenas a distância percorrida durante o tempo de reação do motorista, sem considerar a frenagem propriamente dita",
@@ -106,7 +106,7 @@
   },
   {
     "id": "ofs-0006",
-    "tema": "Movimento relativo",
+    "tema": "fis-010",
     "enunciado": "Dois veículos, A e B, trafegam na mesma via, no mesmo sentido, com velocidades constantes de 80 km/h e 60 km/h, respectivamente, em relação ao solo. A velocidade do veículo A em relação ao veículo B é de:",
     "alternativas": [
       "140 km/h",
@@ -127,7 +127,7 @@
   },
   {
     "id": "ofs-0007",
-    "tema": "Gráficos do movimento",
+    "tema": "fis-007",
     "enunciado": "Em um gráfico da velocidade em função do tempo (v x t) de um veículo em Movimento Retilíneo Uniformemente Variado (MRUV), é correto afirmar que:",
     "alternativas": [
       "A curva representada é sempre uma reta horizontal, independentemente do valor da aceleração",
@@ -148,7 +148,7 @@
   },
   {
     "id": "ofs-0008",
-    "tema": "Queda livre",
+    "tema": "fis-015",
     "enunciado": "A respeito da queda livre de um corpo, desprezando-se a resistência do ar, é correto afirmar que:",
     "alternativas": [
       "Corpos de massas diferentes, abandonados da mesma altura e no mesmo instante, atingem o solo em tempos diferentes, pois o corpo mais pesado cai mais rápido",
@@ -169,7 +169,7 @@
   },
   {
     "id": "ofs-0009",
-    "tema": "Lançamentos",
+    "tema": "fis-016",
     "enunciado": "Em relação ao lançamento horizontal de um projétil (desprezada a resistência do ar), é correto afirmar que:",
     "alternativas": [
       "O movimento do projétil pode ser decomposto em dois movimentos independentes: um horizontal, uniforme, e outro vertical, uniformemente variado (queda livre)",
@@ -190,7 +190,7 @@
   },
   {
     "id": "ofs-0010",
-    "tema": "Movimento circular",
+    "tema": "fis-025",
     "enunciado": "Em relação ao Movimento Circular Uniforme (MCU), é correto afirmar que:",
     "alternativas": [
       "O módulo da velocidade escalar do corpo permanece constante, mas a direção do vetor velocidade varia continuamente, o que gera uma aceleração centrípeta direcionada para o centro da trajetória",
@@ -211,7 +211,7 @@
   },
   {
     "id": "ofs-0011",
-    "tema": "Leis de Newton",
+    "tema": "fis-030",
     "enunciado": "Em relação às Leis de Newton, é correto afirmar que a Primeira Lei de Newton (Lei da Inércia) estabelece que:",
     "alternativas": [
       "A força resultante sobre um corpo é sempre proporcional à sua massa e à aceleração adquirida",
@@ -232,7 +232,7 @@
   },
   {
     "id": "ofs-0012",
-    "tema": "Atrito",
+    "tema": "fis-036",
     "enunciado": "Em relação à força de atrito, é correto afirmar que:",
     "alternativas": [
       "A força de atrito estático máxima é sempre menor que a força de atrito cinético, para as mesmas superfícies em contato",
@@ -253,7 +253,7 @@
   },
   {
     "id": "ofs-0013",
-    "tema": "Atrito e plano inclinado",
+    "tema": "fis-038",
     "enunciado": "Um bloco encontra-se em repouso sobre um plano inclinado, sem deslizar, devido à existência de atrito entre o bloco e a superfície. Nessa situação, é correto afirmar que:",
     "alternativas": [
       "A força de atrito estático, nesse caso, deve equilibrar a componente do peso do bloco paralela ao plano inclinado, impedindo seu deslizamento",
@@ -274,7 +274,7 @@
   },
   {
     "id": "ofs-0014",
-    "tema": "Quantidade de movimento",
+    "tema": "fis-056",
     "enunciado": "Em relação ao conceito de quantidade de movimento (momento linear) de um corpo, é correto afirmar que:",
     "alternativas": [
       "A quantidade de movimento é uma grandeza escalar, calculada exclusivamente pela multiplicação da massa pela aceleração do corpo",
@@ -295,7 +295,7 @@
   },
   {
     "id": "ofs-0015",
-    "tema": "Colisões",
+    "tema": "fis-063",
     "enunciado": "Em relação aos tipos de colisões estudados na Física, é correto afirmar que:",
     "alternativas": [
       "Em uma colisão perfeitamente elástica, a energia cinética total do sistema se conserva, além da quantidade de movimento",
@@ -316,7 +316,7 @@
   },
   {
     "id": "ofs-0016",
-    "tema": "Energia",
+    "tema": "fis-051",
     "enunciado": "Em relação aos conceitos de energia cinética e energia potencial gravitacional, é correto afirmar que:",
     "alternativas": [
       "A energia cinética de um corpo depende exclusivamente de sua massa, não sendo influenciada pela velocidade",
@@ -337,7 +337,7 @@
   },
   {
     "id": "ofs-0017",
-    "tema": "Trabalho e potência",
+    "tema": "fis-041",
     "enunciado": "Em relação aos conceitos físicos de trabalho e potência, é correto afirmar que:",
     "alternativas": [
       "O trabalho realizado por uma força é uma grandeza vetorial, sempre na mesma direção da força aplicada",

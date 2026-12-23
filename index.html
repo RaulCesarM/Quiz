@@ -65,10 +65,10 @@ const ICO = {
 
 /* ============ A prova da PRF (edital de 2021, Cebraspe) ============ */
 // Ordem das matérias no caderno e itens de cada uma numa prova completa (contagem de cursinhos; o edital não fixa).
-const ORDEM = ['portugues', 'raciocinio', 'informatica', 'fisica', 'etica', 'geopolitica', 'ingles', 'transito', 'ferrovias', 'hidrovias', 'administrativo', 'constitucional', 'penal', 'processo-penal', 'leg-especial', 'direitos-humanos'];
+const ORDEM = ['portugues', 'raciocinio', 'informatica', 'fisica', 'etica', 'geopolitica', 'ingles', 'espanhol', 'transito', 'ferrovias', 'hidrovias', 'administrativo', 'constitucional', 'penal', 'processo-penal', 'leg-especial', 'direitos-humanos'];
 const PESOS = { portugues: 18, raciocinio: 6, informatica: 7, fisica: 5, etica: 6, geopolitica: 5, ingles: 8, transito: 30, ferrovias: 5, hidrovias: 5, administrativo: 7, constitucional: 7, penal: 5, 'processo-penal': 5, 'leg-especial': 6, 'direitos-humanos': 5 }; // ferrovias/hidrovias: peso provisório (5) — ainda não há edital oficial com o SNT ferroviário/aquaviário publicado; ajustar quando sair.
-const BLOCO_DE = { portugues: 'I', raciocinio: 'I', informatica: 'I', fisica: 'I', etica: 'I', geopolitica: 'I', ingles: 'I', transito: 'II', ferrovias: 'II', hidrovias: 'II', administrativo: 'III', constitucional: 'III', penal: 'III', 'processo-penal': 'III', 'leg-especial': 'III', 'direitos-humanos': 'III' };
-const CURTO = { portugues: 'Português', raciocinio: 'Raciocínio', informatica: 'Informática', fisica: 'Física', etica: 'Ética', geopolitica: 'Geopolítica', ingles: 'Inglês', transito: 'Trânsito', ferrovias: 'Ferrovias', hidrovias: 'Hidrovias', administrativo: 'Administrativo', constitucional: 'Constitucional', penal: 'Penal', 'processo-penal': 'Processo Penal', 'leg-especial': 'Leg. Especial', 'direitos-humanos': 'Dir. Humanos' };
+const BLOCO_DE = { portugues: 'I', raciocinio: 'I', informatica: 'I', fisica: 'I', etica: 'I', geopolitica: 'I', ingles: 'I', espanhol: 'I', transito: 'II', ferrovias: 'II', hidrovias: 'II', administrativo: 'III', constitucional: 'III', penal: 'III', 'processo-penal': 'III', 'leg-especial': 'III', 'direitos-humanos': 'III' };
+const CURTO = { portugues: 'Português', raciocinio: 'Raciocínio', informatica: 'Informática', fisica: 'Física', etica: 'Ética', geopolitica: 'Geopolítica', ingles: 'Inglês', espanhol: 'Espanhol', transito: 'Trânsito', ferrovias: 'Ferrovias', hidrovias: 'Hidrovias', administrativo: 'Administrativo', constitucional: 'Constitucional', penal: 'Penal', 'processo-penal': 'Processo Penal', 'leg-especial': 'Leg. Especial', 'direitos-humanos': 'Dir. Humanos' };
 // Mínimos do edital de 2021 e metas de folga (85 no total, cerca de 71% líquido em cada bloco).
 const BLOCOS = [
   { id: 'I', nome: 'Bloco I', sub: 'Básicas', itens: 55, min: 15, meta: 39 },
@@ -486,7 +486,7 @@ function renderSimulado() {
     const ms = R.mats.filter(m => m.bloco === B.id);
     const chips = ms.map(m => { const meta = B.meta / B.itens, t = m.taxa; return `<button class="chip-m" data-prova="materia" data-alvo="${m.slug}"><span>${esc(curto(m.slug))}</span><small class="${t !== null && t < meta - .2 ? 'fraco' : ''}">${t === null ? '—' : pct(t) + '%'}</small></button>`; }).join('');
     const fpm = fracosPorMateria(), focoB = ORDEM.filter(m => BLOCO_DE[m] === B.id && fpm[m]);
-    const avisoFoco = focoB.length ? `<p class="nota">Entram primeiro os temas fracos da Stamina: ${esc(focoB.map(m => `${curto(m)} (${juntar(fpm[m].map(t => t.tema))})`).join('; '))}.</p>` : '';
+    const avisoFoco = focoB.length ? `<p class="nota">Entram primeiro os temas fracos da Stamina: ${esc(focoB.map(m => `${curto(m)} (${juntar(fpm[m].map(t => nomeExibicaoTema(m, t.tema)))})`).join('; '))}.</p>` : '';
     const corpo = aberto ? `<div class="bloco-corpo" id="bc-${B.id}"><button class="btn linha largo" data-prova="bloco" data-alvo="${B.id}">Simulado do ${B.nome} (${B.itens} itens)</button>${ms.length > 1 ? `<div class="chips">${chips}</div>` : ''}${avisoFoco}</div>` : '';
     const desc = B.id === 'II' ? `${B.itens} itens · CTB e Contran · mínimo ${B.min}` : `${B.itens} itens na prova · mínimo ${B.min}`;
     return `<div class="card bloco"><button class="bloco-cab" data-bloco="${B.id}" aria-expanded="${aberto}" aria-controls="bc-${B.id}"><span class="t"><b>${B.nome} · ${B.sub}</b><span>${desc}</span></span><span class="p">${b.proj === null ? '—' : sinal(Math.round(b.proj))}<small>de ${B.itens}</small></span>${ICO.seta}</button>${corpo}</div>`;
@@ -630,7 +630,7 @@ function renderResultado() {
     const r = RES.resp[q.id];
     const texto = q.texto ? `<details class="tx"><summary>Ver o texto do item</summary>${String(q.texto).split(/\n+/).filter(Boolean).map((p, k) => `<p><b>§${k + 1}</b>${esc(p)}</p>`).join('')}</details>` : '';
     const exp = st === 'ok' ? `<details><summary>Ver o comentário</summary>${expCE(q, true)}</details>` : expCE(q, false);
-    return `<article class="card corr" data-id="${esc(q.id)}"><div class="cab"><span class="n">${i + 1}</span><span>${esc(curto(q.materia))} · ${esc(q.tema)}</span><span class="tag ${st}">${st === 'ok' ? 'Acertou' : st === 'err' ? 'Errou' : 'Em branco'}</span></div>${texto}<p class="en">${esc(q.enunciado)}</p><p class="vc">Você: ${nomeLetra(r)} · Gabarito: ${q.gabarito === 'C' ? 'Certo' : 'Errado'}</p>${exp}${votoCE(q)}</article>`;
+    return `<article class="card corr" data-id="${esc(q.id)}"><div class="cab"><span class="n">${i + 1}</span><span>${esc(curto(q.materia))} · ${esc(nomeExibicaoTema(q.materia, q.tema))}</span><span class="tag ${st}">${st === 'ok' ? 'Acertou' : st === 'err' ? 'Errou' : 'Em branco'}</span></div>${texto}<p class="en">${esc(q.enunciado)}</p><p class="vc">Você: ${nomeLetra(r)} · Gabarito: ${q.gabarito === 'C' ? 'Certo' : 'Errado'}</p>${exp}${votoCE(q)}</article>`;
   };
   const data = new Date(S.criado_em).toLocaleDateString('pt-BR', { day: 'numeric', month: 'long' });
   el.innerHTML = banda('') + `<div class="pag">
@@ -1354,242 +1354,709 @@ const TAXONOMIA_CTB = [{ id: 'tra-root', nome: 'Legislação de Trânsito · fic
   ] },
 ] }];
 
-const TAXONOMIA_ADM = [
-  { id: 'administrativo-teoria-geral-e-atos-administrativos-grp', nome: 'Teoria geral e atos administrativos', filhos: [
-    { id: 'administrativo-principios', nome: 'Princípios', temas: ['Princípios'] },
-    { id: 'administrativo-atos-administrativos', nome: 'Atos administrativos', temas: ['Atos administrativos'] },
+const TAXONOMIA_ADM2 = [{ id: 'adm-root', nome: 'Direito Administrativo · fichas (Revisão de Concursos)', filhos: [
+  { id: 'adm-cap01', nome: '1. Regime jurídico-administrativo e princípios', filhos: [
+    { id: 'adm-001', nome: 'Regime Jurídico-Administrativo', codigo: 'ADM-001', imagens: ['imagens/administrativo/ADM-001.jpg'] },
+    { id: 'adm-002', nome: 'Supremacia do Interesse Público', codigo: 'ADM-002', imagens: ['imagens/administrativo/ADM-002.jpg'] },
+    { id: 'adm-003', nome: 'Indisponibilidade do Interesse Público', codigo: 'ADM-003', imagens: ['imagens/administrativo/ADM-003.jpg'] },
+    { id: 'adm-004', nome: 'Princípios Expressos do Art. 37: LIMPE', codigo: 'ADM-004', imagens: ['imagens/administrativo/ADM-004.jpg'] },
+    { id: 'adm-005', nome: 'Princípios Implícitos da Administração Pública', codigo: 'ADM-005', imagens: ['imagens/administrativo/ADM-005.jpg'] },
   ] },
-  { id: 'administrativo-poderes-e-organizacao-administrativa-grp', nome: 'Poderes e organização administrativa', filhos: [
-    { id: 'administrativo-poderes-administrativos', nome: 'Poderes administrativos', temas: ['Poderes administrativos'] },
-    { id: 'administrativo-organizacao-administrativa', nome: 'Organização administrativa', temas: ['Organização administrativa'] },
+  { id: 'adm-cap02', nome: '2. Organização administrativa', filhos: [
+    { id: 'adm-006', nome: 'Administração Pública em Sentido Subjetivo e Objetivo', codigo: 'ADM-006', imagens: ['imagens/administrativo/ADM-006.jpg'] },
+    { id: 'adm-007', nome: 'Centralização e Descentralização', codigo: 'ADM-007', imagens: ['imagens/administrativo/ADM-007.jpg'] },
+    { id: 'adm-008', nome: 'Outorga e Delegação de Serviços', codigo: 'ADM-008', imagens: ['imagens/administrativo/ADM-008.jpg'] },
+    { id: 'adm-009', nome: 'Concentração e Desconcentração', codigo: 'ADM-009', imagens: ['imagens/administrativo/ADM-009.jpg'] },
+    { id: 'adm-010', nome: 'Órgãos Públicos: Criação, Teorias e Classificação', codigo: 'ADM-010', imagens: ['imagens/administrativo/ADM-010.jpg'] },
+    { id: 'adm-011', nome: 'Administração Direta', codigo: 'ADM-011', imagens: ['imagens/administrativo/ADM-011.jpg'] },
+    { id: 'adm-012', nome: 'Autarquias e Fundações Públicas', codigo: 'ADM-012', imagens: ['imagens/administrativo/ADM-012.jpg'] },
+    { id: 'adm-013', nome: 'Empresa Pública e Sociedade de Economia Mista', codigo: 'ADM-013', imagens: ['imagens/administrativo/ADM-013.jpg'] },
   ] },
-  { id: 'administrativo-bens-e-servicos-publicos-grp', nome: 'Bens e serviços públicos', filhos: [
-    { id: 'administrativo-bens-publicos', nome: 'Bens públicos', temas: ['Bens públicos'] },
-    { id: 'administrativo-servicos-publicos', nome: 'Serviços públicos', temas: ['Serviços públicos'] },
-    { id: 'administrativo-intervencao-na-propriedade', nome: 'Intervenção na propriedade', temas: ['Intervenção na propriedade'] },
+  { id: 'adm-cap03', nome: '3. Atos administrativos', filhos: [
+    { id: 'adm-014', nome: 'Ato Administrativo, Ato da Administração e Fato Administrativo', codigo: 'ADM-014', imagens: ['imagens/administrativo/ADM-014.jpg'] },
+    { id: 'adm-015', nome: 'Elementos do Ato Administrativo', codigo: 'ADM-015', imagens: ['imagens/administrativo/ADM-015.jpg'] },
+    { id: 'adm-016', nome: 'Competência Administrativa', codigo: 'ADM-016', imagens: ['imagens/administrativo/ADM-016.jpg'] },
+    { id: 'adm-017', nome: 'Finalidade e Forma do Ato Administrativo', codigo: 'ADM-017', imagens: ['imagens/administrativo/ADM-017.jpg'] },
+    { id: 'adm-018', nome: 'Motivo e Objeto do Ato Administrativo', codigo: 'ADM-018', imagens: ['imagens/administrativo/ADM-018.jpg'] },
+    { id: 'adm-019', nome: 'Atributos do Ato Administrativo', codigo: 'ADM-019', imagens: ['imagens/administrativo/ADM-019.jpg'] },
+    { id: 'adm-020', nome: 'Presunção de Legitimidade e de Veracidade', codigo: 'ADM-020', imagens: ['imagens/administrativo/ADM-020.jpg'] },
+    { id: 'adm-021', nome: 'Imperatividade, Autoexecutoriedade e Tipicidade', codigo: 'ADM-021', imagens: ['imagens/administrativo/ADM-021.jpg'] },
+    { id: 'adm-022', nome: 'Atos Vinculados, Discricionários e Mérito Administrativo', codigo: 'ADM-022', imagens: ['imagens/administrativo/ADM-022.jpg'] },
+    { id: 'adm-023', nome: 'Classificação dos Atos Administrativos', codigo: 'ADM-023', imagens: ['imagens/administrativo/ADM-023.jpg'] },
+    { id: 'adm-024', nome: 'Espécies de Atos Administrativos', codigo: 'ADM-024', imagens: ['imagens/administrativo/ADM-024.jpg'] },
+    { id: 'adm-025', nome: 'Extinção, Anulação, Revogação e Convalidação', codigo: 'ADM-025', imagens: ['imagens/administrativo/ADM-025.jpg'] },
   ] },
-  { id: 'administrativo-licitacoes-e-contratos-grp', nome: 'Licitações e contratos', filhos: [
-    { id: 'administrativo-licitacoes-lei-14-133', nome: 'Licitações (Lei 14.133)', temas: ['Licitações (Lei 14.133)'] },
-    { id: 'administrativo-contratos-administrativos', nome: 'Contratos administrativos', temas: ['Contratos administrativos'] },
+  { id: 'adm-cap04', nome: '4. Agentes públicos e Lei nº 8.112/1990', filhos: [
+    { id: 'adm-026', nome: 'Agentes Públicos: Conceito e Espécies', codigo: 'ADM-026', imagens: ['imagens/administrativo/ADM-026.jpg'] },
+    { id: 'adm-027', nome: 'Cargo, Emprego e Função Pública', codigo: 'ADM-027', imagens: ['imagens/administrativo/ADM-027.jpg'] },
+    { id: 'adm-028', nome: 'Cargo Efetivo, Cargo em Comissão e Função de Confiança', codigo: 'ADM-028', imagens: ['imagens/administrativo/ADM-028.jpg'] },
+    { id: 'adm-029', nome: 'Acesso a Cargos Públicos e Concurso Público', codigo: 'ADM-029', imagens: ['imagens/administrativo/ADM-029.jpg'] },
+    { id: 'adm-030', nome: 'Acumulação de Cargos, Empregos e Funções', codigo: 'ADM-030', imagens: ['imagens/administrativo/ADM-030.jpg'] },
+    { id: 'adm-031', nome: 'Remuneração, Subsídio e Teto Constitucional', codigo: 'ADM-031', imagens: ['imagens/administrativo/ADM-031.jpg'] },
+    { id: 'adm-032', nome: 'Lei nº 8.112/1990: Abrangência e Provimento', codigo: 'ADM-032', imagens: ['imagens/administrativo/ADM-032.jpg'] },
+    { id: 'adm-033', nome: 'Nomeação, Posse e Exercício', codigo: 'ADM-033', imagens: ['imagens/administrativo/ADM-033.jpg'] },
+    { id: 'adm-034', nome: 'Estágio Probatório', codigo: 'ADM-034', imagens: ['imagens/administrativo/ADM-034.jpg'] },
+    { id: 'adm-035', nome: 'Estabilidade do Servidor Público', codigo: 'ADM-035', imagens: ['imagens/administrativo/ADM-035.jpg'] },
+    { id: 'adm-036', nome: 'Vacância do Cargo Público', codigo: 'ADM-036', imagens: ['imagens/administrativo/ADM-036.jpg'] },
+    { id: 'adm-037', nome: 'Readaptação e Reversão', codigo: 'ADM-037', imagens: ['imagens/administrativo/ADM-037.jpg'] },
+    { id: 'adm-038', nome: 'Reintegração e Recondução', codigo: 'ADM-038', imagens: ['imagens/administrativo/ADM-038.jpg'] },
+    { id: 'adm-039', nome: 'Disponibilidade e Aproveitamento', codigo: 'ADM-039', imagens: ['imagens/administrativo/ADM-039.jpg'] },
+    { id: 'adm-040', nome: 'Remoção, Redistribuição e Substituição', codigo: 'ADM-040', imagens: ['imagens/administrativo/ADM-040.jpg'] },
+    { id: 'adm-041', nome: 'Direitos, Vencimento e Remuneração', codigo: 'ADM-041', imagens: ['imagens/administrativo/ADM-041.jpg'] },
+    { id: 'adm-042', nome: 'Indenizações, Gratificações e Adicionais', codigo: 'ADM-042', imagens: ['imagens/administrativo/ADM-042.jpg'] },
+    { id: 'adm-043', nome: 'Férias, Licenças, Afastamentos e Concessões', codigo: 'ADM-043', imagens: ['imagens/administrativo/ADM-043.jpg'] },
+    { id: 'adm-044', nome: 'Deveres e Proibições do Servidor', codigo: 'ADM-044', imagens: ['imagens/administrativo/ADM-044.jpg'] },
+    { id: 'adm-045', nome: 'Responsabilidades Civil, Penal e Administrativa do Servidor', codigo: 'ADM-045', imagens: ['imagens/administrativo/ADM-045.jpg'] },
+    { id: 'adm-046', nome: 'Penalidades Disciplinares', codigo: 'ADM-046', imagens: ['imagens/administrativo/ADM-046.jpg'] },
+    { id: 'adm-047', nome: 'Sindicância e Processo Administrativo Disciplinar', codigo: 'ADM-047', imagens: ['imagens/administrativo/ADM-047.jpg'] },
+    { id: 'adm-048', nome: 'Fases do PAD e Processo Sumário', codigo: 'ADM-048', imagens: ['imagens/administrativo/ADM-048.jpg'] },
+    { id: 'adm-049', nome: 'Prescrição, Revisão e Garantias no PAD', codigo: 'ADM-049', imagens: ['imagens/administrativo/ADM-049.jpg'] },
   ] },
-  { id: 'administrativo-agentes-publicos-e-regime-disciplinar-grp', nome: 'Agentes públicos e regime disciplinar', filhos: [
-    { id: 'administrativo-agentes-publicos', nome: 'Agentes públicos', temas: ['Agentes públicos'] },
-    { id: 'administrativo-ap8112-sub-grp', nome: 'Agentes públicos (Lei 8.112)', filhos: [
-      { id: 'administrativo-ap8112-provimento-posse', nome: 'Provimento e posse', temas: ['Agentes públicos (Lei 8.112): provimento e posse'] },
-      { id: 'administrativo-ap8112-reintegracao-recondução', nome: 'Reintegração, recondução e readaptação', temas: ['Agentes públicos (Lei 8.112): reintegração, recondução e readaptação'] },
-      { id: 'administrativo-ap8112-vacancia', nome: 'Vacância do cargo público', temas: ['Agentes públicos (Lei 8.112): vacância do cargo público'] },
-      { id: 'administrativo-ap8112-ferias', nome: 'Férias do servidor', temas: ['Agentes públicos (Lei 8.112): férias do servidor'] },
-      { id: 'administrativo-ap8112-proibicoes', nome: 'Proibições do servidor', temas: ['Agentes públicos (Lei 8.112): proibições do servidor'] },
-    ] },
-    { id: 'administrativo-regime-disciplinar', nome: 'Regime disciplinar', temas: ['Regime disciplinar'] },
-    { id: 'administrativo-responsabilidades-do-servidor', nome: 'Responsabilidades do servidor', temas: ['Responsabilidades do servidor'] },
-    { id: 'administrativo-processo-administrativo', nome: 'Processo administrativo', temas: ['Processo administrativo'] },
+  { id: 'adm-cap05', nome: '5. Carreira de Policial Rodoviário Federal', filhos: [
+    { id: 'adm-050', nome: 'Carreira PRF: Estrutura, Classes e Atribuições', codigo: 'ADM-050', imagens: ['imagens/administrativo/ADM-050.jpg'] },
+    { id: 'adm-051', nome: 'Ingresso, Lotação, Dedicação e Jornada na PRF', codigo: 'ADM-051', imagens: ['imagens/administrativo/ADM-051.jpg'] },
+    { id: 'adm-052', nome: 'Progressão, Promoção e Avaliação de Desempenho na PRF', codigo: 'ADM-052', imagens: ['imagens/administrativo/ADM-052.jpg'] },
+    { id: 'adm-053', nome: 'Indenização de Fronteira e Indenização por Repouso Trabalhado', codigo: 'ADM-053', imagens: ['imagens/administrativo/ADM-053.jpg'] },
   ] },
-  { id: 'administrativo-responsabilizacao-do-estado-e-controle-grp', nome: 'Responsabilização do Estado e controle', filhos: [
-    { id: 'administrativo-responsabilidade-civil-do-estado', nome: 'Responsabilidade civil do Estado', temas: ['Responsabilidade civil do Estado'] },
-    { id: 'administrativo-controle-da-administracao', nome: 'Controle da administração', temas: ['Controle da administração'] },
-    { id: 'administrativo-improbidade-administrativa', nome: 'Improbidade administrativa', temas: ['Improbidade administrativa'] },
+  { id: 'adm-cap06', nome: '6. Poderes administrativos', filhos: [
+    { id: 'adm-054', nome: 'Poder-Dever da Administração Pública', codigo: 'ADM-054', imagens: ['imagens/administrativo/ADM-054.jpg'] },
+    { id: 'adm-055', nome: 'Poder Hierárquico', codigo: 'ADM-055', imagens: ['imagens/administrativo/ADM-055.jpg'] },
+    { id: 'adm-056', nome: 'Poder Disciplinar', codigo: 'ADM-056', imagens: ['imagens/administrativo/ADM-056.jpg'] },
+    { id: 'adm-057', nome: 'Poder Regulamentar e Poder Normativo', codigo: 'ADM-057', imagens: ['imagens/administrativo/ADM-057.jpg'] },
+    { id: 'adm-058', nome: 'Poder de Polícia Administrativa', codigo: 'ADM-058', imagens: ['imagens/administrativo/ADM-058.jpg'] },
+    { id: 'adm-059', nome: 'Ciclo do Poder de Polícia', codigo: 'ADM-059', imagens: ['imagens/administrativo/ADM-059.jpg'] },
+    { id: 'adm-060', nome: 'Atributos e Delegação do Poder de Polícia', codigo: 'ADM-060', imagens: ['imagens/administrativo/ADM-060.jpg'] },
+    { id: 'adm-061', nome: 'Abuso de Poder: Excesso e Desvio de Finalidade', codigo: 'ADM-061', imagens: ['imagens/administrativo/ADM-061.jpg'] },
   ] },
-];
-const TAXONOMIA_CONST = [
-  { id: 'constitucional-teoria-da-constituicao-grp', nome: 'Teoria da constituição', filhos: [
-    { id: 'constitucional-controle-de-constitucionalidade', nome: 'Controle de constitucionalidade', temas: ['Controle de constitucionalidade'] },
+  { id: 'adm-cap07', nome: '7. Licitações', filhos: [
+    { id: 'adm-062', nome: 'Lei nº 14.133/2021: Âmbito, Aplicação e Regra Atual', codigo: 'ADM-062', imagens: ['imagens/administrativo/ADM-062.jpg'] },
+    { id: 'adm-063', nome: 'Princípios das Licitações', codigo: 'ADM-063', imagens: ['imagens/administrativo/ADM-063.jpg'] },
+    { id: 'adm-064', nome: 'Objetivos, Governança e Gestão de Riscos', codigo: 'ADM-064', imagens: ['imagens/administrativo/ADM-064.jpg'] },
+    { id: 'adm-065', nome: 'Agentes da Licitação e Segregação de Funções', codigo: 'ADM-065', imagens: ['imagens/administrativo/ADM-065.jpg'] },
+    { id: 'adm-066', nome: 'Fase Preparatória e Planejamento da Contratação', codigo: 'ADM-066', imagens: ['imagens/administrativo/ADM-066.jpg'] },
+    { id: 'adm-067', nome: 'Edital, Publicidade e Impugnação', codigo: 'ADM-067', imagens: ['imagens/administrativo/ADM-067.jpg'] },
+    { id: 'adm-068', nome: 'Pregão e Concorrência', codigo: 'ADM-068', imagens: ['imagens/administrativo/ADM-068.jpg'] },
+    { id: 'adm-069', nome: 'Concurso, Leilão e Diálogo Competitivo', codigo: 'ADM-069', imagens: ['imagens/administrativo/ADM-069.jpg'] },
+    { id: 'adm-070', nome: 'Critérios de Julgamento', codigo: 'ADM-070', imagens: ['imagens/administrativo/ADM-070.jpg'] },
+    { id: 'adm-071', nome: 'Habilitação e Encerramento da Licitação', codigo: 'ADM-071', imagens: ['imagens/administrativo/ADM-071.jpg'] },
+    { id: 'adm-072', nome: 'Contratação Direta: Regras Comuns', codigo: 'ADM-072', imagens: ['imagens/administrativo/ADM-072.jpg'] },
+    { id: 'adm-073', nome: 'Inexigibilidade de Licitação', codigo: 'ADM-073', imagens: ['imagens/administrativo/ADM-073.jpg'] },
+    { id: 'adm-074', nome: 'Dispensa de Licitação', codigo: 'ADM-074', imagens: ['imagens/administrativo/ADM-074.jpg'] },
   ] },
-  { id: 'constitucional-principios-fundamentais-grp', nome: 'Princípios fundamentais', filhos: [
-    { id: 'constitucional-principios-fundamentais', nome: 'Princípios fundamentais', temas: ['Princípios fundamentais'] },
+  { id: 'adm-cap08', nome: '8. Controle da Administração Pública', filhos: [
+    { id: 'adm-075', nome: 'Controle Administrativo e Autotutela', codigo: 'ADM-075', imagens: ['imagens/administrativo/ADM-075.jpg'] },
+    { id: 'adm-076', nome: 'Controle Legislativo e Tribunais de Contas', codigo: 'ADM-076', imagens: ['imagens/administrativo/ADM-076.jpg'] },
+    { id: 'adm-077', nome: 'Controle Judicial da Administração', codigo: 'ADM-077', imagens: ['imagens/administrativo/ADM-077.jpg'] },
   ] },
-  { id: 'constitucional-direitos-e-garantias-fundamentais-grp', nome: 'Direitos e garantias fundamentais', filhos: [
-    { id: 'constitucional-dgf-sub-grp', nome: 'Direitos e garantias fundamentais (art. 5º)', filhos: [
-      { id: 'constitucional-dgf-liberdades', nome: 'Liberdades de expressão, associação e reunião', temas: ['Direitos e garantias fundamentais: liberdades de expressão, associação e reunião'] },
-      { id: 'constitucional-dgf-sigilo', nome: 'Sigilo das comunicações', temas: ['Direitos e garantias fundamentais: sigilo das comunicações'] },
-      { id: 'constitucional-dgf-prisao', nome: 'Prisão e direitos do preso', temas: ['Direitos e garantias fundamentais: prisão e direitos do preso'] },
-      { id: 'constitucional-dgf-crimes', nome: 'Crimes inafiançáveis, imprescritíveis e extradição', temas: ['Direitos e garantias fundamentais: crimes inafiançáveis, imprescritíveis e extradição'] },
-      { id: 'constitucional-dgf-tratados', nome: 'Tratados internacionais e vedações específicas', temas: ['Direitos e garantias fundamentais: tratados internacionais e vedações específicas'] },
-    ] },
-    { id: 'constitucional-direitos-fundamentais', nome: 'Direitos fundamentais', temas: ['Direitos fundamentais'] },
-    { id: 'constitucional-direitos-sociais', nome: 'Direitos sociais', temas: ['Direitos sociais'] },
-    { id: 'constitucional-remedios-constitucionais', nome: 'Remédios constitucionais', temas: ['Remédios constitucionais'] },
-    { id: 'constitucional-direitos-politicos', nome: 'Direitos políticos', temas: ['Direitos políticos'] },
-    { id: 'constitucional-nacionalidade', nome: 'Nacionalidade', temas: ['Nacionalidade'] },
+  { id: 'adm-cap09', nome: '9. Responsabilidade civil do Estado', filhos: [
+    { id: 'adm-078', nome: 'Responsabilidade Objetiva do Estado', codigo: 'ADM-078', imagens: ['imagens/administrativo/ADM-078.jpg'] },
+    { id: 'adm-079', nome: 'Atos Comissivos e Omissões Estatais', codigo: 'ADM-079', imagens: ['imagens/administrativo/ADM-079.jpg'] },
+    { id: 'adm-080', nome: 'Excludentes, Atenuantes e Direito de Regresso', codigo: 'ADM-080', imagens: ['imagens/administrativo/ADM-080.jpg'] },
   ] },
-  { id: 'constitucional-organizacao-do-estado-e-dos-poderes-grp', nome: 'Organização do Estado e dos Poderes', filhos: [
-    { id: 'constitucional-organizacao-do-estado', nome: 'Organização do Estado', temas: ['Organização do Estado'] },
-    { id: 'constitucional-poder-legislativo', nome: 'Poder Legislativo', temas: ['Poder Legislativo'] },
-    { id: 'constitucional-processo-legislativo', nome: 'Processo legislativo', temas: ['Processo legislativo'] },
-    { id: 'constitucional-poder-executivo', nome: 'Poder Executivo', temas: ['Poder Executivo'] },
-    { id: 'constitucional-poder-judiciario', nome: 'Poder Judiciário', temas: ['Poder Judiciário'] },
-    { id: 'constitucional-funcoes-essenciais-a-justica', nome: 'Funções essenciais à Justiça', temas: ['Funções essenciais à Justiça'] },
+] }];
+const TAXONOMIA_CONST2 = [{ id: 'con-root', nome: 'Direito Constitucional · fichas (Revisão de Concursos)', filhos: [
+  { id: 'con-cap01', nome: '1. Poder constituinte', filhos: [
+    { id: 'con-001', nome: 'Poder Constituinte: Fundamentos e Titularidade', codigo: 'CON-001', imagens: ['imagens/constitucional/CON-001.jpg'] },
+    { id: 'con-002', nome: 'Poder Constituinte Originário', codigo: 'CON-002', imagens: ['imagens/constitucional/CON-002.jpg'] },
+    { id: 'con-003', nome: 'Poder Constituinte Derivado Reformador', codigo: 'CON-003', imagens: ['imagens/constitucional/CON-003.jpg'] },
+    { id: 'con-004', nome: 'Emendas Constitucionais: Iniciativa e Procedimento', codigo: 'CON-004', imagens: ['imagens/constitucional/CON-004.jpg'] },
+    { id: 'con-005', nome: 'Cláusulas Pétreas e Limites Materiais', codigo: 'CON-005', imagens: ['imagens/constitucional/CON-005.jpg'] },
+    { id: 'con-006', nome: 'Limites Formais, Circunstanciais e Implícitos', codigo: 'CON-006', imagens: ['imagens/constitucional/CON-006.jpg'] },
+    { id: 'con-007', nome: 'Revisão Constitucional e Poder Decorrente', codigo: 'CON-007', imagens: ['imagens/constitucional/CON-007.jpg'] },
+    { id: 'con-008', nome: 'Mutação Constitucional e Reforma Formal', codigo: 'CON-008', imagens: ['imagens/constitucional/CON-008.jpg'] },
   ] },
-  { id: 'constitucional-defesa-do-estado-e-seguranca-publica-grp', nome: 'Defesa do Estado e segurança pública', filhos: [
-    { id: 'constitucional-defesa-do-estado', nome: 'Defesa do Estado', temas: ['Defesa do Estado'] },
-    { id: 'constitucional-seguranca-publica', nome: 'Segurança pública', temas: ['Segurança pública'] },
+  { id: 'con-cap02', nome: '2. Direitos e garantias fundamentais', filhos: [
+    { id: 'con-009', nome: 'Direitos Fundamentais: Características e Aplicabilidade', codigo: 'CON-009', imagens: ['imagens/constitucional/CON-009.jpg'] },
+    { id: 'con-010', nome: 'Direito à Vida e à Integridade', codigo: 'CON-010', imagens: ['imagens/constitucional/CON-010.jpg'] },
+    { id: 'con-011', nome: 'Princípio da Igualdade', codigo: 'CON-011', imagens: ['imagens/constitucional/CON-011.jpg'] },
+    { id: 'con-012', nome: 'Princípio da Legalidade', codigo: 'CON-012', imagens: ['imagens/constitucional/CON-012.jpg'] },
+    { id: 'con-013', nome: 'Liberdade de Expressão e Direito à Informação', codigo: 'CON-013', imagens: ['imagens/constitucional/CON-013.jpg'] },
+    { id: 'con-014', nome: 'Liberdade de Consciência, Crença e Culto', codigo: 'CON-014', imagens: ['imagens/constitucional/CON-014.jpg'] },
+    { id: 'con-015', nome: 'Intimidade, Vida Privada, Honra, Imagem e Dados Pessoais', codigo: 'CON-015', imagens: ['imagens/constitucional/CON-015.jpg'] },
+    { id: 'con-016', nome: 'Inviolabilidade do Domicílio', codigo: 'CON-016', imagens: ['imagens/constitucional/CON-016.jpg'] },
+    { id: 'con-017', nome: 'Sigilo das Comunicações e dos Dados', codigo: 'CON-017', imagens: ['imagens/constitucional/CON-017.jpg'] },
+    { id: 'con-018', nome: 'Liberdade Profissional e Liberdade de Locomoção', codigo: 'CON-018', imagens: ['imagens/constitucional/CON-018.jpg'] },
+    { id: 'con-019', nome: 'Direito de Reunião', codigo: 'CON-019', imagens: ['imagens/constitucional/CON-019.jpg'] },
+    { id: 'con-020', nome: 'Liberdade de Associação', codigo: 'CON-020', imagens: ['imagens/constitucional/CON-020.jpg'] },
+    { id: 'con-021', nome: 'Propriedade e Função Social', codigo: 'CON-021', imagens: ['imagens/constitucional/CON-021.jpg'] },
+    { id: 'con-022', nome: 'Desapropriação, Requisição e Pequena Propriedade Rural', codigo: 'CON-022', imagens: ['imagens/constitucional/CON-022.jpg'] },
+    { id: 'con-023', nome: 'Acesso à Informação, Petição e Certidões', codigo: 'CON-023', imagens: ['imagens/constitucional/CON-023.jpg'] },
+    { id: 'con-024', nome: 'Devido Processo Legal e Juiz Natural', codigo: 'CON-024', imagens: ['imagens/constitucional/CON-024.jpg'] },
+    { id: 'con-025', nome: 'Contraditório, Ampla Defesa e Provas Ilícitas', codigo: 'CON-025', imagens: ['imagens/constitucional/CON-025.jpg'] },
+    { id: 'con-026', nome: 'Garantias Constitucionais Penais', codigo: 'CON-026', imagens: ['imagens/constitucional/CON-026.jpg'] },
+    { id: 'con-027', nome: 'Prisão, Direitos do Preso e Extradição', codigo: 'CON-027', imagens: ['imagens/constitucional/CON-027.jpg'] },
+    { id: 'con-028', nome: 'Habeas Corpus', codigo: 'CON-028', imagens: ['imagens/constitucional/CON-028.jpg'] },
+    { id: 'con-029', nome: 'Mandado de Segurança Individual e Coletivo', codigo: 'CON-029', imagens: ['imagens/constitucional/CON-029.jpg'] },
+    { id: 'con-030', nome: 'Mandado de Injunção', codigo: 'CON-030', imagens: ['imagens/constitucional/CON-030.jpg'] },
+    { id: 'con-031', nome: 'Habeas Data', codigo: 'CON-031', imagens: ['imagens/constitucional/CON-031.jpg'] },
+    { id: 'con-032', nome: 'Ação Popular', codigo: 'CON-032', imagens: ['imagens/constitucional/CON-032.jpg'] },
+    { id: 'con-033', nome: 'Direitos Sociais', codigo: 'CON-033', imagens: ['imagens/constitucional/CON-033.jpg'] },
+    { id: 'con-034', nome: 'Nacionalidade Originária e Derivada', codigo: 'CON-034', imagens: ['imagens/constitucional/CON-034.jpg'] },
+    { id: 'con-035', nome: 'Perda e Reaquisição da Nacionalidade', codigo: 'CON-035', imagens: ['imagens/constitucional/CON-035.jpg'] },
+    { id: 'con-036', nome: 'Soberania Popular, Sufrágio e Voto', codigo: 'CON-036', imagens: ['imagens/constitucional/CON-036.jpg'] },
+    { id: 'con-037', nome: 'Elegibilidade, Inelegibilidades e Direitos Políticos', codigo: 'CON-037', imagens: ['imagens/constitucional/CON-037.jpg'] },
+    { id: 'con-038', nome: 'Partidos Políticos', codigo: 'CON-038', imagens: ['imagens/constitucional/CON-038.jpg'] },
   ] },
-  { id: 'constitucional-administracao-publica-grp', nome: 'Administração pública', filhos: [
-    { id: 'constitucional-administracao-publica', nome: 'Administração pública', temas: ['Administração pública'] },
-    { id: 'constitucional-servidores-publicos', nome: 'Servidores públicos', temas: ['Servidores públicos'] },
+  { id: 'con-cap03', nome: '3. União e Poder Executivo', filhos: [
+    { id: 'con-039', nome: 'Forma de Estado, Forma de Governo, Sistema e Regime Político', codigo: 'CON-039', imagens: ['imagens/constitucional/CON-039.jpg'] },
+    { id: 'con-040', nome: 'Bens da União', codigo: 'CON-040', imagens: ['imagens/constitucional/CON-040.jpg'] },
+    { id: 'con-041', nome: 'Competência Material da União', codigo: 'CON-041', imagens: ['imagens/constitucional/CON-041.jpg'] },
+    { id: 'con-042', nome: 'Competência Legislativa Privativa da União', codigo: 'CON-042', imagens: ['imagens/constitucional/CON-042.jpg'] },
+    { id: 'con-043', nome: 'Competências Comuns', codigo: 'CON-043', imagens: ['imagens/constitucional/CON-043.jpg'] },
+    { id: 'con-044', nome: 'Competência Legislativa Concorrente', codigo: 'CON-044', imagens: ['imagens/constitucional/CON-044.jpg'] },
+    { id: 'con-045', nome: 'Presidente da República: Eleição, Mandato e Posse', codigo: 'CON-045', imagens: ['imagens/constitucional/CON-045.jpg'] },
+    { id: 'con-046', nome: 'Chefia de Estado e Chefia de Governo', codigo: 'CON-046', imagens: ['imagens/constitucional/CON-046.jpg'] },
+    { id: 'con-047', nome: 'Impedimento, Vacância e Sucessão Presidencial', codigo: 'CON-047', imagens: ['imagens/constitucional/CON-047.jpg'] },
+    { id: 'con-048', nome: 'Atribuições do Presidente da República', codigo: 'CON-048', imagens: ['imagens/constitucional/CON-048.jpg'] },
+    { id: 'con-049', nome: 'Delegação de Atribuições Presidenciais', codigo: 'CON-049', imagens: ['imagens/constitucional/CON-049.jpg'] },
+    { id: 'con-050', nome: 'Responsabilização do Presidente da República', codigo: 'CON-050', imagens: ['imagens/constitucional/CON-050.jpg'] },
   ] },
-];
-const TAXONOMIA_DH = [
-  { id: 'direitos-humanos-teoria-geral-grp', nome: 'Teoria geral', filhos: [
-    { id: 'direitos-humanos-teoria-geral', nome: 'Teoria geral', temas: ['Teoria geral'] },
+  { id: 'con-cap04', nome: '4. Defesa do Estado e segurança pública', filhos: [
+    { id: 'con-051', nome: 'Estado de Defesa', codigo: 'CON-051', imagens: ['imagens/constitucional/CON-051.jpg'] },
+    { id: 'con-052', nome: 'Estado de Sítio', codigo: 'CON-052', imagens: ['imagens/constitucional/CON-052.jpg'] },
+    { id: 'con-053', nome: 'Forças Armadas', codigo: 'CON-053', imagens: ['imagens/constitucional/CON-053.jpg'] },
+    { id: 'con-054', nome: 'Segurança Pública: Estrutura Constitucional', codigo: 'CON-054', imagens: ['imagens/constitucional/CON-054.jpg'] },
+    { id: 'con-055', nome: 'Polícia Federal', codigo: 'CON-055', imagens: ['imagens/constitucional/CON-055.jpg'] },
+    { id: 'con-056', nome: 'Polícia Rodoviária Federal', codigo: 'CON-056', imagens: ['imagens/constitucional/CON-056.jpg'] },
+    { id: 'con-057', nome: 'Polícias Civis, Militares e Corpos de Bombeiros', codigo: 'CON-057', imagens: ['imagens/constitucional/CON-057.jpg'] },
+    { id: 'con-058', nome: 'Polícias Penais e Guardas Municipais', codigo: 'CON-058', imagens: ['imagens/constitucional/CON-058.jpg'] },
   ] },
-  { id: 'direitos-humanos-sistema-global-onu-grp', nome: 'Sistema global (ONU)', filhos: [
-    { id: 'direitos-humanos-declaracao-universal', nome: 'Declaração Universal', temas: ['Declaração Universal'] },
-    { id: 'direitos-humanos-pactos-de-1966', nome: 'Pactos de 1966', temas: ['Pactos de 1966'] },
-    { id: 'direitos-humanos-sistema-global-onu', nome: 'Sistema global (ONU)', temas: ['Sistema global (ONU)'] },
+  { id: 'con-cap05', nome: '5. Ordem social', filhos: [
+    { id: 'con-059', nome: 'Ordem Social: Base e Objetivo', codigo: 'CON-059', imagens: ['imagens/constitucional/CON-059.jpg'] },
+    { id: 'con-060', nome: 'Seguridade Social: Conceito, Objetivos e Financiamento', codigo: 'CON-060', imagens: ['imagens/constitucional/CON-060.jpg'] },
+    { id: 'con-061', nome: 'Direito à Saúde e Sistema Único de Saúde', codigo: 'CON-061', imagens: ['imagens/constitucional/CON-061.jpg'] },
+    { id: 'con-062', nome: 'Previdência Social', codigo: 'CON-062', imagens: ['imagens/constitucional/CON-062.jpg'] },
+    { id: 'con-063', nome: 'Assistência Social', codigo: 'CON-063', imagens: ['imagens/constitucional/CON-063.jpg'] },
+    { id: 'con-064', nome: 'Direito ao Meio Ambiente Ecologicamente Equilibrado', codigo: 'CON-064', imagens: ['imagens/constitucional/CON-064.jpg'] },
+    { id: 'con-065', nome: 'Deveres Ambientais e Responsabilidade por Danos', codigo: 'CON-065', imagens: ['imagens/constitucional/CON-065.jpg'] },
+    { id: 'con-065a', nome: 'Meio Ambiente: Regras Complementares do art. 225', codigo: 'CON-065A', imagens: ['imagens/constitucional/CON-065A.jpg'] },
+    { id: 'con-066', nome: 'Família e Entidades Familiares', codigo: 'CON-066', imagens: ['imagens/constitucional/CON-066.jpg'] },
+    { id: 'con-067', nome: 'Criança, Adolescente e Jovem: Proteção Integral', codigo: 'CON-067', imagens: ['imagens/constitucional/CON-067.jpg'] },
+    { id: 'con-068', nome: 'Proteção Constitucional da Pessoa Idosa', codigo: 'CON-068', imagens: ['imagens/constitucional/CON-068.jpg'] },
+    { id: 'con-069', nome: 'Povos Indígenas: Organização, Costumes e Direitos', codigo: 'CON-069', imagens: ['imagens/constitucional/CON-069.jpg'] },
+    { id: 'con-070', nome: 'Terras Indígenas: Direitos Originários e Proteção Constitucional', codigo: 'CON-070', imagens: ['imagens/constitucional/CON-070.jpg'] },
   ] },
-  { id: 'direitos-humanos-sistema-interamericano-e-tpi-grp', nome: 'Sistema interamericano e TPI', filhos: [
-    { id: 'direitos-humanos-si-sub-grp', nome: 'Sistema interamericano', filhos: [
-      { id: 'direitos-humanos-si-prisao-civil', nome: 'Prisão civil por dívida', temas: ['Sistema interamericano: prisão civil por dívida'] },
-      { id: 'direitos-humanos-si-acesso-comissao-corte', nome: 'Acesso à Comissão e à Corte Interamericana', temas: ['Sistema interamericano: acesso à Comissão e à Corte Interamericana'] },
-      { id: 'direitos-humanos-si-vida-pena-morte', nome: 'Direito à vida e pena de morte', temas: ['Sistema interamericano: direito à vida e pena de morte'] },
-      { id: 'direitos-humanos-si-garantias-judiciais', nome: 'Garantias judiciais e liberdade pessoal', temas: ['Sistema interamericano: garantias judiciais e liberdade pessoal'] },
-      { id: 'direitos-humanos-si-jurisprudencia-brasil', nome: 'Jurisprudência da Corte e da Comissão contra o Brasil', temas: ['Sistema interamericano: jurisprudência da Corte e da Comissão contra o Brasil'] },
-      { id: 'direitos-humanos-si-composicao', nome: 'Composição da Corte e da Comissão', temas: ['Sistema interamericano: composição da Corte e da Comissão'] },
-    ] },
-    { id: 'direitos-humanos-tribunal-penal-internacional', nome: 'Tribunal Penal Internacional', temas: ['Tribunal Penal Internacional'] },
+] }];
+const TAXONOMIA_DHI2 = [{ id: 'dhi-root', nome: 'Direitos Humanos · fichas (Revisão de Concursos)', filhos: [
+  { id: 'dhi-cap01', nome: '1. Teoria geral dos direitos humanos', filhos: [
+    { id: 'dhi-001', nome: 'Direitos Humanos: Conceito e Terminologia', codigo: 'DHI-001', imagens: ['imagens/direitos-humanos/DHI-001.jpg'] },
+    { id: 'dhi-002', nome: 'Estrutura Normativa dos Direitos Humanos', codigo: 'DHI-002', imagens: ['imagens/direitos-humanos/DHI-002.jpg'] },
+    { id: 'dhi-003', nome: 'Fundamentos dos Direitos Humanos', codigo: 'DHI-003', imagens: ['imagens/direitos-humanos/DHI-003.jpg'] },
+    { id: 'dhi-004', nome: 'Características dos Direitos Humanos', codigo: 'DHI-004', imagens: ['imagens/direitos-humanos/DHI-004.jpg'] },
+    { id: 'dhi-005', nome: 'Dimensões dos Direitos Humanos', codigo: 'DHI-005', imagens: ['imagens/direitos-humanos/DHI-005.jpg'] },
+    { id: 'dhi-006', nome: 'Universalismo e Relativismo Cultural', codigo: 'DHI-006', imagens: ['imagens/direitos-humanos/DHI-006.jpg'] },
+    { id: 'dhi-007', nome: 'Titulares, Destinatários e Deveres Estatais', codigo: 'DHI-007', imagens: ['imagens/direitos-humanos/DHI-007.jpg'] },
   ] },
-  { id: 'direitos-humanos-direitos-humanos-na-constituicao-grp', nome: 'Direitos humanos na Constituição', filhos: [
-    { id: 'direitos-humanos-constituicao-e-direitos-humanos', nome: 'Constituição e direitos humanos', temas: ['Constituição e direitos humanos'] },
-    { id: 'direitos-humanos-incorporacao-dos-tratados', nome: 'Incorporação dos tratados', temas: ['Incorporação dos tratados'] },
-    { id: 'direitos-humanos-protecao-interna', nome: 'Proteção interna', temas: ['Proteção interna'] },
+  { id: 'dhi-cap02', nome: '2. Afirmação histórica dos direitos humanos', filhos: [
+    { id: 'dhi-008', nome: 'Magna Carta e Documentos Ingleses', codigo: 'DHI-008', imagens: ['imagens/direitos-humanos/DHI-008.jpg'] },
+    { id: 'dhi-009', nome: 'Revoluções Americana e Francesa', codigo: 'DHI-009', imagens: ['imagens/direitos-humanos/DHI-009.jpg'] },
+    { id: 'dhi-010', nome: 'Direito Humanitário, Cruz Vermelha e OIT', codigo: 'DHI-010', imagens: ['imagens/direitos-humanos/DHI-010.jpg'] },
+    { id: 'dhi-011', nome: 'ONU e Declaração Universal de 1948', codigo: 'DHI-011', imagens: ['imagens/direitos-humanos/DHI-011.jpg'] },
+    { id: 'dhi-012', nome: 'Pactos de 1966 e Conferência de Viena de 1993', codigo: 'DHI-012', imagens: ['imagens/direitos-humanos/DHI-012.jpg'] },
   ] },
-  { id: 'direitos-humanos-grupos-vulneraveis-grp', nome: 'Grupos vulneráveis', filhos: [
-    { id: 'direitos-humanos-grupos-vulneraveis', nome: 'Grupos vulneráveis', temas: ['Grupos vulneráveis'] },
-    { id: 'direitos-humanos-protecao-da-crianca', nome: 'Proteção da criança', temas: ['Proteção da criança'] },
-    { id: 'direitos-humanos-protecao-da-mulher', nome: 'Proteção da mulher', temas: ['Proteção da mulher'] },
-    { id: 'direitos-humanos-refugiados', nome: 'Refugiados', temas: ['Refugiados'] },
-    { id: 'direitos-humanos-refugiados-e-migrantes', nome: 'Refugiados e migrantes', temas: ['Refugiados e migrantes'] },
+  { id: 'dhi-cap03', nome: '3. Direitos humanos e responsabilidade do Estado', filhos: [
+    { id: 'dhi-013', nome: 'Deveres de Respeitar, Proteger e Promover', codigo: 'DHI-013', imagens: ['imagens/direitos-humanos/DHI-013.jpg'] },
+    { id: 'dhi-014', nome: 'Ação, Omissão e Atribuição ao Estado', codigo: 'DHI-014', imagens: ['imagens/direitos-humanos/DHI-014.jpg'] },
+    { id: 'dhi-015', nome: 'Prevenir, Investigar, Punir e Reparar', codigo: 'DHI-015', imagens: ['imagens/direitos-humanos/DHI-015.jpg'] },
+    { id: 'dhi-016', nome: 'Formas de Reparação por Violações', codigo: 'DHI-016', imagens: ['imagens/direitos-humanos/DHI-016.jpg'] },
+    { id: 'dhi-017', nome: 'Subsidiariedade e Esgotamento dos Recursos Internos', codigo: 'DHI-017', imagens: ['imagens/direitos-humanos/DHI-017.jpg'] },
   ] },
-  { id: 'direitos-humanos-direitos-humanos-e-atuacao-policial-grp', nome: 'Direitos humanos e atuação policial', filhos: [
-    { id: 'direitos-humanos-uso-da-forca', nome: 'Uso da força', temas: ['Uso da força'] },
-    { id: 'direitos-humanos-tortura', nome: 'Tortura', temas: ['Tortura'] },
-    { id: 'direitos-humanos-pessoas-privadas-de-liberdade', nome: 'Pessoas privadas de liberdade', temas: ['Pessoas privadas de liberdade'] },
+  { id: 'dhi-cap04', nome: '4. Direitos humanos na Constituição Federal', filhos: [
+    { id: 'dhi-018', nome: 'Dignidade Humana e Prevalência dos Direitos Humanos', codigo: 'DHI-018', imagens: ['imagens/direitos-humanos/DHI-018.jpg'] },
+    { id: 'dhi-019', nome: 'Direitos Fundamentais: Catálogo Aberto', codigo: 'DHI-019', imagens: ['imagens/direitos-humanos/DHI-019.jpg'] },
+    { id: 'dhi-020', nome: 'Aplicabilidade Imediata dos Direitos Fundamentais', codigo: 'DHI-020', imagens: ['imagens/direitos-humanos/DHI-020.jpg'] },
+    { id: 'dhi-021', nome: 'Art. 5º, §§ 2º, 3º e 4º da Constituição', codigo: 'DHI-021', imagens: ['imagens/direitos-humanos/DHI-021.jpg'] },
+    { id: 'dhi-022', nome: 'Incidente de Deslocamento de Competência', codigo: 'DHI-022', imagens: ['imagens/direitos-humanos/DHI-022.jpg'] },
+    { id: 'dhi-023', nome: 'Direitos Humanos e Atuação dos Poderes Públicos', codigo: 'DHI-023', imagens: ['imagens/direitos-humanos/DHI-023.jpg'] },
   ] },
-];
-const TAXONOMIA_ETICA = [
-  { id: 'etica-etica-e-servico-publico-grp', nome: 'Ética e serviço público', filhos: [
-    { id: 'etica-etica-e-moral', nome: 'Ética e moral', temas: ['Ética e moral'] },
-    { id: 'etica-codigo-de-etica-decreto-1-171-1994-grp', nome: 'Código de Ética (Decreto 1.171/1994)', filhos: [
-      { id: 'etica-cod1171-moralidade', nome: 'Moralidade, conceito e finalidade', temas: ['Código de Ética: moralidade, conceito e finalidade'] },
-      { id: 'etica-cod1171-conduta', nome: 'Conduta ética no exercício da função', temas: ['Código de Ética: conduta ética no exercício da função'] },
-      { id: 'etica-cod1171-deveres', nome: 'Deveres do servidor', temas: ['Código de Ética: deveres do servidor'] },
-      { id: 'etica-cod1171-vedacoes', nome: 'Vedações ao servidor', temas: ['Código de Ética: vedações ao servidor'] },
-      { id: 'etica-cod1171-comissao', nome: 'Comissão de Ética', temas: ['Código de Ética: Comissão de Ética'] },
-    ] },
-    { id: 'etica-sistema-de-gestao-da-etica-decreto-6-029-2007', nome: 'Sistema de Gestão da Ética (Decreto 6.029/2007)', temas: ['Sistema de Gestão da Ética (Decreto 6.029/2007)'] },
+  { id: 'dhi-cap05', nome: '5. Política Nacional de Direitos Humanos', filhos: [
+    { id: 'dhi-024', nome: 'PNDH: Evolução dos Programas I, II e III', codigo: 'DHI-024', imagens: ['imagens/direitos-humanos/DHI-024.jpg'] },
+    { id: 'dhi-025', nome: 'PNDH-3: Seis Eixos Orientadores', codigo: 'DHI-025', imagens: ['imagens/direitos-humanos/DHI-025.jpg'] },
+    { id: 'dhi-026', nome: 'PNDH-3: Implementação, Monitoramento e Responsabilidades', codigo: 'DHI-026', imagens: ['imagens/direitos-humanos/DHI-026.jpg'] },
   ] },
-  { id: 'etica-conflito-de-interesses-e-nepotismo-grp', nome: 'Conflito de interesses e nepotismo', filhos: [
-    { id: 'etica-nepotismo-decreto-7-203-2010', nome: 'Nepotismo (Decreto 7.203/2010)', temas: ['Nepotismo (Decreto 7.203/2010)'] },
+  { id: 'dhi-cap06', nome: '6. Constituição e tratados internacionais', filhos: [
+    { id: 'dhi-027', nome: 'Formação e Incorporação dos Tratados', codigo: 'DHI-027', imagens: ['imagens/direitos-humanos/DHI-027.jpg'] },
+    { id: 'dhi-028', nome: 'Tratados de Direitos Humanos com Status Supralegal', codigo: 'DHI-028', imagens: ['imagens/direitos-humanos/DHI-028.jpg'] },
+    { id: 'dhi-029', nome: 'Tratados Equivalentes a Emenda Constitucional', codigo: 'DHI-029', imagens: ['imagens/direitos-humanos/DHI-029.jpg'] },
+    { id: 'dhi-030', nome: 'Controle de Convencionalidade', codigo: 'DHI-030', imagens: ['imagens/direitos-humanos/DHI-030.jpg'] },
   ] },
-  { id: 'etica-governanca-e-transparencia-grp', nome: 'Governança e transparência', filhos: [
-    { id: 'etica-governanca-decreto-9-203-2017', nome: 'Governança (Decreto 9.203/2017)', temas: ['Governança (Decreto 9.203/2017)'] },
-    { id: 'etica-acesso-a-informacao-lei-12-527-2011', nome: 'Acesso à informação (Lei 12.527/2011)', temas: ['Acesso à informação (Lei 12.527/2011)'] },
-    { id: 'etica-acesso-a-informacao-decreto-7-724-2012', nome: 'Acesso à informação (Decreto 7.724/2012)', temas: ['Acesso à informação (Decreto 7.724/2012)'] },
+  { id: 'dhi-cap07', nome: '7. Declaração Universal dos Direitos Humanos', filhos: [
+    { id: 'dhi-031', nome: 'DUDH: Natureza, Estrutura e Princípios', codigo: 'DHI-031', imagens: ['imagens/direitos-humanos/DHI-031.jpg'] },
+    { id: 'dhi-032', nome: 'DUDH: Igualdade, Vida, Liberdade e Segurança', codigo: 'DHI-032', imagens: ['imagens/direitos-humanos/DHI-032.jpg'] },
+    { id: 'dhi-033a', nome: 'DUDH: Personalidade Jurídica, Igualdade e Garantias Processuais', codigo: 'DHI-033A', imagens: ['imagens/direitos-humanos/DHI-033A.jpg'] },
+    { id: 'dhi-033b', nome: 'DUDH: Vida Privada, Circulação e Relações Civis', codigo: 'DHI-033B', imagens: ['imagens/direitos-humanos/DHI-033B.jpg'] },
+    { id: 'dhi-033c', nome: 'DUDH: Liberdades Públicas e Participação Política', codigo: 'DHI-033C', imagens: ['imagens/direitos-humanos/DHI-033C.jpg'] },
+    { id: 'dhi-034a', nome: 'DUDH: Seguridade Social, Trabalho e Descanso', codigo: 'DHI-034A', imagens: ['imagens/direitos-humanos/DHI-034A.jpg'] },
+    { id: 'dhi-034b', nome: 'DUDH: Vida Digna, Educação e Cultura', codigo: 'DHI-034B', imagens: ['imagens/direitos-humanos/DHI-034B.jpg'] },
+    { id: 'dhi-034c', nome: 'DUDH: Ordem, Deveres e Limites', codigo: 'DHI-034C', imagens: ['imagens/direitos-humanos/DHI-034C.jpg'] },
   ] },
-  { id: 'etica-cidadania-grp', nome: 'Cidadania', filhos: [
-    { id: 'etica-cidadania', nome: 'Cidadania', temas: ['Cidadania'] },
+  { id: 'dhi-cap08', nome: '8. Convenção Americana sobre Direitos Humanos', filhos: [
+    { id: 'dhi-035', nome: 'CADH: Deveres Gerais e Proteção da Pessoa', codigo: 'DHI-035', imagens: ['imagens/direitos-humanos/DHI-035.jpg'] },
+    { id: 'dhi-036a', nome: 'CADH: Direito à Vida e Pena de Morte', codigo: 'DHI-036A', imagens: ['imagens/direitos-humanos/DHI-036A.jpg'] },
+    { id: 'dhi-036b', nome: 'CADH: Integridade Pessoal e Pessoas Privadas de Liberdade', codigo: 'DHI-036B', imagens: ['imagens/direitos-humanos/DHI-036B.jpg'] },
+    { id: 'dhi-036c', nome: 'CADH: Escravidão, Servidão e Trabalho Prisional', codigo: 'DHI-036C', imagens: ['imagens/direitos-humanos/DHI-036C.jpg'] },
+    { id: 'dhi-036d', nome: 'CADH: Atividades que Não Constituem Trabalho Forçado', codigo: 'DHI-036D', imagens: ['imagens/direitos-humanos/DHI-036D.jpg'] },
+    { id: 'dhi-037a', nome: 'CADH: Liberdade Pessoal e Prisão por Dívida', codigo: 'DHI-037A', imagens: ['imagens/direitos-humanos/DHI-037A.jpg'] },
+    { id: 'dhi-037b', nome: 'CADH: Legalidade, Retroatividade e Indenização', codigo: 'DHI-037B', imagens: ['imagens/direitos-humanos/DHI-037B.jpg'] },
+    { id: 'dhi-038a', nome: 'CADH: Devido Processo e Presunção de Inocência', codigo: 'DHI-038A', imagens: ['imagens/direitos-humanos/DHI-038A.jpg'] },
+    { id: 'dhi-038b', nome: 'CADH: Garantias Mínimas da Defesa', codigo: 'DHI-038B', imagens: ['imagens/direitos-humanos/DHI-038B.jpg'] },
+    { id: 'dhi-038c', nome: 'CADH: Confissão, Duplo Julgamento e Publicidade', codigo: 'DHI-038C', imagens: ['imagens/direitos-humanos/DHI-038C.jpg'] },
+    { id: 'dhi-038d', nome: 'CADH: Proteção Judicial', codigo: 'DHI-038D', imagens: ['imagens/direitos-humanos/DHI-038D.jpg'] },
+    { id: 'dhi-039a', nome: 'CADH: Honra, Vida Privada e Liberdade Religiosa', codigo: 'DHI-039A', imagens: ['imagens/direitos-humanos/DHI-039A.jpg'] },
+    { id: 'dhi-039b', nome: 'CADH: Liberdade de Pensamento e Expressão', codigo: 'DHI-039B', imagens: ['imagens/direitos-humanos/DHI-039B.jpg'] },
+    { id: 'dhi-039c', nome: 'CADH: Censura em Espetáculos e Proibições', codigo: 'DHI-039C', imagens: ['imagens/direitos-humanos/DHI-039C.jpg'] },
+    { id: 'dhi-039d', nome: 'CADH: Direito de Resposta e Retificação', codigo: 'DHI-039D', imagens: ['imagens/direitos-humanos/DHI-039D.jpg'] },
+    { id: 'dhi-040a', nome: 'CADH: Liberdade de Reunião e Associação', codigo: 'DHI-040A', imagens: ['imagens/direitos-humanos/DHI-040A.jpg'] },
+    { id: 'dhi-040b', nome: 'CADH: Proteção da Família, Casamento e Consentimento', codigo: 'DHI-040B', imagens: ['imagens/direitos-humanos/DHI-040B.jpg'] },
+    { id: 'dhi-040c', nome: 'CADH: Igualdade entre Cônjuges e Proteção dos Filhos', codigo: 'DHI-040C', imagens: ['imagens/direitos-humanos/DHI-040C.jpg'] },
+    { id: 'dhi-040d', nome: 'CADH: Direito ao Nome e Direitos da Criança', codigo: 'DHI-040D', imagens: ['imagens/direitos-humanos/DHI-040D.jpg'] },
+    { id: 'dhi-041a', nome: 'CADH: Nacionalidade e Propriedade Privada', codigo: 'DHI-041A', imagens: ['imagens/direitos-humanos/DHI-041A.jpg'] },
+    { id: 'dhi-041b', nome: 'CADH: Circulação, Residência e Retorno', codigo: 'DHI-041B', imagens: ['imagens/direitos-humanos/DHI-041B.jpg'] },
+    { id: 'dhi-041c', nome: 'CADH: Estrangeiros, Asilo e Não Devolução', codigo: 'DHI-041C', imagens: ['imagens/direitos-humanos/DHI-041C.jpg'] },
+    { id: 'dhi-041d', nome: 'CADH: Direitos Políticos e Igualdade Perante a Lei', codigo: 'DHI-041D', imagens: ['imagens/direitos-humanos/DHI-041D.jpg'] },
+    { id: 'dhi-042a', nome: 'CADH: Suspensão de Garantias — Requisitos e Comunicação', codigo: 'DHI-042A', imagens: ['imagens/direitos-humanos/DHI-042A.jpg'] },
+    { id: 'dhi-042b', nome: 'CADH: Direitos Inderrogáveis', codigo: 'DHI-042B', imagens: ['imagens/direitos-humanos/DHI-042B.jpg'] },
+    { id: 'dhi-042c', nome: 'CADH: Cláusula Federal e Regras de Interpretação', codigo: 'DHI-042C', imagens: ['imagens/direitos-humanos/DHI-042C.jpg'] },
+    { id: 'dhi-042d', nome: 'CADH: Alcance das Restrições e Outros Direitos', codigo: 'DHI-042D', imagens: ['imagens/direitos-humanos/DHI-042D.jpg'] },
+    { id: 'dhi-042e', nome: 'CADH: Deveres e Correlação entre Direitos', codigo: 'DHI-042E', imagens: ['imagens/direitos-humanos/DHI-042E.jpg'] },
+    { id: 'dhi-043a', nome: 'Sistema Interamericano: Órgãos Competentes', codigo: 'DHI-043A', imagens: ['imagens/direitos-humanos/DHI-043A.jpg'] },
+    { id: 'dhi-043b', nome: 'Comissão Interamericana: Composição e Organização', codigo: 'DHI-043B', imagens: ['imagens/direitos-humanos/DHI-043B.jpg'] },
+    { id: 'dhi-043c', nome: 'Comissão Interamericana: Funções e Informações dos Estados', codigo: 'DHI-043C', imagens: ['imagens/direitos-humanos/DHI-043C.jpg'] },
+    { id: 'dhi-043d', nome: 'Comissão Interamericana: Petições e Comunicações Estatais', codigo: 'DHI-043D', imagens: ['imagens/direitos-humanos/DHI-043D.jpg'] },
+    { id: 'dhi-043e', nome: 'Comissão Interamericana: Admissibilidade e Exceções', codigo: 'DHI-043E', imagens: ['imagens/direitos-humanos/DHI-043E.jpg'] },
+    { id: 'dhi-043f', nome: 'Comissão Interamericana: Causas de Inadmissibilidade', codigo: 'DHI-043F', imagens: ['imagens/direitos-humanos/DHI-043F.jpg'] },
+    { id: 'dhi-043g', nome: 'Comissão Interamericana: Procedimento e Solução Amistosa', codigo: 'DHI-043G', imagens: ['imagens/direitos-humanos/DHI-043G.jpg'] },
+    { id: 'dhi-043h', nome: 'Comissão Interamericana: Relatórios e Prazo de Três Meses', codigo: 'DHI-043H', imagens: ['imagens/direitos-humanos/DHI-043H.jpg'] },
+    { id: 'dhi-043i', nome: 'Corte Interamericana: Composição, Eleição e Mandato', codigo: 'DHI-043I', imagens: ['imagens/direitos-humanos/DHI-043I.jpg'] },
+    { id: 'dhi-043j', nome: 'Corte Interamericana: Juízes ad hoc e Organização', codigo: 'DHI-043J', imagens: ['imagens/direitos-humanos/DHI-043J.jpg'] },
+    { id: 'dhi-043k', nome: 'Corte Interamericana: Competência Contenciosa', codigo: 'DHI-043K', imagens: ['imagens/direitos-humanos/DHI-043K.jpg'] },
+    { id: 'dhi-043l', nome: 'Corte Interamericana: Reparações e Medidas Provisórias', codigo: 'DHI-043L', imagens: ['imagens/direitos-humanos/DHI-043L.jpg'] },
+    { id: 'dhi-043m', nome: 'Corte Interamericana: Competência Consultiva e Relatório Anual', codigo: 'DHI-043M', imagens: ['imagens/direitos-humanos/DHI-043M.jpg'] },
+    { id: 'dhi-043n', nome: 'Corte Interamericana: Sentença, Interpretação e Cumprimento', codigo: 'DHI-043N', imagens: ['imagens/direitos-humanos/DHI-043N.jpg'] },
+    { id: 'dhi-043o', nome: 'Sistema Interamericano: Disposições Comuns', codigo: 'DHI-043O', imagens: ['imagens/direitos-humanos/DHI-043O.jpg'] },
   ] },
-];
-const TAXONOMIA_FIS = [
-  { id: 'fisica-cinematica-grp', nome: 'Cinemática', filhos: [
-    { id: 'fisica-vetores', nome: 'Vetores', temas: ['Vetores'] },
-    { id: 'fisica-cinematica-escalar-grp', nome: 'Cinemática escalar', filhos: [
-      { id: 'fisica-ce-conversao-unidades', nome: 'Conversão de unidades de velocidade', temas: ['Cinemática escalar: conversão de unidades de velocidade'] },
-      { id: 'fisica-ce-velocidade-media', nome: 'Velocidade média', temas: ['Cinemática escalar: velocidade média'] },
-      { id: 'fisica-ce-equacoes-mru-mruv', nome: 'Equações do MRU e MRUV', temas: ['Cinemática escalar: equações do MRU e MRUV'] },
-      { id: 'fisica-ce-frenagem', nome: 'Frenagem e distância de parada', temas: ['Cinemática escalar: frenagem e distância de parada'] },
-    ] },
-    { id: 'fisica-movimento-relativo', nome: 'Movimento relativo', temas: ['Movimento relativo'] },
-    { id: 'fisica-graficos-do-movimento', nome: 'Gráficos do movimento', temas: ['Gráficos do movimento'] },
-    { id: 'fisica-queda-livre', nome: 'Queda livre', temas: ['Queda livre'] },
-    { id: 'fisica-lancamentos', nome: 'Lançamentos', temas: ['Lançamentos'] },
-    { id: 'fisica-movimento-circular', nome: 'Movimento circular', temas: ['Movimento circular'] },
+] }];
+const TAXONOMIA_ETC = [{ id: 'etic-root', nome: 'Ética e Cidadania · fichas (Revisão de Concursos)', filhos: [
+  { id: 'etic-cap01', nome: '1. Fundamentos de ética, moral e cidadania', filhos: [
+    { id: 'etic-001', nome: 'Ética e moral: conceitos e diferenças', codigo: 'ETIC-001', imagens: ['imagens/etica/ETIC-001.jpg'] },
+    { id: 'etic-002', nome: 'Normas morais e consciência moral', codigo: 'ETIC-002', imagens: ['imagens/etica/ETIC-002.jpg'] },
+    { id: 'etic-003', nome: 'Autonomia, responsabilidade e decisão ética', codigo: 'ETIC-003', imagens: ['imagens/etica/ETIC-003.jpg'] },
+    { id: 'etic-004', nome: 'Princípios e valores: distinção e relação', codigo: 'ETIC-004', imagens: ['imagens/etica/ETIC-004.jpg'] },
+    { id: 'etic-005', nome: 'Interesse público e bem comum', codigo: 'ETIC-005', imagens: ['imagens/etica/ETIC-005.jpg'] },
+    { id: 'etic-006', nome: 'Honestidade, integridade, imparcialidade e responsabilidade', codigo: 'ETIC-006', imagens: ['imagens/etica/ETIC-006.jpg'] },
+    { id: 'etic-007', nome: 'Cidadania: direitos, deveres e participação', codigo: 'ETIC-007', imagens: ['imagens/etica/ETIC-007.jpg'] },
+    { id: 'etic-008', nome: 'Ética, democracia e controle social', codigo: 'ETIC-008', imagens: ['imagens/etica/ETIC-008.jpg'] },
   ] },
-  { id: 'fisica-dinamica-grp', nome: 'Dinâmica', filhos: [
-    { id: 'fisica-leis-de-newton', nome: 'Leis de Newton', temas: ['Leis de Newton'] },
-    { id: 'fisica-atrito', nome: 'Atrito', temas: ['Atrito'] },
-    { id: 'fisica-atrito-e-plano-inclinado', nome: 'Atrito e plano inclinado', temas: ['Atrito e plano inclinado'] },
+  { id: 'etic-cap02', nome: '2. Ética, função pública e integridade', filhos: [
+    { id: 'etic-009', nome: 'Ética e função pública', codigo: 'ETIC-009', imagens: ['imagens/etica/ETIC-009.jpg'] },
+    { id: 'etic-010', nome: 'Integridade pública: prevenção, detecção e resposta', codigo: 'ETIC-010', imagens: ['imagens/etica/ETIC-010.jpg'] },
+    { id: 'etic-011', nome: 'Princípio da moralidade administrativa — art. 37 da Constituição', codigo: 'ETIC-011', imagens: ['imagens/etica/ETIC-011.jpg'] },
+    { id: 'etic-012', nome: 'Dever de conduta compatível com a moralidade administrativa — Lei nº 8.112/1990', codigo: 'ETIC-012', imagens: ['imagens/etica/ETIC-012.jpg'] },
   ] },
-  { id: 'fisica-quantidade-de-movimento-e-energia-grp', nome: 'Quantidade de movimento e energia', filhos: [
-    { id: 'fisica-quantidade-de-movimento', nome: 'Quantidade de movimento', temas: ['Quantidade de movimento'] },
-    { id: 'fisica-colisoes', nome: 'Colisões', temas: ['Colisões'] },
-    { id: 'fisica-energia', nome: 'Energia', temas: ['Energia'] },
-    { id: 'fisica-trabalho-e-potencia', nome: 'Trabalho e potência', temas: ['Trabalho e potência'] },
+  { id: 'etic-cap03', nome: '3. Política de governança pública', filhos: [
+    { id: 'etic-013', nome: 'Governança pública: conceito e finalidade', codigo: 'ETIC-013', imagens: ['imagens/etica/ETIC-013.jpg'] },
+    { id: 'etic-014', nome: 'Princípios da governança pública', codigo: 'ETIC-014', imagens: ['imagens/etica/ETIC-014.jpg'] },
+    { id: 'etic-015', nome: 'Diretrizes da governança pública', codigo: 'ETIC-015', imagens: ['imagens/etica/ETIC-015.jpg'] },
+    { id: 'etic-016', nome: 'Mecanismo de governança: liderança', codigo: 'ETIC-016', imagens: ['imagens/etica/ETIC-016.jpg'] },
+    { id: 'etic-017', nome: 'Mecanismo de governança: estratégia', codigo: 'ETIC-017', imagens: ['imagens/etica/ETIC-017.jpg'] },
+    { id: 'etic-018', nome: 'Mecanismo de governança: controle e gestão de riscos', codigo: 'ETIC-018', imagens: ['imagens/etica/ETIC-018.jpg'] },
   ] },
-];
-const TAXONOMIA_GEO = [
-  { id: 'geopolitica-territorio-e-natureza-grp', nome: 'Território e natureza', filhos: [
-    { id: 'geopolitica-clima-e-relevo', nome: 'Clima e relevo', temas: ['Clima e relevo'] },
-    { id: 'geopolitica-biomas-e-meio-ambiente', nome: 'Biomas e meio ambiente', temas: ['Biomas e meio ambiente'] },
-    { id: 'geopolitica-recursos-hidricos', nome: 'Recursos hídricos', temas: ['Recursos hídricos'] },
-    { id: 'geopolitica-regionalizacao', nome: 'Regionalização', temas: ['Regionalização'] },
+  { id: 'etic-cap04', nome: '4. Código de Ética do Servidor', filhos: [
+    { id: 'etic-019', nome: 'Regras deontológicas e primado da ética', codigo: 'ETIC-019', imagens: ['imagens/etica/ETIC-019.jpg'] },
+    { id: 'etic-020', nome: 'Dignidade, decoro, zelo, eficácia e consciência moral', codigo: 'ETIC-020', imagens: ['imagens/etica/ETIC-020.jpg'] },
+    { id: 'etic-021', nome: 'Honestidade além da legalidade', codigo: 'ETIC-021', imagens: ['imagens/etica/ETIC-021.jpg'] },
+    { id: 'etic-022', nome: 'Remuneração pública e dimensão social do trabalho', codigo: 'ETIC-022', imagens: ['imagens/etica/ETIC-022.jpg'] },
+    { id: 'etic-023', nome: 'Vida funcional e vida privada do servidor', codigo: 'ETIC-023', imagens: ['imagens/etica/ETIC-023.jpg'] },
+    { id: 'etic-024', nome: 'Publicidade, sigilo e compromisso ético', codigo: 'ETIC-024', imagens: ['imagens/etica/ETIC-024.jpg'] },
+    { id: 'etic-025', nome: 'Atrasos, filas, dano moral e cuidado com o usuário', codigo: 'ETIC-025', imagens: ['imagens/etica/ETIC-025.jpg'] },
+    { id: 'etic-026', nome: 'Principais deveres fundamentais do servidor público', codigo: 'ETIC-026', imagens: ['imagens/etica/ETIC-026.jpg'] },
+    { id: 'etic-027', nome: 'Vedações éticas ao servidor público', codigo: 'ETIC-027', imagens: ['imagens/etica/ETIC-027.jpg'] },
   ] },
-  { id: 'geopolitica-populacao-e-economia-grp', nome: 'População e economia', filhos: [
-    { id: 'geopolitica-populacao', nome: 'População', temas: ['População'] },
-    { id: 'geopolitica-urbanizacao', nome: 'Urbanização', temas: ['Urbanização'] },
-    { id: 'geopolitica-rede-urbana', nome: 'Rede urbana', temas: ['Rede urbana'] },
-    { id: 'geopolitica-agropecuaria', nome: 'Agropecuária', temas: ['Agropecuária'] },
-    { id: 'geopolitica-energia', nome: 'Energia', temas: ['Energia'] },
+  { id: 'etic-cap05', nome: '5. Sistema de Gestão da Ética', filhos: [
+    { id: 'etic-028', nome: 'Sistema de Gestão da Ética: finalidade e composição', codigo: 'ETIC-028', imagens: ['imagens/etica/ETIC-028.jpg'] },
+    { id: 'etic-029', nome: 'Rede de Ética: composição, objetivo e funcionamento', codigo: 'ETIC-029', imagens: ['imagens/etica/ETIC-029.jpg'] },
+    { id: 'etic-030', nome: 'Comissão de Ética Pública: composição e mandato', codigo: 'ETIC-030', imagens: ['imagens/etica/ETIC-030.jpg'] },
+    { id: 'etic-031', nome: 'Comissões de Ética nos órgãos e entidades', codigo: 'ETIC-031', imagens: ['imagens/etica/ETIC-031.jpg'] },
+    { id: 'etic-032', nome: 'Competências da CEP e das Comissões de Ética', codigo: 'ETIC-032', imagens: ['imagens/etica/ETIC-032.jpg'] },
+    { id: 'etic-033', nome: 'Processo ético, garantias, censura e encaminhamentos', codigo: 'ETIC-033', imagens: ['imagens/etica/ETIC-033.jpg'] },
   ] },
-  { id: 'geopolitica-transportes-e-fronteiras-grp', nome: 'Transportes e fronteiras', filhos: [
-    { id: 'geopolitica-transportes', nome: 'Transportes', temas: ['Transportes'] },
-    { id: 'geopolitica-rodovias-federais', nome: 'Rodovias federais', temas: ['Rodovias federais'] },
-    { id: 'geopolitica-fronteiras', nome: 'Fronteiras', temas: ['Fronteiras'] },
+  { id: 'etic-cap06', nome: '6. Alta Administração Federal', filhos: [
+    { id: 'etic-034', nome: 'Código de Conduta da Alta Administração: finalidade e alcance', codigo: 'ETIC-034', imagens: ['imagens/etica/ETIC-034.jpg'] },
+    { id: 'etic-035', nome: 'Padrões de conduta da alta administração', codigo: 'ETIC-035', imagens: ['imagens/etica/ETIC-035.jpg'] },
   ] },
-  { id: 'geopolitica-geopolitica-mundial-grp', nome: 'Geopolítica mundial', filhos: [
-    { id: 'geopolitica-geopolitica-mundial', nome: 'Geopolítica mundial', temas: ['Geopolítica mundial'] },
-    { id: 'geopolitica-blocos-e-globalizacao', nome: 'Blocos e globalização', temas: ['Blocos e globalização'] },
+  { id: 'etic-cap07', nome: '7. Transparência, acesso à informação e cidadania', filhos: [
+    { id: 'etic-036', nome: 'Transparência ativa', codigo: 'ETIC-036', imagens: ['imagens/etica/ETIC-036.jpg'] },
+    { id: 'etic-037', nome: 'Direito de acesso à informação e diretrizes da LAI', codigo: 'ETIC-037', imagens: ['imagens/etica/ETIC-037.jpg'] },
+    { id: 'etic-038', nome: 'Pedido de acesso, procedimento e prazos', codigo: 'ETIC-038', imagens: ['imagens/etica/ETIC-038.jpg'] },
+    { id: 'etic-039', nome: 'Restrições de acesso, classificação e informações pessoais', codigo: 'ETIC-039', imagens: ['imagens/etica/ETIC-039.jpg'] },
+    { id: 'etic-040', nome: 'Transparência, participação democrática e controle social', codigo: 'ETIC-040', imagens: ['imagens/etica/ETIC-040.jpg'] },
   ] },
-];
-const TAXONOMIA_INFO = [
-  { id: 'informatica-conceitos-basicos-e-aplicativos-grp', nome: 'Conceitos básicos e aplicativos', filhos: [
-    { id: 'informatica-sistema-operacional', nome: 'Sistema operacional', temas: ['Sistema operacional'] },
-    { id: 'informatica-editores-de-texto', nome: 'Editores de texto', temas: ['Editores de texto'] },
-    { id: 'informatica-planilhas', nome: 'Planilhas', temas: ['Planilhas'] },
+  { id: 'etic-cap08', nome: '8. Conflito de interesses e nepotismo', filhos: [
+    { id: 'etic-041', nome: 'Conflito de interesses e informação privilegiada', codigo: 'ETIC-041', imagens: ['imagens/etica/ETIC-041.jpg'] },
+    { id: 'etic-042', nome: 'Conflito de interesses durante o exercício do cargo', codigo: 'ETIC-042', imagens: ['imagens/etica/ETIC-042.jpg'] },
+    { id: 'etic-043', nome: 'Conflito de interesses após o exercício do cargo', codigo: 'ETIC-043', imagens: ['imagens/etica/ETIC-043.jpg'] },
+    { id: 'etic-044', nome: 'Nepotismo: alcance e vedações', codigo: 'ETIC-044', imagens: ['imagens/etica/ETIC-044.jpg'] },
+    { id: 'etic-045', nome: 'Nepotismo: exceções, prevenção e apuração', codigo: 'ETIC-045', imagens: ['imagens/etica/ETIC-045.jpg'] },
   ] },
-  { id: 'informatica-internet-e-redes-grp', nome: 'Internet e redes', filhos: [
-    { id: 'informatica-internet-e-navegadores', nome: 'Internet e navegadores', temas: ['Internet e navegadores'] },
-    { id: 'informatica-redes', nome: 'Redes', temas: ['Redes'] },
-    { id: 'informatica-busca-na-internet', nome: 'Busca na internet', temas: ['Busca na internet'] },
-    { id: 'informatica-correio-eletronico', nome: 'Correio eletrônico', temas: ['Correio eletrônico'] },
+] }];
+const TAXONOMIA_FIS2 = [{ id: 'fis-root', nome: 'Física · fichas (Revisão de Concursos)', filhos: [
+  { id: 'fis-cap01', nome: '1. Fundamentos e cinemática', filhos: [
+    { id: 'fis-001', nome: 'Sistema Internacional, unidades e conversões', codigo: 'FIS-001', imagens: ['imagens/fisica/FIS-001.jpg'] },
+    { id: 'fis-002', nome: 'Grandezas escalares e vetoriais', codigo: 'FIS-002', imagens: ['imagens/fisica/FIS-002.jpg'] },
+    { id: 'fis-003', nome: 'Vetores: decomposição, soma e resultante', codigo: 'FIS-003', imagens: ['imagens/fisica/FIS-003.jpg'] },
+    { id: 'fis-004', nome: 'Referencial, trajetória, posição, distância e deslocamento', codigo: 'FIS-004', imagens: ['imagens/fisica/FIS-004.jpg'] },
+    { id: 'fis-005', nome: 'Velocidade escalar média e instantânea', codigo: 'FIS-005', imagens: ['imagens/fisica/FIS-005.jpg'] },
+    { id: 'fis-006', nome: 'Aceleração escalar média e instantânea', codigo: 'FIS-006', imagens: ['imagens/fisica/FIS-006.jpg'] },
+    { id: 'fis-007', nome: 'Gráficos da cinemática: posição, velocidade e aceleração', codigo: 'FIS-007', imagens: ['imagens/fisica/FIS-007.jpg'] },
+    { id: 'fis-008', nome: 'Movimento retilíneo uniforme', codigo: 'FIS-008', imagens: ['imagens/fisica/FIS-008.jpg'] },
+    { id: 'fis-009', nome: 'Encontros e ultrapassagens no MRU', codigo: 'FIS-009', imagens: ['imagens/fisica/FIS-009.jpg'] },
+    { id: 'fis-010', nome: 'Movimento relativo', codigo: 'FIS-010', imagens: ['imagens/fisica/FIS-010.jpg'] },
+    { id: 'fis-011', nome: 'MUV: função da velocidade', codigo: 'FIS-011', imagens: ['imagens/fisica/FIS-011.jpg'] },
+    { id: 'fis-012', nome: 'MUV: função da posição', codigo: 'FIS-012', imagens: ['imagens/fisica/FIS-012.jpg'] },
+    { id: 'fis-013', nome: 'Equação de Torricelli', codigo: 'FIS-013', imagens: ['imagens/fisica/FIS-013.jpg'] },
+    { id: 'fis-014', nome: 'Gráficos do MUV', codigo: 'FIS-014', imagens: ['imagens/fisica/FIS-014.jpg'] },
+    { id: 'fis-015', nome: 'Queda livre', codigo: 'FIS-015', imagens: ['imagens/fisica/FIS-015.jpg'] },
+    { id: 'fis-016', nome: 'Lançamento vertical', codigo: 'FIS-016', imagens: ['imagens/fisica/FIS-016.jpg'] },
+    { id: 'fis-017', nome: 'Lançamento horizontal', codigo: 'FIS-017', imagens: ['imagens/fisica/FIS-017.jpg'] },
+    { id: 'fis-018', nome: 'Lançamento oblíquo', codigo: 'FIS-018', imagens: ['imagens/fisica/FIS-018.jpg'] },
+    { id: 'fis-019', nome: 'Posição, velocidade e aceleração vetoriais', codigo: 'FIS-019', imagens: ['imagens/fisica/FIS-019.jpg'] },
+    { id: 'fis-020', nome: 'Distâncias de reação, frenagem e parada', codigo: 'FIS-020', imagens: ['imagens/fisica/FIS-020.jpg'] },
   ] },
-  { id: 'informatica-seguranca-da-informacao-grp', nome: 'Segurança da informação', filhos: [
-    { id: 'informatica-seguranca-da-informacao', nome: 'Segurança da informação', temas: ['Segurança da informação'] },
-    { id: 'informatica-malwares', nome: 'Malwares', temas: ['Malwares'] },
-    { id: 'informatica-backup', nome: 'Backup', temas: ['Backup'] },
-    { id: 'informatica-criptografia', nome: 'Criptografia', temas: ['Criptografia'] },
+  { id: 'fis-cap02', nome: '2. Movimento circular', filhos: [
+    { id: 'fis-021', nome: 'Posição e deslocamento angular', codigo: 'FIS-021', imagens: ['imagens/fisica/FIS-021.jpg'] },
+    { id: 'fis-022', nome: 'Velocidade e aceleração angulares', codigo: 'FIS-022', imagens: ['imagens/fisica/FIS-022.jpg'] },
+    { id: 'fis-023', nome: 'Período e frequência', codigo: 'FIS-023', imagens: ['imagens/fisica/FIS-023.jpg'] },
+    { id: 'fis-024', nome: 'Relações entre grandezas lineares e angulares', codigo: 'FIS-024', imagens: ['imagens/fisica/FIS-024.jpg'] },
+    { id: 'fis-025', nome: 'Movimento circular uniforme', codigo: 'FIS-025', imagens: ['imagens/fisica/FIS-025.jpg'] },
+    { id: 'fis-026', nome: 'Aceleração centrípeta', codigo: 'FIS-026', imagens: ['imagens/fisica/FIS-026.jpg'] },
+    { id: 'fis-027', nome: 'Força centrípeta e curvas', codigo: 'FIS-027', imagens: ['imagens/fisica/FIS-027.jpg'] },
+    { id: 'fis-028', nome: 'Transmissão circular por polias e engrenagens', codigo: 'FIS-028', imagens: ['imagens/fisica/FIS-028.jpg'] },
   ] },
-  { id: 'informatica-nuvem-e-dados-grp', nome: 'Nuvem e dados', filhos: [
-    { id: 'informatica-computacao-em-nuvem', nome: 'Computação em nuvem', temas: ['Computação em nuvem'] },
-    { id: 'informatica-banco-de-dados', nome: 'Banco de dados', temas: ['Banco de dados'] },
-    { id: 'informatica-big-data-e-inteligencia-artificial', nome: 'Big data e inteligência artificial', temas: ['Big data e inteligência artificial'] },
-    { id: 'informatica-tecnologias-emergentes', nome: 'Tecnologias emergentes', temas: ['Tecnologias emergentes'] },
+  { id: 'fis-cap03', nome: '3. Leis de Newton e aplicações', filhos: [
+    { id: 'fis-029', nome: 'Primeira Lei de Newton: inércia', codigo: 'FIS-029', imagens: ['imagens/fisica/FIS-029.jpg'] },
+    { id: 'fis-030', nome: 'Segunda Lei de Newton: força resultante', codigo: 'FIS-030', imagens: ['imagens/fisica/FIS-030.jpg'] },
+    { id: 'fis-031', nome: 'Terceira Lei de Newton: ação e reação', codigo: 'FIS-031', imagens: ['imagens/fisica/FIS-031.jpg'] },
+    { id: 'fis-032', nome: 'Diagrama de corpo livre', codigo: 'FIS-032', imagens: ['imagens/fisica/FIS-032.jpg'] },
+    { id: 'fis-033', nome: 'Massa e força peso', codigo: 'FIS-033', imagens: ['imagens/fisica/FIS-033.jpg'] },
+    { id: 'fis-034', nome: 'Força normal', codigo: 'FIS-034', imagens: ['imagens/fisica/FIS-034.jpg'] },
+    { id: 'fis-035', nome: 'Força de tração', codigo: 'FIS-035', imagens: ['imagens/fisica/FIS-035.jpg'] },
+    { id: 'fis-036', nome: 'Atrito estático e cinético', codigo: 'FIS-036', imagens: ['imagens/fisica/FIS-036.jpg'] },
+    { id: 'fis-037', nome: 'Plano inclinado sem atrito', codigo: 'FIS-037', imagens: ['imagens/fisica/FIS-037.jpg'] },
+    { id: 'fis-038', nome: 'Plano inclinado com atrito', codigo: 'FIS-038', imagens: ['imagens/fisica/FIS-038.jpg'] },
+    { id: 'fis-039', nome: 'Blocos interligados e polias', codigo: 'FIS-039', imagens: ['imagens/fisica/FIS-039.jpg'] },
+    { id: 'fis-040', nome: 'Peso aparente e elevadores', codigo: 'FIS-040', imagens: ['imagens/fisica/FIS-040.jpg'] },
   ] },
-];
-const TAXONOMIA_ING = [
-  { id: 'ingles-compreensao-de-texto-grp', nome: 'Compreensão de texto', filhos: [
-    { id: 'ingles-compreensao-de-texto-sub-grp', nome: 'Compreensão de texto', filhos: [
-      { id: 'ingles-ct-radares', nome: 'Radares de velocidade', temas: ['Compreensão de texto: radares de velocidade'] },
-      { id: 'ingles-ct-fiscalizacao-cargas', nome: 'Fiscalização de cargas na fronteira', temas: ['Compreensão de texto: fiscalização de cargas na fronteira'] },
-      { id: 'ingles-ct-fadiga-caminhoneiros', nome: 'Fadiga em motoristas profissionais', temas: ['Compreensão de texto: fadiga em motoristas profissionais'] },
-      { id: 'ingles-ct-baterias-incendio', nome: 'Incêndio em baterias de veículos elétricos', temas: ['Compreensão de texto: incêndio em baterias de veículos elétricos'] },
-      { id: 'ingles-ct-mortes-transito', nome: 'Mortes no trânsito no mundo', temas: ['Compreensão de texto: mortes no trânsito no mundo'] },
-      { id: 'ingles-ct-campanhas-alcool', nome: 'Campanhas contra álcool ao volante', temas: ['Compreensão de texto: campanhas contra álcool ao volante'] },
-      { id: 'ingles-ct-pneus-eletricos', nome: 'Carros elétricos e desgaste de pneus', temas: ['Compreensão de texto: carros elétricos e desgaste de pneus'] },
-      { id: 'ingles-ct-drones', nome: 'Drones na polícia rodoviária', temas: ['Compreensão de texto: drones na polícia rodoviária'] },
-      { id: 'ingles-ct-fadiga-tecnologia', nome: 'Fadiga ao volante e tecnologia', temas: ['Compreensão de texto: fadiga ao volante e tecnologia'] },
-      { id: 'ingles-ct-contrabando', nome: 'Estratégias de contrabando na fronteira', temas: ['Compreensão de texto: estratégias de contrabando na fronteira'] },
-    ] },
-    { id: 'ingles-tipologia-textual', nome: 'Tipologia textual', temas: ['Tipologia textual'] },
-    { id: 'ingles-vocabulario', nome: 'Vocabulário', temas: ['Vocabulário'] },
+  { id: 'fis-cap04', nome: '4. Trabalho, potência e energia', filhos: [
+    { id: 'fis-041', nome: 'Trabalho de uma força constante', codigo: 'FIS-041', imagens: ['imagens/fisica/FIS-041.jpg'] },
+    { id: 'fis-042', nome: 'Sinal do trabalho e ângulo entre força e deslocamento', codigo: 'FIS-042', imagens: ['imagens/fisica/FIS-042.jpg'] },
+    { id: 'fis-043', nome: 'Trabalho de força variável e área no gráfico', codigo: 'FIS-043', imagens: ['imagens/fisica/FIS-043.jpg'] },
+    { id: 'fis-044', nome: 'Trabalho da força peso', codigo: 'FIS-044', imagens: ['imagens/fisica/FIS-044.jpg'] },
+    { id: 'fis-045', nome: 'Trabalho da força de atrito', codigo: 'FIS-045', imagens: ['imagens/fisica/FIS-045.jpg'] },
+    { id: 'fis-046', nome: 'Trabalho da força elástica', codigo: 'FIS-046', imagens: ['imagens/fisica/FIS-046.jpg'] },
+    { id: 'fis-047', nome: 'Teorema trabalho–energia cinética', codigo: 'FIS-047', imagens: ['imagens/fisica/FIS-047.jpg'] },
+    { id: 'fis-048', nome: 'Energia cinética', codigo: 'FIS-048', imagens: ['imagens/fisica/FIS-048.jpg'] },
+    { id: 'fis-049', nome: 'Energia potencial gravitacional', codigo: 'FIS-049', imagens: ['imagens/fisica/FIS-049.jpg'] },
+    { id: 'fis-050', nome: 'Energia potencial elástica', codigo: 'FIS-050', imagens: ['imagens/fisica/FIS-050.jpg'] },
+    { id: 'fis-051', nome: 'Energia mecânica', codigo: 'FIS-051', imagens: ['imagens/fisica/FIS-051.jpg'] },
+    { id: 'fis-052', nome: 'Conservação da energia mecânica', codigo: 'FIS-052', imagens: ['imagens/fisica/FIS-052.jpg'] },
+    { id: 'fis-053', nome: 'Forças não conservativas e transformações de energia', codigo: 'FIS-053', imagens: ['imagens/fisica/FIS-053.jpg'] },
+    { id: 'fis-054', nome: 'Potência média e instantânea', codigo: 'FIS-054', imagens: ['imagens/fisica/FIS-054.jpg'] },
+    { id: 'fis-055', nome: 'Rendimento e potência em veículos', codigo: 'FIS-055', imagens: ['imagens/fisica/FIS-055.jpg'] },
   ] },
-  { id: 'ingles-gramatica-e-coesao-grp', nome: 'Gramática e coesão', filhos: [
-    { id: 'ingles-gramatica', nome: 'Gramática', temas: ['Gramática'] },
-    { id: 'ingles-conectivos', nome: 'Conectivos', temas: ['Conectivos'] },
-    { id: 'ingles-referencia-pronominal', nome: 'Referência pronominal', temas: ['Referência pronominal'] },
+  { id: 'fis-cap05', nome: '5. Quantidade de movimento, impulso e colisões', filhos: [
+    { id: 'fis-056', nome: 'Quantidade de movimento', codigo: 'FIS-056', imagens: ['imagens/fisica/FIS-056.jpg'] },
+    { id: 'fis-057', nome: 'Impulso de uma força', codigo: 'FIS-057', imagens: ['imagens/fisica/FIS-057.jpg'] },
+    { id: 'fis-058', nome: 'Teorema do impulso e da quantidade de movimento', codigo: 'FIS-058', imagens: ['imagens/fisica/FIS-058.jpg'] },
+    { id: 'fis-059', nome: 'Impulso e área no gráfico força × tempo', codigo: 'FIS-059', imagens: ['imagens/fisica/FIS-059.jpg'] },
+    { id: 'fis-060', nome: 'Conservação da quantidade de movimento', codigo: 'FIS-060', imagens: ['imagens/fisica/FIS-060.jpg'] },
+    { id: 'fis-061', nome: 'Sistemas isolados e impulso externo', codigo: 'FIS-061', imagens: ['imagens/fisica/FIS-061.jpg'] },
+    { id: 'fis-062', nome: 'Recuo e explosões', codigo: 'FIS-062', imagens: ['imagens/fisica/FIS-062.jpg'] },
+    { id: 'fis-063', nome: 'Classificação das colisões', codigo: 'FIS-063', imagens: ['imagens/fisica/FIS-063.jpg'] },
+    { id: 'fis-064', nome: 'Colisões unidimensionais e coeficiente de restituição', codigo: 'FIS-064', imagens: ['imagens/fisica/FIS-064.jpg'] },
+    { id: 'fis-065', nome: 'Colisões bidimensionais e aplicações no trânsito', codigo: 'FIS-065', imagens: ['imagens/fisica/FIS-065.jpg'] },
   ] },
-];
+] }];
+const TAXONOMIA_GEO2 = [{ id: 'geo-root', nome: 'Geopolítica · fichas (Revisão de Concursos)', filhos: [
+  { id: 'geo-cap01', nome: '1. Brasil político, nação e território', filhos: [
+    { id: 'geo-001', nome: 'Nação, Estado, território e soberania', codigo: 'GEO-001', imagens: ['imagens/geopolitica/GEO-001.jpg'] },
+    { id: 'geo-002', nome: 'Fronteiras, limites e faixa de fronteira do Brasil', codigo: 'GEO-002', imagens: ['imagens/geopolitica/GEO-002.jpg'] },
+    { id: 'geo-003', nome: 'Formação territorial do Brasil', codigo: 'GEO-003', imagens: ['imagens/geopolitica/GEO-003.jpg'] },
+    { id: 'geo-004', nome: 'Posição geográfica, dimensões e pontos extremos do Brasil', codigo: 'GEO-004', imagens: ['imagens/geopolitica/GEO-004.jpg'] },
+    { id: 'geo-005', nome: 'Organização político-administrativa do Estado brasileiro', codigo: 'GEO-005', imagens: ['imagens/geopolitica/GEO-005.jpg'] },
+    { id: 'geo-006', nome: 'Regionalização do Brasil: regiões do IBGE e complexos regionais', codigo: 'GEO-006', imagens: ['imagens/geopolitica/GEO-006.jpg'] },
+  ] },
+  { id: 'geo-cap02', nome: '2. Divisão inter-regional do trabalho e da produção', filhos: [
+    { id: 'geo-007', nome: 'Divisão territorial do trabalho no Brasil', codigo: 'GEO-007', imagens: ['imagens/geopolitica/GEO-007.jpg'] },
+    { id: 'geo-008', nome: 'Concentração econômica e industrial no Sudeste', codigo: 'GEO-008', imagens: ['imagens/geopolitica/GEO-008.jpg'] },
+    { id: 'geo-009', nome: 'Desconcentração industrial e interiorização da produção', codigo: 'GEO-009', imagens: ['imagens/geopolitica/GEO-009.jpg'] },
+    { id: 'geo-010', nome: 'Especializações produtivas e desigualdades regionais', codigo: 'GEO-010', imagens: ['imagens/geopolitica/GEO-010.jpg'] },
+  ] },
+  { id: 'geo-cap03', nome: '3. Estrutura urbana e metrópoles', filhos: [
+    { id: 'geo-011', nome: 'Urbanização brasileira: processo e características', codigo: 'GEO-011', imagens: ['imagens/geopolitica/GEO-011.jpg'] },
+    { id: 'geo-012', nome: 'Rede urbana e hierarquia das cidades', codigo: 'GEO-012', imagens: ['imagens/geopolitica/GEO-012.jpg'] },
+    { id: 'geo-013', nome: 'Metropolização e regiões metropolitanas', codigo: 'GEO-013', imagens: ['imagens/geopolitica/GEO-013.jpg'] },
+    { id: 'geo-014', nome: 'Conurbação e aglomerações urbanas', codigo: 'GEO-014', imagens: ['imagens/geopolitica/GEO-014.jpg'] },
+    { id: 'geo-015', nome: 'Segregação socioespacial e problemas urbanos', codigo: 'GEO-015', imagens: ['imagens/geopolitica/GEO-015.jpg'] },
+  ] },
+  { id: 'geo-cap04', nome: '4. População e migrações internas', filhos: [
+    { id: 'geo-016', nome: 'Distribuição espacial e densidade da população brasileira', codigo: 'GEO-016', imagens: ['imagens/geopolitica/GEO-016.jpg'] },
+    { id: 'geo-017', nome: 'Transição demográfica e envelhecimento populacional', codigo: 'GEO-017', imagens: ['imagens/geopolitica/GEO-017.jpg'] },
+    { id: 'geo-018', nome: 'Migrações internas históricas no Brasil', codigo: 'GEO-018', imagens: ['imagens/geopolitica/GEO-018.jpg'] },
+    { id: 'geo-019', nome: 'Migrações contemporâneas, retorno e novos destinos', codigo: 'GEO-019', imagens: ['imagens/geopolitica/GEO-019.jpg'] },
+    { id: 'geo-020', nome: 'Migrações pendulares, sazonais e de fronteira', codigo: 'GEO-020', imagens: ['imagens/geopolitica/GEO-020.jpg'] },
+  ] },
+  { id: 'geo-cap05', nome: '5. Estrutura fundiária e espaço rural', filhos: [
+    { id: 'geo-021', nome: 'Formação e evolução da estrutura fundiária brasileira', codigo: 'GEO-021', imagens: ['imagens/geopolitica/GEO-021.jpg'] },
+    { id: 'geo-022', nome: 'Concentração fundiária, latifúndio e minifúndio', codigo: 'GEO-022', imagens: ['imagens/geopolitica/GEO-022.jpg'] },
+    { id: 'geo-023', nome: 'Modernização agrícola e agronegócio', codigo: 'GEO-023', imagens: ['imagens/geopolitica/GEO-023.jpg'] },
+    { id: 'geo-024', nome: 'Fronteira agrícola e expansão territorial da produção', codigo: 'GEO-024', imagens: ['imagens/geopolitica/GEO-024.jpg'] },
+    { id: 'geo-025', nome: 'Êxodo rural, conflitos e problemas demográficos no campo', codigo: 'GEO-025', imagens: ['imagens/geopolitica/GEO-025.jpg'] },
+  ] },
+  { id: 'geo-cap06', nome: '6. Integração entre indústria, cidade e agricultura', filhos: [
+    { id: 'geo-026', nome: 'Industrialização e urbanização no Brasil', codigo: 'GEO-026', imagens: ['imagens/geopolitica/GEO-026.jpg'] },
+    { id: 'geo-027', nome: 'Complexos agroindustriais', codigo: 'GEO-027', imagens: ['imagens/geopolitica/GEO-027.jpg'] },
+    { id: 'geo-028', nome: 'Relações campo-cidade e cadeias produtivas', codigo: 'GEO-028', imagens: ['imagens/geopolitica/GEO-028.jpg'] },
+    { id: 'geo-029', nome: 'Fluxos produtivos e integração territorial da economia', codigo: 'GEO-029', imagens: ['imagens/geopolitica/GEO-029.jpg'] },
+  ] },
+  { id: 'geo-cap07', nome: '7. Rede de transportes e infraestrutura', filhos: [
+    { id: 'geo-030', nome: 'Matriz de transportes brasileira e intermodalidade', codigo: 'GEO-030', imagens: ['imagens/geopolitica/GEO-030.jpg'] },
+    { id: 'geo-031', nome: 'Modal rodoviário e rede federal de rodovias', codigo: 'GEO-031', imagens: ['imagens/geopolitica/GEO-031.jpg'] },
+    { id: 'geo-032', nome: 'Modal ferroviário e corredores de carga', codigo: 'GEO-032', imagens: ['imagens/geopolitica/GEO-032.jpg'] },
+    { id: 'geo-033', nome: 'Hidrovias, portos e cabotagem', codigo: 'GEO-033', imagens: ['imagens/geopolitica/GEO-033.jpg'] },
+    { id: 'geo-034', nome: 'Transporte aéreo, dutoviário e infraestrutura logística', codigo: 'GEO-034', imagens: ['imagens/geopolitica/GEO-034.jpg'] },
+  ] },
+  { id: 'geo-cap08', nome: '8. Internacionalização da economia e cultura', filhos: [
+    { id: 'geo-035', nome: 'Integração do Brasil à internacionalização da economia', codigo: 'GEO-035', imagens: ['imagens/geopolitica/GEO-035.jpg'] },
+    { id: 'geo-036', nome: 'Comércio exterior, commodities e cadeias globais de valor', codigo: 'GEO-036', imagens: ['imagens/geopolitica/GEO-036.jpg'] },
+    { id: 'geo-037', nome: 'Cultura, território, urbanização e cultura de massas', codigo: 'GEO-037', imagens: ['imagens/geopolitica/GEO-037.jpg'] },
+  ] },
+  { id: 'geo-cap09', nome: '9. Geografia e gestão ambiental', filhos: [
+    { id: 'geo-038', nome: 'Política e gestão ambiental no Brasil', codigo: 'GEO-038', imagens: ['imagens/geopolitica/GEO-038.jpg'] },
+    { id: 'geo-039', nome: 'Bioma, domínio morfoclimático e ecossistema', codigo: 'GEO-039', imagens: ['imagens/geopolitica/GEO-039.jpg'] },
+    { id: 'geo-040', nome: 'Bioma Amazônia', codigo: 'GEO-040', imagens: ['imagens/geopolitica/GEO-040.jpg'] },
+    { id: 'geo-041', nome: 'Bioma Cerrado', codigo: 'GEO-041', imagens: ['imagens/geopolitica/GEO-041.jpg'] },
+    { id: 'geo-042', nome: 'Bioma Caatinga', codigo: 'GEO-042', imagens: ['imagens/geopolitica/GEO-042.jpg'] },
+    { id: 'geo-043', nome: 'Bioma Mata Atlântica', codigo: 'GEO-043', imagens: ['imagens/geopolitica/GEO-043.jpg'] },
+    { id: 'geo-044', nome: 'Bioma Pantanal', codigo: 'GEO-044', imagens: ['imagens/geopolitica/GEO-044.jpg'] },
+    { id: 'geo-045', nome: 'Bioma Pampa', codigo: 'GEO-045', imagens: ['imagens/geopolitica/GEO-045.jpg'] },
+  ] },
+] }];
+const TAXONOMIA_INF2 = [{ id: 'inf-root', nome: 'Informática · fichas (Revisão de Concursos)', filhos: [
+  { id: 'inf-cap01', nome: '1. Internet e intranet', filhos: [
+    { id: 'inf-001', nome: 'Internet: conceito e serviços', codigo: 'INF-001', imagens: ['imagens/informatica/INF-001.jpg'] },
+    { id: 'inf-002', nome: 'Intranet e extranet', codigo: 'INF-002', imagens: ['imagens/informatica/INF-002.jpg'] },
+    { id: 'inf-003', nome: 'Internet e World Wide Web', codigo: 'INF-003', imagens: ['imagens/informatica/INF-003.jpg'] },
+    { id: 'inf-004', nome: 'Modelo cliente-servidor', codigo: 'INF-004', imagens: ['imagens/informatica/INF-004.jpg'] },
+    { id: 'inf-005', nome: 'URL e seus componentes', codigo: 'INF-005', imagens: ['imagens/informatica/INF-005.jpg', 'imagens/informatica/INF-005-P2.jpg'] },
+    { id: 'inf-006', nome: 'HTTP e HTTPS', codigo: 'INF-006', imagens: ['imagens/informatica/INF-006.jpg'] },
+    { id: 'inf-007', nome: 'DNS, domínio e endereço IP', codigo: 'INF-007', imagens: ['imagens/informatica/INF-007.jpg'] },
+    { id: 'inf-008', nome: 'Download, upload, largura de banda e latência', codigo: 'INF-008', imagens: ['imagens/informatica/INF-008.jpg'] },
+  ] },
+  { id: 'inf-cap02', nome: '2. Navegação, busca, redes sociais e colaboração', filhos: [
+    { id: 'inf-009', nome: 'Navegadores: interface e funções', codigo: 'INF-009', imagens: ['imagens/informatica/INF-009.jpg'] },
+    { id: 'inf-010', nome: 'Abas, janelas e página inicial', codigo: 'INF-010', imagens: ['imagens/informatica/INF-010.jpg', 'imagens/informatica/INF-010-P2.jpg'] },
+    { id: 'inf-011', nome: 'Cache, cookies e histórico', codigo: 'INF-011', imagens: ['imagens/informatica/INF-011.jpg'] },
+    { id: 'inf-012', nome: 'Navegação privativa', codigo: 'INF-012', imagens: ['imagens/informatica/INF-012.jpg'] },
+    { id: 'inf-013', nome: 'Favoritos e gerenciador de downloads', codigo: 'INF-013', imagens: ['imagens/informatica/INF-013.jpg', 'imagens/informatica/INF-013-P2.jpg'] },
+    { id: 'inf-014', nome: 'Mecanismos de busca e indexação', codigo: 'INF-014', imagens: ['imagens/informatica/INF-014.jpg'] },
+    { id: 'inf-015', nome: 'Operadores de pesquisa na web', codigo: 'INF-015', imagens: ['imagens/informatica/INF-015.jpg'] },
+    { id: 'inf-016', nome: 'Avaliação de fontes e resultados de busca', codigo: 'INF-016', imagens: ['imagens/informatica/INF-016.jpg'] },
+    { id: 'inf-017', nome: 'Redes sociais: conceitos e recursos', codigo: 'INF-017', imagens: ['imagens/informatica/INF-017.jpg'] },
+    { id: 'inf-018', nome: 'Privacidade em redes sociais', codigo: 'INF-018', imagens: ['imagens/informatica/INF-018.jpg'] },
+    { id: 'inf-019', nome: 'Grupos de discussão e fóruns', codigo: 'INF-019', imagens: ['imagens/informatica/INF-019.jpg'] },
+    { id: 'inf-020', nome: 'Ferramentas colaborativas', codigo: 'INF-020', imagens: ['imagens/informatica/INF-020.jpg'] },
+    { id: 'inf-021', nome: 'Compartilhamento e permissões em documentos', codigo: 'INF-021', imagens: ['imagens/informatica/INF-021.jpg'] },
+    { id: 'inf-022', nome: 'Comentários e histórico de versões', codigo: 'INF-022', imagens: ['imagens/informatica/INF-022.jpg'] },
+    { id: 'inf-023', nome: 'Videoconferência e reuniões on-line', codigo: 'INF-023', imagens: ['imagens/informatica/INF-023.jpg', 'imagens/informatica/INF-023-P2.jpg'] },
+  ] },
+  { id: 'inf-cap03', nome: '3. Correio eletrônico', filhos: [
+    { id: 'inf-024', nome: 'Estrutura do endereço e da mensagem de e-mail', codigo: 'INF-024', imagens: ['imagens/informatica/INF-024.jpg'] },
+    { id: 'inf-025', nome: 'Para, CC e CCO', codigo: 'INF-025', imagens: ['imagens/informatica/INF-025.jpg'] },
+    { id: 'inf-026', nome: 'Responder, responder a todos e encaminhar', codigo: 'INF-026', imagens: ['imagens/informatica/INF-026.jpg'] },
+    { id: 'inf-027', nome: 'Anexos e links para arquivos na nuvem', codigo: 'INF-027', imagens: ['imagens/informatica/INF-027.jpg'] },
+    { id: 'inf-028', nome: 'SMTP, POP3 e IMAP', codigo: 'INF-028', imagens: ['imagens/informatica/INF-028.jpg', 'imagens/informatica/INF-028-P2.jpg'] },
+  ] },
+  { id: 'inf-cap04', nome: '4. Sistemas operacionais Windows e Linux', filhos: [
+    { id: 'inf-029', nome: 'Sistema operacional: conceito e funções', codigo: 'INF-029', imagens: ['imagens/informatica/INF-029.jpg', 'imagens/informatica/INF-029-P2.jpg'] },
+    { id: 'inf-030', nome: 'Área de trabalho, Menu Iniciar e Barra de Tarefas', codigo: 'INF-030', imagens: ['imagens/informatica/INF-030.jpg', 'imagens/informatica/INF-030-P2.jpg'] },
+    { id: 'inf-031', nome: 'Explorador de Arquivos do Windows', codigo: 'INF-031', imagens: ['imagens/informatica/INF-031.jpg', 'imagens/informatica/INF-031-P2.jpg'] },
+    { id: 'inf-032', nome: 'Arquivos, pastas e extensões', codigo: 'INF-032', imagens: ['imagens/informatica/INF-032.jpg'] },
+    { id: 'inf-033', nome: 'Copiar, mover e renomear arquivos', codigo: 'INF-033', imagens: ['imagens/informatica/INF-033.jpg'] },
+    { id: 'inf-034', nome: 'Exclusão, Lixeira e restauração', codigo: 'INF-034', imagens: ['imagens/informatica/INF-034.jpg'] },
+    { id: 'inf-035', nome: 'Pesquisa e Acesso Rápido no Windows', codigo: 'INF-035', imagens: ['imagens/informatica/INF-035.jpg', 'imagens/informatica/INF-035-P2.jpg'] },
+    { id: 'inf-036', nome: 'Unidades, caminhos e endereços de arquivos', codigo: 'INF-036', imagens: ['imagens/informatica/INF-036.jpg'] },
+    { id: 'inf-037', nome: 'Atalhos para arquivos, pastas e programas', codigo: 'INF-037', imagens: ['imagens/informatica/INF-037.jpg', 'imagens/informatica/INF-037-P2.jpg'] },
+    { id: 'inf-038', nome: 'Compartilhamento e permissões no Windows', codigo: 'INF-038', imagens: ['imagens/informatica/INF-038.jpg', 'imagens/informatica/INF-038-P2.jpg'] },
+    { id: 'inf-039', nome: 'Configurações e Painel de Controle', codigo: 'INF-039', imagens: ['imagens/informatica/INF-039.jpg'] },
+    { id: 'inf-040', nome: 'Gerenciador de Tarefas e processos', codigo: 'INF-040', imagens: ['imagens/informatica/INF-040.jpg', 'imagens/informatica/INF-040-P2.jpg'] },
+    { id: 'inf-041', nome: 'Atalhos de teclado do Windows', codigo: 'INF-041', imagens: ['imagens/informatica/INF-041.jpg', 'imagens/informatica/INF-041-P2.jpg'] },
+    { id: 'inf-042', nome: 'Linux: conceito e distribuições', codigo: 'INF-042', imagens: ['imagens/informatica/INF-042.jpg'] },
+    { id: 'inf-043', nome: 'Hierarquia do sistema de arquivos Linux', codigo: 'INF-043', imagens: ['imagens/informatica/INF-043.jpg'] },
+    { id: 'inf-044', nome: 'Caminhos e arquivos ocultos no Linux', codigo: 'INF-044', imagens: ['imagens/informatica/INF-044.jpg'] },
+    { id: 'inf-045', nome: 'Comandos básicos de navegação no Linux', codigo: 'INF-045', imagens: ['imagens/informatica/INF-045.jpg'] },
+    { id: 'inf-046', nome: 'Permissões rwx no Linux', codigo: 'INF-046', imagens: ['imagens/informatica/INF-046.jpg'] },
+  ] },
+  { id: 'inf-cap05', nome: '5. Acesso remoto, transferência e multimídia', filhos: [
+    { id: 'inf-047', nome: 'Acesso remoto a computadores', codigo: 'INF-047', imagens: ['imagens/informatica/INF-047.jpg'] },
+    { id: 'inf-048', nome: 'Segurança no acesso remoto', codigo: 'INF-048', imagens: ['imagens/informatica/INF-048.jpg'] },
+    { id: 'inf-049', nome: 'FTP e SFTP', codigo: 'INF-049', imagens: ['imagens/informatica/INF-049.jpg'] },
+    { id: 'inf-050', nome: 'Sincronização e compartilhamento de arquivos', codigo: 'INF-050', imagens: ['imagens/informatica/INF-050.jpg'] },
+    { id: 'inf-051', nome: 'Compactação e formatos de arquivo', codigo: 'INF-051', imagens: ['imagens/informatica/INF-051.jpg'] },
+    { id: 'inf-052', nome: 'Formatos de imagem e áudio', codigo: 'INF-052', imagens: ['imagens/informatica/INF-052.jpg'] },
+    { id: 'inf-053', nome: 'Vídeo, codecs e streaming', codigo: 'INF-053', imagens: ['imagens/informatica/INF-053.jpg', 'imagens/informatica/INF-053-P2.jpg'] },
+  ] },
+  { id: 'inf-cap06', nome: '6. Redes de computadores', filhos: [
+    { id: 'inf-054', nome: 'Redes LAN, MAN e WAN', codigo: 'INF-054', imagens: ['imagens/informatica/INF-054.jpg'] },
+    { id: 'inf-055', nome: 'Topologias de rede', codigo: 'INF-055', imagens: ['imagens/informatica/INF-055.jpg'] },
+    { id: 'inf-056', nome: 'Modem, roteador, switch e ponto de acesso', codigo: 'INF-056', imagens: ['imagens/informatica/INF-056.jpg'] },
+    { id: 'inf-057', nome: 'Ethernet e redes cabeadas', codigo: 'INF-057', imagens: ['imagens/informatica/INF-057.jpg', 'imagens/informatica/INF-057-P2.jpg'] },
+    { id: 'inf-058', nome: 'Wi-Fi e segurança sem fio', codigo: 'INF-058', imagens: ['imagens/informatica/INF-058.jpg'] },
+    { id: 'inf-059', nome: 'IP, DHCP e NAT', codigo: 'INF-059', imagens: ['imagens/informatica/INF-059.jpg', 'imagens/informatica/INF-059-P2.jpg'] },
+    { id: 'inf-060', nome: 'TCP e UDP', codigo: 'INF-060', imagens: ['imagens/informatica/INF-060.jpg', 'imagens/informatica/INF-060-P2.jpg'] },
+  ] },
+  { id: 'inf-cap07', nome: '7. Transformação digital', filhos: [
+    { id: 'inf-061', nome: 'Transformação digital', codigo: 'INF-061', imagens: ['imagens/informatica/INF-061.jpg'] },
+    { id: 'inf-062', nome: 'Internet das Coisas (IoT)', codigo: 'INF-062', imagens: ['imagens/informatica/INF-062.jpg'] },
+    { id: 'inf-063', nome: 'Sensores, conectividade e plataformas IoT', codigo: 'INF-063', imagens: ['imagens/informatica/INF-063.jpg', 'imagens/informatica/INF-063-P2.jpg'] },
+    { id: 'inf-064', nome: 'Segurança e privacidade em IoT', codigo: 'INF-064', imagens: ['imagens/informatica/INF-064.jpg'] },
+    { id: 'inf-065', nome: 'Big data e os cinco Vs', codigo: 'INF-065', imagens: ['imagens/informatica/INF-065.jpg'] },
+    { id: 'inf-066', nome: 'Dados estruturados, semiestruturados e não estruturados', codigo: 'INF-066', imagens: ['imagens/informatica/INF-066.jpg'] },
+    { id: 'inf-067', nome: 'Inteligência artificial e aprendizado de máquina', codigo: 'INF-067', imagens: ['imagens/informatica/INF-067.jpg'] },
+    { id: 'inf-068', nome: 'Treinamento, inferência e vieses em IA', codigo: 'INF-068', imagens: ['imagens/informatica/INF-068.jpg', 'imagens/informatica/INF-068-P2.jpg'] },
+  ] },
+  { id: 'inf-cap08', nome: '8. Proteção e segurança', filhos: [
+    { id: 'inf-069', nome: 'Confidencialidade, integridade e disponibilidade', codigo: 'INF-069', imagens: ['imagens/informatica/INF-069.jpg'] },
+    { id: 'inf-070', nome: 'Vírus, worms e cavalos de Troia', codigo: 'INF-070', imagens: ['imagens/informatica/INF-070.jpg'] },
+    { id: 'inf-071', nome: 'Ransomware, spyware e adware', codigo: 'INF-071', imagens: ['imagens/informatica/INF-071.jpg'] },
+    { id: 'inf-072', nome: 'Phishing e engenharia social', codigo: 'INF-072', imagens: ['imagens/informatica/INF-072.jpg'] },
+    { id: 'inf-073', nome: 'Senhas seguras e autenticação multifator', codigo: 'INF-073', imagens: ['imagens/informatica/INF-073.jpg'] },
+    { id: 'inf-074', nome: 'Antivírus e anti-spyware', codigo: 'INF-074', imagens: ['imagens/informatica/INF-074.jpg', 'imagens/informatica/INF-074-P2.jpg'] },
+    { id: 'inf-075', nome: 'Firewall', codigo: 'INF-075', imagens: ['imagens/informatica/INF-075.jpg', 'imagens/informatica/INF-075-P2.jpg'] },
+    { id: 'inf-076', nome: 'VPN', codigo: 'INF-076', imagens: ['imagens/informatica/INF-076.jpg'] },
+  ] },
+  { id: 'inf-cap09', nome: '9. Computação em nuvem', filhos: [
+    { id: 'inf-077', nome: 'Computação em nuvem: conceito e características', codigo: 'INF-077', imagens: ['imagens/informatica/INF-077.jpg', 'imagens/informatica/INF-077-P2.jpg'] },
+    { id: 'inf-078', nome: 'IaaS, PaaS e SaaS', codigo: 'INF-078', imagens: ['imagens/informatica/INF-078.jpg'] },
+    { id: 'inf-079', nome: 'Nuvem pública, privada e híbrida', codigo: 'INF-079', imagens: ['imagens/informatica/INF-079.jpg', 'imagens/informatica/INF-079-P2.jpg'] },
+    { id: 'inf-080', nome: 'Armazenamento e backup na nuvem', codigo: 'INF-080', imagens: ['imagens/informatica/INF-080.jpg'] },
+  ] },
+] }];
+const TAXONOMIA_ING2 = [{ id: 'ing-root', nome: 'Língua Inglesa · fichas (Revisão de Concursos)', filhos: [
+  { id: 'ing-cap01', nome: '1. Leitura e compreensão textual', filhos: [
+    { id: 'ing-001', nome: 'Estratégias de leitura em inglês: visão geral', codigo: 'ING-001', imagens: ['imagens/ingles/ING-001.jpg'] },
+    { id: 'ing-002', nome: 'Skimming: leitura para compreensão global', codigo: 'ING-002', imagens: ['imagens/ingles/ING-002.jpg'] },
+    { id: 'ing-003', nome: 'Scanning: localização de informações específicas', codigo: 'ING-003', imagens: ['imagens/ingles/ING-003.jpg'] },
+    { id: 'ing-004', nome: 'Tema e ideia principal do texto', codigo: 'ING-004', imagens: ['imagens/ingles/ING-004.jpg'] },
+    { id: 'ing-005', nome: 'Finalidade comunicativa do texto', codigo: 'ING-005', imagens: ['imagens/ingles/ING-005.jpg'] },
+    { id: 'ing-006', nome: 'Localização de informação explícita', codigo: 'ING-006', imagens: ['imagens/ingles/ING-006.jpg'] },
+    { id: 'ing-007', nome: 'Inferência textual', codigo: 'ING-007', imagens: ['imagens/ingles/ING-007.jpg'] },
+    { id: 'ing-008', nome: 'Informações implícitas e pressupostos', codigo: 'ING-008', imagens: ['imagens/ingles/ING-008.jpg'] },
+    { id: 'ing-009', nome: 'Título, subtítulo e elementos paratextuais', codigo: 'ING-009', imagens: ['imagens/ingles/ING-009.jpg'] },
+    { id: 'ing-010', nome: 'Gênero textual, fonte e público-alvo', codigo: 'ING-010', imagens: ['imagens/ingles/ING-010.jpg'] },
+    { id: 'ing-011', nome: 'Tom e atitude do autor', codigo: 'ING-011', imagens: ['imagens/ingles/ING-011.jpg'] },
+    { id: 'ing-012', nome: 'Fato, opinião e argumento', codigo: 'ING-012', imagens: ['imagens/ingles/ING-012.jpg'] },
+    { id: 'ing-013', nome: 'Organização interna do parágrafo', codigo: 'ING-013', imagens: ['imagens/ingles/ING-013.jpg'] },
+    { id: 'ing-014', nome: 'Relação lógica entre parágrafos', codigo: 'ING-014', imagens: ['imagens/ingles/ING-014.jpg'] },
+    { id: 'ing-015', nome: 'Referenciação por pronomes', codigo: 'ING-015', imagens: ['imagens/ingles/ING-015.jpg'] },
+    { id: 'ing-016', nome: 'Referenciação por demonstrativos', codigo: 'ING-016', imagens: ['imagens/ingles/ING-016.jpg'] },
+    { id: 'ing-017', nome: 'Coesão lexical: repetição e substituição', codigo: 'ING-017', imagens: ['imagens/ingles/ING-017.jpg'] },
+    { id: 'ing-018', nome: 'Coerência e progressão temática', codigo: 'ING-018', imagens: ['imagens/ingles/ING-018.jpg'] },
+    { id: 'ing-019', nome: 'Conectores de adição e contraste', codigo: 'ING-019', imagens: ['imagens/ingles/ING-019.jpg'] },
+    { id: 'ing-020', nome: 'Conectores de causa, consequência, finalidade e condição', codigo: 'ING-020', imagens: ['imagens/ingles/ING-020.jpg'] },
+  ] },
+  { id: 'ing-cap02', nome: '2. Vocabulário e construção de sentido', filhos: [
+    { id: 'ing-021', nome: 'Cognatos', codigo: 'ING-021', imagens: ['imagens/ingles/ING-021.jpg'] },
+    { id: 'ing-022', nome: 'Falsos cognatos', codigo: 'ING-022', imagens: ['imagens/ingles/ING-022.jpg'] },
+    { id: 'ing-023', nome: 'Context clues: pistas para descobrir vocabulário', codigo: 'ING-023', imagens: ['imagens/ingles/ING-023.jpg'] },
+    { id: 'ing-024', nome: 'Polissemia e significado pelo contexto', codigo: 'ING-024', imagens: ['imagens/ingles/ING-024.jpg'] },
+    { id: 'ing-025', nome: 'Sinônimos e substituição vocabular', codigo: 'ING-025', imagens: ['imagens/ingles/ING-025.jpg'] },
+    { id: 'ing-026', nome: 'Antônimos e relações de oposição', codigo: 'ING-026', imagens: ['imagens/ingles/ING-026.jpg'] },
+    { id: 'ing-027', nome: 'Prefixos na formação de palavras', codigo: 'ING-027', imagens: ['imagens/ingles/ING-027.jpg'] },
+    { id: 'ing-028', nome: 'Sufixos e mudança de classe gramatical', codigo: 'ING-028', imagens: ['imagens/ingles/ING-028.jpg'] },
+    { id: 'ing-029', nome: 'Palavras compostas', codigo: 'ING-029', imagens: ['imagens/ingles/ING-029.jpg'] },
+    { id: 'ing-030', nome: 'Phrasal verbs em contexto', codigo: 'ING-030', imagens: ['imagens/ingles/ING-030.jpg'] },
+    { id: 'ing-031', nome: 'Collocations e expressões fixas', codigo: 'ING-031', imagens: ['imagens/ingles/ING-031.jpg'] },
+    { id: 'ing-032', nome: 'Noun phrases: estrutura dos grupos nominais', codigo: 'ING-032', imagens: ['imagens/ingles/ING-032.jpg'] },
+  ] },
+  { id: 'ing-cap03', nome: '3. Gramática aplicada à compreensão', filhos: [
+    { id: 'ing-033', nome: 'Artigos: a, an, the e artigo zero', codigo: 'ING-033', imagens: ['imagens/ingles/ING-033.jpg'] },
+    { id: 'ing-034', nome: 'Substantivos contáveis e incontáveis', codigo: 'ING-034', imagens: ['imagens/ingles/ING-034.jpg'] },
+    { id: 'ing-035', nome: 'Quantificadores', codigo: 'ING-035', imagens: ['imagens/ingles/ING-035.jpg'] },
+    { id: 'ing-036', nome: 'Pronomes pessoais, possessivos e reflexivos', codigo: 'ING-036', imagens: ['imagens/ingles/ING-036.jpg'] },
+    { id: 'ing-037', nome: 'Adjetivos: posição e ordem', codigo: 'ING-037', imagens: ['imagens/ingles/ING-037.jpg'] },
+    { id: 'ing-038', nome: 'Advérbios: posição e efeito de sentido', codigo: 'ING-038', imagens: ['imagens/ingles/ING-038.jpg'] },
+    { id: 'ing-039', nome: 'Comparativo e superlativo', codigo: 'ING-039', imagens: ['imagens/ingles/ING-039.jpg'] },
+    { id: 'ing-040', nome: 'Simple present e present continuous', codigo: 'ING-040', imagens: ['imagens/ingles/ING-040.jpg'] },
+    { id: 'ing-041', nome: 'Simple past e past continuous', codigo: 'ING-041', imagens: ['imagens/ingles/ING-041.jpg'] },
+    { id: 'ing-042', nome: 'Present perfect e simple past', codigo: 'ING-042', imagens: ['imagens/ingles/ING-042.jpg'] },
+    { id: 'ing-043', nome: 'Formas de futuro', codigo: 'ING-043', imagens: ['imagens/ingles/ING-043.jpg'] },
+    { id: 'ing-044', nome: 'Modal verbs', codigo: 'ING-044', imagens: ['imagens/ingles/ING-044.jpg'] },
+    { id: 'ing-045', nome: 'Concordância entre sujeito e verbo', codigo: 'ING-045', imagens: ['imagens/ingles/ING-045.jpg'] },
+    { id: 'ing-046', nome: 'Voz passiva', codigo: 'ING-046', imagens: ['imagens/ingles/ING-046.jpg'] },
+    { id: 'ing-047', nome: 'Infinitivo e gerúndio', codigo: 'ING-047', imagens: ['imagens/ingles/ING-047.jpg'] },
+    { id: 'ing-048', nome: 'Relative clauses', codigo: 'ING-048', imagens: ['imagens/ingles/ING-048.jpg'] },
+    { id: 'ing-049', nome: 'Conditional sentences', codigo: 'ING-049', imagens: ['imagens/ingles/ING-049.jpg'] },
+    { id: 'ing-050', nome: 'Preposições em contexto', codigo: 'ING-050', imagens: ['imagens/ingles/ING-050.jpg'] },
+  ] },
+] }];
+const TAXONOMIA_ESP = [{ id: 'esp-root', nome: 'Língua Espanhola · fichas (Revisão de Concursos)', filhos: [
+  { id: 'esp-cap01', nome: '1. Leitura e compreensão textual', filhos: [
+    { id: 'esp-001', nome: 'Estratégias de leitura em espanhol: visão geral', codigo: 'ESP-001', imagens: ['imagens/espanhol/ESP-001.jpg'] },
+    { id: 'esp-002', nome: 'Lectura global: compreensão geral', codigo: 'ESP-002', imagens: ['imagens/espanhol/ESP-002.jpg'] },
+    { id: 'esp-003', nome: 'Localização de informações específicas', codigo: 'ESP-003', imagens: ['imagens/espanhol/ESP-003.jpg'] },
+    { id: 'esp-004', nome: 'Tema e ideia principal', codigo: 'ESP-004', imagens: ['imagens/espanhol/ESP-004.jpg'] },
+    { id: 'esp-005', nome: 'Finalidade comunicativa do texto', codigo: 'ESP-005', imagens: ['imagens/espanhol/ESP-005.jpg'] },
+    { id: 'esp-006', nome: 'Informação explícita', codigo: 'ESP-006', imagens: ['imagens/espanhol/ESP-006.jpg'] },
+    { id: 'esp-007', nome: 'Inferência textual', codigo: 'ESP-007', imagens: ['imagens/espanhol/ESP-007.jpg'] },
+    { id: 'esp-008', nome: 'Implícitos e pressupostos', codigo: 'ESP-008', imagens: ['imagens/espanhol/ESP-008.jpg'] },
+    { id: 'esp-009', nome: 'Título, subtítulo e elementos paratextuais', codigo: 'ESP-009', imagens: ['imagens/espanhol/ESP-009.jpg'] },
+    { id: 'esp-010', nome: 'Gênero textual, fonte e público-alvo', codigo: 'ESP-010', imagens: ['imagens/espanhol/ESP-010.jpg'] },
+    { id: 'esp-011', nome: 'Tom e atitude do autor', codigo: 'ESP-011', imagens: ['imagens/espanhol/ESP-011.jpg'] },
+    { id: 'esp-012', nome: 'Fato, opinião e argumento', codigo: 'ESP-012', imagens: ['imagens/espanhol/ESP-012.jpg'] },
+    { id: 'esp-013', nome: 'Organização interna do parágrafo', codigo: 'ESP-013', imagens: ['imagens/espanhol/ESP-013.jpg'] },
+    { id: 'esp-014', nome: 'Relação lógica entre parágrafos', codigo: 'ESP-014', imagens: ['imagens/espanhol/ESP-014.jpg'] },
+    { id: 'esp-015', nome: 'Referenciação por pronomes', codigo: 'ESP-015', imagens: ['imagens/espanhol/ESP-015.jpg'] },
+    { id: 'esp-016', nome: 'Referenciação por demonstrativos', codigo: 'ESP-016', imagens: ['imagens/espanhol/ESP-016.jpg'] },
+    { id: 'esp-017', nome: 'Coesão lexical: repetição e substituição', codigo: 'ESP-017', imagens: ['imagens/espanhol/ESP-017.jpg'] },
+    { id: 'esp-018', nome: 'Coerência e progressão temática', codigo: 'ESP-018', imagens: ['imagens/espanhol/ESP-018.jpg'] },
+    { id: 'esp-019', nome: 'Conectores de adição e contraste', codigo: 'ESP-019', imagens: ['imagens/espanhol/ESP-019.jpg'] },
+    { id: 'esp-020', nome: 'Conectores de causa, consequência, finalidade e condição', codigo: 'ESP-020', imagens: ['imagens/espanhol/ESP-020.jpg'] },
+  ] },
+  { id: 'esp-cap02', nome: '2. Vocabulário e construção de sentido', filhos: [
+    { id: 'esp-021', nome: 'Cognatos entre português e espanhol', codigo: 'ESP-021', imagens: ['imagens/espanhol/ESP-021.jpg'] },
+    { id: 'esp-022', nome: 'Falsos cognatos: heterossemânticos', codigo: 'ESP-022', imagens: ['imagens/espanhol/ESP-022.jpg'] },
+    { id: 'esp-023', nome: 'Pistas de contexto para inferir vocabulário', codigo: 'ESP-023', imagens: ['imagens/espanhol/ESP-023.jpg'] },
+    { id: 'esp-024', nome: 'Polissemia e sentido contextual', codigo: 'ESP-024', imagens: ['imagens/espanhol/ESP-024.jpg'] },
+    { id: 'esp-025', nome: 'Sinônimos e substituição vocabular', codigo: 'ESP-025', imagens: ['imagens/espanhol/ESP-025.jpg'] },
+    { id: 'esp-026', nome: 'Antônimos e relações de oposição', codigo: 'ESP-026', imagens: ['imagens/espanhol/ESP-026.jpg'] },
+    { id: 'esp-027', nome: 'Heterogenéricos', codigo: 'ESP-027', imagens: ['imagens/espanhol/ESP-027.jpg'] },
+    { id: 'esp-028', nome: 'Heterotônicos', codigo: 'ESP-028', imagens: ['imagens/espanhol/ESP-028.jpg'] },
+    { id: 'esp-029', nome: 'Prefixos e sufixos na formação de palavras', codigo: 'ESP-029', imagens: ['imagens/espanhol/ESP-029.jpg'] },
+    { id: 'esp-030', nome: 'Famílias lexicais e campos semânticos', codigo: 'ESP-030', imagens: ['imagens/espanhol/ESP-030.jpg'] },
+    { id: 'esp-031', nome: 'Locuções e expressões idiomáticas em contexto', codigo: 'ESP-031', imagens: ['imagens/espanhol/ESP-031.jpg'] },
+    { id: 'esp-032', nome: 'Grupos nominais e identificação do núcleo', codigo: 'ESP-032', imagens: ['imagens/espanhol/ESP-032.jpg'] },
+  ] },
+  { id: 'esp-cap03', nome: '3. Gramática aplicada à compreensão', filhos: [
+    { id: 'esp-033', nome: 'Artigos definidos e indefinidos', codigo: 'ESP-033', imagens: ['imagens/espanhol/ESP-033.jpg'] },
+    { id: 'esp-034', nome: 'Artigo neutro lo', codigo: 'ESP-034', imagens: ['imagens/espanhol/ESP-034.jpg'] },
+    { id: 'esp-035', nome: 'Contrações al e del', codigo: 'ESP-035', imagens: ['imagens/espanhol/ESP-035.jpg'] },
+    { id: 'esp-036', nome: 'Gênero e número dos substantivos', codigo: 'ESP-036', imagens: ['imagens/espanhol/ESP-036.jpg'] },
+    { id: 'esp-037', nome: 'Adjetivos: concordância, posição e apócope', codigo: 'ESP-037', imagens: ['imagens/espanhol/ESP-037.jpg'] },
+    { id: 'esp-038', nome: 'Possessivos', codigo: 'ESP-038', imagens: ['imagens/espanhol/ESP-038.jpg'] },
+    { id: 'esp-039', nome: 'Demonstrativos', codigo: 'ESP-039', imagens: ['imagens/espanhol/ESP-039.jpg'] },
+    { id: 'esp-040', nome: 'Pronomes pessoais e complementos', codigo: 'ESP-040', imagens: ['imagens/espanhol/ESP-040.jpg'] },
+    { id: 'esp-041', nome: 'Pronomes relativos', codigo: 'ESP-041', imagens: ['imagens/espanhol/ESP-041.jpg'] },
+    { id: 'esp-042', nome: 'Presente do indicativo', codigo: 'ESP-042', imagens: ['imagens/espanhol/ESP-042.jpg'] },
+    { id: 'esp-043', nome: 'Estar + gerúndio', codigo: 'ESP-043', imagens: ['imagens/espanhol/ESP-043.jpg'] },
+    { id: 'esp-044', nome: 'Pretérito perfecto e pretérito indefinido', codigo: 'ESP-044', imagens: ['imagens/espanhol/ESP-044.jpg'] },
+    { id: 'esp-045', nome: 'Pretérito indefinido e pretérito imperfecto', codigo: 'ESP-045', imagens: ['imagens/espanhol/ESP-045.jpg'] },
+    { id: 'esp-046', nome: 'Futuro e condicional', codigo: 'ESP-046', imagens: ['imagens/espanhol/ESP-046.jpg'] },
+    { id: 'esp-047', nome: 'Presente do subjuntivo', codigo: 'ESP-047', imagens: ['imagens/espanhol/ESP-047.jpg'] },
+    { id: 'esp-048', nome: 'Imperativo afirmativo e negativo', codigo: 'ESP-048', imagens: ['imagens/espanhol/ESP-048.jpg'] },
+    { id: 'esp-049', nome: 'Ser, estar, haber e tener', codigo: 'ESP-049', imagens: ['imagens/espanhol/ESP-049.jpg'] },
+    { id: 'esp-050', nome: 'Por e para', codigo: 'ESP-050', imagens: ['imagens/espanhol/ESP-050.jpg'] },
+  ] },
+] }];
 const TAXONOMIA_LEGESP = [
   { id: 'leg-especial-abuso-de-autoridade-e-tortura-grp', nome: 'Abuso de autoridade e tortura', filhos: [
     { id: 'leg-especial-abuso-de-autoridade', nome: 'Abuso de autoridade', temas: ['Abuso de autoridade'] },
@@ -1616,102 +2083,309 @@ const TAXONOMIA_LEGESP = [
     { id: 'leg-especial-crimes-ambientais', nome: 'Crimes ambientais', temas: ['Crimes ambientais'] },
   ] },
 ];
-const TAXONOMIA_PENAL = [
-  { id: 'penal-parte-geral-teoria-do-crime-grp', nome: 'Parte geral — teoria do crime', filhos: [
-    { id: 'penal-principios', nome: 'Princípios', temas: ['Princípios'] },
-    { id: 'penal-aplicacao-da-lei-penal', nome: 'Aplicação da lei penal', temas: ['Aplicação da lei penal'] },
-    { id: 'penal-teoria-do-crime', nome: 'Teoria do crime', temas: ['Teoria do crime'] },
-    { id: 'penal-excludentes-de-ilicitude', nome: 'Excludentes de ilicitude', temas: ['Excludentes de ilicitude'] },
-    { id: 'penal-culpabilidade', nome: 'Culpabilidade', temas: ['Culpabilidade'] },
-    { id: 'penal-imputabilidade', nome: 'Imputabilidade', temas: ['Imputabilidade'] },
-    { id: 'penal-erro', nome: 'Erro', temas: ['Erro'] },
-    { id: 'penal-iter-criminis-e-tentativa', nome: 'Iter criminis e tentativa', temas: ['Iter criminis e tentativa'] },
+const TAXONOMIA_PEN2 = [{ id: 'pen-root', nome: 'Direito Penal · fichas (Revisão de Concursos)', filhos: [
+  { id: 'pen-cap01', nome: '1. Princípios básicos', filhos: [
+    { id: 'pen-001', nome: 'Princípio da Legalidade Penal', codigo: 'PEN-001', imagens: ['imagens/penal/PEN-001.jpg'] },
+    { id: 'pen-002', nome: 'Irretroatividade e Retroatividade da Lei Penal Benéfica', codigo: 'PEN-002', imagens: ['imagens/penal/PEN-002.jpg'] },
+    { id: 'pen-003', nome: 'Culpabilidade e Responsabilidade Penal Subjetiva', codigo: 'PEN-003', imagens: ['imagens/penal/PEN-003.jpg'] },
+    { id: 'pen-004', nome: 'Intervenção Mínima, Fragmentariedade e Subsidiariedade', codigo: 'PEN-004', imagens: ['imagens/penal/PEN-004.jpg'] },
+    { id: 'pen-005', nome: 'Ofensividade e Princípio da Insignificância', codigo: 'PEN-005', imagens: ['imagens/penal/PEN-005.jpg'] },
   ] },
-  { id: 'penal-concurso-e-penas-grp', nome: 'Concurso e penas', filhos: [
-    { id: 'penal-concurso-de-pessoas', nome: 'Concurso de pessoas', temas: ['Concurso de pessoas'] },
-    { id: 'penal-concurso-de-crimes', nome: 'Concurso de crimes', temas: ['Concurso de crimes'] },
-    { id: 'penal-penas', nome: 'Penas', temas: ['Penas'] },
-    { id: 'penal-extincao-da-punibilidade', nome: 'Extinção da punibilidade', temas: ['Extinção da punibilidade'] },
+  { id: 'pen-cap02', nome: '2. Aplicação da lei penal', filhos: [
+    { id: 'pen-006', nome: 'Sucessão de Leis Penais no Tempo', codigo: 'PEN-006', imagens: ['imagens/penal/PEN-006.jpg'] },
+    { id: 'pen-007', nome: 'Abolitio Criminis', codigo: 'PEN-007', imagens: ['imagens/penal/PEN-007.jpg'] },
+    { id: 'pen-008', nome: 'Novatio Legis in Mellius', codigo: 'PEN-008', imagens: ['imagens/penal/PEN-008.jpg'] },
+    { id: 'pen-009', nome: 'Novatio Legis Incriminadora e in Pejus', codigo: 'PEN-009', imagens: ['imagens/penal/PEN-009.jpg'] },
+    { id: 'pen-010', nome: 'Leis Penais Temporárias e Excepcionais', codigo: 'PEN-010', imagens: ['imagens/penal/PEN-010.jpg'] },
+    { id: 'pen-011', nome: 'Tempo do Crime: Teoria da Atividade', codigo: 'PEN-011', imagens: ['imagens/penal/PEN-011.jpg'] },
+    { id: 'pen-012', nome: 'Territorialidade da Lei Penal', codigo: 'PEN-012', imagens: ['imagens/penal/PEN-012.jpg'] },
+    { id: 'pen-013', nome: 'Território Nacional por Extensão', codigo: 'PEN-013', imagens: ['imagens/penal/PEN-013.jpg'] },
+    { id: 'pen-014', nome: 'Lugar do Crime: Teoria da Ubiquidade', codigo: 'PEN-014', imagens: ['imagens/penal/PEN-014.jpg'] },
+    { id: 'pen-015', nome: 'Extraterritorialidade Incondicionada', codigo: 'PEN-015', imagens: ['imagens/penal/PEN-015.jpg'] },
+    { id: 'pen-016', nome: 'Extraterritorialidade Condicionada e Hipercondicionada', codigo: 'PEN-016', imagens: ['imagens/penal/PEN-016.jpg'] },
+    { id: 'pen-017', nome: 'Pena Cumprida e Sentença Penal Estrangeira', codigo: 'PEN-017', imagens: ['imagens/penal/PEN-017.jpg'] },
   ] },
-  { id: 'penal-crimes-em-especie-grp', nome: 'Crimes em espécie', filhos: [
-    { id: 'penal-crimes-contra-a-pessoa', nome: 'Crimes contra a pessoa', temas: ['Crimes contra a pessoa'] },
-    { id: 'penal-crimes-contra-o-patrimonio', nome: 'Crimes contra o patrimônio', temas: ['Crimes contra o patrimônio'] },
-    { id: 'penal-crimes-contra-a-fe-publica', nome: 'Crimes contra a fé pública', temas: ['Crimes contra a fé pública'] },
-    { id: 'penal-cap-sub-grp', nome: 'Crimes contra a administração pública', filhos: [
-      { id: 'penal-cap-peculato', nome: 'Peculato', temas: ['Crimes contra a administração pública: peculato'] },
-      { id: 'penal-cap-corrupcao-concussao', nome: 'Corrupção e concussão', temas: ['Crimes contra a administração pública: corrupção e concussão'] },
-      { id: 'penal-cap-prevaricacao', nome: 'Prevaricação', temas: ['Crimes contra a administração pública: prevaricação'] },
-      { id: 'penal-cap-conceito-funcionario', nome: 'Conceito de funcionário público para fins penais', temas: ['Crimes contra a administração pública: conceito de funcionário público para fins penais'] },
-      { id: 'penal-cap-particular', nome: 'Crimes praticados por particular contra a administração', temas: ['Crimes contra a administração pública: crimes praticados por particular contra a administração'] },
-    ] },
-    { id: 'penal-crimes-contra-a-paz-publica', nome: 'Crimes contra a paz pública', temas: ['Crimes contra a paz pública'] },
+  { id: 'pen-cap03', nome: '3. Teoria do crime', filhos: [
+    { id: 'pen-018', nome: 'Conceito Analítico de Crime', codigo: 'PEN-018', imagens: ['imagens/penal/PEN-018.jpg'] },
+    { id: 'pen-019', nome: 'Fato Típico e seus Elementos', codigo: 'PEN-019', imagens: ['imagens/penal/PEN-019.jpg'] },
+    { id: 'pen-020', nome: 'Conduta, Resultado e Nexo Causal', codigo: 'PEN-020', imagens: ['imagens/penal/PEN-020.jpg'] },
+    { id: 'pen-021', nome: 'Relevância Penal da Omissão', codigo: 'PEN-021', imagens: ['imagens/penal/PEN-021.jpg'] },
+    { id: 'pen-022', nome: 'Causa Superveniente Relativamente Independente', codigo: 'PEN-022', imagens: ['imagens/penal/PEN-022.jpg'] },
+    { id: 'pen-023', nome: 'Crime Doloso', codigo: 'PEN-023', imagens: ['imagens/penal/PEN-023.jpg'] },
+    { id: 'pen-024', nome: 'Crime Culposo', codigo: 'PEN-024', imagens: ['imagens/penal/PEN-024.jpg'] },
+    { id: 'pen-025', nome: 'Crime Preterdoloso e Agravação pelo Resultado', codigo: 'PEN-025', imagens: ['imagens/penal/PEN-025.jpg'] },
+    { id: 'pen-026', nome: 'Erro de Tipo Essencial', codigo: 'PEN-026', imagens: ['imagens/penal/PEN-026.jpg'] },
+    { id: 'pen-027', nome: 'Descriminantes Putativas e Erro Determinado por Terceiro', codigo: 'PEN-027', imagens: ['imagens/penal/PEN-027.jpg'] },
+    { id: 'pen-028', nome: 'Erro sobre a Pessoa e Erros na Execução', codigo: 'PEN-028', imagens: ['imagens/penal/PEN-028.jpg'] },
+    { id: 'pen-029', nome: 'Crime Consumado e Crime Tentado', codigo: 'PEN-029', imagens: ['imagens/penal/PEN-029.jpg'] },
+    { id: 'pen-030', nome: 'Iter Criminis', codigo: 'PEN-030', imagens: ['imagens/penal/PEN-030.jpg'] },
+    { id: 'pen-031', nome: 'Desistência Voluntária e Arrependimento Eficaz', codigo: 'PEN-031', imagens: ['imagens/penal/PEN-031.jpg'] },
+    { id: 'pen-032', nome: 'Arrependimento Posterior', codigo: 'PEN-032', imagens: ['imagens/penal/PEN-032.jpg'] },
+    { id: 'pen-033', nome: 'Crime Impossível', codigo: 'PEN-033', imagens: ['imagens/penal/PEN-033.jpg'] },
+    { id: 'pen-034', nome: 'Ilicitude e suas Causas de Exclusão', codigo: 'PEN-034', imagens: ['imagens/penal/PEN-034.jpg'] },
+    { id: 'pen-035', nome: 'Estado de Necessidade', codigo: 'PEN-035', imagens: ['imagens/penal/PEN-035.jpg'] },
+    { id: 'pen-036', nome: 'Legítima Defesa', codigo: 'PEN-036', imagens: ['imagens/penal/PEN-036.jpg'] },
+    { id: 'pen-037', nome: 'Estrito Cumprimento, Exercício Regular e Excesso Punível', codigo: 'PEN-037', imagens: ['imagens/penal/PEN-037.jpg'] },
+    { id: 'pen-038', nome: 'Culpabilidade e Imputabilidade Penal', codigo: 'PEN-038', imagens: ['imagens/penal/PEN-038.jpg'] },
+    { id: 'pen-039', nome: 'Erro de Proibição, Coação e Obediência Hierárquica', codigo: 'PEN-039', imagens: ['imagens/penal/PEN-039.jpg'] },
+    { id: 'pen-040', nome: 'Punibilidade e Causas de Extinção', codigo: 'PEN-040', imagens: ['imagens/penal/PEN-040.jpg'] },
   ] },
-];
-const TAXONOMIA_PP = [
-  { id: 'processo-penal-principios-e-persecucao-penal-grp', nome: 'Princípios e persecução penal', filhos: [
-    { id: 'processo-penal-principios-e-nulidades', nome: 'Princípios e nulidades', temas: ['Princípios e nulidades'] },
-    { id: 'processo-penal-inquerito-policial', nome: 'Inquérito policial', temas: ['Inquérito policial'] },
-    { id: 'processo-penal-acao-penal', nome: 'Ação penal', temas: ['Ação penal'] },
-    { id: 'processo-penal-competencia', nome: 'Competência', temas: ['Competência'] },
-    { id: 'processo-penal-juiz-das-garantias', nome: 'Juiz das garantias', temas: ['Juiz das garantias'] },
-    { id: 'processo-penal-acordo-de-nao-persecucao-penal', nome: 'Acordo de não persecução penal', temas: ['Acordo de não persecução penal'] },
+  { id: 'pen-cap04', nome: '4. Crimes contra a pessoa', filhos: [
+    { id: 'pen-041', nome: 'Homicídio', codigo: 'PEN-041', imagens: ['imagens/penal/PEN-041.jpg'] },
+    { id: 'pen-042', nome: 'Feminicídio', codigo: 'PEN-042', imagens: ['imagens/penal/PEN-042.jpg'] },
+    { id: 'pen-043', nome: 'Induzimento, Instigação ou Auxílio a Suicídio ou Automutilação', codigo: 'PEN-043', imagens: ['imagens/penal/PEN-043.jpg'] },
+    { id: 'pen-044', nome: 'Infanticídio', codigo: 'PEN-044', imagens: ['imagens/penal/PEN-044.jpg'] },
+    { id: 'pen-045', nome: 'Crimes de Aborto', codigo: 'PEN-045', imagens: ['imagens/penal/PEN-045.jpg'] },
+    { id: 'pen-046', nome: 'Lesão Corporal', codigo: 'PEN-046', imagens: ['imagens/penal/PEN-046.jpg'] },
+    { id: 'pen-047', nome: 'Periclitação da Vida e da Saúde', codigo: 'PEN-047', imagens: ['imagens/penal/PEN-047.jpg'] },
+    { id: 'pen-048', nome: 'Abandono de Incapaz, Material, Intelectual e Omissão de Socorro', codigo: 'PEN-048', imagens: ['imagens/penal/PEN-048.jpg'] },
+    { id: 'pen-049', nome: 'Crimes contra a Honra', codigo: 'PEN-049', imagens: ['imagens/penal/PEN-049.jpg'] },
+    { id: 'pen-050', nome: 'Constrangimento Ilegal, Ameaça e Perseguição', codigo: 'PEN-050', imagens: ['imagens/penal/PEN-050.jpg'] },
+    { id: 'pen-051', nome: 'Sequestro, Cárcere Privado e Redução a Condição Análoga à de Escravo', codigo: 'PEN-051', imagens: ['imagens/penal/PEN-051.jpg'] },
+    { id: 'pen-052', nome: 'Inviolabilidade do Domicílio, Correspondência e Segredos', codigo: 'PEN-052', imagens: ['imagens/penal/PEN-052.jpg'] },
   ] },
-  { id: 'processo-penal-prova-grp', nome: 'Prova', filhos: [
-    { id: 'processo-penal-provas-sub-grp', nome: 'Provas', filhos: [
-      { id: 'processo-penal-pv-valoracao-ilicitas', nome: 'Valoração da prova e provas ilícitas', temas: ['Provas: valoração da prova e provas ilícitas'] },
-      { id: 'processo-penal-pv-cadeia-custodia', nome: 'Cadeia de custódia e exame de corpo de delito', temas: ['Provas: cadeia de custódia e exame de corpo de delito'] },
-      { id: 'processo-penal-pv-interrogatorio', nome: 'Interrogatório e confissão do acusado', temas: ['Provas: interrogatório e confissão do acusado'] },
-      { id: 'processo-penal-pv-testemunhal', nome: 'Prova testemunhal e reconhecimento de pessoas', temas: ['Provas: prova testemunhal e reconhecimento de pessoas'] },
-    ] },
-    { id: 'processo-penal-busca-e-apreensao', nome: 'Busca e apreensão', temas: ['Busca e apreensão'] },
-    { id: 'processo-penal-busca-pessoal', nome: 'Busca pessoal', temas: ['Busca pessoal'] },
+  { id: 'pen-cap05', nome: '5. Crimes contra o patrimônio', filhos: [
+    { id: 'pen-053', nome: 'Furto', codigo: 'PEN-053', imagens: ['imagens/penal/PEN-053.jpg'] },
+    { id: 'pen-054', nome: 'Roubo', codigo: 'PEN-054', imagens: ['imagens/penal/PEN-054.jpg'] },
+    { id: 'pen-055', nome: 'Extorsão e Extorsão Mediante Sequestro', codigo: 'PEN-055', imagens: ['imagens/penal/PEN-055.jpg'] },
+    { id: 'pen-056', nome: 'Usurpação e Dano', codigo: 'PEN-056', imagens: ['imagens/penal/PEN-056.jpg'] },
+    { id: 'pen-057', nome: 'Apropriação Indébita e Apropriação de Coisa Havida por Erro', codigo: 'PEN-057', imagens: ['imagens/penal/PEN-057.jpg'] },
+    { id: 'pen-058', nome: 'Estelionato e Outras Fraudes', codigo: 'PEN-058', imagens: ['imagens/penal/PEN-058.jpg'] },
+    { id: 'pen-059', nome: 'Receptação', codigo: 'PEN-059', imagens: ['imagens/penal/PEN-059.jpg'] },
+    { id: 'pen-060', nome: 'Disposições Gerais dos Crimes contra o Patrimônio', codigo: 'PEN-060', imagens: ['imagens/penal/PEN-060.jpg'] },
   ] },
-  { id: 'processo-penal-prisao-e-medidas-cautelares-grp', nome: 'Prisão e medidas cautelares', filhos: [
-    { id: 'processo-penal-prisao', nome: 'Prisão', temas: ['Prisão'] },
-    { id: 'processo-penal-prisao-em-flagrante', nome: 'Prisão em flagrante', temas: ['Prisão em flagrante'] },
-    { id: 'processo-penal-prisao-preventiva', nome: 'Prisão preventiva', temas: ['Prisão preventiva'] },
-    { id: 'processo-penal-prisao-temporaria', nome: 'Prisão temporária', temas: ['Prisão temporária'] },
-    { id: 'processo-penal-prisao-e-medidas-cautelares', nome: 'Prisão e medidas cautelares', temas: ['Prisão e medidas cautelares'] },
-    { id: 'processo-penal-fianca-e-liberdade-provisoria', nome: 'Fiança e liberdade provisória', temas: ['Fiança e liberdade provisória'] },
+  { id: 'pen-cap06', nome: '6. Crimes contra a dignidade sexual', filhos: [
+    { id: 'pen-061', nome: 'Estupro', codigo: 'PEN-061', imagens: ['imagens/penal/PEN-061.jpg'] },
+    { id: 'pen-062', nome: 'Estupro de Vulnerável', codigo: 'PEN-062', imagens: ['imagens/penal/PEN-062.jpg'] },
+    { id: 'pen-063', nome: 'Importunação Sexual, Assédio e Violação Mediante Fraude', codigo: 'PEN-063', imagens: ['imagens/penal/PEN-063.jpg'] },
+    { id: 'pen-064', nome: 'Exploração Sexual e Favorecimento da Prostituição', codigo: 'PEN-064', imagens: ['imagens/penal/PEN-064.jpg'] },
   ] },
-  { id: 'processo-penal-procedimentos-e-recursos-grp', nome: 'Procedimentos e recursos', filhos: [
-    { id: 'processo-penal-procedimentos-e-sentenca', nome: 'Procedimentos e sentença', temas: ['Procedimentos e sentença'] },
-    { id: 'processo-penal-recursos-e-habeas-corpus', nome: 'Recursos e habeas corpus', temas: ['Recursos e habeas corpus'] },
-    { id: 'processo-penal-habeas-corpus', nome: 'Habeas corpus', temas: ['Habeas corpus'] },
-    { id: 'processo-penal-juizados-especiais', nome: 'Juizados especiais', temas: ['Juizados especiais'] },
+  { id: 'pen-cap07', nome: '7. Crimes contra a incolumidade pública', filhos: [
+    { id: 'pen-065', nome: 'Crimes de Perigo Comum', codigo: 'PEN-065', imagens: ['imagens/penal/PEN-065.jpg'] },
+    { id: 'pen-066', nome: 'Crimes contra Transportes e Serviços de Comunicação', codigo: 'PEN-066', imagens: ['imagens/penal/PEN-066.jpg'] },
+    { id: 'pen-067', nome: 'Crimes contra a Saúde Pública', codigo: 'PEN-067', imagens: ['imagens/penal/PEN-067.jpg'] },
   ] },
-];
-const TAXONOMIA_RAC = [
-  { id: 'raciocinio-logica-proposicional-grp', nome: 'Lógica proposicional', filhos: [
-    { id: 'raciocinio-proposicoes-tabela-verdade', nome: 'Proposições e tabela-verdade', temas: ['Proposições e tabela-verdade'] },
-    { id: 'raciocinio-conectivos-grp', nome: 'Conectivos', filhos: [
-      { id: 'raciocinio-conjuncao', nome: 'Conjunção · “e”', temas: ['Conjunção'] },
-      { id: 'raciocinio-disjuncao', nome: 'Disjunção · “ou”', temas: ['Disjunção'] },
-      { id: 'raciocinio-disjuncao-exclusiva', nome: 'Disjunção exclusiva · “ou ... ou”', temas: ['Disjunção exclusiva'] },
-      { id: 'raciocinio-condicional', nome: 'Condicional · “se ... então”', temas: ['Condicional'] },
-      { id: 'raciocinio-bicondicional', nome: 'Bicondicional · “se e somente se”', temas: ['Bicondicional'] },
-    ] },
-    { id: 'raciocinio-tautologia-contradicao-contingencia', nome: 'Tautologia, contradição e contingência', temas: ['Tautologia, contradição e contingência'] },
-    { id: 'raciocinio-negacoes', nome: 'Negações', temas: ['Negações'] },
-    { id: 'raciocinio-equivalencias', nome: 'Equivalências', temas: ['Equivalências'] },
-    { id: 'raciocinio-argumentacao', nome: 'Argumentação', temas: ['Argumentação'] },
+  { id: 'pen-cap08', nome: '8. Crimes contra a fé pública', filhos: [
+    { id: 'pen-068', nome: 'Moeda Falsa e Crimes Assimilados', codigo: 'PEN-068', imagens: ['imagens/penal/PEN-068.jpg'] },
+    { id: 'pen-069', nome: 'Falsidade Documental', codigo: 'PEN-069', imagens: ['imagens/penal/PEN-069.jpg'] },
+    { id: 'pen-070', nome: 'Outras Falsidades', codigo: 'PEN-070', imagens: ['imagens/penal/PEN-070.jpg'] },
   ] },
-  { id: 'raciocinio-conjuntos-e-sequencias-grp', nome: 'Conjuntos e sequências', filhos: [
-    { id: 'raciocinio-conjuntos', nome: 'Conjuntos', temas: ['Conjuntos'] },
-    { id: 'raciocinio-sequencias', nome: 'Sequências', temas: ['Sequências'] },
-    { id: 'raciocinio-funcoes', nome: 'Funções', temas: ['Funções'] },
+  { id: 'pen-cap09', nome: '9. Crimes contra a Administração Pública', filhos: [
+    { id: 'pen-071', nome: 'Funcionário Público para Efeitos Penais', codigo: 'PEN-071', imagens: ['imagens/penal/PEN-071.jpg'] },
+    { id: 'pen-072', nome: 'Peculato', codigo: 'PEN-072', imagens: ['imagens/penal/PEN-072.jpg'] },
+    { id: 'pen-073', nome: 'Concussão, Corrupção Passiva e Prevaricação', codigo: 'PEN-073', imagens: ['imagens/penal/PEN-073.jpg'] },
+    { id: 'pen-074', nome: 'Crimes Praticados por Particular contra a Administração em Geral', codigo: 'PEN-074', imagens: ['imagens/penal/PEN-074.jpg'] },
+    { id: 'pen-075', nome: 'Crimes contra a Administração da Justiça e as Finanças Públicas', codigo: 'PEN-075', imagens: ['imagens/penal/PEN-075.jpg'] },
   ] },
-  { id: 'raciocinio-matematica-basica-aplicada-grp', nome: 'Matemática básica aplicada', filhos: [
-    { id: 'raciocinio-proporcionalidade', nome: 'Proporcionalidade', temas: ['Proporcionalidade'] },
-    { id: 'raciocinio-porcentagem', nome: 'Porcentagem', temas: ['Porcentagem'] },
-    { id: 'raciocinio-matematica-financeira', nome: 'Matemática financeira', temas: ['Matemática financeira'] },
+] }];
+const TAXONOMIA_PP2 = [{ id: 'dpp-root', nome: 'Processo Penal · fichas (Revisão de Concursos)', filhos: [
+  { id: 'dpp-cap01', nome: '1. Fundamentos', filhos: [
+    { id: 'dpp-001', nome: 'Princípios Constitucionais do Processo Penal', codigo: 'DPP-001', imagens: ['imagens/processo-penal/DPP-001.jpg'] },
+    { id: 'dpp-002', nome: 'Sistema Acusatório e Lei Processual Penal', codigo: 'DPP-002', imagens: ['imagens/processo-penal/DPP-002.jpg'] },
   ] },
-  { id: 'raciocinio-contagem-e-probabilidade-grp', nome: 'Contagem e probabilidade', filhos: [
-    { id: 'raciocinio-analise-combinatoria', nome: 'Análise combinatória', temas: ['Análise combinatória'] },
-    { id: 'raciocinio-probabilidade', nome: 'Probabilidade', temas: ['Probabilidade'] },
-    { id: 'raciocinio-estatistica', nome: 'Estatística', temas: ['Estatística'] },
+  { id: 'dpp-cap02', nome: '2. Inquérito policial e diligências', filhos: [
+    { id: 'dpp-003', nome: 'Inquérito Policial: Conceito, Natureza e Finalidade', codigo: 'DPP-003', imagens: ['imagens/processo-penal/DPP-003.jpg'] },
+    { id: 'dpp-004', nome: 'Características do Inquérito Policial', codigo: 'DPP-004', imagens: ['imagens/processo-penal/DPP-004.jpg'] },
+    { id: 'dpp-005', nome: 'Valor Probatório e Dispensabilidade do Inquérito', codigo: 'DPP-005', imagens: ['imagens/processo-penal/DPP-005.jpg'] },
+    { id: 'dpp-006', nome: 'Titularidade, Atribuição e Polícia Judiciária', codigo: 'DPP-006', imagens: ['imagens/processo-penal/DPP-006.jpg'] },
+    { id: 'dpp-007', nome: 'Notitia Criminis e Delatio Criminis', codigo: 'DPP-007', imagens: ['imagens/processo-penal/DPP-007.jpg'] },
+    { id: 'dpp-008', nome: 'Formas de Instauração do Inquérito', codigo: 'DPP-008', imagens: ['imagens/processo-penal/DPP-008.jpg'] },
+    { id: 'dpp-009', nome: 'Instauração nos Crimes de Ação Condicionada e Privada', codigo: 'DPP-009', imagens: ['imagens/processo-penal/DPP-009.jpg'] },
+    { id: 'dpp-010', nome: 'Providências Imediatas no Local do Crime', codigo: 'DPP-010', imagens: ['imagens/processo-penal/DPP-010.jpg'] },
+    { id: 'dpp-011', nome: 'Diligências Investigatórias dos Arts. 6º e 13 do CPP', codigo: 'DPP-011', imagens: ['imagens/processo-penal/DPP-011.jpg'] },
+    { id: 'dpp-012', nome: 'Indiciamento', codigo: 'DPP-012', imagens: ['imagens/processo-penal/DPP-012.jpg'] },
+    { id: 'dpp-013', nome: 'Garantias do Investigado e Acesso da Defesa', codigo: 'DPP-013', imagens: ['imagens/processo-penal/DPP-013.jpg'] },
+    { id: 'dpp-014', nome: 'Prazos e Relatório Final do Inquérito', codigo: 'DPP-014', imagens: ['imagens/processo-penal/DPP-014.jpg'] },
+    { id: 'dpp-015', nome: 'Arquivamento do Inquérito Policial', codigo: 'DPP-015', imagens: ['imagens/processo-penal/DPP-015.jpg'] },
   ] },
-];
+  { id: 'dpp-cap03', nome: '3. Ação penal', filhos: [
+    { id: 'dpp-016', nome: 'Ação Penal: Conceito e Condições', codigo: 'DPP-016', imagens: ['imagens/processo-penal/DPP-016.jpg'] },
+    { id: 'dpp-017', nome: 'Ação Penal Pública Incondicionada', codigo: 'DPP-017', imagens: ['imagens/processo-penal/DPP-017.jpg'] },
+    { id: 'dpp-018', nome: 'Ação Pública Condicionada à Representação', codigo: 'DPP-018', imagens: ['imagens/processo-penal/DPP-018.jpg'] },
+    { id: 'dpp-019', nome: 'Ação Pública Condicionada à Requisição', codigo: 'DPP-019', imagens: ['imagens/processo-penal/DPP-019.jpg'] },
+    { id: 'dpp-020', nome: 'Ação Penal Privada Exclusiva e Personalíssima', codigo: 'DPP-020', imagens: ['imagens/processo-penal/DPP-020.jpg'] },
+    { id: 'dpp-021', nome: 'Ação Privada Subsidiária da Pública', codigo: 'DPP-021', imagens: ['imagens/processo-penal/DPP-021.jpg'] },
+    { id: 'dpp-022', nome: 'Princípios da Ação Penal Privada', codigo: 'DPP-022', imagens: ['imagens/processo-penal/DPP-022.jpg'] },
+    { id: 'dpp-023', nome: 'Decadência, Renúncia, Perdão e Perempção', codigo: 'DPP-023', imagens: ['imagens/processo-penal/DPP-023.jpg'] },
+    { id: 'dpp-024', nome: 'Acordo de Não Persecução Penal', codigo: 'DPP-024', imagens: ['imagens/processo-penal/DPP-024.jpg'] },
+  ] },
+  { id: 'dpp-cap04', nome: '4. TCO e atos processuais', filhos: [
+    { id: 'dpp-025', nome: 'Infrações de Menor Potencial Ofensivo e TCO', codigo: 'DPP-025', imagens: ['imagens/processo-penal/DPP-025.jpg'] },
+    { id: 'dpp-026', nome: 'Lavratura e Encaminhamento do TCO', codigo: 'DPP-026', imagens: ['imagens/processo-penal/DPP-026.jpg'] },
+    { id: 'dpp-027', nome: 'Composição Civil dos Danos', codigo: 'DPP-027', imagens: ['imagens/processo-penal/DPP-027.jpg'] },
+    { id: 'dpp-028', nome: 'Transação Penal', codigo: 'DPP-028', imagens: ['imagens/processo-penal/DPP-028.jpg'] },
+    { id: 'dpp-029', nome: 'Atos Processuais: Forma e Lugar', codigo: 'DPP-029', imagens: ['imagens/processo-penal/DPP-029.jpg'] },
+    { id: 'dpp-030', nome: 'Atos Processuais: Tempo e Prazos', codigo: 'DPP-030', imagens: ['imagens/processo-penal/DPP-030.jpg'] },
+  ] },
+  { id: 'dpp-cap05', nome: '5. Teoria geral da prova', filhos: [
+    { id: 'dpp-031a', nome: 'Prova: Conceito e Objeto', codigo: 'DPP-031A', imagens: ['imagens/processo-penal/DPP-031A.jpg'] },
+    { id: 'dpp-031b', nome: 'Prova: Classificações', codigo: 'DPP-031B', imagens: ['imagens/processo-penal/DPP-031B.jpg'] },
+    { id: 'dpp-032', nome: 'Sistemas de Valoração da Prova', codigo: 'DPP-032', imagens: ['imagens/processo-penal/DPP-032.jpg'] },
+    { id: 'dpp-033', nome: 'Ônus da Prova', codigo: 'DPP-033', imagens: ['imagens/processo-penal/DPP-033.jpg'] },
+    { id: 'dpp-034', nome: 'Iniciativa Probatória do Juiz e Limites', codigo: 'DPP-034', imagens: ['imagens/processo-penal/DPP-034.jpg'] },
+    { id: 'dpp-035', nome: 'Provas Ilícitas e Inadmissibilidade', codigo: 'DPP-035', imagens: ['imagens/processo-penal/DPP-035.jpg'] },
+    { id: 'dpp-036', nome: 'Prova Derivada, Fonte Independente e Descoberta Inevitável', codigo: 'DPP-036', imagens: ['imagens/processo-penal/DPP-036.jpg'] },
+  ] },
+  { id: 'dpp-cap06', nome: '6. Local do crime, cadeia de custódia e perícia', filhos: [
+    { id: 'dpp-037', nome: 'Preservação do Local do Crime', codigo: 'DPP-037', imagens: ['imagens/processo-penal/DPP-037.jpg'] },
+    { id: 'dpp-038', nome: 'Cadeia de Custódia: Conceito e Vestígio', codigo: 'DPP-038', imagens: ['imagens/processo-penal/DPP-038.jpg'] },
+    { id: 'dpp-039a', nome: 'Etapas da Cadeia de Custódia: do Reconhecimento ao Acondicionamento', codigo: 'DPP-039A', imagens: ['imagens/processo-penal/DPP-039A.jpg'] },
+    { id: 'dpp-039b', nome: 'Etapas da Cadeia de Custódia: do Transporte ao Descarte', codigo: 'DPP-039B', imagens: ['imagens/processo-penal/DPP-039B.jpg'] },
+    { id: 'dpp-040', nome: 'Exame de Corpo de Delito', codigo: 'DPP-040', imagens: ['imagens/processo-penal/DPP-040.jpg'] },
+    { id: 'dpp-041a', nome: 'Prova Pericial: Peritos e Assistente Técnico', codigo: 'DPP-041A', imagens: ['imagens/processo-penal/DPP-041A.jpg'] },
+    { id: 'dpp-041b', nome: 'Prova Pericial: Laudo, Quesitos e Valoração', codigo: 'DPP-041B', imagens: ['imagens/processo-penal/DPP-041B.jpg'] },
+  ] },
+  { id: 'dpp-cap07', nome: '7. Meios de prova pessoais e documentais', filhos: [
+    { id: 'dpp-042a', nome: 'Interrogatório do Acusado: Natureza, Momento e Estrutura', codigo: 'DPP-042A', imagens: ['imagens/processo-penal/DPP-042A.jpg'] },
+    { id: 'dpp-042b', nome: 'Interrogatório do Acusado: Videoconferência e Acessibilidade', codigo: 'DPP-042B', imagens: ['imagens/processo-penal/DPP-042B.jpg'] },
+    { id: 'dpp-043', nome: 'Direito ao Silêncio e Assistência Defensiva', codigo: 'DPP-043', imagens: ['imagens/processo-penal/DPP-043.jpg'] },
+    { id: 'dpp-044', nome: 'Confissão', codigo: 'DPP-044', imagens: ['imagens/processo-penal/DPP-044.jpg'] },
+    { id: 'dpp-045', nome: 'Declarações do Ofendido', codigo: 'DPP-045', imagens: ['imagens/processo-penal/DPP-045.jpg'] },
+    { id: 'dpp-046a', nome: 'Prova Testemunhal: Conceito e Características', codigo: 'DPP-046A', imagens: ['imagens/processo-penal/DPP-046A.jpg'] },
+    { id: 'dpp-046b', nome: 'Prova Testemunhal: Oitiva em Audiência', codigo: 'DPP-046B', imagens: ['imagens/processo-penal/DPP-046B.jpg'] },
+    { id: 'dpp-047', nome: 'Compromisso, Recusa e Proibição da Testemunha', codigo: 'DPP-047', imagens: ['imagens/processo-penal/DPP-047.jpg'] },
+    { id: 'dpp-048', nome: 'Prova Documental', codigo: 'DPP-048', imagens: ['imagens/processo-penal/DPP-048.jpg'] },
+  ] },
+  { id: 'dpp-cap08', nome: '8. Reconhecimento, acareação e indícios', filhos: [
+    { id: 'dpp-049a', nome: 'Reconhecimento de Pessoas: Procedimento Legal', codigo: 'DPP-049A', imagens: ['imagens/processo-penal/DPP-049A.jpg'] },
+    { id: 'dpp-049b', nome: 'Reconhecimento de Pessoas: Tema 1.258 do STJ', codigo: 'DPP-049B', imagens: ['imagens/processo-penal/DPP-049B.jpg'] },
+    { id: 'dpp-050', nome: 'Reconhecimento de Coisas', codigo: 'DPP-050', imagens: ['imagens/processo-penal/DPP-050.jpg'] },
+    { id: 'dpp-051', nome: 'Acareação', codigo: 'DPP-051', imagens: ['imagens/processo-penal/DPP-051.jpg'] },
+    { id: 'dpp-052', nome: 'Indícios', codigo: 'DPP-052', imagens: ['imagens/processo-penal/DPP-052.jpg'] },
+  ] },
+  { id: 'dpp-cap09', nome: '9. Busca e apreensão', filhos: [
+    { id: 'dpp-053', nome: 'Busca e Apreensão: Finalidades e Espécies', codigo: 'DPP-053', imagens: ['imagens/processo-penal/DPP-053.jpg'] },
+    { id: 'dpp-054a', nome: 'Busca Pessoal: Regra Legal e Fundada Suspeita', codigo: 'DPP-054A', imagens: ['imagens/processo-penal/DPP-054A.jpg'] },
+    { id: 'dpp-054b', nome: 'Busca Pessoal: Critérios do STJ e Atualização 2026', codigo: 'DPP-054B', imagens: ['imagens/processo-penal/DPP-054B.jpg'] },
+    { id: 'dpp-055', nome: 'Busca Domiciliar e Inviolabilidade da Casa', codigo: 'DPP-055', imagens: ['imagens/processo-penal/DPP-055.jpg'] },
+    { id: 'dpp-056', nome: 'Mandado de Busca Domiciliar: Requisitos e Horário', codigo: 'DPP-056', imagens: ['imagens/processo-penal/DPP-056.jpg'] },
+    { id: 'dpp-057', nome: 'Execução da Busca e Apreensão', codigo: 'DPP-057', imagens: ['imagens/processo-penal/DPP-057.jpg'] },
+  ] },
+  { id: 'dpp-cap10', nome: '10. Prisão e flagrante', filhos: [
+    { id: 'dpp-058a', nome: 'Prisão: Conceito e Espécies', codigo: 'DPP-058A', imagens: ['imagens/processo-penal/DPP-058A.jpg'] },
+    { id: 'dpp-058b', nome: 'Prisão: Formalidades e Garantias', codigo: 'DPP-058B', imagens: ['imagens/processo-penal/DPP-058B.jpg'] },
+    { id: 'dpp-059', nome: 'Mandado de Prisão e Cumprimento', codigo: 'DPP-059', imagens: ['imagens/processo-penal/DPP-059.jpg'] },
+    { id: 'dpp-060', nome: 'Espécies de Flagrante', codigo: 'DPP-060', imagens: ['imagens/processo-penal/DPP-060.jpg'] },
+    { id: 'dpp-061', nome: 'Flagrante Obrigatório e Facultativo', codigo: 'DPP-061', imagens: ['imagens/processo-penal/DPP-061.jpg'] },
+    { id: 'dpp-062', nome: 'Auto de Prisão em Flagrante e Garantias', codigo: 'DPP-062', imagens: ['imagens/processo-penal/DPP-062.jpg'] },
+    { id: 'dpp-063a', nome: 'Flagrante Preparado, Esperado, Retardado e Forjado', codigo: 'DPP-063A', imagens: ['imagens/processo-penal/DPP-063A.jpg'] },
+    { id: 'dpp-063b', nome: 'Audiência de Custódia: Providências Judiciais', codigo: 'DPP-063B', imagens: ['imagens/processo-penal/DPP-063B.jpg'] },
+  ] },
+  { id: 'dpp-cap11', nome: '11. Identificação criminal', filhos: [
+    { id: 'dpp-064a', nome: 'Identificação Criminal: Regra e Hipóteses Clássicas', codigo: 'DPP-064A', imagens: ['imagens/processo-penal/DPP-064A.jpg'] },
+    { id: 'dpp-064b', nome: 'Identificação Criminal: Novas Hipóteses da Lei 15.295/2025', codigo: 'DPP-064B', imagens: ['imagens/processo-penal/DPP-064B.jpg'] },
+    { id: 'dpp-065a', nome: 'Identificação Criminal: Procedimento e Garantias', codigo: 'DPP-065A', imagens: ['imagens/processo-penal/DPP-065A.jpg'] },
+    { id: 'dpp-065b', nome: 'Perfis Genéticos e Banco Multibiométrico', codigo: 'DPP-065B', imagens: ['imagens/processo-penal/DPP-065B.jpg'] },
+  ] },
+] }];
+const TAXONOMIA_RLM2 = [{ id: 'rlm-root', nome: 'Raciocínio Lógico-Matemático · fichas (Revisão de Concursos)', filhos: [
+  { id: 'rlm-cap01', nome: '1. Modelagem, equações e sistemas', filhos: [
+    { id: 'rlm-001', nome: 'Tradução de problemas para a linguagem algébrica', codigo: 'RLM-001', imagens: ['imagens/raciocinio/RLM-001.jpg'] },
+    { id: 'rlm-002', nome: 'Equação do 1º grau: conceito e equivalência', codigo: 'RLM-002', imagens: ['imagens/raciocinio/RLM-002.jpg'] },
+    { id: 'rlm-003', nome: 'Resolução de equações do 1º grau', codigo: 'RLM-003', imagens: ['imagens/raciocinio/RLM-003.jpg'] },
+    { id: 'rlm-004', nome: 'Equações do 1º grau com frações', codigo: 'RLM-004', imagens: ['imagens/raciocinio/RLM-004.jpg'] },
+    { id: 'rlm-005', nome: 'Problemas com equações do 1º grau', codigo: 'RLM-005', imagens: ['imagens/raciocinio/RLM-005.jpg'] },
+    { id: 'rlm-006', nome: 'Sistemas lineares 2 × 2: conceito e soluções', codigo: 'RLM-006', imagens: ['imagens/raciocinio/RLM-006.jpg', 'imagens/raciocinio/RLM-006-P2.jpg'] },
+    { id: 'rlm-007', nome: 'Sistemas lineares: método da substituição', codigo: 'RLM-007', imagens: ['imagens/raciocinio/RLM-007.jpg'] },
+    { id: 'rlm-008', nome: 'Sistemas lineares: método da adição', codigo: 'RLM-008', imagens: ['imagens/raciocinio/RLM-008.jpg'] },
+    { id: 'rlm-009', nome: 'Interpretação gráfica de sistemas lineares', codigo: 'RLM-009', imagens: ['imagens/raciocinio/RLM-009.jpg', 'imagens/raciocinio/RLM-009-P2.jpg'] },
+    { id: 'rlm-010', nome: 'Problemas modelados por sistemas lineares', codigo: 'RLM-010', imagens: ['imagens/raciocinio/RLM-010.jpg'] },
+    { id: 'rlm-011', nome: 'Equação do 2º grau e discriminante', codigo: 'RLM-011', imagens: ['imagens/raciocinio/RLM-011.jpg'] },
+    { id: 'rlm-012', nome: 'Resolução de equações do 2º grau', codigo: 'RLM-012', imagens: ['imagens/raciocinio/RLM-012.jpg'] },
+  ] },
+  { id: 'rlm-cap02', nome: '2. Funções e análise gráfica', filhos: [
+    { id: 'rlm-013', nome: 'Função, domínio, contradomínio e imagem', codigo: 'RLM-013', imagens: ['imagens/raciocinio/RLM-013.jpg'] },
+    { id: 'rlm-014', nome: 'Representações de uma função', codigo: 'RLM-014', imagens: ['imagens/raciocinio/RLM-014.jpg'] },
+    { id: 'rlm-015', nome: 'Domínio, imagem, zeros e interceptos no gráfico', codigo: 'RLM-015', imagens: ['imagens/raciocinio/RLM-015.jpg'] },
+    { id: 'rlm-016', nome: 'Crescimento e decrescimento de funções', codigo: 'RLM-016', imagens: ['imagens/raciocinio/RLM-016.jpg'] },
+    { id: 'rlm-017', nome: 'Função afim: conceito e lei de formação', codigo: 'RLM-017', imagens: ['imagens/raciocinio/RLM-017.jpg'] },
+    { id: 'rlm-018', nome: 'Coeficientes angular e linear', codigo: 'RLM-018', imagens: ['imagens/raciocinio/RLM-018.jpg'] },
+    { id: 'rlm-019', nome: 'Gráfico e zero da função afim', codigo: 'RLM-019', imagens: ['imagens/raciocinio/RLM-019.jpg'] },
+    { id: 'rlm-020', nome: 'Aplicações da função afim', codigo: 'RLM-020', imagens: ['imagens/raciocinio/RLM-020.jpg'] },
+    { id: 'rlm-021', nome: 'Função quadrática e parábola', codigo: 'RLM-021', imagens: ['imagens/raciocinio/RLM-021.jpg'] },
+    { id: 'rlm-022', nome: 'Concavidade e eixo de simetria', codigo: 'RLM-022', imagens: ['imagens/raciocinio/RLM-022.jpg'] },
+    { id: 'rlm-023', nome: 'Zeros da função quadrática', codigo: 'RLM-023', imagens: ['imagens/raciocinio/RLM-023.jpg', 'imagens/raciocinio/RLM-023-P2.jpg'] },
+    { id: 'rlm-024', nome: 'Vértice, valor máximo e valor mínimo', codigo: 'RLM-024', imagens: ['imagens/raciocinio/RLM-024.jpg'] },
+    { id: 'rlm-025', nome: 'Aplicações da função quadrática', codigo: 'RLM-025', imagens: ['imagens/raciocinio/RLM-025.jpg'] },
+    { id: 'rlm-026', nome: 'Função exponencial: conceito', codigo: 'RLM-026', imagens: ['imagens/raciocinio/RLM-026.jpg'] },
+    { id: 'rlm-027', nome: 'Crescimento e decaimento exponencial', codigo: 'RLM-027', imagens: ['imagens/raciocinio/RLM-027.jpg'] },
+    { id: 'rlm-028', nome: 'Função logarítmica: conceito e condições', codigo: 'RLM-028', imagens: ['imagens/raciocinio/RLM-028.jpg'] },
+    { id: 'rlm-029', nome: 'Propriedades dos logaritmos', codigo: 'RLM-029', imagens: ['imagens/raciocinio/RLM-029.jpg'] },
+    { id: 'rlm-030', nome: 'Gráfico e aplicações da função logarítmica', codigo: 'RLM-030', imagens: ['imagens/raciocinio/RLM-030.jpg'] },
+  ] },
+  { id: 'rlm-cap03', nome: '3. Taxas, razão, proporção e porcentagem', filhos: [
+    { id: 'rlm-031', nome: 'Taxa de variação de grandezas', codigo: 'RLM-031', imagens: ['imagens/raciocinio/RLM-031.jpg'] },
+    { id: 'rlm-032', nome: 'Taxa unitária e conversão de unidades', codigo: 'RLM-032', imagens: ['imagens/raciocinio/RLM-032.jpg'] },
+    { id: 'rlm-033', nome: 'Razão: conceito e aplicações', codigo: 'RLM-033', imagens: ['imagens/raciocinio/RLM-033.jpg'] },
+    { id: 'rlm-034', nome: 'Proporção e propriedade fundamental', codigo: 'RLM-034', imagens: ['imagens/raciocinio/RLM-034.jpg'] },
+    { id: 'rlm-035', nome: 'Grandezas diretamente proporcionais', codigo: 'RLM-035', imagens: ['imagens/raciocinio/RLM-035.jpg'] },
+    { id: 'rlm-036', nome: 'Grandezas inversamente proporcionais', codigo: 'RLM-036', imagens: ['imagens/raciocinio/RLM-036.jpg'] },
+    { id: 'rlm-037', nome: 'Divisão em partes proporcionais', codigo: 'RLM-037', imagens: ['imagens/raciocinio/RLM-037.jpg'] },
+    { id: 'rlm-038', nome: 'Regra de três simples direta', codigo: 'RLM-038', imagens: ['imagens/raciocinio/RLM-038.jpg'] },
+    { id: 'rlm-039', nome: 'Regra de três simples inversa', codigo: 'RLM-039', imagens: ['imagens/raciocinio/RLM-039.jpg'] },
+    { id: 'rlm-040', nome: 'Regra de três composta', codigo: 'RLM-040', imagens: ['imagens/raciocinio/RLM-040.jpg'] },
+    { id: 'rlm-041', nome: 'Porcentagem: conceito e cálculo', codigo: 'RLM-041', imagens: ['imagens/raciocinio/RLM-041.jpg'] },
+    { id: 'rlm-042', nome: 'Aumentos e descontos percentuais', codigo: 'RLM-042', imagens: ['imagens/raciocinio/RLM-042.jpg'] },
+    { id: 'rlm-043', nome: 'Porcentagens sucessivas e variação percentual', codigo: 'RLM-043', imagens: ['imagens/raciocinio/RLM-043.jpg'] },
+  ] },
+  { id: 'rlm-cap04', nome: '4. Sequências, PA e PG', filhos: [
+    { id: 'rlm-044', nome: 'Regularidades e padrões', codigo: 'RLM-044', imagens: ['imagens/raciocinio/RLM-044.jpg'] },
+    { id: 'rlm-045', nome: 'Sequências numéricas e lei de formação', codigo: 'RLM-045', imagens: ['imagens/raciocinio/RLM-045.jpg'] },
+    { id: 'rlm-046', nome: 'Sequências definidas por recorrência', codigo: 'RLM-046', imagens: ['imagens/raciocinio/RLM-046.jpg'] },
+    { id: 'rlm-047', nome: 'Progressão aritmética e razão', codigo: 'RLM-047', imagens: ['imagens/raciocinio/RLM-047.jpg'] },
+    { id: 'rlm-048', nome: 'Termo geral da progressão aritmética', codigo: 'RLM-048', imagens: ['imagens/raciocinio/RLM-048.jpg'] },
+    { id: 'rlm-049', nome: 'Soma dos termos da progressão aritmética', codigo: 'RLM-049', imagens: ['imagens/raciocinio/RLM-049.jpg'] },
+    { id: 'rlm-050', nome: 'Progressão geométrica e razão', codigo: 'RLM-050', imagens: ['imagens/raciocinio/RLM-050.jpg'] },
+    { id: 'rlm-051', nome: 'Termo geral e soma da progressão geométrica', codigo: 'RLM-051', imagens: ['imagens/raciocinio/RLM-051.jpg'] },
+  ] },
+  { id: 'rlm-cap05', nome: '5. Contagem e probabilidade', filhos: [
+    { id: 'rlm-052', nome: 'Princípio fundamental da contagem', codigo: 'RLM-052', imagens: ['imagens/raciocinio/RLM-052.jpg', 'imagens/raciocinio/RLM-052-P2.jpg'] },
+    { id: 'rlm-053', nome: 'Fatorial', codigo: 'RLM-053', imagens: ['imagens/raciocinio/RLM-053.jpg'] },
+    { id: 'rlm-054', nome: 'Permutação simples', codigo: 'RLM-054', imagens: ['imagens/raciocinio/RLM-054.jpg'] },
+    { id: 'rlm-055', nome: 'Permutação com repetição', codigo: 'RLM-055', imagens: ['imagens/raciocinio/RLM-055.jpg'] },
+    { id: 'rlm-056', nome: 'Arranjo simples', codigo: 'RLM-056', imagens: ['imagens/raciocinio/RLM-056.jpg'] },
+    { id: 'rlm-057', nome: 'Combinação simples', codigo: 'RLM-057', imagens: ['imagens/raciocinio/RLM-057.jpg'] },
+    { id: 'rlm-058', nome: 'Espaço amostral e eventos', codigo: 'RLM-058', imagens: ['imagens/raciocinio/RLM-058.jpg'] },
+    { id: 'rlm-059', nome: 'Probabilidade clássica e evento complementar', codigo: 'RLM-059', imagens: ['imagens/raciocinio/RLM-059.jpg'] },
+    { id: 'rlm-060', nome: 'União e interseção de eventos', codigo: 'RLM-060', imagens: ['imagens/raciocinio/RLM-060.jpg'] },
+    { id: 'rlm-061', nome: 'Probabilidade condicional e independência', codigo: 'RLM-061', imagens: ['imagens/raciocinio/RLM-061.jpg', 'imagens/raciocinio/RLM-061-P2.jpg'] },
+  ] },
+  { id: 'rlm-cap06', nome: '6. Estatística e análise de dados', filhos: [
+    { id: 'rlm-062', nome: 'População, amostra e tipos de variável', codigo: 'RLM-062', imagens: ['imagens/raciocinio/RLM-062.jpg'] },
+    { id: 'rlm-063', nome: 'Leitura e interpretação de tabelas', codigo: 'RLM-063', imagens: ['imagens/raciocinio/RLM-063.jpg'] },
+    { id: 'rlm-064', nome: 'Gráficos de barras e de colunas', codigo: 'RLM-064', imagens: ['imagens/raciocinio/RLM-064.jpg'] },
+    { id: 'rlm-065', nome: 'Gráficos de linhas', codigo: 'RLM-065', imagens: ['imagens/raciocinio/RLM-065.jpg'] },
+    { id: 'rlm-066', nome: 'Gráficos de setores', codigo: 'RLM-066', imagens: ['imagens/raciocinio/RLM-066.jpg'] },
+    { id: 'rlm-067', nome: 'Média aritmética simples', codigo: 'RLM-067', imagens: ['imagens/raciocinio/RLM-067.jpg'] },
+    { id: 'rlm-068', nome: 'Média aritmética ponderada', codigo: 'RLM-068', imagens: ['imagens/raciocinio/RLM-068.jpg'] },
+    { id: 'rlm-069', nome: 'Mediana e moda', codigo: 'RLM-069', imagens: ['imagens/raciocinio/RLM-069.jpg'] },
+    { id: 'rlm-070', nome: 'Amplitude, variância e desvio padrão', codigo: 'RLM-070', imagens: ['imagens/raciocinio/RLM-070.jpg'] },
+  ] },
+  { id: 'rlm-cap07', nome: '7. Teoria dos conjuntos', filhos: [
+    { id: 'rlm-071', nome: 'Conjuntos, elementos e notação', codigo: 'RLM-071', imagens: ['imagens/raciocinio/RLM-071.jpg'] },
+    { id: 'rlm-072', nome: 'Subconjuntos e relação de inclusão', codigo: 'RLM-072', imagens: ['imagens/raciocinio/RLM-072.jpg'] },
+    { id: 'rlm-073', nome: 'União e interseção de conjuntos', codigo: 'RLM-073', imagens: ['imagens/raciocinio/RLM-073.jpg'] },
+    { id: 'rlm-074', nome: 'Diferença e complementar de conjuntos', codigo: 'RLM-074', imagens: ['imagens/raciocinio/RLM-074.jpg'] },
+    { id: 'rlm-075', nome: 'Diagramas de Venn', codigo: 'RLM-075', imagens: ['imagens/raciocinio/RLM-075.jpg'] },
+    { id: 'rlm-076', nome: 'Cardinalidade e princípio da inclusão-exclusão', codigo: 'RLM-076', imagens: ['imagens/raciocinio/RLM-076.jpg'] },
+  ] },
+  { id: 'rlm-cap08', nome: '8. Geometria, escalas e métrica', filhos: [
+    { id: 'rlm-077', nome: 'Figuras planas em desenhos, mapas e plantas', codigo: 'RLM-077', imagens: ['imagens/raciocinio/RLM-077.jpg'] },
+    { id: 'rlm-078', nome: 'Escala numérica e escala gráfica', codigo: 'RLM-078', imagens: ['imagens/raciocinio/RLM-078.jpg'] },
+    { id: 'rlm-079', nome: 'Problemas de distância com escalas', codigo: 'RLM-079', imagens: ['imagens/raciocinio/RLM-079.jpg'] },
+    { id: 'rlm-080', nome: 'Visualização espacial e vistas de um sólido', codigo: 'RLM-080', imagens: ['imagens/raciocinio/RLM-080.jpg'] },
+    { id: 'rlm-081', nome: 'Projeções ortogonais', codigo: 'RLM-081', imagens: ['imagens/raciocinio/RLM-081.jpg', 'imagens/raciocinio/RLM-081-P2.jpg'] },
+    { id: 'rlm-082', nome: 'Planificações de poliedros', codigo: 'RLM-082', imagens: ['imagens/raciocinio/RLM-082.jpg'] },
+    { id: 'rlm-083', nome: 'Cortes e seções de sólidos', codigo: 'RLM-083', imagens: ['imagens/raciocinio/RLM-083.jpg'] },
+    { id: 'rlm-084', nome: 'Perímetro de figuras planas', codigo: 'RLM-084', imagens: ['imagens/raciocinio/RLM-084.jpg'] },
+    { id: 'rlm-085', nome: 'Área de triângulos e quadriláteros', codigo: 'RLM-085', imagens: ['imagens/raciocinio/RLM-085.jpg'] },
+    { id: 'rlm-086', nome: 'Área do círculo', codigo: 'RLM-086', imagens: ['imagens/raciocinio/RLM-086.jpg'] },
+    { id: 'rlm-087', nome: 'Áreas de figuras compostas', codigo: 'RLM-087', imagens: ['imagens/raciocinio/RLM-087.jpg'] },
+    { id: 'rlm-088', nome: 'Volume de cubos e paralelepípedos', codigo: 'RLM-088', imagens: ['imagens/raciocinio/RLM-088.jpg'] },
+    { id: 'rlm-089', nome: 'Volume de prismas e cilindros', codigo: 'RLM-089', imagens: ['imagens/raciocinio/RLM-089.jpg'] },
+    { id: 'rlm-090', nome: 'Estimativas e aplicações de áreas e volumes', codigo: 'RLM-090', imagens: ['imagens/raciocinio/RLM-090.jpg'] },
+  ] },
+] }];
 
 const TAXONOMIA_FERROVIAS = [{ id: 'fer-root', nome: 'Ferrovias · Regulamento dos Transportes Ferroviários (Decreto 1.832/1996)', filhos: [
   { id: 'fer-contexto', nome: '0. Contexto constitucional · PRF em ferrovias (EC 142/2026)' },
@@ -1815,24 +2489,29 @@ const TAXONOMIAS_POR_MATERIA = {
   historia: TAXONOMIA_HIST,
   ferrovias: TAXONOMIA_FERROVIAS,
   hidrovias: TAXONOMIA_HIDROVIAS,
-  administrativo: TAXONOMIA_ADM,
-  constitucional: TAXONOMIA_CONST,
-  'direitos-humanos': TAXONOMIA_DH,
-  etica: TAXONOMIA_ETICA,
-  fisica: TAXONOMIA_FIS,
-  geopolitica: TAXONOMIA_GEO,
-  informatica: TAXONOMIA_INFO,
-  ingles: TAXONOMIA_ING,
+  administrativo: TAXONOMIA_ADM2,
+  constitucional: TAXONOMIA_CONST2,
+  'direitos-humanos': TAXONOMIA_DHI2,
+  etica: TAXONOMIA_ETC,
+  fisica: TAXONOMIA_FIS2,
+  geopolitica: TAXONOMIA_GEO2,
+  informatica: TAXONOMIA_INF2,
+  ingles: TAXONOMIA_ING2,
+  espanhol: TAXONOMIA_ESP,
   'leg-especial': TAXONOMIA_LEGESP,
-  penal: TAXONOMIA_PENAL,
-  'processo-penal': TAXONOMIA_PP,
-  raciocinio: TAXONOMIA_RAC,
+  penal: TAXONOMIA_PEN2,
+  'processo-penal': TAXONOMIA_PP2,
+  raciocinio: TAXONOMIA_RLM2,
 };
 const NOS_POR_MATERIA = Object.fromEntries(Object.entries(TAXONOMIAS_POR_MATERIA).map(([k, v]) => [k, k === 'portugues' ? NOS_PT : k === 'transito' ? NOS_CTB : percorrerTaxonomiaPt(v)]));
 const taxonomiaMateria = materia => TAXONOMIAS_POR_MATERIA[materia] || null;
 const nosTaxonomia = materia => NOS_POR_MATERIA[materia] || [];
 const noTaxPorId = (materia, id) => nosTaxonomia(materia).find(n => n.id === id);
 const noTaxPorTema = (materia, tema) => nosTaxonomia(materia).find(n => temasDiretosTaxonomia(n).includes(tema));
+/* Nome pra mostrar ao humano no lugar do id cru da ficha (ex. 'etic-001' -> 'Ética e moral: conceitos e diferenças').
+   Para materias sem taxonomia profunda, tema ja É o nome legivel, e o lookup simplesmente nao acha nada
+   e cai no fallback (devolve o proprio tema), entao esta funcao e sempre segura de usar na exibicao. */
+const nomeExibicaoTema = (materia, tema) => { const no = noTaxPorTema(materia, tema); return (no && no.nome) || tema; };
 function caminhoTaxonomia(materia, tema) {
   if (taxonomiaMateria(materia)) {
     const no = noTaxPorTema(materia, tema) || noTaxPorId(materia, tema);
@@ -2038,6 +2717,10 @@ const temaCompleto = t => Number(t.total || 0) > 0 && Number(t.respondidas || 0)
 // ST_IMG_PASTA !== null = esse mundo está aberto, como um overlay por cima de tudo, pra uma pasta
 // específica; dentro dele (e só dentro dele) existe o botão de colar/ver/apagar imagem.
 let ST_IMG_PASTA = null; // {materia, tema, nome} — tema = id do nó da taxonomia; nome = nome da pasta (título do overlay)
+// Liga por 1 render quando a pasta/folha ativa da arvore muda (abrirStamina), pra centralizar a
+// selecionada na vertical do painel em vez de so preservar o scrollTop antigo (que deixava a folha
+// clicada sumir pra cima da tela). Fora disso (responder pergunta, votar etc.) o scroll so e preservado.
+let ST_CENTRALIZAR_ARVORE = false;
 let ST_COLAR_ALVO = null; // {materia, tema} (tema = id do nó) da pasta em que o próximo arquivo escolhido deve ser colado
 let ST_IMGS_POR_NO = new Map(); // id do nó da taxonomia -> [{id, nome, mime}]
 let ST_IMGS_MATERIA_CARREGADA = null;
@@ -2065,6 +2748,18 @@ async function carregarArtigosCTB() {
 const PE_DA_LETRA_REGRA_UNICA = {
   portugues: 'dados/pt_regras.json',
   historia: 'dados/hist_fichas.json',
+  etica: 'dados/etica_fichas.json',
+  geopolitica: 'dados/geo_fichas.json',
+  ingles: 'dados/ing_fichas.json',
+  espanhol: 'dados/esp_fichas.json',
+  fisica: 'dados/fis_fichas.json',
+  constitucional: 'dados/con_fichas.json',
+  penal: 'dados/pen_fichas.json',
+  'processo-penal': 'dados/dpp_fichas.json',
+  administrativo: 'dados/adm_fichas.json',
+  'direitos-humanos': 'dados/dhi_fichas.json',
+  raciocinio: 'dados/rlm_fichas.json',
+  informatica: 'dados/inf_fichas.json',
 };
 const REGRA_UNICA_CACHE = {}; // materia -> {"por-001": "texto..."} ou undefined se ainda nao carregou
 const REGRA_UNICA_CARREGANDO = {};
@@ -2149,7 +2844,7 @@ function renderStTree() {
           // Quando o arquivo é a própria pasta (ou "questões gerais" dela), o nome já apareceu no
           // cabeçalho da pasta logo acima — aqui dentro mostra só o ícone, sem repetir o nome.
           const soIcone = t.tema === n.id || t.tema === n.nome;
-          const nomeArquivo = soIcone ? '' : t.tema;
+          const nomeArquivo = soIcone ? '' : nomeExibicaoTema(m.slug, t.tema);
           return '<button type="button" class="st-file ' + (soIcone ? 'st-file-so-icone ' : '') + (status && status.dominado ? 'mastered ' : '') + (selected ? 'selected' : '') + '" data-st-materia="' + esc(m.slug) + '" data-st-tema="' + esc(t.tema) + '" title="Treinar apenas este tema"' + (soIcone ? ' aria-label="Treinar ' + esc(n.nome) + '"' : '') + '><span class="st-file-name">' + esc(nomeArquivo) + '</span><small class="st-count">' + Number(t.total || 0) + '</small>' + (status && status.dominado ? '<span class="check" aria-label="Dominado">✓</span>' : '') + '</button>';
         }).join('');
         const total = diretos.reduce((sum, t) => sum + Number(t.total || 0), 0) + (n.filhos || []).reduce((sum, f) => sum + contar(f), 0);
@@ -2174,7 +2869,7 @@ function renderStTree() {
       const outrosCompleto = outros.length > 0 && outros.every(temaCompleto);
       const outrosHtml = outros.length ? '<details class="' + (outrosCompleto ? 'completo' : '') + '" data-st-key="outros:' + esc(m.slug) + '"><summary>Outros assuntos<small class="st-count">' + outros.reduce((s, t) => s + Number(t.total || 0), 0) + ' questões</small></summary><div class="children">' + outros.map(t => {
         const status = TOPICOS[m.slug + '|' + t.tema], selected = ST.tema === t.tema;
-        return '<button class="' + (status && status.dominado ? 'mastered ' : '') + (selected ? 'selected' : '') + '" data-st-materia="' + esc(m.slug) + '" data-st-tema="' + esc(t.tema) + '"><span>' + esc(t.tema) + '</span><small class="st-count">' + Number(t.total || 0) + '</small>' + (status && status.dominado ? '<span class="check">✓</span>' : '') + '</button>';
+        return '<button class="' + (status && status.dominado ? 'mastered ' : '') + (selected ? 'selected' : '') + '" data-st-materia="' + esc(m.slug) + '" data-st-tema="' + esc(t.tema) + '"><span>' + esc(nomeExibicaoTema(m.slug, t.tema)) + '</span><small class="st-count">' + Number(t.total || 0) + '</small>' + (status && status.dominado ? '<span class="check">✓</span>' : '') + '</button>';
       }).join('') + '</div></details>' : '';
       const materiaCompleto = temas.every(temaCompleto);
       return '<details class="' + (materiaCompleto ? 'completo' : '') + '" data-st-key="materia:' + esc(m.slug) + '"' + (m.slug === ST.materia ? ' open' : '') + '><summary>' + esc(m.curto || curto(m.slug)) + '<small class="st-count">' + temas.reduce((s, t) => s + Number(t.total || 0), 0) + ' questões</small></summary><div class="children">' + taxonomia.map(n => renderNo(n)).join('') + outrosHtml + '</div></details>';
@@ -2185,7 +2880,7 @@ function renderStTree() {
       const rows = temasGrupo.map(t => {
         const status = TOPICOS[m.slug + '|' + t.tema];
         const selected = ST.materia === m.slug && ST.tema === t.tema;
-        return '<button class="' + (status && status.dominado ? 'mastered ' : '') + (selected ? 'selected' : '') + '" data-st-materia="' + esc(m.slug) + '" data-st-tema="' + esc(t.tema) + '"><span>' + esc(t.tema) + '</span><small class="st-count">' + Number(t.total || 0) + '</small>' + (status && status.dominado ? '<span class="check" aria-label="Dominado">✓</span>' : '') + '</button>';
+        return '<button class="' + (status && status.dominado ? 'mastered ' : '') + (selected ? 'selected' : '') + '" data-st-materia="' + esc(m.slug) + '" data-st-tema="' + esc(t.tema) + '"><span>' + esc(nomeExibicaoTema(m.slug, t.tema)) + '</span><small class="st-count">' + Number(t.total || 0) + '</small>' + (status && status.dominado ? '<span class="check" aria-label="Dominado">✓</span>' : '') + '</button>';
       }).join('');
       const questoesGrupo = temasGrupo.reduce((n, t) => n + Number(t.total || 0), 0);
       const grupoCompleto = temasGrupo.every(temaCompleto);
@@ -2256,6 +2951,7 @@ function carregarSt() {
 async function abrirStamina(materia, tema) {
   pararCron();
   ST_IMG_PASTA = null;
+  ST_CENTRALIZAR_ARVORE = true;
   if (ST_IMGS_MATERIA_CARREGADA !== materia) carregarImagensStamina(materia);
   ST.materia = materia; ST.tema = tema; ST.seed = Math.random().toString(36).slice(2, 8); ST.instante = null; ST.carregando = null; ST.fila = []; ST.total = 0; ST.pos = 0; ST.resp = {};
   ST.feitas = 0; ST.certas = 0; ST.puladas = 0; ST.aviso = ''; ST.erro = ''; ST.iniciado = true;
@@ -2427,7 +3123,7 @@ function renderStamina(foco) {
   const opt = (v, rot, atual) => `<option value="${esc(v)}"${atual === v ? ' selected' : ''}>${esc(rot)}</option>`;
   const selM = `<label class="campo"><span>Matéria</span><select id="st-materia">${ms.map(s => opt(s, `${curto(s)} (${OBJ.temas.filter(t => t.materia === s).reduce((n, t) => n + t.total, 0)})`, ST.materia)).join('')}${opt('todas', 'Todas misturadas', ST.materia)}</select></label>`;
   const pastaSelecionada = noTaxPorId(ST.materia, ST.tema);
-  const selT = `<label class="campo"><span>Tema</span><select id="st-tema">${opt('todos', 'Todos os temas', ST.tema)}${pastaSelecionada ? opt(ST.tema, pastaSelecionada.nome, ST.tema) : ''}${ST.materia === 'todas' ? '' : temas.map(t => opt(t.tema, t.tema, ST.tema)).join('')}${opt('erros', `Meus erros (${nErr})`, ST.tema)}${opt('naocurti', `Não curti (${nNaoCurti})`, ST.tema)}</select></label>`;
+  const selT = `<label class="campo"><span>Tema</span><select id="st-tema">${opt('todos', 'Todos os temas', ST.tema)}${pastaSelecionada ? opt(ST.tema, pastaSelecionada.nome, ST.tema) : ''}${ST.materia === 'todas' ? '' : temas.map(t => opt(t.tema, nomeExibicaoTema(ST.materia, t.tema), ST.tema)).join('')}${opt('erros', `Meus erros (${nErr})`, ST.tema)}${opt('naocurti', `Não curti (${nNaoCurti})`, ST.tema)}</select></label>`;
   // Botão de imagens desta pasta, fora da árvore: no mobile a árvore (.st-sidebar) fica escondida e o
   // único jeito de abrir uma pasta é por este dropdown de Tema, então o ícone de imagem precisa de uma
   // segunda porta de entrada aqui, não só na árvore. Só aparece quando a pasta atual é uma pasta-folha
@@ -2469,7 +3165,7 @@ function renderStamina(foco) {
       <div class="vote">O que achou da pergunta? <button class="vt-ic curti" data-v="g" aria-pressed="${q.dificuldade === 'g'}" title="Curti" aria-label="Curti: gostei, quero mais algumas desse tipo">👍</button><button class="vt-ic naocurti" data-v="n" aria-pressed="${q.dificuldade === 'n'}" title="Não curti" aria-label="Não curti: a pergunta não ficou boa, vai ser trocada por outra no próximo lote">👎</button><button class="vt-ic amei" data-v="a" aria-pressed="${q.dificuldade === 'a'}" title="Amei" aria-label="Amei: quero bastante desse tipo">❤️</button></div>
       ${!ok && !q._rev ? (() => { const d = ST.fila.findIndex(x => x._k === q.id + '#rev') - ST.pos - 1; return `<p class="nota">Esta pergunta volta ${d > 0 ? `daqui a ${plural(d, 'pergunta', 'perguntas')}` : 'logo em seguida'}, para você fixar.</p>`; })() : ''}
       <button class="btn laranja largo" id="st-prox" style="min-height:50px">Próxima</button>` : '<p class="nota">Toque na alternativa. A correção aparece na hora. No teclado: A a D e Enter.</p>';
-    const tag = `${q._rev ? '<b>Revisão</b> · ' : ''}${ST.materia === 'todas' ? esc(curto(q.materia)) + ' · ' : ''}${esc(q.tema)}`;
+    const tag = `${q._rev ? '<b>Revisão</b> · ' : ''}${ST.materia === 'todas' ? esc(curto(q.materia)) + ' · ' : ''}${esc(nomeExibicaoTema(q.materia, q.tema))}`;
     const barra = !r && TEMPO_LIGADO ? '<div class="cron" aria-hidden="true"><i id="st-cron"></i></div>' : '';
     corpo = `<article class="oq st-question" data-id="${esc(q.id)}"><div class="st-prompt"><span class="st-tag">${tag}</span>${barra}<p class="en" id="st-en" tabindex="-1">${esc(q.enunciado)}</p><div class="alts" role="group" aria-label="Alternativas">${alts}</div>${r ? '' : '<p class="nota st-instruction">Toque na alternativa. A correção aparece na hora. No teclado: A a D e Enter.</p>'}</div><div class="st-feedback" aria-live="polite">${r ? depois : ''}</div></article>`;
   }
@@ -2484,10 +3180,16 @@ function renderStamina(foco) {
     <p class="nota st-status" id="st-aviso" role="status"${ST.aviso ? '' : ' hidden'}>${esc(ST.aviso)}</p>`}${corpo}</main>
   </div></div>`;
   const sidebarAtual = el.querySelector('.st-sidebar');
-  if (sidebarAtual && scrollSidebar !== null) {
-    sidebarAtual.scrollTop = scrollSidebar;
+  if (sidebarAtual) {
     sidebarAtual.querySelectorAll('.st-tree details[data-st-key]').forEach(d => { if (pastasAbertas.has(d.dataset.stKey)) d.open = true; });
+    const selecionada = ST_CENTRALIZAR_ARVORE ? sidebarAtual.querySelector('.st-tree .selected') : null;
+    if (selecionada) {
+      sidebarAtual.scrollTop = Math.max(0, selecionada.offsetTop - sidebarAtual.clientHeight / 2 + selecionada.offsetHeight / 2);
+    } else if (scrollSidebar !== null) {
+      sidebarAtual.scrollTop = scrollSidebar;
+    }
   }
+  ST_CENTRALIZAR_ARVORE = false;
   ST.aviso = '';
   if (foco === 'en' && $('st-en')) $('st-en').focus({ preventScroll: true });
   if (foco === 'prox' && $('st-prox')) $('st-prox').focus({ preventScroll: true });

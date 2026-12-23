@@ -1,7 +1,7 @@
 [
   {
     "id": "pen-0001",
-    "tema": "Aplicação da lei penal",
+    "tema": "pen-006",
     "ref": "CP, art. 1º",
     "enunciado": "Não há crime sem lei anterior que o defina, nem pena sem prévia cominação legal.",
     "gabarito": "C",
@@ -17,7 +17,7 @@
   },
   {
     "id": "pen-0002",
-    "tema": "Aplicação da lei penal",
+    "tema": "pen-006",
     "ref": "CP, art. 2º",
     "enunciado": "Ninguém pode ser punido por fato que lei posterior deixa de considerar crime, cessando em virtude dela a execução e os efeitos civis da sentença condenatória.",
     "gabarito": "E",
@@ -33,7 +33,7 @@
   },
   {
     "id": "pen-0003",
-    "tema": "Aplicação da lei penal",
+    "tema": "pen-006",
     "ref": "CP, art. 2º, parágrafo único",
     "enunciado": "A lei posterior que de qualquer modo favorecer o agente aplica-se aos fatos anteriores, salvo se já decididos por sentença condenatória transitada em julgado.",
     "gabarito": "E",
@@ -49,7 +49,7 @@
   },
   {
     "id": "pen-0004",
-    "tema": "Aplicação da lei penal",
+    "tema": "pen-006",
     "ref": "CP, art. 4º",
     "enunciado": "Considera-se praticado o crime no momento do resultado, ainda que outro seja o momento da ação ou omissão.",
     "gabarito": "E",
@@ -65,7 +65,7 @@
   },
   {
     "id": "pen-0005",
-    "tema": "Aplicação da lei penal",
+    "tema": "pen-006",
     "ref": "CP, art. 6º",
     "enunciado": "Quanto ao lugar do crime, o Código Penal adotou a teoria da atividade, considerando apenas o local da ação ou omissão.",
     "gabarito": "E",
@@ -81,7 +81,7 @@
   },
   {
     "id": "pen-0006",
-    "tema": "Aplicação da lei penal",
+    "tema": "pen-006",
     "ref": "CP, art. 3º",
     "enunciado": "A lei excepcional ou temporária, embora decorrido o período de sua duração ou cessadas as circunstâncias que a determinaram, aplica-se ao fato praticado durante sua vigência.",
     "gabarito": "C",
@@ -97,7 +97,7 @@
   },
   {
     "id": "pen-0007",
-    "tema": "Teoria do crime",
+    "tema": "pen-018",
     "ref": "CP, art. 18, I",
     "enunciado": "No crime doloso, o agente quis o resultado, não abrangendo o dolo a hipótese em que ele apenas assume o risco de produzi-lo.",
     "gabarito": "E",
@@ -113,7 +113,7 @@
   },
   {
     "id": "pen-0008",
-    "tema": "Teoria do crime",
+    "tema": "pen-018",
     "ref": "CP, art. 18, parágrafo único",
     "enunciado": "Admite-se a punição de fato a título de culpa ainda que a lei não preveja expressamente a modalidade culposa do crime.",
     "gabarito": "E",
@@ -129,7 +129,7 @@
   },
   {
     "id": "pen-0009",
-    "tema": "Teoria do crime",
+    "tema": "pen-018",
     "ref": "CP, art. 14, parágrafo único",
     "enunciado": "Pune-se a tentativa, salvo disposição em contrário, com a pena correspondente ao crime consumado, diminuída de um a dois terços.",
     "gabarito": "C",
@@ -145,7 +145,7 @@
   },
   {
     "id": "pen-0010",
-    "tema": "Teoria do crime",
+    "tema": "pen-018",
     "ref": "CP, art. 15",
     "enunciado": "Na desistência voluntária, o agente responde pela tentativa do crime que pretendia praticar.",
     "gabarito": "E",
@@ -161,7 +161,7 @@
   },
   {
     "id": "pen-0011",
-    "tema": "Teoria do crime",
+    "tema": "pen-018",
     "ref": "CP, art. 16",
     "enunciado": "Nos crimes cometidos sem violência ou grave ameaça à pessoa, reparado o dano ou restituída a coisa até o recebimento da denúncia ou da queixa, por ato voluntário do agente, a pena será reduzida de um a dois terços.",
     "gabarito": "C",
@@ -177,7 +177,7 @@
   },
   {
     "id": "pen-0012",
-    "tema": "Teoria do crime",
+    "tema": "pen-018",
     "ref": "CP, art. 16",
     "enunciado": "O arrependimento posterior pode ser reconhecido no crime de roubo, desde que a coisa seja restituída antes do recebimento da denúncia.",
     "gabarito": "E",
@@ -193,7 +193,7 @@
   },
   {
     "id": "pen-0013",
-    "tema": "Teoria do crime",
+    "tema": "pen-018",
     "ref": "CP, art. 17",
     "enunciado": "Não se pune a tentativa quando, por ineficácia absoluta do meio ou por absoluta impropriedade do objeto, é impossível consumar-se o crime.",
     "gabarito": "C",
@@ -209,7 +209,7 @@
   },
   {
     "id": "pen-0014",
-    "tema": "Excludentes de ilicitude",
+    "tema": "pen-034",
     "ref": "CP, art. 23",
     "enunciado": "Não há crime quando o agente pratica o fato em estado de necessidade, em legítima defesa, em estrito cumprimento de dever legal ou no exercício regular de direito.",
     "gabarito": "C",
@@ -225,7 +225,7 @@
   },
   {
     "id": "pen-0015",
-    "tema": "Excludentes de ilicitude",
+    "tema": "pen-034",
     "ref": "CP, art. 25",
     "enunciado": "A legítima defesa pode ser invocada contra agressão futura, desde que provável.",
     "gabarito": "E",
@@ -241,7 +241,7 @@
   },
   {
     "id": "pen-0016",
-    "tema": "Excludentes de ilicitude",
+    "tema": "pen-034",
     "ref": "CP, art. 25, parágrafo único",
     "enunciado": "Considera-se em legítima defesa o agente de segurança pública que repele agressão ou risco de agressão a vítima mantida refém durante a prática de crimes.",
     "gabarito": "C",
@@ -257,7 +257,7 @@
   },
   {
     "id": "pen-0017",
-    "tema": "Excludentes de ilicitude",
+    "tema": "pen-034",
     "ref": "CP, art. 23, parágrafo único",
     "enunciado": "Em qualquer das hipóteses de exclusão de ilicitude, o agente responderá pelo excesso doloso ou culposo.",
     "gabarito": "C",
@@ -273,7 +273,7 @@
   },
   {
     "id": "pen-0018",
-    "tema": "Culpabilidade",
+    "tema": "pen-038",
     "ref": "CP, art. 27",
     "enunciado": "Os menores de dezoito anos são penalmente inimputáveis, ficando sujeitos às normas estabelecidas na legislação especial.",
     "gabarito": "C",
@@ -289,7 +289,7 @@
   },
   {
     "id": "pen-0019",
-    "tema": "Culpabilidade",
+    "tema": "pen-038",
     "ref": "CP, art. 28, § 1º",
     "enunciado": "É isento de pena o agente que, por embriaguez completa proveniente de caso fortuito ou força maior, era, ao tempo da ação ou omissão, inteiramente incapaz de entender o caráter ilícito do fato ou de determinar-se de acordo com esse entendimento.",
     "gabarito": "C",
@@ -305,7 +305,7 @@
   },
   {
     "id": "pen-0020",
-    "tema": "Culpabilidade",
+    "tema": "pen-038",
     "ref": "CP, art. 28, II",
     "enunciado": "A embriaguez voluntária ou culposa, pelo álcool ou substância de efeitos análogos, exclui a imputabilidade penal.",
     "gabarito": "E",
@@ -321,7 +321,7 @@
   },
   {
     "id": "pen-0021",
-    "tema": "Erro",
+    "tema": "pen-026",
     "ref": "CP, art. 20",
     "enunciado": "O erro sobre elemento constitutivo do tipo legal de crime exclui o dolo, mas permite a punição por crime culposo, se previsto em lei.",
     "gabarito": "C",
@@ -337,7 +337,7 @@
   },
   {
     "id": "pen-0022",
-    "tema": "Erro",
+    "tema": "pen-026",
     "ref": "CP, art. 21",
     "enunciado": "O erro sobre a ilicitude do fato, se inevitável, apenas diminui a pena.",
     "gabarito": "E",
@@ -417,7 +417,7 @@
   },
   {
     "id": "pen-0027",
-    "tema": "Crimes contra a pessoa",
+    "tema": "pen-041",
     "ref": "CP, art. 121, § 2º, VII",
     "enunciado": "É qualificado o homicídio praticado contra integrante da Polícia Rodoviária Federal, no exercício da função ou em decorrência dela.",
     "gabarito": "C",
@@ -433,7 +433,7 @@
   },
   {
     "id": "pen-0028",
-    "tema": "Crimes contra a pessoa",
+    "tema": "pen-041",
     "ref": "CP, art. 129, §§ 1º e 2º",
     "enunciado": "A lesão corporal que resulta perigo de vida é classificada como lesão corporal gravíssima.",
     "gabarito": "E",
@@ -449,7 +449,7 @@
   },
   {
     "id": "pen-0029",
-    "tema": "Crimes contra o patrimônio",
+    "tema": "pen-053",
     "ref": "CP, arts. 155 e 157",
     "enunciado": "Subtrair, para si ou para outrem, coisa alheia móvel mediante grave ameaça configura o crime de furto.",
     "gabarito": "E",
@@ -465,7 +465,7 @@
   },
   {
     "id": "pen-0030",
-    "tema": "Crimes contra o patrimônio",
+    "tema": "pen-053",
     "ref": "CP, art. 155, § 5º",
     "enunciado": "Qualifica-se o furto se a subtração for de veículo automotor que venha a ser transportado para outro estado ou para o exterior.",
     "gabarito": "C",
@@ -481,7 +481,7 @@
   },
   {
     "id": "pen-0031",
-    "tema": "Crimes contra o patrimônio",
+    "tema": "pen-053",
     "ref": "CP, art. 157, § 1º",
     "enunciado": "No roubo impróprio, a violência ou a grave ameaça é empregada logo depois de subtraída a coisa, para assegurar a impunidade do crime ou a detenção da coisa.",
     "gabarito": "C",
@@ -497,7 +497,7 @@
   },
   {
     "id": "pen-0032",
-    "tema": "Crimes contra o patrimônio",
+    "tema": "pen-053",
     "ref": "STF, Súmula 610",
     "enunciado": "Há crime de latrocínio quando o homicídio se consuma, ainda que não realize o agente a subtração de bens da vítima.",
     "gabarito": "C",
@@ -513,7 +513,7 @@
   },
   {
     "id": "pen-0033",
-    "tema": "Crimes contra o patrimônio",
+    "tema": "pen-053",
     "ref": "CP, art. 171, § 5º",
     "enunciado": "Após o Pacote Anticrime, o estelionato passou a ser, em regra, crime de ação penal pública condicionada à representação.",
     "gabarito": "C",
@@ -529,7 +529,7 @@
   },
   {
     "id": "pen-0034",
-    "tema": "Crimes contra o patrimônio",
+    "tema": "pen-053",
     "ref": "CP, arts. 180 e 349",
     "enunciado": "Adquirir, em proveito próprio, coisa que sabe ser produto de crime configura o crime de favorecimento real.",
     "gabarito": "E",
@@ -545,7 +545,7 @@
   },
   {
     "id": "pen-0035",
-    "tema": "Crimes contra a fé pública",
+    "tema": "pen-068",
     "ref": "CP, art. 311",
     "enunciado": "Adulterar ou remarcar número de chassi ou qualquer sinal identificador de veículo automotor configura crime previsto no Código Penal.",
     "gabarito": "C",
@@ -561,7 +561,7 @@
   },
   {
     "id": "pen-0036",
-    "tema": "Crimes contra a administração pública: peculato",
+    "tema": "pen-072",
     "ref": "CP, art. 312",
     "enunciado": "O funcionário público que se apropria de dinheiro de que tem a posse em razão do cargo comete o crime de peculato.",
     "gabarito": "C",
@@ -577,7 +577,7 @@
   },
   {
     "id": "pen-0037",
-    "tema": "Crimes contra a administração pública: peculato",
+    "tema": "pen-072",
     "ref": "CP, art. 312, § 3º",
     "enunciado": "No peculato culposo, a reparação do dano após a sentença irrecorrível extingue a punibilidade.",
     "gabarito": "E",
@@ -593,7 +593,7 @@
   },
   {
     "id": "pen-0038",
-    "tema": "Crimes contra a administração pública: corrupção e concussão",
+    "tema": "pen-073",
     "ref": "CP, arts. 316 e 317",
     "enunciado": "Exigir, para si ou para outrem, vantagem indevida, em razão da função, configura o crime de corrupção passiva.",
     "gabarito": "E",
@@ -609,7 +609,7 @@
   },
   {
     "id": "pen-0039",
-    "tema": "Crimes contra a administração pública: corrupção e concussão",
+    "tema": "pen-073",
     "ref": "CP, art. 317",
     "enunciado": "A corrupção passiva consuma-se com a mera solicitação da vantagem indevida, ainda que ela não venha a ser recebida.",
     "gabarito": "C",
@@ -625,7 +625,7 @@
   },
   {
     "id": "pen-0040",
-    "tema": "Crimes contra a administração pública: corrupção e concussão",
+    "tema": "pen-073",
     "ref": "CP, arts. 317, § 2º, e 319",
     "enunciado": "Retardar ou deixar de praticar, indevidamente, ato de ofício para satisfazer interesse ou sentimento pessoal configura corrupção passiva privilegiada.",
     "gabarito": "E",
@@ -641,7 +641,7 @@
   },
   {
     "id": "pen-0041",
-    "tema": "Crimes contra a administração pública: crimes praticados por particular contra a administração",
+    "tema": "pen-074",
     "ref": "CP, arts. 329 e 330",
     "enunciado": "Opor-se à execução de ato legal, mediante violência ou ameaça a funcionário competente para executá-lo, configura o crime de desobediência.",
     "gabarito": "E",
@@ -657,7 +657,7 @@
   },
   {
     "id": "pen-0042",
-    "tema": "Crimes contra a administração pública: crimes praticados por particular contra a administração",
+    "tema": "pen-074",
     "ref": "CP, art. 331; STF, ADPF 496",
     "enunciado": "Segundo o STF, o crime de desacato foi recepcionado pela Constituição de 1988.",
     "gabarito": "C",
@@ -673,7 +673,7 @@
   },
   {
     "id": "pen-0043",
-    "tema": "Crimes contra a administração pública: corrupção e concussão",
+    "tema": "pen-073",
     "ref": "CP, art. 333",
     "enunciado": "Oferecer ou prometer vantagem indevida a funcionário público para determiná-lo a praticar, omitir ou retardar ato de ofício configura corrupção ativa.",
     "gabarito": "C",
@@ -689,7 +689,7 @@
   },
   {
     "id": "pen-0044",
-    "tema": "Crimes contra a administração pública: conceito de funcionário público para fins penais",
+    "tema": "pen-071",
     "ref": "CP, art. 327, § 1º",
     "enunciado": "Equipara-se a funcionário público, para os efeitos penais, quem exerce cargo, emprego ou função em entidade paraestatal.",
     "gabarito": "C",
@@ -705,7 +705,7 @@
   },
   {
     "id": "pen-0045",
-    "tema": "Crimes contra a fé pública",
+    "tema": "pen-068",
     "ref": "CP, arts. 297 e 299",
     "enunciado": "Inserir declaração falsa em documento público materialmente verdadeiro configura falsificação de documento público.",
     "gabarito": "E",
@@ -721,7 +721,7 @@
   },
   {
     "id": "pen-0046",
-    "tema": "Crimes contra a fé pública",
+    "tema": "pen-068",
     "ref": "CP, art. 304",
     "enunciado": "O condutor que apresenta CNH falsa ao agente da PRF, mesmo que somente após solicitação deste, comete o crime de uso de documento falso.",
     "gabarito": "C",
@@ -737,7 +737,7 @@
   },
   {
     "id": "pen-0047",
-    "tema": "Extinção da punibilidade",
+    "tema": "pen-040",
     "ref": "CP, art. 107, VI",
     "enunciado": "A retratação do agente extingue a punibilidade em qualquer crime.",
     "gabarito": "E",
@@ -769,7 +769,7 @@
   },
   {
     "id": "pen-0049",
-    "tema": "Princípios",
+    "tema": "pen-001",
     "ref": "STF, HC 84.412",
     "enunciado": "Para o STF, a aplicação do princípio da insignificância exige mínima ofensividade da conduta, nenhuma periculosidade social da ação, reduzidíssimo grau de reprovabilidade do comportamento e inexpressividade da lesão jurídica.",
     "gabarito": "C",
@@ -785,7 +785,7 @@
   },
   {
     "id": "pen-0050",
-    "tema": "Princípios",
+    "tema": "pen-001",
     "ref": "STJ, Súmula 599",
     "enunciado": "Segundo o STJ, o princípio da insignificância aplica-se aos crimes contra a administração pública quando o prejuízo for inferior a um salário mínimo.",
     "gabarito": "E",
@@ -833,7 +833,7 @@
   },
   {
     "id": "pen-0053",
-    "tema": "Aplicação da lei penal",
+    "tema": "pen-006",
     "ref": "CP, art. 7º, I, “c”",
     "enunciado": "Ficam sujeitos à lei brasileira, embora cometidos no estrangeiro, os crimes contra a administração pública praticados por quem está a seu serviço.",
     "gabarito": "C",
@@ -849,7 +849,7 @@
   },
   {
     "id": "pen-0054",
-    "tema": "Iter criminis e tentativa",
+    "tema": "pen-030",
     "ref": "CP, art. 16",
     "enunciado": "O arrependimento posterior reduz a pena quando a reparação do dano ocorre até a sentença de primeiro grau.",
     "gabarito": "E",
@@ -865,7 +865,7 @@
   },
   {
     "id": "pen-0055",
-    "tema": "Aplicação da lei penal",
+    "tema": "pen-006",
     "ref": "CP, art. 10",
     "enunciado": "O dia do começo inclui-se no cômputo do prazo penal.",
     "gabarito": "C",
@@ -881,7 +881,7 @@
   },
   {
     "id": "pen-0056",
-    "tema": "Crimes contra a pessoa",
+    "tema": "pen-041",
     "ref": "CP, art. 121-A",
     "enunciado": "Desde a Lei 14.994/2024, o feminicídio é crime autônomo, com pena de reclusão de 20 a 40 anos.",
     "gabarito": "C",
@@ -897,7 +897,7 @@
   },
   {
     "id": "pen-0057",
-    "tema": "Crimes contra a pessoa",
+    "tema": "pen-041",
     "ref": "CP, art. 121, § 5º",
     "enunciado": "O perdão judicial é cabível no homicídio doloso simples quando as consequências do crime atingirem o próprio agente de forma tão grave que a pena se torne desnecessária.",
     "gabarito": "E",
@@ -913,7 +913,7 @@
   },
   {
     "id": "pen-0058",
-    "tema": "Crimes contra a pessoa",
+    "tema": "pen-041",
     "ref": "CP, art. 135",
     "enunciado": "Comete omissão de socorro quem, podendo fazê-lo sem risco pessoal, deixa de prestar assistência a pessoa ferida em grave e iminente perigo ou não pede, nesse caso, o socorro da autoridade pública.",
     "gabarito": "C",
@@ -929,7 +929,7 @@
   },
   {
     "id": "pen-0059",
-    "tema": "Crimes contra a pessoa",
+    "tema": "pen-041",
     "ref": "CP, art. 135, parágrafo único",
     "enunciado": "Na omissão de socorro, a pena é duplicada se da omissão resulta a morte.",
     "gabarito": "E",
@@ -945,7 +945,7 @@
   },
   {
     "id": "pen-0060",
-    "tema": "Crimes contra a pessoa",
+    "tema": "pen-041",
     "ref": "CP, art. 129, § 1º, I",
     "enunciado": "É de natureza grave a lesão corporal que resulta em incapacidade para as ocupações habituais por mais de trinta dias.",
     "gabarito": "C",
@@ -961,7 +961,7 @@
   },
   {
     "id": "pen-0061",
-    "tema": "Crimes contra a pessoa",
+    "tema": "pen-041",
     "ref": "CP, art. 129, §§ 1º e 2º",
     "enunciado": "A lesão corporal que resulta em debilidade permanente de membro é classificada como gravíssima.",
     "gabarito": "E",
@@ -1073,7 +1073,7 @@
   },
   {
     "id": "pen-0068",
-    "tema": "Extinção da punibilidade",
+    "tema": "pen-040",
     "ref": "CP, art. 107",
     "enunciado": "A morte do agente e a abolitio criminis estão entre as causas de extinção da punibilidade.",
     "gabarito": "C",
@@ -1089,7 +1089,7 @@
   },
   {
     "id": "pen-0069",
-    "tema": "Extinção da punibilidade",
+    "tema": "pen-040",
     "ref": "CP, art. 115",
     "enunciado": "Os prazos de prescrição são reduzidos de metade quando o criminoso era, na data da sentença, maior de 60 anos.",
     "gabarito": "E",
@@ -1105,7 +1105,7 @@
   },
   {
     "id": "pen-0070",
-    "tema": "Extinção da punibilidade",
+    "tema": "pen-040",
     "ref": "CP, art. 109, I",
     "enunciado": "Antes do trânsito em julgado, a prescrição ocorre em vinte anos se o máximo da pena cominada for superior a doze anos.",
     "gabarito": "C",
@@ -1121,7 +1121,7 @@
   },
   {
     "id": "pen-0071",
-    "tema": "Extinção da punibilidade",
+    "tema": "pen-040",
     "ref": "CP, art. 109, VI",
     "enunciado": "Prescreve em dois anos o crime cujo máximo de pena seja inferior a um ano.",
     "gabarito": "E",
@@ -1137,7 +1137,7 @@
   },
   {
     "id": "pen-0072",
-    "tema": "Extinção da punibilidade",
+    "tema": "pen-040",
     "ref": "STJ, Súmula 18",
     "enunciado": "Segundo o STJ, a sentença que concede o perdão judicial é declaratória da extinção da punibilidade, sem subsistir qualquer efeito condenatório.",
     "gabarito": "C",
@@ -1153,7 +1153,7 @@
   },
   {
     "id": "pen-0073",
-    "tema": "Extinção da punibilidade",
+    "tema": "pen-040",
     "ref": "CP, art. 103",
     "enunciado": "A decadência é causa de extinção da punibilidade aplicável à ação penal pública incondicionada.",
     "gabarito": "E",
@@ -1233,7 +1233,7 @@
   },
   {
     "id": "pen-0078",
-    "tema": "Crimes contra a pessoa",
+    "tema": "pen-041",
     "ref": "CP, art. 138",
     "enunciado": "Comete calúnia quem imputa falsamente a alguém fato definido como crime.",
     "gabarito": "C",
@@ -1249,7 +1249,7 @@
   },
   {
     "id": "pen-0079",
-    "tema": "Imputabilidade",
+    "tema": "pen-038",
     "ref": "CP, art. 28, I",
     "enunciado": "A paixão exclui a imputabilidade penal quando comprovada sua intensidade.",
     "gabarito": "E",
@@ -1265,7 +1265,7 @@
   },
   {
     "id": "pen-0080",
-    "tema": "Crimes contra a administração pública: prevaricação",
+    "tema": "pen-073",
     "ref": "CP, art. 319",
     "enunciado": "Comete prevaricação o funcionário que retarda ou deixa de praticar, indevidamente, ato de ofício, ou o pratica contra disposição expressa de lei, para satisfazer interesse ou sentimento pessoal.",
     "gabarito": "C",
@@ -1281,7 +1281,7 @@
   },
   {
     "id": "pen-0081",
-    "tema": "Imputabilidade",
+    "tema": "pen-038",
     "ref": "CP, art. 28, II",
     "enunciado": "A embriaguez voluntária completa isenta o agente de pena, porque retira sua capacidade de entendimento.",
     "gabarito": "E",
@@ -1297,7 +1297,7 @@
   },
   {
     "id": "pen-0082",
-    "tema": "Crimes contra o patrimônio",
+    "tema": "pen-053",
     "ref": "CP, art. 155, § 3º",
     "enunciado": "Equipara-se à coisa móvel, para fins de furto, a energia elétrica ou qualquer outra que tenha valor econômico.",
     "gabarito": "C",
@@ -1313,7 +1313,7 @@
   },
   {
     "id": "pen-0083",
-    "tema": "Crimes contra o patrimônio",
+    "tema": "pen-053",
     "ref": "CP, art. 168",
     "enunciado": "Quem se apropria de coisa alheia móvel de que já tinha a posse ou a detenção comete furto.",
     "gabarito": "E",
@@ -1329,7 +1329,7 @@
   },
   {
     "id": "pen-0084",
-    "tema": "Crimes contra o patrimônio",
+    "tema": "pen-053",
     "ref": "CP, art. 171, § 5º",
     "enunciado": "O estelionato, em regra, depende de representação, salvo se a vítima for a Administração Pública, criança ou adolescente, pessoa com deficiência mental, maior de 70 anos ou incapaz.",
     "gabarito": "C",
@@ -1345,7 +1345,7 @@
   },
   {
     "id": "pen-0085",
-    "tema": "Crimes contra o patrimônio",
+    "tema": "pen-053",
     "ref": "CP, art. 180",
     "enunciado": "Configura receptação adquirir coisa que se sabe ser produto de contravenção penal.",
     "gabarito": "E",
@@ -1361,7 +1361,7 @@
   },
   {
     "id": "pen-0086",
-    "tema": "Crimes contra o patrimônio",
+    "tema": "pen-053",
     "ref": "CP, arts. 181 e 183, III",
     "enunciado": "A isenção de pena do filho que furta bens do pai não se aplica se o pai tiver 60 anos ou mais.",
     "gabarito": "C",
@@ -1377,7 +1377,7 @@
   },
   {
     "id": "pen-0087",
-    "tema": "Crimes contra a administração pública: peculato",
+    "tema": "pen-072",
     "ref": "CP, art. 312, §§ 2º e 3º",
     "enunciado": "No peculato culposo, a reparação do dano antes da sentença irrecorrível extingue a punibilidade; se posterior, reduz de metade a pena imposta.",
     "gabarito": "C",
@@ -1393,7 +1393,7 @@
   },
   {
     "id": "pen-0088",
-    "tema": "Crimes contra a administração pública: prevaricação",
+    "tema": "pen-073",
     "ref": "CP, arts. 319 e 320",
     "enunciado": "Comete prevaricação o funcionário que, por indulgência, deixa de responsabilizar subordinado que cometeu infração no exercício do cargo.",
     "gabarito": "E",
@@ -1409,7 +1409,7 @@
   },
   {
     "id": "pen-0089",
-    "tema": "Crimes contra a administração pública: corrupção e concussão",
+    "tema": "pen-073",
     "ref": "CP, art. 316",
     "enunciado": "Comete concussão o funcionário público que exige vantagem indevida em razão da função, ainda que fora dela ou antes de assumi-la.",
     "gabarito": "C",
@@ -1425,7 +1425,7 @@
   },
   {
     "id": "pen-0090",
-    "tema": "Crimes contra a administração pública: corrupção e concussão",
+    "tema": "pen-073",
     "ref": "CP, arts. 316 e 317",
     "enunciado": "O funcionário que solicita vantagem indevida em razão da função comete concussão.",
     "gabarito": "E",
@@ -1441,7 +1441,7 @@
   },
   {
     "id": "pen-0091",
-    "tema": "Crimes contra a administração pública: conceito de funcionário público para fins penais",
+    "tema": "pen-071",
     "ref": "CP, art. 327, § 1º",
     "enunciado": "Equipara-se a funcionário público, para fins penais, quem trabalha para empresa prestadora de serviço contratada ou conveniada para executar atividade típica da Administração Pública.",
     "gabarito": "C",
@@ -1457,7 +1457,7 @@
   },
   {
     "id": "pen-0092",
-    "tema": "Crimes contra a administração pública: crimes praticados por particular contra a administração",
+    "tema": "pen-074",
     "ref": "CP, art. 329",
     "enunciado": "Configura resistência a simples oposição passiva, sem violência ou ameaça, à execução de ato legal por funcionário competente.",
     "gabarito": "E",
@@ -1473,7 +1473,7 @@
   },
   {
     "id": "pen-0093",
-    "tema": "Crimes contra a administração pública: crimes praticados por particular contra a administração",
+    "tema": "pen-074",
     "ref": "CP, arts. 334 e 334-A",
     "enunciado": "Importar ou exportar mercadoria proibida configura contrabando; iludir o pagamento de imposto devido pela entrada de mercadoria permitida configura descaminho.",
     "gabarito": "C",
@@ -1489,7 +1489,7 @@
   },
   {
     "id": "pen-0094",
-    "tema": "Crimes contra a fé pública",
+    "tema": "pen-068",
     "ref": "CP, art. 297, § 2º",
     "enunciado": "Para fins penais, o testamento particular equipara-se a documento público.",
     "gabarito": "C",
@@ -1505,7 +1505,7 @@
   },
   {
     "id": "pen-0095",
-    "tema": "Crimes contra a fé pública",
+    "tema": "pen-068",
     "ref": "CP, art. 304",
     "enunciado": "O uso de documento falso tem pena própria, inferior à da falsificação, por ser conduta menos grave.",
     "gabarito": "E",
@@ -1553,7 +1553,7 @@
   },
   {
     "id": "pen-0098",
-    "tema": "Princípios",
+    "tema": "pen-001",
     "ref": "STJ, Tema 157",
     "enunciado": "Segundo o STJ, o princípio da insignificância aplica-se, em regra, ao descaminho quando o tributo iludido não ultrapassa R$ 20.000,00.",
     "gabarito": "C",
@@ -1569,7 +1569,7 @@
   },
   {
     "id": "pen-0099",
-    "tema": "Princípios",
+    "tema": "pen-001",
     "ref": "STJ, Súmula 599",
     "enunciado": "Segundo o STJ, o princípio da insignificância é amplamente aplicável aos crimes contra a administração pública.",
     "gabarito": "E",
@@ -1585,7 +1585,7 @@
   },
   {
     "id": "pen-0100",
-    "tema": "Princípios",
+    "tema": "pen-001",
     "ref": "STJ, Súmula 589",
     "enunciado": "Segundo o STJ, é inaplicável o princípio da insignificância nos crimes ou contravenções penais praticados contra a mulher no âmbito das relações domésticas.",
     "gabarito": "C",

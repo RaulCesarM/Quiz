@@ -1,7 +1,7 @@
 [
   {
     "id": "ope-0001",
-    "tema": "Crimes contra a administração pública: peculato",
+    "tema": "pen-072",
     "enunciado": "O funcionário público que se apropria de dinheiro, valor ou qualquer outro bem móvel, público ou particular, de que tem a posse em razão do cargo, ou o desvia, em proveito próprio ou de outrem, pratica o crime de:",
     "alternativas": [
       "Concussão",
@@ -22,7 +22,7 @@
   },
   {
     "id": "ope-0002",
-    "tema": "Princípios",
+    "tema": "pen-001",
     "enunciado": "Em relação aos princípios do Direito Penal, o princípio da legalidade, previsto no art. 1º do Código Penal, estabelece que:",
     "alternativas": [
       "Não há crime sem lei anterior que o defina, nem pena sem prévia cominação legal",
@@ -43,7 +43,7 @@
   },
   {
     "id": "ope-0003",
-    "tema": "Aplicação da lei penal",
+    "tema": "pen-006",
     "enunciado": "Em relação à aplicação da lei penal no tempo, é correto afirmar que:",
     "alternativas": [
       "A lei penal, em regra, não retroage, salvo para beneficiar o réu, hipótese em que a retroatividade é admitida mesmo após o trânsito em julgado da sentença condenatória",
@@ -64,7 +64,7 @@
   },
   {
     "id": "ope-0004",
-    "tema": "Teoria do crime",
+    "tema": "pen-018",
     "enunciado": "Segundo a teoria analítica do crime, adotada predominantemente pela doutrina brasileira (teoria finalista), o crime é composto pelos seguintes elementos estruturais:",
     "alternativas": [
       "Fato típico, ilicitude e culpabilidade",
@@ -85,7 +85,7 @@
   },
   {
     "id": "ope-0005",
-    "tema": "Excludentes de ilicitude",
+    "tema": "pen-034",
     "enunciado": "São causas de exclusão da ilicitude previstas no art. 23 do Código Penal:",
     "alternativas": [
       "O erro de tipo e o erro de proibição",
@@ -106,7 +106,7 @@
   },
   {
     "id": "ope-0006",
-    "tema": "Culpabilidade",
+    "tema": "pen-038",
     "enunciado": "Segundo a teoria normativa pura (finalista) da culpabilidade, adotada pela doutrina majoritária brasileira, são elementos da culpabilidade:",
     "alternativas": [
       "Imputabilidade, potencial consciência da ilicitude e exigibilidade de conduta diversa",
@@ -127,7 +127,7 @@
   },
   {
     "id": "ope-0007",
-    "tema": "Imputabilidade",
+    "tema": "pen-038",
     "enunciado": "Em relação à imputabilidade penal, é correto afirmar que, nos termos do Código Penal:",
     "alternativas": [
       "É isento de pena o agente que, por doença mental ou desenvolvimento mental incompleto ou retardado, era, ao tempo da ação ou omissão, inteiramente incapaz de entender o caráter ilícito do fato ou de determinar-se de acordo com esse entendimento",
@@ -148,7 +148,7 @@
   },
   {
     "id": "ope-0008",
-    "tema": "Erro",
+    "tema": "pen-026",
     "enunciado": "Em relação ao erro de tipo e ao erro de proibição, previstos no Código Penal, é correto afirmar que:",
     "alternativas": [
       "O erro de tipo essencial e inevitável exclui o dolo e a culpa, afastando a tipicidade do fato",
@@ -169,7 +169,7 @@
   },
   {
     "id": "ope-0009",
-    "tema": "Iter criminis e tentativa",
+    "tema": "pen-030",
     "enunciado": "Em relação às fases de realização do crime (iter criminis) e à tentativa, prevista no art. 14, II, do Código Penal, é correto afirmar que:",
     "alternativas": [
       "A cogitação, fase inicial do iter criminis, em que o agente apenas idealiza mentalmente o crime, é, em regra, impunível",
@@ -253,7 +253,7 @@
   },
   {
     "id": "ope-0013",
-    "tema": "Extinção da punibilidade",
+    "tema": "pen-040",
     "enunciado": "São causas de extinção da punibilidade previstas no art. 107 do Código Penal, entre outras:",
     "alternativas": [
       "A morte do agente, a anistia, a graça, o indulto e a prescrição",
@@ -274,7 +274,7 @@
   },
   {
     "id": "ope-0014",
-    "tema": "Crimes contra a pessoa",
+    "tema": "pen-041",
     "enunciado": "Em relação aos crimes contra a vida, previstos no Código Penal, é correto afirmar que:",
     "alternativas": [
       "O homicídio simples, previsto no art. 121, caput, do Código Penal, consiste em matar alguém, sendo julgado pelo Tribunal do Júri, por se tratar de crime doloso contra a vida",
@@ -295,7 +295,7 @@
   },
   {
     "id": "ope-0015",
-    "tema": "Crimes contra o patrimônio",
+    "tema": "pen-053",
     "enunciado": "Em relação à distinção entre furto e roubo, previstos no Código Penal, é correto afirmar que:",
     "alternativas": [
       "O furto consiste em subtrair, para si ou para outrem, coisa alheia móvel, sem emprego de violência ou grave ameaça à pessoa, enquanto o roubo exige, além da subtração, o emprego de violência, grave ameaça ou qualquer outro meio que reduza a possibilidade de resistência da vítima",
@@ -316,7 +316,7 @@
   },
   {
     "id": "ope-0016",
-    "tema": "Crimes contra a fé pública",
+    "tema": "pen-068",
     "enunciado": "Em relação aos crimes contra a fé pública, previstos no Código Penal, o crime de falsificação de documento público, previsto no art. 297, consiste em:",
     "alternativas": [
       "Falsificar, no todo ou em parte, documento público, ou alterar documento público verdadeiro",
@@ -337,7 +337,7 @@
   },
   {
     "id": "ope-0017",
-    "tema": "Crimes contra a administração pública: corrupção e concussão",
+    "tema": "pen-073",
     "enunciado": "Em relação aos crimes de corrupção passiva e concussão, previstos no Código Penal, é correto afirmar que:",
     "alternativas": [
       "Na corrupção passiva, o funcionário público solicita ou recebe, para si ou para outrem, direta ou indiretamente, vantagem indevida, ou aceita promessa de tal vantagem, em razão da função; na concussão, o funcionário exige, e não apenas solicita, vantagem indevida, utilizando-se de sua posição de autoridade para intimidar a vítima",
@@ -358,7 +358,7 @@
   },
   {
     "id": "ope-0018",
-    "tema": "Crimes contra a administração pública: prevaricação",
+    "tema": "pen-073",
     "enunciado": "O crime de prevaricação, previsto no art. 319 do Código Penal, consiste em:",
     "alternativas": [
       "Retardar ou deixar de praticar, indevidamente, ato de ofício, ou praticá-lo contra disposição expressa de lei, para satisfazer interesse ou sentimento pessoal",
@@ -379,7 +379,7 @@
   },
   {
     "id": "ope-0019",
-    "tema": "Crimes contra a administração pública: conceito de funcionário público para fins penais",
+    "tema": "pen-071",
     "enunciado": "Nos termos do art. 327 do Código Penal, considera-se funcionário público, para os efeitos penais:",
     "alternativas": [
       "Apenas aquele que ocupa cargo público efetivo, excluindo-se os ocupantes de cargo em comissão e os que exercem função pública transitória",
@@ -400,7 +400,7 @@
   },
   {
     "id": "ope-0020",
-    "tema": "Crimes contra a administração pública: crimes praticados por particular contra a administração",
+    "tema": "pen-074",
     "enunciado": "Entre os crimes praticados por particular contra a administração pública, previstos no Código Penal, está o crime de:",
     "alternativas": [
       "Peculato, que exige necessariamente a qualidade de funcionário público do agente",

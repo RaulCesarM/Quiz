@@ -289,7 +289,7 @@
   },
   {
     "id": "rlm-0019",
-    "tema": "Conjuntos",
+    "tema": "rlm-071",
     "ref": "",
     "texto": "Em uma blitz, 60 condutores foram fiscalizados. Desses, 25 estavam sem cinto de segurança, 18 usavam o celular ao volante e 7 cometeram as duas infrações.",
     "enunciado": "Exatamente 36 condutores cometeram ao menos uma das duas infrações.",
@@ -306,7 +306,7 @@
   },
   {
     "id": "rlm-0020",
-    "tema": "Conjuntos",
+    "tema": "rlm-071",
     "ref": "",
     "texto": "Em uma blitz, 60 condutores foram fiscalizados. Desses, 25 estavam sem cinto de segurança, 18 usavam o celular ao volante e 7 cometeram as duas infrações.",
     "enunciado": "Mais de 30 condutores não cometeram nenhuma das duas infrações.",
@@ -323,7 +323,7 @@
   },
   {
     "id": "rlm-0021",
-    "tema": "Conjuntos",
+    "tema": "rlm-071",
     "ref": "",
     "texto": "Em uma blitz, 60 condutores foram fiscalizados. Desses, 25 estavam sem cinto de segurança, 18 usavam o celular ao volante e 7 cometeram as duas infrações.",
     "enunciado": "Exatamente 18 condutores estavam sem cinto, mas não usavam o celular.",
@@ -340,7 +340,7 @@
   },
   {
     "id": "rlm-0022",
-    "tema": "Porcentagem",
+    "tema": "rlm-041",
     "ref": "",
     "enunciado": "Se o número de acidentes em um trecho caiu de 250 para 200, a redução foi de 25%.",
     "gabarito": "E",
@@ -356,7 +356,7 @@
   },
   {
     "id": "rlm-0023",
-    "tema": "Porcentagem",
+    "tema": "rlm-041",
     "ref": "",
     "enunciado": "Um aumento de 20% seguido de um desconto de 20% sobre o novo valor resulta no valor original.",
     "gabarito": "E",
@@ -372,7 +372,7 @@
   },
   {
     "id": "rlm-0024",
-    "tema": "Porcentagem",
+    "tema": "rlm-041",
     "ref": "",
     "enunciado": "Se uma multa de R$ 200,00 for paga com desconto de 40%, o valor pago será de R$ 120,00.",
     "gabarito": "C",
@@ -388,7 +388,7 @@
   },
   {
     "id": "rlm-0025",
-    "tema": "Matemática financeira",
+    "tema": "rlm-042",
     "ref": "",
     "enunciado": "Um capital de R$ 1.000,00 aplicado a juros simples de 2% ao mês, durante 6 meses, produz juros de R$ 120,00.",
     "gabarito": "C",
@@ -404,7 +404,7 @@
   },
   {
     "id": "rlm-0026",
-    "tema": "Matemática financeira",
+    "tema": "rlm-042",
     "ref": "",
     "enunciado": "Um capital de R$ 1.000,00 aplicado a juros compostos de 10% ao mês, durante 2 meses, resulta em montante de R$ 1.200,00.",
     "gabarito": "E",
@@ -420,7 +420,7 @@
   },
   {
     "id": "rlm-0027",
-    "tema": "Proporcionalidade",
+    "tema": "rlm-034",
     "ref": "",
     "enunciado": "Se 4 agentes fiscalizam 120 veículos em 3 horas, então 6 agentes, no mesmo ritmo, fiscalizam 240 veículos em 4 horas.",
     "gabarito": "C",
@@ -436,7 +436,7 @@
   },
   {
     "id": "rlm-0028",
-    "tema": "Proporcionalidade",
+    "tema": "rlm-034",
     "ref": "",
     "enunciado": "Um veículo a 90 km/h percorre 30 metros por segundo.",
     "gabarito": "E",
@@ -452,7 +452,7 @@
   },
   {
     "id": "rlm-0029",
-    "tema": "Sequências",
+    "tema": "rlm-045",
     "ref": "",
     "texto": "Em uma operação, foram fiscalizados 12 veículos na primeira hora, 17 na segunda, 22 na terceira, e assim sucessivamente, sempre 5 veículos a mais que na hora anterior.",
     "enunciado": "Na décima hora, foram fiscalizados 57 veículos.",
@@ -469,7 +469,7 @@
   },
   {
     "id": "rlm-0030",
-    "tema": "Sequências",
+    "tema": "rlm-045",
     "ref": "",
     "texto": "Em uma operação, foram fiscalizados 12 veículos na primeira hora, 17 na segunda, 22 na terceira, e assim sucessivamente, sempre 5 veículos a mais que na hora anterior.",
     "enunciado": "Ao final das 10 primeiras horas, o total de veículos fiscalizados foi superior a 350.",
@@ -486,7 +486,7 @@
   },
   {
     "id": "rlm-0031",
-    "tema": "Sequências",
+    "tema": "rlm-045",
     "ref": "",
     "texto": "Em uma operação, foram fiscalizados 12 veículos na primeira hora, 17 na segunda, 22 na terceira, e assim sucessivamente, sempre 5 veículos a mais que na hora anterior.",
     "enunciado": "As quantidades de veículos fiscalizados em cada hora formam uma progressão geométrica.",
@@ -503,7 +503,7 @@
   },
   {
     "id": "rlm-0032",
-    "tema": "Sequências",
+    "tema": "rlm-045",
     "ref": "",
     "enunciado": "Na sequência 3, 6, 12, 24, ..., o oitavo termo é 384.",
     "gabarito": "C",
@@ -519,7 +519,7 @@
   },
   {
     "id": "rlm-0033",
-    "tema": "Análise combinatória",
+    "tema": "rlm-052",
     "ref": "",
     "enunciado": "Com os algarismos 1, 2, 3, 4 e 5, sem repetição, podem ser formados 60 números de três algarismos.",
     "gabarito": "C",
@@ -535,7 +535,7 @@
   },
   {
     "id": "rlm-0034",
-    "tema": "Análise combinatória",
+    "tema": "rlm-052",
     "ref": "",
     "enunciado": "O número de maneiras de escolher 3 agentes, entre 8, para compor uma equipe, sem distinção de funções, é 336.",
     "gabarito": "E",
@@ -551,7 +551,7 @@
   },
   {
     "id": "rlm-0035",
-    "tema": "Análise combinatória",
+    "tema": "rlm-052",
     "ref": "",
     "enunciado": "O número de anagramas da palavra BLITZ é 60.",
     "gabarito": "E",
@@ -567,7 +567,7 @@
   },
   {
     "id": "rlm-0036",
-    "tema": "Análise combinatória",
+    "tema": "rlm-052",
     "ref": "",
     "enunciado": "Uma placa formada por 3 letras, escolhidas entre 26, seguidas de 4 algarismos, com repetição permitida, admite mais de 175 milhões de combinações.",
     "gabarito": "C",
@@ -583,7 +583,7 @@
   },
   {
     "id": "rlm-0037",
-    "tema": "Probabilidade",
+    "tema": "rlm-059",
     "ref": "",
     "enunciado": "Ao lançar um dado honesto de seis faces, a probabilidade de obter um número par é de 50%.",
     "gabarito": "C",
@@ -599,7 +599,7 @@
   },
   {
     "id": "rlm-0038",
-    "tema": "Probabilidade",
+    "tema": "rlm-059",
     "ref": "",
     "enunciado": "Ao lançar duas moedas honestas, a probabilidade de obter duas caras é de 50%.",
     "gabarito": "E",
@@ -615,7 +615,7 @@
   },
   {
     "id": "rlm-0039",
-    "tema": "Probabilidade",
+    "tema": "rlm-059",
     "ref": "",
     "texto": "Uma urna contém 4 bolas vermelhas e 6 bolas azuis, todas iguais exceto pela cor. Retiram-se duas bolas, uma após a outra, sem reposição.",
     "enunciado": "A probabilidade de as duas bolas retiradas serem vermelhas é inferior a 15%.",
@@ -632,7 +632,7 @@
   },
   {
     "id": "rlm-0040",
-    "tema": "Probabilidade",
+    "tema": "rlm-059",
     "ref": "",
     "texto": "Uma urna contém 4 bolas vermelhas e 6 bolas azuis, todas iguais exceto pela cor. Retiram-se duas bolas, uma após a outra, sem reposição.",
     "enunciado": "A probabilidade de a primeira bola ser vermelha e a segunda ser azul é de 24%.",
@@ -649,7 +649,7 @@
   },
   {
     "id": "rlm-0041",
-    "tema": "Funções",
+    "tema": "rlm-013",
     "ref": "",
     "enunciado": "O gráfico da função f(x) = 2x + 3 intercepta o eixo y no ponto (0, 2).",
     "gabarito": "E",
@@ -665,7 +665,7 @@
   },
   {
     "id": "rlm-0042",
-    "tema": "Funções",
+    "tema": "rlm-013",
     "ref": "",
     "enunciado": "A função f(x) = −x² + 4x atinge seu valor máximo quando x = 2, e esse valor máximo é 4.",
     "gabarito": "C",
@@ -681,7 +681,7 @@
   },
   {
     "id": "rlm-0043",
-    "tema": "Funções",
+    "tema": "rlm-013",
     "ref": "",
     "enunciado": "A função f(x) = x² − 6x + 5 é crescente em todo o seu domínio.",
     "gabarito": "E",
@@ -697,7 +697,7 @@
   },
   {
     "id": "rlm-0044",
-    "tema": "Estatística",
+    "tema": "rlm-062",
     "ref": "",
     "enunciado": "A média aritmética dos valores 4, 6, 8 e 10 é 7.",
     "gabarito": "C",
@@ -713,7 +713,7 @@
   },
   {
     "id": "rlm-0045",
-    "tema": "Estatística",
+    "tema": "rlm-062",
     "ref": "",
     "enunciado": "A mediana do conjunto de dados {3, 9, 4, 7, 5} é 4.",
     "gabarito": "E",
@@ -729,7 +729,7 @@
   },
   {
     "id": "rlm-0046",
-    "tema": "Estatística",
+    "tema": "rlm-062",
     "ref": "",
     "enunciado": "No conjunto de dados {2, 3, 3, 5, 7, 3, 8}, a moda é 3.",
     "gabarito": "C",
@@ -745,7 +745,7 @@
   },
   {
     "id": "rlm-0047",
-    "tema": "Estatística",
+    "tema": "rlm-062",
     "ref": "",
     "enunciado": "Se cada valor de um conjunto de dados for aumentado em 5 unidades, a média também aumentará em 5 unidades.",
     "gabarito": "C",
@@ -761,7 +761,7 @@
   },
   {
     "id": "rlm-0048",
-    "tema": "Estatística",
+    "tema": "rlm-062",
     "ref": "",
     "enunciado": "Se cada valor de um conjunto de dados for multiplicado por 2, o desvio padrão permanecerá inalterado.",
     "gabarito": "E",
@@ -777,7 +777,7 @@
   },
   {
     "id": "rlm-0049",
-    "tema": "Proporcionalidade",
+    "tema": "rlm-034",
     "ref": "",
     "enunciado": "Se a razão entre motocicletas e carros em um pátio é de 3 para 5 e há 40 carros, então há 24 motocicletas.",
     "gabarito": "C",
@@ -793,7 +793,7 @@
   },
   {
     "id": "rlm-0050",
-    "tema": "Porcentagem",
+    "tema": "rlm-041",
     "ref": "",
     "enunciado": "Se 3 em cada 8 condutores abordados estavam sem documentos, mais de 40% dos abordados estavam nessa situação.",
     "gabarito": "E",
@@ -1033,7 +1033,7 @@
   },
   {
     "id": "rlm-0065",
-    "tema": "Conjuntos",
+    "tema": "rlm-071",
     "ref": "",
     "texto": "Em um grupo de 60 agentes, 35 fizeram curso de direção defensiva, 28 fizeram curso de primeiros socorros e 10 fizeram os dois cursos.",
     "enunciado": "Nesse grupo, 7 agentes não fizeram nenhum dos dois cursos.",
@@ -1050,7 +1050,7 @@
   },
   {
     "id": "rlm-0066",
-    "tema": "Conjuntos",
+    "tema": "rlm-071",
     "ref": "",
     "texto": "Em um grupo de 60 agentes, 35 fizeram curso de direção defensiva, 28 fizeram curso de primeiros socorros e 10 fizeram os dois cursos.",
     "enunciado": "Mais de 20 agentes fizeram apenas o curso de primeiros socorros.",
@@ -1067,7 +1067,7 @@
   },
   {
     "id": "rlm-0067",
-    "tema": "Conjuntos",
+    "tema": "rlm-071",
     "ref": "",
     "texto": "Em um grupo de 60 agentes, 35 fizeram curso de direção defensiva, 28 fizeram curso de primeiros socorros e 10 fizeram os dois cursos.",
     "enunciado": "Exatamente 55 agentes fizeram pelo menos um dos dois cursos.",
@@ -1084,7 +1084,7 @@
   },
   {
     "id": "rlm-0068",
-    "tema": "Porcentagem",
+    "tema": "rlm-041",
     "ref": "",
     "enunciado": "Uma multa de R$ 293,47 paga com desconto de 20% fica abaixo de R$ 235,00.",
     "gabarito": "C",
@@ -1100,7 +1100,7 @@
   },
   {
     "id": "rlm-0069",
-    "tema": "Porcentagem",
+    "tema": "rlm-041",
     "ref": "",
     "enunciado": "Dois aumentos sucessivos de 10% equivalem a um aumento único de 20%.",
     "gabarito": "E",
@@ -1116,7 +1116,7 @@
   },
   {
     "id": "rlm-0070",
-    "tema": "Porcentagem",
+    "tema": "rlm-041",
     "ref": "",
     "enunciado": "Um desconto de 20% seguido de um aumento de 20% resulta em valor final 4% menor que o inicial.",
     "gabarito": "C",
@@ -1132,7 +1132,7 @@
   },
   {
     "id": "rlm-0071",
-    "tema": "Porcentagem",
+    "tema": "rlm-041",
     "ref": "",
     "enunciado": "Um salário de R$ 5.000,00 reajustado em 8% passa a ser de R$ 5.800,00.",
     "gabarito": "E",
@@ -1148,7 +1148,7 @@
   },
   {
     "id": "rlm-0072",
-    "tema": "Porcentagem",
+    "tema": "rlm-041",
     "ref": "",
     "enunciado": "Se 30% de um efetivo de 240 agentes está de férias, 168 agentes estão em serviço.",
     "gabarito": "C",
@@ -1164,7 +1164,7 @@
   },
   {
     "id": "rlm-0073",
-    "tema": "Funções",
+    "tema": "rlm-013",
     "ref": "",
     "enunciado": "Se f(x) = 2x + 3, então f(5) = 13.",
     "gabarito": "C",
@@ -1180,7 +1180,7 @@
   },
   {
     "id": "rlm-0074",
-    "tema": "Funções",
+    "tema": "rlm-013",
     "ref": "",
     "enunciado": "A função f(x) = x² − 6x + 8 tem valor mínimo igual a 1.",
     "gabarito": "E",
@@ -1196,7 +1196,7 @@
   },
   {
     "id": "rlm-0075",
-    "tema": "Funções",
+    "tema": "rlm-013",
     "ref": "",
     "enunciado": "As raízes da função f(x) = x² − 6x + 8 são 2 e 4.",
     "gabarito": "C",
@@ -1212,7 +1212,7 @@
   },
   {
     "id": "rlm-0076",
-    "tema": "Funções",
+    "tema": "rlm-013",
     "ref": "",
     "enunciado": "A função f(x) = −3x + 5 é crescente.",
     "gabarito": "E",
@@ -1228,7 +1228,7 @@
   },
   {
     "id": "rlm-0077",
-    "tema": "Funções",
+    "tema": "rlm-013",
     "ref": "",
     "enunciado": "Se o custo de uma viagem é dado por C(x) = 50 + 2x reais, em que x é a distância em quilômetros, uma viagem de 100 km custa R$ 200,00.",
     "gabarito": "E",
@@ -1244,7 +1244,7 @@
   },
   {
     "id": "rlm-0078",
-    "tema": "Sequências",
+    "tema": "rlm-045",
     "ref": "",
     "enunciado": "Na progressão aritmética 3, 7, 11, …, o 10º termo é 39.",
     "gabarito": "C",
@@ -1260,7 +1260,7 @@
   },
   {
     "id": "rlm-0079",
-    "tema": "Sequências",
+    "tema": "rlm-045",
     "ref": "",
     "enunciado": "Na progressão aritmética 3, 7, 11, …, a soma dos 10 primeiros termos é 200.",
     "gabarito": "E",
@@ -1276,7 +1276,7 @@
   },
   {
     "id": "rlm-0080",
-    "tema": "Sequências",
+    "tema": "rlm-045",
     "ref": "",
     "enunciado": "Na progressão geométrica 2, 6, 18, …, o 5º termo é 162.",
     "gabarito": "C",
@@ -1292,7 +1292,7 @@
   },
   {
     "id": "rlm-0081",
-    "tema": "Sequências",
+    "tema": "rlm-045",
     "ref": "",
     "enunciado": "O próximo termo da sequência 1, 4, 9, 16, 25 é 35.",
     "gabarito": "E",
@@ -1308,7 +1308,7 @@
   },
   {
     "id": "rlm-0082",
-    "tema": "Sequências",
+    "tema": "rlm-045",
     "ref": "",
     "enunciado": "Na sequência 1, 1, 2, 3, 5, 8, 13, …, em que cada termo, a partir do terceiro, é a soma dos dois anteriores, o próximo termo é 21.",
     "gabarito": "C",
@@ -1324,7 +1324,7 @@
   },
   {
     "id": "rlm-0083",
-    "tema": "Análise combinatória",
+    "tema": "rlm-052",
     "ref": "",
     "enunciado": "Com as letras da palavra PRF, sem repeti-las, podem ser formados 6 anagramas.",
     "gabarito": "C",
@@ -1340,7 +1340,7 @@
   },
   {
     "id": "rlm-0084",
-    "tema": "Análise combinatória",
+    "tema": "rlm-052",
     "ref": "",
     "enunciado": "O número de senhas de quatro algarismos, permitida a repetição, é 5.040.",
     "gabarito": "E",
@@ -1356,7 +1356,7 @@
   },
   {
     "id": "rlm-0085",
-    "tema": "Análise combinatória",
+    "tema": "rlm-052",
     "ref": "",
     "enunciado": "De um grupo de 5 homens e 4 mulheres, há 20 maneiras de formar uma dupla com um homem e uma mulher.",
     "gabarito": "C",
@@ -1372,7 +1372,7 @@
   },
   {
     "id": "rlm-0086",
-    "tema": "Análise combinatória",
+    "tema": "rlm-052",
     "ref": "",
     "enunciado": "Há 15 maneiras de escolher, entre 6 agentes, um motorista e um navegador.",
     "gabarito": "E",
@@ -1388,7 +1388,7 @@
   },
   {
     "id": "rlm-0087",
-    "tema": "Análise combinatória",
+    "tema": "rlm-052",
     "ref": "",
     "enunciado": "Um código formado por duas letras distintas, escolhidas entre A, B, C e D, seguidas de um algarismo de 0 a 9, pode ser montado de 120 maneiras.",
     "gabarito": "C",
@@ -1404,7 +1404,7 @@
   },
   {
     "id": "rlm-0088",
-    "tema": "Probabilidade",
+    "tema": "rlm-059",
     "ref": "",
     "enunciado": "Ao lançar um dado honesto, a probabilidade de sair um número maior que 4 é 1/3.",
     "gabarito": "C",
@@ -1420,7 +1420,7 @@
   },
   {
     "id": "rlm-0089",
-    "tema": "Probabilidade",
+    "tema": "rlm-059",
     "ref": "",
     "enunciado": "Ao sortear uma carta de um baralho comum de 52 cartas, a probabilidade de sair um ás é 1/4.",
     "gabarito": "E",
@@ -1436,7 +1436,7 @@
   },
   {
     "id": "rlm-0090",
-    "tema": "Probabilidade",
+    "tema": "rlm-059",
     "ref": "",
     "enunciado": "De uma urna com 5 bolas vermelhas e 3 azuis, retiram-se duas bolas, sem reposição. A probabilidade de as duas serem vermelhas é 5/14.",
     "gabarito": "C",
@@ -1452,7 +1452,7 @@
   },
   {
     "id": "rlm-0091",
-    "tema": "Probabilidade",
+    "tema": "rlm-059",
     "ref": "",
     "enunciado": "Se a probabilidade de um veículo ser parado em uma blitz é 0,15, a probabilidade de não ser parado é 0,75.",
     "gabarito": "E",
@@ -1468,7 +1468,7 @@
   },
   {
     "id": "rlm-0092",
-    "tema": "Probabilidade",
+    "tema": "rlm-059",
     "ref": "",
     "enunciado": "Se A e B são eventos independentes, com P(A) = 0,4 e P(B) = 0,5, então a probabilidade de ocorrerem ambos é 0,2.",
     "gabarito": "C",
@@ -1484,7 +1484,7 @@
   },
   {
     "id": "rlm-0093",
-    "tema": "Estatística",
+    "tema": "rlm-062",
     "ref": "",
     "enunciado": "A média ponderada das notas 6, com peso 2, e 9, com peso 1, é 7.",
     "gabarito": "C",
@@ -1500,7 +1500,7 @@
   },
   {
     "id": "rlm-0094",
-    "tema": "Estatística",
+    "tema": "rlm-062",
     "ref": "",
     "enunciado": "A mediana dos valores 3, 5, 9 e 11 é 5.",
     "gabarito": "E",
@@ -1516,7 +1516,7 @@
   },
   {
     "id": "rlm-0095",
-    "tema": "Estatística",
+    "tema": "rlm-062",
     "ref": "",
     "enunciado": "A amplitude dos valores 4, 6, 6, 8 e 11 é 6.",
     "gabarito": "E",
@@ -1532,7 +1532,7 @@
   },
   {
     "id": "rlm-0096",
-    "tema": "Estatística",
+    "tema": "rlm-062",
     "ref": "",
     "enunciado": "Se todos os valores de um conjunto forem multiplicados por 2, a média também será multiplicada por 2, e o desvio padrão permanecerá o mesmo.",
     "gabarito": "E",
@@ -1548,7 +1548,7 @@
   },
   {
     "id": "rlm-0097",
-    "tema": "Estatística",
+    "tema": "rlm-062",
     "ref": "",
     "enunciado": "Somar uma mesma constante a todos os valores de um conjunto altera a média, mas não altera o desvio padrão.",
     "gabarito": "C",
@@ -1564,7 +1564,7 @@
   },
   {
     "id": "rlm-0098",
-    "tema": "Matemática financeira",
+    "tema": "rlm-042",
     "ref": "",
     "enunciado": "Um capital de R$ 3.000,00 que rendeu R$ 450,00 de juros simples em 5 meses foi aplicado à taxa de 3% ao mês.",
     "gabarito": "C",
@@ -1580,7 +1580,7 @@
   },
   {
     "id": "rlm-0099",
-    "tema": "Matemática financeira",
+    "tema": "rlm-042",
     "ref": "",
     "enunciado": "R$ 2.000,00 aplicados a juros compostos de 5% ao mês, durante 2 meses, geram montante de R$ 2.200,00.",
     "gabarito": "E",
@@ -1596,7 +1596,7 @@
   },
   {
     "id": "rlm-0100",
-    "tema": "Proporcionalidade",
+    "tema": "rlm-034",
     "ref": "",
     "enunciado": "Se 6 agentes concluem uma operação em 8 horas, 4 agentes, no mesmo ritmo, concluem a mesma operação em 12 horas.",
     "gabarito": "C",

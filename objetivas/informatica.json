@@ -1,7 +1,7 @@
 [
   {
     "id": "oin-0001",
-    "tema": "Malwares",
+    "tema": "inf-070",
     "enunciado": "Um tipo de malware que criptografa os arquivos do usuário e exige pagamento (resgate) para restabelecer o acesso aos dados é conhecido como:",
     "alternativas": [
       "Spyware",
@@ -22,7 +22,7 @@
   },
   {
     "id": "oin-0002",
-    "tema": "Sistema operacional",
+    "tema": "inf-029",
     "enunciado": "Em relação aos sistemas operacionais, é correto afirmar que:",
     "alternativas": [
       "O sistema operacional é um tipo de aplicativo opcional, podendo o computador funcionar normalmente sem ele instalado",
@@ -85,7 +85,7 @@
   },
   {
     "id": "oin-0005",
-    "tema": "Internet e navegadores",
+    "tema": "inf-009",
     "enunciado": "Em relação aos navegadores de internet (como Google Chrome, Mozilla Firefox e Microsoft Edge), é correto afirmar que:",
     "alternativas": [
       "A 'navegação anônima' (ou privada) impede completamente que o endereço IP do usuário seja identificado por sites visitados",
@@ -106,7 +106,7 @@
   },
   {
     "id": "oin-0006",
-    "tema": "Redes",
+    "tema": "inf-054",
     "enunciado": "Em relação a conceitos de redes de computadores, é correto afirmar que:",
     "alternativas": [
       "Uma rede local (LAN) conecta computadores em uma área geográfica restrita, como uma residência ou um escritório, enquanto uma rede de longa distância (WAN) conecta redes em áreas geograficamente mais amplas, como cidades ou países",
@@ -127,7 +127,7 @@
   },
   {
     "id": "oin-0007",
-    "tema": "Busca na internet",
+    "tema": "inf-014",
     "enunciado": "Em relação a técnicas de busca na internet utilizando mecanismos de pesquisa como o Google, é correto afirmar que:",
     "alternativas": [
       "O uso de aspas em torno de uma expressão, como \"segurança pública\", faz com que o mecanismo de busca procure exatamente por essa sequência de palavras, na ordem especificada",
@@ -148,7 +148,7 @@
   },
   {
     "id": "oin-0008",
-    "tema": "Correio eletrônico",
+    "tema": "inf-024",
     "enunciado": "Em relação ao uso de correio eletrônico (e-mail), é correto afirmar que:",
     "alternativas": [
       "O campo 'Cco' (cópia oculta/carbono oculto) permite enviar uma cópia do e-mail a um destinatário sem que os demais destinatários visualizem esse endereço na mensagem",
@@ -169,7 +169,7 @@
   },
   {
     "id": "oin-0009",
-    "tema": "Segurança da informação",
+    "tema": "inf-069",
     "enunciado": "Em relação aos pilares da segurança da informação, é correto afirmar que o princípio da disponibilidade refere-se:",
     "alternativas": [
       "À garantia de que a informação seja acessada apenas por pessoas autorizadas",
@@ -190,7 +190,7 @@
   },
   {
     "id": "oin-0010",
-    "tema": "Backup",
+    "tema": "inf-080",
     "enunciado": "Em relação às estratégias de backup (cópia de segurança), é correto afirmar que:",
     "alternativas": [
       "O backup completo (full backup) copia todos os dados selecionados, independentemente de terem sido alterados desde o último backup",
@@ -232,7 +232,7 @@
   },
   {
     "id": "oin-0012",
-    "tema": "Computação em nuvem",
+    "tema": "inf-077",
     "enunciado": "Em relação aos modelos de serviço de computação em nuvem, o modelo em que o provedor disponibiliza apenas a infraestrutura básica (servidores, armazenamento e rede), cabendo ao usuário instalar e gerenciar o sistema operacional e as aplicações, é conhecido como:",
     "alternativas": [
       "SaaS (Software as a Service)",
@@ -274,7 +274,7 @@
   },
   {
     "id": "oin-0014",
-    "tema": "Big data e inteligência artificial",
+    "tema": "inf-065",
     "enunciado": "Em relação aos conceitos de Big Data e Inteligência Artificial, é correto afirmar que:",
     "alternativas": [
       "Big Data refere-se exclusivamente a bancos de dados pequenos, que podem ser processados facilmente por planilhas eletrônicas tradicionais",
@@ -295,7 +295,7 @@
   },
   {
     "id": "oin-0015",
-    "tema": "Tecnologias emergentes",
+    "tema": "inf-061",
     "enunciado": "Em relação às tecnologias emergentes, o conceito de 'Internet das Coisas' (IoT - Internet of Things) refere-se:",
     "alternativas": [
       "À rede exclusiva utilizada por grandes corporações para troca de documentos sigilosos",

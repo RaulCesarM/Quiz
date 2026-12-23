@@ -211,7 +211,7 @@
   },
   {
     "id": "rac-0011",
-    "tema": "Conjuntos",
+    "tema": "rlm-071",
     "enunciado": "Em uma delegacia, há 50 policiais. Desses, 30 atuam na área de trânsito, 25 atuam na área de investigação, e 10 atuam simultaneamente em ambas as áreas. O número de policiais que não atuam em nenhuma dessas duas áreas é:",
     "alternativas": [
       "5",
@@ -232,7 +232,7 @@
   },
   {
     "id": "rac-0012",
-    "tema": "Sequências",
+    "tema": "rlm-045",
     "enunciado": "Considere a sequência numérica: 3, 7, 11, 15, 19, ... Seguindo o mesmo padrão lógico, qual é o oitavo termo dessa sequência?",
     "alternativas": [
       "23",
@@ -253,7 +253,7 @@
   },
   {
     "id": "rac-0013",
-    "tema": "Funções",
+    "tema": "rlm-013",
     "enunciado": "Uma função f é definida por f(x) = 2x + 3. Qual é o valor de f(5)?",
     "alternativas": [
       "10",
@@ -274,7 +274,7 @@
   },
   {
     "id": "rac-0014",
-    "tema": "Proporcionalidade",
+    "tema": "rlm-034",
     "enunciado": "Se 3 operários constroem um muro em 12 dias, trabalhando no mesmo ritmo, quantos dias serão necessários para que 6 operários, trabalhando no mesmo ritmo, construam o mesmo muro?",
     "alternativas": [
       "24 dias",
@@ -295,7 +295,7 @@
   },
   {
     "id": "rac-0015",
-    "tema": "Porcentagem",
+    "tema": "rlm-041",
     "enunciado": "Em uma operação de fiscalização, 400 veículos foram abordados, e 15% deles foram autuados por alguma infração de trânsito. Quantos veículos foram autuados nessa operação?",
     "alternativas": [
       "40",
@@ -316,7 +316,7 @@
   },
   {
     "id": "rac-0016",
-    "tema": "Matemática financeira",
+    "tema": "rlm-042",
     "enunciado": "Um capital de R$ 2.000,00 é aplicado a uma taxa de juros simples de 5% ao mês, durante 4 meses. O valor total dos juros obtidos ao final desse período é de:",
     "alternativas": [
       "R$ 100,00",
@@ -337,7 +337,7 @@
   },
   {
     "id": "rac-0017",
-    "tema": "Análise combinatória",
+    "tema": "rlm-052",
     "enunciado": "Uma equipe de fiscalização é formada por 3 policiais, escolhidos entre um grupo de 6 policiais disponíveis, sem considerar a ordem de escolha. De quantas formas distintas essa equipe pode ser formada?",
     "alternativas": [
       "20",
@@ -358,7 +358,7 @@
   },
   {
     "id": "rac-0018",
-    "tema": "Probabilidade",
+    "tema": "rlm-059",
     "enunciado": "Em uma urna há 10 bolas numeradas de 1 a 10. Retirando-se uma bola ao acaso, qual é a probabilidade de que o número sorteado seja par?",
     "alternativas": [
       "1/2",
@@ -379,7 +379,7 @@
   },
   {
     "id": "rac-0019",
-    "tema": "Estatística",
+    "tema": "rlm-062",
     "enunciado": "Em uma pesquisa com 5 policiais sobre o número de abordagens realizadas em um plantão, foram registrados os seguintes valores: 4, 6, 7, 8, 10. A média aritmética do número de abordagens realizadas por esses policiais é:",
     "alternativas": [
       "6",

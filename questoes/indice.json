@@ -363,6 +363,52 @@
         "Tipologia textual": 3,
         "Gramática": 1
       }
+    },
+    {
+      "slug": "espanhol",
+      "prefixo": "esp",
+      "nome": "Língua Espanhola",
+      "curto": "Espanhol",
+      "bloco": "I",
+      "arquivo": "espanhol.json",
+      "total": 98,
+      "temas": {
+        "esp-006": 17,
+        "esp-007": 10,
+        "esp-019": 5,
+        "esp-012": 4,
+        "esp-023": 3,
+        "esp-020": 3,
+        "esp-008": 3,
+        "esp-016": 3,
+        "esp-041": 3,
+        "esp-044": 3,
+        "esp-045": 3,
+        "esp-047": 3,
+        "esp-050": 3,
+        "esp-004": 2,
+        "esp-026": 2,
+        "esp-005": 2,
+        "esp-036": 2,
+        "esp-037": 2,
+        "esp-038": 2,
+        "esp-039": 2,
+        "esp-040": 2,
+        "esp-042": 2,
+        "esp-043": 2,
+        "esp-046": 2,
+        "esp-048": 2,
+        "esp-049": 2,
+        "esp-003": 1,
+        "esp-015": 1,
+        "esp-025": 1,
+        "esp-024": 1,
+        "esp-033": 1,
+        "esp-034": 1,
+        "esp-035": 1,
+        "esp-027": 1,
+        "esp-028": 1
+      }
     }
   ]
 }
