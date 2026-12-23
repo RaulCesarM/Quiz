@@ -26,7 +26,8 @@ insert into materias (slug, prefixo, nome, curto, bloco, ordem) values
   ('fisica',           'fis', 'Física',                       'Física',         'I',  12),
   ('geopolitica',      'geo', 'Geopolítica',                  'Geopolítica',    'I',  13),
   ('ingles',           'ing', 'Língua Inglesa',               'Inglês',         'I',  14),
-  ('espanhol',         'esp', 'Língua Espanhola',             'Espanhol',       'I',  15)
+  ('espanhol',         'esp', 'Língua Espanhola',             'Espanhol',       'I',  15),
+  ('historia',         'hpr', 'História da PRF',              'História',       'I',  16)
 on conflict (slug) do nothing;
 
 -- Banco de questões: só acrescenta. A API não tem rota para alterar nem apagar.
