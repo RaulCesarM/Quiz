@@ -13,4 +13,12 @@ let objetivas = [];
 try { objetivas = (await readdir(new URL('objetivas/', raiz))).filter(n => n.endsWith('.json')); } catch { /* pasta opcional */ }
 if (objetivas.length) await mkdir(new URL('objetivas/', destino), { recursive: true });
 for (const n of objetivas) await cp(new URL('objetivas/' + n, raiz), new URL('objetivas/' + n, destino));
-console.log(`[site] public/ montada: index.html, ${arquivos.length} arquivos de questões e ${objetivas.length} da Stamina.`);
+
+// Imagens estáticas das fichas (ex.: imagens/transito/TRA-001.jpg) e textos de apoio (ex.: artigos do CTB)
+// também precisam ir pro public/, senão funcionam só no servidor local (que aponta pra raiz do projeto)
+// e quebram na Vercel (que só publica o que está dentro de public/).
+let imagensOk = false, dadosOk = false;
+try { await cp(new URL('imagens/', raiz), new URL('imagens/', destino), { recursive: true }); imagensOk = true; } catch { /* pasta opcional */ }
+try { await cp(new URL('dados/', raiz), new URL('dados/', destino), { recursive: true }); dadosOk = true; } catch { /* pasta opcional */ }
+
+console.log(`[site] public/ montada: index.html, ${arquivos.length} arquivos de questões, ${objetivas.length} da Stamina, imagens: ${imagensOk ? 'sim' : 'nao encontradas'}, dados: ${dadosOk ? 'sim' : 'nao encontrados'}.`);

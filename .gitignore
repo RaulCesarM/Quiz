@@ -4,3 +4,7 @@ node_modules/
 .env.*
 desempenho.json
 public/
+
+# pastas de trabalho do pipeline de fichas PDF (não versionar)
+_tmp_cardmeta/
+PDF/

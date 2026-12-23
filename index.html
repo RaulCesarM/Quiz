@@ -658,455 +658,702 @@ $('v-resultado').addEventListener('click', ev => {
 });
 
 /* ============ Taxonomia usada pela árvore da Stamina ============ */
-const TAXONOMIA_PT = [
-  { id: 'pt-fonologia', nome: 'Fonologia', filhos: [
-    { id: 'pt-fonologia-fonemas', nome: 'Fonemas e letras' },
-    { id: 'pt-fonologia-vocalicos', nome: 'Encontros vocálicos' },
-    { id: 'pt-fonologia-consonantais', nome: 'Encontros consonantais e dígrafos' },
-    { id: 'pt-fonologia-silabas', nome: 'Divisão silábica e tonicidade' },
-    { id: 'pt-fonologia-acento', nome: 'Acentuação e ortografia' }
+const TAXONOMIA_PT = [{ id: 'pt-root', nome: 'Língua Portuguesa · fichas (Revisão de Concursos)', filhos: [
+  { id: 'pt-cap01', nome: '1. Compreensão e interpretação', filhos: [
+    { id: 'por-001', nome: 'Tema do texto', codigo: 'POR-001', imagens: ['imagens/portugues/POR-001.jpg'] },
+    { id: 'por-002', nome: 'Ideia principal e ideias secundárias', codigo: 'POR-002', imagens: ['imagens/portugues/POR-002.jpg'] },
+    { id: 'por-003', nome: 'Tese do autor', codigo: 'POR-003', imagens: ['imagens/portugues/POR-003.jpg'] },
+    { id: 'por-004', nome: 'Argumentos e sustentação da tese', codigo: 'POR-004', imagens: ['imagens/portugues/POR-004.jpg'] },
+    { id: 'por-005', nome: 'Finalidade comunicativa do texto', codigo: 'POR-005', imagens: ['imagens/portugues/POR-005.jpg'] },
+    { id: 'por-006', nome: 'Informações explícitas', codigo: 'POR-006', imagens: ['imagens/portugues/POR-006.jpg'] },
+    { id: 'por-007', nome: 'Inferências textuais', codigo: 'POR-007', imagens: ['imagens/portugues/POR-007.jpg'] },
+    { id: 'por-008', nome: 'Pressupostos', codigo: 'POR-008', imagens: ['imagens/portugues/POR-008.jpg'] },
+    { id: 'por-009', nome: 'Subentendidos', codigo: 'POR-009', imagens: ['imagens/portugues/POR-009.jpg'] },
+    { id: 'por-010', nome: 'Sentido contextual de palavras e expressões', codigo: 'POR-010', imagens: ['imagens/portugues/POR-010.jpg'] },
+    { id: 'por-011', nome: 'Fato e opinião', codigo: 'POR-011', imagens: ['imagens/portugues/POR-011.jpg'] },
+    { id: 'por-012', nome: 'Relação de causa e consequência', codigo: 'POR-012', imagens: ['imagens/portugues/POR-012.jpg'] },
+    { id: 'por-013', nome: 'Relação de comparação', codigo: 'POR-013', imagens: ['imagens/portugues/POR-013.jpg'] },
+    { id: 'por-014', nome: 'Relação de oposição', codigo: 'POR-014', imagens: ['imagens/portugues/POR-014.jpg'] },
+    { id: 'por-015', nome: 'Relação de condição', codigo: 'POR-015', imagens: ['imagens/portugues/POR-015.jpg'] },
+    { id: 'por-016', nome: 'Relação de conclusão', codigo: 'POR-016', imagens: ['imagens/portugues/POR-016.jpg'] },
+    { id: 'por-017', nome: 'Exemplificação no texto', codigo: 'POR-017', imagens: ['imagens/portugues/POR-017.jpg'] },
+    { id: 'por-018', nome: 'Progressão temporal', codigo: 'POR-018', imagens: ['imagens/portugues/POR-018.jpg'] },
+    { id: 'por-019', nome: 'Progressão lógica das ideias', codigo: 'POR-019', imagens: ['imagens/portugues/POR-019.jpg'] },
+    { id: 'por-020', nome: 'Denotação e conotação na interpretação', codigo: 'POR-020', imagens: ['imagens/portugues/POR-020.jpg'] },
+    { id: 'por-021', nome: 'Ambiguidade textual', codigo: 'POR-021', imagens: ['imagens/portugues/POR-021.jpg'] },
+    { id: 'por-022', nome: 'Ironia e humor', codigo: 'POR-022', imagens: ['imagens/portugues/POR-022.jpg'] },
+    { id: 'por-023', nome: 'Intertextualidade', codigo: 'POR-023', imagens: ['imagens/portugues/POR-023.jpg'] },
+    { id: 'por-024', nome: 'Linguagem verbal, não verbal e mista', codigo: 'POR-024', imagens: ['imagens/portugues/POR-024.jpg'] },
+    { id: 'por-025', nome: 'Limites da inferência em itens Cebraspe', codigo: 'POR-025', imagens: ['imagens/portugues/POR-025.jpg'] },
   ] },
-  { id: 'pt-morfologia', nome: 'Morfologia', filhos: [
-    { id: 'pt-morfologia-estrutura', nome: 'Estrutura das palavras', filhos: [
-      { id: 'pt-morfologia-radical', nome: 'Radical' },
-      { id: 'pt-morfologia-vogal-tematica', nome: 'Vogal temática' },
-      { id: 'pt-morfologia-tema', nome: 'Tema' },
-      { id: 'pt-morfologia-afixos', nome: 'Afixos' },
-      { id: 'pt-morfologia-desinencias', nome: 'Desinências' },
-      { id: 'pt-morfologia-ligacao', nome: 'Vogais e consoantes de ligação' }
-    ] },
-    { id: 'pt-morfologia-formacao', nome: 'Processos de formação', filhos: [
-      { id: 'pt-morfologia-derivacao', nome: 'Derivação', filhos: [
-        { id: 'pt-morfologia-deriv-prefixal', nome: 'Prefixal' },
-        { id: 'pt-morfologia-deriv-sufixal', nome: 'Sufixal' },
-        { id: 'pt-morfologia-deriv-prefixal-sufixal', nome: 'Prefixal e sufixal' },
-        { id: 'pt-morfologia-deriv-parassintetica', nome: 'Parassintética' },
-        { id: 'pt-morfologia-deriv-regressiva', nome: 'Regressiva' },
-        { id: 'pt-morfologia-deriv-impropria', nome: 'Imprópria' }
-      ] },
-      { id: 'pt-morfologia-composicao', nome: 'Composição', filhos: [
-        { id: 'pt-morfologia-justaposicao', nome: 'Justaposição' },
-        { id: 'pt-morfologia-aglutinacao', nome: 'Aglutinação' }
-      ] },
-      { id: 'pt-morfologia-outros-processos', nome: 'Outros Processos', filhos: [
-        { id: 'pt-morfologia-hibridismo', nome: 'Hibridismo' },
-        { id: 'pt-morfologia-reducao', nome: 'Abreviação e redução' },
-        { id: 'pt-morfologia-siglas', nome: 'Siglonimização' },
-        { id: 'pt-morfologia-onomatopeia', nome: 'Onomatopeia' }
-      ] }
-    ] },
-    { id: 'pt-morfologia-classes', nome: 'Classes gramaticais', temas: ['Classes de palavras'], filhos: [
-      { id: 'pt-morfologia-variaveis', nome: 'Palavras variáveis', filhos: [
-        { id: 'pt-classe-substantivo', nome: 'Substantivo', temas: ['Substantivo'], filhos: [
-          { id: 'pt-subst-classificacao', nome: 'Classificação', filhos: [
-            { id: 'pt-subst-comum-proprio', nome: 'Comum e próprio' },
-            { id: 'pt-subst-concreto-abstrato', nome: 'Concreto e abstrato' },
-            { id: 'pt-subst-simples-composto', nome: 'Simples e composto' },
-            { id: 'pt-subst-primitivo-derivado', nome: 'Primitivo e derivado' },
-            { id: 'pt-subst-coletivo', nome: 'Coletivos' }
-          ] },
-          { id: 'pt-subst-genero', nome: 'Gênero', filhos: [
-            { id: 'pt-subst-biformes', nome: 'Biformes', filhos: [
-              { id: 'pt-subst-biforme-regular', nome: 'Flexão regular' },
-              { id: 'pt-subst-heteronimos', nome: 'Heterônimos' }
-            ] },
-            { id: 'pt-subst-uniformes', nome: 'Uniformes', filhos: [
-              { id: 'pt-subst-comum-dois', nome: 'Comum de dois gêneros' },
-              { id: 'pt-subst-sobrecomum', nome: 'Sobrecomum' },
-              { id: 'pt-subst-epiceno', nome: 'Epiceno' }
-            ] }
-          ] },
-          { id: 'pt-subst-numero', nome: 'Número', filhos: [
-            { id: 'pt-subst-plural-regular', nome: 'Plural regular e terminações' },
-            { id: 'pt-subst-plural-ao', nome: 'Plurais em -ão' },
-            { id: 'pt-subst-plural-composto', nome: 'Plural dos compostos' },
-            { id: 'pt-subst-invariaveis', nome: 'Invariáveis e plural obrigatório' }
-          ] },
-          { id: 'pt-subst-grau', nome: 'Grau', filhos: [
-            { id: 'pt-subst-aumentativo', nome: 'Aumentativo' },
-            { id: 'pt-subst-diminutivo', nome: 'Diminutivo' }
-          ] },
-          { id: 'pt-subst-substantivacao', nome: 'Substantivação' }
-        ] },
-        { id: 'pt-classe-adjetivo', nome: 'Adjetivo', temas: ['Adjetivo'], filhos: [
-          { id: 'pt-adj-classificacao', nome: 'Classificação', filhos: [
-            { id: 'pt-adj-simples-composto', nome: 'Simples e composto' },
-            { id: 'pt-adj-primitivo-derivado', nome: 'Primitivo e derivado' },
-            { id: 'pt-adj-patrio', nome: 'Pátrio' },
-            { id: 'pt-adj-explicativo-restritivo', nome: 'Explicativo e restritivo' }
-          ] },
-          { id: 'pt-adj-genero', nome: 'Gênero', filhos: [
-            { id: 'pt-adj-biforme-uniforme', nome: 'Biformes e uniformes' }
-          ] },
-          { id: 'pt-adj-numero', nome: 'Número', filhos: [
-            { id: 'pt-adj-plural', nome: 'Plural dos adjetivos' },
-            { id: 'pt-adj-composto', nome: 'Plural dos adjetivos compostos' }
-          ] },
-          { id: 'pt-adj-grau', nome: 'Grau', filhos: [
-            { id: 'pt-adj-comparativo', nome: 'Comparativo' },
-            { id: 'pt-adj-superlativo', nome: 'Superlativo', filhos: [
-              { id: 'pt-adj-superlativo-analitico', nome: 'Analítico' },
-              { id: 'pt-adj-superlativo-sintetico', nome: 'Sintético' }
-            ] }
-          ] },
-          { id: 'pt-adj-locucao', nome: 'Locução adjetiva' },
-          { id: 'pt-adj-posicao', nome: 'Posição e sentido' }
-        ] },
-        { id: 'pt-classe-artigo', nome: 'Artigo', temas: ['Artigo'], filhos: [
-          { id: 'pt-artigo-tipos', nome: 'Definido e indefinido' },
-          { id: 'pt-artigo-substantivacao', nome: 'Substantivação' },
-          { id: 'pt-artigo-contracoes', nome: 'Combinação e contração' },
-          { id: 'pt-artigo-emprego', nome: 'Emprego, omissão e mudança de sentido' }
-        ] },
-        { id: 'pt-classe-numeral', nome: 'Numeral', temas: ['Numeral'], filhos: [
-          { id: 'pt-numeral-cardinal', nome: 'Cardinal' },
-          { id: 'pt-numeral-ordinal', nome: 'Ordinal' },
-          { id: 'pt-numeral-multiplicativo', nome: 'Multiplicativo' },
-          { id: 'pt-numeral-fracionario', nome: 'Fracionário' },
-          { id: 'pt-numeral-coletivo', nome: 'Coletivo' },
-          { id: 'pt-numeral-flexao', nome: 'Flexão e leitura' }
-        ] },
-        { id: 'pt-classe-pronome', nome: 'Pronome', temas: ['Pronome'], filhos: [
-          { id: 'pt-pronome-pessoal', nome: 'Pessoal', filhos: [
-            { id: 'pt-pronome-reto', nome: 'Reto' },
-            { id: 'pt-pronome-obl-atonos', nome: 'Oblíquo átono' },
-            { id: 'pt-pronome-obl-tonicos', nome: 'Oblíquo tônico' },
-            { id: 'pt-pronome-reflexivo', nome: 'Reflexivo' },
-            { id: 'pt-pronome-tratamento', nome: 'Tratamento' }
-          ] },
-          { id: 'pt-pronome-possessivo', nome: 'Possessivo' },
-          { id: 'pt-pronome-demonstrativo', nome: 'Demonstrativo' },
-          { id: 'pt-pronome-indefinido', nome: 'Indefinido' },
-          { id: 'pt-pronome-interrogativo', nome: 'Interrogativo' },
-          { id: 'pt-pronome-relativo', nome: 'Relativo' }
-        ] },
-        { id: 'pt-classe-verbo', nome: 'Verbo', temas: ['Verbo', 'Verbos', 'Tempos e modos verbais', 'Vozes verbais'], filhos: [
-          { id: 'pt-verbo-estrutura', nome: 'Estrutura' },
-          { id: 'pt-verbo-classificacao', nome: 'Classificação' },
-          { id: 'pt-verbo-flexoes', nome: 'Flexões' },
-          { id: 'pt-verbo-modos', nome: 'Modos' },
-          { id: 'pt-verbo-tempos', nome: 'Tempos' },
-          { id: 'pt-verbo-formas-nominais', nome: 'Formas nominais' },
-          { id: 'pt-verbo-vozes', nome: 'Vozes' },
-          { id: 'pt-verbo-locucoes', nome: 'Locuções verbais' },
-          { id: 'pt-verbo-transitividade', nome: 'Transitividade' },
-          { id: 'pt-verbo-especiais', nome: 'Verbos especiais' },
-          { id: 'pt-verbo-concordancia', nome: 'Sintaxe e concordância' }
-        ] }
-      ] },
-      { id: 'pt-morfologia-invariaveis', nome: 'Palavras invariáveis', filhos: [
-        { id: 'pt-classe-adverbio', nome: 'Advérbio', temas: ['Advérbio'], filhos: [
-          { id: 'pt-adverbio-circunstancias', nome: 'Tipos e circunstâncias' },
-          { id: 'pt-adverbio-interrogativos', nome: 'Interrogativos' },
-          { id: 'pt-adverbio-locucao', nome: 'Locução adverbial' },
-          { id: 'pt-adverbio-mente', nome: 'Formação em -mente' },
-          { id: 'pt-adverbio-grau', nome: 'Grau' },
-          { id: 'pt-adverbio-distincao', nome: 'Advérbio e palavras variáveis' }
-        ] },
-        { id: 'pt-classe-preposicao', nome: 'Preposição', temas: ['Preposição'], filhos: [
-          { id: 'pt-preposicao-tipos', nome: 'Essenciais e acidentais' },
-          { id: 'pt-preposicao-locucao', nome: 'Locução prepositiva' },
-          { id: 'pt-preposicao-combinacao', nome: 'Combinação e contração' },
-          { id: 'pt-preposicao-sentidos', nome: 'Relações de sentido' },
-          { id: 'pt-preposicao-expressoes', nome: 'Expressões que confundem' }
-        ] },
-        { id: 'pt-classe-conjuncao', nome: 'Conjunção', temas: ['Conjunção'], filhos: [
-          { id: 'pt-conjuncao-aditiva', nome: 'Aditiva' },
-          { id: 'pt-conjuncao-adversativa', nome: 'Adversativa' },
-          { id: 'pt-conjuncao-alternativa', nome: 'Alternativa' },
-          { id: 'pt-conjuncao-conclusiva', nome: 'Conclusiva' },
-          { id: 'pt-conjuncao-explicativa', nome: 'Explicativa' },
-          { id: 'pt-conjuncao-integrante', nome: 'Subordinativa integrante' },
-          { id: 'pt-conjuncao-causal', nome: 'Causal' },
-          { id: 'pt-conjuncao-comparativa', nome: 'Comparativa' },
-          { id: 'pt-conjuncao-concessiva', nome: 'Concessiva' },
-          { id: 'pt-conjuncao-condicional', nome: 'Condicional' },
-          { id: 'pt-conjuncao-conformativa', nome: 'Conformativa' },
-          { id: 'pt-conjuncao-consecutiva', nome: 'Consecutiva' },
-          { id: 'pt-conjuncao-final', nome: 'Final' },
-          { id: 'pt-conjuncao-proporcional', nome: 'Proporcional' },
-          { id: 'pt-conjuncao-temporal', nome: 'Temporal' }
-        ] },
-        { id: 'pt-classe-interjeicao', nome: 'Interjeição', temas: ['Interjeição'], filhos: [
-          { id: 'pt-interjeicao-valores', nome: 'Valores e sentidos' },
-          { id: 'pt-interjeicao-locucao', nome: 'Locução interjetiva' },
-          { id: 'pt-interjeicao-contexto', nome: 'Uso pelo contexto' },
-          { id: 'pt-interjeicao-outras-classes', nome: 'Interjeição e outras classes' }
-        ] }
-      ] }
-    ] }
+  { id: 'pt-cap02', nome: '2. Tipos e gêneros textuais', filhos: [
+    { id: 'por-026', nome: 'Tipo narrativo', codigo: 'POR-026', imagens: ['imagens/portugues/POR-026.jpg'] },
+    { id: 'por-027', nome: 'Tipo descritivo', codigo: 'POR-027', imagens: ['imagens/portugues/POR-027.jpg'] },
+    { id: 'por-028', nome: 'Tipo expositivo', codigo: 'POR-028', imagens: ['imagens/portugues/POR-028.jpg'] },
+    { id: 'por-029', nome: 'Tipo argumentativo', codigo: 'POR-029', imagens: ['imagens/portugues/POR-029.jpg'] },
+    { id: 'por-030', nome: 'Tipo injuntivo', codigo: 'POR-030', imagens: ['imagens/portugues/POR-030.jpg'] },
+    { id: 'por-031', nome: 'Sequências tipológicas em um mesmo texto', codigo: 'POR-031', imagens: ['imagens/portugues/POR-031.jpg'] },
+    { id: 'por-032', nome: 'Notícia e reportagem', codigo: 'POR-032', imagens: ['imagens/portugues/POR-032.jpg'] },
+    { id: 'por-033', nome: 'Artigo de opinião e editorial', codigo: 'POR-033', imagens: ['imagens/portugues/POR-033.jpg'] },
+    { id: 'por-034', nome: 'Crônica e ensaio', codigo: 'POR-034', imagens: ['imagens/portugues/POR-034.jpg'] },
+    { id: 'por-035', nome: 'Reconhecimento de gêneros digitais, publicitários e oficiais', codigo: 'POR-035', imagens: ['imagens/portugues/POR-035.jpg'] },
   ] },
-  { id: 'pt-sintaxe', nome: 'Sintaxe', filhos: [
-    { id: 'pt-sintaxe-termos', nome: 'Termos da oração', temas: ['Termos da oração', 'Sintaxe'], filhos: [
-      { id: 'pt-sintaxe-essenciais', nome: 'Termos essenciais' },
-      { id: 'pt-sintaxe-integrantes', nome: 'Termos integrantes' },
-      { id: 'pt-sintaxe-acessorios', nome: 'Termos acessórios' },
-      { id: 'pt-sintaxe-funcoes-que-se', nome: 'Funções do “que” e do “se”' }
-    ] },
-    { id: 'pt-sintaxe-periodo', nome: 'Período composto', filhos: [
-      { id: 'pt-sintaxe-coordenacao', nome: 'Orações coordenadas', temas: ['Orações coordenadas'], filhos: [
-        { id: 'pt-coord-sind-1', nome: 'Sindéticas aditivas, adversativas e alternativas' },
-        { id: 'pt-coord-sind-2', nome: 'Sindéticas conclusivas e explicativas' },
-        { id: 'pt-coord-assindeticas', nome: 'Assindéticas' }
-      ] },
-      { id: 'pt-sintaxe-subordinacao', nome: 'Orações subordinadas', temas: ['Orações subordinadas'], filhos: [
-        { id: 'pt-sub-substantivas', nome: 'Substantivas', filhos: [
-          { id: 'pt-sub-subst-1', nome: 'Subjetiva e objetiva direta' },
-          { id: 'pt-sub-subst-2', nome: 'Objetiva indireta e completiva nominal' },
-          { id: 'pt-sub-subst-3', nome: 'Predicativa e apositiva' }
-        ] },
-        { id: 'pt-sub-adjetivas', nome: 'Adjetivas restritivas e explicativas' },
-        { id: 'pt-sub-adv-1', nome: 'Adverbiais causais, consecutivas e comparativas' },
-        { id: 'pt-sub-adv-2', nome: 'Adverbiais concessivas, condicionais e conformativas' },
-        { id: 'pt-sub-adv-3', nome: 'Adverbiais finais, proporcionais e temporais' },
-        { id: 'pt-sub-reduzidas', nome: 'Reduzidas (infinitivo, gerúndio, particípio)' }
-      ] }
-    ] },
-    { id: 'pt-sintaxe-concordancia', nome: 'Concordância verbal e nominal', temas: ['Concordância', 'Concordância verbal', 'Concordância nominal'], filhos: [
-      { id: 'pt-conc-verbal-1', nome: 'Concordância verbal · sujeito simples e composto' },
-      { id: 'pt-conc-verbal-2', nome: 'Concordância verbal · sujeitos especiais' },
-      { id: 'pt-conc-nominal-1', nome: 'Concordância nominal · regra geral' },
-      { id: 'pt-conc-nominal-2', nome: 'Concordância nominal · casos especiais' }
-    ] },
-    { id: 'pt-sintaxe-regencia', nome: 'Regência verbal e nominal', temas: ['Regência e crase', 'Regência'], filhos: [
-      { id: 'pt-reg-verbal-1', nome: 'Regência verbal · verbos de regência única' },
-      { id: 'pt-reg-verbal-2', nome: 'Regência verbal · verbos com mais de uma regência' },
-      { id: 'pt-reg-nominal', nome: 'Regência nominal' }
-    ] },
-    { id: 'pt-sintaxe-crase', nome: 'Crase', temas: ['Crase'], filhos: [
-      { id: 'pt-crase-obrigatoria', nome: 'Ocorrência obrigatória' },
-      { id: 'pt-crase-facultativa', nome: 'Casos facultativos' },
-      { id: 'pt-crase-proibida', nome: 'Casos proibidos' },
-      { id: 'pt-crase-pronomes', nome: 'Diante de pronomes, horas e expressões' }
-    ] },
-    { id: 'pt-sintaxe-pontuacao', nome: 'Pontuação', temas: ['Pontuação'], filhos: [
-      { id: 'pt-pont-virgula', nome: 'Vírgula' },
-      { id: 'pt-pont-ponto-virgula', nome: 'Ponto e vírgula e dois-pontos' },
-      { id: 'pt-pont-travessao', nome: 'Travessão e parênteses' }
-    ] },
-    { id: 'pt-sintaxe-colocacao', nome: 'Colocação pronominal', temas: ['Colocação pronominal'], filhos: [
-      { id: 'pt-coloc-proclise', nome: 'Próclise' },
-      { id: 'pt-coloc-mesoclise', nome: 'Mesóclise' },
-      { id: 'pt-coloc-enclise', nome: 'Ênclise' }
-    ] }
+  { id: 'pt-cap03', nome: '3. Ortografia e acentuação', filhos: [
+    { id: 'por-036', nome: 'Ortografia oficial: princípios gerais', codigo: 'POR-036', imagens: ['imagens/portugues/POR-036.jpg'] },
+    { id: 'por-037', nome: 'Emprego de S e Z', codigo: 'POR-037', imagens: ['imagens/portugues/POR-037.jpg'] },
+    { id: 'por-038', nome: 'Emprego de G e J', codigo: 'POR-038', imagens: ['imagens/portugues/POR-038.jpg'] },
+    { id: 'por-039', nome: 'Emprego de X e CH', codigo: 'POR-039', imagens: ['imagens/portugues/POR-039.jpg'] },
+    { id: 'por-040', nome: 'Emprego de C, Ç, SS, SC, SÇ e XC', codigo: 'POR-040', imagens: ['imagens/portugues/POR-040.jpg'] },
+    { id: 'por-041', nome: 'Emprego da letra H', codigo: 'POR-041', imagens: ['imagens/portugues/POR-041.jpg'] },
+    { id: 'por-042', nome: 'Uso dos porquês', codigo: 'POR-042', imagens: ['imagens/portugues/POR-042.jpg'] },
+    { id: 'por-043', nome: 'Uso de mal e mau', codigo: 'POR-043', imagens: ['imagens/portugues/POR-043.jpg'] },
+    { id: 'por-044', nome: 'Homônimos e parônimos na ortografia', codigo: 'POR-044', imagens: ['imagens/portugues/POR-044.jpg'] },
+    { id: 'por-045', nome: 'Emprego do hífen', codigo: 'POR-045', imagens: ['imagens/portugues/POR-045-1.jpg', 'imagens/portugues/POR-045-2.jpg'] },
+    { id: 'por-046', nome: 'Sílaba tônica e classificação das palavras', codigo: 'POR-046', imagens: ['imagens/portugues/POR-046.jpg'] },
+    { id: 'por-047', nome: 'Acentuação das oxítonas', codigo: 'POR-047', imagens: ['imagens/portugues/POR-047.jpg'] },
+    { id: 'por-048', nome: 'Acentuação das paroxítonas', codigo: 'POR-048', imagens: ['imagens/portugues/POR-048.jpg'] },
+    { id: 'por-049', nome: 'Acentuação das proparoxítonas', codigo: 'POR-049', imagens: ['imagens/portugues/POR-049.jpg'] },
+    { id: 'por-050', nome: 'Ditongos, hiatos e acentos diferenciais', codigo: 'POR-050', imagens: ['imagens/portugues/POR-050-1.jpg', 'imagens/portugues/POR-050-2.jpg'] },
   ] },
-  { id: 'pt-semantica', nome: 'Semântica e texto', filhos: [
-    { id: 'pt-semantica-relacoes', nome: 'Relações de sentido' },
-    { id: 'pt-semantica-denotacao', nome: 'Denotação e conotação' },
-    { id: 'pt-semantica-polissemia', nome: 'Polissemia e ambiguidade' },
-    { id: 'pt-semantica-figuras', nome: 'Figuras de linguagem' },
-    { id: 'pt-semantica-interpretacao', nome: 'Interpretação de texto', temas: ['Interpretação', 'Interpretação de texto'], filhos: [
-      { id: 'pt-interp-ideia-central', nome: 'Ideia central e intenção comunicativa' },
-      { id: 'pt-interp-inferencia', nome: 'Inferência' },
-      { id: 'pt-interp-argumentacao', nome: 'Argumentação, tese e opinião do autor' }
-    ] },
-    { id: 'pt-semantica-coesao', nome: 'Coesão e conectivos', temas: ['Coesão e conectivos'], filhos: [
-      { id: 'pt-coesao-conectivos', nome: 'Conectivos e valor semântico' },
-      { id: 'pt-coesao-sequencial', nome: 'Coesão sequencial e progressão textual' }
-    ] },
-    { id: 'pt-semantica-referenciacao', nome: 'Referenciação', temas: ['Referenciação'], filhos: [
-      { id: 'pt-referenc-anafora', nome: 'Anáfora e catáfora' },
-      { id: 'pt-referenc-elipse', nome: 'Elipse' }
-    ] },
-    { id: 'pt-semantica-reescrita', nome: 'Reescrita e equivalência de sentido', temas: ['Reescrita'], filhos: [
-      { id: 'pt-reescrita-manutencao', nome: 'Manutenção de sentido e correção gramatical' },
-      { id: 'pt-reescrita-vozes', nome: 'Conversão de voz ativa e passiva' },
-      { id: 'pt-reescrita-discurso', nome: 'Discurso direto e indireto' },
-      { id: 'pt-reescrita-paralelismo', nome: 'Paralelismo sintático' }
-    ] },
-    { id: 'pt-semantica-tipologia', nome: 'Tipologia e gêneros textuais' },
-    { id: 'pt-semantica-redacao', nome: 'Redação oficial', temas: ['Redação oficial'], filhos: [
-      { id: 'pt-redacao-atributos', nome: 'Atributos' },
-      { id: 'pt-redacao-pronomes', nome: 'Pronomes de tratamento e vocativo' },
-      { id: 'pt-redacao-expedientes', nome: 'Expedientes, estrutura e fecho' }
-    ] }
+  { id: 'pt-cap04', nome: '4. Coesão textual e tempos verbais', filhos: [
+    { id: 'por-051', nome: 'Coesão e coerência: diferenças fundamentais', codigo: 'POR-051', imagens: ['imagens/portugues/POR-051.jpg'] },
+    { id: 'por-052', nome: 'Referenciação anafórica', codigo: 'POR-052', imagens: ['imagens/portugues/POR-052.jpg'] },
+    { id: 'por-053', nome: 'Referenciação catafórica', codigo: 'POR-053', imagens: ['imagens/portugues/POR-053-1.jpg', 'imagens/portugues/POR-053-2.jpg'] },
+    { id: 'por-054', nome: 'Referentes pronominais', codigo: 'POR-054', imagens: ['imagens/portugues/POR-054-1.jpg', 'imagens/portugues/POR-054-2.jpg'] },
+    { id: 'por-055', nome: 'Substituição lexical', codigo: 'POR-055', imagens: ['imagens/portugues/POR-055.jpg'] },
+    { id: 'por-056', nome: 'Repetição, elipse e coesão', codigo: 'POR-056', imagens: ['imagens/portugues/POR-056.jpg'] },
+    { id: 'por-057', nome: 'Sinonímia, hiperonímia e hiponímia na coesão', codigo: 'POR-057', imagens: ['imagens/portugues/POR-057.jpg'] },
+    { id: 'por-058', nome: 'Conectores de adição', codigo: 'POR-058', imagens: ['imagens/portugues/POR-058.jpg'] },
+    { id: 'por-059', nome: 'Conectores de oposição', codigo: 'POR-059', imagens: ['imagens/portugues/POR-059.jpg'] },
+    { id: 'por-060', nome: 'Conectores de causa e explicação', codigo: 'POR-060', imagens: ['imagens/portugues/POR-060-1.jpg', 'imagens/portugues/POR-060-2.jpg'] },
+    { id: 'por-061', nome: 'Conectores de consequência e conclusão', codigo: 'POR-061', imagens: ['imagens/portugues/POR-061.jpg'] },
+    { id: 'por-062', nome: 'Conectores de condição e concessão', codigo: 'POR-062', imagens: ['imagens/portugues/POR-062-1.jpg', 'imagens/portugues/POR-062-2.jpg'] },
+    { id: 'por-063', nome: 'Conectores de tempo, finalidade e proporção', codigo: 'POR-063', imagens: ['imagens/portugues/POR-063.jpg'] },
+    { id: 'por-064', nome: 'Valores dos modos indicativo e subjuntivo', codigo: 'POR-064', imagens: ['imagens/portugues/POR-064.jpg'] },
+    { id: 'por-065', nome: 'Correlação entre tempos e modos verbais', codigo: 'POR-065', imagens: ['imagens/portugues/POR-065.jpg'] },
   ] },
-  { id: 'pt-ortografia', nome: 'Ortografia', temas: ['Ortografia'], filhos: [
-    { id: 'pt-orto-acentuacao', nome: 'Acentuação gráfica' },
-    { id: 'pt-orto-letras', nome: 'Emprego de letras' },
-    { id: 'pt-orto-hifen', nome: 'Hífen' },
-    { id: 'pt-orto-porque', nome: 'Por que, porque, por quê e porquê' }
+  { id: 'pt-cap05', nome: '5. Classes de palavras', filhos: [
+    { id: 'por-066', nome: 'Substantivo', codigo: 'POR-066', imagens: ['imagens/portugues/POR-066-1.jpg', 'imagens/portugues/POR-066-2.jpg'] },
+    { id: 'por-067', nome: 'Adjetivo', codigo: 'POR-067', imagens: ['imagens/portugues/POR-067-1.jpg', 'imagens/portugues/POR-067-2.jpg'] },
+    { id: 'por-068', nome: 'Artigo', codigo: 'POR-068', imagens: ['imagens/portugues/POR-068-1.jpg', 'imagens/portugues/POR-068-2.jpg'] },
+    { id: 'por-069', nome: 'Numeral', codigo: 'POR-069', imagens: ['imagens/portugues/POR-069.jpg'] },
+    { id: 'por-070', nome: 'Pronomes pessoais', codigo: 'POR-070', imagens: ['imagens/portugues/POR-070.jpg'] },
+    { id: 'por-071', nome: 'Pronomes de tratamento', codigo: 'POR-071', imagens: ['imagens/portugues/POR-071.jpg'] },
+    { id: 'por-072', nome: 'Pronomes demonstrativos', codigo: 'POR-072', imagens: ['imagens/portugues/POR-072-1.jpg', 'imagens/portugues/POR-072-2.jpg'] },
+    { id: 'por-073', nome: 'Pronomes possessivos', codigo: 'POR-073', imagens: ['imagens/portugues/POR-073-1.jpg', 'imagens/portugues/POR-073-2.jpg'] },
+    { id: 'por-074', nome: 'Pronomes indefinidos e interrogativos', codigo: 'POR-074', imagens: ['imagens/portugues/POR-074.jpg'] },
+    { id: 'por-075', nome: 'Pronomes relativos', codigo: 'POR-075', imagens: ['imagens/portugues/POR-075.jpg'] },
+    { id: 'por-076', nome: 'Estrutura e flexões do verbo', codigo: 'POR-076', imagens: ['imagens/portugues/POR-076-1.jpg', 'imagens/portugues/POR-076-2.jpg'] },
+    { id: 'por-077', nome: 'Conjugação verbal', codigo: 'POR-077', imagens: ['imagens/portugues/POR-077.jpg'] },
+    { id: 'por-078', nome: 'Verbos regulares e irregulares', codigo: 'POR-078', imagens: ['imagens/portugues/POR-078.jpg'] },
+    { id: 'por-079', nome: 'Verbos defectivos e abundantes', codigo: 'POR-079', imagens: ['imagens/portugues/POR-079.jpg'] },
+    { id: 'por-080', nome: 'Verbos auxiliares e locuções verbais', codigo: 'POR-080', imagens: ['imagens/portugues/POR-080.jpg'] },
+    { id: 'por-081', nome: 'Advérbio', codigo: 'POR-081', imagens: ['imagens/portugues/POR-081.jpg'] },
+    { id: 'por-082', nome: 'Preposição', codigo: 'POR-082', imagens: ['imagens/portugues/POR-082.jpg'] },
+    { id: 'por-083', nome: 'Conjunções coordenativas', codigo: 'POR-083', imagens: ['imagens/portugues/POR-083-1.jpg', 'imagens/portugues/POR-083-2.jpg'] },
+    { id: 'por-084', nome: 'Conjunções subordinativas', codigo: 'POR-084', imagens: ['imagens/portugues/POR-084.jpg'] },
+    { id: 'por-085', nome: 'Interjeição e palavras denotativas', codigo: 'POR-085', imagens: ['imagens/portugues/POR-085.jpg'] },
   ] },
-  { id: 'pt-estilistica', nome: 'Estilística', filhos: [
-    { id: 'pt-estilistica-vicios', nome: 'Vícios de linguagem' },
-    { id: 'pt-estilistica-funcoes', nome: 'Funções da linguagem' }
-  ] }
-];
-const TAXONOMIA_CTB = [{ id: 'ctb-root', nome: 'Código de Trânsito Brasileiro · CTB (Lei 9.503/97)', filhos: [
-  { id: 'ctb-base', nome: '1. Base e organização do sistema', filhos: [
-    { id: 'ctb-cap1', nome: 'Cap. I · Disposições preliminares (arts. 1º–4º)' },
-    { id: 'ctb-cap2', nome: 'Cap. II · Sistema Nacional de Trânsito (arts. 5º–25-A)', temas: ['Sistema Nacional de Trânsito'], filhos: [
-      { id: 'ctb-snt-normativos', nome: 'Órgãos normativos · CONTRAN, CETRAN, CONTRANDIFE' },
-      { id: 'ctb-snt-executivos', nome: 'Órgãos executivos · SENATRAN, DETRAN, DNIT, DER e municipais' },
-      { id: 'ctb-snt-fiscalizadores', nome: 'Fiscalização e recursos · PRF, polícias e JARI' }
-    ] }
+  { id: 'pt-cap06', nome: '6. Sintaxe do período', filhos: [
+    { id: 'por-086', nome: 'Frase, oração e período', codigo: 'POR-086', imagens: ['imagens/portugues/POR-086.jpg'] },
+    { id: 'por-087', nome: 'Como identificar o sujeito', codigo: 'POR-087', imagens: ['imagens/portugues/POR-087.jpg'] },
+    { id: 'por-088', nome: 'Sujeito simples e sujeito composto', codigo: 'POR-088', imagens: ['imagens/portugues/POR-088.jpg'] },
+    { id: 'por-089', nome: 'Sujeito oculto', codigo: 'POR-089', imagens: ['imagens/portugues/POR-089-1.jpg', 'imagens/portugues/POR-089-2.jpg'] },
+    { id: 'por-090', nome: 'Sujeito indeterminado', codigo: 'POR-090', imagens: ['imagens/portugues/POR-090-1.jpg', 'imagens/portugues/POR-090-2.jpg'] },
+    { id: 'por-091', nome: 'Oração sem sujeito', codigo: 'POR-091', imagens: ['imagens/portugues/POR-091-1.jpg', 'imagens/portugues/POR-091-2.jpg'] },
+    { id: 'por-092', nome: 'Predicado verbal, nominal e verbo-nominal', codigo: 'POR-092', imagens: ['imagens/portugues/POR-092.jpg'] },
+    { id: 'por-093', nome: 'Predicação verbal', codigo: 'POR-093', imagens: ['imagens/portugues/POR-093.jpg'] },
+    { id: 'por-094', nome: 'Objeto direto', codigo: 'POR-094', imagens: ['imagens/portugues/POR-094-1.jpg', 'imagens/portugues/POR-094-2.jpg'] },
+    { id: 'por-095', nome: 'Objeto indireto', codigo: 'POR-095', imagens: ['imagens/portugues/POR-095-1.jpg', 'imagens/portugues/POR-095-2.jpg'] },
+    { id: 'por-096', nome: 'Complemento nominal', codigo: 'POR-096', imagens: ['imagens/portugues/POR-096.jpg'] },
+    { id: 'por-097', nome: 'Agente da passiva', codigo: 'POR-097', imagens: ['imagens/portugues/POR-097-1.jpg', 'imagens/portugues/POR-097-2.jpg'] },
+    { id: 'por-098', nome: 'Adjunto adnominal', codigo: 'POR-098', imagens: ['imagens/portugues/POR-098.jpg'] },
+    { id: 'por-099', nome: 'Adjunto adverbial', codigo: 'POR-099', imagens: ['imagens/portugues/POR-099.jpg'] },
+    { id: 'por-100', nome: 'Aposto', codigo: 'POR-100', imagens: ['imagens/portugues/POR-100.jpg'] },
+    { id: 'por-101', nome: 'Vocativo', codigo: 'POR-101', imagens: ['imagens/portugues/POR-101.jpg'] },
+    { id: 'por-102', nome: 'Voz ativa e voz passiva', codigo: 'POR-102', imagens: ['imagens/portugues/POR-102-1.jpg', 'imagens/portugues/POR-102-2.jpg'] },
+    { id: 'por-103', nome: 'Voz reflexiva e reciprocidade', codigo: 'POR-103', imagens: ['imagens/portugues/POR-103.jpg'] },
+    { id: 'por-104', nome: 'Funções sintáticas e morfológicas do “se”', codigo: 'POR-104', imagens: ['imagens/portugues/POR-104.jpg'] },
+    { id: 'por-105', nome: 'Coordenação: visão geral', codigo: 'POR-105', imagens: ['imagens/portugues/POR-105.jpg'] },
+    { id: 'por-106', nome: 'Orações coordenadas assindéticas', codigo: 'POR-106', imagens: ['imagens/portugues/POR-106.jpg'] },
+    { id: 'por-107', nome: 'Coordenação aditiva e adversativa', codigo: 'POR-107', imagens: ['imagens/portugues/POR-107.jpg'] },
+    { id: 'por-108', nome: 'Coordenação alternativa, conclusiva e explicativa', codigo: 'POR-108', imagens: ['imagens/portugues/POR-108.jpg'] },
+    { id: 'por-109', nome: 'Orações subordinadas substantivas: visão geral', codigo: 'POR-109', imagens: ['imagens/portugues/POR-109.jpg'] },
+    { id: 'por-110', nome: 'Subordinadas substantivas subjetivas e objetivas', codigo: 'POR-110', imagens: ['imagens/portugues/POR-110-1.jpg', 'imagens/portugues/POR-110-2.jpg'] },
+    { id: 'por-111', nome: 'Subordinadas completivas, predicativas e apositivas', codigo: 'POR-111', imagens: ['imagens/portugues/POR-111.jpg'] },
+    { id: 'por-112', nome: 'Orações subordinadas adjetivas', codigo: 'POR-112', imagens: ['imagens/portugues/POR-112-1.jpg', 'imagens/portugues/POR-112-2.jpg'] },
+    { id: 'por-113', nome: 'Subordinadas adverbiais causais e consecutivas', codigo: 'POR-113', imagens: ['imagens/portugues/POR-113.jpg'] },
+    { id: 'por-114', nome: 'Subordinadas adverbiais condicionais, concessivas, temporais e finais', codigo: 'POR-114', imagens: ['imagens/portugues/POR-114-1.jpg', 'imagens/portugues/POR-114-2.jpg'] },
+    { id: 'por-115', nome: 'Orações reduzidas e análise do período misto', codigo: 'POR-115', imagens: ['imagens/portugues/POR-115-1.jpg', 'imagens/portugues/POR-115-2.jpg'] },
   ] },
-  { id: 'ctb-regras', nome: '2. Regras de circulação, usuários e educação', filhos: [
-    { id: 'ctb-cap3', nome: 'Cap. III · Normas gerais de circulação e conduta (arts. 26–67)', temas: ['Normas de circulação'], filhos: [
-      { id: 'ctb-preferencia', nome: 'Preferência e cruzamentos' },
-      { id: 'ctb-ultrapassagem', nome: 'Ultrapassagem' },
-      { id: 'ctb-mudanca-direcao', nome: 'Mudança de direção, conversões e uso das vias' },
-      { id: 'ctb-luzes-buzina', nome: 'Luzes e buzina' },
-      { id: 'ctb-parada-estacionamento', nome: 'Parada e estacionamento' },
-      { id: 'ctb-vias-velocidade', nome: 'Classificação das vias' },
-      { id: 'ctb-velocidade', nome: 'Velocidade' },
-      { id: 'ctb-acidentes', nome: 'Acidentes e deveres dos condutores' }
-    ] },
-    { id: 'ctb-cap3a', nome: 'Cap. III-A · Motoristas profissionais (arts. 67-A–67-E)', filhos: [
-      { id: 'ctb-mp-tempo', nome: 'Tempo de direção' },
-      { id: 'ctb-mp-intervalos', nome: 'Intervalos e períodos de descanso' },
-      { id: 'ctb-mp-controle', nome: 'Controle e fiscalização' }
-    ] },
-    { id: 'ctb-cap4', nome: 'Cap. IV · Pedestres e veículos não motorizados (arts. 68–71)', filhos: [
-      { id: 'ctb-pedestres-circulacao', nome: 'Circulação de pedestres' },
-      { id: 'ctb-seguranca-pedestres', nome: 'Faixas e preferência de passagem' },
-      { id: 'ctb-pedestres-ciclistas', nome: 'Bicicletas e veículos não motorizados' }
-    ] },
-    { id: 'ctb-cap5', nome: 'Cap. V · Do cidadão (arts. 72–73)', filhos: [
-      { id: 'ctb-cidadao-informacao', nome: 'Direito à informação sobre trânsito e sinalização' },
-      { id: 'ctb-cidadao-solicitacoes', nome: 'Solicitações aos órgãos e entidades de trânsito' }
-    ] },
-    { id: 'ctb-cap6', nome: 'Cap. VI · Educação para o trânsito (arts. 74–79)' }
+  { id: 'pt-cap07', nome: '7. Pontuação', filhos: [
+    { id: 'por-116', nome: 'Vírgula entre sujeito e predicado', codigo: 'POR-116', imagens: ['imagens/portugues/POR-116-1.jpg', 'imagens/portugues/POR-116-2.jpg'] },
+    { id: 'por-117', nome: 'Vírgula e adjuntos adverbiais deslocados', codigo: 'POR-117', imagens: ['imagens/portugues/POR-117.jpg'] },
+    { id: 'por-118', nome: 'Vírgula em enumeração e elipse', codigo: 'POR-118', imagens: ['imagens/portugues/POR-118.jpg'] },
+    { id: 'por-119', nome: 'Vírgula nas orações coordenadas', codigo: 'POR-119', imagens: ['imagens/portugues/POR-119-1.jpg', 'imagens/portugues/POR-119-2.jpg'] },
+    { id: 'por-120', nome: 'Vírgula nas orações subordinadas', codigo: 'POR-120', imagens: ['imagens/portugues/POR-120.jpg'] },
+    { id: 'por-121', nome: 'Vírgula em expressões explicativas e corretivas', codigo: 'POR-121', imagens: ['imagens/portugues/POR-121.jpg'] },
+    { id: 'por-122', nome: 'Ponto e vírgula', codigo: 'POR-122', imagens: ['imagens/portugues/POR-122.jpg'] },
+    { id: 'por-123', nome: 'Dois-pontos', codigo: 'POR-123', imagens: ['imagens/portugues/POR-123.jpg'] },
+    { id: 'por-124', nome: 'Travessão e parênteses', codigo: 'POR-124', imagens: ['imagens/portugues/POR-124-1.jpg', 'imagens/portugues/POR-124-2.jpg'] },
+    { id: 'por-125', nome: 'Aspas e alteração de sentido pela pontuação', codigo: 'POR-125', imagens: ['imagens/portugues/POR-125-1.jpg', 'imagens/portugues/POR-125-2.jpg'] },
   ] },
-  { id: 'ctb-sinalizacao', nome: '3. Sinalização e engenharia', filhos: [
-    { id: 'ctb-cap7', nome: 'Cap. VII · Sinalização de trânsito (arts. 80–90)', temas: ['Sinalização'], filhos: [
-      { id: 'ctb-sinais-dispositivos', nome: 'Sinais e dispositivos de sinalização' },
-      { id: 'ctb-ordem-prevalencia', nome: 'Ordem de prevalência' }
-    ] },
-    { id: 'ctb-cap8', nome: 'Cap. VIII · Engenharia, operação, fiscalização e policiamento (arts. 91–95)', filhos: [
-      { id: 'ctb-planejamento-viario', nome: 'Planejamento e projetos viários' },
-      { id: 'ctb-operacao-controle', nome: 'Operação e controle do trânsito' },
-      { id: 'ctb-obras-eventos', nome: 'Obras e eventos na via' },
-      { id: 'ctb-pericia-acidentes', nome: 'Fiscalização, policiamento e perícia de sinistros' }
-    ] }
+  { id: 'pt-cap08', nome: '8. Concordância', filhos: [
+    { id: 'por-126', nome: 'Concordância verbal: visão geral', codigo: 'POR-126', imagens: ['imagens/portugues/POR-126-1.jpg', 'imagens/portugues/POR-126-2.jpg'] },
+    { id: 'por-127', nome: 'Concordância com sujeito simples', codigo: 'POR-127', imagens: ['imagens/portugues/POR-127.jpg'] },
+    { id: 'por-128', nome: 'Sujeito composto antes do verbo', codigo: 'POR-128', imagens: ['imagens/portugues/POR-128.jpg'] },
+    { id: 'por-129', nome: 'Sujeito composto depois do verbo', codigo: 'POR-129', imagens: ['imagens/portugues/POR-129.jpg'] },
+    { id: 'por-130', nome: 'Concordância com substantivo coletivo', codigo: 'POR-130', imagens: ['imagens/portugues/POR-130.jpg'] },
+    { id: 'por-131', nome: 'Expressões partitivas', codigo: 'POR-131', imagens: ['imagens/portugues/POR-131-1.jpg', 'imagens/portugues/POR-131-2.jpg'] },
+    { id: 'por-132', nome: 'Concordância com os relativos “que” e “quem”', codigo: 'POR-132', imagens: ['imagens/portugues/POR-132.jpg'] },
+    { id: 'por-133', nome: 'Concordância com pronome apassivador “se”', codigo: 'POR-133', imagens: ['imagens/portugues/POR-133-1.jpg', 'imagens/portugues/POR-133-2.jpg'] },
+    { id: 'por-134', nome: 'Índice de indeterminação do sujeito', codigo: 'POR-134', imagens: ['imagens/portugues/POR-134-1.jpg', 'imagens/portugues/POR-134-2.jpg'] },
+    { id: 'por-135', nome: 'Verbo “haver” impessoal', codigo: 'POR-135', imagens: ['imagens/portugues/POR-135.jpg'] },
+    { id: 'por-136', nome: 'Verbo “fazer” indicando tempo ou fenômeno', codigo: 'POR-136', imagens: ['imagens/portugues/POR-136.jpg'] },
+    { id: 'por-137', nome: 'Concordância do verbo “ser”', codigo: 'POR-137', imagens: ['imagens/portugues/POR-137-1.jpg', 'imagens/portugues/POR-137-2.jpg'] },
+    { id: 'por-138', nome: 'Porcentagens e frações', codigo: 'POR-138', imagens: ['imagens/portugues/POR-138.jpg'] },
+    { id: 'por-139', nome: 'Concordância nominal: regra geral', codigo: 'POR-139', imagens: ['imagens/portugues/POR-139-1.jpg', 'imagens/portugues/POR-139-2.jpg'] },
+    { id: 'por-140', nome: 'Casos especiais de concordância nominal', codigo: 'POR-140', imagens: ['imagens/portugues/POR-140-1.jpg', 'imagens/portugues/POR-140-2.jpg'] },
   ] },
-  { id: 'ctb-veiculos', nome: '4. Veículos e documentação', temas: ['Registro e licenciamento'], filhos: [
-    { id: 'ctb-cap9', nome: 'Cap. IX · Veículos (arts. 96–117)', temas: ['Veículos'], filhos: [
-      { id: 'ctb-veic-classificacao', nome: 'Classificação dos veículos' },
-      { id: 'ctb-veic-dimensoes', nome: 'Características, dimensões e pesos' },
-      { id: 'ctb-veic-equipamentos', nome: 'Equipamentos obrigatórios e segurança' },
-      { id: 'ctb-veic-inspecao', nome: 'Alterações e inspeção veicular' },
-      { id: 'ctb-veic-identificacao', nome: 'Identificação e placas' }
-    ] },
-    { id: 'ctb-cap10', nome: 'Cap. X · Veículos em circulação internacional (arts. 118–119)', filhos: [
-      { id: 'ctb-veic-exterior', nome: 'Veículos registrados no exterior' },
-      { id: 'ctb-veic-requisitos-brasil', nome: 'Requisitos para circulação no Brasil' }
-    ] },
-    { id: 'ctb-cap11', nome: 'Cap. XI · Registro de veículos (arts. 120–129-B)', temas: ['Registro de veículos'], filhos: [
-      { id: 'ctb-registro-certificado', nome: 'Registro e Certificado de Registro' },
-      { id: 'ctb-transferencia', nome: 'Transferência de propriedade' },
-      { id: 'ctb-baixa-cadastral', nome: 'Baixa e alterações cadastrais' }
-    ] },
-    { id: 'ctb-cap12', nome: 'Cap. XII · Licenciamento (arts. 130–135)', temas: ['Licenciamento'], filhos: [
-      { id: 'ctb-licenciamento-anual', nome: 'Licenciamento anual' },
-      { id: 'ctb-certificado-licenciamento', nome: 'Certificado de Licenciamento' },
-      { id: 'ctb-comunicacao-venda', nome: 'Comunicação de venda' }
-    ] }
+  { id: 'pt-cap09', nome: '9. Regência', filhos: [
+    { id: 'por-141', nome: 'Regência verbal: visão geral', codigo: 'POR-141', imagens: ['imagens/portugues/POR-141-1.jpg', 'imagens/portugues/POR-141-2.jpg'] },
+    { id: 'por-142', nome: 'Regência do verbo “assistir”', codigo: 'POR-142', imagens: ['imagens/portugues/POR-142.jpg'] },
+    { id: 'por-143', nome: 'Regência dos verbos “visar” e “aspirar”', codigo: 'POR-143', imagens: ['imagens/portugues/POR-143-1.jpg', 'imagens/portugues/POR-143-2.jpg'] },
+    { id: 'por-144', nome: 'Regência do verbo “implicar”', codigo: 'POR-144', imagens: ['imagens/portugues/POR-144-1.jpg', 'imagens/portugues/POR-144-2.jpg'] },
+    { id: 'por-145', nome: 'Regência de “obedecer” e “desobedecer”', codigo: 'POR-145', imagens: ['imagens/portugues/POR-145.jpg'] },
+    { id: 'por-146', nome: 'Regência do verbo “preferir”', codigo: 'POR-146', imagens: ['imagens/portugues/POR-146.jpg'] },
+    { id: 'por-147', nome: 'Regência de “lembrar” e “esquecer”', codigo: 'POR-147', imagens: ['imagens/portugues/POR-147.jpg'] },
+    { id: 'por-148', nome: 'Regência de “ir”, “chegar” e “morar”', codigo: 'POR-148', imagens: ['imagens/portugues/POR-148-1.jpg', 'imagens/portugues/POR-148-2.jpg'] },
+    { id: 'por-149', nome: 'Regência nominal', codigo: 'POR-149', imagens: ['imagens/portugues/POR-149.jpg'] },
+    { id: 'por-150', nome: 'Regência com pronomes relativos', codigo: 'POR-150', imagens: ['imagens/portugues/POR-150-1.jpg', 'imagens/portugues/POR-150-2.jpg'] },
   ] },
-  { id: 'ctb-habilitacao', nome: '5. Condução especial e habilitação', filhos: [
-    { id: 'ctb-cap13', nome: 'Cap. XIII · Condução de escolares (arts. 136–139)', temas: ['Condução de escolares'], filhos: [
-      { id: 'ctb-escolar-veiculo', nome: 'Requisitos do veículo' },
-      { id: 'ctb-escolar-condutor', nome: 'Requisitos do condutor e autorização' }
-    ] },
-    { id: 'ctb-cap13a', nome: 'Cap. XIII-A · Moto-frete (arts. 139-A–139-B)', temas: ['Moto-frete'], filhos: [
-      { id: 'ctb-motofrete-moto', nome: 'Requisitos da motocicleta e dos equipamentos' },
-      { id: 'ctb-motofrete-condutor', nome: 'Requisitos do condutor' }
-    ] },
-    { id: 'ctb-cap14', nome: 'Cap. XIV · Habilitação (arts. 140–160)', temas: ['Habilitação'], filhos: [
-      { id: 'ctb-habilitacao-exames', nome: 'Requisitos, exames e formação' },
-      { id: 'ctb-categorias', nome: 'Categorias A–E e ACC' },
-      { id: 'ctb-ppd', nome: 'Permissão para Dirigir · PPD' },
-      { id: 'ctb-renovacao', nome: 'Renovação e exame toxicológico' },
-      { id: 'ctb-suspensao-cassacao', nome: 'Suspensão, cassação e documentos de habilitação' }
-    ] }
+  { id: 'pt-cap10', nome: '10. Crase', filhos: [
+    { id: 'por-151', nome: 'Crase: visão geral', codigo: 'POR-151', imagens: ['imagens/portugues/POR-151-1.jpg', 'imagens/portugues/POR-151-2.jpg'] },
+    { id: 'por-152', nome: 'Crase obrigatória diante de palavra feminina', codigo: 'POR-152', imagens: ['imagens/portugues/POR-152-1.jpg', 'imagens/portugues/POR-152-2.jpg'] },
+    { id: 'por-153', nome: 'Crase nas locuções femininas', codigo: 'POR-153', imagens: ['imagens/portugues/POR-153-1.jpg', 'imagens/portugues/POR-153-2.jpg'] },
+    { id: 'por-154', nome: 'Crase na indicação de horas', codigo: 'POR-154', imagens: ['imagens/portugues/POR-154-1.jpg', 'imagens/portugues/POR-154-2.jpg'] },
+    { id: 'por-155', nome: 'Crase diante de pronomes demonstrativos', codigo: 'POR-155', imagens: ['imagens/portugues/POR-155-1.jpg', 'imagens/portugues/POR-155-2.jpg'] },
+    { id: 'por-156', nome: 'Crase diante de nomes de lugar', codigo: 'POR-156', imagens: ['imagens/portugues/POR-156-1.jpg', 'imagens/portugues/POR-156-2.jpg'] },
+    { id: 'por-157', nome: 'Casos proibidos de crase', codigo: 'POR-157', imagens: ['imagens/portugues/POR-157-1.jpg', 'imagens/portugues/POR-157-2.jpg'] },
+    { id: 'por-158', nome: 'Crase entre palavras repetidas e diante de indefinidos', codigo: 'POR-158', imagens: ['imagens/portugues/POR-158.jpg'] },
+    { id: 'por-159', nome: 'Casos facultativos de crase', codigo: 'POR-159', imagens: ['imagens/portugues/POR-159-1.jpg', 'imagens/portugues/POR-159-2.jpg'] },
+    { id: 'por-160', nome: 'Crase com “casa”, “terra” e “distância”', codigo: 'POR-160', imagens: ['imagens/portugues/POR-160-1.jpg', 'imagens/portugues/POR-160-2.jpg'] },
   ] },
-  { id: 'ctb-fiscalizacao', nome: '6. Fiscalização, infrações e processo administrativo', temas: ['Penalidades e medidas administrativas'], filhos: [
-    { id: 'ctb-cap15', nome: 'Cap. XV · Infrações (arts. 161–255)', temas: ['Infrações'], filhos: [
-      { id: 'ctb-infr-leve', nome: 'Infrações leves' },
-      { id: 'ctb-infr-media', nome: 'Infrações médias' },
-      { id: 'ctb-infr-grave', nome: 'Infrações graves' },
-      { id: 'ctb-infr-gravissima', nome: 'Infrações gravíssimas' },
-      { id: 'ctb-infr-sinistros', nome: 'Infrações relacionadas a sinistros' }
-    ] },
-    { id: 'ctb-cap16', nome: 'Cap. XVI · Penalidades (arts. 256–268)', temas: ['Penalidades'], filhos: [
-      { id: 'ctb-advertencia-multa', nome: 'Advertência e multa' },
-      { id: 'ctb-pontuacao-suspensao', nome: 'Pontuação e suspensão' },
-      { id: 'ctb-cassacao-cnh-ppd', nome: 'Cassação da CNH e da PPD' },
-      { id: 'ctb-curso-reciclagem', nome: 'Curso de reciclagem' }
-    ] },
-    { id: 'ctb-cap17', nome: 'Cap. XVII · Medidas administrativas (arts. 269–279-A)', temas: ['Medidas administrativas'], filhos: [
-      { id: 'ctb-retencao-remocao', nome: 'Retenção e remoção de veículo' },
-      { id: 'ctb-recolhimentos', nome: 'Recolhimentos' },
-      { id: 'ctb-medidas-sinistros', nome: 'Medidas em sinistros' }
-    ] },
-    { id: 'ctb-cap18', nome: 'Cap. XVIII · Processo administrativo (arts. 280–290)', temas: ['Processo administrativo'], filhos: [
-      { id: 'ctb-auto-infracao', nome: 'Auto de infração e notificações' },
-      { id: 'ctb-defesa-autuacao', nome: 'Defesa da autuação' },
-      { id: 'ctb-jari-recursos', nome: 'JARI e recursos' },
-      { id: 'ctb-prazos-julgamento', nome: 'Prazos e julgamento' },
-      { id: 'ctb-pagamento-multa', nome: 'Pagamento de multas' }
-    ] }
+  { id: 'pt-cap11', nome: '11. Colocação pronominal', filhos: [
+    { id: 'por-161', nome: 'Colocação pronominal: visão geral', codigo: 'POR-161', imagens: ['imagens/portugues/POR-161-1.jpg', 'imagens/portugues/POR-161-2.jpg'] },
+    { id: 'por-162', nome: 'Próclise', codigo: 'POR-162', imagens: ['imagens/portugues/POR-162.jpg'] },
+    { id: 'por-163', nome: 'Palavras atrativas de próclise', codigo: 'POR-163', imagens: ['imagens/portugues/POR-163.jpg'] },
+    { id: 'por-164', nome: 'Ênclise', codigo: 'POR-164', imagens: ['imagens/portugues/POR-164-1.jpg', 'imagens/portugues/POR-164-2.jpg'] },
+    { id: 'por-165', nome: 'Mesóclise', codigo: 'POR-165', imagens: ['imagens/portugues/POR-165-1.jpg', 'imagens/portugues/POR-165-2.jpg'] },
+    { id: 'por-166', nome: 'Colocação em locuções verbais', codigo: 'POR-166', imagens: ['imagens/portugues/POR-166-1.jpg', 'imagens/portugues/POR-166-2.jpg'] },
+    { id: 'por-167', nome: 'Colocação com infinitivo e gerúndio', codigo: 'POR-167', imagens: ['imagens/portugues/POR-167-1.jpg', 'imagens/portugues/POR-167-2.jpg'] },
+    { id: 'por-168', nome: 'Colocações proibidas e erros recorrentes', codigo: 'POR-168', imagens: ['imagens/portugues/POR-168-1.jpg', 'imagens/portugues/POR-168-2.jpg'] },
   ] },
-  { id: 'ctb-penal', nome: '7. Esfera penal', filhos: [
-    { id: 'ctb-cap19', nome: 'Cap. XIX · Crimes de trânsito (arts. 291–312-B)', filhos: [
-      { id: 'ctb-crimes-gerais', nome: 'Disposições gerais' },
-      { id: 'ctb-crimes-especie', nome: 'Crimes em espécie' },
-      { id: 'ctb-crimes-penas', nome: 'Penas e medidas aplicáveis' },
-      { id: 'ctb-crimes-procedimentos', nome: 'Procedimentos e consequências penais' }
-    ] }
+  { id: 'pt-cap12', nome: '12. Significação e reescrita', filhos: [
+    { id: 'por-169', nome: 'Significação contextual das palavras', codigo: 'POR-169', imagens: ['imagens/portugues/POR-169-1.jpg', 'imagens/portugues/POR-169-2.jpg'] },
+    { id: 'por-170', nome: 'Sinônimos e antônimos', codigo: 'POR-170', imagens: ['imagens/portugues/POR-170.jpg'] },
+    { id: 'por-171', nome: 'Polissemia', codigo: 'POR-171', imagens: ['imagens/portugues/POR-171.jpg'] },
+    { id: 'por-172', nome: 'Homonímia e paronímia', codigo: 'POR-172', imagens: ['imagens/portugues/POR-172-1.jpg', 'imagens/portugues/POR-172-2.jpg'] },
+    { id: 'por-173', nome: 'Sentido literal e figurado', codigo: 'POR-173', imagens: ['imagens/portugues/POR-173.jpg'] },
+    { id: 'por-174', nome: 'Substituição de palavras sem alteração de sentido', codigo: 'POR-174', imagens: ['imagens/portugues/POR-174.jpg'] },
+    { id: 'por-175', nome: 'Substituição por pronomes', codigo: 'POR-175', imagens: ['imagens/portugues/POR-175.jpg'] },
+    { id: 'por-176', nome: 'Substituição de conectores', codigo: 'POR-176', imagens: ['imagens/portugues/POR-176.jpg'] },
+    { id: 'por-177', nome: 'Substituição de tempos e modos verbais', codigo: 'POR-177', imagens: ['imagens/portugues/POR-177-1.jpg', 'imagens/portugues/POR-177-2.jpg'] },
+    { id: 'por-178', nome: 'Transformação entre estruturas nominais e verbais', codigo: 'POR-178', imagens: ['imagens/portugues/POR-178.jpg'] },
+    { id: 'por-179', nome: 'Reescrita da voz ativa para a passiva', codigo: 'POR-179', imagens: ['imagens/portugues/POR-179.jpg'] },
+    { id: 'por-180', nome: 'Discurso direto e indireto', codigo: 'POR-180', imagens: ['imagens/portugues/POR-180.jpg'] },
+    { id: 'por-181', nome: 'Nominalização', codigo: 'POR-181', imagens: ['imagens/portugues/POR-181.jpg'] },
+    { id: 'por-182', nome: 'Reorganização de orações e períodos', codigo: 'POR-182', imagens: ['imagens/portugues/POR-182.jpg'] },
+    { id: 'por-183', nome: 'Reordenação e pontuação', codigo: 'POR-183', imagens: ['imagens/portugues/POR-183.jpg'] },
+    { id: 'por-184', nome: 'Transformação entre coordenação e subordinação', codigo: 'POR-184', imagens: ['imagens/portugues/POR-184.jpg'] },
+    { id: 'por-185', nome: 'Preservação dos referentes na reescrita', codigo: 'POR-185', imagens: ['imagens/portugues/POR-185.jpg'] },
+    { id: 'por-186', nome: 'Preservação da coesão', codigo: 'POR-186', imagens: ['imagens/portugues/POR-186.jpg'] },
+    { id: 'por-187', nome: 'Preservação da correção gramatical', codigo: 'POR-187', imagens: ['imagens/portugues/POR-187.jpg'] },
+    { id: 'por-188', nome: 'Preservação do sentido original', codigo: 'POR-188', imagens: ['imagens/portugues/POR-188.jpg'] },
+    { id: 'por-189', nome: 'Níveis de formalidade', codigo: 'POR-189', imagens: ['imagens/portugues/POR-189.jpg'] },
+    { id: 'por-190', nome: 'Retextualização entre gêneros', codigo: 'POR-190', imagens: ['imagens/portugues/POR-190.jpg'] },
   ] },
-  { id: 'ctb-encerramento', nome: '8. Encerramento e anexos', filhos: [
-    { id: 'ctb-cap20', nome: 'Cap. XX · Disposições finais e transitórias (arts. 313–341)', filhos: [
-      { id: 'ctb-transicao', nome: 'Regras de transição e regulamentação' },
-      { id: 'ctb-destinacao-receitas', nome: 'Destinação de receitas e disposições finais' }
-    ] },
-    { id: 'ctb-anexo1', nome: 'Anexo I · Conceitos e definições', temas: ['Conceitos do Anexo I'], filhos: [
-      { id: 'ctb-anexo1-vias', nome: 'Vias e seus elementos', filhos: [
-        { id: 'ctb-via-pista-faixa', nome: 'Via, pista e faixa de trânsito' },
-        { id: 'ctb-acostamento-canteiro', nome: 'Acostamento, canteiro central e ilha' },
-        { id: 'ctb-faixa-dominio', nome: 'Faixa de domínio e faixa de pedestres' },
-        { id: 'ctb-intersecao-trevo', nome: 'Interseção, trevo e passagem de nível' }
-      ] },
-      { id: 'ctb-anexo1-classificacao-vias', nome: 'Classificação das vias', filhos: [
-        { id: 'ctb-via-urbana-rural', nome: 'Via urbana e via rural' },
-        { id: 'ctb-via-transito-rapido', nome: 'Via de trânsito rápido, arterial, coletora e local' },
-        { id: 'ctb-rodovia-estrada', nome: 'Rodovia e estrada' }
-      ] },
-      { id: 'ctb-anexo1-nao-motorizados', nome: 'Vias e espaços para não motorizados', filhos: [
-        { id: 'ctb-ciclovia-ciclofaixa', nome: 'Ciclovia e ciclofaixa' },
-        { id: 'ctb-calcada-passeio', nome: 'Calçada e passeio' }
-      ] },
-      { id: 'ctb-anexo1-veiculos', nome: 'Veículos', filhos: [
-        { id: 'ctb-veic-automotor-eletrico', nome: 'Veículo automotor, elétrico e de tração animal' },
-        { id: 'ctb-ciclomotor-moto', nome: 'Ciclomotor, motocicleta, motoneta e triciclo' },
-        { id: 'ctb-veic-carga-articulado', nome: 'Veículo de carga, articulado e conjugado' },
-        { id: 'ctb-veic-colecao-competicao', nome: 'Veículo de coleção, competição e de passageiros' }
-      ] },
-      { id: 'ctb-anexo1-pessoas', nome: 'Pessoas no trânsito', filhos: [
-        { id: 'ctb-condutor-pedestre', nome: 'Condutor e pedestre' },
-        { id: 'ctb-passageiro-ciclista', nome: 'Passageiro e operador de bicicleta' }
-      ] },
-      { id: 'ctb-anexo1-manobras', nome: 'Manobras e situações de trânsito', filhos: [
-        { id: 'ctb-parada-imobilizado', nome: 'Parada, estacionamento e imobilizado' },
-        { id: 'ctb-ultrapassagem-canalizacao', nome: 'Ultrapassagem e canalização de tráfego' }
-      ] }
-    ] },
-    { id: 'ctb-anexo2', nome: 'Anexo II · Sinalização de trânsito', temas: ['Sinalização · Anexo II'], filhos: [
-      { id: 'ctb-anexo2-vertical', nome: 'Sinalização vertical', filhos: [
-        { id: 'ctb-placas-regulamentacao', nome: 'Placas de regulamentação' },
-        { id: 'ctb-placas-advertencia', nome: 'Placas de advertência' },
-        { id: 'ctb-placas-indicacao', nome: 'Placas de indicação' }
-      ] },
-      { id: 'ctb-anexo2-horizontal', nome: 'Sinalização horizontal', filhos: [
-        { id: 'ctb-marcas-pavimento', nome: 'Marcas longitudinais, transversais e de canalização' },
-        { id: 'ctb-inscricoes-pavimento', nome: 'Inscrições e símbolos no pavimento' }
-      ] },
-      { id: 'ctb-anexo2-semaforica', nome: 'Sinalização semafórica' },
-      { id: 'ctb-anexo2-gestos', nome: 'Gestos do agente e do condutor' },
-      { id: 'ctb-anexo2-dispositivos', nome: 'Dispositivos auxiliares e luminosos' }
-    ] }
-  ] }
-]}];
+  { id: 'pt-cap13', nome: '13. Correspondência oficial', filhos: [
+    { id: 'por-191', nome: 'Princípios da redação oficial', codigo: 'POR-191', imagens: ['imagens/portugues/POR-191.jpg'] },
+    { id: 'por-192', nome: 'Clareza e precisão', codigo: 'POR-192', imagens: ['imagens/portugues/POR-192.jpg'] },
+    { id: 'por-193', nome: 'Objetividade e concisão', codigo: 'POR-193', imagens: ['imagens/portugues/POR-193.jpg'] },
+    { id: 'por-194', nome: 'Coesão e coerência na redação oficial', codigo: 'POR-194', imagens: ['imagens/portugues/POR-194.jpg'] },
+    { id: 'por-195', nome: 'Impessoalidade e formalidade', codigo: 'POR-195', imagens: ['imagens/portugues/POR-195.jpg'] },
+    { id: 'por-196', nome: 'Uso da norma-padrão em documentos oficiais', codigo: 'POR-196', imagens: ['imagens/portugues/POR-196.jpg'] },
+    { id: 'por-197', nome: 'Pronomes de tratamento', codigo: 'POR-197', imagens: ['imagens/portugues/POR-197.jpg'] },
+    { id: 'por-198', nome: 'Vocativo e endereçamento', codigo: 'POR-198', imagens: ['imagens/portugues/POR-198.jpg'] },
+    { id: 'por-199', nome: 'Padrão Ofício: conceito e finalidade', codigo: 'POR-199', imagens: ['imagens/portugues/POR-199.jpg'] },
+    { id: 'por-200', nome: 'Identificação, endereçamento e assunto do expediente', codigo: 'POR-200', imagens: ['imagens/portugues/POR-200.jpg'] },
+    { id: 'por-201', nome: 'Estrutura do texto oficial', codigo: 'POR-201', imagens: ['imagens/portugues/POR-201.jpg'] },
+    { id: 'por-202', nome: 'Fechos e identificação do signatário', codigo: 'POR-202', imagens: ['imagens/portugues/POR-202.jpg'] },
+    { id: 'por-203', nome: 'Formatação do documento oficial', codigo: 'POR-203', imagens: ['imagens/portugues/POR-203.jpg'] },
+    { id: 'por-204', nome: 'Correio eletrônico oficial', codigo: 'POR-204', imagens: ['imagens/portugues/POR-204.jpg'] },
+    { id: 'por-205', nome: 'Adequação do expediente e erros recorrentes', codigo: 'POR-205', imagens: ['imagens/portugues/POR-205.jpg'] },
+  ] },
+] }];
+const TAXONOMIA_CTB = [{ id: 'tra-root', nome: 'Legislação de Trânsito · fichas (Revisão de Concursos)', filhos: [
+  { id: 'tra-cap01', nome: '1. Fundamentos do CTB e Sistema Nacional de Trânsito', filhos: [
+    { id: 'tra-001', nome: 'Campo de aplicação do CTB e vias terrestres', codigo: 'TRA-001', imagens: ['imagens/transito/TRA-001.jpg'], artigos: ['1', '2', '3'] },
+    { id: 'tra-002', nome: 'Conceito legal de trânsito', codigo: 'TRA-002', imagens: ['imagens/transito/TRA-002.jpg'], artigos: ['1'] },
+    { id: 'tra-003', nome: 'Trânsito seguro: direito de todos e dever do SNT', codigo: 'TRA-003', imagens: ['imagens/transito/TRA-003.jpg'], artigos: ['1'] },
+    { id: 'tra-004', nome: 'Responsabilidade objetiva dos órgãos do SNT', codigo: 'TRA-004', imagens: ['imagens/transito/TRA-004.jpg'], artigos: ['1'] },
+    { id: 'tra-005', nome: 'Deveres básicos dos usuários das vias', codigo: 'TRA-005', imagens: ['imagens/transito/TRA-005.jpg'], artigos: ['26'] },
+    { id: 'tra-006', nome: 'Conceitos essenciais do Anexo I do CTB', codigo: 'TRA-006', imagens: ['imagens/transito/TRA-006.jpg'], artigos: ['4'] },
+    { id: 'tra-007', nome: 'Objetivos básicos do Sistema Nacional de Trânsito', codigo: 'TRA-007', imagens: ['imagens/transito/TRA-007.jpg'], artigos: ['6'] },
+    { id: 'tra-008', nome: 'Composição do Sistema Nacional de Trânsito', codigo: 'TRA-008', imagens: ['imagens/transito/TRA-008.jpg'], artigos: ['7'] },
+    { id: 'tra-009', nome: 'Coordenação máxima do SNT', codigo: 'TRA-009', imagens: ['imagens/transito/TRA-009.jpg'], artigos: ['7'] },
+    { id: 'tra-010', nome: 'CONTRAN: natureza e posição no SNT', codigo: 'TRA-010', imagens: ['imagens/transito/TRA-010.jpg'], artigos: ['7'] },
+    { id: 'tra-011', nome: 'CONTRAN: composição vigente', codigo: 'TRA-011', imagens: ['imagens/transito/TRA-011.jpg'], artigos: ['10'] },
+    { id: 'tra-012', nome: 'CONTRAN: competências normativas', codigo: 'TRA-012', imagens: ['imagens/transito/TRA-012.jpg'], artigos: ['12'] },
+    { id: 'tra-013', nome: 'Câmaras Temáticas do CONTRAN', codigo: 'TRA-013', imagens: ['imagens/transito/TRA-013.jpg'], artigos: ['12-A'] },
+    { id: 'tra-014', nome: 'SENATRAN: órgão máximo executivo da União', codigo: 'TRA-014', imagens: ['imagens/transito/TRA-014.jpg'], artigos: ['8'] },
+    { id: 'tra-015', nome: 'CETRAN e CONTRANDIFE', codigo: 'TRA-015', imagens: ['imagens/transito/TRA-015.jpg'], artigos: ['9'] },
+    { id: 'tra-016', nome: 'Órgãos executivos de trânsito dos estados e DF', codigo: 'TRA-016', imagens: ['imagens/transito/TRA-016.jpg'], artigos: ['13'] },
+    { id: 'tra-017', nome: 'Órgãos executivos rodoviários da União, estados, DF e municípios', codigo: 'TRA-017', imagens: ['imagens/transito/TRA-017.jpg'], artigos: ['14'] },
+    { id: 'tra-018', nome: 'Órgãos executivos de trânsito dos municípios', codigo: 'TRA-018', imagens: ['imagens/transito/TRA-018.jpg'], artigos: ['15'] },
+    { id: 'tra-019', nome: 'Polícia Rodoviária Federal no SNT', codigo: 'TRA-019', imagens: ['imagens/transito/TRA-019.jpg'], artigos: ['7'] },
+    { id: 'tra-020', nome: 'Polícias Militares e fiscalização de trânsito', codigo: 'TRA-020', imagens: ['imagens/transito/TRA-020.jpg'], artigos: ['7', '23'] },
+    { id: 'tra-021', nome: 'JARI: composição e função', codigo: 'TRA-021', imagens: ['imagens/transito/TRA-021.jpg'], artigos: ['16', '17'] },
+    { id: 'tra-022', nome: 'Competência da União na política nacional de trânsito', codigo: 'TRA-022', imagens: ['imagens/transito/TRA-022.jpg'], artigos: ['19'] },
+    { id: 'tra-023', nome: 'Competências da SENATRAN', codigo: 'TRA-023', imagens: ['imagens/transito/TRA-023.jpg'], artigos: ['19'] },
+    { id: 'tra-024', nome: 'Competências da PRF no art. 20 do CTB', codigo: 'TRA-024', imagens: ['imagens/transito/TRA-024.jpg'], artigos: ['20'] },
+    { id: 'tra-025', nome: 'Competências dos órgãos rodoviários da União', codigo: 'TRA-025', imagens: ['imagens/transito/TRA-025.jpg'], artigos: ['21'] },
+    { id: 'tra-026', nome: 'Competências dos órgãos rodoviários estaduais e municipais', codigo: 'TRA-026', imagens: ['imagens/transito/TRA-026.jpg'], artigos: ['21'] },
+    { id: 'tra-027', nome: 'Competências dos órgãos executivos estaduais de trânsito', codigo: 'TRA-027', imagens: ['imagens/transito/TRA-027.jpg'], artigos: ['22'] },
+    { id: 'tra-028', nome: 'Competências dos órgãos municipais de trânsito', codigo: 'TRA-028', imagens: ['imagens/transito/TRA-028.jpg'], artigos: ['24'] },
+    { id: 'tra-029', nome: 'Municipalização do trânsito', codigo: 'TRA-029', imagens: ['imagens/transito/TRA-029.jpg'], artigos: ['24', '333'] },
+    { id: 'tra-030', nome: 'Convênios e delegação de competências no SNT', codigo: 'TRA-030', imagens: ['imagens/transito/TRA-030.jpg'], artigos: ['7-A'] },
+    { id: 'tra-031', nome: 'Fiscalização, autuação e aplicação de penalidade: distinções', codigo: 'TRA-031', imagens: ['imagens/transito/TRA-031.jpg'] },
+    { id: 'tra-032', nome: 'Circunscrição e competência territorial', codigo: 'TRA-032', imagens: ['imagens/transito/TRA-032.jpg'] },
+    { id: 'tra-033', nome: 'Integração e intercâmbio de dados do SNT', codigo: 'TRA-033', imagens: ['imagens/transito/TRA-033.jpg'] },
+    { id: 'tra-034', nome: 'RENAVAM, RENACH e registros nacionais', codigo: 'TRA-034', imagens: ['imagens/transito/TRA-034.jpg'], artigos: ['120', '141'] },
+    { id: 'tra-035', nome: 'FUNSET: finalidade e receitas', codigo: 'TRA-035', imagens: ['imagens/transito/TRA-035.jpg'], artigos: ['320'] },
+    { id: 'tra-036', nome: 'Destinação da receita de multas', codigo: 'TRA-036', imagens: ['imagens/transito/TRA-036.jpg'], artigos: ['320'] },
+    { id: 'tra-037', nome: 'Recursos contra decisões de trânsito: órgãos competentes', codigo: 'TRA-037', imagens: ['imagens/transito/TRA-037.jpg'], artigos: ['16', '17'] },
+    { id: 'tra-038', nome: 'Conflito de competência entre órgãos do SNT', codigo: 'TRA-038', imagens: ['imagens/transito/TRA-038.jpg'] },
+    { id: 'tra-039', nome: 'Fiscalização mediante convênio', codigo: 'TRA-039', imagens: ['imagens/transito/TRA-039.jpg'], artigos: ['23'] },
+    { id: 'tra-040', nome: 'SNT: mapa geral de órgãos e atribuições', codigo: 'TRA-040', imagens: ['imagens/transito/TRA-040.jpg'], artigos: ['7', '8', '9', '10', '12', '16', '17', '18', '19', '20', '21', '22', '23', '24'] },
+  ] },
+  { id: 'tra-cap02', nome: '2. Normas gerais de circulação e conduta', filhos: [
+    { id: 'tra-041', nome: 'Regra geral de circulação pelo lado direito', codigo: 'TRA-041', imagens: ['imagens/transito/TRA-041.jpg'], artigos: ['29'] },
+    { id: 'tra-042', nome: 'Uso das faixas de trânsito', codigo: 'TRA-042', imagens: ['imagens/transito/TRA-042.jpg'], artigos: ['29'] },
+    { id: 'tra-043', nome: 'Faixas da esquerda: ultrapassagem e maior velocidade', codigo: 'TRA-043', imagens: ['imagens/transito/TRA-043.jpg'], artigos: ['29'] },
+    { id: 'tra-044', nome: 'Distância lateral e frontal de segurança', codigo: 'TRA-044', imagens: ['imagens/transito/TRA-044.jpg'], artigos: ['29'] },
+    { id: 'tra-045', nome: 'Domínio do veículo, atenção e cuidados indispensáveis', codigo: 'TRA-045', imagens: ['imagens/transito/TRA-045.jpg'], artigos: ['28'] },
+    { id: 'tra-046', nome: 'Obediência às ordens do agente e à sinalização', codigo: 'TRA-046', imagens: ['imagens/transito/TRA-046.jpg'], artigos: ['89'] },
+    { id: 'tra-047', nome: 'Preferência em interseção sinalizada', codigo: 'TRA-047', imagens: ['imagens/transito/TRA-047.jpg'], artigos: ['89'] },
+    { id: 'tra-048', nome: 'Preferência em interseção não sinalizada', codigo: 'TRA-048', imagens: ['imagens/transito/TRA-048.jpg'], artigos: ['29'] },
+    { id: 'tra-049', nome: 'Preferência em rotatória', codigo: 'TRA-049', imagens: ['imagens/transito/TRA-049.jpg'], artigos: ['29'] },
+    { id: 'tra-050', nome: 'Veículo que ingressa na via', codigo: 'TRA-050', imagens: ['imagens/transito/TRA-050.jpg'], artigos: ['36'] },
+    { id: 'tra-051', nome: 'Mudança de direção e de faixa', codigo: 'TRA-051', imagens: ['imagens/transito/TRA-051.jpg'], artigos: ['34'] },
+    { id: 'tra-052', nome: 'Sinalização prévia das manobras', codigo: 'TRA-052', imagens: ['imagens/transito/TRA-052.jpg'], artigos: ['35'] },
+    { id: 'tra-053', nome: 'Conversão à direita no sinal vermelho', codigo: 'TRA-053', imagens: ['imagens/transito/TRA-053.jpg'], artigos: ['44-A'] },
+    { id: 'tra-054', nome: 'Retorno e conversão: locais e segurança', codigo: 'TRA-054', imagens: ['imagens/transito/TRA-054.jpg'], artigos: ['37', '39'] },
+    { id: 'tra-055', nome: 'Marcha à ré: hipóteses e cautelas', codigo: 'TRA-055', imagens: ['imagens/transito/TRA-055.jpg'], artigos: ['194'] },
+    { id: 'tra-056', nome: 'Ultrapassagem pela esquerda: regra geral', codigo: 'TRA-056', imagens: ['imagens/transito/TRA-056.jpg'], artigos: ['29'] },
+    { id: 'tra-057', nome: 'Ultrapassagem pela direita: exceções', codigo: 'TRA-057', imagens: ['imagens/transito/TRA-057.jpg'], artigos: ['29'] },
+    { id: 'tra-058', nome: 'Condições prévias para ultrapassar', codigo: 'TRA-058', imagens: ['imagens/transito/TRA-058.jpg'], artigos: ['29'] },
+    { id: 'tra-059', nome: 'Deveres de quem está sendo ultrapassado', codigo: 'TRA-059', imagens: ['imagens/transito/TRA-059.jpg'], artigos: ['30'] },
+    { id: 'tra-060', nome: 'Retorno seguro à faixa após ultrapassagem', codigo: 'TRA-060', imagens: ['imagens/transito/TRA-060.jpg'], artigos: ['29'] },
+    { id: 'tra-061', nome: 'Locais de ultrapassagem proibida', codigo: 'TRA-061', imagens: ['imagens/transito/TRA-061.jpg'], artigos: ['32', '33'] },
+    { id: 'tra-062', nome: 'Cruzamento de veículos em sentidos opostos', codigo: 'TRA-062', imagens: ['imagens/transito/TRA-062.jpg'] },
+    { id: 'tra-063', nome: 'Passagem por obstáculo lateral', codigo: 'TRA-063', imagens: ['imagens/transito/TRA-063.jpg'] },
+    { id: 'tra-064', nome: 'Velocidade compatível com as condições da via', codigo: 'TRA-064', imagens: ['imagens/transito/TRA-064.jpg'], artigos: ['43'] },
+    { id: 'tra-065', nome: 'Limites de velocidade sem sinalização', codigo: 'TRA-065', imagens: ['imagens/transito/TRA-065.jpg'], artigos: ['61'] },
+    { id: 'tra-066', nome: 'Velocidades nas vias urbanas', codigo: 'TRA-066', imagens: ['imagens/transito/TRA-066.jpg'], artigos: ['61'] },
+    { id: 'tra-067', nome: 'Velocidades nas rodovias e estradas', codigo: 'TRA-067', imagens: ['imagens/transito/TRA-067.jpg'], artigos: ['61'] },
+    { id: 'tra-068', nome: 'Velocidade mínima', codigo: 'TRA-068', imagens: ['imagens/transito/TRA-068.jpg'], artigos: ['62'] },
+    { id: 'tra-069', nome: 'Redução obrigatória de velocidade', codigo: 'TRA-069', imagens: ['imagens/transito/TRA-069.jpg'], artigos: ['44'] },
+    { id: 'tra-070', nome: 'Parada, estacionamento e imobilização: conceitos', codigo: 'TRA-070', imagens: ['imagens/transito/TRA-070.jpg'] },
+    { id: 'tra-071', nome: 'Posição do veículo estacionado', codigo: 'TRA-071', imagens: ['imagens/transito/TRA-071.jpg'], artigos: ['48'] },
+    { id: 'tra-072', nome: 'Estacionamento em aclive e declive', codigo: 'TRA-072', imagens: ['imagens/transito/TRA-072.jpg'], artigos: ['48'] },
+    { id: 'tra-073', nome: 'Operação de carga e descarga', codigo: 'TRA-073', imagens: ['imagens/transito/TRA-073.jpg'], artigos: ['47'] },
+    { id: 'tra-074', nome: 'Imobilização de emergência na via', codigo: 'TRA-074', imagens: ['imagens/transito/TRA-074.jpg'], artigos: ['46'] },
+    { id: 'tra-075', nome: 'Abertura de portas e desembarque seguro', codigo: 'TRA-075', imagens: ['imagens/transito/TRA-075.jpg'], artigos: ['49'] },
+    { id: 'tra-076', nome: 'Uso da buzina', codigo: 'TRA-076', imagens: ['imagens/transito/TRA-076.jpg'], artigos: ['41'] },
+    { id: 'tra-077', nome: 'Uso de luz baixa', codigo: 'TRA-077', imagens: ['imagens/transito/TRA-077.jpg'], artigos: ['40'] },
+    { id: 'tra-078', nome: 'Luz alta e mudança de facho', codigo: 'TRA-078', imagens: ['imagens/transito/TRA-078.jpg'], artigos: ['40'] },
+    { id: 'tra-079', nome: 'Pisca-alerta e luzes de emergência', codigo: 'TRA-079', imagens: ['imagens/transito/TRA-079.jpg'], artigos: ['40'] },
+    { id: 'tra-080', nome: 'Luzes em motocicletas, motonetas e ciclomotores', codigo: 'TRA-080', imagens: ['imagens/transito/TRA-080.jpg'], artigos: ['40'] },
+    { id: 'tra-081', nome: 'Passagem de nível ferroviária', codigo: 'TRA-081', imagens: ['imagens/transito/TRA-081.jpg'], artigos: ['32'] },
+    { id: 'tra-082', nome: 'Veículos de emergência: prioridade de trânsito', codigo: 'TRA-082', imagens: ['imagens/transito/TRA-082.jpg'], artigos: ['29'] },
+    { id: 'tra-083', nome: 'Veículos de emergência: condições para prioridade', codigo: 'TRA-083', imagens: ['imagens/transito/TRA-083.jpg'], artigos: ['29'] },
+    { id: 'tra-084', nome: 'Veículos prestadores de serviços de utilidade pública', codigo: 'TRA-084', imagens: ['imagens/transito/TRA-084.jpg'], artigos: ['29'] },
+    { id: 'tra-085', nome: 'Livre passagem e cobrança eletrônica de pedágio', codigo: 'TRA-085', imagens: ['imagens/transito/TRA-085.jpg'], artigos: ['209-A'] },
+    { id: 'tra-086', nome: 'Circulação pelo acostamento', codigo: 'TRA-086', imagens: ['imagens/transito/TRA-086.jpg'], artigos: ['29'] },
+    { id: 'tra-087', nome: 'Procissões, desfiles e formações militares', codigo: 'TRA-087', imagens: ['imagens/transito/TRA-087.jpg'], artigos: ['205', '213'] },
+    { id: 'tra-088', nome: 'Circulação de animais isolados ou em grupos', codigo: 'TRA-088', imagens: ['imagens/transito/TRA-088.jpg'], artigos: ['53'] },
+    { id: 'tra-089', nome: 'Autorização para obras e eventos na via', codigo: 'TRA-089', imagens: ['imagens/transito/TRA-089.jpg'], artigos: ['95'] },
+    { id: 'tra-090', nome: 'Sinalização de obras e obstáculos', codigo: 'TRA-090', imagens: ['imagens/transito/TRA-090.jpg'], artigos: ['88', '94'] },
+    { id: 'tra-091', nome: 'Proibição de depósito de materiais na via', codigo: 'TRA-091', imagens: ['imagens/transito/TRA-091.jpg'], artigos: ['26'] },
+    { id: 'tra-092', nome: 'Reparos emergenciais na pista', codigo: 'TRA-092', imagens: ['imagens/transito/TRA-092.jpg'], artigos: ['46'] },
+    { id: 'tra-093', nome: 'Projeção de carga para fora do veículo', codigo: 'TRA-093', imagens: ['imagens/transito/TRA-093.jpg'], artigos: ['102'] },
+    { id: 'tra-094', nome: 'Limites de peso e dimensões na circulação', codigo: 'TRA-094', imagens: ['imagens/transito/TRA-094.jpg'], artigos: ['99', '100'] },
+    { id: 'tra-095', nome: 'Circulação de combinações de veículos', codigo: 'TRA-095', imagens: ['imagens/transito/TRA-095.jpg'], artigos: ['231'] },
+    { id: 'tra-096', nome: 'Autorização Especial de Trânsito', codigo: 'TRA-096', imagens: ['imagens/transito/TRA-096.jpg'], artigos: ['101'] },
+    { id: 'tra-097', nome: 'Regras gerais para transporte de carga', codigo: 'TRA-097', imagens: ['imagens/transito/TRA-097.jpg'], artigos: ['102'] },
+    { id: 'tra-098', nome: 'Transporte de carga em veículo de passageiros', codigo: 'TRA-098', imagens: ['imagens/transito/TRA-098.jpg'], artigos: ['109'] },
+    { id: 'tra-099', nome: 'Transporte de passageiros em veículo de carga', codigo: 'TRA-099', imagens: ['imagens/transito/TRA-099.jpg'], artigos: ['230'] },
+    { id: 'tra-100', nome: 'Hierarquia prática das normas de circulação', codigo: 'TRA-100', imagens: ['imagens/transito/TRA-100.jpg'], artigos: ['89'] },
+  ] },
+  { id: 'tra-cap03', nome: '3. Pedestres, ciclistas e veículos de duas rodas', filhos: [
+    { id: 'tra-101', nome: 'Direitos do pedestre na calçada e na pista', codigo: 'TRA-101', imagens: ['imagens/transito/TRA-101.jpg'], artigos: ['68'] },
+    { id: 'tra-102', nome: 'Travessia de pedestres', codigo: 'TRA-102', imagens: ['imagens/transito/TRA-102.jpg'], artigos: ['69'] },
+    { id: 'tra-103', nome: 'Faixa de pedestres e sinal semafórico', codigo: 'TRA-103', imagens: ['imagens/transito/TRA-103.jpg'], artigos: ['69', '70'] },
+    { id: 'tra-104', nome: 'Prioridade do pedestre que iniciou a travessia', codigo: 'TRA-104', imagens: ['imagens/transito/TRA-104.jpg'], artigos: ['70'] },
+    { id: 'tra-105', nome: 'Deveres e proibições dos pedestres', codigo: 'TRA-105', imagens: ['imagens/transito/TRA-105.jpg'], artigos: ['254'] },
+    { id: 'tra-106', nome: 'Proteção de crianças, idosos e pessoas com deficiência', codigo: 'TRA-106', imagens: ['imagens/transito/TRA-106.jpg'], artigos: ['214'] },
+    { id: 'tra-107', nome: 'Circulação de bicicletas na pista', codigo: 'TRA-107', imagens: ['imagens/transito/TRA-107.jpg'], artigos: ['58'] },
+    { id: 'tra-108', nome: 'Ciclovia, ciclofaixa e acostamento', codigo: 'TRA-108', imagens: ['imagens/transito/TRA-108.jpg'], artigos: ['58', '59'] },
+    { id: 'tra-109', nome: 'Preferência do ciclista', codigo: 'TRA-109', imagens: ['imagens/transito/TRA-109.jpg'], artigos: ['58'] },
+    { id: 'tra-110', nome: 'Distância lateral de 1,5 m ao ultrapassar bicicleta', codigo: 'TRA-110', imagens: ['imagens/transito/TRA-110.jpg'], artigos: ['201'] },
+    { id: 'tra-111', nome: 'Ciclista desmontado equiparado a pedestre', codigo: 'TRA-111', imagens: ['imagens/transito/TRA-111.jpg'], artigos: ['68'] },
+    { id: 'tra-112', nome: 'Equipamentos obrigatórios da bicicleta', codigo: 'TRA-112', imagens: ['imagens/transito/TRA-112.jpg'], artigos: ['105'] },
+    { id: 'tra-113', nome: 'Bicicleta elétrica, equipamento autopropelido e ciclomotor', codigo: 'TRA-113', imagens: ['imagens/transito/TRA-113.jpg'] },
+    { id: 'tra-114', nome: 'Posicionamento de motocicletas e motonetas na via', codigo: 'TRA-114', imagens: ['imagens/transito/TRA-114.jpg'], artigos: ['29'] },
+    { id: 'tra-115', nome: 'Capacete e vestuário de motociclistas', codigo: 'TRA-115', imagens: ['imagens/transito/TRA-115.jpg'], artigos: ['54', '55'] },
+    { id: 'tra-116', nome: 'Transporte de passageiro em motocicleta', codigo: 'TRA-116', imagens: ['imagens/transito/TRA-116.jpg'], artigos: ['55'] },
+    { id: 'tra-117', nome: 'Criança em motocicleta: idade e condições', codigo: 'TRA-117', imagens: ['imagens/transito/TRA-117.jpg'], artigos: ['244'] },
+    { id: 'tra-118', nome: 'Motofrete e mototáxi: requisitos gerais', codigo: 'TRA-118', imagens: ['imagens/transito/TRA-118.jpg'], artigos: ['139-A', '244'] },
+  ] },
+  { id: 'tra-cap04', nome: '4. Cidadania, educação, saúde e meio ambiente', filhos: [
+    { id: 'tra-119', nome: 'Direito do cidadão de solicitar sinalização e fiscalização', codigo: 'TRA-119', imagens: ['imagens/transito/TRA-119.jpg'], artigos: ['73'] },
+    { id: 'tra-120', nome: 'Resposta dos órgãos de trânsito às solicitações', codigo: 'TRA-120', imagens: ['imagens/transito/TRA-120.jpg'], artigos: ['73'] },
+    { id: 'tra-121', nome: 'Educação para o trânsito: dever prioritário', codigo: 'TRA-121', imagens: ['imagens/transito/TRA-121.jpg'], artigos: ['74'] },
+    { id: 'tra-122', nome: 'Educação para o trânsito no ensino regular', codigo: 'TRA-122', imagens: ['imagens/transito/TRA-122.jpg'], artigos: ['76'] },
+    { id: 'tra-123', nome: 'Campanhas permanentes de educação', codigo: 'TRA-123', imagens: ['imagens/transito/TRA-123.jpg'], artigos: ['75'] },
+    { id: 'tra-124', nome: 'Semana Nacional de Trânsito', codigo: 'TRA-124', imagens: ['imagens/transito/TRA-124.jpg'], artigos: ['75'] },
+    { id: 'tra-125', nome: 'Temas e calendário das campanhas nacionais', codigo: 'TRA-125', imagens: ['imagens/transito/TRA-125.jpg'], artigos: ['75'] },
+    { id: 'tra-126', nome: 'Programas de prevenção de sinistros', codigo: 'TRA-126', imagens: ['imagens/transito/TRA-126.jpg'], artigos: ['78'] },
+    { id: 'tra-127', nome: 'Saúde no trânsito e primeiros socorros', codigo: 'TRA-127', imagens: ['imagens/transito/TRA-127.jpg'], artigos: ['77'] },
+    { id: 'tra-128', nome: 'Meio ambiente, emissões e ruído veicular', codigo: 'TRA-128', imagens: ['imagens/transito/TRA-128.jpg'], artigos: ['228', '229', '231'] },
+    { id: 'tra-129', nome: 'Inspeção ambiental e de segurança', codigo: 'TRA-129', imagens: ['imagens/transito/TRA-129.jpg'], artigos: ['104'] },
+    { id: 'tra-130', nome: 'Estatísticas e Registro Nacional de Sinistros', codigo: 'TRA-130', imagens: ['imagens/transito/TRA-130.jpg'], artigos: ['19'] },
+    { id: 'tra-131', nome: 'Plano Nacional de Redução de Mortes e Lesões no Trânsito', codigo: 'TRA-131', imagens: ['imagens/transito/TRA-131.jpg'] },
+    { id: 'tra-132', nome: 'Transparência e acesso a dados de trânsito', codigo: 'TRA-132', imagens: ['imagens/transito/TRA-132.jpg'], artigos: ['19'] },
+  ] },
+  { id: 'tra-cap05', nome: '5. Sinalização viária e engenharia de tráfego', filhos: [
+    { id: 'tra-133', nome: 'Princípios gerais da sinalização de trânsito', codigo: 'TRA-133', imagens: ['imagens/transito/TRA-133.jpg'], artigos: ['80'] },
+    { id: 'tra-134', nome: 'Ordem de prevalência da sinalização', codigo: 'TRA-134', imagens: ['imagens/transito/TRA-134.jpg'], artigos: ['87', '88'] },
+    { id: 'tra-135', nome: 'Ordem do agente versus semáforo e sinais', codigo: 'TRA-135', imagens: ['imagens/transito/TRA-135.jpg'], artigos: ['87'] },
+    { id: 'tra-136', nome: 'Responsabilidade pela implantação da sinalização', codigo: 'TRA-136', imagens: ['imagens/transito/TRA-136.jpg'], artigos: ['80', '21', '24'] },
+    { id: 'tra-137', nome: 'Sinalização insuficiente ou incorreta e aplicação de sanção', codigo: 'TRA-137', imagens: ['imagens/transito/TRA-137.jpg'], artigos: ['90'] },
+    { id: 'tra-138', nome: 'Publicidade e elementos que prejudicam a sinalização', codigo: 'TRA-138', imagens: ['imagens/transito/TRA-138.jpg'], artigos: ['81'] },
+    { id: 'tra-139', nome: 'Sinais verticais de regulamentação', codigo: 'TRA-139', imagens: ['imagens/transito/TRA-139.jpg'], artigos: ['82'] },
+    { id: 'tra-140', nome: 'Formas e cores dos sinais de regulamentação', codigo: 'TRA-140', imagens: ['imagens/transito/TRA-140.jpg'], artigos: ['82'] },
+    { id: 'tra-141', nome: 'Sinais verticais de advertência', codigo: 'TRA-141', imagens: ['imagens/transito/TRA-141.jpg'], artigos: ['82'] },
+    { id: 'tra-142', nome: 'Formas e cores dos sinais de advertência', codigo: 'TRA-142', imagens: ['imagens/transito/TRA-142.jpg'], artigos: ['82'] },
+    { id: 'tra-143', nome: 'Sinais de indicação', codigo: 'TRA-143', imagens: ['imagens/transito/TRA-143.jpg'], artigos: ['82'] },
+    { id: 'tra-144', nome: 'Placas de identificação e orientação de destino', codigo: 'TRA-144', imagens: ['imagens/transito/TRA-144.jpg'], artigos: ['82'] },
+    { id: 'tra-145', nome: 'Placas educativas e de serviços auxiliares', codigo: 'TRA-145', imagens: ['imagens/transito/TRA-145.jpg'], artigos: ['82'] },
+    { id: 'tra-146', nome: 'Sinalização horizontal: marcas longitudinais', codigo: 'TRA-146', imagens: ['imagens/transito/TRA-146.jpg'], artigos: ['83'] },
+    { id: 'tra-147', nome: 'Sinalização horizontal: marcas transversais', codigo: 'TRA-147', imagens: ['imagens/transito/TRA-147.jpg'], artigos: ['83'] },
+    { id: 'tra-148', nome: 'Sinalização horizontal: marcas de canalização', codigo: 'TRA-148', imagens: ['imagens/transito/TRA-148.jpg'], artigos: ['83'] },
+    { id: 'tra-149', nome: 'Inscrições, símbolos e legendas no pavimento', codigo: 'TRA-149', imagens: ['imagens/transito/TRA-149.jpg'], artigos: ['83'] },
+    { id: 'tra-150', nome: 'Cores da sinalização horizontal', codigo: 'TRA-150', imagens: ['imagens/transito/TRA-150.jpg'], artigos: ['83'] },
+    { id: 'tra-151', nome: 'Sinalização semafórica de regulamentação', codigo: 'TRA-151', imagens: ['imagens/transito/TRA-151.jpg'], artigos: ['84'] },
+    { id: 'tra-152', nome: 'Sinalização semafórica de advertência', codigo: 'TRA-152', imagens: ['imagens/transito/TRA-152.jpg'], artigos: ['84'] },
+    { id: 'tra-153', nome: 'Semáforos para pedestres e ciclistas', codigo: 'TRA-153', imagens: ['imagens/transito/TRA-153.jpg'], artigos: ['84'] },
+    { id: 'tra-154', nome: 'Gestos dos agentes de trânsito', codigo: 'TRA-154', imagens: ['imagens/transito/TRA-154.jpg'], artigos: ['85'] },
+    { id: 'tra-155', nome: 'Gestos dos condutores', codigo: 'TRA-155', imagens: ['imagens/transito/TRA-155.jpg'], artigos: ['85'] },
+    { id: 'tra-156', nome: 'Sinais sonoros do agente', codigo: 'TRA-156', imagens: ['imagens/transito/TRA-156.jpg'], artigos: ['85'] },
+    { id: 'tra-157', nome: 'Dispositivos auxiliares de sinalização', codigo: 'TRA-157', imagens: ['imagens/transito/TRA-157.jpg'], artigos: ['86'] },
+    { id: 'tra-158', nome: 'Dispositivos de uso temporário', codigo: 'TRA-158', imagens: ['imagens/transito/TRA-158.jpg'], artigos: ['86'] },
+    { id: 'tra-159', nome: 'Cones, cavaletes, barreiras e balizadores', codigo: 'TRA-159', imagens: ['imagens/transito/TRA-159.jpg'], artigos: ['86'] },
+    { id: 'tra-160', nome: 'Dispositivos luminosos e painéis de mensagem variável', codigo: 'TRA-160', imagens: ['imagens/transito/TRA-160.jpg'], artigos: ['86'] },
+    { id: 'tra-161', nome: 'Sinalização de veículo imobilizado em emergência', codigo: 'TRA-161', imagens: ['imagens/transito/TRA-161.jpg'], artigos: ['47'] },
+    { id: 'tra-162', nome: 'Sinalização de obras', codigo: 'TRA-162', imagens: ['imagens/transito/TRA-162.jpg'], artigos: ['86'] },
+    { id: 'tra-163', nome: 'Sinalização de passagem de nível', codigo: 'TRA-163', imagens: ['imagens/transito/TRA-163.jpg'] },
+    { id: 'tra-164', nome: 'Sinalização de área escolar', codigo: 'TRA-164', imagens: ['imagens/transito/TRA-164.jpg'] },
+    { id: 'tra-165', nome: 'Sinalização de cruzamentos e interseções', codigo: 'TRA-165', imagens: ['imagens/transito/TRA-165.jpg'], artigos: ['87', '88'] },
+    { id: 'tra-166', nome: 'Sinalização de parada e estacionamento', codigo: 'TRA-166', imagens: ['imagens/transito/TRA-166.jpg'], artigos: ['82'] },
+    { id: 'tra-167', nome: 'Sinalização de velocidade regulamentada', codigo: 'TRA-167', imagens: ['imagens/transito/TRA-167.jpg'], artigos: ['61', '82'] },
+    { id: 'tra-168', nome: 'Sinalização de sentidos de circulação', codigo: 'TRA-168', imagens: ['imagens/transito/TRA-168.jpg'], artigos: ['82'] },
+    { id: 'tra-169', nome: 'Sinalização de ciclovias e ciclofaixas', codigo: 'TRA-169', imagens: ['imagens/transito/TRA-169.jpg'] },
+    { id: 'tra-170', nome: 'Sinalização tátil e acessibilidade', codigo: 'TRA-170', imagens: ['imagens/transito/TRA-170.jpg'] },
+    { id: 'tra-171', nome: 'Classificação das vias urbanas', codigo: 'TRA-171', imagens: ['imagens/transito/TRA-171.jpg'], artigos: ['60'] },
+    { id: 'tra-172', nome: 'Classificação das vias rurais', codigo: 'TRA-172', imagens: ['imagens/transito/TRA-172.jpg'], artigos: ['60'] },
+    { id: 'tra-173', nome: 'Elementos de segurança viária e defensas', codigo: 'TRA-173', imagens: ['imagens/transito/TRA-173.jpg'] },
+    { id: 'tra-174', nome: 'Visibilidade, conservação e manutenção dos sinais', codigo: 'TRA-174', imagens: ['imagens/transito/TRA-174.jpg'], artigos: ['90'] },
+    { id: 'tra-175', nome: 'Remoção de sinalização não autorizada', codigo: 'TRA-175', imagens: ['imagens/transito/TRA-175.jpg'], artigos: ['89'] },
+    { id: 'tra-176', nome: 'Obstáculos e interferências na sinalização', codigo: 'TRA-176', imagens: ['imagens/transito/TRA-176.jpg'], artigos: ['81'] },
+    { id: 'tra-177', nome: 'Fiscalização por videomonitoramento', codigo: 'TRA-177', imagens: ['imagens/transito/TRA-177.jpg'], artigos: ['280'] },
+    { id: 'tra-178', nome: 'Fiscalização eletrônica de velocidade', codigo: 'TRA-178', imagens: ['imagens/transito/TRA-178.jpg'], artigos: ['280'] },
+    { id: 'tra-179', nome: 'Manuais Brasileiros de Sinalização de Trânsito', codigo: 'TRA-179', imagens: ['imagens/transito/TRA-179.jpg'] },
+    { id: 'tra-180', nome: 'Leitura integrada de sinalização em situação de prova', codigo: 'TRA-180', imagens: ['imagens/transito/TRA-180.jpg'] },
+  ] },
+  { id: 'tra-cap06', nome: '6. Veículos: classificação, segurança, registro e licenciamento', filhos: [
+    { id: 'tra-181', nome: 'Classificação dos veículos quanto à tração', codigo: 'TRA-181', imagens: ['imagens/transito/TRA-181.jpg'], artigos: ['96'] },
+    { id: 'tra-182', nome: 'Classificação dos veículos quanto à espécie', codigo: 'TRA-182', imagens: ['imagens/transito/TRA-182.jpg'], artigos: ['96'] },
+    { id: 'tra-183', nome: 'Classificação dos veículos quanto à categoria', codigo: 'TRA-183', imagens: ['imagens/transito/TRA-183.jpg'], artigos: ['96'] },
+    { id: 'tra-184', nome: 'Automóvel, camioneta, caminhonete e utilitário', codigo: 'TRA-184', imagens: ['imagens/transito/TRA-184.jpg'], artigos: ['96'] },
+    { id: 'tra-185', nome: 'Caminhão, caminhão-trator e reboque', codigo: 'TRA-185', imagens: ['imagens/transito/TRA-185.jpg'], artigos: ['96'] },
+    { id: 'tra-186', nome: 'Motocicleta, motoneta, ciclomotor e triciclo', codigo: 'TRA-186', imagens: ['imagens/transito/TRA-186.jpg'], artigos: ['96'] },
+    { id: 'tra-187', nome: 'Veículo articulado e combinação de veículos', codigo: 'TRA-187', imagens: ['imagens/transito/TRA-187.jpg'], artigos: ['96'] },
+    { id: 'tra-188', nome: 'Identificação veicular: VIN e chassi', codigo: 'TRA-188', imagens: ['imagens/transito/TRA-188.jpg'], artigos: ['114'] },
+    { id: 'tra-189', nome: 'Regravação de chassi e motor', codigo: 'TRA-189', imagens: ['imagens/transito/TRA-189.jpg'], artigos: ['114'] },
+    { id: 'tra-190', nome: 'Identificação do motor', codigo: 'TRA-190', imagens: ['imagens/transito/TRA-190.jpg'], artigos: ['114'] },
+    { id: 'tra-191', nome: 'Sistema de placas de identificação veicular', codigo: 'TRA-191', imagens: ['imagens/transito/TRA-191.jpg'], artigos: ['115'] },
+    { id: 'tra-192', nome: 'Placa de Identificação Veicular padrão Mercosul', codigo: 'TRA-192', imagens: ['imagens/transito/TRA-192.jpg'], artigos: ['115'] },
+    { id: 'tra-193', nome: 'Lacres, etiquetas e elementos de identificação', codigo: 'TRA-193', imagens: ['imagens/transito/TRA-193.jpg'], artigos: ['114', '115'] },
+    { id: 'tra-194', nome: 'Equipamentos obrigatórios: visão geral', codigo: 'TRA-194', imagens: ['imagens/transito/TRA-194.jpg'], artigos: ['105'] },
+    { id: 'tra-195', nome: 'Cinto de segurança', codigo: 'TRA-195', imagens: ['imagens/transito/TRA-195.jpg'], artigos: ['105'] },
+    { id: 'tra-196', nome: 'Encosto de cabeça, airbag e ABS', codigo: 'TRA-196', imagens: ['imagens/transito/TRA-196.jpg'], artigos: ['105'] },
+    { id: 'tra-197', nome: 'Espelhos, limpadores e para-brisa', codigo: 'TRA-197', imagens: ['imagens/transito/TRA-197.jpg'], artigos: ['103'] },
+    { id: 'tra-198', nome: 'Sistema de iluminação e sinalização do veículo', codigo: 'TRA-198', imagens: ['imagens/transito/TRA-198.jpg'], artigos: ['103', '105'] },
+    { id: 'tra-199', nome: 'Pneus e indicadores de desgaste', codigo: 'TRA-199', imagens: ['imagens/transito/TRA-199.jpg'], artigos: ['103', '100'] },
+    { id: 'tra-200', nome: 'Estepe, macaco e chave de roda', codigo: 'TRA-200', imagens: ['imagens/transito/TRA-200.jpg'], artigos: ['105'] },
+    { id: 'tra-201', nome: 'Extintor de incêndio: obrigatoriedade e exceções', codigo: 'TRA-201', imagens: ['imagens/transito/TRA-201.jpg'], artigos: ['105'] },
+    { id: 'tra-202', nome: 'Registrador instantâneo de velocidade e tempo', codigo: 'TRA-202', imagens: ['imagens/transito/TRA-202.jpg'], artigos: ['105'] },
+    { id: 'tra-203', nome: 'Equipamentos de motocicletas e motonetas', codigo: 'TRA-203', imagens: ['imagens/transito/TRA-203.jpg'], artigos: ['105'] },
+    { id: 'tra-204', nome: 'Equipamentos para transporte de crianças', codigo: 'TRA-204', imagens: ['imagens/transito/TRA-204.jpg'], artigos: ['105'] },
+    { id: 'tra-205', nome: 'Segurança no transporte escolar', codigo: 'TRA-205', imagens: ['imagens/transito/TRA-205.jpg'], artigos: ['136'] },
+    { id: 'tra-206', nome: 'Controle de emissão de gases e ruídos', codigo: 'TRA-206', imagens: ['imagens/transito/TRA-206.jpg'], artigos: ['104', '105'] },
+    { id: 'tra-207', nome: 'Transporte eventual de bicicletas', codigo: 'TRA-207', imagens: ['imagens/transito/TRA-207.jpg'], artigos: ['102'] },
+    { id: 'tra-208', nome: 'Transporte eventual de cargas em veículos leves', codigo: 'TRA-208', imagens: ['imagens/transito/TRA-208.jpg'], artigos: ['109'] },
+    { id: 'tra-209', nome: 'Transporte de sólidos a granel', codigo: 'TRA-209', imagens: ['imagens/transito/TRA-209.jpg'], artigos: ['102'] },
+    { id: 'tra-210', nome: 'Transporte de cargas indivisíveis', codigo: 'TRA-210', imagens: ['imagens/transito/TRA-210.jpg'], artigos: ['101'] },
+    { id: 'tra-211', nome: 'Transporte de produtos perigosos', codigo: 'TRA-211', imagens: ['imagens/transito/TRA-211.jpg'], artigos: ['102'] },
+    { id: 'tra-212', nome: 'Transporte de animais', codigo: 'TRA-212', imagens: ['imagens/transito/TRA-212.jpg'], artigos: ['102'] },
+    { id: 'tra-213', nome: 'Limites de dimensões veiculares', codigo: 'TRA-213', imagens: ['imagens/transito/TRA-213.jpg'], artigos: ['99'] },
+    { id: 'tra-214', nome: 'Limites de peso bruto total', codigo: 'TRA-214', imagens: ['imagens/transito/TRA-214.jpg'], artigos: ['99', '100'] },
+    { id: 'tra-215', nome: 'Limites de peso por eixo', codigo: 'TRA-215', imagens: ['imagens/transito/TRA-215.jpg'], artigos: ['99'] },
+    { id: 'tra-216', nome: 'Tolerância na pesagem', codigo: 'TRA-216', imagens: ['imagens/transito/TRA-216.jpg'], artigos: ['99'] },
+    { id: 'tra-217', nome: 'Fiscalização de excesso de peso', codigo: 'TRA-217', imagens: ['imagens/transito/TRA-217.jpg'], artigos: ['99'] },
+    { id: 'tra-218', nome: 'Transbordo e remanejamento de carga', codigo: 'TRA-218', imagens: ['imagens/transito/TRA-218.jpg'], artigos: ['99'] },
+    { id: 'tra-219', nome: 'Combinações de Veículos de Carga', codigo: 'TRA-219', imagens: ['imagens/transito/TRA-219.jpg'], artigos: ['100'] },
+    { id: 'tra-220', nome: 'Autorização Especial de Trânsito para CVC', codigo: 'TRA-220', imagens: ['imagens/transito/TRA-220.jpg'], artigos: ['101'] },
+    { id: 'tra-221', nome: 'Modificações permitidas em veículos', codigo: 'TRA-221', imagens: ['imagens/transito/TRA-221.jpg'], artigos: ['98'] },
+    { id: 'tra-222', nome: 'Certificado de Segurança Veicular', codigo: 'TRA-222', imagens: ['imagens/transito/TRA-222.jpg'], artigos: ['103'] },
+    { id: 'tra-223', nome: 'Inspeção de segurança veicular', codigo: 'TRA-223', imagens: ['imagens/transito/TRA-223.jpg'], artigos: ['104'] },
+    { id: 'tra-224', nome: 'Recall e comunicação aos proprietários', codigo: 'TRA-224', imagens: ['imagens/transito/TRA-224.jpg'], artigos: ['113', '131'] },
+    { id: 'tra-225', nome: 'Homologação de veículo e código marca/modelo/versão', codigo: 'TRA-225', imagens: ['imagens/transito/TRA-225.jpg'], artigos: ['97'] },
+    { id: 'tra-226', nome: 'Registro obrigatório do veículo', codigo: 'TRA-226', imagens: ['imagens/transito/TRA-226.jpg'], artigos: ['120'] },
+    { id: 'tra-227', nome: 'Primeiro registro', codigo: 'TRA-227', imagens: ['imagens/transito/TRA-227.jpg'], artigos: ['121', '122'] },
+    { id: 'tra-228', nome: 'Trânsito de veículo novo antes do registro', codigo: 'TRA-228', imagens: ['imagens/transito/TRA-228.jpg'], artigos: ['132'] },
+    { id: 'tra-229', nome: 'Certificado de Registro de Veículo', codigo: 'TRA-229', imagens: ['imagens/transito/TRA-229.jpg'], artigos: ['121'] },
+    { id: 'tra-230', nome: 'Transferência de propriedade', codigo: 'TRA-230', imagens: ['imagens/transito/TRA-230.jpg'], artigos: ['123'] },
+    { id: 'tra-231', nome: 'Mudança de município ou domicílio do proprietário', codigo: 'TRA-231', imagens: ['imagens/transito/TRA-231.jpg'], artigos: ['123'] },
+    { id: 'tra-232', nome: 'Alteração de característica ou categoria', codigo: 'TRA-232', imagens: ['imagens/transito/TRA-232.jpg'], artigos: ['123'] },
+    { id: 'tra-233', nome: 'Comunicação de venda', codigo: 'TRA-233', imagens: ['imagens/transito/TRA-233.jpg'], artigos: ['134'] },
+    { id: 'tra-234', nome: 'Licenciamento anual', codigo: 'TRA-234', imagens: ['imagens/transito/TRA-234.jpg'], artigos: ['130'] },
+    { id: 'tra-235', nome: 'CRLV-e e documentos digitais', codigo: 'TRA-235', imagens: ['imagens/transito/TRA-235.jpg'], artigos: ['131'] },
+    { id: 'tra-236', nome: 'Débitos como requisito para licenciamento', codigo: 'TRA-236', imagens: ['imagens/transito/TRA-236.jpg'], artigos: ['131', '128'] },
+    { id: 'tra-237', nome: 'Baixa, desmontagem e destinação de veículo', codigo: 'TRA-237', imagens: ['imagens/transito/TRA-237.jpg'], artigos: ['126', '127'] },
+    { id: 'tra-238', nome: 'Veículos estrangeiros em circulação no Brasil', codigo: 'TRA-238', imagens: ['imagens/transito/TRA-238.jpg'], artigos: ['118', '119'] },
+  ] },
+  { id: 'tra-cap07', nome: '7. Habilitação de condutores', filhos: [
+    { id: 'tra-239', nome: 'Requisitos básicos para conduzir veículo automotor', codigo: 'TRA-239', imagens: ['imagens/transito/TRA-239.jpg'], artigos: ['140'] },
+    { id: 'tra-240', nome: 'RENACH e prontuário do condutor', codigo: 'TRA-240', imagens: ['imagens/transito/TRA-240.jpg'], artigos: ['140'] },
+    { id: 'tra-241', nome: 'Autorização para Conduzir Ciclomotor', codigo: 'TRA-241', imagens: ['imagens/transito/TRA-241.jpg'], artigos: ['141'] },
+    { id: 'tra-242', nome: 'Permissão para Dirigir', codigo: 'TRA-242', imagens: ['imagens/transito/TRA-242.jpg'], artigos: ['148'] },
+    { id: 'tra-243', nome: 'Carteira Nacional de Habilitação', codigo: 'TRA-243', imagens: ['imagens/transito/TRA-243.jpg'], artigos: ['149', '150'] },
+    { id: 'tra-244', nome: 'Categorias A e B', codigo: 'TRA-244', imagens: ['imagens/transito/TRA-244.jpg'], artigos: ['143'] },
+    { id: 'tra-245', nome: 'Categoria C', codigo: 'TRA-245', imagens: ['imagens/transito/TRA-245.jpg'], artigos: ['143'] },
+    { id: 'tra-246', nome: 'Categoria D', codigo: 'TRA-246', imagens: ['imagens/transito/TRA-246.jpg'], artigos: ['143'] },
+    { id: 'tra-247', nome: 'Categoria E', codigo: 'TRA-247', imagens: ['imagens/transito/TRA-247.jpg'], artigos: ['143'] },
+    { id: 'tra-248', nome: 'Combinações veiculares e categoria exigida', codigo: 'TRA-248', imagens: ['imagens/transito/TRA-248.jpg'], artigos: ['143'] },
+    { id: 'tra-249', nome: 'Mudança e adição de categoria', codigo: 'TRA-249', imagens: ['imagens/transito/TRA-249.jpg'], artigos: ['144'] },
+    { id: 'tra-250', nome: 'Requisitos de idade e tempo de habilitação', codigo: 'TRA-250', imagens: ['imagens/transito/TRA-250.jpg'], artigos: ['144'] },
+    { id: 'tra-251', nome: 'Aptidão física e mental', codigo: 'TRA-251', imagens: ['imagens/transito/TRA-251.jpg'], artigos: ['147'] },
+    { id: 'tra-252', nome: 'Avaliação psicológica', codigo: 'TRA-252', imagens: ['imagens/transito/TRA-252.jpg'], artigos: ['147'] },
+    { id: 'tra-253', nome: 'Exame escrito de legislação', codigo: 'TRA-253', imagens: ['imagens/transito/TRA-253.jpg'], artigos: ['147'] },
+    { id: 'tra-254', nome: 'Exame de direção veicular', codigo: 'TRA-254', imagens: ['imagens/transito/TRA-254.jpg'], artigos: ['147'] },
+    { id: 'tra-255', nome: 'Formação teórica e prática do candidato', codigo: 'TRA-255', imagens: ['imagens/transito/TRA-255.jpg'], artigos: ['154'] },
+    { id: 'tra-256', nome: 'Processo de formação conforme Resolução CONTRAN nº 1.020/2025', codigo: 'TRA-256', imagens: ['imagens/transito/TRA-256.jpg'], artigos: ['154'] },
+    { id: 'tra-257', nome: 'Prazos e continuidade do processo de habilitação', codigo: 'TRA-257', imagens: ['imagens/transito/TRA-257.jpg'], artigos: ['152'] },
+    { id: 'tra-258', nome: 'Cursos especializados e atualização', codigo: 'TRA-258', imagens: ['imagens/transito/TRA-258.jpg'], artigos: ['145'] },
+    { id: 'tra-259', nome: 'Renovação da CNH', codigo: 'TRA-259', imagens: ['imagens/transito/TRA-259.jpg'], artigos: ['159'] },
+    { id: 'tra-260', nome: 'Prazos de validade da CNH por faixa etária', codigo: 'TRA-260', imagens: ['imagens/transito/TRA-260.jpg'], artigos: ['159'] },
+    { id: 'tra-261', nome: 'Exerce Atividade Remunerada', codigo: 'TRA-261', imagens: ['imagens/transito/TRA-261.jpg'], artigos: ['145'] },
+    { id: 'tra-262', nome: 'Exame toxicológico nas categorias C, D e E', codigo: 'TRA-262', imagens: ['imagens/transito/TRA-262.jpg'], artigos: ['148-A'] },
+    { id: 'tra-263', nome: 'Exame toxicológico periódico', codigo: 'TRA-263', imagens: ['imagens/transito/TRA-263.jpg'], artigos: ['148-A'] },
+    { id: 'tra-264', nome: 'Resultado toxicológico e consequências administrativas', codigo: 'TRA-264', imagens: ['imagens/transito/TRA-264.jpg'], artigos: ['148-B'] },
+    { id: 'tra-265', nome: 'CNH digital e porte do documento', codigo: 'TRA-265', imagens: ['imagens/transito/TRA-265.jpg'], artigos: ['159'] },
+    { id: 'tra-266', nome: 'Condutor estrangeiro habilitado', codigo: 'TRA-266', imagens: ['imagens/transito/TRA-266.jpg'], artigos: ['160'] },
+    { id: 'tra-267', nome: 'Permissão Internacional para Dirigir', codigo: 'TRA-267', imagens: ['imagens/transito/TRA-267.jpg'], artigos: ['160'] },
+    { id: 'tra-268', nome: 'Brasileiro habilitado no exterior', codigo: 'TRA-268', imagens: ['imagens/transito/TRA-268.jpg'], artigos: ['160'] },
+    { id: 'tra-269', nome: 'Condutor com deficiência e veículo adaptado', codigo: 'TRA-269', imagens: ['imagens/transito/TRA-269.jpg'], artigos: ['147'] },
+    { id: 'tra-270', nome: 'Restrições médicas na CNH', codigo: 'TRA-270', imagens: ['imagens/transito/TRA-270.jpg'], artigos: ['147'] },
+    { id: 'tra-271', nome: 'Instrutores e examinadores de trânsito', codigo: 'TRA-271', imagens: ['imagens/transito/TRA-271.jpg'], artigos: ['154'] },
+    { id: 'tra-272', nome: 'Entidades de formação de condutores', codigo: 'TRA-272', imagens: ['imagens/transito/TRA-272.jpg'], artigos: ['154'] },
+    { id: 'tra-273', nome: 'Aprendizagem e prática de direção em via pública', codigo: 'TRA-273', imagens: ['imagens/transito/TRA-273.jpg'], artigos: ['156'] },
+    { id: 'tra-274', nome: 'Reprovação e novo exame', codigo: 'TRA-274', imagens: ['imagens/transito/TRA-274.jpg'], artigos: ['157'] },
+    { id: 'tra-275', nome: 'Cancelamento do processo de habilitação', codigo: 'TRA-275', imagens: ['imagens/transito/TRA-275.jpg'], artigos: ['152'] },
+    { id: 'tra-276', nome: 'Sistema de pontuação do condutor', codigo: 'TRA-276', imagens: ['imagens/transito/TRA-276.jpg'], artigos: ['259', '260'] },
+    { id: 'tra-277', nome: 'Limites de pontos para suspensão', codigo: 'TRA-277', imagens: ['imagens/transito/TRA-277.jpg'], artigos: ['261'] },
+    { id: 'tra-278', nome: 'Curso preventivo de reciclagem', codigo: 'TRA-278', imagens: ['imagens/transito/TRA-278.jpg'], artigos: ['268'] },
+    { id: 'tra-279', nome: 'Reciclagem após suspensão e outras hipóteses', codigo: 'TRA-279', imagens: ['imagens/transito/TRA-279.jpg'], artigos: ['263', '268'] },
+    { id: 'tra-280', nome: 'Reabilitação após cassação', codigo: 'TRA-280', imagens: ['imagens/transito/TRA-280.jpg'], artigos: ['263'] },
+  ] },
+  { id: 'tra-cap08', nome: '8. Infrações de trânsito', filhos: [
+    { id: 'tra-281', nome: 'Conceito de infração de trânsito', codigo: 'TRA-281', imagens: ['imagens/transito/TRA-281.jpg'], artigos: ['161'] },
+    { id: 'tra-282', nome: 'Responsabilidade do proprietário e do condutor', codigo: 'TRA-282', imagens: ['imagens/transito/TRA-282.jpg'], artigos: ['257'] },
+    { id: 'tra-283', nome: 'Responsabilidade do embarcador e do transportador', codigo: 'TRA-283', imagens: ['imagens/transito/TRA-283.jpg'], artigos: ['257'] },
+    { id: 'tra-284', nome: 'Identificação do condutor infrator', codigo: 'TRA-284', imagens: ['imagens/transito/TRA-284.jpg'], artigos: ['257'] },
+    { id: 'tra-285', nome: 'Pessoa jurídica que não identifica o condutor', codigo: 'TRA-285', imagens: ['imagens/transito/TRA-285.jpg'], artigos: ['257'] },
+    { id: 'tra-286', nome: 'Natureza leve, média, grave e gravíssima', codigo: 'TRA-286', imagens: ['imagens/transito/TRA-286.jpg'], artigos: ['258'] },
+    { id: 'tra-287', nome: 'Pontos atribuídos às infrações', codigo: 'TRA-287', imagens: ['imagens/transito/TRA-287.jpg'], artigos: ['259'] },
+    { id: 'tra-288', nome: 'Infrações simultâneas e concurso de condutas', codigo: 'TRA-288', imagens: ['imagens/transito/TRA-288.jpg'], artigos: ['266'] },
+    { id: 'tra-289', nome: 'Dirigir sem habilitação ou com categoria diferente', codigo: 'TRA-289', imagens: ['imagens/transito/TRA-289.jpg'], artigos: ['162'] },
+    { id: 'tra-290', nome: 'Dirigir com CNH vencida, suspensa ou cassada', codigo: 'TRA-290', imagens: ['imagens/transito/TRA-290.jpg'], artigos: ['162'] },
+    { id: 'tra-291', nome: 'Entregar, permitir ou confiar direção irregular', codigo: 'TRA-291', imagens: ['imagens/transito/TRA-291.jpg'], artigos: ['163', '164', '166'] },
+    { id: 'tra-292', nome: 'Dirigir sob influência de álcool ou substância psicoativa', codigo: 'TRA-292', imagens: ['imagens/transito/TRA-292.jpg'], artigos: ['165'] },
+    { id: 'tra-293', nome: 'Recusa aos procedimentos de fiscalização de álcool', codigo: 'TRA-293', imagens: ['imagens/transito/TRA-293.jpg'], artigos: ['165-A'] },
+    { id: 'tra-294', nome: 'Exame toxicológico e infrações correlatas', codigo: 'TRA-294', imagens: ['imagens/transito/TRA-294.jpg'], artigos: ['165-B', '165-C', '165-D'] },
+    { id: 'tra-295', nome: 'Disputa de corrida e competição não autorizada', codigo: 'TRA-295', imagens: ['imagens/transito/TRA-295.jpg'], artigos: ['173', '174'] },
+    { id: 'tra-296', nome: 'Exibição de manobra perigosa', codigo: 'TRA-296', imagens: ['imagens/transito/TRA-296.jpg'], artigos: ['175'] },
+    { id: 'tra-297', nome: 'Ameaçar pedestres ou outros veículos', codigo: 'TRA-297', imagens: ['imagens/transito/TRA-297.jpg'], artigos: ['170'] },
+    { id: 'tra-298', nome: 'Dirigir sem atenção ou cuidados indispensáveis', codigo: 'TRA-298', imagens: ['imagens/transito/TRA-298.jpg'], artigos: ['169'] },
+    { id: 'tra-299', nome: 'Dirigir com incapacidade física ou mental temporária', codigo: 'TRA-299', imagens: ['imagens/transito/TRA-299.jpg'], artigos: ['252'] },
+    { id: 'tra-300', nome: 'Uso de celular, fones e equipamentos ao dirigir', codigo: 'TRA-300', imagens: ['imagens/transito/TRA-300.jpg'], artigos: ['252'] },
+    { id: 'tra-301', nome: 'Dirigir com apenas uma das mãos', codigo: 'TRA-301', imagens: ['imagens/transito/TRA-301.jpg'], artigos: ['252'] },
+    { id: 'tra-302', nome: 'Calçado e postura incompatíveis com a condução', codigo: 'TRA-302', imagens: ['imagens/transito/TRA-302.jpg'], artigos: ['252'] },
+    { id: 'tra-303', nome: 'Transporte de pessoas, animais ou objetos junto ao condutor', codigo: 'TRA-303', imagens: ['imagens/transito/TRA-303.jpg'], artigos: ['252'] },
+    { id: 'tra-304', nome: 'Cinto de segurança: infração', codigo: 'TRA-304', imagens: ['imagens/transito/TRA-304.jpg'], artigos: ['167'] },
+    { id: 'tra-305', nome: 'Transporte irregular de criança', codigo: 'TRA-305', imagens: ['imagens/transito/TRA-305.jpg'], artigos: ['168'] },
+    { id: 'tra-306', nome: 'Capacete e regras de motocicletas: infrações', codigo: 'TRA-306', imagens: ['imagens/transito/TRA-306.jpg'], artigos: ['244'] },
+    { id: 'tra-307', nome: 'Passageiro irregular em motocicleta', codigo: 'TRA-307', imagens: ['imagens/transito/TRA-307.jpg'], artigos: ['244'] },
+    { id: 'tra-308', nome: 'Faróis e luzes: infrações', codigo: 'TRA-308', imagens: ['imagens/transito/TRA-308.jpg'], artigos: ['223', '224', '250', '251'] },
+    { id: 'tra-309', nome: 'Buzina em desacordo', codigo: 'TRA-309', imagens: ['imagens/transito/TRA-309.jpg'], artigos: ['227'] },
+    { id: 'tra-310', nome: 'Alarme ou som perturbador', codigo: 'TRA-310', imagens: ['imagens/transito/TRA-310.jpg'], artigos: ['228', '229'] },
+    { id: 'tra-311', nome: 'Equipamento obrigatório ausente ou ineficiente', codigo: 'TRA-311', imagens: ['imagens/transito/TRA-311.jpg'], artigos: ['230'] },
+    { id: 'tra-312', nome: 'Veículo em mau estado de conservação', codigo: 'TRA-312', imagens: ['imagens/transito/TRA-312.jpg'], artigos: ['230'] },
+    { id: 'tra-313', nome: 'Pneus em condição irregular', codigo: 'TRA-313', imagens: ['imagens/transito/TRA-313.jpg'], artigos: ['230'] },
+    { id: 'tra-314', nome: 'Placas e identificação veicular irregulares', codigo: 'TRA-314', imagens: ['imagens/transito/TRA-314.jpg'], artigos: ['221', '230'] },
+    { id: 'tra-315', nome: 'Veículo não registrado ou não licenciado', codigo: 'TRA-315', imagens: ['imagens/transito/TRA-315.jpg'], artigos: ['230', '233'] },
+    { id: 'tra-316', nome: 'Alteração de característica sem autorização', codigo: 'TRA-316', imagens: ['imagens/transito/TRA-316.jpg'], artigos: ['230'] },
+    { id: 'tra-317', nome: 'Emissões, ruído e descarga livre', codigo: 'TRA-317', imagens: ['imagens/transito/TRA-317.jpg'], artigos: ['230', '231'] },
+    { id: 'tra-318', nome: 'Excesso de peso', codigo: 'TRA-318', imagens: ['imagens/transito/TRA-318.jpg'], artigos: ['231'] },
+    { id: 'tra-319', nome: 'Excesso de dimensão ou lotação', codigo: 'TRA-319', imagens: ['imagens/transito/TRA-319.jpg'], artigos: ['231'] },
+    { id: 'tra-320', nome: 'Derramamento de carga ou combustível', codigo: 'TRA-320', imagens: ['imagens/transito/TRA-320.jpg'], artigos: ['231'] },
+    { id: 'tra-321', nome: 'Transporte irregular de carga perigosa', codigo: 'TRA-321', imagens: ['imagens/transito/TRA-321.jpg'] },
+    { id: 'tra-322', nome: 'Reboque de veículo em desacordo', codigo: 'TRA-322', imagens: ['imagens/transito/TRA-322.jpg'], artigos: ['236'] },
+    { id: 'tra-323', nome: 'Reparar veículo na via', codigo: 'TRA-323', imagens: ['imagens/transito/TRA-323.jpg'], artigos: ['179'] },
+    { id: 'tra-324', nome: 'Transpor bloqueio policial', codigo: 'TRA-324', imagens: ['imagens/transito/TRA-324.jpg'], artigos: ['210'] },
+    { id: 'tra-325', nome: 'Bloqueio deliberado da via', codigo: 'TRA-325', imagens: ['imagens/transito/TRA-325.jpg'], artigos: ['253'] },
+    { id: 'tra-326', nome: 'Evadir pedágio ou sistema de livre passagem', codigo: 'TRA-326', imagens: ['imagens/transito/TRA-326.jpg'], artigos: ['209-A'] },
+    { id: 'tra-327', nome: 'Evasão de fiscalização ou pesagem', codigo: 'TRA-327', imagens: ['imagens/transito/TRA-327.jpg'], artigos: ['209'] },
+    { id: 'tra-328', nome: 'Desobedecer ordem de agente de trânsito', codigo: 'TRA-328', imagens: ['imagens/transito/TRA-328.jpg'], artigos: ['195'] },
+    { id: 'tra-329', nome: 'Avançar sinal vermelho ou parada obrigatória', codigo: 'TRA-329', imagens: ['imagens/transito/TRA-329.jpg'], artigos: ['208'] },
+    { id: 'tra-330', nome: 'Desrespeitar sinalização de regulamentação', codigo: 'TRA-330', imagens: ['imagens/transito/TRA-330.jpg'], artigos: ['187'] },
+    { id: 'tra-331', nome: 'Velocidade superior à máxima: até 20%', codigo: 'TRA-331', imagens: ['imagens/transito/TRA-331.jpg'], artigos: ['218'] },
+    { id: 'tra-332', nome: 'Velocidade superior à máxima: mais de 20% até 50%', codigo: 'TRA-332', imagens: ['imagens/transito/TRA-332.jpg'], artigos: ['218'] },
+    { id: 'tra-333', nome: 'Velocidade superior à máxima: mais de 50%', codigo: 'TRA-333', imagens: ['imagens/transito/TRA-333.jpg'], artigos: ['218'] },
+    { id: 'tra-334', nome: 'Velocidade inferior à metade da máxima', codigo: 'TRA-334', imagens: ['imagens/transito/TRA-334.jpg'], artigos: ['219'] },
+    { id: 'tra-335', nome: 'Não guardar distância de segurança', codigo: 'TRA-335', imagens: ['imagens/transito/TRA-335.jpg'], artigos: ['192'] },
+    { id: 'tra-336', nome: 'Transitar na contramão', codigo: 'TRA-336', imagens: ['imagens/transito/TRA-336.jpg'], artigos: ['186'] },
+    { id: 'tra-337', nome: 'Transitar em faixa ou via exclusiva', codigo: 'TRA-337', imagens: ['imagens/transito/TRA-337.jpg'], artigos: ['184'] },
+    { id: 'tra-338', nome: 'Transitar pelo acostamento, calçada ou canteiro', codigo: 'TRA-338', imagens: ['imagens/transito/TRA-338.jpg'], artigos: ['193'] },
+    { id: 'tra-339', nome: 'Ultrapassagem pela direita em situação proibida', codigo: 'TRA-339', imagens: ['imagens/transito/TRA-339.jpg'], artigos: ['199'] },
+    { id: 'tra-340', nome: 'Ultrapassagem pela contramão em local proibido', codigo: 'TRA-340', imagens: ['imagens/transito/TRA-340.jpg'], artigos: ['203'] },
+    { id: 'tra-341', nome: 'Forçar passagem entre veículos em sentidos opostos', codigo: 'TRA-341', imagens: ['imagens/transito/TRA-341.jpg'], artigos: ['191'] },
+    { id: 'tra-342', nome: 'Deixar de dar passagem pela esquerda', codigo: 'TRA-342', imagens: ['imagens/transito/TRA-342.jpg'], artigos: ['198'] },
+    { id: 'tra-343', nome: 'Mudança de faixa ou direção sem sinalizar', codigo: 'TRA-343', imagens: ['imagens/transito/TRA-343.jpg'], artigos: ['196'] },
+    { id: 'tra-344', nome: 'Conversão ou retorno em local proibido', codigo: 'TRA-344', imagens: ['imagens/transito/TRA-344.jpg'], artigos: ['206', '207'] },
+    { id: 'tra-345', nome: 'Parada sobre faixa de pedestres', codigo: 'TRA-345', imagens: ['imagens/transito/TRA-345.jpg'], artigos: ['183'] },
+    { id: 'tra-346', nome: 'Infrações de parada', codigo: 'TRA-346', imagens: ['imagens/transito/TRA-346.jpg'], artigos: ['182'] },
+    { id: 'tra-347', nome: 'Infrações de estacionamento', codigo: 'TRA-347', imagens: ['imagens/transito/TRA-347.jpg'], artigos: ['181'] },
+    { id: 'tra-348', nome: 'Estacionamento em vaga reservada', codigo: 'TRA-348', imagens: ['imagens/transito/TRA-348.jpg'], artigos: ['181'] },
+    { id: 'tra-349', nome: 'Preferência e proteção ao pedestre', codigo: 'TRA-349', imagens: ['imagens/transito/TRA-349.jpg'], artigos: ['214'] },
+    { id: 'tra-350', nome: 'Distância e cuidado ao ultrapassar bicicleta', codigo: 'TRA-350', imagens: ['imagens/transito/TRA-350.jpg'], artigos: ['201'] },
+    { id: 'tra-351', nome: 'Deixar de reduzir a velocidade', codigo: 'TRA-351', imagens: ['imagens/transito/TRA-351.jpg'], artigos: ['220'] },
+    { id: 'tra-352', nome: 'Infrações em cruzamentos e interseções', codigo: 'TRA-352', imagens: ['imagens/transito/TRA-352.jpg'], artigos: ['215'] },
+    { id: 'tra-353', nome: 'Infrações em passagem de nível', codigo: 'TRA-353', imagens: ['imagens/transito/TRA-353.jpg'], artigos: ['212'] },
+    { id: 'tra-354', nome: 'Deveres do condutor envolvido em sinistro', codigo: 'TRA-354', imagens: ['imagens/transito/TRA-354.jpg'], artigos: ['176'] },
+    { id: 'tra-355', nome: 'Omissão de socorro administrativa', codigo: 'TRA-355', imagens: ['imagens/transito/TRA-355.jpg'], artigos: ['177'] },
+    { id: 'tra-356', nome: 'Retirada do local para fugir à responsabilidade', codigo: 'TRA-356', imagens: ['imagens/transito/TRA-356.jpg'], artigos: ['176'] },
+    { id: 'tra-357', nome: 'Documentos de porte obrigatório', codigo: 'TRA-357', imagens: ['imagens/transito/TRA-357.jpg'], artigos: ['232'] },
+    { id: 'tra-358', nome: 'Recusa à entrega de documentos para averiguação', codigo: 'TRA-358', imagens: ['imagens/transito/TRA-358.jpg'], artigos: ['238'] },
+    { id: 'tra-359', nome: 'Infrações de pedestres e ciclistas', codigo: 'TRA-359', imagens: ['imagens/transito/TRA-359.jpg'], artigos: ['254', '255'] },
+    { id: 'tra-360', nome: 'Enquadramento de infrações: conduta, sujeito e consequência', codigo: 'TRA-360', imagens: ['imagens/transito/TRA-360.jpg'], artigos: ['161'] },
+  ] },
+  { id: 'tra-cap09', nome: '9. Penalidades, medidas administrativas e processo', filhos: [
+    { id: 'tra-361', nome: 'Penalidades previstas no CTB', codigo: 'TRA-361', imagens: ['imagens/transito/TRA-361.jpg'], artigos: ['256'] },
+    { id: 'tra-362', nome: 'Advertência por escrito', codigo: 'TRA-362', imagens: ['imagens/transito/TRA-362.jpg'], artigos: ['267'] },
+    { id: 'tra-363', nome: 'Multa e valor-base por natureza', codigo: 'TRA-363', imagens: ['imagens/transito/TRA-363.jpg'], artigos: ['258'] },
+    { id: 'tra-364', nome: 'Fator multiplicador da multa', codigo: 'TRA-364', imagens: ['imagens/transito/TRA-364.jpg'], artigos: ['258'] },
+    { id: 'tra-365', nome: 'Suspensão do direito de dirigir', codigo: 'TRA-365', imagens: ['imagens/transito/TRA-365.jpg'], artigos: ['261'] },
+    { id: 'tra-366', nome: 'Cassação da CNH', codigo: 'TRA-366', imagens: ['imagens/transito/TRA-366.jpg'], artigos: ['263'] },
+    { id: 'tra-367', nome: 'Cassação da Permissão para Dirigir', codigo: 'TRA-367', imagens: ['imagens/transito/TRA-367.jpg'], artigos: ['263'] },
+    { id: 'tra-368', nome: 'Frequência obrigatória em curso de reciclagem', codigo: 'TRA-368', imagens: ['imagens/transito/TRA-368.jpg'], artigos: ['268'] },
+    { id: 'tra-369', nome: 'Medidas administrativas: visão geral', codigo: 'TRA-369', imagens: ['imagens/transito/TRA-369.jpg'], artigos: ['269'] },
+    { id: 'tra-370', nome: 'Retenção do veículo', codigo: 'TRA-370', imagens: ['imagens/transito/TRA-370.jpg'], artigos: ['270'] },
+    { id: 'tra-371', nome: 'Remoção do veículo', codigo: 'TRA-371', imagens: ['imagens/transito/TRA-371.jpg'], artigos: ['271'] },
+    { id: 'tra-372', nome: 'Recolhimento da CNH e da PPD', codigo: 'TRA-372', imagens: ['imagens/transito/TRA-372.jpg'], artigos: ['272'] },
+    { id: 'tra-373', nome: 'Recolhimento do CRV e do CRLV', codigo: 'TRA-373', imagens: ['imagens/transito/TRA-373.jpg'], artigos: ['273', '274'] },
+    { id: 'tra-374', nome: 'Transbordo do excesso de carga', codigo: 'TRA-374', imagens: ['imagens/transito/TRA-374.jpg'], artigos: ['275'] },
+    { id: 'tra-375', nome: 'Realização de teste, exame e perícia', codigo: 'TRA-375', imagens: ['imagens/transito/TRA-375.jpg'], artigos: ['277'] },
+    { id: 'tra-376', nome: 'Regularização no local e liberação do veículo', codigo: 'TRA-376', imagens: ['imagens/transito/TRA-376.jpg'], artigos: ['270'] },
+    { id: 'tra-377', nome: 'Remoção, guarda e liberação conforme norma vigente', codigo: 'TRA-377', imagens: ['imagens/transito/TRA-377.jpg'], artigos: ['271'] },
+    { id: 'tra-378', nome: 'Leilão de veículo removido', codigo: 'TRA-378', imagens: ['imagens/transito/TRA-378.jpg'], artigos: ['328'] },
+    { id: 'tra-379', nome: 'Auto de infração: requisitos', codigo: 'TRA-379', imagens: ['imagens/transito/TRA-379.jpg'], artigos: ['280'] },
+    { id: 'tra-380', nome: 'Autuação sem abordagem', codigo: 'TRA-380', imagens: ['imagens/transito/TRA-380.jpg'], artigos: ['280'] },
+    { id: 'tra-381', nome: 'Fiscalização por equipamento e videomonitoramento', codigo: 'TRA-381', imagens: ['imagens/transito/TRA-381.jpg'], artigos: ['280'] },
+    { id: 'tra-382', nome: 'Consistência do auto e arquivamento', codigo: 'TRA-382', imagens: ['imagens/transito/TRA-382.jpg'], artigos: ['281'] },
+    { id: 'tra-383', nome: 'Notificação da autuação', codigo: 'TRA-383', imagens: ['imagens/transito/TRA-383.jpg'], artigos: ['281-A'] },
+    { id: 'tra-384', nome: 'Defesa prévia', codigo: 'TRA-384', imagens: ['imagens/transito/TRA-384.jpg'], artigos: ['281-A'] },
+    { id: 'tra-385', nome: 'Indicação do real condutor', codigo: 'TRA-385', imagens: ['imagens/transito/TRA-385.jpg'], artigos: ['257'] },
+    { id: 'tra-386', nome: 'Notificação da penalidade', codigo: 'TRA-386', imagens: ['imagens/transito/TRA-386.jpg'], artigos: ['282'] },
+    { id: 'tra-387', nome: 'Prazos máximos para expedição da penalidade', codigo: 'TRA-387', imagens: ['imagens/transito/TRA-387.jpg'], artigos: ['282'] },
+    { id: 'tra-388', nome: 'Recurso à JARI', codigo: 'TRA-388', imagens: ['imagens/transito/TRA-388.jpg'], artigos: ['285'] },
+    { id: 'tra-389', nome: 'Recurso em segunda instância', codigo: 'TRA-389', imagens: ['imagens/transito/TRA-389.jpg'], artigos: ['288'] },
+    { id: 'tra-390', nome: 'Pagamento antecipado e desconto da multa', codigo: 'TRA-390', imagens: ['imagens/transito/TRA-390.jpg'], artigos: ['284'] },
+    { id: 'tra-391', nome: 'Sistema de Notificação Eletrônica', codigo: 'TRA-391', imagens: ['imagens/transito/TRA-391.jpg'], artigos: ['282-A'] },
+    { id: 'tra-392', nome: 'Registro Nacional Positivo de Condutores', codigo: 'TRA-392', imagens: ['imagens/transito/TRA-392.jpg'], artigos: ['268-A'] },
+  ] },
+  { id: 'tra-cap10', nome: '10. Crimes de trânsito', filhos: [
+    { id: 'tra-393', nome: 'Aplicação do Código Penal e do CPP aos crimes de trânsito', codigo: 'TRA-393', imagens: ['imagens/transito/TRA-393.jpg'], artigos: ['291'] },
+    { id: 'tra-394', nome: 'Composição civil e transação penal nos crimes de trânsito', codigo: 'TRA-394', imagens: ['imagens/transito/TRA-394.jpg'], artigos: ['291'] },
+    { id: 'tra-395', nome: 'Suspensão ou proibição judicial de habilitação', codigo: 'TRA-395', imagens: ['imagens/transito/TRA-395.jpg'], artigos: ['292', '293'] },
+    { id: 'tra-396', nome: 'Medida cautelar de suspensão da habilitação', codigo: 'TRA-396', imagens: ['imagens/transito/TRA-396.jpg'], artigos: ['294'] },
+    { id: 'tra-397', nome: 'Reincidência específica e efeitos', codigo: 'TRA-397', imagens: ['imagens/transito/TRA-397.jpg'], artigos: ['295'] },
+    { id: 'tra-398', nome: 'Multa reparatória', codigo: 'TRA-398', imagens: ['imagens/transito/TRA-398.jpg'], artigos: ['296'] },
+    { id: 'tra-399', nome: 'Circunstâncias agravantes dos crimes de trânsito', codigo: 'TRA-399', imagens: ['imagens/transito/TRA-399.jpg'], artigos: ['297', '298'] },
+    { id: 'tra-400', nome: 'Homicídio culposo na direção', codigo: 'TRA-400', imagens: ['imagens/transito/TRA-400.jpg'], artigos: ['302'] },
+    { id: 'tra-401', nome: 'Homicídio culposo qualificado por álcool', codigo: 'TRA-401', imagens: ['imagens/transito/TRA-401.jpg'], artigos: ['302'] },
+    { id: 'tra-402', nome: 'Lesão corporal culposa na direção', codigo: 'TRA-402', imagens: ['imagens/transito/TRA-402.jpg'], artigos: ['303'] },
+    { id: 'tra-403', nome: 'Lesão corporal grave ou gravíssima com álcool', codigo: 'TRA-403', imagens: ['imagens/transito/TRA-403.jpg'], artigos: ['303'] },
+    { id: 'tra-404', nome: 'Omissão de socorro no trânsito', codigo: 'TRA-404', imagens: ['imagens/transito/TRA-404.jpg'], artigos: ['304'] },
+    { id: 'tra-405', nome: 'Afastar-se do local do sinistro', codigo: 'TRA-405', imagens: ['imagens/transito/TRA-405.jpg'], artigos: ['305'] },
+    { id: 'tra-406', nome: 'Conduzir com capacidade psicomotora alterada', codigo: 'TRA-406', imagens: ['imagens/transito/TRA-406.jpg'], artigos: ['306'] },
+    { id: 'tra-407', nome: 'Provas da alteração da capacidade psicomotora', codigo: 'TRA-407', imagens: ['imagens/transito/TRA-407.jpg'], artigos: ['306'] },
+    { id: 'tra-408', nome: 'Violar suspensão ou proibição de dirigir', codigo: 'TRA-408', imagens: ['imagens/transito/TRA-408.jpg'], artigos: ['307'] },
+    { id: 'tra-409', nome: 'Participar de corrida ou competição não autorizada', codigo: 'TRA-409', imagens: ['imagens/transito/TRA-409.jpg'], artigos: ['308'] },
+    { id: 'tra-410', nome: 'Racha com resultado lesão grave ou morte', codigo: 'TRA-410', imagens: ['imagens/transito/TRA-410.jpg'], artigos: ['308'] },
+    { id: 'tra-411', nome: 'Dirigir sem habilitação gerando perigo de dano', codigo: 'TRA-411', imagens: ['imagens/transito/TRA-411.jpg'], artigos: ['309'] },
+    { id: 'tra-412', nome: 'Entregar direção a pessoa não habilitada', codigo: 'TRA-412', imagens: ['imagens/transito/TRA-412.jpg'], artigos: ['310'] },
+    { id: 'tra-413', nome: 'Trafegar em velocidade incompatível em locais sensíveis', codigo: 'TRA-413', imagens: ['imagens/transito/TRA-413.jpg'], artigos: ['311'] },
+    { id: 'tra-414', nome: 'Fraude processual em sinistro de trânsito', codigo: 'TRA-414', imagens: ['imagens/transito/TRA-414.jpg'], artigos: ['312'] },
+    { id: 'tra-415', nome: 'Prisão em flagrante e prestação de socorro', codigo: 'TRA-415', imagens: ['imagens/transito/TRA-415.jpg'], artigos: ['301'] },
+    { id: 'tra-416', nome: 'Embriaguez: infração administrativa versus crime', codigo: 'TRA-416', imagens: ['imagens/transito/TRA-416.jpg'], artigos: ['165', '306'] },
+    { id: 'tra-417', nome: 'Dolo eventual e culpa consciente em sinistros', codigo: 'TRA-417', imagens: ['imagens/transito/TRA-417.jpg'] },
+    { id: 'tra-418', nome: 'Substituição de pena nos crimes de trânsito', codigo: 'TRA-418', imagens: ['imagens/transito/TRA-418.jpg'] },
+    { id: 'tra-419', nome: 'Efeitos da condenação na habilitação', codigo: 'TRA-419', imagens: ['imagens/transito/TRA-419.jpg'], artigos: ['292', '293'] },
+    { id: 'tra-420', nome: 'Quadro comparativo dos crimes de trânsito', codigo: 'TRA-420', imagens: ['imagens/transito/TRA-420.jpg'] },
+  ] },
+  { id: 'tra-cap11', nome: '11. Leis especiais e regulamentação vigente dos temas dos editais', filhos: [
+    { id: 'tra-421', nome: 'Lei nº 5.970/1973: remoção de pessoas e veículos do local do sinistro', codigo: 'TRA-421', imagens: ['imagens/transito/TRA-421.jpg'] },
+    { id: 'tra-422', nome: 'Fiscalização de álcool conforme Resolução CONTRAN nº 1.031/2026', codigo: 'TRA-422', imagens: ['imagens/transito/TRA-422.jpg'] },
+    { id: 'tra-423', nome: 'Trânsito de veículo novo antes do registro: norma vigente', codigo: 'TRA-423', imagens: ['imagens/transito/TRA-423.jpg'] },
+    { id: 'tra-424', nome: 'Equipamentos obrigatórios: consolidação vigente', codigo: 'TRA-424', imagens: ['imagens/transito/TRA-424.jpg'] },
+    { id: 'tra-425', nome: 'Identificação veicular: regulamentação vigente', codigo: 'TRA-425', imagens: ['imagens/transito/TRA-425.jpg'] },
+    { id: 'tra-426', nome: 'Sinalização de emergência de veículo imobilizado', codigo: 'TRA-426', imagens: ['imagens/transito/TRA-426.jpg'] },
+    { id: 'tra-427', nome: 'Registrador instantâneo de velocidade e tempo', codigo: 'TRA-427', imagens: ['imagens/transito/TRA-427.jpg'] },
+    { id: 'tra-428', nome: 'Calendário de licenciamento anual', codigo: 'TRA-428', imagens: ['imagens/transito/TRA-428.jpg'] },
+    { id: 'tra-429', nome: 'Consolidação dos Manuais Brasileiros de Sinalização', codigo: 'TRA-429', imagens: ['imagens/transito/TRA-429.jpg'] },
+    { id: 'tra-430', nome: 'Pesos, dimensões e tolerâncias: regulamentação vigente', codigo: 'TRA-430', imagens: ['imagens/transito/TRA-430.jpg'] },
+    { id: 'tra-431', nome: 'Combinações de veículos e AET: regulamentação vigente', codigo: 'TRA-431', imagens: ['imagens/transito/TRA-431.jpg'] },
+    { id: 'tra-432', nome: 'Transporte de bicicletas e cargas em veículos leves', codigo: 'TRA-432', imagens: ['imagens/transito/TRA-432.jpg'] },
+    { id: 'tra-433', nome: 'Habilitação de condutor estrangeiro', codigo: 'TRA-433', imagens: ['imagens/transito/TRA-433.jpg'] },
+    { id: 'tra-434', nome: 'Transporte de sólidos a granel', codigo: 'TRA-434', imagens: ['imagens/transito/TRA-434.jpg'] },
+    { id: 'tra-435', nome: 'Videomonitoramento e fiscalização remota', codigo: 'TRA-435', imagens: ['imagens/transito/TRA-435.jpg'] },
+    { id: 'tra-436', nome: 'Medidores de velocidade e requisitos de fiscalização', codigo: 'TRA-436', imagens: ['imagens/transito/TRA-436.jpg'] },
+    { id: 'tra-437', nome: 'Manual Brasileiro de Fiscalização de Trânsito', codigo: 'TRA-437', imagens: ['imagens/transito/TRA-437.jpg'] },
+    { id: 'tra-438', nome: 'Resoluções revogadas dos editais e correspondentes normas atuais', codigo: 'TRA-438', imagens: ['imagens/transito/TRA-438.jpg'] },
+  ] },
+] }];
+
 const TAXONOMIA_ADM = [
   { id: 'administrativo-teoria-geral-e-atos-administrativos-grp', nome: 'Teoria geral e atos administrativos', filhos: [
     { id: 'administrativo-principios', nome: 'Princípios', temas: ['Princípios'] },
@@ -1465,6 +1712,7 @@ const TAXONOMIA_RAC = [
     { id: 'raciocinio-estatistica', nome: 'Estatística', temas: ['Estatística'] },
   ] },
 ];
+
 const TAXONOMIA_FERROVIAS = [{ id: 'fer-root', nome: 'Ferrovias · Regulamento dos Transportes Ferroviários (Decreto 1.832/1996)', filhos: [
   { id: 'fer-contexto', nome: '0. Contexto constitucional · PRF em ferrovias (EC 142/2026)' },
   { id: 'fer-cap1', nome: 'Cap. I · Disposições gerais (arts. 1º–16)' },
@@ -1483,6 +1731,7 @@ const TAXONOMIA_FERROVIAS = [{ id: 'fer-root', nome: 'Ferrovias · Regulamento d
   { id: 'fer-cap5', nome: 'Cap. V · Infrações e penalidades (arts. 58–64)' },
   { id: 'fer-cap6', nome: 'Cap. VI · Disposições finais (arts. 65–68)' }
 ] }];
+
 const TAXONOMIA_HIDROVIAS = [{ id: 'hid-root', nome: 'Hidrovias · Segurança do Tráfego Aquaviário (Lei 9.537/1997 e Decreto 2.596/1998)', filhos: [
   { id: 'hid-contexto', nome: '0. Contexto constitucional · PRF em hidrovias (EC 142/2026)' },
   { id: 'hid-lesta', nome: '1. LESTA · Lei 9.537/1997', filhos: [
@@ -1753,6 +2002,41 @@ let ST_IMG_PASTA = null; // {materia, tema, nome} — tema = id do nó da taxono
 let ST_COLAR_ALVO = null; // {materia, tema} (tema = id do nó) da pasta em que o próximo arquivo escolhido deve ser colado
 let ST_IMGS_POR_NO = new Map(); // id do nó da taxonomia -> [{id, nome, mime}]
 let ST_IMGS_MATERIA_CARREGADA = null;
+// Texto oficial dos artigos do CTB (domínio público, Lei 9.503/97) — carregado uma única vez, sob
+// demanda, só quando alguém abre uma ficha que tem artigo mapeado. Nunca é editável, não tem CRUD
+// como as imagens coladas: é só consulta.
+let CTB_ARTIGOS_CACHE = null; // {"230": "Art. 230. ...", ...} ou null se ainda nao carregou
+let CTB_ARTIGOS_CARREGANDO = null;
+async function carregarArtigosCTB() {
+  if (CTB_ARTIGOS_CACHE) return CTB_ARTIGOS_CACHE;
+  if (CTB_ARTIGOS_CARREGANDO) return CTB_ARTIGOS_CARREGANDO;
+  CTB_ARTIGOS_CARREGANDO = (async () => {
+    try {
+      const r = await fetch('dados/ctb_artigos.json');
+      CTB_ARTIGOS_CACHE = await r.json();
+    } catch (e) { CTB_ARTIGOS_CACHE = {}; }
+    CTB_ARTIGOS_CARREGANDO = null;
+    return CTB_ARTIGOS_CACHE;
+  })();
+  return CTB_ARTIGOS_CARREGANDO;
+}
+// Pe da letra de Portugues: uma regra/explicacao original por ficha (nao e texto de lei, e um resumo
+// didatico escrito pra esse app), carregado uma unica vez sob demanda, mesmo esquema do CTB acima.
+let PT_REGRAS_CACHE = null; // {"por-001": "texto da regra...", ...} ou null se ainda nao carregou
+let PT_REGRAS_CARREGANDO = null;
+async function carregarRegrasPT() {
+  if (PT_REGRAS_CACHE) return PT_REGRAS_CACHE;
+  if (PT_REGRAS_CARREGANDO) return PT_REGRAS_CARREGANDO;
+  PT_REGRAS_CARREGANDO = (async () => {
+    try {
+      const r = await fetch('dados/pt_regras.json');
+      PT_REGRAS_CACHE = await r.json();
+    } catch (e) { PT_REGRAS_CACHE = {}; }
+    PT_REGRAS_CARREGANDO = null;
+    return PT_REGRAS_CACHE;
+  })();
+  return PT_REGRAS_CARREGANDO;
+}
 async function carregarImagensStamina(materia) {
   if (!taxonomiaMateria(materia)) { ST_IMGS_POR_NO = new Map(); ST_IMGS_MATERIA_CARREGADA = materia; return; }
   let mapa = new Map();
@@ -1805,11 +2089,11 @@ function renderStTree() {
         // subpastas): é ali que existe UMA sequência de perguntas pra imagem substituir no lugar. Uma pasta
         // com subpastas (grupo) não tem "a pergunta" dela própria — então nunca recebe arquivo colado aqui.
         const ehFolha = !(n.filhos || []).length;
-        const imagensNo = ehFolha ? (ST_IMGS_POR_NO.get(n.id) || []) : [];
+        const imagensNo = ehFolha ? ((n.imagens || []).length + (ST_IMGS_POR_NO.get(n.id) || []).length) : 0;
         // Ícone único e fixo de imagem por pasta-folha — é a ÚNICA porta de entrada pro mundo separado
         // das imagens (o overlay abaixo). Clicar aqui SEMPRE abre esse mundo à parte (com imagem ou
         // vazio, pra poder colar a primeira) — nunca mistura nada de imagem na página do treino.
-        const imagensHtml = ehFolha ? ('<button type="button" class="st-file st-file-so-icone st-img-slot' + (ST_IMG_PASTA && ST_IMG_PASTA.materia === m.slug && ST_IMG_PASTA.tema === n.id ? ' selected' : '') + '" data-st-abrir-imagens data-st-materia="' + esc(m.slug) + '" data-st-colar-tema="' + esc(n.id) + '" data-st-pasta-nome="' + esc(n.nome) + '" aria-label="Imagens desta pasta" title="Imagens desta pasta"><span class="st-file-name"></span><small class="st-count">' + imagensNo.length + '</small></button>') : '';
+        const imagensHtml = ehFolha ? ('<button type="button" class="st-file st-file-so-icone st-img-slot' + (ST_IMG_PASTA && ST_IMG_PASTA.materia === m.slug && ST_IMG_PASTA.tema === n.id ? ' selected' : '') + '" data-st-abrir-imagens data-st-materia="' + esc(m.slug) + '" data-st-colar-tema="' + esc(n.id) + '" data-st-pasta-nome="' + esc(n.nome) + '" aria-label="Imagens desta pasta" title="Imagens desta pasta"><span class="st-file-name"></span><small class="st-count">' + imagensNo + '</small></button>') : '';
         // Pasta-folha (sem subpastas): sempre abre como pasta normal (nunca vira um botão único direto),
         // pra sempre deixar à mostra o "+ colar imagem nesta pasta" — toda folha pode receber imagem a
         // qualquer momento, então ela precisa estar sempre abrível, mesmo com um único grupo de perguntas.
@@ -1972,32 +2256,100 @@ function expObj(q, r) {
 // Componente separado do treino: o "mundo" das imagens de uma pasta. A própria página vira um
 // visualizador de imagem em tela cheia (estilo galeria do sistema) — tira de miniaturas de um lado,
 // a imagem grande do outro. Nunca aparece junto do treino.
+// Deixa em destaque o "marcador" legal no começo de cada parágrafo do texto da lei — "Art. 230.",
+// "§ 1º", "Parágrafo único.", "I -", "a)" — pra ficar fácil ver onde um dispositivo termina e o
+// próximo começa, igual um material de estudo grifado. Recebe texto JÁ escapado (sem HTML).
+const MARCADOR_LEGAL_RE = /^(Art\.\s*\d+\s*[º°o]?(?:-[A-Za-z])?\.?|§\s*\d+\s*[ºº°o]?(?:-[A-Za-z])?\.?|Par[áa]grafo\s+[úu]nico\.?|[IVXLCDM]+(?:-[A-Za-z])?\s*[\.\-–]|[a-z]\))\s*/;
+function formatarTextoLegal(textoCru) {
+  const paragrafos = String(textoCru ?? '').split(/\n\n+/).filter(p => p.trim());
+  return paragrafos.map(p => {
+    const escapado = esc(p.trim());
+    const m = escapado.match(MARCADOR_LEGAL_RE);
+    if (m) return `<p><span class="st-marcador-legal">${m[1]}</span>${escapado.slice(m[0].length)}</p>`;
+    return `<p>${escapado}</p>`;
+  }).join('');
+}
 function imagemOverlay() {
   if (!ST_IMG_PASTA) return '';
   const { materia, tema, nome, cheio } = ST_IMG_PASTA;
-  const imagens = ST_IMGS_POR_NO.get(tema) || [];
-  const selecionadaId = ST_IMG_PASTA.selecionadoId && imagens.some(im => im.id === ST_IMG_PASTA.selecionadoId) ? ST_IMG_PASTA.selecionadoId : (imagens.length ? imagens[imagens.length - 1].id : null);
+  // Ficha com imagem de fábrica (vinda do material em PDF, arquivo estático versionado no git): entra
+  // como a primeira imagem da galeria, antes das coladas pelo usuário. Nunca pode ser apagada/renomeada
+  // por aqui (não é um registro do banco de imagem-tema, é um arquivo do próprio site).
+  const noDaPasta = noTaxPorId(materia, tema);
+  const imagensEstaticas = (noDaPasta && noDaPasta.imagens || []).map((src, i) => ({ id: '__estatica__' + i, nome: noDaPasta.imagens.length > 1 ? `${noDaPasta.nome} (${i + 1}/${noDaPasta.imagens.length})` : noDaPasta.nome, estatica: true, src }));
+  const coladas = ST_IMGS_POR_NO.get(tema) || [];
+  const imagens = [...imagensEstaticas, ...coladas];
+  const selecionadaId = ST_IMG_PASTA.selecionadoId && imagens.some(im => im.id === ST_IMG_PASTA.selecionadoId) ? ST_IMG_PASTA.selecionadoId : (imagens.length ? imagens[0].id : null);
   const atual = imagens.find(im => im.id === selecionadaId) || null;
-  const miniaturas = imagens.map(im => `<button type="button" class="st-miniatura${im.id === selecionadaId ? ' selected' : ''}" data-st-escolher-imagem data-st-img-id="${esc(im.id)}" title="${esc(im.nome)}"><img src="/api/imagem-tema?id=${esc(im.id)}" alt="${esc(im.nome)}" loading="lazy"></button>`).join('');
+  const srcDe = im => im.estatica ? esc(im.src) : ('/api/imagem-tema?id=' + esc(im.id));
+  const miniaturas = imagens.map(im => `<button type="button" class="st-miniatura${im.id === selecionadaId ? ' selected' : ''}" data-st-escolher-imagem data-st-img-id="${esc(im.id)}" title="${esc(im.nome)}"><img src="${srcDe(im)}" alt="${esc(im.nome)}" loading="lazy"></button>`).join('');
   // A imagem grande é clicável/tocável: um toque alterna tela cheia; um arraste horizontal (dedo ou
   // mouse) dentro do palco passa para a imagem anterior/seguinte, feito o próprio carretel de miniaturas
   // virar o gesto de "empurrar pro lado" (ver os handlers de ponteiro perto do clique em v-stamina).
   const palco = atual
-    ? `<img class="st-imagem-grande" src="/api/imagem-tema?id=${esc(atual.id)}" alt="${esc(atual.nome)}" data-acao="alternar-imagem-cheia">`
+    ? `<img class="st-imagem-grande" src="${srcDe(atual)}" alt="${esc(atual.nome)}" data-acao="alternar-imagem-cheia">`
     : '<p class="aviso">Nenhuma imagem colada nesta pasta ainda.</p>';
-  const acaoApagar = atual ? `<button type="button" class="st-imagem-acao" data-acao="apagar-imagem" data-st-img-id="${esc(atual.id)}">Apagar</button>` : '';
+  const acaoApagar = (atual && !atual.estatica) ? `<button type="button" class="st-imagem-acao" data-acao="apagar-imagem" data-st-img-id="${esc(atual.id)}">Apagar</button>` : '';
   const nomeAtualHtml = atual ? ` · <button type="button" class="st-imagem-nome" data-st-renomear data-st-img-id="${esc(atual.id)}" title="Clique para renomear">${esc(atual.nome)}</button>` : '';
   const fecharCheio = atual ? `<button type="button" class="st-imagem-fechar-cheio" data-acao="alternar-imagem-cheia" aria-label="Sair da tela cheia">✕</button>` : '';
+  // Texto oficial do(s) artigo(s) do CTB mapeados pra essa ficha (domínio público, Lei 9.503/97) — é
+  // consulta, não galeria: por isso vive dentro do mesmo overlay, sem ícone nem navegação própria.
+  const artigos = (noDaPasta && noDaPasta.artigos) || [];
+  const ehPortugues = materia === 'portugues';
+  const temPeDaLetra = artigos.length > 0 || ehPortugues;
+  const botaoTextoHtml = temPeDaLetra
+    ? `<button type="button" class="st-imagem-acao" data-st-toggle-texto-lei>${ST_IMG_PASTA.verTexto ? 'Ocultar pé da letra' : 'Ver pé da letra'}</button>`
+    : '';
+  let textoLeiHtml = '';
+  if (temPeDaLetra && ST_IMG_PASTA.verTexto) {
+    if (ehPortugues) {
+      // Portugues nao tem "artigo de lei": e uma unica regra/explicacao original por ficha.
+      if (!PT_REGRAS_CACHE) {
+        textoLeiHtml = '<div class="st-texto-lei"><p class="aviso">Carregando pé da letra…</p></div>';
+      } else {
+        const texto = PT_REGRAS_CACHE[tema] || null;
+        textoLeiHtml = texto
+          ? `<div class="st-texto-lei"><article class="st-texto-artigo">${formatarTextoLegal(texto)}</article></div>`
+          : '<div class="st-texto-lei"><p class="aviso">Pé da letra ainda não disponível para esta ficha.</p></div>';
+      }
+    } else if (!CTB_ARTIGOS_CACHE) {
+      textoLeiHtml = '<div class="st-texto-lei"><p class="aviso">Carregando pé da letra…</p></div>';
+    } else {
+      const itens = artigos.map(a => ({ art: a, texto: CTB_ARTIGOS_CACHE[a] || null })).filter(x => x.texto);
+      if (!itens.length) {
+        textoLeiHtml = '<div class="st-texto-lei"><p class="aviso">Texto do artigo ainda não disponível.</p></div>';
+      } else if (itens.length <= 5) {
+        // Poucos artigos: mostra todos abertos, um embaixo do outro.
+        textoLeiHtml = '<div class="st-texto-lei">' + itens.map(it =>
+          `<article class="st-texto-artigo"><h4>Art. ${esc(it.art)}</h4>${formatarTextoLegal(it.texto)}</article>`
+        ).join('') + '</div>';
+      } else {
+        // Ficha "mapa geral" com muitos artigos: cada um vira um item retrátil (acordeão).
+        textoLeiHtml = '<div class="st-texto-lei st-texto-lei-acordeao">' + itens.map(it => {
+          const aberto = ST_IMG_PASTA.artigoAberto === it.art;
+          return `<div class="st-texto-item${aberto ? ' aberto' : ''}">` +
+            `<button type="button" class="st-texto-cabecalho" data-st-abrir-artigo="${esc(it.art)}">Art. ${esc(it.art)}</button>` +
+            (aberto ? formatarTextoLegal(it.texto) : '') +
+            `</div>`;
+        }).join('') + '</div>';
+      }
+    }
+  }
+  const mostrarTexto = temPeDaLetra && ST_IMG_PASTA.verTexto;
+  const corpoHtml = mostrarTexto
+    ? textoLeiHtml
+    : `<div class="st-imagem-corpo">
+      ${miniaturas ? `<nav class="st-miniaturas" aria-label="Imagens desta pasta">${miniaturas}</nav>` : ''}
+      <div class="st-imagem-palco" data-st-palco>${palco}${fecharCheio}</div>
+    </div>`;
   return `<div class="st-imagem-overlay${cheio ? ' cheio' : ''}" data-acao="fechar-imagem-fundo" role="dialog" aria-label="Imagens de ${esc(nome)}">
     <header class="st-imagem-head"><b>${esc(nome)}${nomeAtualHtml}</b><div class="acts">
       <button type="button" class="st-imagem-acao" data-st-add-imagem data-st-materia="${esc(materia)}" data-st-colar-tema="${esc(tema)}">${atual ? 'Adicionar outra' : 'Colar imagem'}</button>
+      ${botaoTextoHtml}
       ${acaoApagar}
       <button type="button" class="st-imagem-acao fechar" data-acao="fechar-imagem">Fechar</button>
     </div></header>
-    <div class="st-imagem-corpo">
-      ${miniaturas ? `<nav class="st-miniaturas" aria-label="Imagens desta pasta">${miniaturas}</nav>` : ''}
-      <div class="st-imagem-palco" data-st-palco>${palco}${fecharCheio}</div>
-    </div>
+    ${corpoHtml}
   </div>`;
 }
 // Troca a imagem selecionada pela anterior/seguinte da mesma pasta (delta = -1 ou 1). Usado pelo
@@ -2005,7 +2357,10 @@ function imagemOverlay() {
 // imagem (não dá a volta), igual à maioria dos visualizadores de galeria.
 function trocarImagemAdjacente(delta) {
   if (!ST_IMG_PASTA) return;
-  const imagens = ST_IMGS_POR_NO.get(ST_IMG_PASTA.tema) || [];
+  const noDaPasta = noTaxPorId(ST_IMG_PASTA.materia, ST_IMG_PASTA.tema);
+  const imagensEstaticas = (noDaPasta && noDaPasta.imagens || []).map((_, i) => ({ id: '__estatica__' + i }));
+  const coladas = ST_IMGS_POR_NO.get(ST_IMG_PASTA.tema) || [];
+  const imagens = [...imagensEstaticas, ...coladas];
   if (!imagens.length) return;
   const atualId = ST_IMG_PASTA.selecionadoId && imagens.some(im => im.id === ST_IMG_PASTA.selecionadoId) ? ST_IMG_PASTA.selecionadoId : imagens[imagens.length - 1].id;
   const i = imagens.findIndex(im => im.id === atualId);
@@ -2128,7 +2483,26 @@ $('v-stamina').addEventListener('click', async ev => {
     const materia = abrirImgBtn.dataset.stMateria, tema = abrirImgBtn.dataset.stColarTema, nome = abrirImgBtn.dataset.stPastaNome;
     if (!('stManterRodada' in abrirImgBtn.dataset) && (ST.materia !== materia || ST.tema !== tema)) await abrirStamina(materia, tema);
     else if (ST_IMGS_MATERIA_CARREGADA !== materia) await carregarImagensStamina(materia);
-    ST_IMG_PASTA = { materia, tema, nome, selecionadoId: null, cheio: false };
+    ST_IMG_PASTA = { materia, tema, nome, selecionadoId: null, cheio: false, verTexto: false, artigoAberto: null };
+    if (!CTB_ARTIGOS_CACHE) carregarArtigosCTB().then(() => { if (ST_IMG_PASTA) renderStamina(); });
+    if (materia === 'portugues' && !PT_REGRAS_CACHE) carregarRegrasPT().then(() => { if (ST_IMG_PASTA) renderStamina(); });
+    renderStamina();
+    return;
+  }
+  // Dentro do overlay de imagem: botão "Ver texto da lei" abre/fecha o painel de texto do(s) artigo(s)
+  // mapeados pra essa ficha; quando são vários, cada um tem seu próprio cabeçalho retrátil (acordeão).
+  const toggleTextoBtn = ev.target.closest('[data-st-toggle-texto-lei]');
+  if (toggleTextoBtn && ST_IMG_PASTA) {
+    ev.preventDefault();
+    ST_IMG_PASTA.verTexto = !ST_IMG_PASTA.verTexto;
+    renderStamina();
+    return;
+  }
+  const artigoAccordionBtn = ev.target.closest('[data-st-abrir-artigo]');
+  if (artigoAccordionBtn && ST_IMG_PASTA) {
+    ev.preventDefault();
+    const art = artigoAccordionBtn.dataset.stAbrirArtigo;
+    ST_IMG_PASTA.artigoAberto = ST_IMG_PASTA.artigoAberto === art ? null : art;
     renderStamina();
     return;
   }
