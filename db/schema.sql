@@ -27,7 +27,9 @@ insert into materias (slug, prefixo, nome, curto, bloco, ordem) values
   ('geopolitica',      'geo', 'Geopolítica',                  'Geopolítica',    'I',  13),
   ('ingles',           'ing', 'Língua Inglesa',               'Inglês',         'I',  14),
   ('espanhol',         'esp', 'Língua Espanhola',             'Espanhol',       'I',  15),
-  ('historia',         'hpr', 'História da PRF',              'História',       'I',  16)
+  ('historia',         'hpr', 'História da PRF',              'História',       'I',  16),
+  ('ferrovias',        'fer', 'Ferrovias',                    'Ferrovias',      'II', 17),
+  ('hidrovias',        'hid', 'Hidrovias',                    'Hidrovias',      'II', 18)
 on conflict (slug) do nothing;
 
 -- Banco de questões: só acrescenta. A API não tem rota para alterar nem apagar.
