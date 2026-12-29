@@ -1662,5 +1662,2501 @@
     },
     "lote": 1,
     "origem": "exemplo"
+  },
+  {
+    "id": "hpr-105",
+    "tema": "hist-001",
+    "ref": "",
+    "enunciado": "O início do século XX marcou a chegada do automóvel ao Brasil, período em que o país ainda dependia quase exclusivamente das ferrovias para se deslocar.",
+    "gabarito": "C",
+    "mecanica": "afirmação direta do texto",
+    "explicacao": {
+      "porque": "O texto afirma exatamente isso sobre o início do século XX.",
+      "fundamento": "Trecho da ficha hist-001.",
+      "pegadinha": "Nenhuma pegadinha; é repetição fiel do texto-base.",
+      "dica": "Quando o enunciado reproduz quase literalmente o texto, desconfie menos e confira apenas se não houve inversão de sentido."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "hpr-106",
+    "tema": "hist-001",
+    "ref": "",
+    "enunciado": "Segundo o texto, já no início do século XX o Brasil possuía uma rede nacional de estradas pensada para ligar os estados entre si.",
+    "gabarito": "E",
+    "mecanica": "inversão de fato do texto",
+    "explicacao": {
+      "porque": "O texto diz exatamente o contrário: não havia ainda uma rede nacional de estradas pensada para ligar estados inteiros.",
+      "fundamento": "Trecho da ficha hist-001.",
+      "pegadinha": "A banca inverte uma negação do texto ('não havia') transformando-a em afirmação positiva.",
+      "dica": "Fique atento a negações no texto-base; a pegadinha clássica é removê-las no enunciado."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "hpr-107",
+    "tema": "hist-001",
+    "ref": "",
+    "enunciado": "O automóvel passou a representar um símbolo de modernização e de integração territorial, o que pressionou o poder público a regulamentar sua circulação.",
+    "gabarito": "C",
+    "mecanica": "afirmação direta do texto",
+    "explicacao": {
+      "porque": "O texto afirma literalmente essa relação entre automóvel, modernização e pressão por regulamentação.",
+      "fundamento": "Trecho da ficha hist-001.",
+      "pegadinha": "Nenhuma pegadinha relevante.",
+      "dica": "Busque no texto a relação causal exata antes de marcar certo."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "hpr-108",
+    "tema": "hist-001",
+    "ref": "",
+    "enunciado": "De acordo com o texto, o movimento conhecido como rodoviarismo estava relacionado à expansão das ferrovias, e não das estradas de rodagem.",
+    "gabarito": "E",
+    "mecanica": "troca de conceito do texto",
+    "explicacao": {
+      "porque": "O texto associa o rodoviarismo ao planejamento de estradas de rodagem (automóveis), não às ferrovias.",
+      "fundamento": "Trecho da ficha hist-001.",
+      "pegadinha": "A banca troca o objeto do conceito (estradas de rodagem por ferrovias) para confundir o candidato.",
+      "dica": "Preste atenção ao substantivo exato ao qual o conceito está ligado no texto."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "hpr-109",
+    "tema": "hist-001",
+    "ref": "",
+    "enunciado": "As primeiras rodovias brasileiras eram precárias, de terra, e serviam sobretudo ao tráfego local.",
+    "gabarito": "C",
+    "mecanica": "afirmação direta do texto",
+    "explicacao": {
+      "porque": "O texto descreve as primeiras rodovias exatamente dessa forma.",
+      "fundamento": "Trecho da ficha hist-001.",
+      "pegadinha": "Nenhuma pegadinha relevante.",
+      "dica": "Confirme adjetivos como 'precárias' e 'terra' diretamente no texto."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "hpr-110",
+    "tema": "hist-001",
+    "ref": "",
+    "enunciado": "O texto afirma que o órgão federal de fiscalização das estradas já existia no início do século XX, antes mesmo da expansão do automóvel no país.",
+    "gabarito": "E",
+    "mecanica": "inversão de ordem cronológica",
+    "explicacao": {
+      "porque": "O texto afirma que esse cenário é que antecede e explica a necessidade, nas décadas seguintes, de se criar um órgão federal de fiscalização, ou seja, o órgão veio depois, não antes.",
+      "fundamento": "Trecho da ficha hist-001.",
+      "pegadinha": "A banca inverte a ordem cronológica dos acontecimentos descritos no texto.",
+      "dica": "Observe expressões de tempo como 'nas décadas seguintes' para não inverter a cronologia."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "hpr-111",
+    "tema": "hist-002",
+    "ref": "",
+    "enunciado": "Em 1910 foi aprovado um regulamento federal para autorizar e disciplinar o serviço de transporte de passageiros e mercadorias por automóveis entre dois ou mais estados.",
+    "gabarito": "C",
+    "mecanica": "afirmação direta do texto",
+    "explicacao": {
+      "porque": "O texto menciona exatamente esse regulamento de 1910.",
+      "fundamento": "Trecho da ficha hist-002.",
+      "pegadinha": "Nenhuma pegadinha relevante.",
+      "dica": "Associe datas específicas citadas no texto ao respectivo fato."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "hpr-112",
+    "tema": "hist-002",
+    "ref": "",
+    "enunciado": "A inspetoria de veículos do Distrito Federal, encarregada de fiscalizar o tráfego, foi organizada em 1910, mesmo ano do regulamento federal de transporte interestadual.",
+    "gabarito": "E",
+    "mecanica": "troca de data do texto",
+    "explicacao": {
+      "porque": "O texto situa a organização da inspetoria de veículos no início dos anos 1920, e não em 1910.",
+      "fundamento": "Trecho da ficha hist-002.",
+      "pegadinha": "A banca aproxima duas datas diferentes do texto para gerar confusão temporal.",
+      "dica": "Separe mentalmente cada fato e sua respectiva data antes de julgar o item."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "hpr-113",
+    "tema": "hist-002",
+    "ref": "",
+    "enunciado": "A inspetoria de veículos organizada pelo Distrito Federal tinha atribuições de multar, apreender veículos e exigir documentação dos condutores.",
+    "gabarito": "C",
+    "mecanica": "afirmação direta do texto",
+    "explicacao": {
+      "porque": "O texto atribui exatamente essas competências à inspetoria.",
+      "fundamento": "Trecho da ficha hist-002.",
+      "pegadinha": "Nenhuma pegadinha relevante.",
+      "dica": "Confira se todas as atribuições listadas no item aparecem no texto."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "hpr-114",
+    "tema": "hist-002",
+    "ref": "",
+    "enunciado": "Segundo o texto, antes de 1928 não existia qualquer regulação federal pontual sobre a circulação de automóveis no Brasil.",
+    "gabarito": "E",
+    "mecanica": "negação de fato do texto",
+    "explicacao": {
+      "porque": "O texto afirma o contrário: antes de existir uma polícia especializada, o poder público federal já regulava pontualmente a circulação de automóveis, como em 1910.",
+      "fundamento": "Trecho da ficha hist-002.",
+      "pegadinha": "A banca nega um fato expressamente afirmado no texto.",
+      "dica": "Cuidado com itens que usam 'qualquer' ou 'nenhuma' para generalizar e negar exemplos citados."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "hpr-115",
+    "tema": "hist-002",
+    "ref": "",
+    "enunciado": "As normas isoladas citadas no texto mostram que o Estado já reconhecia a necessidade de regular o automóvel bem antes de 1928.",
+    "gabarito": "C",
+    "mecanica": "afirmação direta do texto",
+    "explicacao": {
+      "porque": "Essa é a conclusão explícita apresentada pelo próprio texto.",
+      "fundamento": "Trecho da ficha hist-002.",
+      "pegadinha": "Nenhuma pegadinha relevante.",
+      "dica": "Identifique a frase-síntese final do parágrafo, geralmente alvo de cobrança."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "hpr-116",
+    "tema": "hist-002",
+    "ref": "",
+    "enunciado": "O regulamento de 1910 já previa uma fiscalização especializada em estradas, exercida por uma polícia rodoviária federal.",
+    "gabarito": "E",
+    "mecanica": "antecipação indevida de fato",
+    "explicacao": {
+      "porque": "O texto afirma que o regulamento de 1910 é anterior a qualquer polícia especializada em estradas, não havendo ainda tal fiscalização especializada.",
+      "fundamento": "Trecho da ficha hist-002.",
+      "pegadinha": "A banca atribui a um fato antigo uma característica (polícia especializada) que só existiria depois.",
+      "dica": "Observe a frase inicial do texto: 'antes de existir qualquer polícia especializada em estradas'."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "hpr-117",
+    "tema": "hist-003",
+    "ref": "",
+    "enunciado": "Washington Luís assumiu a Presidência com o lema \"governar é abrir estradas\".",
+    "gabarito": "C",
+    "mecanica": "afirmação direta do texto",
+    "explicacao": {
+      "porque": "O texto cita literalmente esse lema associado a Washington Luís.",
+      "fundamento": "Trecho da ficha hist-003.",
+      "pegadinha": "Nenhuma pegadinha relevante.",
+      "dica": "Memorize lemas e frases de efeito citados em textos históricos, são itens frequentes."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "hpr-118",
+    "tema": "hist-003",
+    "ref": "",
+    "enunciado": "O governo de Washington Luís tratou a abertura e manutenção de estradas de rodagem como política de integração nacional.",
+    "gabarito": "C",
+    "mecanica": "afirmação direta do texto",
+    "explicacao": {
+      "porque": "O texto afirma exatamente essa abordagem do governo de Washington Luís.",
+      "fundamento": "Trecho da ficha hist-003.",
+      "pegadinha": "Nenhuma pegadinha relevante.",
+      "dica": "Associe a expressão 'política de integração nacional' ao governo citado no texto."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "hpr-119",
+    "tema": "hist-003",
+    "ref": "",
+    "enunciado": "De acordo com o texto, a instituição que hoje é a PRF foi criada somente em governo posterior ao de Washington Luís.",
+    "gabarito": "E",
+    "mecanica": "inversão de fato do texto",
+    "explicacao": {
+      "porque": "O texto afirma que a instituição surgiu ainda no mesmo governo de Washington Luís, e não em governo posterior.",
+      "fundamento": "Trecho da ficha hist-003.",
+      "pegadinha": "A banca desloca para outro governo um fato que o texto situa no governo de Washington Luís.",
+      "dica": "Atenção à expressão 'ainda no mesmo governo' usada no texto."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "hpr-120",
+    "tema": "hist-003",
+    "ref": "",
+    "enunciado": "Foi no ambiente político do governo de Washington Luís que surgiu a primeira norma federal mais abrangente sobre circulação e policiamento das estradas.",
+    "gabarito": "C",
+    "mecanica": "afirmação direta do texto",
+    "explicacao": {
+      "porque": "O texto afirma exatamente essa relação entre o ambiente político e o surgimento da norma.",
+      "fundamento": "Trecho da ficha hist-003.",
+      "pegadinha": "Nenhuma pegadinha relevante.",
+      "dica": "Ligue o contexto político descrito ao resultado normativo citado na sequência do texto."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "hpr-121",
+    "tema": "hist-003",
+    "ref": "",
+    "enunciado": "O texto afirma que o governo de Washington Luís tratou a construção rodoviária apenas como obra pública isolada, sem relação com projetos de integração nacional.",
+    "gabarito": "E",
+    "mecanica": "inversão de fato do texto",
+    "explicacao": {
+      "porque": "O texto afirma o contrário: o governo tratou a abertura e manutenção de estradas como política de integração nacional, e não apenas como obra pública isolada.",
+      "fundamento": "Trecho da ficha hist-003.",
+      "pegadinha": "A banca inverte o sentido de uma frase que nega explicitamente a ideia de 'obra pública isolada'.",
+      "dica": "Quando o texto usa a estrutura 'não apenas... mas', desconfie de itens que afirmam exatamente o que foi negado."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "hpr-122",
+    "tema": "hist-003",
+    "ref": "",
+    "enunciado": "Apesar do crescimento do uso do automóvel no período, o texto afirma que já existia uma rede viária perfeitamente organizada no país.",
+    "gabarito": "E",
+    "mecanica": "inversão de fato do texto",
+    "explicacao": {
+      "porque": "O texto afirma justamente a ausência de uma rede viária organizada, diante do crescimento do uso do automóvel.",
+      "fundamento": "Trecho da ficha hist-003.",
+      "pegadinha": "A banca transforma uma 'ausência' citada no texto em uma suposta existência plena.",
+      "dica": "Fique atento a palavras como 'ausência' e 'diante de', que indicam carência, não existência."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "hpr-123",
+    "tema": "hist-004",
+    "ref": "",
+    "enunciado": "O marco oficial de criação da futura Polícia Rodoviária Federal é o Decreto nº 18.323, de 24 de julho de 1928.",
+    "gabarito": "C",
+    "mecanica": "afirmação direta do texto",
+    "explicacao": {
+      "porque": "O texto apresenta exatamente esse decreto e essa data como marco oficial.",
+      "fundamento": "Trecho da ficha hist-004.",
+      "pegadinha": "Nenhuma pegadinha relevante.",
+      "dica": "Decore número e data de decretos citados como marcos oficiais, costumam ser cobrados literalmente."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "hpr-124",
+    "tema": "hist-004",
+    "ref": "",
+    "enunciado": "O Decreto nº 18.323 foi assinado pelo presidente Washington Luís.",
+    "gabarito": "C",
+    "mecanica": "afirmação direta do texto",
+    "explicacao": {
+      "porque": "O texto atribui explicitamente a assinatura do decreto a Washington Luís.",
+      "fundamento": "Trecho da ficha hist-004.",
+      "pegadinha": "Nenhuma pegadinha relevante.",
+      "dica": "Associe sempre o decreto citado ao presidente que o assinou, conforme o texto."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "hpr-125",
+    "tema": "hist-004",
+    "ref": "",
+    "enunciado": "O Decreto nº 18.323 tratava exclusivamente da circulação internacional de automóveis, sem qualquer referência à sinalização ou à segurança do trânsito.",
+    "gabarito": "E",
+    "mecanica": "omissão indevida de fato do texto",
+    "explicacao": {
+      "porque": "O texto afirma que, além de aprovar o regulamento para a circulação internacional, o decreto tratou também da sinalização, da segurança do trânsito e da fiscalização das estradas de rodagem.",
+      "fundamento": "Trecho da ficha hist-004.",
+      "pegadinha": "A banca usa a palavra 'exclusivamente' para esconder outros conteúdos do decreto expressamente citados no texto.",
+      "dica": "Desconfie de itens com 'exclusivamente', 'apenas' ou 'somente' quando o texto lista mais de um conteúdo para o mesmo fato."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "hpr-126",
+    "tema": "hist-004",
+    "ref": "",
+    "enunciado": "A instituição criada pelo Decreto nº 18.323 nasceu com o nome de \"Polícia das Estradas\".",
+    "gabarito": "C",
+    "mecanica": "afirmação direta do texto",
+    "explicacao": {
+      "porque": "O texto afirma literalmente esse nome original da instituição.",
+      "fundamento": "Trecho da ficha hist-004.",
+      "pegadinha": "Nenhuma pegadinha relevante.",
+      "dica": "Memorize o nome original da instituição antes de ela se tornar PRF."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "hpr-127",
+    "tema": "hist-004",
+    "ref": "",
+    "enunciado": "Segundo o texto, a Polícia das Estradas já nasceu em 1928 com estrutura de carreira consolidada e abrangência em todo o território nacional.",
+    "gabarito": "E",
+    "mecanica": "inversão de fato do texto",
+    "explicacao": {
+      "porque": "O texto afirma o contrário: a instituição nasceu ainda sem a estrutura de carreira e a abrangência nacional que teria mais tarde.",
+      "fundamento": "Trecho da ficha hist-004.",
+      "pegadinha": "A banca transforma uma carência inicial citada no texto em uma suposta plenitude desde a criação.",
+      "dica": "Atenção à expressão 'ainda sem', que indica o que a instituição não tinha no momento da criação."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "hpr-128",
+    "tema": "hist-004",
+    "ref": "",
+    "enunciado": "O decreto que criou a futura Polícia das Estradas tratava apenas de questões internas de trânsito, sem qualquer referência à circulação internacional de automóveis.",
+    "gabarito": "E",
+    "mecanica": "inversão de fato do texto",
+    "explicacao": {
+      "porque": "O texto afirma que o decreto aprovou o regulamento justamente para a circulação internacional de automóveis no território brasileiro.",
+      "fundamento": "Trecho da ficha hist-004.",
+      "pegadinha": "A banca nega exatamente o conteúdo central do decreto afirmado no texto.",
+      "dica": "O nome e o conteúdo do decreto, conforme o texto, giram em torno da circulação internacional; não negue esse ponto central."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "hpr-129",
+    "tema": "hist-005",
+    "ref": "",
+    "enunciado": "A missão da Polícia das Estradas em 1928 era bem mais modesta do que a da PRF atual.",
+    "gabarito": "C",
+    "mecanica": "afirmação direta do texto",
+    "explicacao": {
+      "porque": "O texto afirma literalmente essa comparação entre a missão inicial e a missão atual.",
+      "fundamento": "Trecho da ficha hist-005.",
+      "pegadinha": "Nenhuma pegadinha relevante.",
+      "dica": "Compare sempre o estágio inicial de uma instituição com seu estágio atual, conforme indicado pelo texto."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "hpr-130",
+    "tema": "hist-005",
+    "ref": "",
+    "enunciado": "A atuação inicial da Polícia das Estradas se concentrava nas rodovias de maior movimento, sobretudo na região Sudeste.",
+    "gabarito": "C",
+    "mecanica": "afirmação direta do texto",
+    "explicacao": {
+      "porque": "O texto afirma exatamente essa concentração regional da atuação inicial.",
+      "fundamento": "Trecho da ficha hist-005.",
+      "pegadinha": "Nenhuma pegadinha relevante.",
+      "dica": "Associe a região citada (Sudeste) à justificativa dada no texto (maior tráfego de automóveis)."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "hpr-131",
+    "tema": "hist-005",
+    "ref": "",
+    "enunciado": "Já em 1928, a Polícia das Estradas tinha presença consolidada em todo o território nacional.",
+    "gabarito": "E",
+    "mecanica": "inversão de fato do texto",
+    "explicacao": {
+      "porque": "O texto afirma o contrário: não havia ainda presença em todo o território nacional, e a atuação se concentrava nas rodovias de maior movimento.",
+      "fundamento": "Trecho da ficha hist-005.",
+      "pegadinha": "A banca transforma uma ausência de capilaridade nacional em uma suposta presença consolidada.",
+      "dica": "Fique atento à negativa explícita do texto sobre a ausência de abrangência nacional no período inicial."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "hpr-132",
+    "tema": "hist-005",
+    "ref": "",
+    "enunciado": "No período inicial da instituição, não havia ainda uma carreira policial estruturada.",
+    "gabarito": "C",
+    "mecanica": "afirmação direta do texto",
+    "explicacao": {
+      "porque": "O texto afirma exatamente essa ausência de carreira policial estruturada no período inicial.",
+      "fundamento": "Trecho da ficha hist-005.",
+      "pegadinha": "Nenhuma pegadinha relevante.",
+      "dica": "Associe a falta de estrutura de carreira ao período inicial descrito no texto."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "hpr-133",
+    "tema": "hist-005",
+    "ref": "",
+    "enunciado": "Segundo o texto, o período inicial da instituição se caracterizou por grande capilaridade nacional, e não por organização e afirmação de sua própria existência.",
+    "gabarito": "E",
+    "mecanica": "inversão de fato do texto",
+    "explicacao": {
+      "porque": "O texto afirma o oposto: esse período inicial é mais de organização e afirmação da própria existência do órgão do que de grande capilaridade.",
+      "fundamento": "Trecho da ficha hist-005.",
+      "pegadinha": "A banca inverte a comparação final feita pelo texto entre organização interna e capilaridade.",
+      "dica": "Observe comparações do tipo 'mais... do que...' no texto; a inversão delas é pegadinha clássica."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "hpr-134",
+    "tema": "hist-005",
+    "ref": "",
+    "enunciado": "Entre as funções da Polícia das Estradas em seu período inicial não estava orientar motoristas, atividade que só passou a existir décadas depois.",
+    "gabarito": "E",
+    "mecanica": "negação de fato do texto",
+    "explicacao": {
+      "porque": "O texto afirma que, já nesse período inicial, a instituição tinha entre suas funções orientar motoristas e aplicar penalidades a quem descumprisse as normas de segurança e sinalização.",
+      "fundamento": "Trecho da ficha hist-005.",
+      "pegadinha": "A banca nega uma função expressamente atribuída à instituição desde o início, conforme o texto.",
+      "dica": "Confira a lista de funções citadas no texto antes de aceitar que alguma delas só surgiu depois."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "hpr-135",
+    "tema": "hist-006",
+    "ref": "",
+    "enunciado": "A data de 24 de julho de 1928 corresponde à assinatura do Decreto nº 18.323 pelo presidente Washington Luís, marco oficial da criação da instituição.",
+    "gabarito": "C",
+    "mecanica": "afirmação direta de fato do texto",
+    "explicacao": {
+      "porque": "O texto afirma exatamente essa correspondência entre a data e a assinatura do decreto.",
+      "fundamento": "Decreto nº 18.323, de 24 de julho de 1928, assinado por Washington Luís.",
+      "pegadinha": "Nenhuma: item apenas reproduz o fato central do texto.",
+      "dica": "Associe sempre 24/07/1928 ao decreto de criação da instituição."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "hpr-136",
+    "tema": "hist-006",
+    "ref": "",
+    "enunciado": "De acordo com o texto, o dia 24 de julho marca a criação do primeiro quadro de inspetores de tráfego, ocorrida em 1935.",
+    "gabarito": "E",
+    "mecanica": "troca de marcos entre as duas datas comemorativas",
+    "explicacao": {
+      "porque": "O texto atribui a criação do quadro de inspetores de tráfego ao dia 23 de julho de 1935, não ao dia 24 de julho.",
+      "fundamento": "24/07 = criação da instituição (1928); 23/07 = quadro de inspetores de tráfego (1935).",
+      "pegadinha": "Inverter os marcos associados a cada uma das duas datas citadas no texto.",
+      "dica": "Fixe: 24 → instituição (1928); 23 → categoria/inspetores (1935)."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "hpr-137",
+    "tema": "hist-006",
+    "ref": "",
+    "enunciado": "O dia 23 de julho marca o reconhecimento da categoria profissional de quem exerce o policiamento rodoviário, em referência à criação do primeiro quadro de inspetores de tráfego, em 1935.",
+    "gabarito": "C",
+    "mecanica": "afirmação direta de fato do texto",
+    "explicacao": {
+      "porque": "O texto afirma literalmente essa distinção entre as duas datas.",
+      "fundamento": "Trecho do texto sobre a distinção entre 24/07 (instituição) e 23/07 (categoria, 1935).",
+      "pegadinha": "Nenhuma: item reproduz fielmente o conteúdo do texto.",
+      "dica": "Leia com atenção qual marco pertence a cada data antes de responder."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "hpr-138",
+    "tema": "hist-006",
+    "ref": "",
+    "enunciado": "Segundo o texto, a instituição foi criada em 1935, mesmo ano da organização do primeiro quadro de inspetores de tráfego.",
+    "gabarito": "E",
+    "mecanica": "troca de ano da criação da instituição",
+    "explicacao": {
+      "porque": "O texto é claro ao afirmar que a criação da instituição ocorreu em 1928, e não em 1935.",
+      "fundamento": "Decreto nº 18.323, de 24 de julho de 1928.",
+      "pegadinha": "Misturar o ano de criação da instituição (1928) com o ano do quadro de inspetores (1935).",
+      "dica": "A instituição nasce em 1928; a categoria tem seu marco em 1935 — não confunda os anos."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "hpr-139",
+    "tema": "hist-006",
+    "ref": "",
+    "enunciado": "O texto indica que o Decreto nº 18.323 foi assinado pelo presidente Washington Luís.",
+    "gabarito": "C",
+    "mecanica": "afirmação direta de fato do texto",
+    "explicacao": {
+      "porque": "É exatamente o que consta no texto apresentado.",
+      "fundamento": "Trecho que atribui a assinatura do decreto ao presidente Washington Luís.",
+      "pegadinha": "Nenhuma: item reproduz diretamente o texto.",
+      "dica": "Memorize o nome do presidente associado ao decreto de criação."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "hpr-140",
+    "tema": "hist-006",
+    "ref": "",
+    "enunciado": "Conforme o texto, o aniversário institucional da Polícia Rodoviária Federal é celebrado em 23 de julho.",
+    "gabarito": "E",
+    "mecanica": "troca da data do aniversário institucional",
+    "explicacao": {
+      "porque": "O texto afirma que é em torno de 24 de julho que a instituição celebra seu aniversário institucional, e não em 23 de julho.",
+      "fundamento": "24/07 = aniversário institucional; 23/07 = dia da categoria profissional.",
+      "pegadinha": "Inverter a data do aniversário institucional com a data da categoria.",
+      "dica": "O aniversário do órgão é no dia do decreto (24/07), não no dia da categoria (23/07)."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "hpr-141",
+    "tema": "hist-007",
+    "ref": "",
+    "enunciado": "Antônio Félix Filho, conhecido como \"Turquinho\", é lembrado como o primeiro patrulheiro rodoviário federal do Brasil.",
+    "gabarito": "C",
+    "mecanica": "afirmação direta de fato do texto",
+    "explicacao": {
+      "porque": "O texto apresenta exatamente essa informação sobre Antônio Félix Filho.",
+      "fundamento": "Trecho que identifica Antônio Félix Filho, \"Turquinho\", como o primeiro patrulheiro.",
+      "pegadinha": "Nenhuma: item reproduz diretamente o texto.",
+      "dica": "Associe o apelido \"Turquinho\" ao nome Antônio Félix Filho e ao pioneirismo no patrulhamento."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "hpr-142",
+    "tema": "hist-007",
+    "ref": "",
+    "enunciado": "Segundo o texto, Turquinho atuou a partir de 1935 fiscalizando as ligações Rio–Petrópolis, Rio–São Paulo e a estrada União e Indústria.",
+    "gabarito": "C",
+    "mecanica": "afirmação direta de fato do texto",
+    "explicacao": {
+      "porque": "O texto confirma literalmente essas três rotas e o ano de 1935 como início da atuação.",
+      "fundamento": "Trecho sobre a atuação de Turquinho a partir de 1935 nessas rodovias.",
+      "pegadinha": "Nenhuma: item reproduz diretamente o texto.",
+      "dica": "Decore as três rotas citadas como as primeiras fiscalizadas."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "hpr-143",
+    "tema": "hist-007",
+    "ref": "",
+    "enunciado": "De acordo com o texto, Turquinho iniciou sua atuação como patrulheiro em 1928, ano de criação da instituição.",
+    "gabarito": "E",
+    "mecanica": "troca do ano de início da atuação",
+    "explicacao": {
+      "porque": "O texto afirma que Turquinho atuou a partir de 1935, e não de 1928.",
+      "fundamento": "Trecho que situa a atuação de Turquinho a partir de 1935.",
+      "pegadinha": "Confundir o ano de criação da instituição (1928) com o início da atuação do primeiro patrulheiro (1935).",
+      "dica": "O órgão nasce em 1928, mas o patrulhamento efetivo de Turquinho começa em 1935."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "hpr-144",
+    "tema": "hist-007",
+    "ref": "",
+    "enunciado": "O texto descreve a atuação pioneira de Turquinho como isolada e com poucos recursos, sendo tomada como símbolo do início do patrulhamento rodoviário de fato nas estradas brasileiras.",
+    "gabarito": "C",
+    "mecanica": "afirmação direta de fato do texto",
+    "explicacao": {
+      "porque": "É exatamente essa a caracterização feita pelo texto sobre a atuação de Turquinho.",
+      "fundamento": "Trecho sobre a atuação isolada, com poucos recursos, como símbolo do início do patrulhamento.",
+      "pegadinha": "Nenhuma: item reproduz diretamente o texto.",
+      "dica": "Associe a atuação pioneira a uma estrutura ainda isolada e com poucos recursos, não a um sistema amplo já consolidado."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "hpr-145",
+    "tema": "hist-007",
+    "ref": "",
+    "enunciado": "Segundo o texto, Turquinho fiscalizava, já em 1935, toda a malha rodoviária do território nacional de forma ampla e estruturada.",
+    "gabarito": "E",
+    "mecanica": "exagero de alcance/estrutura não presente no texto",
+    "explicacao": {
+      "porque": "O texto descreve uma atuação isolada e com poucos recursos, concentrada em rotas específicas, e não uma fiscalização ampla de toda a malha rodoviária nacional.",
+      "fundamento": "Trecho que caracteriza a atuação como isolada, com poucos recursos, em rotas específicas.",
+      "pegadinha": "Transformar uma atuação pioneira e limitada em uma cobertura nacional ampla e estruturada.",
+      "dica": "Fique atento a termos que ampliam demais o alcance de um fato descrito de forma pontual no texto."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "hpr-146",
+    "tema": "hist-007",
+    "ref": "",
+    "enunciado": "O texto afirma que Turquinho fiscalizava rotas de grande importância para o tráfego entre os principais centros urbanos do país na época.",
+    "gabarito": "C",
+    "mecanica": "afirmação direta de fato do texto",
+    "explicacao": {
+      "porque": "O texto afirma que essas rotas eram essenciais para o tráfego entre os principais centros urbanos do país naquele momento.",
+      "fundamento": "Trecho sobre a importância das rotas Rio–Petrópolis, Rio–São Paulo e União e Indústria.",
+      "pegadinha": "Nenhuma: item reproduz diretamente o texto.",
+      "dica": "Relacione as rotas citadas à sua importância estratégica para a época."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "hpr-147",
+    "tema": "hist-008",
+    "ref": "",
+    "enunciado": "Foi em 1935 que o patrulhamento rodoviário federal passou a ser uma atividade concreta, e não apenas prevista em regulamento.",
+    "gabarito": "C",
+    "mecanica": "afirmação direta de fato do texto",
+    "explicacao": {
+      "porque": "O texto afirma exatamente isso logo em sua primeira frase.",
+      "fundamento": "Trecho inicial do texto sobre o patrulhamento se tornar concreto em 1935.",
+      "pegadinha": "Nenhuma: item reproduz diretamente o texto.",
+      "dica": "Associe 1935 à efetivação prática do patrulhamento, além da mera previsão normativa."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "hpr-148",
+    "tema": "hist-008",
+    "ref": "",
+    "enunciado": "As primeiras rodovias efetivamente patrulhadas foram as que ligavam o Rio de Janeiro a Petrópolis e a São Paulo, além da estrada União e Indústria.",
+    "gabarito": "C",
+    "mecanica": "afirmação direta de fato do texto",
+    "explicacao": {
+      "porque": "O texto cita exatamente essas rotas como as primeiras efetivamente patrulhadas.",
+      "fundamento": "Trecho sobre as primeiras rodovias patrulhadas.",
+      "pegadinha": "Nenhuma: item reproduz diretamente o texto.",
+      "dica": "Memorize as três rotas como as primeiras efetivamente fiscalizadas."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "hpr-149",
+    "tema": "hist-008",
+    "ref": "",
+    "enunciado": "Segundo o texto, a escolha das primeiras rotas patrulhadas buscou cobrir, desde logo, toda a malha viária do país.",
+    "gabarito": "E",
+    "mecanica": "inversão da lógica de concentração descrita no texto",
+    "explicacao": {
+      "porque": "O texto afirma o oposto: a lógica foi concentrar os poucos patrulheiros disponíveis nos trechos de maior movimento, em vez de cobrir toda a malha viária desde logo.",
+      "fundamento": "Trecho final do texto sobre a lógica de concentração de patrulheiros em trechos de maior relevância.",
+      "pegadinha": "Inverter a lógica de concentração em poucas rotas estratégicas por uma suposta cobertura nacional imediata.",
+      "dica": "Lembre-se: poucos patrulheiros, logo a estratégia era concentrar esforços, não espalhar."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "hpr-150",
+    "tema": "hist-008",
+    "ref": "",
+    "enunciado": "De acordo com o texto, antes de 1935 o patrulhamento rodoviário federal já era uma atividade concreta e amplamente estruturada.",
+    "gabarito": "E",
+    "mecanica": "troca do marco temporal da efetivação do patrulhamento",
+    "explicacao": {
+      "porque": "O texto afirma que foi em 1935, e não antes, que o patrulhamento passou a ser atividade concreta, antes apenas prevista em regulamento.",
+      "fundamento": "Trecho inicial do texto sobre 1935 como marco da efetivação do patrulhamento.",
+      "pegadinha": "Atribuir a um período anterior a 1935 uma estruturação que, segundo o texto, só ocorre a partir dessa data.",
+      "dica": "Antes de 1935, o patrulhamento era apenas previsto em regulamento, não efetivado na prática."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "hpr-151",
+    "tema": "hist-008",
+    "ref": "",
+    "enunciado": "O texto indica que a escolha das rotas iniciais refletia a opção de concentrar os poucos patrulheiros disponíveis nos trechos de maior movimento e relevância nacional.",
+    "gabarito": "C",
+    "mecanica": "afirmação direta de fato do texto",
+    "explicacao": {
+      "porque": "O texto apresenta exatamente essa explicação para a escolha das rotas.",
+      "fundamento": "Trecho final do texto sobre a lógica da fiscalização rodoviária no período inicial.",
+      "pegadinha": "Nenhuma: item reproduz diretamente o texto.",
+      "dica": "Associe a escolha das rotas à escassez de patrulheiros e à concentração em trechos estratégicos."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "hpr-152",
+    "tema": "hist-008",
+    "ref": "",
+    "enunciado": "Segundo o texto, a estrada União e Indústria não tinha relevância econômica ou estratégica para a época, sendo escolhida ao acaso.",
+    "gabarito": "E",
+    "mecanica": "contradição com a importância atribuída pelo texto",
+    "explicacao": {
+      "porque": "O texto afirma que essa via era de grande importância econômica e estratégica para a época, e não irrelevante ou escolhida ao acaso.",
+      "fundamento": "Trecho que qualifica as vias escolhidas como de grande importância econômica e estratégica.",
+      "pegadinha": "Negar a relevância de uma rota expressamente qualificada como estrategicamente importante no texto.",
+      "dica": "Vias citadas no texto como estratégicas não devem ser descritas como irrelevantes."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "hpr-153",
+    "tema": "hist-009",
+    "ref": "",
+    "enunciado": "Em 1935 foi organizado o primeiro quadro de inspetores de tráfego, responsáveis por fiscalizar a circulação nas rodovias federais então patrulhadas.",
+    "gabarito": "C",
+    "mecanica": "afirmação direta de fato do texto",
+    "explicacao": {
+      "porque": "O texto afirma exatamente isso em sua primeira frase.",
+      "fundamento": "Trecho inicial sobre a organização do primeiro quadro de inspetores de tráfego em 1935.",
+      "pegadinha": "Nenhuma: item reproduz diretamente o texto.",
+      "dica": "Associe 1935 à organização formal do primeiro quadro de inspetores de tráfego."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "hpr-154",
+    "tema": "hist-009",
+    "ref": "",
+    "enunciado": "O Dia do Policial Rodoviário Federal, comemorado em 23 de julho, toma como referência o marco de 1935, e não apenas o decreto de criação de 1928.",
+    "gabarito": "C",
+    "mecanica": "afirmação direta de fato do texto",
+    "explicacao": {
+      "porque": "O texto afirma exatamente essa distinção entre os dois marcos e sua relação com a data comemorativa.",
+      "fundamento": "Trecho final do texto sobre a referência ao marco de 1935 para o Dia do Policial Rodoviário Federal.",
+      "pegadinha": "Nenhuma: item reproduz diretamente o texto.",
+      "dica": "Lembre-se de que a categoria celebra o marco de 1935, não o decreto de 1928."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "hpr-155",
+    "tema": "hist-009",
+    "ref": "",
+    "enunciado": "Segundo o texto, antes da organização do quadro de inspetores de tráfego em 1935, a fiscalização rodoviária dependia exclusivamente de Antônio Félix Filho, sem qualquer outro agente.",
+    "gabarito": "E",
+    "mecanica": "exagero de exclusividade não presente no texto",
+    "explicacao": {
+      "porque": "O texto afirma que a fiscalização dependia de iniciativas mais pontuais e de poucos agentes, citando Turquinho como exemplo, e não que ele fosse o único agente existente.",
+      "fundamento": "Trecho sobre o período anterior a 1935 depender de iniciativas pontuais e poucos agentes.",
+      "pegadinha": "Transformar \"poucos agentes\", com Turquinho como exemplo, em exclusividade total de um único agente.",
+      "dica": "Atenção a palavras como \"exclusivamente\" ou \"apenas\" que extrapolam o que o texto realmente afirma."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "hpr-156",
+    "tema": "hist-009",
+    "ref": "",
+    "enunciado": "De acordo com o texto, o Dia do Policial Rodoviário Federal é comemorado em 24 de julho, mesma data da criação da instituição.",
+    "gabarito": "E",
+    "mecanica": "troca da data comemorativa da categoria profissional",
+    "explicacao": {
+      "porque": "O texto afirma que essa data comemorativa é 23 de julho, distinta de 24 de julho, data de criação da instituição.",
+      "fundamento": "Trecho final do texto sobre o Dia do Policial Rodoviário Federal em 23 de julho.",
+      "pegadinha": "Confundir a data da categoria (23/07) com a data da instituição (24/07).",
+      "dica": "Fixe que o Dia do Policial Rodoviário Federal é 23 de julho, não 24."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "hpr-157",
+    "tema": "hist-009",
+    "ref": "",
+    "enunciado": "O texto afirma que o quadro de inspetores de tráfego de 1935 representa o primeiro esforço de profissionalizar e dar estrutura de carreira ao trabalho de fiscalização rodoviária.",
+    "gabarito": "C",
+    "mecanica": "afirmação direta de fato do texto",
+    "explicacao": {
+      "porque": "O texto apresenta exatamente essa caracterização do quadro de inspetores de tráfego.",
+      "fundamento": "Trecho sobre o quadro de 1935 como primeiro esforço de profissionalização e estruturação de carreira.",
+      "pegadinha": "Nenhuma: item reproduz diretamente o texto.",
+      "dica": "Associe o quadro de 1935 à ideia de profissionalização e estrutura de carreira, em contraste com a fase anterior mais pontual."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "hpr-158",
+    "tema": "hist-009",
+    "ref": "",
+    "enunciado": "Segundo o texto, já antes de 1935 a fiscalização rodoviária federal era uma atividade bem estruturada e profissionalizada, com carreira definida.",
+    "gabarito": "E",
+    "mecanica": "contradição com a caracterização do período anterior a 1935",
+    "explicacao": {
+      "porque": "O texto afirma o oposto: antes de 1935 o trabalho dependia de iniciativas mais pontuais e de poucos agentes, sem a estrutura de carreira que só surge com o quadro de inspetores daquele ano.",
+      "fundamento": "Trecho sobre o período anterior a 1935 depender de iniciativas pontuais, sem estrutura de carreira.",
+      "pegadinha": "Atribuir a um período anterior uma estruturação que o texto associa apenas ao marco de 1935.",
+      "dica": "A profissionalização e a estrutura de carreira só surgem com o quadro de 1935, não antes."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "hpr-159",
+    "tema": "hist-010",
+    "ref": "",
+    "enunciado": "O dia 23 de julho é dedicado à homenagem ao profissional que exerce a função de policiamento rodoviário federal, em referência à criação do primeiro quadro de inspetores de tráfego, em 23 de julho de 1935.",
+    "gabarito": "C",
+    "mecanica": "afirmação direta de fato do texto",
+    "explicacao": {
+      "porque": "O texto apresenta exatamente essa informação em sua primeira frase.",
+      "fundamento": "Trecho inicial do texto sobre o significado do dia 23 de julho.",
+      "pegadinha": "Nenhuma: item reproduz diretamente o texto.",
+      "dica": "Associe 23 de julho à homenagem à categoria profissional, com referência ao quadro de inspetores de 1935."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "hpr-160",
+    "tema": "hist-010",
+    "ref": "",
+    "enunciado": "Segundo o texto, enquanto 24 de julho de 1928 celebra o órgão, 23 de julho celebra a categoria profissional e sua história de atuação nas estradas.",
+    "gabarito": "C",
+    "mecanica": "afirmação direta de fato do texto",
+    "explicacao": {
+      "porque": "O texto apresenta exatamente essa distinção entre as duas datas.",
+      "fundamento": "Trecho sobre a distinção entre a data da instituição (1928) e a data da categoria.",
+      "pegadinha": "Nenhuma: item reproduz diretamente o texto.",
+      "dica": "Fixe a distinção: 24/07 (1928) é o órgão; 23/07 é a categoria profissional."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "hpr-161",
+    "tema": "hist-010",
+    "ref": "",
+    "enunciado": "De acordo com o texto, as datas de 23 e 24 de julho comemoram exatamente o mesmo marco histórico, sendo intercambiáveis.",
+    "gabarito": "E",
+    "mecanica": "negação da distinção afirmada pelo texto",
+    "explicacao": {
+      "porque": "O texto afirma expressamente que se trata de datas distintas, uma referente à instituição e outra à categoria profissional.",
+      "fundamento": "Trecho sobre a distinção entre a data de criação da instituição e a data da categoria profissional.",
+      "pegadinha": "Tratar como equivalentes duas datas que o texto expressamente distingue.",
+      "dica": "O texto é claro ao separar os dois marcos; não os trate como a mesma coisa."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "hpr-162",
+    "tema": "hist-010",
+    "ref": "",
+    "enunciado": "Segundo o texto, 23 de julho é a data de criação da própria instituição, enquanto 24 de julho homenageia a categoria profissional.",
+    "gabarito": "E",
+    "mecanica": "inversão dos marcos associados a cada data",
+    "explicacao": {
+      "porque": "O texto afirma o contrário: 24 de julho de 1928 é a data de criação da instituição, e 23 de julho é a data que homenageia a categoria profissional.",
+      "fundamento": "Trecho sobre a distinção entre a data de criação da instituição (24/07/1928) e a data da categoria (23/07).",
+      "pegadinha": "Inverter qual data pertence à instituição e qual pertence à categoria profissional.",
+      "dica": "Lembre-se: a instituição é 24/07; a categoria é 23/07 — não inverta."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "hpr-163",
+    "tema": "hist-010",
+    "ref": "",
+    "enunciado": "O texto afirma que, em provas, é comum a banca tentar confundir as duas datas e os dois marcos, sendo um relativo à instituição e outro à categoria profissional.",
+    "gabarito": "C",
+    "mecanica": "afirmação direta de fato do texto",
+    "explicacao": {
+      "porque": "O texto afirma exatamente essa observação sobre a confusão comum em provas entre os dois marcos.",
+      "fundamento": "Trecho final do texto sobre a tentativa da banca de confundir as duas datas.",
+      "pegadinha": "Nenhuma: item reproduz diretamente o texto.",
+      "dica": "Fique atento: o próprio texto avisa que bancas costumam confundir essas duas datas."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "hpr-164",
+    "tema": "hist-010",
+    "ref": "",
+    "enunciado": "Segundo o texto, o dia 23 de julho de 1935 corresponde à data de assinatura do decreto que criou a instituição.",
+    "gabarito": "E",
+    "mecanica": "troca do marco associado à data de 1935",
+    "explicacao": {
+      "porque": "O texto associa 23 de julho de 1935 à criação do primeiro quadro de inspetores de tráfego, e não à assinatura do decreto de criação da instituição, que ocorreu em 24 de julho de 1928.",
+      "fundamento": "Trecho sobre a distinção entre o decreto de 1928 (instituição) e o quadro de inspetores de 1935 (categoria).",
+      "pegadinha": "Atribuir à data de 1935 um fato (o decreto de criação) que pertence, na verdade, a 1928.",
+      "dica": "O decreto de criação é de 1928; o quadro de inspetores é de 1935 — não misture os dois."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "hpr-165",
+    "tema": "hist-011",
+    "ref": "",
+    "enunciado": "A vigilância das estradas nos primórdios da instituição era feita majoritariamente de motocicleta, em razão do pequeno número de agentes e da extensão das rodovias a cobrir.",
+    "gabarito": "C",
+    "mecanica": "afirmação direta do texto",
+    "explicacao": {
+      "porque": "O texto afirma exatamente isso.",
+      "fundamento": "Trecho: a vigilância das estradas era feita majoritariamente de motocicleta, dado o pequeno número de agentes e a extensão das rodovias a cobrir.",
+      "pegadinha": "Nenhuma, é transcrição fiel do texto.",
+      "dica": "Associe motocicleta a poucos agentes e muitas estradas para cobrir."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "hpr-166",
+    "tema": "hist-011",
+    "ref": "",
+    "enunciado": "A rotina dos primeiros patrulheiros incluía orientar motoristas e fiscalizar normas de trânsito, mas não previa a aplicação de penalidades, tarefa reservada a outros órgãos.",
+    "gabarito": "E",
+    "mecanica": "negação de trecho explícito",
+    "explicacao": {
+      "porque": "O texto diz que, quando necessário, os patrulheiros aplicavam as penalidades previstas, o que contraria a afirmação de que essa tarefa não existia.",
+      "fundamento": "Trecho: fiscalizar o cumprimento das normas de trânsito da época e, quando necessário, aplicar as penalidades previstas.",
+      "pegadinha": "Inverte a informação, excluindo uma atribuição que o texto confirma existir.",
+      "dica": "Fique atento a enunciados que negam uma atribuição listada no texto."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "hpr-167",
+    "tema": "hist-011",
+    "ref": "",
+    "enunciado": "A fase inicial da instituição, de poucos recursos e estrutura ainda embrionária, é incompatível com a atuação atual da PRF, não havendo qualquer relação de continuidade entre ambas.",
+    "gabarito": "E",
+    "mecanica": "interpretação equivocada de contraste",
+    "explicacao": {
+      "porque": "O texto contrasta a fase inicial com a atuação atual, mas afirma que é a partir dela que a instituição foi progressivamente ganhando efetivo, equipamentos e abrangência, ou seja, há continuidade histórica.",
+      "fundamento": "Trecho: contrasta com a atual atuação da PRF, mas é a partir dela que a instituição foi progressivamente ganhando efetivo, equipamentos e abrangência territorial.",
+      "pegadinha": "Transforma um contraste em ruptura total, ignorando a ideia de evolução gradual.",
+      "dica": "Contraste no texto não significa ausência de ligação histórica."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "hpr-168",
+    "tema": "hist-011",
+    "ref": "",
+    "enunciado": "O pequeno número de agentes nos primórdios foi determinante para que a fiscalização das estradas se desse principalmente por meio de motocicletas.",
+    "gabarito": "C",
+    "mecanica": "relação de causa presente no texto",
+    "explicacao": {
+      "porque": "O texto relaciona diretamente o pequeno número de agentes e a extensão das rodovias ao uso predominante de motocicletas.",
+      "fundamento": "Trecho: dado o pequeno número de agentes e a extensão das rodovias a cobrir.",
+      "pegadinha": "Nenhuma, a relação de causa é explícita no texto.",
+      "dica": "Leia o conectivo 'dado que' como indicador de causa e efeito."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "hpr-169",
+    "tema": "hist-011",
+    "ref": "",
+    "enunciado": "A instituição, em sua fase inicial, já contava com efetivo, equipamentos e abrangência territorial semelhantes aos atuais.",
+    "gabarito": "E",
+    "mecanica": "inversão do sentido do texto",
+    "explicacao": {
+      "porque": "O texto afirma o oposto: a fase inicial tinha poucos recursos e estrutura embrionária, sendo a partir dela que a instituição foi ganhando efetivo, equipamentos e abrangência ao longo do tempo.",
+      "fundamento": "Trecho: Essa fase inicial, de poucos recursos e estrutura ainda embrionária, contrasta com a atual atuação da PRF.",
+      "pegadinha": "Atribui à fase inicial características que o texto reserva à fase atual.",
+      "dica": "Desconfie de enunciados que igualam o início da instituição à sua situação presente."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "hpr-170",
+    "tema": "hist-011",
+    "ref": "",
+    "enunciado": "Entre as atribuições dos primeiros patrulheiros estavam orientar motoristas e fiscalizar o cumprimento das normas de trânsito vigentes à época.",
+    "gabarito": "C",
+    "mecanica": "afirmação direta do texto",
+    "explicacao": {
+      "porque": "O texto lista exatamente essas atribuições entre as tarefas da rotina dos primeiros patrulheiros.",
+      "fundamento": "Trecho: orientar motoristas, fiscalizar o cumprimento das normas de trânsito da época.",
+      "pegadinha": "Nenhuma, é transcrição fiel do texto.",
+      "dica": "Confirme se cada atribuição citada aparece literalmente no texto-base."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "hpr-171",
+    "tema": "hist-012",
+    "ref": "",
+    "enunciado": "O decreto-lei de 1945 que reorganizou a estrutura rodoviária federal ocorreu no mesmo contexto em que se consolidava o Departamento Nacional de Estradas de Rodagem (DNER).",
+    "gabarito": "C",
+    "mecanica": "afirmação direta do texto",
+    "explicacao": {
+      "porque": "O texto afirma que a reorganização de 1945 se deu no mesmo contexto da consolidação do DNER.",
+      "fundamento": "Trecho: a estrutura rodoviária federal passou por uma reorganização importante, no mesmo contexto em que se consolidava o Departamento Nacional de Estradas de Rodagem (DNER).",
+      "pegadinha": "Nenhuma, é transcrição fiel do texto.",
+      "dica": "Associe a data de 1945 tanto à reorganização quanto à consolidação do DNER."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "hpr-172",
+    "tema": "hist-012",
+    "ref": "",
+    "enunciado": "A denominação Polícia Rodoviária Federal foi adotada ainda no século XIX, bem antes da criação do DNER.",
+    "gabarito": "E",
+    "mecanica": "data incompatível com o texto",
+    "explicacao": {
+      "porque": "O texto situa a mudança de nome em 1945, no mesmo contexto da consolidação do DNER, e não no século XIX.",
+      "fundamento": "Trecho: Essa reorganização de 1945 é também o momento em que a antiga Polícia das Estradas recebeu a denominação que manteria por décadas: Polícia Rodoviária Federal.",
+      "pegadinha": "Insere uma data falsa e incompatível com o período histórico narrado no texto.",
+      "dica": "Confira sempre se a data mencionada no enunciado corresponde à do texto."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "hpr-173",
+    "tema": "hist-012",
+    "ref": "",
+    "enunciado": "O DNER era o órgão responsável pela construção e manutenção da malha rodoviária federal.",
+    "gabarito": "C",
+    "mecanica": "afirmação direta do texto",
+    "explicacao": {
+      "porque": "O texto define exatamente essa atribuição ao DNER.",
+      "fundamento": "Trecho: órgão responsável pela construção e manutenção da malha rodoviária federal.",
+      "pegadinha": "Nenhuma, é transcrição fiel do texto.",
+      "dica": "Guarde a função do DNER: construção e manutenção de rodovias federais."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "hpr-174",
+    "tema": "hist-012",
+    "ref": "",
+    "enunciado": "A reorganização de 1945 não teve qualquer relação com o crescimento da malha viária do país no pós-guerra, tratando-se de medida isolada e sem motivação externa.",
+    "gabarito": "E",
+    "mecanica": "negação de relação causal explícita",
+    "explicacao": {
+      "porque": "O texto afirma que a medida acompanhou o crescimento da malha viária do país no pós-guerra, associando diretamente os dois fatos.",
+      "fundamento": "Trecho: A medida acompanhou o crescimento da malha viária do país no pós-guerra e a necessidade de dar à fiscalização rodoviária uma estrutura mais compatível com a expansão das rodovias federais.",
+      "pegadinha": "Nega uma relação de acompanhamento que o texto explicita.",
+      "dica": "Enunciados que isolam um evento histórico de seu contexto merecem atenção redobrada."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "hpr-175",
+    "tema": "hist-012",
+    "ref": "",
+    "enunciado": "Foi em 1945 que a antiga Polícia das Estradas recebeu a denominação de Polícia Rodoviária Federal.",
+    "gabarito": "C",
+    "mecanica": "afirmação direta do texto",
+    "explicacao": {
+      "porque": "O texto afirma literalmente esse fato.",
+      "fundamento": "Trecho: é também o momento em que a antiga Polícia das Estradas recebeu a denominação que manteria por décadas: Polícia Rodoviária Federal.",
+      "pegadinha": "Nenhuma, é transcrição fiel do texto.",
+      "dica": "Fixe o ano de 1945 como marco da mudança de nome."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "hpr-176",
+    "tema": "hist-012",
+    "ref": "",
+    "enunciado": "A reorganização de 1945 ocorreu de forma totalmente independente de qualquer necessidade de ajustar a fiscalização rodoviária à expansão das rodovias federais.",
+    "gabarito": "E",
+    "mecanica": "negação de relação causal explícita",
+    "explicacao": {
+      "porque": "O texto associa a reorganização à necessidade de dar à fiscalização rodoviária uma estrutura mais compatível com a expansão das rodovias federais.",
+      "fundamento": "Trecho: a necessidade de dar à fiscalização rodoviária uma estrutura mais compatível com a expansão das rodovias federais.",
+      "pegadinha": "Nega uma motivação que o próprio texto apresenta como causa da reorganização.",
+      "dica": "Desconfie de enunciados que afirmam 'independência total' entre fatos relacionados no texto."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "hpr-177",
+    "tema": "hist-013",
+    "ref": "",
+    "enunciado": "Foi em 1945 que a instituição passou a se chamar Polícia Rodoviária Federal, deixando de ser denominada Polícia das Estradas.",
+    "gabarito": "C",
+    "mecanica": "afirmação direta do texto",
+    "explicacao": {
+      "porque": "O texto afirma exatamente essa mudança de nome em 1945.",
+      "fundamento": "Trecho: Foi em 1945 que a instituição deixou de ser chamada de Polícia das Estradas e passou a usar o nome que ainda hoje a identifica: Polícia Rodoviária Federal.",
+      "pegadinha": "Nenhuma, é transcrição fiel do texto.",
+      "dica": "Associe 1945 à troca de Polícia das Estradas para Polícia Rodoviária Federal."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "hpr-178",
+    "tema": "hist-013",
+    "ref": "",
+    "enunciado": "A nova denominação adotada em 1945 buscou diferenciar o órgão federal das polícias estaduais de trânsito e de outros órgãos de fiscalização de estradas estaduais ou municipais.",
+    "gabarito": "C",
+    "mecanica": "afirmação direta do texto",
+    "explicacao": {
+      "porque": "O texto afirma que a nova denominação buscava diferenciar o órgão federal de polícias estaduais e de outros órgãos de fiscalização estaduais ou municipais.",
+      "fundamento": "Trecho: diferenciando-o claramente de polícias estaduais de trânsito e de outros órgãos de fiscalização de estradas estaduais ou municipais.",
+      "pegadinha": "Nenhuma, é transcrição fiel do texto.",
+      "dica": "Lembre que a mudança de nome tinha função de diferenciação institucional."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "hpr-179",
+    "tema": "hist-013",
+    "ref": "",
+    "enunciado": "O nome Polícia Rodoviária Federal sofreu diversas alterações ao longo das décadas seguintes, acompanhando cada mudança de vinculação administrativa do órgão.",
+    "gabarito": "E",
+    "mecanica": "inversão do sentido do texto",
+    "explicacao": {
+      "porque": "O texto afirma o oposto: o nome se manteve estável nas décadas seguintes, mesmo diante de mudanças de vinculação administrativa e de competências.",
+      "fundamento": "Trecho: Esse nome se manteria estável nas décadas seguintes, mesmo com todas as mudanças de vinculação administrativa e de competências que a PRF passaria a ter.",
+      "pegadinha": "Inverte 'estabilidade do nome' em 'mudanças constantes do nome'.",
+      "dica": "Separe o que mudou (vinculação administrativa) do que permaneceu estável (o nome)."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "hpr-180",
+    "tema": "hist-013",
+    "ref": "",
+    "enunciado": "A mudança de nome ocorrida em 1945 não guardou qualquer relação com a reorganização do setor rodoviário federal daquele mesmo ano.",
+    "gabarito": "E",
+    "mecanica": "negação de relação explícita no texto",
+    "explicacao": {
+      "porque": "O texto afirma que a mudança de nome acompanhou a reorganização do setor rodoviário federal daquele ano, associando diretamente os dois eventos.",
+      "fundamento": "Trecho: A mudança de nome acompanhou a reorganização do setor rodoviário federal daquele ano.",
+      "pegadinha": "Nega uma relação de acompanhamento que o texto apresenta de forma explícita.",
+      "dica": "Cuidado com enunciados que desconectam dois eventos do mesmo ano tratados como relacionados no texto."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "hpr-181",
+    "tema": "hist-013",
+    "ref": "",
+    "enunciado": "A denominação adotada em 1945 buscou refletir a abrangência nacional que o órgão já tinha ou pretendia ter.",
+    "gabarito": "C",
+    "mecanica": "afirmação direta do texto",
+    "explicacao": {
+      "porque": "O texto afirma literalmente esse propósito da nova denominação.",
+      "fundamento": "Trecho: A nova denominação buscou refletir melhor a abrangência nacional que o órgão já tinha ou pretendia ter.",
+      "pegadinha": "Nenhuma, é transcrição fiel do texto.",
+      "dica": "Relacione o novo nome à ideia de abrangência nacional do órgão."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "hpr-182",
+    "tema": "hist-013",
+    "ref": "",
+    "enunciado": "Apesar das mudanças de vinculação administrativa e de competências da PRF, o nome da instituição permaneceu estável nas décadas seguintes à reorganização de 1945.",
+    "gabarito": "C",
+    "mecanica": "afirmação direta do texto",
+    "explicacao": {
+      "porque": "O texto afirma exatamente essa estabilidade do nome apesar das mudanças administrativas.",
+      "fundamento": "Trecho: Esse nome se manteria estável nas décadas seguintes, mesmo com todas as mudanças de vinculação administrativa e de competências que a PRF passaria a ter.",
+      "pegadinha": "Nenhuma, é transcrição fiel do texto.",
+      "dica": "Fixe a ideia de nome estável versus vinculação administrativa variável."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "hpr-183",
+    "tema": "hist-014",
+    "ref": "",
+    "enunciado": "O crescimento da malha rodoviária federal nas décadas seguintes a 1945 foi impulsionado por planos de integração nacional e pela crescente dependência do transporte rodoviário.",
+    "gabarito": "C",
+    "mecanica": "afirmação direta do texto",
+    "explicacao": {
+      "porque": "O texto atribui o crescimento da malha a planos de integração nacional e à crescente dependência do transporte rodoviário de cargas e passageiros.",
+      "fundamento": "Trecho: impulsionada por planos de integração nacional e pela crescente dependência do transporte rodoviário de cargas e passageiros.",
+      "pegadinha": "Nenhuma, é transcrição fiel do texto.",
+      "dica": "Associe o crescimento da malha a esses dois fatores citados no texto."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "hpr-184",
+    "tema": "hist-014",
+    "ref": "",
+    "enunciado": "A expansão da malha rodoviária federal não exigiu qualquer expansão correspondente da PRF, que manteve seu efetivo inalterado ao longo das décadas.",
+    "gabarito": "E",
+    "mecanica": "negação de relação causal explícita",
+    "explicacao": {
+      "porque": "O texto afirma que o crescimento da malha exigiu a expansão proporcional da PRF, com mais agentes, mais unidades e presença mais distribuída.",
+      "fundamento": "Trecho: Esse crescimento da malha de estradas exigiu, naturalmente, a expansão proporcional da PRF: mais agentes, mais unidades e uma presença cada vez mais distribuída pelo país.",
+      "pegadinha": "Nega a relação de causa e efeito entre crescimento da malha e expansão da PRF que o texto estabelece.",
+      "dica": "Desconfie de enunciados que afirmam estagnação onde o texto descreve expansão."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "hpr-185",
+    "tema": "hist-014",
+    "ref": "",
+    "enunciado": "Nos primeiros anos, a PRF concentrava sua atuação principalmente nas rodovias do eixo Rio–São Paulo, ampliando posteriormente sua presença a outras regiões do país.",
+    "gabarito": "C",
+    "mecanica": "afirmação direta do texto",
+    "explicacao": {
+      "porque": "O texto afirma que a instituição deixou de se concentrar apenas nas rodovias do eixo Rio-São Paulo dos primeiros anos, o que implica que antes era ali que se concentrava.",
+      "fundamento": "Trecho: deixando de se concentrar apenas nas rodovias do eixo Rio–São Paulo dos primeiros anos.",
+      "pegadinha": "Nenhuma, decorre diretamente do texto.",
+      "dica": "Note a expressão 'deixando de se concentrar' como indício da situação anterior."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "hpr-186",
+    "tema": "hist-014",
+    "ref": "",
+    "enunciado": "A expansão da malha rodoviária federal e a expansão da PRF ocorreram de forma totalmente independente, sem qualquer relação de causa entre uma e outra.",
+    "gabarito": "E",
+    "mecanica": "negação de relação causal explícita",
+    "explicacao": {
+      "porque": "O texto afirma que a expansão da malha e a expansão da PRF caminharam juntas, uma puxando a necessidade da outra.",
+      "fundamento": "Trecho: A expansão da malha e a expansão da PRF caminharam juntas, uma puxando a necessidade da outra.",
+      "pegadinha": "Nega a relação de interdependência que o texto estabelece entre os dois processos.",
+      "dica": "Fique atento a enunciados que negam relações de causa descritas de forma explícita no texto."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "hpr-187",
+    "tema": "hist-014",
+    "ref": "",
+    "enunciado": "O texto afirma que o transporte rodoviário de cargas e passageiros se tornou cada vez menos relevante nas décadas posteriores a 1945.",
+    "gabarito": "E",
+    "mecanica": "inversão do sentido do texto",
+    "explicacao": {
+      "porque": "O texto afirma o oposto: houve crescente dependência do transporte rodoviário de cargas e passageiros, e não diminuição de sua relevância.",
+      "fundamento": "Trecho: pela crescente dependência do transporte rodoviário de cargas e passageiros.",
+      "pegadinha": "Inverte 'crescente dependência' em 'relevância decrescente'.",
+      "dica": "Confirme se o enunciado inverte um adjetivo-chave do texto, como 'crescente'."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "hpr-188",
+    "tema": "hist-014",
+    "ref": "",
+    "enunciado": "A crescente presença da PRF pelo país, com mais agentes e unidades, acompanhou o crescimento da malha rodoviária federal.",
+    "gabarito": "C",
+    "mecanica": "afirmação direta do texto",
+    "explicacao": {
+      "porque": "O texto relaciona diretamente a expansão da malha rodoviária ao aumento de agentes, unidades e presença da PRF pelo país.",
+      "fundamento": "Trecho: exigiu, naturalmente, a expansão proporcional da PRF: mais agentes, mais unidades e uma presença cada vez mais distribuída pelo país.",
+      "pegadinha": "Nenhuma, é transcrição fiel do texto.",
+      "dica": "Associe crescimento da malha a mais agentes, unidades e presença territorial."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "hpr-189",
+    "tema": "hist-015",
+    "ref": "",
+    "enunciado": "A PRF passou a estruturar sua presença em postos de fiscalização ao longo das rodovias e em delegacias regionais, organizando o atendimento e o policiamento de forma descentralizada.",
+    "gabarito": "C",
+    "mecanica": "afirmação direta do texto",
+    "explicacao": {
+      "porque": "O texto afirma exatamente essa estruturação descentralizada em postos e delegacias regionais.",
+      "fundamento": "Trecho: a PRF passou a estruturar sua presença em postos de fiscalização ao longo das rodovias e em delegacias regionais, organizando o atendimento e o policiamento de forma descentralizada.",
+      "pegadinha": "Nenhuma, é transcrição fiel do texto.",
+      "dica": "Associe postos e delegacias regionais à ideia de descentralização."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "hpr-190",
+    "tema": "hist-015",
+    "ref": "",
+    "enunciado": "A estruturação em postos de fiscalização e delegacias regionais permitiu que a instituição continuasse dependendo de poucos agentes concentrados em poucas rotas.",
+    "gabarito": "E",
+    "mecanica": "inversão do sentido do texto",
+    "explicacao": {
+      "porque": "O texto afirma o oposto: essa estrutura permitiu que a instituição deixasse de depender de poucos agentes concentrados em poucas rotas.",
+      "fundamento": "Trecho: Essa estrutura regional permitiu que a instituição deixasse de depender de poucos agentes concentrados em poucas rotas.",
+      "pegadinha": "Inverte 'deixar de depender' em 'continuar dependendo'.",
+      "dica": "Repare em negações sutis que trocam o sentido de uma mudança descrita no texto."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "hpr-191",
+    "tema": "hist-015",
+    "ref": "",
+    "enunciado": "O modelo de postos e delegacias espalhados pelo território, ainda que com ajustes, continua estruturando a presença da PRF atualmente.",
+    "gabarito": "C",
+    "mecanica": "afirmação direta do texto",
+    "explicacao": {
+      "porque": "O texto afirma literalmente que é esse modelo, com ajustes, que ainda estrutura a presença da PRF hoje.",
+      "fundamento": "Trecho: É esse modelo de postos e delegacias espalhados pelo território que, com ajustes, ainda estrutura a presença da PRF hoje.",
+      "pegadinha": "Nenhuma, é transcrição fiel do texto.",
+      "dica": "Fixe a ideia de continuidade do modelo até os dias atuais, com ajustes."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "hpr-192",
+    "tema": "hist-015",
+    "ref": "",
+    "enunciado": "A organização regional da PRF em postos e delegacias teve como efeito afastar o atendimento ao cidadão dos trechos efetivamente fiscalizados.",
+    "gabarito": "E",
+    "mecanica": "inversão do sentido do texto",
+    "explicacao": {
+      "porque": "O texto afirma o oposto: a estrutura regional aproximou o atendimento ao cidadão e a resposta a ocorrências dos trechos efetivamente fiscalizados.",
+      "fundamento": "Trecho: aproximando o atendimento ao cidadão e a resposta a ocorrências dos trechos efetivamente fiscalizados.",
+      "pegadinha": "Inverte 'aproximar' em 'afastar', trocando o efeito descrito no texto.",
+      "dica": "Atenção a antônimos inseridos no lugar de verbos-chave do texto."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "hpr-193",
+    "tema": "hist-015",
+    "ref": "",
+    "enunciado": "A descentralização por meio de postos e delegacias regionais possibilitou cobertura mais constante das rodovias federais em diferentes estados.",
+    "gabarito": "C",
+    "mecanica": "afirmação direta do texto",
+    "explicacao": {
+      "porque": "O texto afirma exatamente essa consequência da descentralização.",
+      "fundamento": "Trecho: passasse a ter cobertura mais constante das rodovias federais em diferentes estados.",
+      "pegadinha": "Nenhuma, é transcrição fiel do texto.",
+      "dica": "Associe descentralização a cobertura mais constante em diferentes estados."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "hpr-194",
+    "tema": "hist-015",
+    "ref": "",
+    "enunciado": "Segundo o texto, a estrutura de postos e delegacias regionais da PRF surgiu antes do crescimento da malha rodoviária federal, sem relação com esse crescimento.",
+    "gabarito": "E",
+    "mecanica": "inversão da relação de causa",
+    "explicacao": {
+      "porque": "O texto apresenta a estruturação em postos e delegacias como consequência do crescimento da malha rodoviária federal, e não como algo anterior e sem relação com ele.",
+      "fundamento": "Trecho: Com o crescimento da malha rodoviária federal, a PRF passou a estruturar sua presença em postos de fiscalização ao longo das rodovias e em delegacias regionais.",
+      "pegadinha": "Inverte a ordem e a relação de causa entre crescimento da malha e estruturação regional.",
+      "dica": "Observe conectivos como 'com o crescimento de' que indicam causa precedente."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "hpr-195",
+    "tema": "hist-016",
+    "ref": "",
+    "enunciado": "A Constituição Federal de 1988 foi o primeiro texto constitucional brasileiro a tratar expressamente da segurança pública como sistema, elencando os órgãos que o compõem no caput do art. 144, entre eles a polícia rodoviária federal.",
+    "gabarito": "C",
+    "mecanica": "literalidade",
+    "explicacao": {
+      "porque": "O enunciado reproduz literalmente a afirmação do texto de referência.",
+      "fundamento": "CF/1988, art. 144, caput.",
+      "pegadinha": "Nenhuma; é cobrança direta do texto.",
+      "dica": "Memorize que o art. 144, caput, é a base constitucional que lista os órgãos de segurança pública, entre eles a PRF."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "hpr-196",
+    "tema": "hist-016",
+    "ref": "",
+    "enunciado": "Antes da Constituição de 1988, a Polícia Rodoviária Federal não existia como instituição, tendo sido criada apenas com a promulgação da nova Carta.",
+    "gabarito": "E",
+    "mecanica": "inversão temporal",
+    "explicacao": {
+      "porque": "O texto afirma que a instituição já existia antes de 1988, por força de decretos e leis infraconstitucionais, apenas sem o status constitucional explícito.",
+      "fundamento": "Trecho: 'Antes de 1988, a instituição existia por força de decretos e leis infraconstitucionais'.",
+      "pegadinha": "Trocar 'já existia, mas sem status constitucional' por 'não existia'.",
+      "dica": "Atenção a enunciados que confundem existência da instituição com sua constitucionalização."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "hpr-197",
+    "tema": "hist-016",
+    "ref": "",
+    "enunciado": "A constitucionalização da PRF elevou o patamar normativo da instituição e conferiu-lhe maior estabilidade institucional.",
+    "gabarito": "C",
+    "mecanica": "literalidade",
+    "explicacao": {
+      "porque": "É exatamente o que o texto afirma sobre o efeito da constitucionalização.",
+      "fundamento": "Trecho: 'Essa constitucionalização elevou o patamar normativo da PRF, deu-lhe maior estabilidade institucional'.",
+      "pegadinha": "Nenhuma; é cobrança direta do texto.",
+      "dica": "Associe 'constitucionalização' a 'elevação de patamar normativo' e 'estabilidade institucional'."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "hpr-198",
+    "tema": "hist-016",
+    "ref": "",
+    "enunciado": "Segundo o texto, a polícia rodoviária federal é mencionada no § 2º do art. 144 da CF/1988, e não no caput do referido artigo.",
+    "gabarito": "E",
+    "mecanica": "troca de localização normativa",
+    "explicacao": {
+      "porque": "O texto afirma que os órgãos de segurança pública, entre eles a PRF, estão elencados no caput do art. 144, não em outro dispositivo.",
+      "fundamento": "Trecho: 'elencando os órgãos que o compõem no caput do art. 144, entre eles a polícia rodoviária federal'.",
+      "pegadinha": "Trocar 'caput' por outro parágrafo do mesmo artigo.",
+      "dica": "Fique atento à diferença entre o caput (que lista os órgãos) e os parágrafos (que detalham competências)."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "hpr-199",
+    "tema": "hist-016",
+    "ref": "",
+    "enunciado": "Leis e decretos posteriores à Constituição de 1988 se basearam na constitucionalização da PRF para detalhar suas competências específicas.",
+    "gabarito": "C",
+    "mecanica": "literalidade",
+    "explicacao": {
+      "porque": "O texto afirma que a constitucionalização serviu de base para normas posteriores que detalhariam as competências da PRF.",
+      "fundamento": "Trecho: 'serviu de base para as leis e decretos posteriores que detalhariam suas competências específicas'.",
+      "pegadinha": "Nenhuma; é cobrança direta do texto.",
+      "dica": "Entenda a lógica cronológica: primeiro a constitucionalização (1988), depois o detalhamento infraconstitucional."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "hpr-200",
+    "tema": "hist-016",
+    "ref": "",
+    "enunciado": "Antes de 1988, a Polícia Rodoviária Federal já era prevista expressamente como órgão de segurança pública no texto da Constituição então vigente.",
+    "gabarito": "E",
+    "mecanica": "contradição de status normativo",
+    "explicacao": {
+      "porque": "O texto afirma que, antes de 1988, a instituição existia por decretos e leis infraconstitucionais, sem o status explícito de órgão de segurança pública previsto na própria Constituição.",
+      "fundamento": "Trecho: 'mas sem esse status explícito de órgão de segurança pública previsto na própria Constituição'.",
+      "pegadinha": "Inverter a relação entre existência infraconstitucional e previsão constitucional expressa.",
+      "dica": "O ponto central da ficha é que a previsão constitucional expressa só veio com a CF/1988."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "hpr-201",
+    "tema": "hist-017",
+    "ref": "",
+    "enunciado": "O art. 144, § 2º, da Constituição Federal de 1988 define a missão constitucional da Polícia Rodoviária Federal como o patrulhamento ostensivo das rodovias federais.",
+    "gabarito": "C",
+    "mecanica": "literalidade",
+    "explicacao": {
+      "porque": "É a reprodução literal do comando constitucional citado no texto.",
+      "fundamento": "CF/1988, art. 144, § 2º.",
+      "pegadinha": "Nenhuma; é cobrança direta do texto.",
+      "dica": "Fixe a literalidade do § 2º: patrulhamento ostensivo + rodovias federais."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "hpr-202",
+    "tema": "hist-017",
+    "ref": "",
+    "enunciado": "O art. 144, § 2º, da CF/1988 atribui à PRF o patrulhamento ostensivo de todas as rodovias do país, sejam elas federais, estaduais ou municipais.",
+    "gabarito": "E",
+    "mecanica": "ampliação indevida de competência",
+    "explicacao": {
+      "porque": "O texto restringe a competência territorial da PRF às rodovias federais, não a todas as rodovias do país.",
+      "fundamento": "Trecho: 'o âmbito de sua competência territorial (as rodovias federais)'.",
+      "pegadinha": "Ampliar 'rodovias federais' para 'todas as rodovias'.",
+      "dica": "Sempre verifique se o enunciado restringe corretamente a competência às rodovias federais."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "hpr-203",
+    "tema": "hist-017",
+    "ref": "",
+    "enunciado": "O dispositivo do art. 144, § 2º, fixa tanto a natureza do órgão quanto o âmbito de sua competência territorial.",
+    "gabarito": "C",
+    "mecanica": "literalidade",
+    "explicacao": {
+      "porque": "O texto afirma expressamente que o dispositivo fixa esses dois elementos.",
+      "fundamento": "Trecho: 'fixa tanto a natureza do órgão (patrulhamento ostensivo) quanto o âmbito de sua competência territorial (as rodovias federais)'.",
+      "pegadinha": "Nenhuma; é cobrança direta do texto.",
+      "dica": "Memorize os dois elementos fixados pelo § 2º: natureza do órgão e competência territorial."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "hpr-204",
+    "tema": "hist-017",
+    "ref": "",
+    "enunciado": "O Decreto nº 1.655/1995 e o Código de Trânsito Brasileiro são normas anteriores à Constituição de 1988 e serviram de base para a redação do art. 144, § 2º.",
+    "gabarito": "E",
+    "mecanica": "inversão cronológica",
+    "explicacao": {
+      "porque": "O texto afirma o contrário: é a partir do comando constitucional que essas normas posteriores detalham as competências da PRF.",
+      "fundamento": "Trecho: 'É a partir desse comando constitucional que leis e decretos posteriores, como o Decreto nº 1.655/1995 e o próprio Código de Trânsito Brasileiro, detalham as competências específicas'.",
+      "pegadinha": "Inverter a ordem cronológica entre a norma constitucional (1988) e as normas infraconstitucionais citadas (posteriores).",
+      "dica": "Lembre-se: a Constituição é de 1988; o decreto e o CTB são posteriores e detalham o que ela estabeleceu."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "hpr-205",
+    "tema": "hist-017",
+    "ref": "",
+    "enunciado": "O comando constitucional do art. 144, § 2º, serve de fundamento para que leis e decretos posteriores detalhem as competências específicas exercidas pela PRF no dia a dia.",
+    "gabarito": "C",
+    "mecanica": "literalidade",
+    "explicacao": {
+      "porque": "É a reprodução da relação de fundamento descrita no texto entre a norma constitucional e as normas infraconstitucionais.",
+      "fundamento": "Trecho: 'É a partir desse comando constitucional que leis e decretos posteriores (...) detalham as competências específicas exercidas no dia a dia da instituição'.",
+      "pegadinha": "Nenhuma; é cobrança direta do texto.",
+      "dica": "Associe o § 2º à ideia de 'fundamento maior da atuação da PRF'."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "hpr-206",
+    "tema": "hist-017",
+    "ref": "",
+    "enunciado": "Segundo o texto, a missão constitucional da PRF prevista no art. 144, § 2º, é raramente cobrada de forma literal em provas, exigindo quase sempre interpretação extensiva.",
+    "gabarito": "E",
+    "mecanica": "inversão de informação",
+    "explicacao": {
+      "porque": "O texto afirma o oposto: o dispositivo é frequentemente cobrado de forma literal nas provas.",
+      "fundamento": "Trecho: 'é frequentemente cobrado de forma literal nas provas'.",
+      "pegadinha": "Trocar 'frequentemente cobrado de forma literal' por 'raramente cobrado de forma literal'.",
+      "dica": "Fique atento a enunciados que invertem a frequência com que um dispositivo costuma ser cobrado em prova."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "hpr-207",
+    "tema": "hist-018",
+    "ref": "",
+    "enunciado": "A PRF passou a integrar formalmente a estrutura do Ministério da Justiça no início da década de 1990, após a Lei nº 8.028/1990 reorganizar a administração federal.",
+    "gabarito": "C",
+    "mecanica": "literalidade",
+    "explicacao": {
+      "porque": "É a reprodução literal da informação do texto sobre a vinculação ministerial da PRF.",
+      "fundamento": "Lei nº 8.028/1990.",
+      "pegadinha": "Nenhuma; é cobrança direta do texto.",
+      "dica": "Associe a vinculação da PRF ao Ministério da Justiça ao início dos anos 1990 e à Lei nº 8.028/1990."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "hpr-208",
+    "tema": "hist-018",
+    "ref": "",
+    "enunciado": "Segundo o texto, foi o Decreto nº 11, de 1991, que reorganizou a administração federal, cabendo à Lei nº 8.028/1990 apenas detalhar essa nova estrutura organizacional.",
+    "gabarito": "E",
+    "mecanica": "inversão de papéis normativos",
+    "explicacao": {
+      "porque": "O texto afirma o contrário: a Lei nº 8.028/1990 reorganizou a administração federal, e o Decreto nº 11/1991 detalhou essa nova estrutura.",
+      "fundamento": "Trecho: 'após a Lei nº 8.028/1990 reorganizar a administração federal e o Decreto nº 11, de 1991, detalhar essa nova estrutura organizacional'.",
+      "pegadinha": "Trocar os papéis da lei e do decreto: a lei reorganiza, o decreto detalha, e não o inverso.",
+      "dica": "Fixe a dupla normativa correta: Lei nº 8.028/1990 (reorganiza) + Decreto nº 11/1991 (detalha)."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "hpr-209",
+    "tema": "hist-018",
+    "ref": "",
+    "enunciado": "Antes da edição da Lei nº 8.028/1990, a Polícia Rodoviária Federal ainda não existia nem exercia qualquer função.",
+    "gabarito": "E",
+    "mecanica": "contradição de existência prévia",
+    "explicacao": {
+      "porque": "O texto afirma que o órgão já existia e exercia suas funções antes dessa lei, apenas sem a vinculação ministerial expressamente definida nos novos termos.",
+      "fundamento": "Trecho: 'Antes disso, o órgão já existia e exercia suas funções, mas sem essa vinculação ministerial expressamente definida'.",
+      "pegadinha": "Trocar 'já existia e funcionava' por 'não existia'.",
+      "dica": "Separe a existência da instituição da formalização de sua vinculação ministerial."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "hpr-210",
+    "tema": "hist-018",
+    "ref": "",
+    "enunciado": "A vinculação da PRF ao Ministério da Justiça, hoje Ministério da Justiça e Segurança Pública, é um dos pontos de organização administrativa mais cobrados em prova.",
+    "gabarito": "C",
+    "mecanica": "literalidade",
+    "explicacao": {
+      "porque": "É a reprodução literal da afirmação do texto sobre a relevância desse tema em prova.",
+      "fundamento": "Trecho: 'é um dos pontos de organização administrativa mais cobrados em prova'.",
+      "pegadinha": "Nenhuma; é cobrança direta do texto.",
+      "dica": "Lembre-se do nome atual do ministério: Ministério da Justiça e Segurança Pública."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "hpr-211",
+    "tema": "hist-018",
+    "ref": "",
+    "enunciado": "Segundo o texto, a PRF assumiu, nessa estrutura organizacional, a natureza de secretaria vinculada ao Ministério da Justiça, e não de departamento.",
+    "gabarito": "E",
+    "mecanica": "troca de categoria organizacional",
+    "explicacao": {
+      "porque": "O texto afirma que a PRF assumiu natureza de departamento nessa estrutura, e não de secretaria.",
+      "fundamento": "Trecho: 'junto com a natureza de departamento que a PRF assumiu nessa estrutura'.",
+      "pegadinha": "Trocar 'departamento' por 'secretaria'.",
+      "dica": "Memorize a natureza de 'departamento' como a categoria organizacional cobrada em prova."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "hpr-212",
+    "tema": "hist-018",
+    "ref": "",
+    "enunciado": "A vinculação da PRF ao Ministério da Justiça nos termos que passaram a valer a partir da reorganização administrativa só se tornou expressa com a Lei nº 8.028/1990 e o Decreto nº 11/1991.",
+    "gabarito": "C",
+    "mecanica": "literalidade",
+    "explicacao": {
+      "porque": "O texto confirma que essa vinculação, nos termos atuais, passou a valer a partir dessas normas do início dos anos 1990.",
+      "fundamento": "Trecho: 'sem essa vinculação ministerial expressamente definida nos termos que passaram a valer a partir de então'.",
+      "pegadinha": "Nenhuma; é cobrança direta do texto.",
+      "dica": "Associe 'termos que passaram a valer a partir de então' à reorganização promovida pela Lei nº 8.028/1990 e pelo Decreto nº 11/1991."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "hpr-213",
+    "tema": "hist-019",
+    "ref": "",
+    "enunciado": "O Decreto nº 1.655, de 1995, detalha as competências da PRF no âmbito das rodovias federais a partir do comando constitucional do art. 144, § 2º.",
+    "gabarito": "C",
+    "mecanica": "literalidade",
+    "explicacao": {
+      "porque": "É a reprodução literal da função do decreto descrita no texto.",
+      "fundamento": "Decreto nº 1.655/1995.",
+      "pegadinha": "Nenhuma; é cobrança direta do texto.",
+      "dica": "Associe o Decreto nº 1.655/1995 ao detalhamento das competências a partir do art. 144, § 2º."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "hpr-214",
+    "tema": "hist-019",
+    "ref": "",
+    "enunciado": "O Decreto nº 1.655/1995 não inclui, entre as atribuições da PRF, a prestação de socorro a vítimas de acidentes nas rodovias federais.",
+    "gabarito": "E",
+    "mecanica": "omissão indevida",
+    "explicacao": {
+      "porque": "O texto lista expressamente essa atribuição entre as especificadas no decreto.",
+      "fundamento": "Trecho: 'prestar socorro a vítimas de acidentes'.",
+      "pegadinha": "Negar uma atribuição expressamente citada no texto como integrante do decreto.",
+      "dica": "Decore as quatro atribuições citadas: cumprir a legislação de trânsito, policiamento ostensivo, socorro a vítimas e apuração de infrações."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "hpr-215",
+    "tema": "hist-019",
+    "ref": "",
+    "enunciado": "O Decreto nº 1.655/1995 restringe-se a apurar infrações de trânsito nas rodovias federais, não tratando da apuração de infrações penais.",
+    "gabarito": "E",
+    "mecanica": "omissão indevida",
+    "explicacao": {
+      "porque": "O texto afirma que o decreto também trata da apuração de infrações penais, além das de trânsito.",
+      "fundamento": "Trecho: 'apurar infrações penais e de trânsito nessas vias'.",
+      "pegadinha": "Omitir a competência de apuração de infrações penais, restringindo-a apenas às de trânsito.",
+      "dica": "Atenção às listas de competências: verifique se o enunciado omite ou troca algum item citado no texto."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "hpr-216",
+    "tema": "hist-019",
+    "ref": "",
+    "enunciado": "O Decreto nº 1.655/1995 funciona, na prática, como um detalhamento regulamentar da missão constitucional prevista no art. 144, § 2º.",
+    "gabarito": "C",
+    "mecanica": "literalidade",
+    "explicacao": {
+      "porque": "É a reprodução literal da conclusão do texto sobre a função prática do decreto.",
+      "fundamento": "Trecho: 'Esse decreto funciona, na prática, como um detalhamento regulamentar da missão constitucional prevista no art. 144, § 2º'.",
+      "pegadinha": "Nenhuma; é cobrança direta do texto.",
+      "dica": "Fixe a relação hierárquica: Constituição (missão) → Decreto nº 1.655/1995 (detalhamento regulamentar)."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "hpr-217",
+    "tema": "hist-019",
+    "ref": "",
+    "enunciado": "O Decreto nº 1.655/1995 é anterior à Constituição Federal de 1988, tendo servido de base para a elaboração do art. 144, § 2º.",
+    "gabarito": "E",
+    "mecanica": "inversão cronológica",
+    "explicacao": {
+      "porque": "O decreto é de 1995, portanto posterior à CF/1988, e é ele que decorre do comando constitucional, e não o contrário.",
+      "fundamento": "Trecho: 'O Decreto nº 1.655, de 1995 (...) detalhando as competências do órgão (...) a partir do comando constitucional do art. 144, § 2º'.",
+      "pegadinha": "Inverter a ordem cronológica entre a Constituição (1988) e o decreto (1995).",
+      "dica": "Sempre confira as datas: a Constituição é de 1988; o decreto citado é de 1995."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "hpr-218",
+    "tema": "hist-019",
+    "ref": "",
+    "enunciado": "O policiamento ostensivo é uma das atribuições especificadas no Decreto nº 1.655/1995 para a PRF nas rodovias federais.",
+    "gabarito": "C",
+    "mecanica": "literalidade",
+    "explicacao": {
+      "porque": "O texto cita expressamente essa atribuição entre as especificadas pelo decreto.",
+      "fundamento": "Trecho: 'realizar o policiamento ostensivo'.",
+      "pegadinha": "Nenhuma; é cobrança direta do texto.",
+      "dica": "Relembre que o policiamento ostensivo integra as atribuições detalhadas pelo Decreto nº 1.655/1995."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "hpr-219",
+    "tema": "hist-020",
+    "ref": "",
+    "enunciado": "A Lei nº 9.503, de 1997, instituiu o Código de Trânsito Brasileiro e trouxe, em seu art. 20, uma lista específica das competências da Polícia Rodoviária Federal.",
+    "gabarito": "C",
+    "mecanica": "literalidade",
+    "explicacao": {
+      "porque": "É a reprodução literal da informação do texto sobre a Lei nº 9.503/1997 e o art. 20 do CTB.",
+      "fundamento": "Lei nº 9.503/1997 (CTB), art. 20.",
+      "pegadinha": "Nenhuma; é cobrança direta do texto.",
+      "dica": "Associe a Lei nº 9.503/1997 ao CTB e ao art. 20, que lista as competências da PRF."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "hpr-220",
+    "tema": "hist-020",
+    "ref": "",
+    "enunciado": "O Código de Trânsito Brasileiro substituiu integralmente o Decreto nº 1.655/1995, que deixou de produzir efeitos a partir de 1997.",
+    "gabarito": "E",
+    "mecanica": "contradição de vigência normativa",
+    "explicacao": {
+      "porque": "O texto afirma expressamente que o CTB não substituiu esse decreto, apenas reforçou e atualizou boa parte das competências já atribuídas à PRF.",
+      "fundamento": "Trecho: 'não substituiu esse decreto, mas reforçou e atualizou, em nível de lei ordinária, boa parte das competências de trânsito já atribuídas à PRF'.",
+      "pegadinha": "Trocar 'não substituiu, mas reforçou e atualizou' por 'substituiu integralmente'.",
+      "dica": "Memorize: o CTB não revoga o Decreto nº 1.655/1995; ele reforça e atualiza competências em nível de lei ordinária."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "hpr-221",
+    "tema": "hist-020",
+    "ref": "",
+    "enunciado": "Entre as competências listadas no art. 20 do CTB está a fiscalização do excesso de peso e das condições de segurança dos veículos.",
+    "gabarito": "C",
+    "mecanica": "literalidade",
+    "explicacao": {
+      "porque": "O texto cita expressamente essa competência entre as atribuídas à PRF pelo art. 20 do CTB.",
+      "fundamento": "Trecho: 'fiscalizar o excesso de peso e as condições de segurança dos veículos'.",
+      "pegadinha": "Nenhuma; é cobrança direta do texto.",
+      "dica": "Decore as competências do art. 20 citadas no texto: cumprir a legislação de trânsito, aplicar e arrecadar multas, fiscalizar excesso de peso e condições de segurança dos veículos."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "hpr-222",
+    "tema": "hist-020",
+    "ref": "",
+    "enunciado": "O Código de Trânsito Brasileiro foi editado antes do Decreto nº 1.655/1995, tendo servido de base para a elaboração desse decreto.",
+    "gabarito": "E",
+    "mecanica": "inversão cronológica",
+    "explicacao": {
+      "porque": "O texto afirma que o CTB foi editado quase dois anos depois do Decreto nº 1.655/1995, e não antes dele.",
+      "fundamento": "Trecho: 'O CTB, editado quase dois anos depois do Decreto nº 1.655/1995'.",
+      "pegadinha": "Inverter a ordem cronológica entre o decreto de 1995 e a lei de 1997.",
+      "dica": "Confira sempre as datas: Decreto nº 1.655/1995 é anterior à Lei nº 9.503/1997 (CTB)."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "hpr-223",
+    "tema": "hist-020",
+    "ref": "",
+    "enunciado": "O CTB tornou-se a referência mais usada no dia a dia da fiscalização rodoviária, reforçando e atualizando, em nível de lei ordinária, competências já atribuídas à PRF.",
+    "gabarito": "C",
+    "mecanica": "literalidade",
+    "explicacao": {
+      "porque": "É a reprodução literal da conclusão do texto sobre o papel do CTB no cotidiano da fiscalização.",
+      "fundamento": "Trecho: 'tornando-se a referência mais usada no dia a dia da fiscalização rodoviária'.",
+      "pegadinha": "Nenhuma; é cobrança direta do texto.",
+      "dica": "Associe o CTB à ideia de 'referência mais usada no dia a dia', mesmo coexistindo com o Decreto nº 1.655/1995."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "hpr-224",
+    "tema": "hist-020",
+    "ref": "",
+    "enunciado": "Entre as competências do art. 20 do CTB não se inclui a aplicação e arrecadação de multas, atribuição exercida exclusivamente por outros órgãos de trânsito.",
+    "gabarito": "E",
+    "mecanica": "omissão indevida",
+    "explicacao": {
+      "porque": "O texto cita expressamente 'aplicar e arrecadar multas' como uma das competências da PRF listadas no art. 20 do CTB.",
+      "fundamento": "Trecho: 'aplicar e arrecadar multas'.",
+      "pegadinha": "Negar uma competência expressamente citada no texto, atribuindo-a a outros órgãos.",
+      "dica": "Confira sempre se o enunciado nega uma competência que o texto atribui diretamente à PRF."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "hpr-225",
+    "tema": "hist-021",
+    "ref": "",
+    "enunciado": "A Lei nº 9.654, de 1998, criou formalmente a carreira de Policial Rodoviário Federal, transformando os então cerca de dez mil cargos de Patrulheiro Rodoviário Federal em cargos de Policial Rodoviário Federal.",
+    "gabarito": "C",
+    "mecanica": "reprodução de fato central",
+    "explicacao": {
+      "porque": "O item reproduz exatamente o que o texto afirma sobre a Lei nº 9.654/1998.",
+      "fundamento": "Lei nº 9.654/1998 transformou os cargos de Patrulheiro Rodoviário Federal em Policial Rodoviário Federal.",
+      "pegadinha": "Nenhuma: afirmação direta do texto, sem alteração de dados.",
+      "dica": "Memorize o número da lei (9.654/1998) e o nome anterior do cargo (Patrulheiro)."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "hpr-226",
+    "tema": "hist-021",
+    "ref": "",
+    "enunciado": "De acordo com o texto, a Lei nº 9.654, que criou a carreira de Policial Rodoviário Federal, é de 1988.",
+    "gabarito": "E",
+    "mecanica": "troca de data",
+    "explicacao": {
+      "porque": "O texto é expresso ao datar a lei de 1998, e não de 1988.",
+      "fundamento": "A Lei nº 9.654, de 1998, criou formalmente a carreira de Policial Rodoviário Federal.",
+      "pegadinha": "Troca sutil do ano (1988 por 1998), número muito próximo ao correto.",
+      "dica": "Em datas de leis, confira dígito a dígito antes de marcar certo."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "hpr-227",
+    "tema": "hist-021",
+    "ref": "",
+    "enunciado": "O texto afirma que a referida lei transformou cerca de dez mil cargos de Patrulheiro Rodoviário Federal em cargos de Policial Rodoviário Federal.",
+    "gabarito": "C",
+    "mecanica": "reprodução de dado numérico",
+    "explicacao": {
+      "porque": "O quantitativo de cerca de dez mil cargos está expressamente citado no texto.",
+      "fundamento": "Transformando os então cerca de dez mil cargos de Patrulheiro Rodoviário Federal em cargos de Policial Rodoviário Federal.",
+      "pegadinha": "Nenhuma: dado numérico reproduzido sem alteração.",
+      "dica": "Associe o número aproximado (dez mil) ao momento da transformação do cargo."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "hpr-228",
+    "tema": "hist-021",
+    "ref": "",
+    "enunciado": "Segundo o texto, a Lei nº 9.654/1998 organizou a carreira de Policial Rodoviário Federal, em sua redação original, em classes como Delegado, Escrivão e Perito.",
+    "gabarito": "E",
+    "mecanica": "substituição de nomes",
+    "explicacao": {
+      "porque": "O texto cita como classes originais Inspetor, Agente Especial e Agente, não Delegado, Escrivão e Perito.",
+      "fundamento": "Essa lei organizou a carreira em classes (como Inspetor, Agente Especial e Agente, nas redações originais).",
+      "pegadinha": "Substituição das classes corretas por cargos de outras carreiras policiais, que soam plausíveis.",
+      "dica": "Não transfira denominações de outras carreiras (Polícia Civil/Federal) para a estrutura da PRF."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "hpr-229",
+    "tema": "hist-021",
+    "ref": "",
+    "enunciado": "O texto indica que a Lei nº 9.654/1998 aproximou o tratamento dado ao cargo de Policial Rodoviário Federal ao de outras carreiras policiais federais, superando a antiga denominação de \"patrulheiro\".",
+    "gabarito": "C",
+    "mecanica": "reprodução de fato central",
+    "explicacao": {
+      "porque": "O item repete a ideia central do texto sobre a aproximação com outras carreiras policiais e a superação do termo \"patrulheiro\".",
+      "fundamento": "Deu ao cargo um tratamento mais próximo ao de outras carreiras policiais federais, superando a antiga denominação de \"patrulheiro\".",
+      "pegadinha": "Nenhuma: afirmação fiel ao texto.",
+      "dica": "Guarde a ideia de que \"patrulheiro\" soava mais administrativo do que policial."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "hpr-230",
+    "tema": "hist-021",
+    "ref": "",
+    "enunciado": "O texto afirma que o marco legal de 1998 costuma ser cobrado como o início formal da instituição Polícia Rodoviária Federal, e não da carreira policial.",
+    "gabarito": "E",
+    "mecanica": "distorção de interpretação",
+    "explicacao": {
+      "porque": "O texto associa o marco de 1998 ao início formal da carreira policial, não da instituição em si.",
+      "fundamento": "É esse marco legal, de 1998, que costuma ser cobrado como o início formal da carreira policial tal como ela é referida atualmente.",
+      "pegadinha": "Troca do objeto do marco histórico: de \"carreira policial\" para \"instituição\".",
+      "dica": "Releia com atenção o que o texto diz ser o início formal: a carreira, não o órgão."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "hpr-231",
+    "tema": "hist-022",
+    "ref": "",
+    "enunciado": "Desde a criação da carreira pela Lei nº 9.654/1998, o cargo de Policial Rodoviário Federal passou por alterações que elevaram a exigência de escolaridade de nível intermediário para nível superior.",
+    "gabarito": "C",
+    "mecanica": "reprodução de fato central",
+    "explicacao": {
+      "porque": "O texto afirma exatamente essa mudança na exigência de escolaridade.",
+      "fundamento": "Alterações posteriores na legislação elevaram o requisito de ingresso de nível intermediário para nível superior.",
+      "pegadinha": "Nenhuma: reprodução fiel do texto.",
+      "dica": "Fixe o sentido da mudança: de nível intermediário para nível superior."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "hpr-232",
+    "tema": "hist-022",
+    "ref": "",
+    "enunciado": "O texto afirma que as alterações legislativas elevaram o requisito de ingresso na carreira de Policial Rodoviário Federal de nível superior para o grau de pós-graduação.",
+    "gabarito": "E",
+    "mecanica": "troca de requisito",
+    "explicacao": {
+      "porque": "O texto menciona elevação de nível intermediário para nível superior, não de nível superior para pós-graduação.",
+      "fundamento": "Alterações posteriores na legislação elevaram o requisito de ingresso de nível intermediário para nível superior.",
+      "pegadinha": "Deslocamento da mudança para um patamar de escolaridade não mencionado no texto.",
+      "dica": "Atenção aos dois polos da mudança citados no texto: intermediário e superior."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "hpr-233",
+    "tema": "hist-022",
+    "ref": "",
+    "enunciado": "Segundo o texto, a carreira de Policial Rodoviário Federal foi reorganizada em novas classes a partir de 2013.",
+    "gabarito": "C",
+    "mecanica": "reprodução de dado numérico",
+    "explicacao": {
+      "porque": "O texto cita expressamente o ano de 2013 como marco da reorganização em novas classes.",
+      "fundamento": "Reorganizando a carreira em novas classes a partir de 2013.",
+      "pegadinha": "Nenhuma: dado reproduzido sem alteração.",
+      "dica": "Associe 2013 à reorganização em novas classes, distinto do ano de criação da carreira (1998)."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "hpr-234",
+    "tema": "hist-022",
+    "ref": "",
+    "enunciado": "O texto afirma que a reorganização da carreira de Policial Rodoviário Federal em novas classes ocorreu a partir de 1998, mesmo ano da criação da carreira.",
+    "gabarito": "E",
+    "mecanica": "troca de data",
+    "explicacao": {
+      "porque": "O texto associa a reorganização em novas classes a 2013, e não a 1998, ano da criação da carreira pela Lei nº 9.654.",
+      "fundamento": "Reorganizando a carreira em novas classes a partir de 2013.",
+      "pegadinha": "Confusão proposital entre o ano de criação da carreira e o ano da reorganização em novas classes.",
+      "dica": "Separe mentalmente os dois marcos temporais: 1998 (criação) e 2013 (reorganização)."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "hpr-235",
+    "tema": "hist-022",
+    "ref": "",
+    "enunciado": "De acordo com o texto, a exigência de nível superior aproximou a carreira de Policial Rodoviário Federal do padrão adotado por outras carreiras policiais federais.",
+    "gabarito": "C",
+    "mecanica": "reprodução de fato central",
+    "explicacao": {
+      "porque": "O item reproduz literalmente a relação estabelecida pelo texto entre a exigência de nível superior e a aproximação com outras carreiras policiais federais.",
+      "fundamento": "Essa exigência de nível superior aproximou a carreira de Policial Rodoviário Federal do padrão adotado por outras carreiras policiais federais.",
+      "pegadinha": "Nenhuma: afirmação direta do texto.",
+      "dica": "Relacione elevação de escolaridade com aproximação a outras carreiras policiais federais."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "hpr-236",
+    "tema": "hist-022",
+    "ref": "",
+    "enunciado": "O texto afirma que a elevação da exigência de escolaridade buscou acompanhar a redução das atribuições da PRF, que hoje se limitariam à fiscalização simples de trânsito.",
+    "gabarito": "E",
+    "mecanica": "distorção de interpretação",
+    "explicacao": {
+      "porque": "O texto afirma o contrário: a elevação buscou acompanhar a complexidade crescente das atribuições, que vão além da fiscalização simples de trânsito.",
+      "fundamento": "Buscou acompanhar a complexidade crescente das atribuições da PRF, que hoje vão muito além da fiscalização de trânsito simples.",
+      "pegadinha": "Inversão do sentido do texto: de ampliação/complexidade crescente para redução das atribuições.",
+      "dica": "Desconfie de itens que invertem o sentido de crescimento para diminuição."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "hpr-237",
+    "tema": "hist-023",
+    "ref": "",
+    "enunciado": "Ao longo de sua história, a PRF foi estruturando centros próprios de treinamento e formação, destinados tanto à formação inicial de novos policiais quanto à capacitação continuada dos já em atividade.",
+    "gabarito": "C",
+    "mecanica": "reprodução de fato central",
+    "explicacao": {
+      "porque": "O item reproduz fielmente a dupla finalidade dos centros de treinamento citada no texto.",
+      "fundamento": "Destinados tanto à formação inicial de novos policiais quanto à capacitação continuada dos já em atividade.",
+      "pegadinha": "Nenhuma: afirmação direta do texto.",
+      "dica": "Guarde as duas finalidades dos centros: formação inicial e capacitação continuada."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "hpr-238",
+    "tema": "hist-023",
+    "ref": "",
+    "enunciado": "O texto afirma que os centros próprios de treinamento da PRF destinavam-se exclusivamente à formação inicial de novos policiais, não abrangendo a capacitação continuada dos já em atividade.",
+    "gabarito": "E",
+    "mecanica": "restrição indevida",
+    "explicacao": {
+      "porque": "O texto afirma que os centros serviam tanto à formação inicial quanto à capacitação continuada, não havendo exclusividade para a formação inicial.",
+      "fundamento": "Destinados tanto à formação inicial de novos policiais quanto à capacitação continuada dos já em atividade.",
+      "pegadinha": "Inserção da palavra \"exclusivamente\" para restringir indevidamente uma finalidade que o texto apresenta como dupla.",
+      "dica": "Cuidado com termos restritivos como \"exclusivamente\" ou \"apenas\" que não constam do texto."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "hpr-239",
+    "tema": "hist-023",
+    "ref": "",
+    "enunciado": "Segundo o texto, os centros próprios de treinamento da PRF antecederam a criação de uma academia nacional e, mais tarde, de uma universidade corporativa própria.",
+    "gabarito": "C",
+    "mecanica": "reprodução de ordem cronológica",
+    "explicacao": {
+      "porque": "O texto apresenta exatamente essa sequência cronológica: centros, depois academia nacional, depois universidade corporativa.",
+      "fundamento": "Esses centros antecederam e, depois, passaram a conviver com estruturas de ensino mais amplas e centralizadas, até a criação de uma academia nacional e, mais tarde, de uma universidade corporativa própria.",
+      "pegadinha": "Nenhuma: ordem cronológica reproduzida fielmente.",
+      "dica": "Memorize a sequência: centros regionais → academia nacional → universidade corporativa."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "hpr-240",
+    "tema": "hist-023",
+    "ref": "",
+    "enunciado": "De acordo com o texto, a universidade corporativa da PRF foi criada antes dos centros regionais de treinamento, servindo de base para a posterior criação desses centros.",
+    "gabarito": "E",
+    "mecanica": "inversão de ordem cronológica",
+    "explicacao": {
+      "porque": "O texto apresenta ordem inversa: os centros regionais antecederam a academia nacional e, depois, a universidade corporativa.",
+      "fundamento": "Esses centros antecederam e, depois, passaram a conviver com estruturas de ensino mais amplas e centralizadas, até a criação de uma academia nacional e, mais tarde, de uma universidade corporativa própria.",
+      "pegadinha": "Inversão da ordem cronológica apresentada no texto.",
+      "dica": "Sempre confira se a ordem dos eventos no item corresponde à ordem narrada no texto."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "hpr-241",
+    "tema": "hist-023",
+    "ref": "",
+    "enunciado": "O texto afirma que a existência desses centros de treinamento reflete a preocupação institucional em padronizar o preparo técnico e operacional dos policiais rodoviários federais em todo o país.",
+    "gabarito": "C",
+    "mecanica": "reprodução de fato central",
+    "explicacao": {
+      "porque": "O item reproduz a conclusão do texto sobre o motivo institucional da criação dos centros.",
+      "fundamento": "A existência desses centros reflete a preocupação institucional em padronizar o preparo técnico e operacional dos policiais rodoviários federais em todo o país.",
+      "pegadinha": "Nenhuma: afirmação fiel ao texto.",
+      "dica": "Relacione a criação dos centros à busca por padronização nacional do preparo técnico."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "hpr-242",
+    "tema": "hist-023",
+    "ref": "",
+    "enunciado": "Segundo o texto, mesmo após a criação dos centros próprios de treinamento, a PRF permaneceu dependendo apenas de treinamento informal e descentralizado em cada unidade regional.",
+    "gabarito": "E",
+    "mecanica": "distorção de interpretação",
+    "explicacao": {
+      "porque": "O texto afirma o oposto: a criação dos centros buscou justamente evitar depender apenas de treinamento informal ou descentralizado.",
+      "fundamento": "E não apenas depender de treinamento informal ou descentralizado em cada unidade regional.",
+      "pegadinha": "Inversão do sentido: transforma uma finalidade (evitar dependência) em uma situação mantida (permanência da dependência).",
+      "dica": "Fique atento a itens que transformam uma negação do texto em afirmação."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "hpr-243",
+    "tema": "hist-024",
+    "ref": "",
+    "enunciado": "Em 2014, a PRF criou a Academia Nacional da Polícia Rodoviária Federal, estrutura posteriormente transformada na Universidade Corporativa da Polícia Rodoviária Federal (UniPRF).",
+    "gabarito": "C",
+    "mecanica": "reprodução de fato central",
+    "explicacao": {
+      "porque": "O item reproduz fielmente o fato narrado no texto, incluindo o ano e a transformação posterior em UniPRF.",
+      "fundamento": "Em 2014, a PRF deu um passo importante na centralização de sua formação profissional com a criação de uma academia nacional própria, a Academia Nacional da Polícia Rodoviária Federal, posteriormente transformada na Universidade Corporativa da Polícia Rodoviária Federal (UniPRF).",
+      "pegadinha": "Nenhuma: afirmação direta do texto.",
+      "dica": "Fixe o ano 2014 e a sequência Academia Nacional → UniPRF."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "hpr-244",
+    "tema": "hist-024",
+    "ref": "",
+    "enunciado": "De acordo com o texto, a Academia Nacional da Polícia Rodoviária Federal foi criada no ano de 2004.",
+    "gabarito": "E",
+    "mecanica": "troca de data",
+    "explicacao": {
+      "porque": "O texto é expresso ao indicar o ano de 2014 para a criação da Academia Nacional, e não 2004.",
+      "fundamento": "Em 2014, a PRF deu um passo importante na centralização de sua formação profissional com a criação de uma academia nacional própria.",
+      "pegadinha": "Troca de dígitos na data (2004 em vez de 2014), erro sutil de leitura.",
+      "dica": "Confira sempre os dígitos de datas próximas, pois é um erro comum de pegadinha."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "hpr-245",
+    "tema": "hist-024",
+    "ref": "",
+    "enunciado": "O texto afirma que a academia nacional criada em 2014 reuniu, em uma única estrutura, a responsabilidade por coordenar a formação, a capacitação e a especialização dos servidores da instituição.",
+    "gabarito": "C",
+    "mecanica": "reprodução de fato central",
+    "explicacao": {
+      "porque": "O item reproduz literalmente a função atribuída à academia nacional pelo texto.",
+      "fundamento": "Essa academia nacional reuniu, em uma única estrutura, a responsabilidade por coordenar a formação, a capacitação e a especialização dos servidores da instituição.",
+      "pegadinha": "Nenhuma: afirmação fiel ao texto.",
+      "dica": "Associe a academia nacional à centralização de formação, capacitação e especialização."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "hpr-246",
+    "tema": "hist-024",
+    "ref": "",
+    "enunciado": "Segundo o texto, a Universidade Corporativa da Polícia Rodoviária Federal (UniPRF) antecedeu a criação da Academia Nacional da Polícia Rodoviária Federal, servindo de base para esta.",
+    "gabarito": "E",
+    "mecanica": "inversão de ordem cronológica",
+    "explicacao": {
+      "porque": "O texto afirma o contrário: a Academia Nacional foi criada em 2014 e, posteriormente, transformada na UniPRF.",
+      "fundamento": "A criação de uma academia nacional própria, a Academia Nacional da Polícia Rodoviária Federal, posteriormente transformada na Universidade Corporativa da Polícia Rodoviária Federal (UniPRF).",
+      "pegadinha": "Inversão da ordem cronológica entre Academia Nacional e UniPRF.",
+      "dica": "Lembre-se: a Academia Nacional veio primeiro; a UniPRF é sua transformação posterior."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "hpr-247",
+    "tema": "hist-024",
+    "ref": "",
+    "enunciado": "O texto afirma que a criação da academia nacional substituiu o modelo anterior, mais fragmentado entre centros regionais de treinamento.",
+    "gabarito": "C",
+    "mecanica": "reprodução de fato central",
+    "explicacao": {
+      "porque": "O item reproduz exatamente a informação do texto sobre a substituição do modelo fragmentado anterior.",
+      "fundamento": "Substituindo o modelo anterior mais fragmentado entre centros regionais de treinamento.",
+      "pegadinha": "Nenhuma: afirmação direta do texto.",
+      "dica": "Relacione a criação da academia nacional à centralização em substituição a um modelo fragmentado."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "hpr-248",
+    "tema": "hist-024",
+    "ref": "",
+    "enunciado": "De acordo com o texto, o marco de 2014 costuma ser associado ao início de uma fase inicial e menos organizada do ensino na PRF, anterior à estruturação dos centros regionais de treinamento.",
+    "gabarito": "E",
+    "mecanica": "distorção de interpretação",
+    "explicacao": {
+      "porque": "O texto associa o marco de 2014 ao início da fase mais madura e institucionalizada do ensino, e não a uma fase inicial e menos organizada.",
+      "fundamento": "É esse marco de 2014 que costuma ser associado ao início da fase mais madura e institucionalizada do ensino na PRF.",
+      "pegadinha": "Inversão do sentido: de fase madura e institucionalizada para fase inicial e menos organizada.",
+      "dica": "Desconfie de itens que invertem qualificações como \"madura\" para \"inicial\" ou \"menos organizada\"."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "hpr-249",
+    "tema": "hist-025",
+    "ref": "",
+    "enunciado": "A Universidade Corporativa da Polícia Rodoviária Federal (UniPRF) é sediada em Florianópolis, no estado de Santa Catarina.",
+    "gabarito": "C",
+    "mecanica": "reprodução de dado",
+    "explicacao": {
+      "porque": "O texto indica expressamente que a UniPRF é sediada em Florianópolis, Santa Catarina.",
+      "fundamento": "A Universidade Corporativa da Polícia Rodoviária Federal (UniPRF), sediada em Florianópolis, em Santa Catarina.",
+      "pegadinha": "Nenhuma: dado reproduzido sem alteração.",
+      "dica": "Fixe a sede da UniPRF: Florianópolis/SC."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "hpr-250",
+    "tema": "hist-025",
+    "ref": "",
+    "enunciado": "De acordo com o texto, a sede da Universidade Corporativa da Polícia Rodoviária Federal (UniPRF) fica em Brasília, no Distrito Federal.",
+    "gabarito": "E",
+    "mecanica": "troca de local",
+    "explicacao": {
+      "porque": "O texto afirma que a sede da UniPRF é em Florianópolis, Santa Catarina, e não em Brasília, Distrito Federal.",
+      "fundamento": "A Universidade Corporativa da Polícia Rodoviária Federal (UniPRF), sediada em Florianópolis, em Santa Catarina.",
+      "pegadinha": "Troca da localidade por outra plausível (Brasília), por ser sede de diversos órgãos federais.",
+      "dica": "Não presuma que órgãos federais são sediados em Brasília sem confirmação no texto."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "hpr-251",
+    "tema": "hist-025",
+    "ref": "",
+    "enunciado": "A UniPRF é sucessora da academia nacional criada em 2014, conforme informado no texto.",
+    "gabarito": "C",
+    "mecanica": "reprodução de fato central",
+    "explicacao": {
+      "porque": "O texto afirma expressamente que a UniPRF é sucessora da academia nacional criada em 2014.",
+      "fundamento": "Sucessora da academia nacional criada em 2014, a UniPRF ampliou esse papel para além da própria formação policial.",
+      "pegadinha": "Nenhuma: afirmação direta do texto.",
+      "dica": "Relacione a UniPRF à sua condição de sucessora da academia nacional de 2014."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "hpr-252",
+    "tema": "hist-025",
+    "ref": "",
+    "enunciado": "O texto afirma que a UniPRF atende exclusivamente aos servidores da PRF, não sendo aberta à capacitação de servidores públicos de outras esferas da União, de estados ou de municípios.",
+    "gabarito": "E",
+    "mecanica": "restrição indevida",
+    "explicacao": {
+      "porque": "O texto afirma que a UniPRF consolidou-se também como centro de capacitação aberto a servidores públicos de outras esferas, contrariando a ideia de exclusividade.",
+      "fundamento": "Consolidando-se também como centro de capacitação aberto a servidores públicos de outras esferas da União, de estados e de municípios.",
+      "pegadinha": "Inserção do termo \"exclusivamente\" para restringir indevidamente o alcance da UniPRF.",
+      "dica": "Atenção a termos restritivos (\"exclusivamente\", \"apenas\") que contrariam a abrangência descrita no texto."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "hpr-253",
+    "tema": "hist-025",
+    "ref": "",
+    "enunciado": "Segundo o texto, a UniPRF é a unidade responsável por coordenar toda a atividade de formação, capacitação, atualização e especialização dos servidores da PRF.",
+    "gabarito": "C",
+    "mecanica": "reprodução de fato central",
+    "explicacao": {
+      "porque": "O item reproduz literalmente a função atribuída à UniPRF pelo texto.",
+      "fundamento": "É a unidade responsável por coordenar toda a atividade de formação, capacitação, atualização e especialização dos servidores da PRF.",
+      "pegadinha": "Nenhuma: afirmação fiel ao texto.",
+      "dica": "Memorize as quatro funções da UniPRF: formação, capacitação, atualização e especialização."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "hpr-254",
+    "tema": "hist-025",
+    "ref": "",
+    "enunciado": "De acordo com o texto, a UniPRF é a estrutura mais antiga de ensino da PRF, tendo sido posteriormente sucedida pela academia nacional criada em 2014.",
+    "gabarito": "E",
+    "mecanica": "inversão de ordem cronológica",
+    "explicacao": {
+      "porque": "O texto afirma o contrário: a UniPRF é sucessora, e não antecessora, da academia nacional criada em 2014.",
+      "fundamento": "Sucessora da academia nacional criada em 2014, a UniPRF é a estrutura atual e ampliada de ensino da PRF, herdeira direta da academia nacional de 2014.",
+      "pegadinha": "Inversão da relação de sucessão: transforma a sucessora (UniPRF) em antecessora.",
+      "dica": "Lembre-se: UniPRF é herdeira/sucessora da academia nacional de 2014, não o contrário."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "hpr-255",
+    "tema": "hist-026",
+    "ref": "",
+    "enunciado": "De acordo com a trajetória histórica da PRF, o órgão foi criado, no fim dos anos 1920, com a finalidade de fiscalizar a circulação de automóveis em poucas estradas.",
+    "gabarito": "C",
+    "mecanica": "afirmação direta do texto",
+    "explicacao": {
+      "porque": "O texto afirma que a PRF foi criada para fiscalizar a circulação de automóveis em poucas estradas, no fim dos anos 1920.",
+      "fundamento": "A trajetória da PRF mostra uma transformação de longo prazo: de um órgão criado para fiscalizar a circulação de automóveis em poucas estradas, no fim dos anos 1920, até uma instituição policial federal.",
+      "pegadinha": "Nenhuma: o item reproduz fielmente a informação do texto.",
+      "dica": "Questões que repetem literalmente o texto costumam ser corretas; desconfie apenas se alterarem datas, números ou abrangência."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "hpr-256",
+    "tema": "hist-026",
+    "ref": "",
+    "enunciado": "Conforme o texto, a PRF foi criada no fim dos anos 1920 já com a atribuição de fiscalizar a circulação de automóveis em todas as estradas do território nacional.",
+    "gabarito": "E",
+    "mecanica": "alteração de abrangência (poucas estradas vs. todas as estradas)",
+    "explicacao": {
+      "porque": "O texto restringe a atuação inicial a 'poucas estradas', não a todo o território nacional.",
+      "fundamento": "De um órgão criado para fiscalizar a circulação de automóveis em poucas estradas, no fim dos anos 1920.",
+      "pegadinha": "A banca troca 'poucas estradas' por 'todas as estradas do território nacional', generalizando indevidamente a abrangência original do órgão.",
+      "dica": "Fique atento a quantificadores como 'poucas', 'algumas' e 'todas': a troca entre eles é pegadinha clássica do CEBRASPE."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "hpr-257",
+    "tema": "hist-026",
+    "ref": "",
+    "enunciado": "Atualmente, a PRF é reconhecida constitucionalmente como parte do sistema de segurança pública, com atuação que extrapola as questões de trânsito.",
+    "gabarito": "C",
+    "mecanica": "afirmação direta do texto",
+    "explicacao": {
+      "porque": "O texto afirma que a PRF se tornou uma instituição policial federal reconhecida constitucionalmente como parte do sistema de segurança pública, com atuação além do trânsito.",
+      "fundamento": "Até uma instituição policial federal reconhecida constitucionalmente como parte do sistema de segurança pública, com atuação que vai muito além do trânsito.",
+      "pegadinha": "Nenhuma: o item é compatível com a afirmação do texto.",
+      "dica": "Confirme se o item mantém a mesma ideia central do trecho, mesmo com palavras diferentes (paráfrase correta)."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "hpr-258",
+    "tema": "hist-026",
+    "ref": "",
+    "enunciado": "Segundo o texto, a PRF, nos dias atuais, mantém sua atuação restrita à fiscalização de trânsito, não participando do combate a crimes nas rodovias federais.",
+    "gabarito": "E",
+    "mecanica": "negação de informação explícita do texto",
+    "explicacao": {
+      "porque": "O texto afirma expressamente que a PRF soma à fiscalização rodoviária o combate a crimes nas rodovias federais, contrariando a restrição apontada no item.",
+      "fundamento": "Hoje a PRF soma à fiscalização rodoviária o combate a crimes nas rodovias federais, o apoio a operações de segurança pública e a atuação integrada com outros órgãos de segurança.",
+      "pegadinha": "O item inverte o sentido do texto, afirmando uma restrição de competências onde o texto descreve justamente uma ampliação delas.",
+      "dica": "Sempre que o item usar expressões como 'restrito a' ou 'apenas', compare com o texto para ver se não há, na verdade, ampliação de atribuições."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "hpr-259",
+    "tema": "hist-026",
+    "ref": "",
+    "enunciado": "A mudança de perfil da PRF, de simples fiscalização de trânsito para segurança pública integrada, é apontada no texto como um dos fios condutores de toda a história da instituição.",
+    "gabarito": "C",
+    "mecanica": "afirmação direta do texto",
+    "explicacao": {
+      "porque": "O texto usa exatamente essa expressão para descrever a mudança de perfil da PRF como fio condutor de sua história.",
+      "fundamento": "Essa mudança de perfil — de simples fiscalização de trânsito para segurança pública integrada — é um dos fios condutores de toda a história da instituição.",
+      "pegadinha": "Nenhuma: trata-se de citação praticamente literal do texto.",
+      "dica": "Expressões marcantes do texto (como 'fio condutor') costumam ser cobradas de forma literal; memorize-as."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "hpr-260",
+    "tema": "hist-026",
+    "ref": "",
+    "enunciado": "O texto caracteriza a transformação da PRF, de órgão fiscalizador de trânsito a instituição de segurança pública integrada, como um processo rápido e concentrado em um curto período.",
+    "gabarito": "E",
+    "mecanica": "inversão de característica temporal (longo prazo vs. curto prazo)",
+    "explicacao": {
+      "porque": "O texto classifica expressamente essa transformação como de longo prazo, e não como um processo rápido ou de curto período.",
+      "fundamento": "A trajetória da PRF mostra uma transformação de longo prazo: de um órgão criado para fiscalizar a circulação de automóveis em poucas estradas, no fim dos anos 1920, até uma instituição policial federal.",
+      "pegadinha": "A banca substitui 'longo prazo' por 'processo rápido e concentrado em um curto período', invertendo a característica temporal central do texto.",
+      "dica": "Atente-se a adjetivos de tempo e duração ('longo prazo', 'rápido', 'imediato'): sua troca é um recurso comum de erro em questões de interpretação."
+    },
+    "lote": 1,
+    "origem": "banca"
   }
 ]
