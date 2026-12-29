@@ -460,5 +460,3302 @@
       "dica": "Juizados Especiais Criminais: oralidade, informalidade, economia processual, celeridade; priorizam reparação do dano e institutos despenalizadores (composição civil, transação penal)."
     },
     "lote": 1
+  },
+  {
+    "id": "ppn-0023",
+    "tema": "dpp-001",
+    "enunciado": "Segundo o entendimento consolidado do STF, a decretação de prisão cautelar (flagrante, preventiva ou temporária) antes do trânsito em julgado da sentença condenatória:",
+    "alternativas": [
+      "É compatível com a presunção de inocência, desde que fundamentada em necessidade concreta, por não configurar antecipação de pena",
+      "É incompatível com o princípio da presunção de inocência, sendo sempre vedada",
+      "Só é admitida após o oferecimento da denúncia pelo Ministério Público",
+      "Depende de autorização prévia do Tribunal de Justiça do respectivo estado"
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "A presunção de inocência (art. 5º, LVII, CF) não impede a prisão cautelar, pois esta tem natureza instrumental e serve à persecução penal, exigindo fundamentação concreta de necessidade (periculum libertatis), e não antecipa o cumprimento de pena.",
+      "exemplos": [
+        "Prisão em flagrante realizada pelo PRF em rodovia federal após constatação de porte de entorpecentes, com imediata comunicação ao juiz.",
+        "Decretação de prisão preventiva para garantia da ordem pública diante de risco concreto de reiteração delitiva."
+      ],
+      "dica": "Prisão cautelar não é pena antecipada: associe sempre à ideia de necessidade concreta e instrumentalidade ao processo."
+    },
+    "lote": 1
+  },
+  {
+    "id": "ppn-0024",
+    "tema": "dpp-001",
+    "enunciado": "Do princípio do devido processo legal (art. 5º, LIV, CF) decorrem, entre outras garantias, o contraditório e a ampla defesa. Assinale a alternativa correta sobre essas garantias:",
+    "alternativas": [
+      "O contraditório e a ampla defesa são aplicáveis apenas na fase judicial, não incidindo no inquérito policial",
+      "O contraditório e a ampla defesa decorrem expressamente do devido processo legal e estão previstos no art. 5º, LV, da CF",
+      "A ampla defesa substitui o devido processo legal nos processos de competência da Justiça Federal",
+      "O contraditório é garantia exclusiva do querelante nas ações penais privadas"
+    ],
+    "gabarito": "B",
+    "explicacao": {
+      "texto": "O texto constitucional estabelece que o contraditório e a ampla defesa (art. 5º, LV) decorrem do devido processo legal (art. 5º, LIV), formando o núcleo de garantias da persecução penal.",
+      "exemplos": [
+        "Réu que é citado e tem prazo para apresentar resposta à acusação antes da instrução criminal.",
+        "Acusado que, por meio de seu defensor, reinquire testemunhas arroladas pela acusação em audiência."
+      ],
+      "dica": "Memorize a cadeia lógica: devido processo legal é o gênero; contraditório e ampla defesa são espécies dele decorrentes."
+    },
+    "lote": 1
+  },
+  {
+    "id": "ppn-0025",
+    "tema": "dpp-001",
+    "enunciado": "A inadmissibilidade das provas obtidas por meios ilícitos, prevista no art. 5º, LVI, da Constituição Federal, relaciona-se diretamente com qual dos seguintes princípios do processo penal?",
+    "alternativas": [
+      "Princípio da publicidade dos atos processuais",
+      "Princípio do juiz natural",
+      "Princípio do devido processo legal, enquanto garantia que legitima a persecução penal",
+      "Princípio da obrigatoriedade da ação penal pública"
+    ],
+    "gabarito": "C",
+    "explicacao": {
+      "texto": "A vedação às provas ilícitas integra o núcleo de garantias constitucionais que, junto ao devido processo legal, ao contraditório, à ampla defesa e à presunção de inocência, legitimam toda a persecução penal e irradiam efeitos sobre o CPP.",
+      "exemplos": [
+        "Prova obtida mediante busca domiciliar sem mandado judicial e sem flagrante, posteriormente desentranhada dos autos.",
+        "Confissão obtida mediante tortura, considerada inadmissível e contaminando as provas dela decorrentes."
+      ],
+      "dica": "Associe 'prova ilícita' a 'inadmissibilidade' (art. 5º, LVI) e não confunda com prova ilegítima (vício na forma de produção em juízo)."
+    },
+    "lote": 1
+  },
+  {
+    "id": "ppn-0026",
+    "tema": "dpp-001",
+    "enunciado": "Em relação ao juiz natural e imparcial como princípio constitucional do processo penal, é correto afirmar que:",
+    "alternativas": [
+      "Permite que o juiz substitua a atuação probatória do órgão acusatório quando entender necessário",
+      "Autoriza a escolha do julgador pelas partes em comum acordo",
+      "Aplica-se somente aos crimes de competência do Tribunal do Júri",
+      "Veda a criação de juízo ou tribunal de exceção após a ocorrência do fato, assegurando julgador previamente competente e imparcial"
+    ],
+    "gabarito": "D",
+    "explicacao": {
+      "texto": "O princípio do juiz natural impõe que ninguém seja processado senão pela autoridade competente previamente estabelecida, vedando-se tribunais de exceção, e assegura a imparcialidade do julgador em todo o processo penal.",
+      "exemplos": [
+        "Vedação à criação de vara ou tribunal especial para julgar fato já ocorrido, direcionado a pessoa determinada.",
+        "Distribuição do processo por prevenção ao juiz legalmente competente antes da prática do fato."
+      ],
+      "dica": "Juiz natural = competência prefixada em lei + vedação a tribunais de exceção + imparcialidade do julgador."
+    },
+    "lote": 1
+  },
+  {
+    "id": "ppn-0027",
+    "tema": "dpp-001",
+    "enunciado": "Para o Policial Rodoviário Federal, a correta compreensão da presunção de inocência em relação à prisão em flagrante significa que:",
+    "alternativas": [
+      "A prisão em flagrante é legítima desde que observados os requisitos legais e realizada a imediata comunicação à autoridade judiciária",
+      "A prisão em flagrante em rodovia é sempre ilegal, pois antecipa o juízo de culpa",
+      "A prisão em flagrante só pode ser realizada por delegado de polícia, nunca pelo PRF",
+      "A prisão em flagrante dispensa qualquer comunicação posterior ao Poder Judiciário"
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "A prisão em flagrante, por ter natureza cautelar, é compatível com a presunção de inocência, desde que observados os requisitos legais e realizada a imediata comunicação à autoridade judiciária, como destacado na ficha de estudo.",
+      "exemplos": [
+        "Agente do PRF que, após flagrar transporte de substância entorpecente, realiza a prisão e comunica de imediato ao juiz competente.",
+        "Lavratura do auto de prisão em flagrante com encaminhamento do preso e da documentação à autoridade judiciária no prazo legal."
+      ],
+      "dica": "Não confunda presunção de inocência com impossibilidade de prisão: cautelar fundamentada é sempre compatível com o princípio."
+    },
+    "lote": 1
+  },
+  {
+    "id": "ppn-0028",
+    "tema": "dpp-001",
+    "enunciado": "Assinale a alternativa que apresenta corretamente um princípio constitucional expressamente mencionado como integrante do núcleo de garantias do processo penal:",
+    "alternativas": [
+      "Princípio da verdade sabida",
+      "Princípio da publicidade dos atos processuais",
+      "Princípio da discricionariedade da ação penal pública",
+      "Princípio da reformatio in pejus irrestrita"
+    ],
+    "gabarito": "B",
+    "explicacao": {
+      "texto": "A publicidade dos atos processuais é expressamente citada como um dos princípios constitucionais que, ao lado do devido processo legal, contraditório, ampla defesa, presunção de inocência, juiz natural e vedação às provas ilícitas, legitimam a persecução penal.",
+      "exemplos": [
+        "Realização de audiência de instrução aberta ao público, salvo exceções legais de sigilo.",
+        "Acesso de qualquer pessoa, em regra, às sessões de julgamento do Tribunal do Júri."
+      ],
+      "dica": "'Verdade sabida' e 'reformatio in pejus irrestrita' não existem como princípios do processo penal brasileiro — são pegadinhas de prova."
+    },
+    "lote": 1
+  },
+  {
+    "id": "ppn-0029",
+    "tema": "dpp-001",
+    "enunciado": "O devido processo legal, consagrado no art. 5º, LIV, da Constituição Federal, é corretamente descrito como:",
+    "alternativas": [
+      "Uma garantia procedimental aplicável exclusivamente ao processo civil",
+      "Um princípio revogado pelo Pacote Anticrime",
+      "O fundamento do qual decorrem o contraditório, a ampla defesa e demais garantias processuais penais",
+      "Uma regra que autoriza o julgamento sem defesa técnica em casos de flagrante"
+    ],
+    "gabarito": "C",
+    "explicacao": {
+      "texto": "O devido processo legal é o princípio matriz do qual decorrem o contraditório e a ampla defesa, irradiando efeitos sobre toda a disciplina do Código de Processo Penal.",
+      "exemplos": [
+        "Garantia de que o acusado terá acesso a todas as etapas processuais previstas em lei antes de eventual condenação.",
+        "Observância de rito legal definido antes da instauração da persecução penal contra o investigado."
+      ],
+      "dica": "Pense no devido processo legal como o 'guarda-chuva' constitucional que abriga as demais garantias penais."
+    },
+    "lote": 1
+  },
+  {
+    "id": "ppn-0030",
+    "tema": "dpp-001",
+    "enunciado": "Sobre a presunção de inocência (ou de não culpabilidade), prevista no art. 5º, LVII, da CF, é correto afirmar que ela:",
+    "alternativas": [
+      "Impede qualquer restrição de liberdade antes do trânsito em julgado, inclusive em flagrante",
+      "Aplica-se apenas aos crimes de menor potencial ofensivo",
+      "Foi extinta pelo Pacote Anticrime (Lei 13.964/2019)",
+      "Não se confunde com a impossibilidade de prisão antes do trânsito em julgado, sendo compatível com prisões cautelares fundamentadas"
+    ],
+    "gabarito": "D",
+    "explicacao": {
+      "texto": "Conforme destacado na ficha, uma pegadinha recorrente é confundir presunção de inocência com impossibilidade de prisão antes do trânsito em julgado; o STF já assentou que prisões cautelares, quando fundamentadas em necessidade concreta, são compatíveis com o princípio.",
+      "exemplos": [
+        "Réu preso preventivamente durante a instrução, sem que isso configure violação à presunção de inocência.",
+        "Acusado que responde a todo o processo em liberdade, por ausência de requisitos para prisão cautelar."
+      ],
+      "dica": "Presunção de inocência ≠ proibição de prender antes do trânsito em julgado; são institutos distintos."
+    },
+    "lote": 1
+  },
+  {
+    "id": "ppn-0031",
+    "tema": "dpp-001",
+    "enunciado": "Qual das alternativas abaixo melhor caracteriza o conjunto de princípios constitucionais do processo penal apresentados na doutrina?",
+    "alternativas": [
+      "Formam o núcleo de garantias que legitimam a persecução penal no Estado Democrático de Direito",
+      "São normas de natureza infralegal, hierarquicamente inferiores ao Código de Processo Penal",
+      "Aplicam-se somente às investigações conduzidas pela Polícia Federal",
+      "Têm eficácia limitada à fase de execução penal"
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "Os princípios constitucionais do processo penal formam o núcleo de garantias que legitimam a persecução penal no Estado Democrático de Direito, irradiando efeitos sobre toda a disciplina do Código de Processo Penal.",
+      "exemplos": [
+        "Observância simultânea do contraditório, da ampla defesa e da presunção de inocência em um processo por tráfico de drogas.",
+        "Aplicação do princípio do juiz natural na definição do foro competente para julgar crime cometido em rodovia federal."
+      ],
+      "dica": "Os princípios constitucionais são hierarquicamente superiores e informam a interpretação de todo o CPP, não o contrário."
+    },
+    "lote": 1
+  },
+  {
+    "id": "ppn-0032",
+    "tema": "dpp-002",
+    "enunciado": "O sistema acusatório, adotado pelo processo penal brasileiro, caracteriza-se por:",
+    "alternativas": [
+      "Concentrar as funções de acusar, defender e julgar em um único órgão estatal",
+      "Separar as funções de acusar, defender e julgar entre sujeitos processuais distintos, com gestão da prova confiada principalmente às partes",
+      "Atribuir a gestão da prova principalmente ao juiz, que pode substituir a atuação do órgão acusatório",
+      "Permitir que o juiz inicie de ofício investigação criminal sempre que entender necessário"
+    ],
+    "gabarito": "B",
+    "explicacao": {
+      "texto": "O sistema acusatório caracteriza-se pela separação das funções de acusar, defender e julgar, atribuídas a sujeitos processuais distintos, com gestão da prova confiada principalmente às partes.",
+      "exemplos": [
+        "Delegado investiga e o Ministério Público, como titular da ação penal, oferece a denúncia, cabendo ao juiz apenas julgar.",
+        "Defensor público atuando na defesa técnica do réu, sem que o juiz substitua essa função."
+      ],
+      "dica": "Sistema acusatório = separação de funções + protagonismo probatório das partes, não do juiz."
+    },
+    "lote": 1
+  },
+  {
+    "id": "ppn-0033",
+    "tema": "dpp-002",
+    "enunciado": "O art. 3º-A do CPP, incluído pelo Pacote Anticrime (Lei 13.964/2019), estabelece que:",
+    "alternativas": [
+      "O juiz pode substituir a atuação probatória do órgão acusatório em casos excepcionais de urgência",
+      "O Ministério Público pode presidir inquéritos policiais diretamente, sem intervenção do delegado",
+      "O processo penal terá estrutura acusatória, vedada a iniciativa do juiz na fase de investigação e a substituição da atuação probatória do órgão de acusação",
+      "A gestão da prova cabe exclusivamente ao magistrado, em qualquer fase do processo"
+    ],
+    "gabarito": "C",
+    "explicacao": {
+      "texto": "O art. 3º-A do CPP positivou a opção pelo sistema acusatório, vedando ao juiz substituir a atuação probatória do órgão acusatório e proibindo-o de iniciar de ofício investigação criminal ou ação penal.",
+      "exemplos": [
+        "Juiz que se abstém de determinar, de ofício, a abertura de inquérito policial para apurar fato de que teve conhecimento.",
+        "Magistrado que não produz provas em substituição ao Ministério Público durante a instrução criminal."
+      ],
+      "dica": "Art. 3º-A é o dispositivo-chave: proíbe iniciativa de ofício do juiz na investigação e substituição da acusação na produção de provas."
+    },
+    "lote": 1
+  },
+  {
+    "id": "ppn-0034",
+    "tema": "dpp-002",
+    "enunciado": "Sobre a aplicação da lei processual penal no tempo, o art. 2º do CPP adota a regra do:",
+    "alternativas": [
+      "Tempus commisi delicti, aplicando-se sempre a lei vigente ao tempo do crime",
+      "Retroatividade benéfica, semelhante à aplicada ao direito penal material",
+      "Ultratividade obrigatória da lei processual revogada até o trânsito em julgado",
+      "Tempus regit actum, com aplicação imediata da lei processual nova, inclusive aos processos em curso"
+    ],
+    "gabarito": "D",
+    "explicacao": {
+      "texto": "Quanto à lei processual penal no tempo, aplica-se a regra do tempus regit actum (art. 2º, CPP): a lei processual nova tem aplicação imediata, inclusive aos processos em curso, respeitados os atos já praticados sob a lei anterior.",
+      "exemplos": [
+        "Nova lei que altera o procedimento de oitiva de testemunhas passa a valer de imediato em processos já em curso.",
+        "Atos processuais praticados sob a lei antiga permanecem válidos, aplicando-se a lei nova apenas aos atos futuros."
+      ],
+      "dica": "Tempus regit actum: a lei processual nova rege os atos a partir de sua vigência, sem retroagir aos já praticados."
+    },
+    "lote": 1
+  },
+  {
+    "id": "ppn-0035",
+    "tema": "dpp-002",
+    "enunciado": "Em relação à aplicação imediata da lei processual penal, é correto afirmar que ela:",
+    "alternativas": [
+      "Distingue-se da regra do direito penal material, em que vigora a irretroatividade da lei mais gravosa",
+      "É idêntica, em todos os aspectos, à regra de irretroatividade do direito penal material",
+      "Não se aplica a processos já em curso no momento de sua vigência",
+      "Depende de manifestação expressa das partes para incidir sobre o processo"
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "A aplicação imediata da norma processual distingue o processo penal do direito penal material, onde vigora a irretroatividade da lei mais gravosa, conforme destacado na ficha de estudo.",
+      "exemplos": [
+        "Lei processual nova que altera prazo recursal aplica-se de imediato, mesmo a fatos criminosos anteriores.",
+        "Lei penal mais gravosa editada após o crime não pode retroagir para prejudicar o réu."
+      ],
+      "dica": "Direito processual: aplicação imediata. Direito penal material: irretroatividade da lei mais gravosa. Não confunda os regimes."
+    },
+    "lote": 1
+  },
+  {
+    "id": "ppn-0036",
+    "tema": "dpp-002",
+    "enunciado": "Considere uma norma de conteúdo híbrido, que trata simultaneamente de prazo prescricional (direito material) e de procedimento. Segundo a ficha de estudo, essa norma processual-material deve seguir:",
+    "alternativas": [
+      "Sempre a regra da aplicação imediata, por ser formalmente processual",
+      "A regra da retroatividade benéfica do direito penal, por seu conteúdo material",
+      "A regra do tempus commisi delicti, aplicando-se a lei vigente à data da denúncia",
+      "A revogação automática de qualquer lei anterior sobre o tema"
+    ],
+    "gabarito": "B",
+    "explicacao": {
+      "texto": "A pegadinha clássica apontada na ficha é não confundir a aplicação imediata da norma processual com a norma processual-material (de conteúdo híbrido, como as que tratam de prazo prescricional ou liberdade provisória), que segue a regra da retroatividade benéfica do direito penal.",
+      "exemplos": [
+        "Lei que reduz prazo prescricional retroage em benefício do réu, ainda que also regule aspectos procedimentais.",
+        "Norma híbrida sobre liberdade provisória aplicada retroativamente quando mais favorável ao acusado."
+      ],
+      "dica": "Norma híbrida (processual-material) = retroatividade benéfica, igual ao direito penal; não aplicação imediata pura."
+    },
+    "lote": 1
+  },
+  {
+    "id": "ppn-0037",
+    "tema": "dpp-002",
+    "enunciado": "Qual das situações abaixo representa corretamente uma aplicação do princípio da separação de funções no sistema acusatório?",
+    "alternativas": [
+      "O juiz, percebendo indícios de outro crime durante a instrução, determina de ofício a abertura de novo inquérito",
+      "O juiz substitui a atuação probatória da acusação ao constatar fragilidade das provas apresentadas",
+      "O delegado de polícia investiga o fato e o Ministério Público, como titular da ação penal, decide sobre o oferecimento da denúncia",
+      "O magistrado inicia ação penal de ofício diante de notícia anônima de crime"
+    ],
+    "gabarito": "C",
+    "explicacao": {
+      "texto": "A separação das funções de acusar, defender e julgar é o núcleo do sistema acusatório, reforçado pelo art. 3º-A do CPP, que veda ao juiz iniciar de ofício investigação ou ação penal e substituir a atuação probatória da acusação.",
+      "exemplos": [
+        "Delegado conduzindo o inquérito policial de forma independente da atuação jurisdicional.",
+        "Ministério Público decidindo, com exclusividade, sobre o oferecimento ou não da denúncia nos crimes de ação pública."
+      ],
+      "dica": "As alternativas incorretas descrevem justamente as condutas vedadas pelo art. 3º-A do CPP ao juiz."
+    },
+    "lote": 1
+  },
+  {
+    "id": "ppn-0038",
+    "tema": "dpp-002",
+    "enunciado": "A vedação ao juiz de iniciar de ofício investigação criminal ou ação penal, trazida pelo Pacote Anticrime, tem como principal finalidade:",
+    "alternativas": [
+      "Acelerar o trâmite processual em detrimento da ampla defesa",
+      "Transferir ao juiz a responsabilidade pela gestão da prova",
+      "Eliminar a necessidade de inquérito policial nos crimes de ação penal pública",
+      "Reforçar a imparcialidade do julgador, consolidando a estrutura acusatória do processo penal"
+    ],
+    "gabarito": "D",
+    "explicacao": {
+      "texto": "A vedação ao juiz de substituir a atuação probatória do órgão acusatório e de iniciar de ofício investigação criminal ou ação penal reforça a imparcialidade do julgador, consolidando a estrutura acusatória do processo penal brasileiro.",
+      "exemplos": [
+        "Juiz que se mantém equidistante das partes durante toda a instrução criminal.",
+        "Magistrado que decide apenas com base nas provas trazidas pelas partes, sem iniciativa investigatória própria."
+      ],
+      "dica": "Toda vedação de iniciativa de ofício ao juiz tem como pano de fundo a preservação da sua imparcialidade."
+    },
+    "lote": 1
+  },
+  {
+    "id": "ppn-0039",
+    "tema": "dpp-002",
+    "enunciado": "Um fato ocorrido antes da vigência de uma lei processual penal nova está sendo processado quando a lei entra em vigor. Nos termos do art. 2º do CPP, essa nova lei:",
+    "alternativas": [
+      "Aplica-se imediatamente ao processo em curso, respeitados os atos já praticados sob a lei anterior",
+      "Não se aplica ao processo em curso, por ser fato anterior à sua vigência",
+      "Somente se aplica após o trânsito em julgado da sentença",
+      "Depende de concordância das partes para incidir sobre o processo"
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "A lei processual nova tem aplicação imediata, inclusive aos processos em curso, respeitados os atos já praticados sob a lei anterior, conforme a regra do tempus regit actum do art. 2º do CPP.",
+      "exemplos": [
+        "Processo em andamento passa a seguir novo rito de oitiva de testemunhas a partir da vigência da lei nova.",
+        "Atos de instrução já realizados sob a lei revogada permanecem válidos e não são refeitos."
+      ],
+      "dica": "'Respeitados os atos já praticados' é a chave: a lei nova não anula o que já foi validamente feito."
+    },
+    "lote": 1
+  },
+  {
+    "id": "ppn-0040",
+    "tema": "dpp-002",
+    "enunciado": "Sobre o papel do Pacote Anticrime (Lei 13.964/2019) na consolidação do sistema acusatório, é correto afirmar que:",
+    "alternativas": [
+      "Revogou o sistema acusatório e instituiu o sistema inquisitivo puro no processo penal brasileiro",
+      "Positivou a opção pelo sistema acusatório no art. 3º-A do CPP",
+      "Transferiu a presidência do inquérito policial ao juiz competente",
+      "Extinguiu a figura do Ministério Público como titular da ação penal pública"
+    ],
+    "gabarito": "B",
+    "explicacao": {
+      "texto": "O Pacote Anticrime (Lei 13.964/2019) positivou a opção pelo sistema acusatório no art. 3º-A do CPP, vedando ao juiz substituir a atuação probatória do órgão acusatório e proibindo-o de iniciar de ofício investigação criminal ou ação penal.",
+      "exemplos": [
+        "Reforma legislativa de 2019 que trouxe diversos dispositivos de consolidação do sistema acusatório.",
+        "Inclusão do art. 3º-A como marco normativo expresso da estrutura acusatória no CPP."
+      ],
+      "dica": "Associe sempre 'Pacote Anticrime' a 'art. 3º-A do CPP' e 'sistema acusatório' nas provas objetivas."
+    },
+    "lote": 1
+  },
+  {
+    "id": "ppn-0041",
+    "tema": "dpp-002",
+    "enunciado": "Assinale a alternativa correta quanto à distinção entre o regime de vigência da lei processual penal e o da lei penal material:",
+    "alternativas": [
+      "Ambas seguem exatamente a mesma regra de irretroatividade",
+      "A lei penal material sempre se aplica de imediato, independentemente de ser mais gravosa",
+      "A lei processual aplica-se de imediato aos processos em curso, enquanto a lei penal material mais gravosa não retroage",
+      "A lei processual penal jamais pode ser aplicada a processos já iniciados"
+    ],
+    "gabarito": "C",
+    "explicacao": {
+      "texto": "A aplicação imediata da norma processual, prevista no art. 2º do CPP, distingue o processo penal do direito penal material, onde vigora a irretroatividade da lei mais gravosa.",
+      "exemplos": [
+        "Lei processual que altera regras de recurso aplica-se de imediato aos processos em andamento.",
+        "Lei penal que aumenta pena de determinado crime não pode ser aplicada a fatos anteriores à sua vigência."
+      ],
+      "dica": "Processual = aplicação imediata; penal material mais gravosa = irretroatividade. São regimes opostos e cobrados em conjunto."
+    },
+    "lote": 1
+  },
+  {
+    "id": "ppn-0042",
+    "tema": "dpp-003",
+    "enunciado": "O inquérito policial é corretamente definido como:",
+    "alternativas": [
+      "Processo judicial de natureza condenatória, presidido pelo juiz competente",
+      "Ato jurisdicional que antecede obrigatoriamente qualquer ação penal pública",
+      "Procedimento sigiloso presidido exclusivamente pelo Ministério Público",
+      "Procedimento administrativo, de caráter preparatório e informativo, presidido pela autoridade policial"
+    ],
+    "gabarito": "D",
+    "explicacao": {
+      "texto": "O inquérito policial é o procedimento administrativo, de caráter preparatório e informativo, presidido pela autoridade policial (delegado de polícia), destinado a apurar a existência de infração penal e sua autoria.",
+      "exemplos": [
+        "Delegado de polícia conduzindo diligências para reunir elementos de informação sobre um furto qualificado.",
+        "Autoridade policial colhendo depoimentos para formar elementos de convicção que subsidiem o Ministério Público."
+      ],
+      "dica": "Inquérito policial é procedimento administrativo, não processo judicial — presidido pelo delegado, nunca pelo juiz."
+    },
+    "lote": 1
+  },
+  {
+    "id": "ppn-0043",
+    "tema": "dpp-003",
+    "enunciado": "A finalidade do inquérito policial, segundo o art. 4º do CPP, é:",
+    "alternativas": [
+      "Apurar a existência de infração penal e sua autoria, reunindo elementos de convicção para a opinio delicti do titular da ação penal",
+      "Formar a culpa do investigado antecipadamente, antes do processo judicial",
+      "Substituir a instrução processual, dispensando a produção de provas em juízo",
+      "Decidir sobre a aplicação de pena ao investigado"
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "O inquérito policial destina-se a apurar a existência de infração penal e sua autoria, reunindo elementos de convicção que permitam ao titular da ação penal formar sua opinio delicti, conforme o art. 4º do CPP.",
+      "exemplos": [
+        "Delegado reunindo provas e indícios sobre determinado roubo para instruir o inquérito.",
+        "Ministério Público analisando os elementos colhidos no inquérito para decidir se oferece denúncia."
+      ],
+      "dica": "'Opinio delicti' é o juízo do titular da ação penal sobre oferecer ou não a denúncia, formado com base no inquérito."
+    },
+    "lote": 1
+  },
+  {
+    "id": "ppn-0044",
+    "tema": "dpp-003",
+    "enunciado": "No que se refere ao contraditório no inquérito policial, é correto afirmar que:",
+    "alternativas": [
+      "Há contraditório pleno, com partes em sentido processual, assim como no processo judicial",
+      "Não há contraditório pleno nem partes em sentido processual, havendo apenas investigado e autoridade investigante",
+      "O contraditório é exercido exclusivamente pelo Ministério Público em face do delegado",
+      "O contraditório é obrigatório apenas nos inquéritos de competência federal"
+    ],
+    "gabarito": "B",
+    "explicacao": {
+      "texto": "Por ser mero instrumento de colheita de elementos de informação, o inquérito não se confunde com o processo penal propriamente dito, não havendo nele contraditório pleno nem partes em sentido processual, mas apenas investigado e autoridade investigante.",
+      "exemplos": [
+        "Investigado que presta depoimento ao delegado sem a estrutura de contraditório pleno típica do processo judicial.",
+        "Autoridade policial conduzindo diligências sem a figura de 'partes' processuais, apenas investigado e investigante."
+      ],
+      "dica": "Inquérito = fase pré-processual, sem contraditório pleno; processo judicial = contraditório pleno entre partes."
+    },
+    "lote": 1
+  },
+  {
+    "id": "ppn-0045",
+    "tema": "dpp-003",
+    "enunciado": "Para o Policial Rodoviário Federal, a natureza preparatória e informativa do inquérito policial é relevante porque:",
+    "alternativas": [
+      "Os atos praticados em rodovia pelo PRF, como flagrante e oitivas, têm natureza jurisdicional",
+      "O PRF pode decidir diretamente sobre o oferecimento da denúncia nos casos de flagrante em rodovia",
+      "Os atos praticados em rodovia (flagrante, apreensão, oitivas) são administrativos e servem de base para a decisão do delegado e do MP sobre a denúncia",
+      "O PRF substitui a função do delegado de polícia na condução da investigação"
+    ],
+    "gabarito": "C",
+    "explicacao": {
+      "texto": "Para o PRF, a natureza preparatória do inquérito é relevante porque os atos praticados em rodovia não são jurisdicionais, mas administrativos, servindo de base para que o delegado, e posteriormente o MP, decidam sobre o oferecimento da denúncia.",
+      "exemplos": [
+        "PRF lavrando auto de prisão em flagrante por tráfico de drogas em rodovia federal e encaminhando ao delegado.",
+        "Agente de trânsito federal colhendo oitivas em acidente com vítima fatal para subsidiar a investigação policial."
+      ],
+      "dica": "O PRF pratica atos administrativos de natureza investigativa; quem decide sobre denúncia é sempre o MP, com base no inquérito."
+    },
+    "lote": 1
+  },
+  {
+    "id": "ppn-0046",
+    "tema": "dpp-003",
+    "enunciado": "O inquérito policial, por ser instrumento de colheita de elementos de informação, NÃO se confunde com:",
+    "alternativas": [
+      "O boletim de ocorrência registrado pela autoridade policial",
+      "O auto de prisão em flagrante",
+      "O termo circunstanciado de ocorrência",
+      "O processo penal propriamente dito"
+    ],
+    "gabarito": "D",
+    "explicacao": {
+      "texto": "A ficha destaca expressamente que, por ser mero instrumento de colheita de elementos de informação, o inquérito não se confunde com o processo penal propriamente dito.",
+      "exemplos": [
+        "Inquérito policial como etapa pré-processual, distinta da ação penal que tramita perante o Poder Judiciário.",
+        "Denúncia oferecida com base nos elementos do inquérito, dando início ao processo penal em sentido estrito."
+      ],
+      "dica": "A questão pede o contraste central da ficha: inquérito (fase administrativa) x processo penal (fase judicial)."
+    },
+    "lote": 1
+  },
+  {
+    "id": "ppn-0047",
+    "tema": "dpp-003",
+    "enunciado": "Quem é o titular da ação penal que forma sua opinio delicti com base nos elementos de convicção reunidos no inquérito policial?",
+    "alternativas": [
+      "O Ministério Público (ou o ofendido, na ação penal privada)",
+      "A autoridade policial que presidiu o inquérito",
+      "O juiz competente para julgar o feito",
+      "O Policial Rodoviário Federal que efetuou a prisão em flagrante"
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "O inquérito reúne elementos de convicção que permitem ao titular da ação penal — Ministério Público, nos crimes de ação pública, ou o ofendido, na ação penal privada — formar sua opinio delicti.",
+      "exemplos": [
+        "Promotor de Justiça que analisa o inquérito e decide pelo oferecimento da denúncia.",
+        "Vítima que, na ação penal privada, oferece queixa-crime com base nos elementos colhidos na investigação."
+      ],
+      "dica": "'Titular da ação penal' é o MP (ação pública) ou o ofendido (ação privada) — nunca o delegado, que apenas preside o inquérito."
+    },
+    "lote": 1
+  },
+  {
+    "id": "ppn-0048",
+    "tema": "dpp-003",
+    "enunciado": "A autoridade policial responsável por presidir o inquérito policial, nos termos do art. 4º do CPP, é:",
+    "alternativas": [
+      "O juiz de direito da comarca",
+      "O delegado de polícia",
+      "O membro do Ministério Público",
+      "O Policial Rodoviário Federal de maior patente"
+    ],
+    "gabarito": "B",
+    "explicacao": {
+      "texto": "O inquérito policial é o procedimento presidido pela autoridade policial, isto é, pelo delegado de polícia, conforme expressamente indicado na ficha e no art. 4º do CPP.",
+      "exemplos": [
+        "Delegado de polícia civil presidindo inquérito sobre crime de furto ocorrido em sua circunscrição.",
+        "Delegado de polícia federal presidindo investigação sobre crime de competência da União."
+      ],
+      "dica": "Presidência do inquérito = sempre delegado de polícia, seja civil ou federal, nunca outra autoridade."
+    },
+    "lote": 1
+  },
+  {
+    "id": "ppn-0049",
+    "tema": "dpp-003",
+    "enunciado": "Os atos praticados pelo PRF em rodovia, como a prisão em flagrante e a apreensão de objetos, possuem natureza:",
+    "alternativas": [
+      "Jurisdicional, equivalente aos atos praticados pelo juiz",
+      "Exclusivamente disciplinar, sem relevância para a investigação criminal",
+      "Administrativa, servindo de base para decisões posteriores do delegado e do Ministério Público",
+      "Legislativa, por envolverem regulamentação de trânsito"
+    ],
+    "gabarito": "C",
+    "explicacao": {
+      "texto": "Os atos praticados em rodovia pelo PRF (flagrante, apreensão, oitivas) não são jurisdicionais, mas administrativos, servindo de base para que o delegado, e posteriormente o MP, decidam sobre o oferecimento da denúncia.",
+      "exemplos": [
+        "Apreensão de entorpecentes realizada pelo PRF durante fiscalização, documentada para instruir o inquérito.",
+        "Prisão em flagrante por crime de trânsito, com lavratura de auto e encaminhamento ao delegado competente."
+      ],
+      "dica": "Atos do PRF em rodovia = atos administrativos de natureza investigativa, nunca jurisdicionais."
+    },
+    "lote": 1
+  },
+  {
+    "id": "ppn-0050",
+    "tema": "dpp-003",
+    "enunciado": "Assinale a alternativa correta sobre a relação entre inquérito policial e elementos de convicção:",
+    "alternativas": [
+      "Os elementos de convicção reunidos no inquérito substituem definitivamente a necessidade de provas em juízo",
+      "Elementos de convicção só podem ser colhidos após o oferecimento da denúncia",
+      "A reunião de elementos de convicção é atribuição exclusiva do Poder Judiciário",
+      "O inquérito reúne elementos de convicção que permitem ao titular da ação penal formar sua opinio delicti, sem substituir a instrução judicial"
+    ],
+    "gabarito": "D",
+    "explicacao": {
+      "texto": "O inquérito policial reúne elementos de convicção que permitem ao titular da ação penal formar sua opinio delicti, mas, por sua natureza preparatória e informativa, não substitui o processo penal propriamente dito nem a instrução em contraditório judicial.",
+      "exemplos": [
+        "Delegado reunindo depoimentos e laudos periciais que subsidiam a decisão do MP sobre a denúncia.",
+        "Instrução criminal judicial realizada posteriormente, em contraditório, para formação da convicção do juiz."
+      ],
+      "dica": "Elementos de convicção do inquérito orientam a opinio delicti, mas não dispensam a instrução judicial em contraditório."
+    },
+    "lote": 1
+  },
+  {
+    "id": "ppn-0051",
+    "tema": "dpp-004",
+    "enunciado": "Dentre as características do inquérito policial, a indisponibilidade significa que:",
+    "alternativas": [
+      "A autoridade policial não pode arquivá-lo, nos termos do art. 17 do CPP",
+      "A autoridade policial pode arquivá-lo livremente quando entender ausente justa causa",
+      "O inquérito pode ser dispensado a critério exclusivo do investigado",
+      "Somente o Ministério Público pode instaurar o inquérito"
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "O inquérito policial é indisponível, pois a autoridade policial não pode arquivá-lo, conforme o art. 17 do CPP — o arquivamento é ato privativo do titular da ação penal, com controle judicial.",
+      "exemplos": [
+        "Delegado que, mesmo entendendo frágeis os indícios, remete os autos ao MP em vez de arquivar o inquérito.",
+        "Autoridade policial que prossegue nas diligências até a conclusão, não podendo determinar o arquivamento por conta própria."
+      ],
+      "dica": "Indisponibilidade = delegado não arquiva; quem decide sobre arquivamento é o titular da ação penal (MP), com controle judicial."
+    },
+    "lote": 1
+  },
+  {
+    "id": "ppn-0052",
+    "tema": "dpp-004",
+    "enunciado": "O inquérito policial é caracterizado como inquisitivo porque:",
+    "alternativas": [
+      "Nele há plena observância do contraditório e da ampla defesa",
+      "É conduzido sem contraditório e ampla defesa na forma plena do processo judicial",
+      "É sempre conduzido por juiz de instrução",
+      "Admite recurso de apelação contra as decisões do delegado"
+    ],
+    "gabarito": "B",
+    "explicacao": {
+      "texto": "O inquérito policial é inquisitivo, sem contraditório e ampla defesa na forma plena do processo, diferenciando-se nesse ponto do processo judicial propriamente dito.",
+      "exemplos": [
+        "Investigado que presta depoimento sem o direito de reinquirir diretamente outras testemunhas, como ocorre em juízo.",
+        "Delegado que conduz diligências sigilosas sem debate prévio contraditório com a defesa técnica."
+      ],
+      "dica": "Caráter inquisitivo é a característica mais cobrada: ausência de contraditório pleno é a regra no IP."
+    },
+    "lote": 1
+  },
+  {
+    "id": "ppn-0053",
+    "tema": "dpp-004",
+    "enunciado": "Sobre o sigilo do inquérito policial, previsto no art. 20 do CPP, é correto afirmar que:",
+    "alternativas": [
+      "É absoluto e oponível à defesa técnica, mesmo quanto a diligências já concluídas e documentadas",
+      "Aplica-se apenas aos inquéritos conduzidos pela Polícia Federal",
+      "É relativo, mantido na medida necessária à elucidação do fato ou exigida pelo interesse da sociedade",
+      "Impede qualquer acesso do investigado aos autos até o oferecimento da denúncia"
+    ],
+    "gabarito": "C",
+    "explicacao": {
+      "texto": "O inquérito é sigiloso na medida necessária à elucidação do fato ou exigida pelo interesse da sociedade (art. 20, CPP), não se tratando de sigilo absoluto, especialmente diante do que assegura a Súmula Vinculante 14.",
+      "exemplos": [
+        "Delegado que mantém sigilo sobre diligências em andamento para não frustrar a investigação.",
+        "Autoridade policial que divulga informações do inquérito apenas na medida do interesse público, sem exageros."
+      ],
+      "dica": "Sigilo do IP é relativo (medida necessária), nunca absoluto — a SV 14 limita ainda mais seu alcance perante a defesa."
+    },
+    "lote": 1
+  },
+  {
+    "id": "ppn-0054",
+    "tema": "dpp-004",
+    "enunciado": "Nos termos da Súmula Vinculante 14 do STF, é assegurado ao advogado o direito de:",
+    "alternativas": [
+      "Acesso amplo a diligências em andamento, ainda não concluídas",
+      "Acesso a informações de outras investigações ainda não juntadas aos autos",
+      "Presidir o inquérito policial em conjunto com o delegado",
+      "Acesso amplo aos elementos de prova já documentados nos autos, relativos a diligências já concluídas"
+    ],
+    "gabarito": "D",
+    "explicacao": {
+      "texto": "A Súmula Vinculante 14 do STF assegura ao advogado o direito de acesso amplo aos elementos de prova já documentados nos autos do inquérito, relativos a diligências já concluídas, não alcançando diligências em andamento.",
+      "exemplos": [
+        "Advogado que requer vista dos autos para analisar laudo pericial já juntado ao inquérito.",
+        "Defensor que acessa depoimentos já colhidos e formalmente documentados para preparar a defesa técnica."
+      ],
+      "dica": "SV 14: acesso amplo ao que JÁ está documentado; diligências EM ANDAMENTO ficam fora do alcance da súmula."
+    },
+    "lote": 1
+  },
+  {
+    "id": "ppn-0055",
+    "tema": "dpp-004",
+    "enunciado": "Assinale a alternativa que apresenta uma pegadinha corretamente identificada na ficha de estudo sobre o sigilo do inquérito:",
+    "alternativas": [
+      "O sigilo do inquérito não é absoluto nem oponível à defesa técnica quanto ao que já foi formalmente documentado",
+      "O sigilo do inquérito é absoluto e oponível à defesa técnica quanto a tudo que já foi documentado",
+      "O sigilo do inquérito aplica-se apenas às investigações de crimes hediondos",
+      "O sigilo do inquérito pode ser oposto inclusive ao magistrado responsável pelo controle judicial"
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "A ficha destaca que o sigilo do inquérito não é absoluto nem oponível à defesa técnica quanto ao que já foi formalmente documentado, nos termos da Súmula Vinculante 14.",
+      "exemplos": [
+        "Advogado que obtém acesso a depoimento já reduzido a termo e juntado aos autos do inquérito.",
+        "Defesa técnica que não pode ser impedida de ver provas já formalizadas e documentadas na investigação."
+      ],
+      "dica": "Toda vez que a prova provar aparece 'formalmente documentada', a SV 14 garante acesso à defesa."
+    },
+    "lote": 1
+  },
+  {
+    "id": "ppn-0056",
+    "tema": "dpp-004",
+    "enunciado": "O inquérito policial é descrito como escrito porque:",
+    "alternativas": [
+      "Admite-se a produção de provas exclusivamente orais, sem necessidade de registro",
+      "Todos os atos são reduzidos a termo",
+      "Apenas o auto de prisão em flagrante precisa ser registrado por escrito",
+      "O delegado pode dispensar o registro de depoimentos quando entender desnecessário"
+    ],
+    "gabarito": "B",
+    "explicacao": {
+      "texto": "Uma das características do inquérito policial é ser escrito, significando que todos os atos são reduzidos a termo.",
+      "exemplos": [
+        "Depoimento de testemunha colhido oralmente pelo delegado e reduzido a termo nos autos do inquérito.",
+        "Auto de apreensão lavrado por escrito, documentando objeto relacionado ao crime investigado."
+      ],
+      "dica": "Característica 'escrito' = tudo reduzido a termo; é a base para a posterior análise do MP e do juiz."
+    },
+    "lote": 1
+  },
+  {
+    "id": "ppn-0057",
+    "tema": "dpp-004",
+    "enunciado": "Sobre a característica da oficiosidade do inquérito policial, é correto afirmar que ele é:",
+    "alternativas": [
+      "Instaurado exclusivamente a pedido do investigado",
+      "Conduzido por entidade privada contratada pelo Estado",
+      "Instaurado e conduzido por órgão estatal",
+      "Dispensável em qualquer hipótese de crime de ação penal pública"
+    ],
+    "gabarito": "C",
+    "explicacao": {
+      "texto": "O inquérito policial é oficioso e oficial, pois é instaurado e conduzido por órgão estatal, no caso, a autoridade policial.",
+      "exemplos": [
+        "Delegacia de polícia, como órgão estatal, instaurando e conduzindo o inquérito policial.",
+        "Autoridade policial estatal responsável pela condução de todas as diligências investigativas."
+      ],
+      "dica": "Oficioso/oficial = órgão estatal instaura e conduz; não se confunde com 'de ofício' (forma de instauração do art. 5º)."
+    },
+    "lote": 1
+  },
+  {
+    "id": "ppn-0058",
+    "tema": "dpp-004",
+    "enunciado": "A discricionariedade do inquérito policial refere-se à:",
+    "alternativas": [
+      "Liberdade do investigado para escolher as diligências a serem realizadas",
+      "Faculdade do juiz de determinar quais diligências o delegado deve realizar",
+      "Obrigação do Ministério Público de definir o roteiro investigativo do delegado",
+      "Possibilidade de a autoridade policial decidir livremente sobre a condução das diligências investigativas"
+    ],
+    "gabarito": "D",
+    "explicacao": {
+      "texto": "O inquérito policial é discricionário quanto à condução das diligências, cabendo à autoridade policial avaliar quais são necessárias à elucidação do fato.",
+      "exemplos": [
+        "Delegado que decide, conforme a necessidade do caso, requisitar perícia e colher depoimentos adicionais.",
+        "Autoridade policial que ordena a diligência que considera mais eficaz para esclarecer a autoria do crime."
+      ],
+      "dica": "Discricionariedade quanto às diligências é do delegado, mas sempre limitada pela indisponibilidade (não pode arquivar)."
+    },
+    "lote": 1
+  },
+  {
+    "id": "ppn-0059",
+    "tema": "dpp-004",
+    "enunciado": "O art. 17 do CPP estabelece que:",
+    "alternativas": [
+      "A autoridade policial não poderá mandar arquivar autos de inquérito",
+      "A autoridade policial poderá, mediante despacho fundamentado, arquivar o inquérito policial",
+      "O Ministério Público é obrigado a aceitar o arquivamento determinado pelo delegado",
+      "O arquivamento do inquérito independe de qualquer controle posterior"
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "A indisponibilidade do inquérito decorre justamente do art. 17 do CPP, segundo o qual a autoridade policial não pode arquivá-lo.",
+      "exemplos": [
+        "Delegado que, mesmo após concluir pela ausência de indícios suficientes, remete o inquérito ao Judiciário/MP, sem arquivá-lo diretamente.",
+        "Autos de inquérito enviados ao Ministério Público para que este, e não o delegado, decida sobre eventual arquivamento."
+      ],
+      "dica": "Fixe: art. 17 = delegado NÃO arquiva. Quem arquiva é o juiz, a pedido do MP (sistema atual pós-Pacote Anticrime)."
+    },
+    "lote": 1
+  },
+  {
+    "id": "ppn-0060",
+    "tema": "dpp-004",
+    "enunciado": "Em comparação com o processo judicial, o inquérito policial se distingue, entre outros aspectos, por:",
+    "alternativas": [
+      "Possuir contraditório e ampla defesa em sua forma plena",
+      "Ser inquisitivo, sigiloso na medida necessária, indisponível, oficioso/oficial, discricionário quanto às diligências e escrito",
+      "Ser conduzido exclusivamente por magistrado de instrução",
+      "Admitir recurso de apelação contra o indiciamento"
+    ],
+    "gabarito": "B",
+    "explicacao": {
+      "texto": "O inquérito policial possui características próprias que o distinguem do processo judicial: é escrito, sigiloso na medida necessária, indisponível, oficioso e oficial, discricionário quanto à condução das diligências e inquisitivo, sem contraditório e ampla defesa plenos.",
+      "exemplos": [
+        "Investigação conduzida pelo delegado com sigilo proporcional à necessidade do caso concreto.",
+        "Procedimento investigativo sem a estrutura de contraditório pleno típica da fase judicial."
+      ],
+      "dica": "Memorize o conjunto: escrito + sigiloso relativo + indisponível + oficioso/oficial + discricionário + inquisitivo."
+    },
+    "lote": 1
+  },
+  {
+    "id": "ppn-0061",
+    "tema": "dpp-005",
+    "enunciado": "Sobre a dispensabilidade do inquérito policial para a propositura da ação penal, é correto afirmar que:",
+    "alternativas": [
+      "A ação penal somente pode ser proposta com base em inquérito policial formalmente instaurado",
+      "A denúncia depende sempre de indiciamento formal pelo delegado de polícia",
+      "O titular da ação penal pode oferecer denúncia ou queixa com base em peças de informação diversas, desde que presente a justa causa",
+      "O inquérito é condição de procedibilidade obrigatória em todos os crimes"
+    ],
+    "gabarito": "C",
+    "explicacao": {
+      "texto": "O inquérito policial é peça dispensável para a propositura da ação penal, pois o titular da ação pode oferecer denúncia ou queixa com base em peças de informação diversas, desde que presente a justa causa (arts. 12, 27 e 39, §5º, CPP).",
+      "exemplos": [
+        "Ministério Público que oferece denúncia com base em procedimento investigatório próprio, sem inquérito policial formal.",
+        "Ofendido que oferece queixa-crime com base em documentos e testemunhas, independentemente de inquérito instaurado."
+      ],
+      "dica": "Inquérito é dispensável: o que é indispensável é a justa causa para a ação penal, não o inquérito em si."
+    },
+    "lote": 1
+  },
+  {
+    "id": "ppn-0062",
+    "tema": "dpp-005",
+    "enunciado": "Nos termos do art. 155 do CPP, o juiz formará sua convicção com base:",
+    "alternativas": [
+      "Exclusivamente nos elementos informativos colhidos na investigação",
+      "Apenas no indiciamento formal realizado pelo delegado",
+      "Nas conclusões do laudo pericial produzido na fase policial, com dispensa de qualquer prova judicial",
+      "Na prova produzida em contraditório judicial, não podendo fundamentar a condenação exclusivamente nos elementos informativos da investigação"
+    ],
+    "gabarito": "D",
+    "explicacao": {
+      "texto": "O art. 155 do CPP estabelece que o juiz formará sua convicção com base na prova produzida em contraditório judicial, não podendo fundamentar a condenação exclusivamente nos elementos informativos colhidos na investigação.",
+      "exemplos": [
+        "Juiz que condena com base em depoimentos colhidos em juízo, corroborados por elementos do inquérito.",
+        "Magistrado que, para absolver ou condenar, valoriza a prova produzida sob contraditório na instrução criminal."
+      ],
+      "dica": "Art. 155: condenação não pode se basear SÓ no inquérito; precisa de prova produzida em contraditório judicial."
+    },
+    "lote": 1
+  },
+  {
+    "id": "ppn-0063",
+    "tema": "dpp-005",
+    "enunciado": "São exemplos de provas que podem ser diretamente valoradas pelo juiz mesmo quando produzidas na fase inquisitorial:",
+    "alternativas": [
+      "Provas cautelares, não repetíveis e antecipadas, como perícias sobre vestígios que se deterioram",
+      "Depoimentos testemunhais colhidos pelo delegado sem a presença da defesa",
+      "Confissões extrajudiciais obtidas sem assistência de advogado",
+      "Informações colhidas em denúncia anônima não verificada"
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "A exceção à regra do art. 155 do CPP fica por conta das provas cautelares, não repetíveis e antecipadas, que podem ser diretamente valoradas pelo juiz mesmo quando produzidas na fase inquisitorial, pois nelas o contraditório é diferido ou prescindível.",
+      "exemplos": [
+        "Perícia sobre local de acidente de trânsito, cujos vestígios se deterioram rapidamente.",
+        "Exame de corpo de delito realizado logo após o fato, antes que as lesões desapareçam."
+      ],
+      "dica": "Memorize a tríade: cautelares + não repetíveis + antecipadas = valoráveis mesmo sem contraditório judicial pleno."
+    },
+    "lote": 1
+  },
+  {
+    "id": "ppn-0064",
+    "tema": "dpp-005",
+    "enunciado": "Para o Policial Rodoviário Federal, o exame pericial realizado durante a investigação de acidente de trânsito:",
+    "alternativas": [
+      "Precisa obrigatoriamente ser repetido em juízo para ter qualquer valor probatório",
+      "Não precisa ser repetido em juízo para ter valor probatório pleno, desde que respeitada a cadeia de custódia",
+      "Só pode ser considerado prova se realizado por perito oficial do Poder Judiciário",
+      "Perde automaticamente a validade se não homologado pelo Ministério Público em 24 horas"
+    ],
+    "gabarito": "B",
+    "explicacao": {
+      "texto": "Conforme a pegadinha destacada na ficha, o exame pericial realizado durante a investigação conduzida pelo PRF não precisa ser repetido em juízo para ter valor probatório pleno, desde que respeitada a cadeia de custódia.",
+      "exemplos": [
+        "Perícia de local de acidente de trânsito realizada pelo PRF, com preservação da cadeia de custódia dos vestígios.",
+        "Laudo pericial sobre danos ao veículo, elaborado na fase investigativa e aceito como prova em juízo sem necessidade de repetição."
+      ],
+      "dica": "Perícia + vestígios que se deterioram + cadeia de custódia preservada = valor probatório pleno, sem necessidade de repetição."
+    },
+    "lote": 1
+  },
+  {
+    "id": "ppn-0065",
+    "tema": "dpp-005",
+    "enunciado": "A exigência da justa causa para o oferecimento de denúncia ou queixa, prevista nos arts. 12, 27 e 39, §5º, do CPP, relaciona-se com:",
+    "alternativas": [
+      "A necessidade de inquérito policial formalmente concluído em todos os casos",
+      "A obrigatoriedade de confissão do investigado antes da denúncia",
+      "A existência de lastro probatório mínimo que legitime a persecução penal, ainda que por peças de informação diversas do inquérito",
+      "A exigência de prévia condenação em primeira instância"
+    ],
+    "gabarito": "C",
+    "explicacao": {
+      "texto": "Como o inquérito é dispensável para a propositura da ação penal, a lei exige a presença de justa causa, ou seja, lastro probatório mínimo, que pode advir de peças de informação diversas do inquérito policial.",
+      "exemplos": [
+        "Denúncia lastreada em documentos e laudos obtidos fora do inquérito formal, mas suficientes para configurar justa causa.",
+        "Queixa-crime oferecida com base em prova documental reunida pelo próprio ofendido."
+      ],
+      "dica": "Justa causa = lastro probatório mínimo; pode vir do inquérito ou de peças de informação diversas."
+    },
+    "lote": 1
+  },
+  {
+    "id": "ppn-0066",
+    "tema": "dpp-005",
+    "enunciado": "Assinale a alternativa correta sobre o motivo pelo qual as provas cautelares, não repetíveis e antecipadas dispensam a repetição em contraditório judicial pleno:",
+    "alternativas": [
+      "Porque são sempre produzidas por determinação do juiz",
+      "Porque a defesa técnica participa obrigatoriamente de sua produção na fase policial",
+      "Porque substituem integralmente a necessidade de instrução criminal",
+      "Porque nelas o contraditório é diferido ou prescindível"
+    ],
+    "gabarito": "D",
+    "explicacao": {
+      "texto": "Nas provas cautelares, não repetíveis e antecipadas, o contraditório é diferido ou prescindível, o que justifica sua valoração direta pelo juiz mesmo quando produzidas na fase inquisitorial.",
+      "exemplos": [
+        "Exame pericial sobre vestígios de acidente de trânsito, cuja produção não pode aguardar o contraditório judicial.",
+        "Perícia balística realizada logo após o fato, antes da deterioração de elementos relevantes."
+      ],
+      "dica": "'Contraditório diferido' é a expressão técnica: o contraditório ocorre depois (sobre o laudo), não antes (na produção)."
+    },
+    "lote": 1
+  },
+  {
+    "id": "ppn-0067",
+    "tema": "dpp-005",
+    "enunciado": "Sobre o valor probatório dos elementos colhidos no inquérito policial em relação à sentença condenatória, é correto afirmar que:",
+    "alternativas": [
+      "Não podem fundamentar exclusivamente a condenação, nos termos do art. 155 do CPP",
+      "Podem fundamentar exclusivamente a condenação, dispensando qualquer prova judicial",
+      "Têm valor probatório superior ao das provas produzidas em juízo",
+      "São sempre nulos e não podem ser considerados pelo juiz"
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "Os elementos informativos colhidos na investigação não podem fundamentar exclusivamente a condenação, conforme o art. 155 do CPP, que exige prova produzida em contraditório judicial, ressalvadas as provas cautelares, não repetíveis e antecipadas.",
+      "exemplos": [
+        "Juiz que utiliza o inquérito apenas como pano de fundo, condenando com base na prova judicializada.",
+        "Sentença fundamentada principalmente nos depoimentos colhidos sob contraditório durante a instrução."
+      ],
+      "dica": "Elementos do IP podem embasar a denúncia, mas não a condenação isoladamente — salvo a exceção das provas cautelares."
+    },
+    "lote": 1
+  },
+  {
+    "id": "ppn-0068",
+    "tema": "dpp-005",
+    "enunciado": "Quanto à propositura da ação penal sem inquérito policial prévio, é correto afirmar que:",
+    "alternativas": [
+      "É sempre vedada, por ausência de justa causa",
+      "É admitida, desde que o titular da ação disponha de peças de informação diversas que demonstrem justa causa",
+      "Somente é admitida nos crimes de menor potencial ofensivo",
+      "Depende de autorização expressa do juiz competente antes do oferecimento da denúncia"
+    ],
+    "gabarito": "B",
+    "explicacao": {
+      "texto": "Como destacado na ficha, o inquérito policial é peça dispensável para a propositura da ação penal, pois o titular da ação pode oferecer denúncia ou queixa com base em peças de informação diversas, desde que presente a justa causa.",
+      "exemplos": [
+        "Promotor que oferece denúncia com base em procedimento administrativo disciplinar que revela indícios de crime.",
+        "Queixa-crime fundamentada em documentos e testemunhas reunidos pelo próprio ofendido, sem inquérito."
+      ],
+      "dica": "A regra geral é a dispensabilidade do IP; o que não pode faltar é a justa causa para a ação penal."
+    },
+    "lote": 1
+  },
+  {
+    "id": "ppn-0069",
+    "tema": "dpp-005",
+    "enunciado": "A regra geral do art. 155 do CPP, que veda a condenação baseada exclusivamente em elementos do inquérito, é excepcionada por:",
+    "alternativas": [
+      "Qualquer depoimento colhido pela autoridade policial",
+      "Interrogatório do investigado realizado sem advogado",
+      "Provas cautelares, não repetíveis e antecipadas",
+      "Informações obtidas por meio de denúncia anônima não verificada"
+    ],
+    "gabarito": "C",
+    "explicacao": {
+      "texto": "A exceção à regra do art. 155 do CPP fica por conta das provas cautelares, não repetíveis e antecipadas, que podem ser diretamente valoradas pelo juiz mesmo quando produzidas na fase inquisitorial.",
+      "exemplos": [
+        "Perícia de local de crime realizada logo após o fato, cujos vestígios não poderiam ser recriados posteriormente.",
+        "Exame de corpo de delito feito a tempo de registrar lesões que logo desapareceriam."
+      ],
+      "dica": "A exceção do art. 155 é restrita: só provas cautelares/não repetíveis/antecipadas, nunca depoimentos comuns do IP."
+    },
+    "lote": 1
+  },
+  {
+    "id": "ppn-0070",
+    "tema": "dpp-005",
+    "enunciado": "A cadeia de custódia, mencionada na ficha em relação ao exame pericial realizado pelo PRF, tem como principal função:",
+    "alternativas": [
+      "Substituir a necessidade de perícia oficial",
+      "Autorizar a destruição dos vestígios após a lavratura do boletim de ocorrência",
+      "Dispensar qualquer registro documental da perícia realizada",
+      "Garantir a idoneidade e a rastreabilidade dos vestígios desde a coleta até a utilização como prova em juízo"
+    ],
+    "gabarito": "D",
+    "explicacao": {
+      "texto": "A ficha associa a validade probatória plena do exame pericial realizado na investigação ao respeito à cadeia de custódia, que garante a idoneidade e a rastreabilidade dos vestígios coletados.",
+      "exemplos": [
+        "PRF documentando a coleta, acondicionamento e encaminhamento dos vestígios de um acidente ao órgão pericial.",
+        "Registro formal de cada etapa de manuseio de uma amostra coletada em rodovia, até sua análise final."
+      ],
+      "dica": "Cadeia de custódia = rastreabilidade do vestígio; é o que garante a validade da perícia não repetida em juízo."
+    },
+    "lote": 1
+  },
+  {
+    "id": "ppn-0071",
+    "tema": "dpp-006",
+    "enunciado": "No plano federal, a função de polícia judiciária é exercida, nos termos do art. 144, §1º, da CF, pela:",
+    "alternativas": [
+      "Polícia Federal, quanto às infrações contra a ordem política e social, interesse da União, repercussão interestadual/internacional e tráfico ilícito de entorpecentes",
+      "Polícia Rodoviária Federal, em qualquer infração penal",
+      "Polícia Civil, em todas as infrações de competência federal",
+      "Guarda Municipal, nas infrações de trânsito em rodovias federais"
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "A função de polícia judiciária é exercida, no plano federal, pela Polícia Federal, quanto às infrações penais contra a ordem política e social, interesse da União, infrações de repercussão interestadual ou internacional e tráfico ilícito de entorpecentes.",
+      "exemplos": [
+        "Polícia Federal investigando crime de tráfico internacional de drogas apreendido em fronteira.",
+        "Polícia Federal apurando crime de repercussão interestadual envolvendo quadrilha organizada."
+      ],
+      "dica": "Fixe o rol do art. 144, §1º, CF: ordem política/social, interesse da União, repercussão interestadual/internacional, tráfico de entorpecentes."
+    },
+    "lote": 1
+  },
+  {
+    "id": "ppn-0072",
+    "tema": "dpp-006",
+    "enunciado": "Às polícias civis estaduais cabe:",
+    "alternativas": [
+      "A apuração exclusiva de crimes de competência da Justiça Federal",
+      "A apuração residual das infrações penais estaduais, ressalvada a competência da União",
+      "A presidência do inquérito policial federal em conjunto com a Polícia Federal",
+      "A apuração de crimes de tráfico internacional de entorpecentes"
+    ],
+    "gabarito": "B",
+    "explicacao": {
+      "texto": "Cabe às polícias civis a apuração residual das infrações estaduais, enquanto à Polícia Federal cabe a apuração das infrações de interesse da União e das demais hipóteses previstas no art. 144, §1º, da CF.",
+      "exemplos": [
+        "Polícia Civil investigando furto qualificado praticado dentro de um município, sem interesse da União.",
+        "Delegacia estadual apurando homicídio sem qualquer conexão com crime federal."
+      ],
+      "dica": "'Residual' é a palavra-chave: polícia civil cuida do que não for atribuição expressa da Polícia Federal."
+    },
+    "lote": 1
+  },
+  {
+    "id": "ppn-0073",
+    "tema": "dpp-006",
+    "enunciado": "A presidência do inquérito policial é privativa:",
+    "alternativas": [
+      "Do membro do Ministério Público, nos termos do art. 129, VIII, da CF",
+      "Do juiz competente para julgar o feito",
+      "Do delegado de polícia, não se admitindo sua substituição por outra autoridade",
+      "Do Policial Rodoviário Federal responsável pela prisão em flagrante"
+    ],
+    "gabarito": "C",
+    "explicacao": {
+      "texto": "A presidência do inquérito é privativa do delegado de polícia (art. 4º, caput e parágrafo único, CPP, e art. 2º, §1º, Lei 12.830/2013), não se admitindo sua substituição por outra autoridade.",
+      "exemplos": [
+        "Delegado de polícia civil presidindo inquérito sobre crime estadual de sua circunscrição.",
+        "Delegado de polícia federal presidindo investigação de crime de competência da União."
+      ],
+      "dica": "Privatividade da presidência do IP pelo delegado é regra absoluta — nenhuma outra autoridade pode substituí-lo."
+    },
+    "lote": 1
+  },
+  {
+    "id": "ppn-0074",
+    "tema": "dpp-006",
+    "enunciado": "Sobre o Ministério Público e o inquérito policial, é correto afirmar que o MP:",
+    "alternativas": [
+      "Pode presidir diretamente o inquérito policial quando entender necessário",
+      "Está impedido de requisitar qualquer diligência investigativa ao delegado",
+      "Depende de autorização judicial para requisitar a instauração de inquérito policial",
+      "Não preside inquérito policial, mas pode requisitar diligências e a instauração do procedimento, além de possuir poder investigatório próprio"
+    ],
+    "gabarito": "D",
+    "explicacao": {
+      "texto": "O Ministério Público não preside inquérito policial, mas pode requisitar diligências e a instauração do procedimento (art. 129, VIII, CF), além de possuir poder investigatório próprio reconhecido pelo STF (RE 593.727).",
+      "exemplos": [
+        "Promotor de Justiça requisitando ao delegado a instauração de inquérito sobre fato de que teve conhecimento.",
+        "Membro do MP conduzindo procedimento investigatório criminal próprio, com base no poder investigatório reconhecido pelo STF."
+      ],
+      "dica": "MP não preside, mas requisita diligências/instauração e tem poder investigatório próprio (RE 593.727) — são três pontos distintos."
+    },
+    "lote": 1
+  },
+  {
+    "id": "ppn-0075",
+    "tema": "dpp-006",
+    "enunciado": "O reconhecimento do poder investigatório próprio do Ministério Público pelo Supremo Tribunal Federal deu-se no julgamento do:",
+    "alternativas": [
+      "RE 593.727",
+      "HC 126.292",
+      "ADPF 153",
+      "RE 666.094"
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "O STF reconheceu o poder investigatório próprio do Ministério Público no julgamento do RE 593.727, conforme indicado expressamente na ficha de estudo.",
+      "exemplos": [
+        "Precedente do STF que valida a condução de procedimento investigatório criminal diretamente pelo Ministério Público.",
+        "Fundamento jurisprudencial citado para legitimar diligências investigativas conduzidas por promotores."
+      ],
+      "dica": "Grave o número do precedente: RE 593.727 é o leading case sobre poder investigatório do MP."
+    },
+    "lote": 1
+  },
+  {
+    "id": "ppn-0076",
+    "tema": "dpp-006",
+    "enunciado": "No que diz respeito à atuação da Polícia Rodoviária Federal, é correto afirmar que ela:",
+    "alternativas": [
+      "Exerce função de polícia judiciária plena, podendo presidir inquéritos policiais",
+      "Não exerce função de polícia judiciária, devendo encaminhar o preso e os autos ao delegado de polícia competente",
+      "Substitui o delegado de polícia na condução de investigações envolvendo tráfico de drogas em rodovias",
+      "Tem competência para decidir sobre o oferecimento de denúncia nos casos de flagrante em rodovia"
+    ],
+    "gabarito": "B",
+    "explicacao": {
+      "texto": "A Polícia Rodoviária Federal não exerce função de polícia judiciária: realiza prisões em flagrante e lavra termos circunstanciados nas rodovias federais, mas deve encaminhar o preso e os autos ao delegado de polícia competente.",
+      "exemplos": [
+        "PRF que, após prisão em flagrante por tráfico em rodovia federal, encaminha o preso e a documentação ao delegado.",
+        "Agente do PRF lavrando termo circunstanciado de infração de menor potencial ofensivo e remetendo-o à autoridade policial."
+      ],
+      "dica": "PRF = polícia ostensiva/administrativa de trânsito, NÃO polícia judiciária; sempre encaminha ao delegado."
+    },
+    "lote": 1
+  },
+  {
+    "id": "ppn-0077",
+    "tema": "dpp-006",
+    "enunciado": "A base normativa que estabelece ser a presidência do inquérito policial privativa do delegado de polícia encontra-se:",
+    "alternativas": [
+      "Apenas na Constituição Federal, art. 144, §4º",
+      "Exclusivamente em resolução do Conselho Nacional do Ministério Público",
+      "No art. 4º, caput e parágrafo único, do CPP, e no art. 2º, §1º, da Lei 12.830/2013",
+      "No art. 5º da Lei de Introdução às Normas do Direito Brasileiro"
+    ],
+    "gabarito": "C",
+    "explicacao": {
+      "texto": "A privatividade da presidência do inquérito policial pelo delegado de polícia está prevista no art. 4º, caput e parágrafo único, do CPP, e no art. 2º, §1º, da Lei 12.830/2013.",
+      "exemplos": [
+        "Delegado de polícia civil atuando com base no art. 4º do CPP na condução de inquérito.",
+        "Aplicação do art. 2º, §1º, da Lei 12.830/2013 para reafirmar a privatividade da função do delegado."
+      ],
+      "dica": "Associe sempre: privatividade da presidência do IP = art. 4º CPP + art. 2º, §1º, Lei 12.830/2013."
+    },
+    "lote": 1
+  },
+  {
+    "id": "ppn-0078",
+    "tema": "dpp-006",
+    "enunciado": "Assinale a alternativa que descreve corretamente a atuação do Policial Rodoviário Federal após a realização de uma prisão em flagrante em rodovia federal:",
+    "alternativas": [
+      "Deve soltar o preso imediatamente, por não ter atribuição de polícia judiciária",
+      "Deve presidir ele mesmo o inquérito policial decorrente do flagrante",
+      "Deve aguardar autorização do Ministério Público antes de lavrar qualquer documento",
+      "Deve encaminhar o preso e os autos ao delegado de polícia competente para os procedimentos cabíveis"
+    ],
+    "gabarito": "D",
+    "explicacao": {
+      "texto": "A Polícia Rodoviária Federal realiza prisões em flagrante e lavra termos circunstanciados nas rodovias federais, mas deve encaminhar o preso e os autos ao delegado de polícia competente, que detém a atribuição para presidir a investigação.",
+      "exemplos": [
+        "PRF que, após flagrante por porte ilegal de arma em rodovia, encaminha o conduzido à delegacia competente.",
+        "Agente do PRF elaborando a documentação do flagrante para posterior análise do delegado e do MP."
+      ],
+      "dica": "O fluxo correto é: PRF flagra → encaminha ao delegado → delegado preside o IP → MP decide sobre a denúncia."
+    },
+    "lote": 1
+  },
+  {
+    "id": "ppn-0079",
+    "tema": "dpp-006",
+    "enunciado": "Sobre a repartição de atribuições investigativas no plano federal, é correto afirmar que infrações penais de repercussão interestadual ou internacional são, em regra, atribuição:",
+    "alternativas": [
+      "Da Polícia Federal, nos termos do art. 144, §1º, da CF",
+      "Da Polícia Civil do estado onde o fato ocorreu",
+      "Do Ministério Público estadual, com exclusão da Polícia Federal",
+      "Da Polícia Rodoviária Federal, por força de sua atuação em rodovias interestaduais"
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "A Polícia Federal exerce a função de polícia judiciária quanto às infrações penais contra a ordem política e social, interesse da União, infrações de repercussão interestadual ou internacional e tráfico ilícito de entorpecentes.",
+      "exemplos": [
+        "Polícia Federal investigando organização criminosa que atua em diversos estados da federação.",
+        "Polícia Federal apurando esquema de contrabando com repercussão internacional."
+      ],
+      "dica": "'Repercussão interestadual ou internacional' é expressão-chave que aponta sempre para a atribuição da Polícia Federal."
+    },
+    "lote": 1
+  },
+  {
+    "id": "ppn-0080",
+    "tema": "dpp-006",
+    "enunciado": "É correto afirmar que a requisição de diligências pelo Ministério Público ao delegado de polícia:",
+    "alternativas": [
+      "Equivale à presidência do inquérito pelo próprio MP",
+      "Decorre do art. 129, VIII, da Constituição Federal, sem que isso configure presidência do inquérito pelo MP",
+      "É vedada pela Constituição Federal, por violar a privatividade do delegado",
+      "Só pode ocorrer mediante autorização prévia do juiz"
+    ],
+    "gabarito": "B",
+    "explicacao": {
+      "texto": "O Ministério Público não preside inquérito policial, mas pode requisitar diligências e a instauração do procedimento, com fundamento no art. 129, VIII, da Constituição Federal.",
+      "exemplos": [
+        "Promotor que requisita ao delegado a oitiva de determinada testemunha relevante para o caso.",
+        "MP requisitando a instauração de inquérito após receber notícia de crime de ação pública."
+      ],
+      "dica": "Requisitar diligência não é presidir: o delegado continua conduzindo o IP, apenas atendendo à requisição do MP."
+    },
+    "lote": 1
+  },
+  {
+    "id": "ppn-0081",
+    "tema": "dpp-007",
+    "enunciado": "A notitia criminis é corretamente definida como:",
+    "alternativas": [
+      "O ato de oferecimento da denúncia pelo Ministério Público",
+      "A sentença que reconhece a autoria de um crime",
+      "O conhecimento, pela autoridade policial, da ocorrência de uma infração penal",
+      "O laudo pericial que comprova a materialidade do crime"
+    ],
+    "gabarito": "C",
+    "explicacao": {
+      "texto": "Notitia criminis é o conhecimento, pela autoridade policial, da ocorrência de uma infração penal, podendo chegar ao conhecimento da autoridade de diferentes formas.",
+      "exemplos": [
+        "Delegado que toma conhecimento de um furto por meio de boletim de ocorrência registrado pela vítima.",
+        "Autoridade policial que recebe comunicação sobre um acidente de trânsito com vítima fatal em rodovia."
+      ],
+      "dica": "Notitia criminis é gênero; suas espécies são direta/espontânea, indireta/provocada e de cognição coercitiva."
+    },
+    "lote": 1
+  },
+  {
+    "id": "ppn-0082",
+    "tema": "dpp-007",
+    "enunciado": "A notitia criminis de cognição direta ou espontânea ocorre quando:",
+    "alternativas": [
+      "A autoridade toma conhecimento do fato por meio de requisição do Ministério Público",
+      "O fato se impõe à autoridade por meio da prisão em flagrante",
+      "O conhecimento decorre de representação do ofendido",
+      "A autoridade toma conhecimento por meios ordinários, como denúncia anônima ou atuação de rotina"
+    ],
+    "gabarito": "D",
+    "explicacao": {
+      "texto": "A cognitio directa (notitia criminis direta ou espontânea) ocorre quando a autoridade toma conhecimento por meios ordinários, como denúncia anônima ou atuação de rotina.",
+      "exemplos": [
+        "PRF que, em patrulhamento de rotina, constata situação de flagrante delito na rodovia.",
+        "Delegado que recebe denúncia anônima e passa a apurar fato relatado em atuação de rotina."
+      ],
+      "dica": "'Direta/espontânea' = meios ordinários (rotina, denúncia anônima), sem provocação formal de terceiro legitimado."
+    },
+    "lote": 1
+  },
+  {
+    "id": "ppn-0083",
+    "tema": "dpp-007",
+    "enunciado": "A notitia criminis de cognição coercitiva caracteriza-se por ocorrer:",
+    "alternativas": [
+      "Na prisão em flagrante, quando o próprio fato se impõe à autoridade",
+      "Mediante requisição da autoridade judiciária",
+      "Por meio de representação do ofendido em crime de ação pública condicionada",
+      "Exclusivamente mediante requerimento escrito do investigado"
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "A cognição coercitiva ocorre na prisão em flagrante, quando o próprio fato se impõe à autoridade, dispensando qualquer provocação externa para que ela tome conhecimento da infração.",
+      "exemplos": [
+        "PRF que surpreende condutor em flagrante de embriaguez ao volante durante fiscalização.",
+        "Flagrante de porte de arma de fogo constatado diretamente pelo agente durante abordagem."
+      ],
+      "dica": "Cognição coercitiva = flagrante; o próprio fato 'se impõe' à autoridade, sem necessidade de notícia prévia."
+    },
+    "lote": 1
+  },
+  {
+    "id": "ppn-0084",
+    "tema": "dpp-007",
+    "enunciado": "A delatio criminis é corretamente definida como:",
+    "alternativas": [
+      "O conhecimento do crime pela própria autoridade policial em patrulhamento de rotina",
+      "Espécie de notitia criminis indireta consistente na comunicação do fato por terceiro que não é a vítima",
+      "A confissão do investigado perante o delegado de polícia",
+      "O requerimento formal do ofendido para instauração de inquérito"
+    ],
+    "gabarito": "B",
+    "explicacao": {
+      "texto": "Delatio criminis é espécie de notitia criminis indireta consistente na comunicação do fato por terceiro que não é a vítima.",
+      "exemplos": [
+        "Testemunha que comunica à polícia a ocorrência de um crime presenciado por ela.",
+        "Disque-denúncia recebido pela autoridade policial sobre suposta prática de crime por terceiro."
+      ],
+      "dica": "Delatio criminis = comunicação por TERCEIRO (não a vítima); se fosse a vítima, seria outra modalidade de notitia criminis."
+    },
+    "lote": 1
+  },
+  {
+    "id": "ppn-0085",
+    "tema": "dpp-007",
+    "enunciado": "Sobre a delatio criminis inqualificada (denúncia anônima), é correto afirmar que:",
+    "alternativas": [
+      "Autoriza, por si só, a instauração imediata do inquérito policial",
+      "É sempre nula e não pode ser utilizada pela autoridade policial para qualquer finalidade",
+      "Não autoriza, por si só, a instauração imediata do inquérito, devendo haver verificação preliminar de verossimilhança",
+      "Substitui a necessidade de fundada suspeita para abordagem policial"
+    ],
+    "gabarito": "C",
+    "explicacao": {
+      "texto": "A delatio criminis inqualificada (anônima, 'disque-denúncia') não autoriza, por si só, a instauração imediata do inquérito policial, devendo a autoridade realizar verificação preliminar antes de formalizar a investigação, sob pena de nulidade por ausência de justa causa.",
+      "exemplos": [
+        "Delegado que, após receber denúncia anônima, realiza diligências preliminares para apurar sua verossimilhança.",
+        "Autoridade policial que busca elementos objetivos antes de instaurar formalmente a investigação com base em denúncia anônima."
+      ],
+      "dica": "Denúncia anônima nunca basta sozinha: sempre exige verificação preliminar (às vezes chamada de VPI) antes do IP."
+    },
+    "lote": 1
+  },
+  {
+    "id": "ppn-0086",
+    "tema": "dpp-007",
+    "enunciado": "Para o Policial Rodoviário Federal, uma denúncia anônima sobre transporte de entorpecentes em determinado veículo:",
+    "alternativas": [
+      "Autoriza, por si só, a abordagem e busca veicular, independentemente de outros elementos",
+      "Deve ser ignorada pelo PRF, que não pode agir com base em denúncias anônimas",
+      "Só pode ser utilizada se confirmada previamente por mandado judicial",
+      "Não dispensa a necessidade de elementos objetivos (fundada suspeita) para justificar a abordagem e eventual busca veicular"
+    ],
+    "gabarito": "D",
+    "explicacao": {
+      "texto": "Para o PRF, uma denúncia anônima sobre transporte de entorpecentes em determinado veículo não dispensa a necessidade de elementos objetivos (fundada suspeita) para justificar a abordagem e eventual busca veicular.",
+      "exemplos": [
+        "PRF que recebe denúncia anônima e, somada a comportamento suspeito do condutor, realiza a abordagem com fundada suspeita.",
+        "Agente que associa a denúncia anônima a outros indícios objetivos antes de proceder à busca veicular."
+      ],
+      "dica": "Denúncia anônima isolada não gera fundada suspeita automaticamente: precisa de elementos objetivos somados a ela."
+    },
+    "lote": 1
+  },
+  {
+    "id": "ppn-0087",
+    "tema": "dpp-007",
+    "enunciado": "A notitia criminis de cognição indireta ou provocada decorre de:",
+    "alternativas": [
+      "Requisição, requerimento ou representação",
+      "Atuação de rotina da autoridade policial",
+      "Prisão em flagrante realizada pela própria autoridade",
+      "Confissão espontânea do autor do fato"
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "A notitia criminis indireta ou provocada (cognitio provocada) ocorre quando decorre de requisição, requerimento ou representação, distinguindo-se da cognição direta, que advém de meios ordinários.",
+      "exemplos": [
+        "Delegado que instaura inquérito após requisição do Ministério Público.",
+        "Instauração de investigação a partir de representação do ofendido em crime de ação pública condicionada."
+      ],
+      "dica": "Cognição indireta/provocada: requisição (autoridade), requerimento (ofendido) ou representação (ofendido, ação condicionada)."
+    },
+    "lote": 1
+  },
+  {
+    "id": "ppn-0088",
+    "tema": "dpp-007",
+    "enunciado": "A ausência de verificação preliminar de verossimilhança antes da instauração de inquérito com base em delatio criminis inqualificada pode acarretar:",
+    "alternativas": [
+      "A automática absolvição do investigado em eventual processo",
+      "A nulidade da investigação, por ausência de justa causa",
+      "A responsabilização criminal obrigatória do delegado",
+      "Nenhuma consequência jurídica relevante"
+    ],
+    "gabarito": "B",
+    "explicacao": {
+      "texto": "A instauração do inquérito sem a devida verificação preliminar de verossimilhança da denúncia anônima pode acarretar nulidade por ausência de justa causa, conforme destacado na ficha de estudo.",
+      "exemplos": [
+        "Inquérito instaurado unicamente com base em denúncia anônima não verificada, posteriormente anulado por falta de justa causa.",
+        "Investigação iniciada sem qualquer diligência preliminar de checagem da verossimilhança da notícia anônima."
+      ],
+      "dica": "A consequência jurídica central é a nulidade por ausência de justa causa — associe sempre esses dois conceitos."
+    },
+    "lote": 1
+  },
+  {
+    "id": "ppn-0089",
+    "tema": "dpp-007",
+    "enunciado": "Assinale a alternativa que relaciona corretamente a espécie de notitia criminis ao respectivo exemplo:",
+    "alternativas": [
+      "Cognição coercitiva: delegado que recebe requisição do juiz para instaurar inquérito",
+      "Delatio criminis: comunicação do fato pela própria vítima do crime",
+      "Cognição direta: autoridade que toma conhecimento do crime durante patrulhamento de rotina",
+      "Cognição indireta: fato que se impõe à autoridade no momento do flagrante"
+    ],
+    "gabarito": "C",
+    "explicacao": {
+      "texto": "A cognitio directa (notitia criminis direta ou espontânea) ocorre quando a autoridade toma conhecimento por meios ordinários, como atuação de rotina, o que é corretamente associado ao patrulhamento rotineiro.",
+      "exemplos": [
+        "PRF que, durante fiscalização de rotina em rodovia, identifica veículo com sinais de adulteração e constata o crime.",
+        "Policial que, em ronda ordinária, presencia a prática de uma infração penal sem qualquer provocação externa."
+      ],
+      "dica": "Cuidado com as trocas: requisição é cognição indireta; flagrante é cognição coercitiva; delatio é de terceiro, não da vítima."
+    },
+    "lote": 1
+  },
+  {
+    "id": "ppn-0090",
+    "tema": "dpp-007",
+    "enunciado": "A fundada suspeita, exigida para a abordagem e busca veicular pelo PRF mesmo diante de denúncia anônima, relaciona-se com qual garantia do investigado?",
+    "alternativas": [
+      "O direito ao silêncio durante o interrogatório judicial",
+      "O direito de recorrer da decisão de instauração do inquérito",
+      "A garantia de acesso amplo aos autos do inquérito já documentados",
+      "A necessidade de elementos objetivos que legitimem a restrição de direitos, evitando abordagens arbitrárias"
+    ],
+    "gabarito": "D",
+    "explicacao": {
+      "texto": "A exigência de elementos objetivos (fundada suspeita) para justificar a abordagem e a busca veicular, mesmo diante de denúncia anônima, visa evitar restrições de direitos sem lastro mínimo, resguardando o investigado de abordagens arbitrárias.",
+      "exemplos": [
+        "PRF que, antes de revistar um veículo, verifica elementos concretos de suspeita além da mera denúncia anônima.",
+        "Abordagem fundamentada em comportamento evasivo do condutor somado a informações levantadas no local."
+      ],
+      "dica": "Fundada suspeita é garantia contra arbitrariedade: impede que mera denúncia anônima, isolada, justifique a busca veicular."
+    },
+    "lote": 1
+  },
+  {
+    "id": "ppn-0091",
+    "tema": "dpp-008",
+    "enunciado": "O art. 5º do CPP prevê, como formas de instauração do inquérito policial, nos crimes de ação penal pública incondicionada, a instauração:",
+    "alternativas": [
+      "De ofício, mediante portaria",
+      "Exclusivamente mediante requerimento do ofendido",
+      "Somente por determinação do Ministério Público",
+      "Apenas mediante auto de prisão em flagrante"
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "O art. 5º do CPP prevê que, nos crimes de ação penal pública incondicionada, o inquérito pode ser instaurado de ofício, mediante portaria, pela própria autoridade policial.",
+      "exemplos": [
+        "Delegado que, ao tomar conhecimento de um crime de ação pública incondicionada, instaura o inquérito por portaria.",
+        "Autoridade policial que, de ofício, dá início às investigações sobre furto qualificado de que teve notícia."
+      ],
+      "dica": "'De ofício, mediante portaria' só se aplica aos crimes de ação pública incondicionada — fixe essa restrição."
+    },
+    "lote": 1
+  },
+  {
+    "id": "ppn-0092",
+    "tema": "dpp-008",
+    "enunciado": "Além da instauração de ofício, o art. 5º do CPP prevê também a instauração do inquérito policial por:",
+    "alternativas": [
+      "Decisão exclusiva do Tribunal de Justiça",
+      "Requisição da autoridade judiciária ou do Ministério Público, requerimento do ofendido e auto de prisão em flagrante",
+      "Deliberação do Conselho Nacional de Justiça",
+      "Determinação do Poder Legislativo estadual"
+    ],
+    "gabarito": "B",
+    "explicacao": {
+      "texto": "O art. 5º do CPP prevê as formas de instauração do inquérito policial: de ofício, mediante portaria; por requisição da autoridade judiciária ou do Ministério Público; por requerimento do ofendido; e mediante auto de prisão em flagrante.",
+      "exemplos": [
+        "Juiz que requisita ao delegado a instauração de inquérito sobre fato que chegou ao seu conhecimento no processo.",
+        "Ofendido que, por meio de advogado, requer formalmente a instauração de inquérito à autoridade policial."
+      ],
+      "dica": "Decore o rol completo do art. 5º: de ofício (portaria), requisição, requerimento e auto de prisão em flagrante."
+    },
+    "lote": 1
+  },
+  {
+    "id": "ppn-0093",
+    "tema": "dpp-008",
+    "enunciado": "A requisição da autoridade judiciária ou do Ministério Público para instauração de inquérito policial caracteriza-se por ser:",
+    "alternativas": [
+      "Uma sugestão que o delegado pode livremente recusar",
+      "Um pedido sujeito a despacho discricionário da autoridade policial",
+      "Uma ordem, de cumprimento obrigatório pelo delegado, que não pode recusar a instauração",
+      "Uma faculdade que depende de concordância do investigado"
+    ],
+    "gabarito": "C",
+    "explicacao": {
+      "texto": "A requisição da autoridade judiciária ou do Ministério Público é ordem, de cumprimento obrigatório pelo delegado, que não pode recusar a instauração do inquérito.",
+      "exemplos": [
+        "Delegado que instaura inquérito imediatamente após receber requisição do Ministério Público.",
+        "Autoridade policial que dá cumprimento obrigatório à requisição judicial para apurar determinado fato."
+      ],
+      "dica": "Requisição = ordem vinculante; o delegado é obrigado a instaurar, sem margem de recusa."
+    },
+    "lote": 1
+  },
+  {
+    "id": "ppn-0094",
+    "tema": "dpp-008",
+    "enunciado": "Diferentemente da requisição, o requerimento do ofendido para instauração de inquérito policial:",
+    "alternativas": [
+      "Também é ordem vinculante, de cumprimento obrigatório pelo delegado",
+      "Deve ser obrigatoriamente deferido, sem qualquer análise do delegado",
+      "Somente pode ser apresentado por meio de advogado constituído",
+      "Está sujeito a despacho da autoridade policial, que pode indeferi-lo quando entender ausentes elementos mínimos"
+    ],
+    "gabarito": "D",
+    "explicacao": {
+      "texto": "O requerimento do ofendido está sujeito a despacho da autoridade policial, que pode indeferi-lo quando entender ausentes elementos mínimos, cabendo recurso ao chefe de polícia (art. 5º, §2º, CPP).",
+      "exemplos": [
+        "Delegado que indefere requerimento de ofendido por entender inexistentes elementos mínimos de materialidade.",
+        "Ofendido que, diante do indeferimento, recorre ao chefe de polícia nos termos do art. 5º, §2º, do CPP."
+      ],
+      "dica": "Requerimento = sujeito a despacho (pode ser indeferido); requisição = ordem vinculante (não pode ser recusada)."
+    },
+    "lote": 1
+  },
+  {
+    "id": "ppn-0095",
+    "tema": "dpp-008",
+    "enunciado": "Em caso de indeferimento do requerimento de instauração de inquérito pela autoridade policial, cabe ao ofendido:",
+    "alternativas": [
+      "Interpor recurso ao chefe de polícia, nos termos do art. 5º, §2º, do CPP",
+      "Recorrer diretamente ao Supremo Tribunal Federal",
+      "Oferecer diretamente queixa-crime, sem qualquer outra providência",
+      "Aguardar nova oportunidade de requerimento após um ano"
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "Contra o indeferimento do requerimento do ofendido, cabe recurso ao chefe de polícia, conforme o art. 5º, §2º, do CPP.",
+      "exemplos": [
+        "Ofendido que, após indeferimento do requerimento, recorre ao chefe de polícia competente.",
+        "Chefe de polícia que reexamina o indeferimento do requerimento de instauração de inquérito."
+      ],
+      "dica": "Recurso contra indeferimento do requerimento = sempre ao chefe de polícia, não ao Judiciário diretamente."
+    },
+    "lote": 1
+  },
+  {
+    "id": "ppn-0096",
+    "tema": "dpp-008",
+    "enunciado": "O auto de prisão em flagrante, como forma de instauração do inquérito policial, caracteriza-se por:",
+    "alternativas": [
+      "Substituir completamente a necessidade de investigação posterior",
+      "Formalizar a investigação a partir da própria prisão",
+      "Exigir prévia autorização judicial para sua lavratura",
+      "Ser aplicável apenas aos crimes de ação penal privada"
+    ],
+    "gabarito": "B",
+    "explicacao": {
+      "texto": "O inquérito pode ser instaurado, ainda, mediante auto de prisão em flagrante, que formaliza a investigação a partir da própria prisão.",
+      "exemplos": [
+        "PRF que efetua prisão em flagrante e o auto lavrado passa a formalizar a investigação correspondente.",
+        "Delegado que, com base no auto de prisão em flagrante, dá prosseguimento às diligências investigativas."
+      ],
+      "dica": "O auto de prisão em flagrante não é mera peça: ele próprio formaliza a instauração do inquérito."
+    },
+    "lote": 1
+  },
+  {
+    "id": "ppn-0097",
+    "tema": "dpp-008",
+    "enunciado": "Assinale a alternativa correta quanto à distinção entre requisição e requerimento na instauração do inquérito policial:",
+    "alternativas": [
+      "Ambos são ordens vinculantes, sem possibilidade de indeferimento",
+      "Requerimento é ordem vinculante; requisição está sujeita a despacho, podendo ser indeferida",
+      "Requisição é ordem vinculante; requerimento está sujeito a despacho, podendo ser indeferido",
+      "Não há distinção prática entre os dois institutos"
+    ],
+    "gabarito": "C",
+    "explicacao": {
+      "texto": "A ficha destaca expressamente a distinção: a requisição é ordem, de cumprimento obrigatório, enquanto o requerimento do ofendido está sujeito a despacho da autoridade policial, que pode indeferi-lo.",
+      "exemplos": [
+        "Delegado obrigado a instaurar inquérito por requisição do MP, sem margem de recusa.",
+        "Delegado que analisa discricionariamente o requerimento do ofendido antes de decidir sobre a instauração."
+      ],
+      "dica": "Essa distinção é cobrada com frequência, pois o candidato tende a equiparar equivocadamente os dois institutos."
+    },
+    "lote": 1
+  },
+  {
+    "id": "ppn-0098",
+    "tema": "dpp-008",
+    "enunciado": "Quem pode requisitar a instauração do inquérito policial, de forma vinculante para o delegado, nos termos do art. 5º do CPP?",
+    "alternativas": [
+      "Qualquer cidadão que tenha conhecimento do fato",
+      "Somente o chefe de polícia",
+      "Exclusivamente o próprio investigado",
+      "A autoridade judiciária ou o Ministério Público"
+    ],
+    "gabarito": "D",
+    "explicacao": {
+      "texto": "O inquérito pode ser instaurado por requisição da autoridade judiciária ou do Ministério Público, requisição essa que é ordem de cumprimento obrigatório pelo delegado.",
+      "exemplos": [
+        "Juiz que, no curso de um processo, requisita a instauração de inquérito sobre fato conexo.",
+        "Promotor de Justiça que requisita formalmente ao delegado a abertura de investigação."
+      ],
+      "dica": "Somente autoridade judiciária e Ministério Público requisitam; o ofendido apenas requer (sujeito a análise)."
+    },
+    "lote": 1
+  },
+  {
+    "id": "ppn-0099",
+    "tema": "dpp-008",
+    "enunciado": "Nos crimes de ação penal pública incondicionada, além da instauração de ofício mediante portaria, o inquérito pode também ser instaurado por:",
+    "alternativas": [
+      "Requisição da autoridade judiciária ou do Ministério Público e mediante auto de prisão em flagrante",
+      "Requerimento exclusivo do Ministério Público, vedado ao ofendido",
+      "Decisão do Tribunal competente para julgar o crime",
+      "Autorização prévia do Poder Executivo estadual"
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "O art. 5º do CPP prevê que o inquérito policial pode ser instaurado de ofício, por requisição da autoridade judiciária ou do Ministério Público, por requerimento do ofendido, ou mediante auto de prisão em flagrante.",
+      "exemplos": [
+        "Delegado que instaura inquérito a partir de auto de prisão em flagrante lavrado por crime de ação pública incondicionada.",
+        "Autoridade policial que atende à requisição judicial para instaurar inquérito sobre fato de interesse da Justiça."
+      ],
+      "dica": "Memorize as quatro formas do art. 5º como um conjunto: de ofício, requisição, requerimento e auto de prisão em flagrante."
+    },
+    "lote": 1
+  },
+  {
+    "id": "ppn-0100",
+    "tema": "dpp-008",
+    "enunciado": "A equiparação equivocada entre requisição e requerimento, apontada na ficha como erro comum em provas, decorre principalmente de:",
+    "alternativas": [
+      "Ambos os institutos terem o mesmo efeito vinculante sobre o delegado",
+      "A semelhança terminológica entre as palavras, que esconde a diferença de regime: um é ordem, o outro está sujeito a despacho",
+      "Ambos resultarem na instauração automática do inquérito, sem distinção de regime jurídico",
+      "A ausência de previsão legal específica para o requerimento do ofendido"
+    ],
+    "gabarito": "B",
+    "explicacao": {
+      "texto": "Conforme a ficha, a distinção entre requisição (ordem vinculante) e requerimento (sujeito a despacho, podendo ser indeferido) é cobrada com frequência, pois o candidato tende a equiparar equivocadamente os dois institutos em razão da semelhança terminológica.",
+      "exemplos": [
+        "Candidato que confunde requisição com requerimento por desatenção à diferença de regime jurídico entre os termos.",
+        "Banca examinadora que explora justamente essa semelhança terminológica para testar o conhecimento do candidato."
+      ],
+      "dica": "Sempre que a prova trouxer 'requisição' e 'requerimento' juntos, desconfie: é a pegadinha clássica do art. 5º do CPP."
+    },
+    "lote": 1
+  },
+  {
+    "id": "ppn-0180",
+    "tema": "dpp-017",
+    "enunciado": "Sobre a ação penal pública incondicionada, é correto afirmar que:",
+    "alternativas": [
+      "Pode ser proposta tanto pelo Ministério Público quanto diretamente pelo ofendido, a critério deste.",
+      "É de titularidade exclusiva do Ministério Público e dispensa qualquer manifestação de vontade do ofendido para sua propositura.",
+      "Depende de representação do ofendido para que o Ministério Público possa oferecer denúncia.",
+      "Somente pode ser proposta mediante requisição do Ministro da Justiça."
+    ],
+    "gabarito": "B",
+    "explicacao": {
+      "texto": "A ação penal pública incondicionada é a regra geral no ordenamento brasileiro e é de titularidade exclusiva do Ministério Público, dispensando qualquer manifestação de vontade do ofendido para sua propositura.",
+      "exemplos": [
+        "Em um homicídio simples, o MP oferece denúncia independentemente da vontade da família da vítima.",
+        "Em um roubo, a vítima não precisa autorizar o MP a processar o autor do fato."
+      ],
+      "dica": "Incondicionada = sem condição alguma à atuação do MP, nem mesmo a vontade do ofendido."
+    },
+    "lote": 1
+  },
+  {
+    "id": "ppn-0181",
+    "tema": "dpp-017",
+    "enunciado": "A ação penal pública incondicionada é regra geral no ordenamento brasileiro e está prevista em quais dispositivos?",
+    "alternativas": [
+      "Art. 100 do Código Penal e art. 24 do Código de Processo Penal.",
+      "Art. 29 do Código de Processo Penal e art. 5º, LIX, da Constituição Federal.",
+      "Art. 38 do Código de Processo Penal e art. 104 do Código Penal.",
+      "Art. 225 do Código Penal e art. 48 do Código de Processo Penal."
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "A ação penal pública incondicionada é a regra geral no ordenamento brasileiro, conforme o art. 100 do Código Penal e o art. 24 do Código de Processo Penal.",
+      "exemplos": [
+        "Ao estudar o tema, memorize a dupla art. 100, CP + art. 24, CPP como fundamento da regra geral.",
+        "Questões de prova costumam cobrar literalmente esses dois artigos como base da incondicionada."
+      ],
+      "dica": "Associe: CP 100 + CPP 24 = regra geral (incondicionada)."
+    },
+    "lote": 1
+  },
+  {
+    "id": "ppn-0182",
+    "tema": "dpp-017",
+    "enunciado": "O princípio segundo o qual o Ministério Público deve agir, promovendo a ação penal, sempre que presente justa causa, denomina-se:",
+    "alternativas": [
+      "Disponibilidade.",
+      "Oportunidade.",
+      "Obrigatoriedade.",
+      "Intranscendência."
+    ],
+    "gabarito": "C",
+    "explicacao": {
+      "texto": "A ação penal pública incondicionada rege-se, entre outros, pelo princípio da obrigatoriedade, segundo o qual o Ministério Público deve agir havendo justa causa.",
+      "exemplos": [
+        "Presente justa causa em um furto qualificado, o MP é obrigado a oferecer denúncia, não podendo optar por não agir.",
+        "O promotor não pode deixar de denunciar por mera conveniência pessoal quando há justa causa."
+      ],
+      "dica": "Obrigatoriedade é o oposto da oportunidade (esta última é típica da ação privada)."
+    },
+    "lote": 1
+  },
+  {
+    "id": "ppn-0183",
+    "tema": "dpp-017",
+    "enunciado": "O princípio pelo qual o Ministério Público não pode desistir da ação penal pública incondicionada uma vez proposta é denominado:",
+    "alternativas": [
+      "Indivisibilidade.",
+      "Indisponibilidade.",
+      "Disponibilidade.",
+      "Oportunidade."
+    ],
+    "gabarito": "B",
+    "explicacao": {
+      "texto": "A ação penal pública incondicionada rege-se pelo princípio da indisponibilidade, segundo o qual o Ministério Público não pode desistir da ação uma vez proposta.",
+      "exemplos": [
+        "Após oferecer a denúncia, o promotor não pode simplesmente requerer a extinção do processo por vontade própria.",
+        "Diferentemente da ação privada, não há possibilidade de 'perdão' do MP que extinga o processo por disponibilidade."
+      ],
+      "dica": "Indisponibilidade = uma vez proposta, não se desiste."
+    },
+    "lote": 1
+  },
+  {
+    "id": "ppn-0184",
+    "tema": "dpp-017",
+    "enunciado": "O princípio pelo qual a ação penal pública incondicionada deve ser promovida por órgão oficial do Estado denomina-se:",
+    "alternativas": [
+      "Obrigatoriedade.",
+      "Disponibilidade.",
+      "Oficialidade.",
+      "Intranscendência."
+    ],
+    "gabarito": "C",
+    "explicacao": {
+      "texto": "Entre os princípios da ação penal pública incondicionada está o da oficialidade, segundo o qual a ação é promovida por órgão oficial do Estado.",
+      "exemplos": [
+        "O Ministério Público, como órgão oficial, é quem oferece a denúncia, e não um particular.",
+        "A oficialidade reforça que a persecução penal pública é função estatal, exercida por agente público."
+      ],
+      "dica": "Oficialidade remete a 'órgão oficial' promovendo a ação."
+    },
+    "lote": 1
+  },
+  {
+    "id": "ppn-0185",
+    "tema": "dpp-017",
+    "enunciado": "Segundo as fichas de estudo, a ação penal pública incondicionada também se rege pelo princípio da indivisibilidade, o qual se refere:",
+    "alternativas": [
+      "À vedação de recurso pelo assistente de acusação.",
+      "À impossibilidade de aditamento da denúncia pelo Ministério Público.",
+      "Exclusivamente à pessoa do querelante, impedindo sua substituição.",
+      "Aos fatos, de modo que a persecução deve abranger toda a conduta apurada."
+    ],
+    "gabarito": "D",
+    "explicacao": {
+      "texto": "Entre os princípios elencados está a indivisibilidade quanto aos fatos, que integra o regime da ação penal pública incondicionada.",
+      "exemplos": [
+        "A indivisibilidade quanto aos fatos é citada como um dos princípios da ação pública incondicionada ao lado da obrigatoriedade, indisponibilidade e oficialidade.",
+        "O texto de referência relaciona esse princípio aos fatos apurados, e não à figura do querelante, própria da ação privada."
+      ],
+      "dica": "Nas fichas, indivisibilidade aparece ligada aos 'fatos', não a pessoas."
+    },
+    "lote": 1
+  },
+  {
+    "id": "ppn-0186",
+    "tema": "dpp-017",
+    "enunciado": "Na ação penal pública incondicionada, qual o prazo para oferecimento da denúncia pelo Ministério Público quando o indiciado está preso, nos termos do art. 46 do CPP?",
+    "alternativas": [
+      "30 dias, contados do indiciamento formal.",
+      "5 dias, contados da data em que o MP recebe os autos do inquérito.",
+      "10 dias, contados da citação do réu.",
+      "15 dias, contados da data da prisão em flagrante."
+    ],
+    "gabarito": "B",
+    "explicacao": {
+      "texto": "O prazo para oferecimento da denúncia, previsto no art. 46 do CPP, é de 5 dias se o indiciado estiver preso, contados da data em que o Ministério Público recebe os autos do inquérito.",
+      "exemplos": [
+        "Se o MP recebe o inquérito de um indiciado preso em flagrante, o prazo de 5 dias começa a correr dessa data de recebimento.",
+        "Ultrapassado esse prazo sem denúncia, o indiciado preso pode buscar reconhecimento de excesso de prazo."
+      ],
+      "dica": "Preso = prazo curto: 5 dias."
+    },
+    "lote": 1
+  },
+  {
+    "id": "ppn-0187",
+    "tema": "dpp-017",
+    "enunciado": "Caso o indiciado esteja solto ou afiançado, qual o prazo do Ministério Público para oferecer a denúncia, segundo o art. 46 do CPP?",
+    "alternativas": [
+      "5 dias.",
+      "8 dias.",
+      "20 dias.",
+      "15 dias."
+    ],
+    "gabarito": "D",
+    "explicacao": {
+      "texto": "O prazo do art. 46 do CPP é de 15 dias se o indiciado estiver solto ou afiançado, podendo ser ampliado em legislação especial, como na Lei de Drogas.",
+      "exemplos": [
+        "Um indiciado que responde em liberdade a um inquérito por furto simples confere ao MP prazo de 15 dias para denunciar.",
+        "Na Lei de Drogas, esse prazo de 15 dias pode ser ampliado por previsão especial, segundo a própria regra geral do art. 46."
+      ],
+      "dica": "Solto/afiançado = prazo mais longo: 15 dias."
+    },
+    "lote": 1
+  },
+  {
+    "id": "ppn-0188",
+    "tema": "dpp-017",
+    "enunciado": "É correto afirmar, quanto ao prazo do art. 46 do CPP para oferecimento da denúncia, que:",
+    "alternativas": [
+      "É improrrogável em qualquer hipótese, mesmo havendo lei especial em sentido diverso.",
+      "Aplica-se apenas às ações penais privadas.",
+      "Pode ser ampliado por legislação especial, como ocorre na Lei de Drogas.",
+      "É sempre de 15 dias, independentemente da situação prisional do indiciado."
+    ],
+    "gabarito": "C",
+    "explicacao": {
+      "texto": "O prazo do art. 46 do CPP pode ser ampliado em legislação especial, como na Lei de Drogas, conforme indicado no texto de referência.",
+      "exemplos": [
+        "A Lei de Drogas prevê prazo diferenciado para oferecimento da denúncia em comparação à regra geral do CPP.",
+        "Esse é um ponto de pegadinha: a regra geral (5 ou 15 dias) não é absoluta, pois há exceções em leis especiais."
+      ],
+      "dica": "Lembre: regra geral do CPP cede à lei especial quando esta dispuser de forma diversa."
+    },
+    "lote": 1
+  },
+  {
+    "id": "ppn-0189",
+    "tema": "dpp-017",
+    "enunciado": "Caso o Ministério Público deixe transcorrer o prazo legal sem oferecer a denúncia na ação penal pública incondicionada, é correto afirmar que:",
+    "alternativas": [
+      "O MP fica definitivamente impedido de oferecer denúncia a partir de então.",
+      "A ação penal pública incondicionada se converte, de pleno direito, em ação penal privada exclusiva.",
+      "Ocorre automaticamente a extinção da punibilidade do investigado.",
+      "O decurso do prazo não impede a atuação posterior do MP, mas pode autorizar o uso da ação penal privada subsidiária da pública."
+    ],
+    "gabarito": "D",
+    "explicacao": {
+      "texto": "O decurso do prazo sem oferecimento da denúncia não impede a atuação posterior do Ministério Público, mas pode autorizar o uso da ação penal privada subsidiária da pública.",
+      "exemplos": [
+        "Mesmo após o prazo vencido, o MP ainda pode oferecer denúncia validamente, pois não há preclusão para o Estado nesse ponto.",
+        "Ao mesmo tempo, o ofendido passa a poder oferecer queixa subsidiária, nos termos da garantia constitucional correspondente."
+      ],
+      "dica": "Prazo vencido não extingue a ação pública: apenas abre caminho à subsidiária da pública pelo ofendido."
+    },
+    "lote": 1
+  },
+  {
+    "id": "ppn-0190",
+    "tema": "dpp-018",
+    "enunciado": "A ação penal pública condicionada exige, para seu regular exercício pelo Ministério Público, que:",
+    "alternativas": [
+      "O Ministro da Justiça requisite formalmente a instauração do processo.",
+      "O próprio ofendido ofereça a queixa-crime diretamente ao juízo competente.",
+      "Haja prévia condenação em ação civil pelos mesmos fatos.",
+      "Haja manifestação de vontade do ofendido ou de seu representante legal autorizando a persecução penal."
+    ],
+    "gabarito": "D",
+    "explicacao": {
+      "texto": "A ação penal pública condicionada exige manifestação de vontade do ofendido ou de seu representante legal autorizando a persecução penal, chamada representação (art. 24, CPP).",
+      "exemplos": [
+        "Em determinados crimes, o MP só pode agir após o ofendido manifestar, por representação, o desejo de ver o autor processado.",
+        "Sem a representação, o MP não tem, nesses crimes, condição de procedibilidade para oferecer denúncia."
+      ],
+      "dica": "Condicionada = depende da representação do ofendido (ou representante legal)."
+    },
+    "lote": 1
+  },
+  {
+    "id": "ppn-0191",
+    "tema": "dpp-018",
+    "enunciado": "Como se denomina a manifestação de vontade do ofendido que autoriza a persecução penal na ação penal pública condicionada, nos termos do art. 24 do CPP?",
+    "alternativas": [
+      "Perempção.",
+      "Representação.",
+      "Queixa-crime.",
+      "Requisição."
+    ],
+    "gabarito": "B",
+    "explicacao": {
+      "texto": "A manifestação de vontade do ofendido ou de seu representante legal autorizando a persecução penal, na ação penal pública condicionada, é chamada representação (art. 24, CPP).",
+      "exemplos": [
+        "A vítima de um crime condicionado comparece à delegacia e formaliza representação, autorizando o prosseguimento das investigações e eventual denúncia.",
+        "Sem representação válida, falta condição de procedibilidade para a atuação do Ministério Público."
+      ],
+      "dica": "Representação é o nome técnico do ato de vontade do ofendido na condicionada."
+    },
+    "lote": 1
+  },
+  {
+    "id": "ppn-0192",
+    "tema": "dpp-018",
+    "enunciado": "Qual o prazo decadencial para o exercício da representação na ação penal pública condicionada, nos termos do art. 38 do CPP?",
+    "alternativas": [
+      "1 ano, contado da data do fato.",
+      "90 dias, contados da intimação da vítima.",
+      "2 anos, contados do oferecimento da denúncia.",
+      "6 meses, contados do conhecimento da autoria."
+    ],
+    "gabarito": "D",
+    "explicacao": {
+      "texto": "A representação está sujeita a prazo decadencial de 6 meses, contados do conhecimento da autoria, nos termos do art. 38 do CPP.",
+      "exemplos": [
+        "Se a vítima descobre quem é o autor do fato em janeiro, tem até 6 meses a partir dessa data para representar.",
+        "Passado o prazo de 6 meses sem representação, opera-se a decadência do direito."
+      ],
+      "dica": "Memorize: 6 meses, contados do conhecimento da autoria (não da data do fato)."
+    },
+    "lote": 1
+  },
+  {
+    "id": "ppn-0193",
+    "tema": "dpp-018",
+    "enunciado": "A representação, na ação penal pública condicionada, é retratável até quando, segundo o art. 25 do CPP?",
+    "alternativas": [
+      "Até o trânsito em julgado da sentença condenatória.",
+      "Até o oferecimento da denúncia.",
+      "A qualquer tempo, mesmo após a condenação.",
+      "Até a citação do réu."
+    ],
+    "gabarito": "B",
+    "explicacao": {
+      "texto": "A representação é retratável até o oferecimento da denúncia, nos termos do art. 25 do CPP.",
+      "exemplos": [
+        "Se a vítima se arrepende após representar, mas o MP ainda não ofereceu denúncia, pode retratar-se validamente.",
+        "Após oferecida a denúncia, a retratação da representação, como regra geral, não produz mais efeitos."
+      ],
+      "dica": "Regra geral: retratação só vale até a denúncia ser oferecida."
+    },
+    "lote": 1
+  },
+  {
+    "id": "ppn-0194",
+    "tema": "dpp-018",
+    "enunciado": "Na Lei Maria da Penha, a retratação da representação apresenta uma peculiaridade em relação à regra geral da ação penal pública condicionada. Essa peculiaridade consiste em que a retratação:",
+    "alternativas": [
+      "Somente pode ocorrer perante o juiz, em audiência especialmente designada para esse fim, ouvido o Ministério Público.",
+      "Depende exclusivamente de requisição do Ministro da Justiça.",
+      "Pode ser feita informalmente, bastando declaração verbal da vítima à autoridade policial.",
+      "É vedada em qualquer hipótese, ainda que antes do oferecimento da denúncia."
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "Na Lei Maria da Penha, a retratação da representação somente pode ocorrer perante o juiz, em audiência especialmente designada para esse fim, ouvido o Ministério Público, não bastando manifestação informal da vítima.",
+      "exemplos": [
+        "A vítima que deseja se retratar em um caso de violência doméstica deve fazê-lo em audiência própria perante o juiz, com oitiva do MP.",
+        "Uma simples declaração da vítima à polícia, sem a audiência judicial, não produz o efeito de retratação válida na Lei Maria da Penha."
+      ],
+      "dica": "Maria da Penha: retratação formal, em audiência, com o MP ouvido — nunca informal."
+    },
+    "lote": 1
+  },
+  {
+    "id": "ppn-0195",
+    "tema": "dpp-018",
+    "enunciado": "Desde a edição da Lei 13.718/2018, a ação penal nos crimes contra a dignidade sexual passou a ser, em regra:",
+    "alternativas": [
+      "Pública condicionada à requisição do Ministro da Justiça.",
+      "Pública incondicionada em todas as hipóteses, nos termos do art. 225 do Código Penal.",
+      "Privada, dependendo sempre de queixa-crime da vítima ou de seu representante legal.",
+      "Pública condicionada à representação da vítima, mantendo a regra anterior."
+    ],
+    "gabarito": "B",
+    "explicacao": {
+      "texto": "Nos crimes contra a dignidade sexual, desde a Lei 13.718/2018, a ação passou a ser pública incondicionada em todas as hipóteses (art. 225, CP), superando a antiga regra da condicionada.",
+      "exemplos": [
+        "Mesmo sem representação da vítima, o MP pode hoje oferecer denúncia em crime de estupro, por força da nova redação do art. 225 do CP.",
+        "Essa mudança é frequentemente cobrada em prova como pegadinha, pois muitos ainda associam esses crimes à condicionada antiga."
+      ],
+      "dica": "Lei 13.718/2018: dignidade sexual deixou de ser condicionada e passou a incondicionada."
+    },
+    "lote": 1
+  },
+  {
+    "id": "ppn-0196",
+    "tema": "dpp-018",
+    "enunciado": "A mudança trazida pela Lei 13.718/2018 nos crimes contra a dignidade sexual é frequentemente explorada em provas de concurso como:",
+    "alternativas": [
+      "Pegadinha, pois supera a antiga regra da ação penal pública condicionada nesses crimes.",
+      "Hipótese de requisição do Ministro da Justiça.",
+      "Matéria pacífica, sem qualquer relevância para fins de prova objetiva.",
+      "Tema exclusivo de ação penal privada, sem relação com a pública incondicionada."
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "A alteração trazida pela Lei 13.718/2018, tornando a ação incondicionada em todas as hipóteses dos crimes contra a dignidade sexual, é frequentemente explorada como pegadinha em provas atuais, por superar a antiga regra da condicionada.",
+      "exemplos": [
+        "Um candidato que assinale 'condicionada à representação' para crime de estupro, sem atentar à lei atual, erra a questão.",
+        "A banca explora justamente a expectativa de que a antiga regra da condicionada ainda vigore nesses crimes."
+      ],
+      "dica": "Fique atento: textos desatualizados ainda citam a condicionada nos crimes sexuais, mas a lei vigente é a incondicionada."
+    },
+    "lote": 1
+  },
+  {
+    "id": "ppn-0197",
+    "tema": "dpp-018",
+    "enunciado": "Quanto ao exercício da ação penal pública condicionada, é correto afirmar que:",
+    "alternativas": [
+      "A titularidade da ação, mesmo após a representação, permanece exclusivamente com o ofendido.",
+      "Depende de representação do ofendido, mas, uma vez apresentada, a persecução penal é conduzida pelo Ministério Público.",
+      "A representação substitui integralmente a denúncia, dispensando atuação do Ministério Público.",
+      "O prazo da representação é de natureza prescricional, e não decadencial."
+    ],
+    "gabarito": "B",
+    "explicacao": {
+      "texto": "A ação penal pública condicionada exige representação do ofendido autorizando a persecução penal (art. 24, CPP), mas a titularidade da ação penal pública permanece com o Ministério Público, que conduz o processo.",
+      "exemplos": [
+        "Após a representação da vítima, é o Ministério Público quem oferece a denúncia e conduz a acusação em juízo.",
+        "A representação apenas viabiliza a atuação do MP; não transforma a ação em privada."
+      ],
+      "dica": "Representação condiciona o exercício, mas não transfere a titularidade da ação ao ofendido."
+    },
+    "lote": 1
+  },
+  {
+    "id": "ppn-0198",
+    "tema": "dpp-018",
+    "enunciado": "Comparando a retratação da representação na regra geral do CPP com a disciplina da Lei Maria da Penha, é correto afirmar que:",
+    "alternativas": [
+      "Na regra geral, a retratação depende de audiência judicial; na Lei Maria da Penha, pode ser informal.",
+      "Na regra geral, a retratação ocorre até o oferecimento da denúncia; na Lei Maria da Penha, exige-se audiência própria perante o juiz, com o MP ouvido.",
+      "Na Lei Maria da Penha, basta a retratação informal da vítima perante a autoridade policial, dispensando-se a oitiva do Ministério Público.",
+      "Em ambos os casos, a retratação pode ser feita a qualquer tempo, inclusive após o trânsito em julgado."
+    ],
+    "gabarito": "B",
+    "explicacao": {
+      "texto": "Pela regra geral, a representação é retratável até o oferecimento da denúncia (art. 25, CPP); já na Lei Maria da Penha, a retratação somente pode ocorrer perante o juiz, em audiência especialmente designada, ouvido o Ministério Público, não bastando manifestação informal da vítima.",
+      "exemplos": [
+        "Em um crime comum condicionado, a vítima pode se retratar informalmente até a denúncia; em violência doméstica, precisa de audiência judicial.",
+        "A exigência de audiência na Lei Maria da Penha busca evitar retratações motivadas por pressão do agressor."
+      ],
+      "dica": "Regra geral = retratação simples até a denúncia; Maria da Penha = retratação solene, em audiência."
+    },
+    "lote": 1
+  },
+  {
+    "id": "ppn-0199",
+    "tema": "dpp-018",
+    "enunciado": "Sobre os crimes contra a dignidade sexual após a Lei 13.718/2018 e a Lei Maria da Penha, é correto concluir que ambas as disciplinas, em comparação com a regra geral da ação penal pública condicionada:",
+    "alternativas": [
+      "Eliminam por completo a necessidade de atuação do Ministério Público.",
+      "Representam regimes especiais que se afastam, em algum aspecto, da disciplina geral da representação e de sua retratação.",
+      "Mantêm-se idênticas à regra geral, sem qualquer especificidade.",
+      "Transformam a ação, em ambos os casos, em ação penal privada exclusiva."
+    ],
+    "gabarito": "B",
+    "explicacao": {
+      "texto": "Tanto a transformação da ação nos crimes contra a dignidade sexual em pública incondicionada (Lei 13.718/2018) quanto a exigência de retratação solene na Lei Maria da Penha constituem regimes especiais que se afastam da disciplina geral da ação penal pública condicionada.",
+      "exemplos": [
+        "Nos crimes sexuais, não há mais condicionamento à representação, afastando-se da regra geral da condicionada.",
+        "Na Lei Maria da Penha, a retratação exige solenidades que não são exigidas na regra geral do art. 25 do CPP."
+      ],
+      "dica": "Ambas as leis criam regimes especiais que se distanciam, cada uma a seu modo, da regra geral da condicionada."
+    },
+    "lote": 1
+  },
+  {
+    "id": "ppn-0200",
+    "tema": "dpp-019",
+    "enunciado": "A ação penal pública condicionada à requisição do Ministro da Justiça ocorre:",
+    "alternativas": [
+      "Sempre que o ofendido for autoridade pública estadual.",
+      "Em hipóteses excepcionais e taxativas previstas em lei.",
+      "Em todos os crimes de ação penal pública, como regra geral.",
+      "Apenas nos crimes de ação penal privada personalíssima."
+    ],
+    "gabarito": "B",
+    "explicacao": {
+      "texto": "A ação penal pública condicionada à requisição do Ministro da Justiça ocorre em hipóteses excepcionais e taxativas previstas em lei.",
+      "exemplos": [
+        "Fora das hipóteses legais específicas, não se exige requisição do Ministro da Justiça para a atuação do MP.",
+        "A taxatividade impede a aplicação analógica dessa condição de procedibilidade a outros crimes não previstos em lei."
+      ],
+      "dica": "Excepcional e taxativa: só nos casos expressamente previstos em lei."
+    },
+    "lote": 1
+  },
+  {
+    "id": "ppn-0201",
+    "tema": "dpp-019",
+    "enunciado": "É exemplo de crime em que a ação penal pública depende de requisição do Ministro da Justiça:",
+    "alternativas": [
+      "Crimes contra a honra praticados contra o Presidente da República ou chefe de governo estrangeiro.",
+      "Crimes contra a dignidade sexual, em qualquer hipótese.",
+      "Crimes de violência doméstica contra a mulher.",
+      "Crimes de furto simples praticados contra particular."
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "A requisição do Ministro da Justiça é exigida, por exemplo, nos crimes contra a honra praticados contra o Presidente da República ou chefe de governo estrangeiro (art. 145, parágrafo único, CP).",
+      "exemplos": [
+        "Em caso de calúnia contra o Presidente da República, a denúncia do MP depende de requisição do Ministro da Justiça.",
+        "Esse mesmo regime se aplica à ofensa contra chefe de governo estrangeiro em visita ao país."
+      ],
+      "dica": "Honra + Presidente da República/chefe de governo estrangeiro = requisição do Ministro da Justiça."
+    },
+    "lote": 1
+  },
+  {
+    "id": "ppn-0202",
+    "tema": "dpp-019",
+    "enunciado": "Quanto à natureza do ato exigido no art. 145, parágrafo único, do CP, é correto afirmar que a requisição do Ministro da Justiça constitui:",
+    "alternativas": [
+      "Ato de competência exclusiva do Poder Judiciário.",
+      "Manifestação formal da autoridade ministerial, exigida como condição de procedibilidade.",
+      "Faculdade do ofendido, equivalente à representação.",
+      "Ato informal, que pode ser substituído por simples notícia de imprensa."
+    ],
+    "gabarito": "B",
+    "explicacao": {
+      "texto": "A requisição do Ministro da Justiça exige manifestação formal da autoridade ministerial como condição de procedibilidade.",
+      "exemplos": [
+        "Sem a requisição formal do Ministro da Justiça, falta condição de procedibilidade para a denúncia nesses crimes.",
+        "Uma simples notícia de jornal sobre o fato não substitui a requisição formal exigida por lei."
+      ],
+      "dica": "Requisição = ato formal, não informal; e é condição de procedibilidade."
+    },
+    "lote": 1
+  },
+  {
+    "id": "ppn-0203",
+    "tema": "dpp-019",
+    "enunciado": "A principal diferença entre a requisição do Ministro da Justiça e a representação do ofendido está em que:",
+    "alternativas": [
+      "A representação é ato de titularidade da vítima ou de seu representante legal, enquanto a requisição é ato político de autoridade do Poder Executivo.",
+      "A requisição é ato da vítima, e a representação é ato do Poder Executivo.",
+      "Não há diferença relevante entre os dois institutos, sendo sinônimos.",
+      "Ambas são atos exclusivos do Ministério Público, sem relação com vítima ou autoridades."
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "Não se deve confundir requisição do Ministro da Justiça com representação do ofendido: a representação é ato de titularidade da vítima ou de seu representante legal, enquanto a requisição é ato político de autoridade do Poder Executivo.",
+      "exemplos": [
+        "Na representação, é a vítima de um crime condicionado quem manifesta a vontade de ver o autor processado.",
+        "Na requisição, é o Ministro da Justiça, autoridade do Poder Executivo, quem formaliza o pedido."
+      ],
+      "dica": "Representação = vítima; Requisição = autoridade política (Ministro da Justiça)."
+    },
+    "lote": 1
+  },
+  {
+    "id": "ppn-0204",
+    "tema": "dpp-019",
+    "enunciado": "Tanto a representação do ofendido quanto a requisição do Ministro da Justiça apresentam em comum o fato de que:",
+    "alternativas": [
+      "Ambas são atos de competência exclusiva do Poder Judiciário.",
+      "Ambas extinguem a punibilidade do investigado quando apresentadas.",
+      "Nenhuma delas vincula o Ministério Público a necessariamente oferecer denúncia.",
+      "Ambas obrigam automaticamente o Ministério Público a oferecer denúncia."
+    ],
+    "gabarito": "C",
+    "explicacao": {
+      "texto": "Ambas, representação e requisição, não vinculam o Ministério Público a necessariamente oferecer denúncia, pois cabe a ele avaliar a presença de justa causa e demais requisitos para a propositura da ação penal.",
+      "exemplos": [
+        "Mesmo com a requisição do Ministro da Justiça, o MP pode promover arquivamento se ausente justa causa.",
+        "Da mesma forma, a representação da vítima não obriga o MP a denunciar se faltarem elementos para a ação penal."
+      ],
+      "dica": "Nenhuma das duas 'amarra' o MP: ele sempre avalia justa causa antes de agir."
+    },
+    "lote": 1
+  },
+  {
+    "id": "ppn-0205",
+    "tema": "dpp-019",
+    "enunciado": "Além da representação e da requisição, o que mais o Ministério Público deve avaliar antes de oferecer denúncia, segundo o texto de referência?",
+    "alternativas": [
+      "A concordância do Poder Judiciário com o teor da denúncia.",
+      "A anuência prévia do investigado com os termos da acusação.",
+      "A presença de justa causa e demais requisitos para a propositura da ação penal.",
+      "A autorização do Congresso Nacional em qualquer caso."
+    ],
+    "gabarito": "C",
+    "explicacao": {
+      "texto": "Ambas, representação e requisição, não vinculam o Ministério Público a necessariamente oferecer denúncia, pois cabe a ele, ainda, avaliar a presença de justa causa e demais requisitos para a propositura da ação penal.",
+      "exemplos": [
+        "Mesmo diante de requisição formal do Ministro da Justiça, o MP pode concluir pela ausência de justa causa e não denunciar.",
+        "O requisito de justa causa é sempre analisado pelo próprio órgão ministerial, antes de qualquer denúncia."
+      ],
+      "dica": "Justa causa é sempre analisada pelo MP, independentemente de representação ou requisição."
+    },
+    "lote": 1
+  },
+  {
+    "id": "ppn-0206",
+    "tema": "dpp-019",
+    "enunciado": "A quem compete, nos casos legalmente previstos, formalizar a requisição de que trata o art. 145, parágrafo único, do Código Penal?",
+    "alternativas": [
+      "Ao próprio ofendido, por meio de advogado constituído.",
+      "Ao Ministro da Justiça.",
+      "Ao Presidente do Supremo Tribunal Federal.",
+      "Ao Procurador-Geral da República, exclusivamente."
+    ],
+    "gabarito": "B",
+    "explicacao": {
+      "texto": "A ação penal pública condicionada à requisição do Ministro da Justiça exige manifestação formal dessa autoridade ministerial como condição de procedibilidade.",
+      "exemplos": [
+        "Nos crimes contra a honra do Presidente da República, é o Ministro da Justiça quem formaliza a requisição exigida em lei.",
+        "A ausência dessa requisição formal impede, nesses crimes, a válida propositura da ação penal."
+      ],
+      "dica": "O nome do instituto já indica o agente: requisição 'do Ministro da Justiça'."
+    },
+    "lote": 1
+  },
+  {
+    "id": "ppn-0207",
+    "tema": "dpp-019",
+    "enunciado": "Sobre a natureza jurídica da requisição do Ministro da Justiça, é correto afirmar que ela configura:",
+    "alternativas": [
+      "Pressuposto processual negativo, que impede a ação penal de qualquer espécie.",
+      "Elemento do tipo penal, cuja ausência afasta a própria tipicidade da conduta.",
+      "Condição de procedibilidade para a propositura da ação penal nos crimes legalmente especificados.",
+      "Causa de extinção da punibilidade."
+    ],
+    "gabarito": "C",
+    "explicacao": {
+      "texto": "A requisição do Ministro da Justiça exige manifestação formal da autoridade ministerial como condição de procedibilidade.",
+      "exemplos": [
+        "Sem a requisição, falta condição de procedibilidade, e não elemento do tipo, para a ação penal naqueles crimes.",
+        "A ausência da requisição impede o início válido da ação, mas não afeta a tipicidade da conduta em si."
+      ],
+      "dica": "Condição de procedibilidade é o nome técnico correto para esse requisito."
+    },
+    "lote": 1
+  },
+  {
+    "id": "ppn-0208",
+    "tema": "dpp-019",
+    "enunciado": "É correto afirmar que as hipóteses de requisição do Ministro da Justiça previstas em lei são:",
+    "alternativas": [
+      "Definidas livremente pelo Ministério Público em cada caso concreto.",
+      "Taxativas, não comportando ampliação por analogia a outros casos não previstos.",
+      "Aplicáveis a todos os crimes contra a honra, sem exceção.",
+      "Exemplificativas, podendo o juiz aplicá-las por analogia a qualquer crime contra a honra."
+    ],
+    "gabarito": "B",
+    "explicacao": {
+      "texto": "A ação penal pública condicionada à requisição do Ministro da Justiça ocorre em hipóteses excepcionais e taxativas previstas em lei, como nos crimes contra a honra praticados contra o Presidente da República ou chefe de governo estrangeiro.",
+      "exemplos": [
+        "Fora da hipótese de crime contra a honra do Presidente da República ou chefe de governo estrangeiro, não se aplica esse regime por analogia.",
+        "A taxatividade impede que o intérprete estenda essa condição especial a outros crimes contra a honra não previstos em lei."
+      ],
+      "dica": "Taxativa = rol fechado, sem ampliação por analogia."
+    },
+    "lote": 1
+  },
+  {
+    "id": "ppn-0209",
+    "tema": "dpp-019",
+    "enunciado": "Assinale a alternativa que relaciona corretamente o instituto ao agente legitimado a praticá-lo:",
+    "alternativas": [
+      "Representação – Ministro da Justiça; Requisição – ofendido ou seu representante legal.",
+      "Representação – ofendido ou seu representante legal; Requisição – Ministro da Justiça.",
+      "Representação – Poder Judiciário; Requisição – Poder Legislativo.",
+      "Representação e Requisição – ambas de titularidade exclusiva do Ministério Público."
+    ],
+    "gabarito": "B",
+    "explicacao": {
+      "texto": "A representação é ato de titularidade da vítima ou de seu representante legal, enquanto a requisição é ato político de autoridade do Poder Executivo, tratando-se de manifestação formal do Ministro da Justiça.",
+      "exemplos": [
+        "Em crime condicionado comum, quem representa é a vítima; em crime contra a honra do Presidente, quem requisita é o Ministro da Justiça.",
+        "Trocar essas titularidades é erro comum explorado em provas de concurso."
+      ],
+      "dica": "Fixe a dupla certa: representação = vítima; requisição = Ministro da Justiça."
+    },
+    "lote": 1
+  },
+  {
+    "id": "ppn-0210",
+    "tema": "dpp-020",
+    "enunciado": "A ação penal privada é exercida por meio de qual instrumento processual, nos termos do art. 30 do CPP?",
+    "alternativas": [
+      "Queixa-crime, oferecida pelo ofendido ou por seu representante legal.",
+      "Denúncia, oferecida exclusivamente pelo Ministério Público.",
+      "Requisição, formalizada pelo Ministro da Justiça.",
+      "Representação, dirigida à autoridade policial."
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "A ação penal privada é exercida pelo ofendido ou por seu representante legal, mediante queixa-crime (art. 30, CPP).",
+      "exemplos": [
+        "Em crime de ação exclusivamente privada, é a própria vítima, por advogado, quem oferece a queixa-crime.",
+        "O Ministério Público não oferece denúncia nesses casos, pois a legitimação é exclusiva da vítima."
+      ],
+      "dica": "Privada = queixa-crime (nunca denúncia, que é ato do MP)."
+    },
+    "lote": 1
+  },
+  {
+    "id": "ppn-0211",
+    "tema": "dpp-020",
+    "enunciado": "Na ação penal privada, a legitimação para provocar a jurisdição penal é:",
+    "alternativas": [
+      "Do Ministro da Justiça, mediante requisição.",
+      "Compartilhada, podendo o MP oferecer denúncia alternativamente à queixa.",
+      "Reservada com exclusividade à vítima, nos crimes em que a lei assim dispõe.",
+      "Do juiz, que pode iniciar o processo de ofício."
+    ],
+    "gabarito": "C",
+    "explicacao": {
+      "texto": "Na ação penal privada, a lei reserva a determinados crimes legitimação exclusiva à vítima para provocar a jurisdição penal.",
+      "exemplos": [
+        "Em um crime de ação privada, somente a vítima (ou seu representante legal) pode oferecer a queixa-crime.",
+        "Se a vítima não agir, o Ministério Público não pode, como regra, substituir-se a ela nesses crimes."
+      ],
+      "dica": "Legitimação exclusiva da vítima é o traço marcante da ação privada."
+    },
+    "lote": 1
+  },
+  {
+    "id": "ppn-0212",
+    "tema": "dpp-020",
+    "enunciado": "A ação penal privada personalíssima caracteriza-se por:",
+    "alternativas": [
+      "Somente poder ser exercida pelo próprio ofendido, sem possibilidade de sucessão processual por terceiros.",
+      "Ser exercida exclusivamente pelo Ministério Público.",
+      "Admitir que qualquer parente do ofendido ofereça a queixa, mesmo após sua morte.",
+      "Depender de requisição do Ministro da Justiça."
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "A ação penal privada personalíssima somente pode ser exercida pelo próprio ofendido, sem possibilidade de sucessão processual por terceiros, mesmo em caso de morte ou incapacidade.",
+      "exemplos": [
+        "No crime de induzimento a erro essencial e ocultação de impedimento para o casamento, só o próprio cônjuge enganado pode oferecer a queixa.",
+        "Mesmo que o ofendido morra, nenhum parente pode assumir a queixa nessa modalidade personalíssima."
+      ],
+      "dica": "Personalíssima = só o próprio ofendido, sem sucessão, nem mesmo por morte."
+    },
+    "lote": 1
+  },
+  {
+    "id": "ppn-0213",
+    "tema": "dpp-020",
+    "enunciado": "É exemplo de crime de ação penal privada personalíssima, segundo o texto de referência:",
+    "alternativas": [
+      "Crimes contra a dignidade sexual em geral.",
+      "Homicídio simples (art. 121, CP).",
+      "Crimes contra a honra do Presidente da República.",
+      "Induzimento a erro essencial e ocultação de impedimento para o casamento (art. 236, CP)."
+    ],
+    "gabarito": "D",
+    "explicacao": {
+      "texto": "A ação penal privada personalíssima é exemplificada pelo crime de induzimento a erro essencial e ocultação de impedimento para o casamento (art. 236, CP).",
+      "exemplos": [
+        "Esse é o exemplo clássico, e praticamente único, de ação penal privada personalíssima cobrado em prova.",
+        "Diferente do homicídio (ação pública incondicionada), aqui a legitimidade é exclusivíssima do ofendido."
+      ],
+      "dica": "Decore o exemplo clássico: art. 236 do CP = personalíssima."
+    },
+    "lote": 1
+  },
+  {
+    "id": "ppn-0214",
+    "tema": "dpp-020",
+    "enunciado": "Na ação penal privada exclusiva comum (não personalíssima), falecendo o ofendido, o direito de queixa passa a quem, na forma do art. 31 do CPP e art. 24, §1º, do CPP?",
+    "alternativas": [
+      "Exclusivamente ao Ministério Público, que assume a titularidade.",
+      "Cônjuge, ascendente, descendente ou irmão.",
+      "Ao tabelião que lavrou eventual testamento do ofendido.",
+      "Qualquer parente até o quarto grau, indistintamente."
+    ],
+    "gabarito": "B",
+    "explicacao": {
+      "texto": "Na ação privada exclusiva comum, falecendo o ofendido, o direito de queixa passa ao cônjuge, ascendente, descendente ou irmão, na forma do art. 31 do CPP e art. 24, §1º, do CPP.",
+      "exemplos": [
+        "Se a vítima de um crime de ação privada comum morre antes de oferecer a queixa, seu filho pode fazê-lo em seu lugar.",
+        "Essa sucessão segue a ordem legal: cônjuge, ascendente, descendente ou irmão."
+      ],
+      "dica": "Memorize a ordem: cônjuge, ascendente, descendente, irmão (CADI)."
+    },
+    "lote": 1
+  },
+  {
+    "id": "ppn-0215",
+    "tema": "dpp-020",
+    "enunciado": "Na ação penal privada personalíssima, a morte do ofendido antes do oferecimento da queixa acarreta:",
+    "alternativas": [
+      "A transferência automática da legitimidade ao cônjuge sobrevivente.",
+      "A extinção da punibilidade, pois não há sucessão processual possível.",
+      "A suspensão do prazo decadencial até que um herdeiro se habilite.",
+      "A conversão da ação em pública incondicionada."
+    ],
+    "gabarito": "B",
+    "explicacao": {
+      "texto": "Na ação privada personalíssima, a morte do ofendido extingue a punibilidade, pois não há sucessão possível, tratando-se de hipótese raríssima e de aplicação restrita no ordenamento vigente.",
+      "exemplos": [
+        "Se o cônjuge enganado morre antes de oferecer a queixa no crime do art. 236 do CP, extingue-se a punibilidade do agente.",
+        "Diferente da ação privada comum, aqui nenhum sucessor pode dar continuidade ao direito de queixa."
+      ],
+      "dica": "Personalíssima + morte do ofendido = extinção da punibilidade, sem sucessão."
+    },
+    "lote": 1
+  },
+  {
+    "id": "ppn-0216",
+    "tema": "dpp-020",
+    "enunciado": "Qual a principal diferença entre a ação penal privada exclusiva comum e a ação penal privada personalíssima quanto aos efeitos da morte do ofendido?",
+    "alternativas": [
+      "Na comum, há sucessão processual a parentes legalmente indicados; na personalíssima, a morte extingue a punibilidade.",
+      "Em ambas, há sucessão processual irrestrita a qualquer parente.",
+      "Em ambas, a morte do ofendido extingue automaticamente a punibilidade.",
+      "Na comum, a morte extingue a punibilidade; na personalíssima, há sucessão a terceiros."
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "Na ação privada exclusiva comum, falecendo o ofendido, o direito de queixa passa ao cônjuge, ascendente, descendente ou irmão; já na personalíssima, a morte do ofendido extingue a punibilidade, pois não há sucessão possível.",
+      "exemplos": [
+        "O exemplo clássico mostra o contraste: no crime do art. 236 do CP não há sucessores possíveis, diferente da regra geral da ação privada comum.",
+        "Essa distinção é frequentemente explorada em provas como pegadinha entre os dois institutos."
+      ],
+      "dica": "Inverta mentalmente as consequências e você cairá na pegadinha: comum = sucessão; personalíssima = extinção."
+    },
+    "lote": 1
+  },
+  {
+    "id": "ppn-0217",
+    "tema": "dpp-020",
+    "enunciado": "Segundo o texto de referência, a ação penal privada personalíssima é caracterizada como hipótese:",
+    "alternativas": [
+      "Raríssima e de aplicação restrita no ordenamento jurídico vigente.",
+      "Frequente, aplicável à maioria dos crimes contra a honra.",
+      "Exclusiva dos crimes militares.",
+      "Regra geral do Código de Processo Penal."
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "A ação penal privada personalíssima é descrita como hipótese raríssima e de aplicação restrita no ordenamento vigente.",
+      "exemplos": [
+        "Diferentemente da ação pública incondicionada (regra geral), a personalíssima é exceção pontual, restrita a poucos crimes.",
+        "Essa raridade é um dos motivos pelos quais seu único exemplo clássico (art. 236, CP) é tão cobrado em prova."
+      ],
+      "dica": "Raridade é característica central da personalíssima — não confunda com 'regra geral'."
+    },
+    "lote": 1
+  },
+  {
+    "id": "ppn-0218",
+    "tema": "dpp-020",
+    "enunciado": "Assinale a alternativa correta quanto à legitimidade para oferecer queixa-crime na ação penal privada, conforme o art. 30 do CPP:",
+    "alternativas": [
+      "Pode ser exercida pelo ofendido ou por seu representante legal.",
+      "É exercida apenas por advogado público, nunca por advogado particular.",
+      "Depende sempre de requisição do Ministro da Justiça.",
+      "É exercida exclusivamente pelo Ministério Público, mediante denúncia."
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "A ação penal privada é exercida pelo ofendido ou por seu representante legal, mediante queixa-crime (art. 30, CPP).",
+      "exemplos": [
+        "Se o ofendido for menor ou incapaz, seu representante legal pode oferecer a queixa em seu nome.",
+        "O Ministério Público, nesses crimes, não atua como autor da ação, embora possa intervir como fiscal da lei."
+      ],
+      "dica": "Legitimados: ofendido OU seu representante legal — não o MP."
+    },
+    "lote": 1
+  },
+  {
+    "id": "ppn-0219",
+    "tema": "dpp-020",
+    "enunciado": "Comparando-se a ação penal privada exclusiva comum com a personalíssima, é correto afirmar que ambas têm em comum o fato de:",
+    "alternativas": [
+      "Admitirem sempre sucessão processual ilimitada a qualquer pessoa interessada.",
+      "Dependerem de requisição do Ministro da Justiça em todos os casos.",
+      "Serem propostas pelo Ministério Público mediante denúncia.",
+      "Serem exercidas mediante queixa-crime, de legitimação exclusiva da vítima (ou de quem a suceda, quando admitido)."
+    ],
+    "gabarito": "D",
+    "explicacao": {
+      "texto": "Tanto a ação penal privada exclusiva comum quanto a personalíssima são exercidas mediante queixa-crime, modalidade da ação penal privada em que a legitimação é da vítima, havendo sucessão apenas na modalidade comum, nos termos do art. 31 do CPP.",
+      "exemplos": [
+        "Em ambas, o instrumento processual correto é a queixa-crime, nunca a denúncia do MP.",
+        "A diferença está na possibilidade de sucessão: existente na comum (art. 31, CPP), inexistente na personalíssima."
+      ],
+      "dica": "Ponto comum: queixa-crime. Ponto de diferença: possibilidade de sucessão."
+    },
+    "lote": 1
+  },
+  {
+    "id": "ppn-0220",
+    "tema": "dpp-021",
+    "enunciado": "A ação penal privada subsidiária da pública está prevista em quais dispositivos?",
+    "alternativas": [
+      "Art. 5º, LIX, da CF e art. 29 do CPP.",
+      "Art. 100 do CP e art. 24 do CPP.",
+      "Art. 225 do CP e art. 48 do CPP.",
+      "Art. 38 do CPP e art. 104 do CP."
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "A ação penal privada subsidiária da pública está prevista no art. 5º, LIX, da CF e no art. 29 do CPP.",
+      "exemplos": [
+        "A garantia constitucional da subsidiária da pública está prevista no rol de direitos e garantias fundamentais, no art. 5º, LIX, da CF.",
+        "O CPP regulamenta esse instituto no seu art. 29."
+      ],
+      "dica": "Dupla a decorar: CF art. 5º, LIX + CPP art. 29."
+    },
+    "lote": 1
+  },
+  {
+    "id": "ppn-0221",
+    "tema": "dpp-021",
+    "enunciado": "A ação penal privada subsidiária da pública é cabível quando:",
+    "alternativas": [
+      "O Ministério Público não promove a ação penal pública no prazo legal.",
+      "Há concordância prévia do Ministério Público para a substituição.",
+      "O ofendido simplesmente prefere, por conveniência, atuar no lugar do MP.",
+      "O Ministro da Justiça requisita a atuação do ofendido."
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "A ação penal privada subsidiária da pública permite ao ofendido oferecer queixa-crime quando o Ministério Público não promove a ação penal pública no prazo legal.",
+      "exemplos": [
+        "Vencido o prazo para o MP denunciar, sem que isso ocorra, a vítima pode oferecer queixa subsidiária.",
+        "Não basta a vontade do ofendido; é necessária a inércia do MP no prazo legal."
+      ],
+      "dica": "O requisito central é a inércia do MP dentro do prazo legal."
+    },
+    "lote": 1
+  },
+  {
+    "id": "ppn-0222",
+    "tema": "dpp-021",
+    "enunciado": "A ação penal privada subsidiária da pública configura-se como:",
+    "alternativas": [
+      "Mera faculdade do ofendido, sem qualquer relação com a atuação do Ministério Público.",
+      "Instrumento de controle do Poder Judiciário sobre o Poder Legislativo.",
+      "Instrumento de controle da inércia ministerial e garantia constitucional de acesso à justiça.",
+      "Hipótese de ação penal exclusivamente pública, sem participação do ofendido."
+    ],
+    "gabarito": "C",
+    "explicacao": {
+      "texto": "A ação penal privada subsidiária da pública configura-se como instrumento de controle da inércia ministerial e garantia constitucional de acesso à justiça.",
+      "exemplos": [
+        "Ao permitir que o ofendido atue diante da inércia do MP, o instituto evita a impunidade por omissão ministerial.",
+        "Trata-se de garantia fundamental, prevista no rol constitucional dos direitos individuais."
+      ],
+      "dica": "Função dupla: controlar a inércia do MP e garantir acesso à justiça."
+    },
+    "lote": 1
+  },
+  {
+    "id": "ppn-0223",
+    "tema": "dpp-021",
+    "enunciado": "Apesar do nome, a ação penal privada subsidiária da pública não é verdadeiramente privativa do ofendido porque:",
+    "alternativas": [
+      "O juiz assume integralmente a função acusatória, dispensando o MP.",
+      "O ofendido perde toda e qualquer titularidade sobre a ação a partir de então.",
+      "O Ministério Público permanece como parte principal, podendo aditar a queixa e oferecer denúncia substitutiva.",
+      "O Ministério Público é excluído de qualquer atuação após o oferecimento da queixa."
+    ],
+    "gabarito": "C",
+    "explicacao": {
+      "texto": "Essa ação não é verdadeiramente privativa do ofendido, pois o Ministério Público permanece como parte principal, podendo aditar a queixa, repudiá-la e oferecer denúncia substitutiva, entre outras prerrogativas.",
+      "exemplos": [
+        "Mesmo após a queixa subsidiária, o MP pode aditá-la para corrigir ou complementar a acusação.",
+        "O MP pode, inclusive, repudiar a queixa e oferecer denúncia substitutiva em seu lugar."
+      ],
+      "dica": "'Subsidiária' não significa 'exclusiva do ofendido': o MP continua no comando principal."
+    },
+    "lote": 1
+  },
+  {
+    "id": "ppn-0224",
+    "tema": "dpp-021",
+    "enunciado": "Além de poder aditar a queixa, quais outras prerrogativas o Ministério Público mantém na ação penal privada subsidiária da pública, segundo o texto de referência?",
+    "alternativas": [
+      "Suspender indefinidamente o andamento processual sem justificativa.",
+      "Intervir em todos os termos do processo, fornecer elementos de prova e interpor recurso.",
+      "Extinguir unilateralmente o processo sem qualquer controle judicial.",
+      "Delegar integralmente a acusação ao assistente de acusação, afastando-se do feito."
+    ],
+    "gabarito": "B",
+    "explicacao": {
+      "texto": "O Ministério Público, na ação penal privada subsidiária da pública, pode intervir em todos os termos do processo, fornecer elementos de prova e interpor recurso.",
+      "exemplos": [
+        "Mesmo com a queixa subsidiária em curso, o MP acompanha o processo e pode recorrer de decisões desfavoráveis.",
+        "O MP também pode fornecer provas adicionais para fortalecer a acusação conduzida pelo querelante."
+      ],
+      "dica": "Decore o trio: intervir em todos os termos, fornecer provas, interpor recurso."
+    },
+    "lote": 1
+  },
+  {
+    "id": "ppn-0225",
+    "tema": "dpp-021",
+    "enunciado": "Caso o querelante seja negligente na condução da ação penal privada subsidiária da pública, é correto afirmar que:",
+    "alternativas": [
+      "O processo é extinto definitivamente, sem possibilidade de retomada por qualquer parte.",
+      "O Ministério Público pode retomar a titularidade da ação, assumindo-a novamente como ação pública.",
+      "Somente o juiz pode, de ofício, continuar a acusação em lugar do querelante.",
+      "A negligência do querelante é irrelevante para o andamento do processo."
+    ],
+    "gabarito": "B",
+    "explicacao": {
+      "texto": "Em caso de negligência do querelante, o Ministério Público pode retomar a titularidade da ação, assumindo-a como ação pública novamente.",
+      "exemplos": [
+        "Se o querelante abandona o processo, o MP retoma o comando da acusação, atuando como se fosse ação pública.",
+        "Essa retomada reforça que a titularidade originária da ação pública nunca se perde por completo."
+      ],
+      "dica": "Negligência do querelante → MP retoma a ação (volta a ser pública)."
+    },
+    "lote": 1
+  },
+  {
+    "id": "ppn-0226",
+    "tema": "dpp-021",
+    "enunciado": "A ação penal privada subsidiária da pública é melhor descrita como:",
+    "alternativas": [
+      "Hipótese em que o ofendido substitui integralmente o Ministério Público em todas as suas funções, sem qualquer fiscalização.",
+      "Transferência definitiva e irreversível da titularidade da ação penal ao ofendido.",
+      "Garantia conferida ao ofendido diante da inércia do Ministério Público, sem que este perca sua condição de parte principal.",
+      "Modalidade de ação penal privada personalíssima."
+    ],
+    "gabarito": "C",
+    "explicacao": {
+      "texto": "A ação penal privada subsidiária da pública é instrumento de controle da inércia ministerial, mas o Ministério Público permanece como parte principal, podendo aditar a queixa, repudiá-la, oferecer denúncia substitutiva e retomar a titularidade em caso de negligência do querelante.",
+      "exemplos": [
+        "O ofendido atua subsidiariamente, mas sob acompanhamento constante do MP, que pode retomar o processo.",
+        "Essa configuração distingue a subsidiária da pública das demais modalidades de ação privada, que são efetivamente exclusivas do ofendido."
+      ],
+      "dica": "'Subsidiária' = atuação condicionada à inércia do MP, que nunca se afasta de vez do processo."
+    },
+    "lote": 1
+  },
+  {
+    "id": "ppn-0227",
+    "tema": "dpp-021",
+    "enunciado": "O que legitima o ofendido a oferecer queixa-crime subsidiária, nos termos do art. 29 do CPP?",
+    "alternativas": [
+      "A inércia do Ministério Público, que não promove a ação penal pública no prazo legal.",
+      "A renúncia do Ministério Público ao oferecimento de denúncia, manifestada expressamente.",
+      "A autorização prévia do Ministro da Justiça.",
+      "A simples discordância do ofendido com a estratégia de atuação do MP."
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "A ação penal privada subsidiária da pública permite ao ofendido oferecer queixa-crime quando o Ministério Público não promove a ação penal pública no prazo legal.",
+      "exemplos": [
+        "Vencido o prazo legal sem denúncia do MP, o ofendido pode, então, oferecer queixa subsidiária.",
+        "Não se trata de mera discordância de estratégia, mas de efetiva inércia dentro do prazo legal."
+      ],
+      "dica": "O pressuposto é a inércia no prazo legal — não a simples insatisfação do ofendido."
+    },
+    "lote": 1
+  },
+  {
+    "id": "ppn-0228",
+    "tema": "dpp-021",
+    "enunciado": "Se, após o oferecimento da queixa subsidiária, o Ministério Público entender que ela é inadequada, pode:",
+    "alternativas": [
+      "Transferir a titularidade da ação definitivamente ao assistente de acusação.",
+      "Solicitar ao juiz a extinção definitiva do processo, sem possibilidade de nova denúncia.",
+      "Repudiá-la e oferecer denúncia substitutiva.",
+      "Apenas aguardar o trânsito em julgado, sem qualquer possibilidade de atuação."
+    ],
+    "gabarito": "C",
+    "explicacao": {
+      "texto": "O Ministério Público, na ação penal privada subsidiária da pública, pode aditar a queixa, repudiá-la e oferecer denúncia substitutiva.",
+      "exemplos": [
+        "Entendendo a queixa inadequada, o MP pode rejeitá-la (repúdio) e apresentar denúncia própria em substituição.",
+        "Essa prerrogativa reforça que o MP nunca perde definitivamente o controle sobre a persecução penal pública."
+      ],
+      "dica": "Repúdio + denúncia substitutiva é prerrogativa expressa do MP nessa modalidade."
+    },
+    "lote": 1
+  },
+  {
+    "id": "ppn-0229",
+    "tema": "dpp-021",
+    "enunciado": "A ação penal privada subsidiária da pública relaciona-se diretamente com qual garantia fundamental prevista na Constituição Federal?",
+    "alternativas": [
+      "Garantia da ampla defesa, prevista no art. 5º, LV, da CF.",
+      "Princípio da legalidade penal, previsto no art. 5º, XXXIX, da CF.",
+      "Garantia de duplo grau de jurisdição, não prevista expressamente na CF.",
+      "Garantia de acesso à justiça diante da inércia do órgão ministerial, prevista no art. 5º, LIX, da CF."
+    ],
+    "gabarito": "D",
+    "explicacao": {
+      "texto": "A ação penal privada subsidiária da pública, prevista no art. 5º, LIX, da CF e no art. 29 do CPP, configura-se como garantia constitucional de acesso à justiça diante da inércia do Ministério Público.",
+      "exemplos": [
+        "Essa garantia impede que a inércia do MP deixe o ofendido sem qualquer via de persecução penal.",
+        "É por isso que o instituto é tratado como desdobramento do acesso à justiça, e não apenas regra processual comum."
+      ],
+      "dica": "Associe sempre: subsidiária da pública = art. 5º, LIX, da CF."
+    },
+    "lote": 1
+  },
+  {
+    "id": "ppn-0230",
+    "tema": "dpp-022",
+    "enunciado": "O princípio pelo qual o ofendido decide se e quando propor a ação penal privada, dentro do prazo decadencial, denomina-se:",
+    "alternativas": [
+      "Obrigatoriedade.",
+      "Oficialidade.",
+      "Oportunidade ou conveniência.",
+      "Indisponibilidade."
+    ],
+    "gabarito": "C",
+    "explicacao": {
+      "texto": "A ação penal privada rege-se pelo princípio da oportunidade ou conveniência, segundo o qual o ofendido decide se e quando propor a ação, dentro do prazo decadencial.",
+      "exemplos": [
+        "A vítima de um crime de ação privada pode optar por não oferecer queixa, mesmo havendo justa causa.",
+        "Diferentemente da ação pública, aqui a decisão de agir é discricionária do ofendido, respeitado o prazo decadencial."
+      ],
+      "dica": "Oportunidade/conveniência é o oposto da obrigatoriedade (própria da ação pública)."
+    },
+    "lote": 1
+  },
+  {
+    "id": "ppn-0231",
+    "tema": "dpp-022",
+    "enunciado": "O princípio segundo o qual o ofendido pode desistir da ação penal privada mediante perdão ou renúncia denomina-se:",
+    "alternativas": [
+      "Disponibilidade.",
+      "Intranscendência.",
+      "Indivisibilidade.",
+      "Indisponibilidade."
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "A ação penal privada rege-se pelo princípio da disponibilidade, pelo qual o ofendido pode desistir mediante perdão ou renúncia.",
+      "exemplos": [
+        "O querelante pode, após oferecer a queixa, perdoar o querelado, extinguindo a punibilidade.",
+        "Diferente da ação pública, aqui a desistência formal da persecução é expressamente admitida."
+      ],
+      "dica": "Disponibilidade é o contrário da indisponibilidade (própria da ação pública)."
+    },
+    "lote": 1
+  },
+  {
+    "id": "ppn-0232",
+    "tema": "dpp-022",
+    "enunciado": "O princípio da indivisibilidade, previsto no art. 48 do CPP, significa que:",
+    "alternativas": [
+      "Somente o autor principal do fato pode figurar como querelado.",
+      "A queixa deve abranger todos os autores do fato, não podendo o ofendido escolher apenas alguns.",
+      "O ofendido pode escolher livremente contra quais autores do fato deseja processar.",
+      "A queixa pode ser repartida em diversos processos autônomos, a critério do querelante."
+    ],
+    "gabarito": "B",
+    "explicacao": {
+      "texto": "A ação penal privada rege-se pelo princípio da indivisibilidade (art. 48, CPP), segundo o qual a queixa deve abranger todos os autores do fato, não podendo o ofendido escolher apenas alguns.",
+      "exemplos": [
+        "Havendo três coautores de um crime de ação privada, o querelante deve incluir todos na queixa, sob pena de violação ao princípio.",
+        "Não é facultado à vítima processar apenas o autor de que mais discorda, deixando os demais de fora."
+      ],
+      "dica": "Indivisibilidade = 'todos ou nenhum', nunca escolha seletiva de réus."
+    },
+    "lote": 1
+  },
+  {
+    "id": "ppn-0233",
+    "tema": "dpp-022",
+    "enunciado": "O princípio da intranscendência, na ação penal privada, estabelece que:",
+    "alternativas": [
+      "A pena aplicada se estende aos familiares do condenado.",
+      "A queixa pode ser estendida a pessoas estranhas ao fato criminoso.",
+      "A ação deve necessariamente abranger os herdeiros do autor do fato.",
+      "A ação não pode ultrapassar a pessoa do autor do fato."
+    ],
+    "gabarito": "D",
+    "explicacao": {
+      "texto": "A ação penal privada rege-se também pelo princípio da intranscendência, segundo o qual a ação não pode ultrapassar a pessoa do autor do fato.",
+      "exemplos": [
+        "A responsabilidade penal apurada na ação privada atinge somente quem praticou o fato, e não terceiros.",
+        "Esse princípio reflete a regra geral de que a pena, e a persecução penal, não passam da pessoa do condenado."
+      ],
+      "dica": "Intranscendência = a ação (e a pena) não passa da pessoa do autor do fato."
+    },
+    "lote": 1
+  },
+  {
+    "id": "ppn-0234",
+    "tema": "dpp-022",
+    "enunciado": "É pegadinha clássica de concurso, segundo o texto de referência, afirmar que:",
+    "alternativas": [
+      "A indivisibilidade não se aplica à ação penal privada, apenas à pública.",
+      "A renúncia ou o perdão concedido a um dos autores do crime não se estende aos demais.",
+      "A renúncia ou o perdão concedido a um dos autores do crime se estende automaticamente aos demais.",
+      "A disponibilidade é princípio exclusivo da ação penal pública."
+    ],
+    "gabarito": "B",
+    "explicacao": {
+      "texto": "A pegadinha clássica de concurso é justamente o contrário do que a primeira alternativa afirma: a renúncia ou o perdão concedido a um dos autores ou partícipes do crime se estende automaticamente aos demais, em razão do princípio da indivisibilidade.",
+      "exemplos": [
+        "Se o querelante perdoa um dos coautores, esse perdão beneficia também os demais, por força da indivisibilidade.",
+        "Marcar que o perdão 'não se estende' aos demais é o erro mais cobrado nesse tema."
+      ],
+      "dica": "Cuidado com a inversão: o CORRETO é que o perdão/renúncia SE ESTENDE aos demais."
+    },
+    "lote": 1
+  },
+  {
+    "id": "ppn-0235",
+    "tema": "dpp-022",
+    "enunciado": "Caso o querelante não observe o princípio da indivisibilidade ao oferecer a queixa contra apenas alguns dos envolvidos, cabe:",
+    "alternativas": [
+      "Ao juiz extinguir imediatamente o processo, sem possibilidade de correção.",
+      "Ao próprio querelante decidir livremente se corrige ou não a queixa, sem qualquer intervenção.",
+      "Ao querelado requerer a inclusão dos demais corréus na ação.",
+      "Ao Ministério Público, como fiscal da lei, promover o aditamento da inicial para incluir os demais coautores."
+    ],
+    "gabarito": "D",
+    "explicacao": {
+      "texto": "Caso o querelante não observe o princípio da indivisibilidade ao oferecer a queixa contra apenas alguns dos envolvidos, cabe ao Ministério Público, como fiscal da lei, promover o aditamento da inicial para incluir os demais coautores.",
+      "exemplos": [
+        "Identificando que a queixa deixou de fora um dos coautores, o MP pode aditá-la para incluir o ausente.",
+        "Essa atuação do MP como fiscal da lei ocorre mesmo em ação de iniciativa exclusivamente privada."
+      ],
+      "dica": "Quem corrige a quebra da indivisibilidade é o MP, por meio de aditamento, agindo como fiscal da lei."
+    },
+    "lote": 1
+  },
+  {
+    "id": "ppn-0236",
+    "tema": "dpp-022",
+    "enunciado": "São princípios próprios da ação penal privada, segundo o texto de referência:",
+    "alternativas": [
+      "Oportunidade, obrigatoriedade, oficialidade e disponibilidade.",
+      "Indisponibilidade, oficialidade, intranscendência e obrigatoriedade.",
+      "Oportunidade, disponibilidade, indivisibilidade e intranscendência.",
+      "Obrigatoriedade, indisponibilidade, oficialidade e indivisibilidade."
+    ],
+    "gabarito": "C",
+    "explicacao": {
+      "texto": "A ação penal privada rege-se por princípios próprios: oportunidade ou conveniência, disponibilidade, indivisibilidade (art. 48, CPP) e intranscendência.",
+      "exemplos": [
+        "Decore o quarteto exclusivo da ação privada: oportunidade, disponibilidade, indivisibilidade e intranscendência.",
+        "Não confunda com os princípios da ação pública: obrigatoriedade, indisponibilidade, oficialidade e indivisibilidade quanto aos fatos."
+      ],
+      "dica": "Ação privada: oportunidade + disponibilidade + indivisibilidade + intranscendência."
+    },
+    "lote": 1
+  },
+  {
+    "id": "ppn-0237",
+    "tema": "dpp-022",
+    "enunciado": "O princípio da disponibilidade, na ação penal privada, distingue-se do regime da ação penal pública porque, nesta última, vigora, em regra, o princípio oposto denominado:",
+    "alternativas": [
+      "Intranscendência.",
+      "Indivisibilidade quanto às pessoas.",
+      "Oportunidade.",
+      "Indisponibilidade."
+    ],
+    "gabarito": "D",
+    "explicacao": {
+      "texto": "A ação penal privada admite a disponibilidade (desistência mediante perdão ou renúncia), ao passo que a ação penal pública rege-se pela indisponibilidade, não podendo o Ministério Público desistir da ação uma vez proposta.",
+      "exemplos": [
+        "Na ação privada, o querelante pode perdoar o querelado; na ação pública, o MP não pode desistir da ação.",
+        "Essa oposição entre disponibilidade e indisponibilidade é frequentemente cobrada em questões comparativas."
+      ],
+      "dica": "Disponibilidade (privada) é o espelho invertido da indisponibilidade (pública)."
+    },
+    "lote": 1
+  },
+  {
+    "id": "ppn-0238",
+    "tema": "dpp-022",
+    "enunciado": "Sobre a indivisibilidade da ação penal privada, é correto afirmar que ela impõe ao querelante o dever de:",
+    "alternativas": [
+      "Aguardar autorização do Ministério Público antes de identificar os autores do fato.",
+      "Processar apenas o autor que considerar moralmente mais responsável pelo fato.",
+      "Incluir na queixa todos os autores do fato de que tenha conhecimento, sem seleção arbitrária.",
+      "Oferecer queixas separadas para cada um dos autores do fato."
+    ],
+    "gabarito": "C",
+    "explicacao": {
+      "texto": "O princípio da indivisibilidade (art. 48, CPP) determina que a queixa deve abranger todos os autores do fato, não podendo o ofendido escolher apenas alguns.",
+      "exemplos": [
+        "Se há dois autores identificados de um mesmo fato, o querelante deve incluir ambos na mesma queixa.",
+        "Escolher processar só um deles, deixando o outro de fora deliberadamente, viola a indivisibilidade."
+      ],
+      "dica": "O dever é incluir todos os autores conhecidos numa única queixa, sem seleção."
+    },
+    "lote": 1
+  },
+  {
+    "id": "ppn-0239",
+    "tema": "dpp-022",
+    "enunciado": "Assinale a alternativa que relaciona corretamente o princípio ao seu conteúdo, conforme o texto de referência:",
+    "alternativas": [
+      "Oportunidade – o ofendido é obrigado a propor a ação sempre que houver justa causa.",
+      "Disponibilidade – o Ministério Público não pode desistir da ação penal privada.",
+      "Intranscendência – a ação não pode ultrapassar a pessoa do autor do fato.",
+      "Intranscendência – a queixa deve abranger todos os autores do fato."
+    ],
+    "gabarito": "C",
+    "explicacao": {
+      "texto": "A intranscendência estabelece que a ação não pode ultrapassar a pessoa do autor do fato, distinguindo-se da indivisibilidade (abrangência de todos os autores) e da disponibilidade (possibilidade de desistência pelo ofendido).",
+      "exemplos": [
+        "A intranscendência impede que terceiros estranhos ao fato sejam atingidos pela persecução penal.",
+        "Não confundir intranscendência (atinge só o autor) com indivisibilidade (abrange todos os autores do mesmo fato)."
+      ],
+      "dica": "Separe bem os conceitos: intranscendência = só o autor; indivisibilidade = todos os autores."
+    },
+    "lote": 1
+  },
+  {
+    "id": "ppn-0240",
+    "tema": "dpp-023",
+    "enunciado": "A decadência, como causa extintiva relacionada ao exercício da ação penal privada, consiste:",
+    "alternativas": [
+      "Na inércia processual do querelante durante o curso do processo.",
+      "Na manifestação de vontade anterior ao oferecimento da queixa, pela qual o ofendido abre mão do direito de ação.",
+      "No ato bilateral de desistência da ação após seu início, dependente de aceitação do querelado.",
+      "Na perda do direito de queixa ou representação pelo decurso do prazo de 6 meses (art. 38, CPP)."
+    ],
+    "gabarito": "D",
+    "explicacao": {
+      "texto": "A decadência é a perda do direito de queixa ou representação pelo decurso do prazo de 6 meses (art. 38, CPP).",
+      "exemplos": [
+        "Se a vítima não oferece queixa dentro de 6 meses do conhecimento da autoria, opera-se a decadência.",
+        "A decadência atinge tanto o direito de queixa quanto o de representação, conforme o caso."
+      ],
+      "dica": "Decadência = prazo de 6 meses não observado para queixa ou representação."
+    },
+    "lote": 1
+  },
+  {
+    "id": "ppn-0241",
+    "tema": "dpp-023",
+    "enunciado": "A renúncia, nos termos dos arts. 104 e 105 do CP, caracteriza-se por ser:",
+    "alternativas": [
+      "Manifestação de vontade anterior ao oferecimento da queixa, pela qual o ofendido abre mão do direito de ação.",
+      "Ato praticado após o início da ação penal, dependente de aceitação do querelado.",
+      "Consequência automática do decurso do prazo decadencial.",
+      "Instituto aplicável exclusivamente à ação penal pública incondicionada."
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "A renúncia é manifestação de vontade anterior ao oferecimento da queixa, pela qual o ofendido abre mão do direito de ação (arts. 104 e 105, CP).",
+      "exemplos": [
+        "Antes mesmo de oferecer a queixa, a vítima pode manifestar que não deseja processar o autor do fato, renunciando ao direito.",
+        "Diferente do perdão, a renúncia ocorre sempre antes do início da ação penal."
+      ],
+      "dica": "Renúncia = antes da queixa. (Perdão = depois de iniciada a ação.)"
+    },
+    "lote": 1
+  },
+  {
+    "id": "ppn-0242",
+    "tema": "dpp-023",
+    "enunciado": "O perdão do ofendido, para produzir efeitos, depende de:",
+    "alternativas": [
+      "Manifestação unilateral do ofendido, independentemente da vontade do querelado.",
+      "Homologação do Ministério Público, que pode recusá-lo livremente.",
+      "Concordância do juiz, que pode substituir a vontade do querelado.",
+      "Aceitação do querelado, tratando-se de ato bilateral concedido após iniciada a ação (art. 106, CP)."
+    ],
+    "gabarito": "D",
+    "explicacao": {
+      "texto": "O perdão do ofendido, concedido depois de iniciada a ação, é ato bilateral, dependente de aceitação do querelado para produzir efeitos (art. 106, CP).",
+      "exemplos": [
+        "Se o querelante perdoa o querelado, mas este recusa o perdão, o processo prossegue normalmente.",
+        "A bilateralidade é o traço que diferencia o perdão da renúncia, esta unilateral e anterior à queixa."
+      ],
+      "dica": "Perdão = ato bilateral; precisa da aceitação do querelado para valer."
+    },
+    "lote": 1
+  },
+  {
+    "id": "ppn-0243",
+    "tema": "dpp-023",
+    "enunciado": "A perempção, prevista no art. 60 do CPP, decorre de:",
+    "alternativas": [
+      "Decurso do prazo decadencial de 6 meses sem oferecimento da queixa.",
+      "Inércia processual do querelante.",
+      "Requisição do Ministro da Justiça não atendida.",
+      "Manifestação expressa de desistência do Ministério Público."
+    ],
+    "gabarito": "B",
+    "explicacao": {
+      "texto": "A perempção, prevista no art. 60 do CPP, decorre da inércia processual do querelante.",
+      "exemplos": [
+        "Se o querelante abandona o processo sem justificativa, por exemplo deixando de promover andamento por prazo relevante, pode configurar-se a perempção.",
+        "Diferente da decadência (anterior à queixa), a perempção pressupõe ação penal privada já em curso."
+      ],
+      "dica": "Perempção = inércia DEPOIS de iniciada a ação (decadência é ANTES)."
+    },
+    "lote": 1
+  },
+  {
+    "id": "ppn-0244",
+    "tema": "dpp-023",
+    "enunciado": "É pegadinha recorrente em provas, segundo o texto de referência, afirmar que:",
+    "alternativas": [
+      "Renúncia, perdão e perempção se aplicam também à ação penal pública.",
+      "A obrigatoriedade é princípio da ação penal privada.",
+      "A decadência é exclusiva da ação penal pública incondicionada.",
+      "Renúncia, perdão e perempção são exclusivos da ação penal privada."
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "É pegadinha recorrente afirmar que esses institutos se aplicam à ação penal pública: renúncia, perdão e perempção são exclusivos da ação penal privada, não tendo qualquer efeito sobre a ação pública.",
+      "exemplos": [
+        "Marcar que o perdão do ofendido extingue uma ação penal pública incondicionada é o erro clássico dessa pegadinha.",
+        "Na ação pública vigoram obrigatoriedade e indisponibilidade, que são incompatíveis com esses institutos."
+      ],
+      "dica": "Decore a exclusividade: renúncia, perdão e perempção só existem na ação PRIVADA."
+    },
+    "lote": 1
+  },
+  {
+    "id": "ppn-0245",
+    "tema": "dpp-023",
+    "enunciado": "Por que renúncia, perdão e perempção não produzem efeitos sobre a ação penal pública, seja incondicionada, seja condicionada?",
+    "alternativas": [
+      "Porque nela vigoram os princípios da obrigatoriedade e da indisponibilidade pelo Ministério Público.",
+      "Porque a ação pública admite livremente a desistência pelo Ministério Público.",
+      "Porque esses institutos só existem no âmbito administrativo, não no processual penal.",
+      "Porque o Ministério Público não possui legitimidade para a ação penal pública."
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "Renúncia, perdão e perempção são exclusivos da ação penal privada, não tendo qualquer efeito sobre a ação pública, seja incondicionada, seja condicionada, onde vigoram os princípios da obrigatoriedade e da indisponibilidade pelo Ministério Público.",
+      "exemplos": [
+        "Como o MP não pode desistir da ação pública (indisponibilidade), não há espaço para 'perdão' do ofendido extingui-la.",
+        "A obrigatoriedade também impede que a inércia do querelante (perempção) tenha qualquer efeito na ação pública, que é conduzida pelo MP."
+      ],
+      "dica": "A razão de fundo: obrigatoriedade + indisponibilidade do MP tornam incompatíveis esses institutos privados."
+    },
+    "lote": 1
+  },
+  {
+    "id": "ppn-0246",
+    "tema": "dpp-023",
+    "enunciado": "Assinale a alternativa que associa corretamente o instituto ao momento em que ocorre:",
+    "alternativas": [
+      "Perdão e renúncia são sinônimos, ocorrendo no mesmo momento processual.",
+      "Renúncia – antes do oferecimento da queixa; Perdão – depois de iniciada a ação.",
+      "Decadência e perempção ocorrem sempre no mesmo momento processual.",
+      "Renúncia – depois de iniciada a ação; Perdão – antes do oferecimento da queixa."
+    ],
+    "gabarito": "B",
+    "explicacao": {
+      "texto": "A renúncia é manifestação de vontade anterior ao oferecimento da queixa, enquanto o perdão do ofendido é concedido depois de iniciada a ação (art. 106, CP).",
+      "exemplos": [
+        "Antes da queixa: só cabe renúncia, manifestação unilateral do ofendido.",
+        "Depois de iniciada a ação: cabe perdão, ato bilateral que depende de aceitação do querelado."
+      ],
+      "dica": "Linha do tempo: renúncia vem antes da queixa; perdão vem depois de iniciada a ação."
+    },
+    "lote": 1
+  },
+  {
+    "id": "ppn-0247",
+    "tema": "dpp-023",
+    "enunciado": "A decadência do direito de queixa ou de representação ocorre pelo decurso de qual prazo, segundo o art. 38 do CPP?",
+    "alternativas": [
+      "3 meses.",
+      "2 anos.",
+      "1 ano.",
+      "6 meses."
+    ],
+    "gabarito": "D",
+    "explicacao": {
+      "texto": "A decadência é a perda do direito de queixa ou representação pelo decurso do prazo de 6 meses (art. 38, CPP).",
+      "exemplos": [
+        "O mesmo prazo de 6 meses já estudado para a representação na ação pública condicionada também vale para a decadência do direito de queixa na ação privada.",
+        "Vencidos os 6 meses sem queixa ou representação, opera-se a decadência."
+      ],
+      "dica": "Prazo único: 6 meses, tanto para queixa quanto para representação."
+    },
+    "lote": 1
+  },
+  {
+    "id": "ppn-0248",
+    "tema": "dpp-023",
+    "enunciado": "A perempção, diferentemente da decadência, pressupõe que:",
+    "alternativas": [
+      "A ação penal privada já tenha sido iniciada, havendo inércia processual do querelante no seu curso.",
+      "Haja requisição do Ministro da Justiça não cumprida.",
+      "A queixa ainda não tenha sido oferecida pelo ofendido.",
+      "O Ministério Público tenha atuado como parte principal desde o início."
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "A perempção, prevista no art. 60 do CPP, decorre da inércia processual do querelante, pressupondo, portanto, ação penal privada já iniciada, diferentemente da decadência, que opera antes do oferecimento da queixa.",
+      "exemplos": [
+        "A decadência impede que a queixa sequer seja oferecida após o prazo; a perempção pressupõe processo já em curso.",
+        "Enquanto a decadência é 'antes', a perempção é 'durante' o processo, por inércia do querelante."
+      ],
+      "dica": "Decadência = antes da queixa; Perempção = durante o processo já iniciado."
+    },
+    "lote": 1
+  },
+  {
+    "id": "ppn-0249",
+    "tema": "dpp-023",
+    "enunciado": "Comparando-se os quatro institutos (decadência, renúncia, perdão e perempção), é correto afirmar que todos eles:",
+    "alternativas": [
+      "Só produzem efeitos após o trânsito em julgado da sentença condenatória.",
+      "São causas extintivas relacionadas ao exercício exclusivo da ação penal privada.",
+      "Dependem de homologação do Ministro da Justiça para produzir efeitos.",
+      "Também extinguem a punibilidade na ação penal pública incondicionada."
+    ],
+    "gabarito": "B",
+    "explicacao": {
+      "texto": "São causas extintivas relacionadas ao exercício da ação penal privada a decadência, a renúncia, o perdão do ofendido e a perempção, sendo pegadinha recorrente afirmar que se aplicam também à ação penal pública.",
+      "exemplos": [
+        "Os quatro institutos formam o conjunto de causas extintivas típicas da ação privada, cobrado em bloco nas provas.",
+        "Nenhum deles tem aplicação na ação penal pública, onde vigoram obrigatoriedade e indisponibilidade."
+      ],
+      "dica": "Os quatro (decadência, renúncia, perdão, perempção) formam o bloco exclusivo da ação privada."
+    },
+    "lote": 1
+  },
+  {
+    "id": "ppn-0250",
+    "tema": "dpp-024",
+    "enunciado": "O Acordo de Não Persecução Penal (ANPP) foi incluído no Código de Processo Penal por meio de qual diploma legal, em qual dispositivo?",
+    "alternativas": [
+      "Pela Lei 13.718/2018, no art. 225 do CP.",
+      "Pelo Pacote Anticrime, no art. 28-A do CPP.",
+      "Pelo Pacote Anticrime, no art. 46 do CPP.",
+      "Pela Lei Maria da Penha, no art. 24 do CPP."
+    ],
+    "gabarito": "B",
+    "explicacao": {
+      "texto": "O Acordo de Não Persecução Penal, incluído pelo Pacote Anticrime, está previsto no art. 28-A do CPP.",
+      "exemplos": [
+        "O ANPP é um instituto relativamente recente, introduzido pela reforma conhecida como Pacote Anticrime.",
+        "Sua previsão específica está no art. 28-A, inserido no Código de Processo Penal."
+      ],
+      "dica": "ANPP = Pacote Anticrime + art. 28-A do CPP."
+    },
+    "lote": 1
+  },
+  {
+    "id": "ppn-0251",
+    "tema": "dpp-024",
+    "enunciado": "O ANPP é proposto pelo Ministério Público ao investigado mediante qual exigência essencial?",
+    "alternativas": [
+      "Confissão formal e circunstanciada da prática de infração penal.",
+      "Prévia condenação transitada em julgado pelo mesmo fato.",
+      "Simples concordância verbal do investigado com os termos do acordo, sem confissão.",
+      "Confissão informal perante a autoridade policial, sem necessidade de detalhamento."
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "O ANPP permite ao Ministério Público propor ao investigado, mediante confissão formal e circunstanciada da prática de infração penal, acordo que dispense o oferecimento da denúncia.",
+      "exemplos": [
+        "O investigado que deseja o ANPP deve confessar formalmente e de modo detalhado os fatos investigados.",
+        "Sem essa confissão formal e circunstanciada, não há base para a proposta do acordo."
+      ],
+      "dica": "Requisito-chave: confissão formal E circunstanciada (detalhada), não basta admissão informal."
+    },
+    "lote": 1
+  },
+  {
+    "id": "ppn-0252",
+    "tema": "dpp-024",
+    "enunciado": "São requisitos para a celebração do ANPP, entre outros, que a infração penal tenha sido cometida:",
+    "alternativas": [
+      "Sem violência ou grave ameaça, independentemente da pena cominada.",
+      "Com grave ameaça, desde que o investigado seja primário.",
+      "Com violência, desde que a pena máxima seja inferior a 4 anos.",
+      "Sem violência ou grave ameaça, com pena mínima cominada inferior a 4 anos."
+    ],
+    "gabarito": "D",
+    "explicacao": {
+      "texto": "O ANPP exige que a infração tenha sido cometida sem violência ou grave ameaça e que a pena mínima cominada seja inferior a 4 anos.",
+      "exemplos": [
+        "Um crime patrimonial sem violência, com pena mínima inferior a 4 anos, pode, em tese, comportar o ANPP.",
+        "Já um crime cometido com grave ameaça, ainda que de pena baixa, não comporta esse acordo."
+      ],
+      "dica": "Dois requisitos centrais: sem violência/grave ameaça + pena mínima < 4 anos."
+    },
+    "lote": 1
+  },
+  {
+    "id": "ppn-0253",
+    "tema": "dpp-024",
+    "enunciado": "Além da ausência de violência ou grave ameaça e da pena mínima inferior a 4 anos, são requisitos cumulativos do ANPP:",
+    "alternativas": [
+      "Ausência de reincidência e de utilização anterior do benefício nos últimos 5 anos.",
+      "Pena mínima superior a 4 anos e ausência de antecedentes criminais.",
+      "Reincidência específica do investigado e confissão parcial dos fatos.",
+      "Prévia anuência do Poder Judiciário antes mesmo da proposta do MP."
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "Cumpridos ainda os demais requisitos cumulativos, como ausência de reincidência e de utilização anterior do benefício nos últimos 5 anos.",
+      "exemplos": [
+        "Um investigado reincidente, em regra, não preenche os requisitos cumulativos para o ANPP.",
+        "Da mesma forma, quem já se beneficiou do ANPP nos últimos 5 anos não pode utilizá-lo novamente nesse período."
+      ],
+      "dica": "Requisitos cumulativos adicionais: sem reincidência + sem uso do benefício nos últimos 5 anos."
+    },
+    "lote": 1
+  },
+  {
+    "id": "ppn-0254",
+    "tema": "dpp-024",
+    "enunciado": "A quem compete propor o Acordo de Não Persecução Penal?",
+    "alternativas": [
+      "Ao juiz, de ofício, independentemente de provocação.",
+      "Ao delegado de polícia, no curso do inquérito.",
+      "Ao investigado, mediante requerimento ao juiz.",
+      "Exclusivamente ao Ministério Público."
+    ],
+    "gabarito": "D",
+    "explicacao": {
+      "texto": "Cabe exclusivamente ao Ministério Público propor o acordo, que depende de homologação judicial.",
+      "exemplos": [
+        "Mesmo diante de requisitos aparentemente preenchidos, apenas o MP pode formalizar a proposta do ANPP.",
+        "O investigado pode manifestar interesse, mas a iniciativa formal da proposta é do Ministério Público."
+      ],
+      "dica": "Proposta: sempre do MP, nunca de ofício pelo juiz ou por iniciativa do delegado."
+    },
+    "lote": 1
+  },
+  {
+    "id": "ppn-0255",
+    "tema": "dpp-024",
+    "enunciado": "O ANPP, após proposto pelo Ministério Público e aceito pelo investigado, depende de qual providência para produzir efeitos?",
+    "alternativas": [
+      "Aprovação do Conselho Nacional de Justiça em cada caso concreto.",
+      "Referendo popular, nos crimes de maior repercussão.",
+      "Ratificação pelo Ministro da Justiça.",
+      "Homologação judicial."
+    ],
+    "gabarito": "D",
+    "explicacao": {
+      "texto": "O acordo de não persecução penal depende de homologação judicial.",
+      "exemplos": [
+        "Firmado o acordo entre MP e investigado, cabe ao juiz homologá-lo para que produza efeitos.",
+        "Sem homologação judicial, o ANPP não se aperfeiçoa como título capaz de produzir seus efeitos legais."
+      ],
+      "dica": "Etapa final obrigatória: homologação pelo juiz."
+    },
+    "lote": 1
+  },
+  {
+    "id": "ppn-0256",
+    "tema": "dpp-024",
+    "enunciado": "O descumprimento do ANPP pelo investigado acarreta:",
+    "alternativas": [
+      "A impossibilidade de o Ministério Público oferecer denúncia posteriormente.",
+      "A rescisão do acordo e o prosseguimento da persecução penal.",
+      "A conversão automática em ação penal privada subsidiária da pública.",
+      "A extinção automática da punibilidade, independentemente do descumprimento."
+    ],
+    "gabarito": "B",
+    "explicacao": {
+      "texto": "O descumprimento do acordo acarreta a rescisão e o prosseguimento da persecução penal.",
+      "exemplos": [
+        "Se o investigado não cumpre as condições pactuadas, o ANPP é rescindido e o MP retoma a persecução penal.",
+        "Isso significa que o descumprimento não extingue a punibilidade, mas reabre o caminho da ação penal."
+      ],
+      "dica": "Descumprir o ANPP = rescisão + persecução penal retomada (não há 'perdão automático')."
+    },
+    "lote": 1
+  },
+  {
+    "id": "ppn-0257",
+    "tema": "dpp-024",
+    "enunciado": "Para o policial rodoviário federal, segundo o texto de referência, qual a relação entre os crimes rodoviários e o ANPP?",
+    "alternativas": [
+      "O ANPP somente se aplica a crimes rodoviários cometidos com violência.",
+      "Crimes rodoviários sem violência ou grave ameaça e com pena mínima inferior a 4 anos podem, em tese, comportar o ANPP.",
+      "Cabe ao próprio PRF decidir, no local da ocorrência, sobre a proposta do ANPP.",
+      "O ANPP é vedado a qualquer crime de trânsito, independentemente da pena."
+    ],
+    "gabarito": "B",
+    "explicacao": {
+      "texto": "Crimes rodoviários praticados sem violência ou grave ameaça e com pena mínima inferior a 4 anos podem, em tese, comportar o ANPP, mas tal análise de cabimento é posterior à atuação do PRF, cabendo exclusivamente ao Ministério Público propor o acordo.",
+      "exemplos": [
+        "Um crime de trânsito sem violência, com pena mínima branda, pode eventualmente ensejar ANPP, a critério do MP.",
+        "O PRF não decide sobre o ANPP; sua atuação é anterior e não inclui essa análise de cabimento."
+      ],
+      "dica": "PRF atua antes; a análise de cabimento do ANPP é exclusiva do MP, em momento posterior."
+    },
+    "lote": 1
+  },
+  {
+    "id": "ppn-0258",
+    "tema": "dpp-024",
+    "enunciado": "Assinale a alternativa correta sobre os requisitos cumulativos do ANPP, conforme o texto de referência:",
+    "alternativas": [
+      "Infração sem violência ou grave ameaça, pena mínima inferior a 4 anos, confissão formal e circunstanciada, ausência de reincidência e de uso anterior do benefício nos últimos 5 anos.",
+      "Infração com violência, pena mínima inferior a 4 anos e confissão informal dos fatos.",
+      "Infração sem violência, pena máxima inferior a 4 anos e reincidência específica do investigado.",
+      "Apenas a confissão informal do investigado, dispensados os demais requisitos."
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "O ANPP exige, cumulativamente, confissão formal e circunstanciada, infração sem violência ou grave ameaça, pena mínima cominada inferior a 4 anos, ausência de reincidência e de utilização anterior do benefício nos últimos 5 anos.",
+      "exemplos": [
+        "Faltando qualquer um desses requisitos cumulativos, o ANPP não pode ser validamente proposto ou homologado.",
+        "A cumulatividade significa que todos os requisitos devem estar presentes simultaneamente."
+      ],
+      "dica": "Junte tudo: sem violência + pena mínima < 4 anos + confissão formal/circunstanciada + sem reincidência + sem uso nos últimos 5 anos."
+    },
+    "lote": 1
   }
 ]

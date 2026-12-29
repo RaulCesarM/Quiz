@@ -313,5 +313,3344 @@
       "dica": "IoT = objetos físicos conectados à internet, trocando dados entre si (ex.: eletrodomésticos inteligentes, sensores)."
     },
     "lote": 1
+  },
+  {
+    "id": "oin-0016",
+    "tema": "inf-001",
+    "enunciado": "A respeito do conceito de internet, assinale a alternativa correta.",
+    "alternativas": [
+      "A internet é uma rede mundial de computadores interligados principalmente pelo conjunto de protocolos TCP/IP, de alcance global e sem um único proprietário ou administrador central.",
+      "A internet é sinônimo de World Wide Web, sendo ambos os termos utilizados para designar exatamente o mesmo serviço de navegação por páginas.",
+      "A internet é uma rede privada mantida por um único órgão internacional, que controla centralizadamente todo o tráfego de dados mundial.",
+      "A internet depende exclusivamente do protocolo HTTP para o funcionamento de todos os seus serviços, incluindo e-mail e transferência de arquivos."
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "A internet é definida como uma rede pública e descentralizada, sustentada pelo conjunto de protocolos TCP/IP, sem proprietário único.",
+      "exemplos": [
+        "Um roteador doméstico conecta um usuário ao provedor de acesso, que por sua vez se conecta a outros provedores, formando a estrutura descentralizada da internet.",
+        "Um servidor de e-mail e um servidor web distintos podem operar sobre a mesma infraestrutura de internet sem depender um do outro."
+      ],
+      "dica": "Lembre-se: internet é a infraestrutura (TCP/IP); web, e-mail e FTP são serviços que rodam sobre ela."
+    },
+    "lote": 1
+  },
+  {
+    "id": "oin-0017",
+    "tema": "inf-001",
+    "enunciado": "Sobre a diferença entre internet e os serviços que nela operam, é correto afirmar que:",
+    "alternativas": [
+      "O e-mail é um serviço que depende obrigatoriamente do navegador de internet para ser enviado e recebido.",
+      "FTP e e-mail são, na realidade, duas denominações distintas para o mesmo protocolo de transferência de dados.",
+      "A internet é um serviço específico que roda sobre a infraestrutura da World Wide Web.",
+      "A web (WWW) é apenas um dos serviços disponibilizados sobre a internet, não devendo ser confundida com a própria rede."
+    ],
+    "gabarito": "D",
+    "explicacao": {
+      "texto": "É comum tratar internet e web como sinônimos, mas a web é apenas um serviço, assim como e-mail e FTP, que roda sobre a infraestrutura da internet.",
+      "exemplos": [
+        "Um usuário pode usar um cliente de e-mail dedicado para enviar mensagens sem nunca abrir um navegador.",
+        "Um usuário pode transferir arquivos via FTP sem necessariamente acessar páginas da web."
+      ],
+      "dica": "Pegadinha clássica: 'internet' ≠ 'web'. A web usa HTTP/HTTPS; é só um dos serviços."
+    },
+    "lote": 1
+  },
+  {
+    "id": "oin-0018",
+    "tema": "inf-001",
+    "enunciado": "O conjunto de protocolos que fundamenta o funcionamento da comunicação de dados na internet é:",
+    "alternativas": [
+      "SMTP/POP3 apenas",
+      "FTP/SSH apenas",
+      "HTML/CSS",
+      "TCP/IP"
+    ],
+    "gabarito": "D",
+    "explicacao": {
+      "texto": "O texto afirma que a internet é sustentada especialmente pelo conjunto de protocolos TCP/IP, responsável pela comunicação e troca de dados globalmente.",
+      "exemplos": [
+        "Dispositivos de diferentes fabricantes conseguem se comunicar na internet porque todos seguem o padrão TCP/IP.",
+        "Um roteador utiliza o protocolo IP para encaminhar pacotes de dados entre redes distintas até o destino final."
+      ],
+      "dica": "TCP/IP é a base; os demais protocolos citados são usados por serviços específicos (e-mail, web etc.)."
+    },
+    "lote": 1
+  },
+  {
+    "id": "oin-0019",
+    "tema": "inf-001",
+    "enunciado": "Quanto à estrutura da internet, assinale a alternativa correta.",
+    "alternativas": [
+      "A internet é administrada por um órgão governamental único em cada continente, com autoridade centralizada.",
+      "A internet possui um único servidor central responsável por encaminhar todas as informações entre origem e destino.",
+      "A internet funciona exclusivamente por meio de conexões diretas ponto a ponto entre os dispositivos finais, sem intermediários.",
+      "A internet é sustentada por uma estrutura descentralizada de roteadores, provedores de acesso e servidores que cooperam entre si."
+    ],
+    "gabarito": "D",
+    "explicacao": {
+      "texto": "O texto descreve a internet como rede pública, sem proprietário central, sustentada por estrutura descentralizada de roteadores, provedores e servidores.",
+      "exemplos": [
+        "Diferentes provedores de acesso em países distintos cooperam para encaminhar pacotes de dados até o destino.",
+        "Se um roteador falha, o tráfego pode ser redirecionado por outras rotas, evidenciando a descentralização da rede."
+      ],
+      "dica": "Palavra-chave: 'descentralizada' — não existe dono nem administrador central da internet."
+    },
+    "lote": 1
+  },
+  {
+    "id": "oin-0020",
+    "tema": "inf-001",
+    "enunciado": "Um usuário envia uma mensagem por correio eletrônico utilizando um aplicativo de e-mail instalado em seu computador, sem abrir qualquer navegador. Esse cenário demonstra que:",
+    "alternativas": [
+      "Isso é impossível, pois todo serviço de internet depende necessariamente de um navegador web.",
+      "O e-mail é um serviço independente que roda sobre a internet, não dependendo do navegador para funcionar.",
+      "O e-mail, nesse caso, deixa de utilizar o protocolo TCP/IP como base de comunicação.",
+      "O usuário, nesse caso, está acessando apenas a intranet de sua organização, e não a internet."
+    ],
+    "gabarito": "B",
+    "explicacao": {
+      "texto": "O texto destaca que o e-mail é um serviço independente, que não depende do navegador para funcionar, diferentemente da web.",
+      "exemplos": [
+        "Um cliente de e-mail como um aplicativo de desktop se conecta a um servidor de e-mail via protocolos próprios (como SMTP/IMAP), sem usar HTTP.",
+        "Um smartphone pode enviar e-mails por meio de um aplicativo nativo, sem necessidade de abrir um navegador."
+      ],
+      "dica": "Serviços como e-mail e FTP existem independentemente do navegador; só a web depende dele."
+    },
+    "lote": 1
+  },
+  {
+    "id": "oin-0021",
+    "tema": "inf-001",
+    "enunciado": "Assinale a alternativa que apresenta corretamente uma característica da internet.",
+    "alternativas": [
+      "Trata-se de uma rede de alcance global, pública e sem proprietário único.",
+      "Trata-se de uma rede cujo acesso é limitado a usuários previamente cadastrados por uma empresa específica.",
+      "Trata-se de uma rede privada, cujo acesso depende de autenticação por VPN.",
+      "Trata-se de uma rede de alcance estritamente local, restrita a uma única organização."
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "A internet é pública, de alcance global e não possui proprietário ou administrador central, conforme descrito no texto.",
+      "exemplos": [
+        "Qualquer pessoa com acesso a um provedor pode navegar livremente por sites hospedados em qualquer parte do mundo.",
+        "Diferente da intranet, a internet não exige autenticação corporativa para o acesso geral a seus serviços públicos."
+      ],
+      "dica": "As alternativas que descrevem restrição de acesso referem-se à intranet/extranet, não à internet."
+    },
+    "lote": 1
+  },
+  {
+    "id": "oin-0022",
+    "tema": "inf-001",
+    "enunciado": "Em relação aos serviços que operam sobre a infraestrutura da internet, é correto afirmar que:",
+    "alternativas": [
+      "A mensageria instantânea substituiu completamente o e-mail como serviço de internet.",
+      "A transferência de arquivos (FTP) e a mensageria instantânea são exemplos de serviços distintos da web, embora utilizem a mesma infraestrutura de rede.",
+      "Somente a web e o e-mail são considerados serviços de internet; os demais são classificados como parte da intranet.",
+      "FTP é um protocolo exclusivo da web, não podendo ser utilizado fora de um navegador."
+    ],
+    "gabarito": "B",
+    "explicacao": {
+      "texto": "O texto cita a web, o e-mail, o FTP e a mensageria instantânea como serviços distintos que rodam sobre a infraestrutura da internet.",
+      "exemplos": [
+        "Um programa de FTP transfere arquivos para um servidor remoto sem exibir páginas HTML.",
+        "Um aplicativo de mensageria instantânea troca mensagens em tempo real usando a internet, de forma independente do e-mail."
+      ],
+      "dica": "Memorize a lista de serviços citados no texto: web, e-mail, FTP e mensageria instantânea."
+    },
+    "lote": 1
+  },
+  {
+    "id": "oin-0023",
+    "tema": "inf-001",
+    "enunciado": "Considerando a infraestrutura descentralizada da internet, é correto afirmar que:",
+    "alternativas": [
+      "Toda informação transmitida pela internet passa obrigatoriamente por um único data center mundial.",
+      "Roteadores, provedores de acesso e servidores cooperam entre si para encaminhar informações entre origem e destino, sem administração central.",
+      "A internet depende de um único provedor de acesso global para funcionar corretamente.",
+      "Cada país possui uma internet própria e isolada, sem comunicação com os demais países."
+    ],
+    "gabarito": "B",
+    "explicacao": {
+      "texto": "O texto afirma que a estrutura descentralizada de roteadores, provedores de acesso e servidores cooperam para encaminhar informações entre origem e destino.",
+      "exemplos": [
+        "Uma requisição feita no Brasil pode passar por diversos roteadores intermediários até chegar a um servidor localizado em outro continente.",
+        "Diferentes provedores de acesso à internet interligam suas redes para garantir a comunicação entre usuários de regiões distintas."
+      ],
+      "dica": "A ausência de administração central é um ponto frequentemente cobrado em provas sobre internet."
+    },
+    "lote": 1
+  },
+  {
+    "id": "oin-0024",
+    "tema": "inf-001",
+    "enunciado": "Sobre a distinção entre internet e web, assinale a afirmativa INCORRETA.",
+    "alternativas": [
+      "Confundir internet com web é apontado como uma pegadinha clássica em provas de concurso.",
+      "A web é a própria internet, sendo os dois termos tecnicamente equivalentes e intercambiáveis em qualquer contexto.",
+      "A web é um dos serviços disponibilizados sobre a infraestrutura da internet.",
+      "A navegação por páginas via HTTP/HTTPS é um exemplo de serviço que utiliza a internet como infraestrutura."
+    ],
+    "gabarito": "B",
+    "explicacao": {
+      "texto": "A alternativa incorreta é a que trata web e internet como sinônimos; o texto afirma que essa é justamente a pegadinha a ser evitada.",
+      "exemplos": [
+        "Um site acessado via navegador é parte da web, mas o e-mail enviado por um aplicativo próprio não é.",
+        "A internet continua existindo mesmo que a web, como serviço específico, fique indisponível temporariamente."
+      ],
+      "dica": "Questão de alternativa incorreta: atenção redobrada para não marcar a correta por engano."
+    },
+    "lote": 1
+  },
+  {
+    "id": "oin-0025",
+    "tema": "inf-001",
+    "enunciado": "Em uma empresa, um funcionário acessa uma página de notícias pelo navegador, ao mesmo tempo em que recebe um arquivo por um programa de transferência de dados específico (FTP) e troca mensagens por um aplicativo de chat corporativo. Esses três cenários exemplificam:",
+    "alternativas": [
+      "Uma situação tecnicamente impossível, pois apenas um serviço de internet pode ser utilizado por vez em um mesmo dispositivo.",
+      "Três redes totalmente distintas e independentes, sem qualquer infraestrutura compartilhada entre si.",
+      "Diferentes serviços (web, FTP e mensageria instantânea) operando simultaneamente sobre a mesma infraestrutura da internet.",
+      "O mesmo serviço sendo executado de três formas distintas, todas classificadas como navegação web."
+    ],
+    "gabarito": "C",
+    "explicacao": {
+      "texto": "O texto indica que web, FTP e mensageria instantânea são serviços distintos que utilizam a mesma infraestrutura da internet.",
+      "exemplos": [
+        "Um computador pode manter aberto um navegador, um cliente FTP e um aplicativo de mensagens simultaneamente, todos usando a mesma conexão de internet.",
+        "A interrupção do serviço de FTP não impede necessariamente o funcionamento do navegador ou do chat, pois são serviços independentes."
+      ],
+      "dica": "Vários serviços distintos podem coexistir sobre a mesma infraestrutura de rede (internet)."
+    },
+    "lote": 1
+  },
+  {
+    "id": "oin-0026",
+    "tema": "inf-002",
+    "enunciado": "A respeito de intranet e extranet, assinale a alternativa correta.",
+    "alternativas": [
+      "A intranet é uma rede privada que utiliza os mesmos protocolos e tecnologias da internet, mas com acesso restrito a usuários autorizados de uma organização.",
+      "A intranet é uma rede pública de alcance mundial, acessível por qualquer usuário sem necessidade de autenticação.",
+      "A intranet não utiliza o protocolo TCP/IP, sendo baseada em tecnologia proprietária distinta da internet.",
+      "A extranet é uma rede exclusivamente interna, vedado o acesso a qualquer usuário externo à organização."
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "A intranet utiliza os mesmos protocolos e tecnologias da internet (TCP/IP, HTTP, navegadores), mas restringe o acesso a usuários autorizados da organização.",
+      "exemplos": [
+        "Um funcionário acessa o portal interno de RH da empresa autenticando-se com login corporativo, por meio de navegador, dentro da rede local.",
+        "Um colaborador remoto acessa a intranet da empresa por meio de uma conexão VPN autenticada."
+      ],
+      "dica": "Intranet = tecnologia da internet + acesso restrito a colaboradores internos."
+    },
+    "lote": 1
+  },
+  {
+    "id": "oin-0027",
+    "tema": "inf-002",
+    "enunciado": "A extranet pode ser corretamente definida como:",
+    "alternativas": [
+      "Uma rede totalmente pública e irrestrita, equivalente à própria internet.",
+      "Um sinônimo técnico para o termo VPN, sem relação com o conceito de intranet.",
+      "Uma rede interna que jamais permite qualquer tipo de acesso externo à organização.",
+      "Uma extensão controlada da intranet que permite o acesso de usuários externos previamente autorizados, como fornecedores e clientes."
+    ],
+    "gabarito": "D",
+    "explicacao": {
+      "texto": "O texto define a extranet como extensão controlada da intranet, permitindo acesso de usuários externos previamente autorizados.",
+      "exemplos": [
+        "Um fornecedor cadastrado acessa um sistema de acompanhamento de pedidos da empresa contratante, mediante login específico.",
+        "Um parceiro comercial consulta informações de estoque compartilhadas pela empresa por meio de um portal de extranet."
+      ],
+      "dica": "Extranet = parte da intranet aberta a terceiros autorizados (fornecedores, clientes, parceiros)."
+    },
+    "lote": 1
+  },
+  {
+    "id": "oin-0028",
+    "tema": "inf-002",
+    "enunciado": "Quanto ao grau de abrangência do acesso, assinale a alternativa que relaciona corretamente os conceitos de intranet, extranet e internet.",
+    "alternativas": [
+      "Intranet é de uso exclusivamente interno; extranet abre parte da rede a terceiros selecionados; internet é pública e irrestrita.",
+      "Intranet, extranet e internet possuem exatamente o mesmo grau de abrangência de acesso.",
+      "Intranet é pública e irrestrita; extranet é de uso exclusivamente interno; internet é restrita a terceiros selecionados.",
+      "Extranet é de uso exclusivamente interno; intranet é pública; internet é restrita a fornecedores."
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "O texto afirma que a distinção central é o grau de abrangência: intranet é interna, extranet abre parte a terceiros autorizados, internet é pública e irrestrita.",
+      "exemplos": [
+        "Um sistema de RH acessível só a funcionários é intranet; liberado a fornecedores cadastrados, passa a ser extranet.",
+        "Um site institucional aberto a qualquer visitante da web é um exemplo de uso da internet."
+      ],
+      "dica": "Ordem de abrangência: intranet (menor) < extranet (intermediária) < internet (maior)."
+    },
+    "lote": 1
+  },
+  {
+    "id": "oin-0029",
+    "tema": "inf-002",
+    "enunciado": "O acesso remoto a uma intranet corporativa, por colaboradores fora da rede local, costuma ser realizado por meio de:",
+    "alternativas": [
+      "Conexão remota autenticada, como VPN.",
+      "Extranet, obrigatoriamente, sem exceção.",
+      "Protocolo FTP anônimo, sem autenticação.",
+      "Acesso direto sem qualquer controle de permissão."
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "O texto menciona que o acesso à intranet ocorre normalmente por rede local (LAN) ou por conexões remotas autenticadas, como VPN.",
+      "exemplos": [
+        "Um colaborador em home office utiliza uma VPN corporativa para acessar sistemas internos da empresa com segurança.",
+        "Uma equipe de vendas em viagem acessa o sistema interno da empresa remotamente por meio de autenticação VPN."
+      ],
+      "dica": "VPN é o mecanismo citado no texto para acesso remoto autenticado à intranet."
+    },
+    "lote": 1
+  },
+  {
+    "id": "oin-0030",
+    "tema": "inf-002",
+    "enunciado": "Um portal de recursos humanos acessível apenas a funcionários de uma empresa é um exemplo de:",
+    "alternativas": [
+      "Intranet",
+      "Extranet",
+      "Extranet aberta ao público externo",
+      "Internet pública"
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "O texto apresenta exatamente esse exemplo: o portal de RH acessível apenas a funcionários é um exemplo de intranet.",
+      "exemplos": [
+        "O funcionário faz login no portal de RH para consultar seu contracheque, usando credenciais exclusivamente internas.",
+        "O sistema de RH não é acessível a fornecedores ou clientes externos à empresa."
+      ],
+      "dica": "Exemplo literal do texto: portal de RH = intranet; sistema de pedidos para fornecedores = extranet."
+    },
+    "lote": 1
+  },
+  {
+    "id": "oin-0031",
+    "tema": "inf-002",
+    "enunciado": "Um sistema de acompanhamento de pedidos liberado a fornecedores cadastrados de uma empresa é um exemplo de:",
+    "alternativas": [
+      "Intranet",
+      "Internet",
+      "Extranet",
+      "Rede par a par (P2P)"
+    ],
+    "gabarito": "C",
+    "explicacao": {
+      "texto": "O texto apresenta esse exemplo especificamente como caso de extranet, por envolver acesso de terceiros autorizados.",
+      "exemplos": [
+        "Um fornecedor acessa, mediante senha própria, o status de seus pedidos junto à empresa contratante.",
+        "Um parceiro comercial externo consulta informações de estoque disponibilizadas por meio de login específico na extranet."
+      ],
+      "dica": "Fornecedores/clientes cadastrados acessando recursos corporativos = extranet, não intranet."
+    },
+    "lote": 1
+  },
+  {
+    "id": "oin-0032",
+    "tema": "inf-002",
+    "enunciado": "Sobre as tecnologias utilizadas por intranet e extranet, é correto afirmar que:",
+    "alternativas": [
+      "Intranet e extranet utilizam tecnologias totalmente distintas e incompatíveis com as empregadas na internet.",
+      "Somente a extranet utiliza o protocolo HTTP; a intranet não admite navegadores.",
+      "A extranet não pode ser acessada por meio de navegador, apenas por aplicativos dedicados.",
+      "Ambas utilizam protocolos e tecnologias semelhantes às da internet, como TCP/IP e navegadores, diferenciando-se pelo público de acesso."
+    ],
+    "gabarito": "D",
+    "explicacao": {
+      "texto": "O texto afirma que intranet e extranet usam as mesmas tecnologias da internet (TCP/IP, HTTP, navegadores), diferenciando-se pelo público autorizado.",
+      "exemplos": [
+        "Um fornecedor acessa o portal de extranet usando o mesmo navegador que utilizaria para acessar qualquer site da internet.",
+        "A intranet de uma empresa pode ser navegada com o mesmo navegador usado para acessar sites públicos."
+      ],
+      "dica": "A diferença entre intranet/extranet/internet está no público e nas permissões, não na tecnologia de base."
+    },
+    "lote": 1
+  },
+  {
+    "id": "oin-0033",
+    "tema": "inf-002",
+    "enunciado": "Assinale a alternativa que apresenta corretamente uma forma comum de acesso à intranet dentro das dependências físicas da organização.",
+    "alternativas": [
+      "Rede pública sem autenticação",
+      "Internet discada sem controle de acesso",
+      "Rede local (LAN)",
+      "Extranet obrigatoriamente"
+    ],
+    "gabarito": "C",
+    "explicacao": {
+      "texto": "O texto menciona que o acesso à intranet normalmente ocorre por meio de uma rede local (LAN) ou de conexões remotas autenticadas como VPN.",
+      "exemplos": [
+        "Os computadores de um escritório estão conectados à intranet por meio de uma rede local cabeada.",
+        "Dispositivos conectados ao Wi-Fi interno da empresa acessam os sistemas da intranet pela rede local."
+      ],
+      "dica": "Dentro da empresa: LAN; fora da empresa: VPN. Ambos para acesso à intranet."
+    },
+    "lote": 1
+  },
+  {
+    "id": "oin-0034",
+    "tema": "inf-002",
+    "enunciado": "Uma empresa decide liberar, mediante autenticação, o acesso de clientes a um sistema de consulta de notas fiscais, mantendo o restante de seus sistemas internos acessível apenas a funcionários. Essa situação configura:",
+    "alternativas": [
+      "A eliminação da necessidade de autenticação para os sistemas internos da empresa.",
+      "A coexistência de intranet (sistemas internos) e extranet (sistema liberado a clientes autenticados).",
+      "A transformação completa da intranet em uma rede pública de internet.",
+      "Uma rede exclusivamente P2P entre clientes e funcionários da empresa."
+    ],
+    "gabarito": "B",
+    "explicacao": {
+      "texto": "O cenário descrito reflete exatamente a distinção do texto: sistemas internos restritos a colaboradores (intranet) e um recurso liberado a terceiros autorizados (extranet).",
+      "exemplos": [
+        "O setor financeiro da empresa continua acessível apenas a funcionários, caracterizando uso de intranet.",
+        "O sistema de consulta de notas fiscais, liberado a clientes mediante login, caracteriza uso de extranet."
+      ],
+      "dica": "Podem coexistir intranet e extranet na mesma organização, cada uma com seu público específico."
+    },
+    "lote": 1
+  },
+  {
+    "id": "oin-0035",
+    "tema": "inf-002",
+    "enunciado": "Em relação à internet, intranet e extranet, assinale a alternativa INCORRETA.",
+    "alternativas": [
+      "A internet é caracterizada, no texto, como pública e irrestrita.",
+      "A extranet permite o acesso de usuários externos previamente autorizados a determinados recursos corporativos.",
+      "A intranet restringe o acesso aos usuários autorizados de uma organização.",
+      "A internet, assim como a intranet, exige obrigatoriamente autenticação corporativa para qualquer tipo de acesso."
+    ],
+    "gabarito": "D",
+    "explicacao": {
+      "texto": "É incorreto afirmar que a internet exige autenticação corporativa obrigatória; essa é uma característica da intranet, não da internet, que é pública e irrestrita.",
+      "exemplos": [
+        "Qualquer pessoa pode acessar um site público na internet sem necessidade de login corporativo.",
+        "Já o acesso ao sistema interno de uma empresa (intranet) normalmente exige autenticação com credenciais corporativas."
+      ],
+      "dica": "Questão de alternativa incorreta: identifique a afirmação que contraria a definição de internet como rede pública e irrestrita."
+    },
+    "lote": 1
+  },
+  {
+    "id": "oin-0036",
+    "tema": "inf-003",
+    "enunciado": "A World Wide Web (WWW) pode ser corretamente definida como:",
+    "alternativas": [
+      "Um sistema exclusivo de troca de mensagens instantâneas entre usuários corporativos.",
+      "Um sistema de documentos interligados por hiperlinks, acessados por navegadores e transmitidos pela internet majoritariamente via HTTP/HTTPS.",
+      "Um protocolo de transferência de arquivos independente da internet.",
+      "A própria internet, sendo os dois termos absolutamente equivalentes em qualquer contexto técnico."
+    ],
+    "gabarito": "B",
+    "explicacao": {
+      "texto": "O texto define a WWW como sistema de documentos interligados por hiperlinks, acessado por navegadores e transmitido pela internet via HTTP/HTTPS.",
+      "exemplos": [
+        "Um usuário clica em um link de uma página e é direcionado a outro documento hospedado em servidor diferente, via HTTP.",
+        "Uma página acessada por HTTPS exibe conteúdo estruturado em HTML, interligado por hiperlinks a outras páginas."
+      ],
+      "dica": "WWW = documentos + hiperlinks + navegador + HTTP/HTTPS, tudo rodando sobre a internet."
+    },
+    "lote": 1
+  },
+  {
+    "id": "oin-0037",
+    "tema": "inf-003",
+    "enunciado": "A criação da World Wide Web é atribuída a:",
+    "alternativas": [
+      "Tim Berners-Lee, no início da década de 1990.",
+      "Steve Jobs, na década de 1980.",
+      "Um consórcio de governos, no final da década de 1970.",
+      "Bill Gates, na década de 2000."
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "O texto afirma que a web foi concebida por Tim Berners-Lee no início da década de 1990.",
+      "exemplos": [
+        "A proposta original de Berners-Lee buscava interligar documentos de pesquisa por meio de hiperlinks.",
+        "A web, criada por Berners-Lee, passou a ser construída como camada de serviço sobre a internet já existente."
+      ],
+      "dica": "Associe sempre Tim Berners-Lee à criação da WWW no início dos anos 1990."
+    },
+    "lote": 1
+  },
+  {
+    "id": "oin-0038",
+    "tema": "inf-003",
+    "enunciado": "Os três pilares técnicos sobre os quais a web foi concebida são:",
+    "alternativas": [
+      "HTML, HTTP e URL",
+      "FTP, SMTP e POP3",
+      "TCP, IP e DNS",
+      "CSS, JavaScript e XML"
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "O texto cita HTML para estruturação das páginas, HTTP para transferência de dados e URL para localização dos recursos como os três pilares técnicos da web.",
+      "exemplos": [
+        "Uma página web é estruturada em HTML e localizada por meio de uma URL específica.",
+        "A transferência do conteúdo de uma página do servidor até o navegador do usuário ocorre via protocolo HTTP."
+      ],
+      "dica": "Memorize a tríade: HTML (estrutura), HTTP (transferência), URL (localização)."
+    },
+    "lote": 1
+  },
+  {
+    "id": "oin-0039",
+    "tema": "inf-003",
+    "enunciado": "Assinale a alternativa correta quanto à relação entre web e internet.",
+    "alternativas": [
+      "A web substituiu integralmente a internet a partir da década de 1990.",
+      "A internet é uma camada de serviço construída sobre a infraestrutura da web.",
+      "A web e a internet surgiram simultaneamente, sendo impossível afirmar qual precedeu a outra.",
+      "A web é uma camada de serviço construída sobre a infraestrutura já existente da internet."
+    ],
+    "gabarito": "D",
+    "explicacao": {
+      "texto": "O texto afirma que a web foi concebida como camada de serviço construída sobre a infraestrutura já existente da internet.",
+      "exemplos": [
+        "A internet já existia antes da criação da web, servindo de base de comunicação para o novo serviço.",
+        "A web utiliza a infraestrutura de rede da internet para transmitir documentos de hipertexto entre servidores e navegadores."
+      ],
+      "dica": "A internet é a base (mais antiga); a web é um serviço construído posteriormente sobre ela."
+    },
+    "lote": 1
+  },
+  {
+    "id": "oin-0040",
+    "tema": "inf-003",
+    "enunciado": "A confusão mais cobrada em provas de concurso a respeito da web consiste em:",
+    "alternativas": [
+      "Considerar a web como a própria internet, quando na verdade é apenas um dos serviços que utilizam essa rede.",
+      "Considerar que a web foi criada antes da própria internet.",
+      "Considerar que a web não utiliza o protocolo HTTP em nenhuma hipótese.",
+      "Considerar que a web é exclusivamente utilizada para envio de e-mails corporativos."
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "O texto aponta explicitamente essa confusão como a mais cobrada: tratar a web como sinônimo de internet, quando é apenas um serviço.",
+      "exemplos": [
+        "Uma questão de prova pode afirmar erroneamente que 'navegar na internet' e 'usar a web' são conceitos totalmente distintos e sem relação.",
+        "Candidatos costumam errar ao marcar que e-mail é parte da web, quando na verdade é um serviço separado."
+      ],
+      "dica": "Fique atento: web é serviço; internet é infraestrutura. Não são sinônimos."
+    },
+    "lote": 1
+  },
+  {
+    "id": "oin-0041",
+    "tema": "inf-003",
+    "enunciado": "Quanto ao protocolo utilizado para transmissão de conteúdo na web, é correto afirmar que:",
+    "alternativas": [
+      "A web utiliza majoritariamente o protocolo HTTP/HTTPS para transmissão de seu conteúdo.",
+      "A web não utiliza nenhum protocolo de rede, dependendo apenas do hardware do servidor.",
+      "A web transmite seu conteúdo apenas por meio de redes locais, sem uso da internet.",
+      "A web utiliza exclusivamente o protocolo FTP para transmissão de todo o seu conteúdo, sem exceção."
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "O texto afirma que a web é transmitida pela internet utilizando majoritariamente o protocolo HTTP/HTTPS.",
+      "exemplos": [
+        "Ao digitar um endereço iniciado por 'https://' no navegador, o conteúdo é transmitido de forma criptografada.",
+        "Uma página acessada via 'http://' transmite seu conteúdo sem criptografia, mas ainda utilizando o protocolo de hipertexto."
+      ],
+      "dica": "Repare na palavra 'majoritariamente' — nem todo conteúdo via navegador é exclusivamente HTTP/HTTPS, mas é a regra geral."
+    },
+    "lote": 1
+  },
+  {
+    "id": "oin-0042",
+    "tema": "inf-003",
+    "enunciado": "A função específica do HTML, como um dos pilares técnicos da web, é:",
+    "alternativas": [
+      "A estruturação das páginas.",
+      "A criptografia da comunicação entre navegador e servidor.",
+      "A localização dos recursos na internet.",
+      "A transferência de dados entre cliente e servidor."
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "O texto atribui ao HTML a função de estruturação das páginas, enquanto o HTTP cuida da transferência de dados e a URL, da localização dos recursos.",
+      "exemplos": [
+        "Uma página web usa tags HTML para organizar títulos, parágrafos e imagens em sua estrutura.",
+        "O HTML define a estrutura de um documento que será exibido pelo navegador após ser transferido via HTTP."
+      ],
+      "dica": "Não confunda: HTML estrutura; HTTP transfere; URL localiza."
+    },
+    "lote": 1
+  },
+  {
+    "id": "oin-0043",
+    "tema": "inf-003",
+    "enunciado": "Sobre o acesso a documentos interligados na web, é correto afirmar que ele ocorre por meio de:",
+    "alternativas": [
+      "Cabos seriais conectados diretamente entre servidores.",
+      "Exclusivamente comandos de linha de texto, sem uso de navegadores.",
+      "Hiperlinks, acessados via navegadores.",
+      "Mensagens de correio eletrônico apenas."
+    ],
+    "gabarito": "C",
+    "explicacao": {
+      "texto": "O texto define a web como um sistema de documentos interligados por hiperlinks, acessados por meio de navegadores.",
+      "exemplos": [
+        "Um usuário clica em um hiperlink em uma notícia e é redirecionado a outra página relacionada.",
+        "Um navegador interpreta o HTML da página e exibe os hiperlinks que conduzem a outros documentos."
+      ],
+      "dica": "A navegação por hiperlinks via navegador é a essência do conceito de web."
+    },
+    "lote": 1
+  },
+  {
+    "id": "oin-0044",
+    "tema": "inf-003",
+    "enunciado": "Para fins de concurso, a web é tratada essencialmente como:",
+    "alternativas": [
+      "Toda e qualquer comunicação realizada por meio de redes de computadores, sem exceção.",
+      "Um sinônimo irrestrito para qualquer tipo de rede de computadores, pública ou privada.",
+      "O ambiente de páginas e hiperlinks acessado via protocolo HTTP/HTTPS.",
+      "Um serviço que independe totalmente do uso de navegadores e hiperlinks."
+    ],
+    "gabarito": "C",
+    "explicacao": {
+      "texto": "O texto conclui que, para fins de concurso, a web é tratada essencialmente como o ambiente de páginas e hiperlinks acessado via HTTP/HTTPS.",
+      "exemplos": [
+        "Uma questão de prova pode definir a web, de forma simplificada, como o conjunto de páginas acessíveis por navegador via HTTP/HTTPS.",
+        "Mesmo havendo exceções técnicas, a definição consolidada de web para provas segue o padrão de páginas e hiperlinks via HTTP/HTTPS."
+      ],
+      "dica": "Para provas objetivas, fixe a definição simplificada: web = páginas + hiperlinks + HTTP/HTTPS."
+    },
+    "lote": 1
+  },
+  {
+    "id": "oin-0045",
+    "tema": "inf-003",
+    "enunciado": "Assinale a alternativa INCORRETA a respeito da World Wide Web.",
+    "alternativas": [
+      "A URL serve para a localização dos recursos acessados na web.",
+      "A web é uma rede de infraestrutura independente da internet, não utilizando seus protocolos.",
+      "A web é um sistema de documentos interligados por hiperlinks.",
+      "O HTTP é um dos pilares técnicos sobre os quais a web foi concebida."
+    ],
+    "gabarito": "B",
+    "explicacao": {
+      "texto": "É incorreto afirmar que a web é independente da internet; na verdade, ela é transmitida pela internet, utilizando sua infraestrutura e protocolos.",
+      "exemplos": [
+        "A web depende da infraestrutura de rede da internet para transmitir seus documentos entre servidores e navegadores.",
+        "Sem a conexão à internet, não é possível acessar páginas da web hospedadas em servidores remotos."
+      ],
+      "dica": "Questão de alternativa incorreta: a web NÃO é independente da internet, é construída sobre ela."
+    },
+    "lote": 1
+  },
+  {
+    "id": "oin-0046",
+    "tema": "inf-004",
+    "enunciado": "O modelo cliente-servidor pode ser corretamente definido como:",
+    "alternativas": [
+      "Um modelo de rede em que não há qualquer tipo de requisição ou resposta entre dispositivos.",
+      "Um paradigma de arquitetura de rede em que as funções são divididas entre o servidor, que concentra recursos e responde a solicitações, e o cliente, que as requisita.",
+      "Um modelo exclusivo para redes de compartilhamento de arquivos do tipo P2P.",
+      "Um paradigma em que todos os dispositivos da rede atuam exclusivamente como servidores, sem a figura de cliente."
+    ],
+    "gabarito": "B",
+    "explicacao": {
+      "texto": "O texto define o modelo cliente-servidor como paradigma em que as funções são divididas entre servidor (concentra recursos e responde) e cliente (requisita recursos).",
+      "exemplos": [
+        "Um navegador (cliente) solicita uma página a um servidor web, que responde com o conteúdo HTML.",
+        "Um aplicativo de banco (cliente) envia uma requisição a um servidor remoto, que processa e retorna o saldo da conta."
+      ],
+      "dica": "Cliente-servidor: cliente requisita, servidor responde — modelo de requisição-resposta."
+    },
+    "lote": 1
+  },
+  {
+    "id": "oin-0047",
+    "tema": "inf-004",
+    "enunciado": "No modelo cliente-servidor, o papel do servidor é:",
+    "alternativas": [
+      "Executar-se apenas em dispositivos móveis, nunca em computadores fixos.",
+      "Concentrar recursos, dados ou serviços e responder às solicitações recebidas.",
+      "Atuar apenas como intermediário sem armazenar qualquer dado.",
+      "Requisitar recursos exclusivamente de outros clientes da rede."
+    ],
+    "gabarito": "B",
+    "explicacao": {
+      "texto": "O texto define o servidor como aquele que concentra recursos, dados ou serviços e responde a solicitações feitas pelo cliente.",
+      "exemplos": [
+        "Um servidor web armazena os arquivos de um site e os envia ao navegador que os solicita.",
+        "Um servidor de banco de dados armazena informações e responde às consultas enviadas pelas aplicações clientes."
+      ],
+      "dica": "Servidor = concentra e responde; cliente = requisita."
+    },
+    "lote": 1
+  },
+  {
+    "id": "oin-0048",
+    "tema": "inf-004",
+    "enunciado": "Assinale a alternativa que apresenta um exemplo típico do modelo cliente-servidor, conforme descrito no texto.",
+    "alternativas": [
+      "A navegação na web, em que o navegador solicita uma página a um servidor web, que devolve o conteúdo HTML.",
+      "A transmissão de energia elétrica entre uma usina e uma residência.",
+      "O compartilhamento direto de arquivos entre dois usuários, sem qualquer servidor central, como ocorre em redes P2P.",
+      "A comunicação entre dois roteadores domésticos sem qualquer requisição de conteúdo."
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "O texto apresenta exatamente esse exemplo: a navegação web, em que o navegador (cliente) solicita uma página a um servidor web.",
+      "exemplos": [
+        "Ao digitar um endereço no navegador, uma requisição é enviada a um servidor que processa e retorna a página correspondente.",
+        "O servidor web recebe a requisição HTTP do navegador e devolve o HTML da página solicitada."
+      ],
+      "dica": "A navegação web é o exemplo clássico de cliente-servidor cobrado em prova."
+    },
+    "lote": 1
+  },
+  {
+    "id": "oin-0049",
+    "tema": "inf-004",
+    "enunciado": "A arquitetura de rede na qual não há servidor central dedicado, e cada computador pode atuar simultaneamente como cliente e servidor, é denominada:",
+    "alternativas": [
+      "Arquitetura centralizada",
+      "Ponto a ponto (peer-to-peer ou P2P)",
+      "Arquitetura em nuvem exclusiva",
+      "Cliente-servidor"
+    ],
+    "gabarito": "B",
+    "explicacao": {
+      "texto": "O texto define a arquitetura ponto a ponto (P2P) como aquela em que não há servidor central dedicado, e cada computador pode atuar como cliente e servidor simultaneamente.",
+      "exemplos": [
+        "Em uma rede de compartilhamento de arquivos P2P, cada usuário pode baixar arquivos de outros usuários e também disponibilizar os seus próprios.",
+        "Um aplicativo de compartilhamento de arquivos permite que um computador seja, ao mesmo tempo, fonte e destino de dados para outros participantes da rede."
+      ],
+      "dica": "P2P é o oposto do cliente-servidor: não há servidor central dedicado."
+    },
+    "lote": 1
+  },
+  {
+    "id": "oin-0050",
+    "tema": "inf-004",
+    "enunciado": "Em uma rede de compartilhamento de arquivos do tipo P2P, é correto afirmar que:",
+    "alternativas": [
+      "Somente um dos computadores da rede pode enviar arquivos, enquanto os demais apenas recebem.",
+      "A arquitetura P2P é idêntica, em todos os aspectos, ao modelo cliente-servidor.",
+      "Existe sempre um único servidor central dedicado, responsável por toda a distribuição de arquivos.",
+      "Cada computador da rede pode atuar simultaneamente como cliente e como servidor, compartilhando recursos diretamente entre si."
+    ],
+    "gabarito": "D",
+    "explicacao": {
+      "texto": "O texto afirma que, na arquitetura P2P, não há servidor central dedicado, e cada computador pode atuar simultaneamente como cliente e servidor.",
+      "exemplos": [
+        "Um usuário de um programa de compartilhamento de arquivos P2P baixa partes de um arquivo de vários outros usuários ao mesmo tempo.",
+        "Enquanto baixa um arquivo, um usuário de rede P2P também pode estar enviando partes desse mesmo arquivo para outros participantes."
+      ],
+      "dica": "Não confunda P2P com cliente-servidor: em P2P, não existe servidor central dedicado."
+    },
+    "lote": 1
+  },
+  {
+    "id": "oin-0051",
+    "tema": "inf-004",
+    "enunciado": "A comunicação entre cliente e servidor, no modelo cliente-servidor, ocorre geralmente por meio de:",
+    "alternativas": [
+      "Transmissão direta de energia elétrica, sem uso de protocolos.",
+      "Sinais de rádio não padronizados entre os dispositivos.",
+      "Comunicação exclusivamente por cabos seriais sem padronização.",
+      "Protocolos de rede, no modelo de requisição-resposta."
+    ],
+    "gabarito": "D",
+    "explicacao": {
+      "texto": "O texto afirma que a comunicação entre cliente e servidor ocorre por meio de protocolos de rede, no modelo de requisição-resposta.",
+      "exemplos": [
+        "O navegador envia uma requisição HTTP e aguarda a resposta do servidor web contendo o conteúdo solicitado.",
+        "Um aplicativo cliente de e-mail envia uma requisição ao servidor de e-mail e recebe como resposta as mensagens armazenadas."
+      ],
+      "dica": "O termo-chave é 'requisição-resposta': cliente pede, servidor responde, via protocolos de rede."
+    },
+    "lote": 1
+  },
+  {
+    "id": "oin-0052",
+    "tema": "inf-004",
+    "enunciado": "Sobre a distinção entre os modelos cliente-servidor e P2P, assinale a alternativa correta.",
+    "alternativas": [
+      "Cliente-servidor e P2P são termos equivalentes para a mesma arquitetura de rede.",
+      "No modelo cliente-servidor, qualquer dispositivo pode atuar simultaneamente como cliente e servidor, assim como ocorre no P2P.",
+      "No modelo P2P existe sempre um servidor central dedicado que concentra todos os recursos da rede.",
+      "No modelo cliente-servidor há papéis bem definidos entre cliente e servidor, enquanto no P2P os dispositivos compartilham recursos diretamente entre si, sem servidor central dedicado."
+    ],
+    "gabarito": "D",
+    "explicacao": {
+      "texto": "O texto contrasta os dois modelos: no cliente-servidor há papéis definidos; no P2P não há servidor central, e cada nó pode ser cliente e servidor.",
+      "exemplos": [
+        "Em um sistema bancário online (cliente-servidor), o banco mantém o servidor e o cliente apenas consulta informações.",
+        "Em uma rede de compartilhamento de arquivos (P2P), não existe essa separação rígida de papéis entre os participantes."
+      ],
+      "dica": "A chave da questão é o contraste: papéis fixos (cliente-servidor) x papéis intercambiáveis (P2P)."
+    },
+    "lote": 1
+  },
+  {
+    "id": "oin-0053",
+    "tema": "inf-004",
+    "enunciado": "É importante não confundir o modelo cliente-servidor com a arquitetura P2P porque, nesta última:",
+    "alternativas": [
+      "Não há um servidor central dedicado, e cada computador da rede pode atuar simultaneamente como cliente e servidor.",
+      "O compartilhamento de arquivos é expressamente proibido entre os participantes da rede.",
+      "Toda comunicação depende obrigatoriamente de um servidor web dedicado e centralizado.",
+      "Somente os servidores podem iniciar requisições de dados, nunca os clientes."
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "O texto alerta para não confundir os modelos, pois no P2P não há servidor central dedicado, diferentemente do cliente-servidor.",
+      "exemplos": [
+        "Um aplicativo de compartilhamento de arquivos permite a troca direta de dados entre usuários, sem passar por um servidor central.",
+        "Diferente da navegação web, em que existe um servidor dedicado, no P2P os próprios usuários distribuem os arquivos entre si."
+      ],
+      "dica": "Fixe: cliente-servidor tem servidor dedicado; P2P, não."
+    },
+    "lote": 1
+  },
+  {
+    "id": "oin-0054",
+    "tema": "inf-004",
+    "enunciado": "Em um sistema de navegação web típico, após o navegador (cliente) enviar uma requisição, o servidor web deve:",
+    "alternativas": [
+      "Ignorar a requisição, pois o servidor nunca responde a clientes.",
+      "Processar a requisição e devolver o conteúdo HTML correspondente.",
+      "Repassar a requisição para outro cliente da rede, sem processá-la.",
+      "Armazenar a requisição indefinidamente sem qualquer resposta."
+    ],
+    "gabarito": "B",
+    "explicacao": {
+      "texto": "O texto descreve que o servidor web processa a requisição do navegador e devolve o conteúdo HTML correspondente.",
+      "exemplos": [
+        "Ao acessar um site, o servidor recebe a requisição HTTP e retorna a página HTML para ser exibida no navegador.",
+        "Um servidor web pode processar múltiplas requisições de diferentes navegadores simultaneamente, respondendo a cada uma."
+      ],
+      "dica": "O servidor sempre processa e responde à requisição do cliente, no modelo cliente-servidor."
+    },
+    "lote": 1
+  },
+  {
+    "id": "oin-0055",
+    "tema": "inf-004",
+    "enunciado": "Assinale a alternativa que descreve corretamente o papel do cliente no modelo cliente-servidor.",
+    "alternativas": [
+      "O responsável por concentrar e armazenar todos os dados da rede.",
+      "O equipamento que distribui energia elétrica para os servidores.",
+      "O programa ou dispositivo que requisita recursos ao servidor.",
+      "O dispositivo que nunca se comunica diretamente com o servidor."
+    ],
+    "gabarito": "C",
+    "explicacao": {
+      "texto": "O texto define o cliente como o programa ou dispositivo que requisita recursos ao servidor, no modelo cliente-servidor.",
+      "exemplos": [
+        "Um navegador atua como cliente ao solicitar uma página a um servidor web.",
+        "Um aplicativo de mensagens instaladas no celular atua como cliente ao requisitar dados a um servidor remoto."
+      ],
+      "dica": "Cliente = quem requisita; servidor = quem concentra e responde."
+    },
+    "lote": 1
+  },
+  {
+    "id": "oin-0056",
+    "tema": "inf-005",
+    "enunciado": "URL (Uniform Resource Locator) pode ser corretamente definida como:",
+    "alternativas": [
+      "Um protocolo de criptografia exclusivo para conexões HTTPS.",
+      "Um identificador numérico atribuído a cada dispositivo conectado à rede.",
+      "O endereço padronizado utilizado para localizar um recurso específico na internet, como uma página web, imagem ou arquivo.",
+      "Um sistema de tradução de nomes de domínio para endereços IP."
+    ],
+    "gabarito": "C",
+    "explicacao": {
+      "texto": "O texto define a URL como o endereço padronizado utilizado para localizar um recurso específico na internet.",
+      "exemplos": [
+        "O endereço 'https://www.gov.br' é uma URL que localiza a página inicial de um site governamental.",
+        "Uma URL pode apontar diretamente para uma imagem hospedada em um servidor, e não apenas para uma página HTML."
+      ],
+      "dica": "URL localiza recursos; não confunda com IP (identifica dispositivos) ou DNS (traduz nomes)."
+    },
+    "lote": 1
+  },
+  {
+    "id": "oin-0057",
+    "tema": "inf-005",
+    "enunciado": "A estrutura típica de uma URL é composta por:",
+    "alternativas": [
+      "Protocolo, nome de domínio ou endereço do servidor, porta (quando não padrão), caminho do recurso e, opcionalmente, query string e fragmento de âncora.",
+      "Somente a query string, dispensando protocolo e domínio.",
+      "Apenas o nome de domínio, sem qualquer outro elemento adicional.",
+      "Exclusivamente o endereço IP do servidor, sem protocolo ou caminho."
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "O texto descreve a estrutura típica da URL: protocolo, domínio/endereço, porta, caminho do recurso e, opcionalmente, query string e fragmento.",
+      "exemplos": [
+        "Em 'https://www.gov.br/pagina?id=1#secao', há protocolo (https), domínio (www.gov.br), caminho (/pagina), query string (id=1) e âncora (secao).",
+        "Em 'http://site.com:8080/pagina', a porta 8080 é explicitada, pois difere da porta padrão do protocolo."
+      ],
+      "dica": "Decore a ordem: protocolo // domínio : porta / caminho ? query # âncora."
+    },
+    "lote": 1
+  },
+  {
+    "id": "oin-0058",
+    "tema": "inf-005",
+    "enunciado": "Quando a porta não é explicitamente especificada em uma URL, o navegador assume, para o protocolo HTTPS, a porta padrão:",
+    "alternativas": [
+      "21",
+      "80",
+      "443",
+      "8080"
+    ],
+    "gabarito": "C",
+    "explicacao": {
+      "texto": "O texto afirma que a porta padrão assumida pelo navegador é 80 para HTTP e 443 para HTTPS, quando não especificada na URL.",
+      "exemplos": [
+        "Ao acessar 'https://www.gov.br' sem indicar porta, o navegador conecta-se automaticamente à porta 443.",
+        "Um site que utiliza certificado de segurança padrão normalmente responde na porta 443 para conexões HTTPS."
+      ],
+      "dica": "Decore: HTTP = porta 80; HTTPS = porta 443. Pegadinha clássica de prova."
+    },
+    "lote": 1
+  },
+  {
+    "id": "oin-0059",
+    "tema": "inf-005",
+    "enunciado": "Em relação à URL 'http://site.com:8080/pagina', é correto afirmar que:",
+    "alternativas": [
+      "A porta 8080 corresponde à porta padrão de qualquer conexão HTTP, dispensando especificação.",
+      "O protocolo HTTP não permite a especificação explícita de portas diferentes da padrão.",
+      "A porta 8080 está sendo especificada explicitamente, pois difere da porta padrão do protocolo HTTP.",
+      "Essa URL não possui domínio, apenas caminho do recurso."
+    ],
+    "gabarito": "C",
+    "explicacao": {
+      "texto": "O texto utiliza esse exemplo para demonstrar que a URL pode trazer explicitamente uma porta diferente da padrão, como 8080.",
+      "exemplos": [
+        "Um servidor de testes pode ser configurado para responder na porta 8080, sendo necessário especificá-la na URL.",
+        "Ao acessar 'http://site.com:8080/pagina', o navegador se conecta à porta 8080 em vez da porta padrão 80."
+      ],
+      "dica": "Quando a porta aparece explícita na URL, é porque difere da porta padrão do protocolo."
+    },
+    "lote": 1
+  },
+  {
+    "id": "oin-0060",
+    "tema": "inf-005",
+    "enunciado": "Na URL 'busca.com/resultado?q=concurso&pagina=2', os elementos 'q' e 'pagina' representam:",
+    "alternativas": [
+      "Parâmetros da query string, passados ao servidor.",
+      "O domínio de topo do endereço acessado.",
+      "O protocolo utilizado na conexão.",
+      "O caminho hierárquico do recurso no servidor."
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "O texto explica que 'q' e 'pagina' são parâmetros passados ao servidor por meio da query string, iniciada por '?'.",
+      "exemplos": [
+        "Ao buscar por 'concurso' em um site de pesquisa, o termo é enviado ao servidor como parâmetro 'q' na query string.",
+        "A navegação até a segunda página de resultados pode ser controlada pelo parâmetro 'pagina=2' na URL."
+      ],
+      "dica": "Query string começa com '?' e transmite parâmetros adicionais à aplicação do servidor."
+    },
+    "lote": 1
+  },
+  {
+    "id": "oin-0061",
+    "tema": "inf-005",
+    "enunciado": "O elemento da URL responsável por indicar a localização hierárquica do recurso dentro do servidor é denominado:",
+    "alternativas": [
+      "Protocolo",
+      "Caminho (path)",
+      "Fragmento de âncora",
+      "Query string"
+    ],
+    "gabarito": "B",
+    "explicacao": {
+      "texto": "O texto diferencia o caminho (path), que indica a localização hierárquica do recurso no servidor, da query string, que transmite parâmetros adicionais.",
+      "exemplos": [
+        "Em 'www.site.com/documentos/relatorio.pdf', '/documentos/relatorio.pdf' é o caminho (path) do recurso no servidor.",
+        "O caminho de uma URL geralmente reflete a estrutura de pastas em que o arquivo está armazenado no servidor."
+      ],
+      "dica": "Path = localização hierárquica no servidor; query string = parâmetros enviados à aplicação."
+    },
+    "lote": 1
+  },
+  {
+    "id": "oin-0062",
+    "tema": "inf-005",
+    "enunciado": "O fragmento de âncora em uma URL é identificado pelo seguinte caractere inicial:",
+    "alternativas": [
+      "?",
+      "#",
+      "@",
+      "/"
+    ],
+    "gabarito": "B",
+    "explicacao": {
+      "texto": "O texto indica que os fragmentos de âncora são iniciados pelo caractere '#', diferentemente da query string, iniciada por '?'.",
+      "exemplos": [
+        "Em 'pagina.com/artigo#conclusao', o fragmento '#conclusao' direciona o navegador a uma seção específica da página.",
+        "Um link interno de uma página de documentação pode usar '#capitulo2' para levar diretamente a essa seção."
+      ],
+      "dica": "Não confunda: '?' inicia query string; '#' inicia fragmento de âncora."
+    },
+    "lote": 1
+  },
+  {
+    "id": "oin-0063",
+    "tema": "inf-005",
+    "enunciado": "Assinale a alternativa correta quanto às portas padrão associadas aos protocolos de navegação web.",
+    "alternativas": [
+      "Ambos os protocolos utilizam exclusivamente a porta 21 por padrão.",
+      "HTTP utiliza a porta 443 e HTTPS utiliza a porta 80, por padrão.",
+      "Nenhum dos dois protocolos possui porta padrão definida.",
+      "HTTP utiliza a porta 80 e HTTPS utiliza a porta 443, por padrão."
+    ],
+    "gabarito": "D",
+    "explicacao": {
+      "texto": "O texto afirma expressamente que a porta padrão é 80 para HTTP e 443 para HTTPS, quando não especificada na URL.",
+      "exemplos": [
+        "Ao digitar apenas 'http://www.exemplo.com', o navegador conecta-se implicitamente à porta 80.",
+        "Ao digitar 'https://www.exemplo.com', o navegador conecta-se implicitamente à porta 443."
+      ],
+      "dica": "Associação direta: HTTP → 80; HTTPS → 443."
+    },
+    "lote": 1
+  },
+  {
+    "id": "oin-0064",
+    "tema": "inf-005",
+    "enunciado": "A URL é utilizada para localizar recursos na internet, podendo apontar para:",
+    "alternativas": [
+      "Uma página web, uma imagem ou um arquivo.",
+      "Somente endereços de e-mail corporativo.",
+      "Exclusivamente páginas HTML, nunca imagens ou arquivos.",
+      "Apenas servidores de banco de dados internos."
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "O texto afirma que a URL é utilizada para localizar um recurso específico na internet, como uma página web, uma imagem ou um arquivo.",
+      "exemplos": [
+        "Uma URL pode apontar diretamente para um arquivo PDF hospedado em um servidor.",
+        "Uma URL de imagem permite que o navegador exiba diretamente o arquivo gráfico, sem uma página HTML intermediária."
+      ],
+      "dica": "URL não se limita a páginas HTML; pode apontar para qualquer recurso hospedado (imagem, arquivo, etc)."
+    },
+    "lote": 1
+  },
+  {
+    "id": "oin-0065",
+    "tema": "inf-005",
+    "enunciado": "Sobre a diferença entre caminho (path) e query string em uma URL, assinale a alternativa correta.",
+    "alternativas": [
+      "A query string indica a localização hierárquica do recurso, enquanto o caminho transmite parâmetros à aplicação.",
+      "Nenhum dos dois elementos pode coexistir na mesma URL.",
+      "O caminho indica a localização hierárquica do recurso no servidor, enquanto a query string transmite parâmetros adicionais à aplicação.",
+      "O caminho e a query string são termos equivalentes, representando exatamente o mesmo elemento da URL."
+    ],
+    "gabarito": "C",
+    "explicacao": {
+      "texto": "O texto diferencia claramente os dois elementos: o caminho (path) indica localização hierárquica; a query string transmite parâmetros adicionais.",
+      "exemplos": [
+        "Em 'loja.com/produtos/123?cor=azul', '/produtos/123' é o caminho e 'cor=azul' é a query string.",
+        "Um sistema de busca utiliza a query string para receber o termo pesquisado, mantendo o caminho fixo para a página de resultados."
+      ],
+      "dica": "Path localiza o recurso; query string carrega parâmetros adicionais para a aplicação processar."
+    },
+    "lote": 1
+  },
+  {
+    "id": "oin-0066",
+    "tema": "inf-006",
+    "enunciado": "HTTP (HyperText Transfer Protocol) pode ser corretamente definido como:",
+    "alternativas": [
+      "Um sistema de tradução de nomes de domínio em endereços IP.",
+      "Um padrão de estruturação de páginas HTML, sem relação com comunicação de rede.",
+      "O protocolo de aplicação responsável por regular a comunicação entre clientes (navegadores) e servidores web.",
+      "Um protocolo de criptografia exclusivo para transações bancárias."
+    ],
+    "gabarito": "C",
+    "explicacao": {
+      "texto": "O texto define o HTTP como o protocolo de aplicação responsável por regular a comunicação entre clientes e servidores web.",
+      "exemplos": [
+        "Um navegador utiliza o HTTP para enviar uma requisição de página a um servidor web.",
+        "O servidor web responde a uma requisição HTTP devolvendo o conteúdo da página solicitada."
+      ],
+      "dica": "HTTP regula a comunicação cliente-servidor na web; não confunda com DNS ou HTML."
+    },
+    "lote": 1
+  },
+  {
+    "id": "oin-0067",
+    "tema": "inf-006",
+    "enunciado": "O HTTPS (HTTP Secure) diferencia-se do HTTP, principalmente, por:",
+    "alternativas": [
+      "Transmitir os dados exclusivamente por meio de redes locais, sem acesso à internet.",
+      "Substituir integralmente o protocolo TCP/IP na comunicação de rede.",
+      "Adicionar uma camada de criptografia por meio do TLS, garantindo confidencialidade, integridade e autenticação do servidor.",
+      "Eliminar completamente a necessidade de servidores web para funcionar."
+    ],
+    "gabarito": "C",
+    "explicacao": {
+      "texto": "O texto afirma que o HTTPS adiciona uma camada de criptografia via TLS, garantindo confidencialidade, integridade dos dados e autenticação do servidor.",
+      "exemplos": [
+        "Um site de banco utiliza HTTPS para proteger os dados de login transmitidos pelo cliente.",
+        "Um certificado digital válido garante ao usuário que o servidor acessado via HTTPS é autêntico."
+      ],
+      "dica": "HTTPS = HTTP + TLS/SSL (criptografia, integridade, autenticação)."
+    },
+    "lote": 1
+  },
+  {
+    "id": "oin-0068",
+    "tema": "inf-006",
+    "enunciado": "A principal vulnerabilidade do protocolo HTTP, em comparação ao HTTPS, é:",
+    "alternativas": [
+      "A impossibilidade de transmitir qualquer tipo de conteúdo textual.",
+      "O tráfego de dados em texto claro, vulnerável à interceptação por ataques do tipo 'man-in-the-middle'.",
+      "A exigência obrigatória de certificado digital para qualquer conexão.",
+      "A incompatibilidade total com navegadores modernos."
+    ],
+    "gabarito": "B",
+    "explicacao": {
+      "texto": "O texto aponta que a principal diferença cobrada em prova é que o HTTP trafega os dados em texto claro, vulnerável à interceptação.",
+      "exemplos": [
+        "Um invasor na mesma rede Wi-Fi pode interceptar dados sensíveis transmitidos por uma conexão HTTP não criptografada.",
+        "Um formulário de login enviado via HTTP, sem criptografia, pode ter a senha capturada por terceiros na rede."
+      ],
+      "dica": "HTTP = texto claro (inseguro); HTTPS = criptografado (seguro), via TLS."
+    },
+    "lote": 1
+  },
+  {
+    "id": "oin-0069",
+    "tema": "inf-006",
+    "enunciado": "O ícone exibido na barra de endereços dos navegadores modernos, indicativo de uma conexão segura, é o de:",
+    "alternativas": [
+      "Um cadeado",
+      "Um escudo vermelho",
+      "Uma chave inglesa",
+      "Um ponto de exclamação verde"
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "O texto menciona o ícone de cadeado exibido na barra de endereços como indício visual de conexão HTTPS segura.",
+      "exemplos": [
+        "Ao acessar um site bancário, o usuário pode verificar o ícone de cadeado na barra de endereços antes de inserir dados sensíveis.",
+        "A ausência do cadeado, ou um alerta de 'site não seguro', indica que a conexão não está criptografada."
+      ],
+      "dica": "Cadeado presente = HTTPS; cadeado ausente ou alerta = possível HTTP inseguro."
+    },
+    "lote": 1
+  },
+  {
+    "id": "oin-0070",
+    "tema": "inf-006",
+    "enunciado": "A camada de criptografia utilizada pelo HTTPS para garantir a segurança da comunicação é denominada:",
+    "alternativas": [
+      "ARP",
+      "TLS (antigo SSL)",
+      "FTP",
+      "DNS"
+    ],
+    "gabarito": "B",
+    "explicacao": {
+      "texto": "O texto afirma que o HTTPS adiciona uma camada de criptografia por meio do TLS, anteriormente conhecido como SSL.",
+      "exemplos": [
+        "Um certificado TLS válido é necessário para que um site funcione corretamente em HTTPS.",
+        "A negociação TLS ocorre antes da transmissão de dados sensíveis entre navegador e servidor."
+      ],
+      "dica": "TLS é o sucessor do SSL; ambos garantem a criptografia do HTTPS."
+    },
+    "lote": 1
+  },
+  {
+    "id": "oin-0071",
+    "tema": "inf-006",
+    "enunciado": "Transações sensíveis, como login e dados bancários, exigem preferencialmente o uso de:",
+    "alternativas": [
+      "HTTP",
+      "FTP anônimo",
+      "Telnet",
+      "HTTPS"
+    ],
+    "gabarito": "D",
+    "explicacao": {
+      "texto": "O texto afirma que o HTTPS é indispensável em transações sensíveis como login, dados bancários e formulários com informações pessoais.",
+      "exemplos": [
+        "Um aplicativo de internet banking utiliza HTTPS para proteger os dados financeiros do usuário.",
+        "Um formulário de cadastro que solicita CPF e senha deve ser transmitido via HTTPS, e não HTTP."
+      ],
+      "dica": "Sempre que houver dados sensíveis (senha, dados bancários), o protocolo indicado é o HTTPS."
+    },
+    "lote": 1
+  },
+  {
+    "id": "oin-0072",
+    "tema": "inf-006",
+    "enunciado": "O HTTPS garante, além da confidencialidade dos dados, também:",
+    "alternativas": [
+      "A impossibilidade de qualquer tipo de ataque cibernético ao servidor.",
+      "Integridade dos dados transmitidos e autenticação do servidor por meio de certificados digitais.",
+      "A eliminação completa da necessidade de senhas para login.",
+      "A substituição do protocolo TCP/IP por um protocolo proprietário."
+    ],
+    "gabarito": "B",
+    "explicacao": {
+      "texto": "O texto afirma que o HTTPS garante confidencialidade, integridade dos dados transmitidos e autenticação do servidor via certificados digitais.",
+      "exemplos": [
+        "Um certificado digital emitido por uma autoridade confiável comprova a autenticidade do servidor acessado via HTTPS.",
+        "A integridade garantida pelo HTTPS impede que os dados sejam alterados sem detecção durante a transmissão."
+      ],
+      "dica": "HTTPS garante três pilares: confidencialidade, integridade e autenticação do servidor."
+    },
+    "lote": 1
+  },
+  {
+    "id": "oin-0073",
+    "tema": "inf-006",
+    "enunciado": "Um ataque de interceptação de dados trafegados sem criptografia entre cliente e servidor é denominado, no texto, ataque de:",
+    "alternativas": [
+      "Negação de serviço (DoS)",
+      "Phishing",
+      "Engenharia social",
+      "Man-in-the-middle"
+    ],
+    "gabarito": "D",
+    "explicacao": {
+      "texto": "O texto cita explicitamente o ataque de 'man-in-the-middle' como vulnerabilidade associada ao tráfego de dados em texto claro pelo HTTP.",
+      "exemplos": [
+        "Em uma rede pública sem criptografia, um atacante pode interceptar dados de uma conexão HTTP, caracterizando um ataque man-in-the-middle.",
+        "O uso de HTTPS, com criptografia TLS, dificulta a realização de ataques man-in-the-middle."
+      ],
+      "dica": "Associe HTTP (texto claro) à vulnerabilidade a ataques man-in-the-middle."
+    },
+    "lote": 1
+  },
+  {
+    "id": "oin-0074",
+    "tema": "inf-006",
+    "enunciado": "A ausência do ícone de cadeado, ou a exibição de um alerta de 'site não seguro' no navegador, é um sinal clássico de que:",
+    "alternativas": [
+      "O usuário não possui conexão com a internet.",
+      "O servidor utiliza exclusivamente o protocolo FTP.",
+      "O site está definitivamente fora do ar.",
+      "A conexão não está criptografada."
+    ],
+    "gabarito": "D",
+    "explicacao": {
+      "texto": "O texto afirma que a ausência do cadeado, ou um alerta de 'site não seguro', é sinal clássico de que a conexão não está criptografada.",
+      "exemplos": [
+        "Ao visualizar o alerta de 'não seguro' no navegador, recomenda-se cautela antes de inserir dados sensíveis no site.",
+        "Um site ainda em HTTP, sem certificado válido, tende a exibir esse tipo de alerta em navegadores atualizados."
+      ],
+      "dica": "O alerta de 'não seguro' e a ausência do cadeado indicam falta de criptografia (HTTP, não HTTPS)."
+    },
+    "lote": 1
+  },
+  {
+    "id": "oin-0075",
+    "tema": "inf-006",
+    "enunciado": "Assinale a alternativa correta a respeito do HTTP e do HTTPS.",
+    "alternativas": [
+      "HTTP e HTTPS são termos equivalentes, sem qualquer diferença técnica entre si.",
+      "O HTTP é o protocolo base de comunicação web; o HTTPS é sua versão segura, com criptografia adicional via TLS.",
+      "O HTTPS é o protocolo base, e o HTTP corresponde à sua versão com criptografia adicional.",
+      "O HTTP é utilizado apenas por servidores de e-mail, nunca por navegadores web."
+    ],
+    "gabarito": "B",
+    "explicacao": {
+      "texto": "O texto deixa claro que o HTTP é o protocolo de comunicação web, e o HTTPS é sua versão segura, com criptografia via TLS.",
+      "exemplos": [
+        "Sites que não lidam com dados sensíveis ainda podem ser encontrados em HTTP, embora o HTTPS seja hoje o padrão recomendado.",
+        "A maioria dos navegadores modernos sinaliza sites em HTTP como potencialmente inseguros, incentivando o uso de HTTPS."
+      ],
+      "dica": "HTTP é a base; HTTPS é o HTTP acrescido de segurança (TLS/SSL)."
+    },
+    "lote": 1
+  },
+  {
+    "id": "oin-0076",
+    "tema": "inf-007",
+    "enunciado": "DNS (Domain Name System) pode ser corretamente definido como:",
+    "alternativas": [
+      "O sistema responsável por traduzir nomes de domínio em endereços IP.",
+      "O conjunto de regras de estruturação de páginas HTML.",
+      "O protocolo responsável por criptografar a comunicação entre cliente e servidor.",
+      "O endereço numérico atribuído a cada dispositivo conectado à rede."
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "O texto define o DNS como o sistema responsável por traduzir nomes de domínio, mais fáceis de memorizar, em endereços IP.",
+      "exemplos": [
+        "Ao digitar 'www.gov.br' no navegador, o DNS traduz esse nome para o endereço IP correspondente do servidor.",
+        "Sem o DNS, o usuário precisaria memorizar o endereço IP numérico de cada site que deseja acessar."
+      ],
+      "dica": "DNS = tradutor de nomes de domínio para endereços IP (a 'agenda telefônica' da internet)."
+    },
+    "lote": 1
+  },
+  {
+    "id": "oin-0077",
+    "tema": "inf-007",
+    "enunciado": "Um endereço IP, conforme descrito no texto, pode ser definido como:",
+    "alternativas": [
+      "Um protocolo de segurança utilizado exclusivamente em conexões HTTPS.",
+      "O nome textual hierárquico atribuído a um site ou serviço.",
+      "O identificador numérico único atribuído a cada dispositivo conectado à rede.",
+      "Um sistema de resolução de nomes de domínio em texto."
+    ],
+    "gabarito": "C",
+    "explicacao": {
+      "texto": "O texto define o endereço IP como o identificador numérico único atribuído a cada dispositivo conectado à rede, no padrão IPv4, por exemplo.",
+      "exemplos": [
+        "O endereço '192.168.1.1' é um exemplo de endereço IP no padrão IPv4 atribuído a um dispositivo.",
+        "Cada computador conectado à internet possui um endereço IP que o identifica de forma única na rede."
+      ],
+      "dica": "IP = número que identifica o dispositivo; domínio = nome textual mais fácil de memorizar."
+    },
+    "lote": 1
+  },
+  {
+    "id": "oin-0078",
+    "tema": "inf-007",
+    "enunciado": "Assinale a alternativa que representa a pegadinha recorrente em concursos sobre o funcionamento do DNS.",
+    "alternativas": [
+      "Afirmar que o domínio é um nome textual hierárquico atribuído a um site.",
+      "Afirmar corretamente que o DNS resolve nomes de domínio para endereços IP.",
+      "Inverter os papéis, afirmando que o DNS cria o endereço IP, quando na verdade ele apenas resolve o nome de domínio para o IP correspondente.",
+      "Afirmar que o DNS funciona como uma 'agenda telefônica' da internet."
+    ],
+    "gabarito": "C",
+    "explicacao": {
+      "texto": "O texto aponta como pegadinha recorrente inverter os papéis do DNS, afirmando que ele cria o IP, quando na verdade apenas resolve (converte) o nome para o IP já existente.",
+      "exemplos": [
+        "Uma questão de prova pode afirmar erroneamente que 'o DNS gera o endereço IP do servidor', o que é incorreto.",
+        "O correto é afirmar que o DNS converte um nome de domínio já conhecido para o IP correspondente, previamente atribuído ao servidor."
+      ],
+      "dica": "DNS não cria IP: ele apenas converte/resolve um nome já existente para o IP correspondente."
+    },
+    "lote": 1
+  },
+  {
+    "id": "oin-0079",
+    "tema": "inf-007",
+    "enunciado": "O DNS é comumente comparado, no texto, a uma:",
+    "alternativas": [
+      "Base de dados de certificados digitais.",
+      "Central de distribuição de energia elétrica.",
+      "Agenda telefônica da internet.",
+      "Lista de contatos bancários."
+    ],
+    "gabarito": "C",
+    "explicacao": {
+      "texto": "O texto compara o funcionamento do DNS a uma 'agenda telefônica' da internet, por resolver nomes para endereços IP.",
+      "exemplos": [
+        "Assim como uma agenda telefônica relaciona nomes a números, o DNS relaciona nomes de domínio a endereços IP.",
+        "Ao buscar por um nome na agenda, encontra-se o número correspondente; de forma análoga, o DNS encontra o IP de um domínio."
+      ],
+      "dica": "Memorize a analogia: DNS está para nomes de domínio assim como agenda telefônica está para números."
+    },
+    "lote": 1
+  },
+  {
+    "id": "oin-0080",
+    "tema": "inf-007",
+    "enunciado": "No endereço 'www.prf.gov.br', o elemento 'br' corresponde a:",
+    "alternativas": [
+      "O protocolo de acesso ao site.",
+      "O domínio de segundo nível, indicando natureza governamental.",
+      "A identificação específica da instituição.",
+      "O domínio de topo (TLD), referente ao território nacional."
+    ],
+    "gabarito": "D",
+    "explicacao": {
+      "texto": "O texto explica que, em 'www.prf.gov.br', 'br' é o domínio de topo (TLD, território nacional), 'gov' indica natureza governamental e 'prf' identifica a instituição.",
+      "exemplos": [
+        "Sites com domínio '.br' indicam, em geral, vinculação ao território nacional brasileiro.",
+        "O TLD '.br' é administrado por entidade responsável pelo registro de domínios no Brasil."
+      ],
+      "dica": "Hierarquia: TLD (.br) > domínio de segundo nível (gov) > identificação da instituição (prf)."
+    },
+    "lote": 1
+  },
+  {
+    "id": "oin-0081",
+    "tema": "inf-007",
+    "enunciado": "No endereço 'www.prf.gov.br', o elemento 'gov' indica:",
+    "alternativas": [
+      "Natureza governamental do domínio de segundo nível.",
+      "O protocolo de transmissão utilizado pelo site.",
+      "O território nacional do site.",
+      "O nome específico da instituição."
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "Conforme o texto, 'gov' é um domínio de segundo nível que indica natureza governamental, distinto do TLD 'br' e da identificação específica 'prf'.",
+      "exemplos": [
+        "Órgãos públicos federais brasileiros costumam utilizar o domínio '.gov.br' em seus sites oficiais.",
+        "A presença de 'gov' no endereço ajuda o usuário a identificar que se trata de um site de natureza governamental."
+      ],
+      "dica": "'.gov' indica natureza governamental; não confundir com o TLD, que indica o território."
+    },
+    "lote": 1
+  },
+  {
+    "id": "oin-0082",
+    "tema": "inf-007",
+    "enunciado": "No endereço 'www.prf.gov.br', o elemento 'prf' corresponde a:",
+    "alternativas": [
+      "A identificação específica da instituição.",
+      "O domínio de topo (TLD) do endereço.",
+      "O protocolo utilizado na conexão com o servidor.",
+      "O identificador numérico do servidor (endereço IP)."
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "O texto explica que, na hierarquia do domínio, 'prf' identifica a instituição especificamente, diferente de 'gov' (natureza) e 'br' (TLD).",
+      "exemplos": [
+        "O trecho 'prf' no endereço identifica especificamente o órgão responsável pelo site, distinguindo-o de outros órgãos governamentais.",
+        "Assim como 'prf' identifica uma instituição específica, outros órgãos utilizam suas próprias siglas no mesmo padrão de domínio."
+      ],
+      "dica": "Do mais genérico para o mais específico: TLD (br) > natureza (gov) > instituição (prf)."
+    },
+    "lote": 1
+  },
+  {
+    "id": "oin-0083",
+    "tema": "inf-007",
+    "enunciado": "Nomes de domínio, em comparação a endereços IP, são utilizados porque:",
+    "alternativas": [
+      "São exclusivamente utilizados por servidores de e-mail.",
+      "São mais rápidos de processar pelos roteadores do que os endereços IP.",
+      "São mais fáceis de memorizar pelos seres humanos do que os identificadores numéricos usados pelos computadores.",
+      "Substituem totalmente a necessidade de endereços IP na comunicação de rede."
+    ],
+    "gabarito": "C",
+    "explicacao": {
+      "texto": "O texto afirma que os nomes de domínio são mais fáceis de memorizar pelos seres humanos do que os endereços IP, que são usados pelos computadores.",
+      "exemplos": [
+        "É mais fácil memorizar 'www.gov.br' do que o endereço IP numérico correspondente ao servidor.",
+        "Usuários comuns normalmente acessam sites pelo nome de domínio, delegando ao DNS a tradução para o IP."
+      ],
+      "dica": "Domínio: fácil para humanos memorizarem; IP: usado pelos computadores para localizar o dispositivo na rede."
+    },
+    "lote": 1
+  },
+  {
+    "id": "oin-0084",
+    "tema": "inf-007",
+    "enunciado": "Assinale a alternativa correta quanto à função do DNS na internet.",
+    "alternativas": [
+      "Resolver (converter) um nome de domínio para o endereço IP correspondente.",
+      "Criptografar a comunicação entre navegador e servidor.",
+      "Criar endereços IP novos para cada dispositivo conectado à rede.",
+      "Armazenar o conteúdo das páginas acessadas pelos usuários."
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "O texto afirma explicitamente que o DNS resolve (converte) um nome de domínio para o IP correspondente, e não cria endereços IP.",
+      "exemplos": [
+        "Ao acessar um site pelo nome, o DNS realiza a tradução para o endereço IP do servidor responsável por hospedá-lo.",
+        "Sem a resolução feita pelo DNS, o navegador não saberia a qual endereço IP se conectar a partir do nome digitado."
+      ],
+      "dica": "Resolver/converter é a função do DNS; criar IP não é atribuição do DNS."
+    },
+    "lote": 1
+  },
+  {
+    "id": "oin-0085",
+    "tema": "inf-007",
+    "enunciado": "Sobre a hierarquia dos domínios na internet, assinale a alternativa INCORRETA.",
+    "alternativas": [
+      "O TLD pode indicar o território nacional ao qual o domínio está vinculado, como em '.br'.",
+      "A identificação específica da instituição ocorre em um nível hierárquico distinto do TLD.",
+      "O domínio de topo (TLD) identifica especificamente a instituição responsável pelo site.",
+      "Um domínio de segundo nível pode indicar a natureza da entidade, como '.gov'."
+    ],
+    "gabarito": "C",
+    "explicacao": {
+      "texto": "É incorreto dizer que o TLD identifica a instituição; essa função cabe ao nível mais específico do domínio, como 'prf' no exemplo do texto, e não ao TLD.",
+      "exemplos": [
+        "No exemplo 'www.prf.gov.br', o TLD 'br' indica apenas o território nacional, não a instituição específica.",
+        "A identificação da instituição ('prf') ocorre em nível hierárquico distinto do TLD ('br') e do domínio de natureza ('gov')."
+      ],
+      "dica": "Questão de alternativa incorreta: TLD indica território/categoria geral, não a instituição específica."
+    },
+    "lote": 1
+  },
+  {
+    "id": "oin-0086",
+    "tema": "inf-008",
+    "enunciado": "Download pode ser corretamente definido como:",
+    "alternativas": [
+      "O processo de envio de dados do dispositivo do usuário para um servidor remoto.",
+      "O tempo de atraso entre o envio de uma solicitação e o recebimento da resposta.",
+      "A medida da capacidade máxima de transmissão de uma conexão.",
+      "O processo de transferência de dados de um servidor remoto para o dispositivo do usuário."
+    ],
+    "gabarito": "D",
+    "explicacao": {
+      "texto": "O texto define download como o processo de transferência de dados de um servidor remoto para o dispositivo do usuário, como ao baixar um arquivo.",
+      "exemplos": [
+        "Ao baixar um arquivo de um site, o usuário está realizando um download.",
+        "Carregar o conteúdo de uma página da internet no navegador também caracteriza um processo de download."
+      ],
+      "dica": "Download: do servidor para o usuário. Upload: do usuário para o servidor (sentido oposto)."
+    },
+    "lote": 1
+  },
+  {
+    "id": "oin-0087",
+    "tema": "inf-008",
+    "enunciado": "Upload pode ser corretamente definido como:",
+    "alternativas": [
+      "O processo de envio de dados do dispositivo do usuário para um servidor remoto.",
+      "O processo de transferência de dados de um servidor remoto para o usuário.",
+      "O tempo de atraso entre o envio de uma solicitação e o recebimento da resposta.",
+      "A capacidade máxima de transmissão de dados de uma conexão."
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "O texto define upload como o processo inverso ao download, de envio de dados do dispositivo do usuário para um servidor remoto.",
+      "exemplos": [
+        "Enviar um anexo por e-mail caracteriza um processo de upload.",
+        "Publicar uma foto em uma rede social também é um exemplo de upload, pois os dados saem do dispositivo do usuário rumo ao servidor."
+      ],
+      "dica": "Upload é o processo inverso do download: dados saem do usuário em direção ao servidor."
+    },
+    "lote": 1
+  },
+  {
+    "id": "oin-0088",
+    "tema": "inf-008",
+    "enunciado": "Largura de banda (bandwidth) pode ser corretamente definida como:",
+    "alternativas": [
+      "O processo de envio de dados do usuário para um servidor remoto.",
+      "A capacidade máxima de transmissão de dados de uma conexão em determinado período.",
+      "O protocolo responsável por criptografar a comunicação em rede.",
+      "O tempo de atraso entre o envio de uma solicitação e o recebimento da primeira resposta."
+    ],
+    "gabarito": "B",
+    "explicacao": {
+      "texto": "O texto define largura de banda como a capacidade máxima de transmissão de dados de uma conexão em determinado período, medida normalmente em bits por segundo.",
+      "exemplos": [
+        "Uma conexão de 100 Mbps possui maior largura de banda do que uma conexão de 10 Mbps.",
+        "A largura de banda impacta diretamente a velocidade de downloads e uploads de grandes arquivos."
+      ],
+      "dica": "Bandwidth = capacidade de tráfego de dados (volume por tempo), medida em kbps/Mbps/Gbps."
+    },
+    "lote": 1
+  },
+  {
+    "id": "oin-0089",
+    "tema": "inf-008",
+    "enunciado": "Latência, conforme descrito no texto, pode ser corretamente definida como:",
+    "alternativas": [
+      "O processo de transferência de dados do servidor para o usuário.",
+      "O processo de envio de um anexo de e-mail.",
+      "O tempo de atraso entre o envio de uma solicitação e o recebimento da primeira resposta.",
+      "A capacidade máxima de transmissão de dados de uma conexão."
+    ],
+    "gabarito": "C",
+    "explicacao": {
+      "texto": "O texto define latência como o tempo de atraso entre o envio de uma solicitação e o recebimento da primeira resposta, medido em milissegundos.",
+      "exemplos": [
+        "Em uma videochamada, uma latência alta pode causar atraso perceptível entre a fala de um participante e sua recepção pelo outro.",
+        "Jogos on-line exigem baixa latência para que as ações dos jogadores sejam refletidas quase instantaneamente no servidor."
+      ],
+      "dica": "Latência é medida em milissegundos (ms) e representa o tempo de resposta, não o volume de dados."
+    },
+    "lote": 1
+  },
+  {
+    "id": "oin-0090",
+    "tema": "inf-008",
+    "enunciado": "Uma conexão via satélite pode apresentar, simultaneamente:",
+    "alternativas": [
+      "Alta largura de banda e alta latência.",
+      "Latência negativa em relação à largura de banda.",
+      "Baixa largura de banda e baixa latência, sempre.",
+      "Ausência total de largura de banda e de latência."
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "O texto cita como exemplo a conexão via satélite, que pode ter alta largura de banda e, ainda assim, apresentar alta latência, por serem métricas independentes.",
+      "exemplos": [
+        "Mesmo com grande volume de dados trafegando por segundo, uma conexão via satélite pode demorar para iniciar a resposta, devido à distância percorrida pelo sinal.",
+        "Streaming de vídeo pode funcionar razoavelmente bem via satélite (alta largura de banda), enquanto uma videochamada pode sofrer atrasos perceptíveis (alta latência)."
+      ],
+      "dica": "Largura de banda e latência são métricas independentes: uma conexão pode ter valores altos ou baixos em cada uma, sem relação direta."
+    },
+    "lote": 1
+  },
+  {
+    "id": "oin-0091",
+    "tema": "inf-008",
+    "enunciado": "Dentre as aplicações citadas no texto, a latência é mais perceptível em:",
+    "alternativas": [
+      "Download de grandes arquivos armazenados em nuvem.",
+      "Jogos on-line e videoconferências.",
+      "Armazenamento de arquivos em um pendrive.",
+      "Envio de e-mails sem anexos."
+    ],
+    "gabarito": "B",
+    "explicacao": {
+      "texto": "O texto afirma que a latência é mais perceptível em aplicações que exigem resposta em tempo real, como jogos on-line e videoconferências.",
+      "exemplos": [
+        "Em uma partida de jogo on-line, uma latência alta pode causar atrasos perceptíveis nas ações dos jogadores.",
+        "Em uma videoconferência, alta latência pode gerar atraso entre a fala de um participante e sua recepção pelos demais."
+      ],
+      "dica": "Tempo real (jogos, videoconferência) = sensível à latência; download/upload de arquivos = sensível à largura de banda."
+    },
+    "lote": 1
+  },
+  {
+    "id": "oin-0092",
+    "tema": "inf-008",
+    "enunciado": "A largura de banda impacta principalmente a velocidade de:",
+    "alternativas": [
+      "Processamento interno do processador do computador.",
+      "Abertura de janelas no sistema operacional.",
+      "Resposta em aplicações de tempo real, como jogos on-line.",
+      "Downloads e uploads de grandes arquivos."
+    ],
+    "gabarito": "D",
+    "explicacao": {
+      "texto": "O texto afirma que a largura de banda impacta principalmente a velocidade de downloads e uploads de grandes arquivos.",
+      "exemplos": [
+        "Uma conexão com maior largura de banda permite baixar um arquivo grande em menos tempo.",
+        "O envio de um vídeo de alta resolução para um servidor (upload) é mais rápido em conexões com maior largura de banda."
+      ],
+      "dica": "Largura de banda = volume/velocidade de transferência; latência = tempo de resposta inicial."
+    },
+    "lote": 1
+  },
+  {
+    "id": "oin-0093",
+    "tema": "inf-008",
+    "enunciado": "A unidade de medida comumente utilizada para expressar a largura de banda de uma conexão é:",
+    "alternativas": [
+      "Hertz exclusivamente",
+      "Mbps (megabits por segundo)",
+      "Graus Celsius",
+      "Milissegundos (ms)"
+    ],
+    "gabarito": "B",
+    "explicacao": {
+      "texto": "O texto afirma que a largura de banda é normalmente medida em bits por segundo, como kbps, Mbps ou Gbps.",
+      "exemplos": [
+        "Um plano de internet residencial pode ser anunciado com velocidade de '300 Mbps'.",
+        "Uma conexão corporativa de alta capacidade pode ser medida em Gbps, uma unidade maior que Mbps."
+      ],
+      "dica": "Bandwidth: kbps/Mbps/Gbps (volume). Latência: ms (tempo de resposta)."
+    },
+    "lote": 1
+  },
+  {
+    "id": "oin-0094",
+    "tema": "inf-008",
+    "enunciado": "A unidade de medida comumente utilizada para expressar a latência de uma conexão é:",
+    "alternativas": [
+      "Megabits por segundo (Mbps)",
+      "Quilobytes por segundo (KBps)",
+      "Gigabytes (GB)",
+      "Milissegundos (ms)"
+    ],
+    "gabarito": "D",
+    "explicacao": {
+      "texto": "O texto afirma que a latência é geralmente medida em milissegundos (ms), diferentemente da largura de banda, medida em bits por segundo.",
+      "exemplos": [
+        "Uma latência de 20 ms é considerada baixa e adequada para jogos on-line competitivos.",
+        "Uma latência elevada, de várias centenas de milissegundos, pode comprometer a qualidade de uma videochamada."
+      ],
+      "dica": "Não confunda as unidades: largura de banda em Mbps/Gbps; latência em milissegundos (ms)."
+    },
+    "lote": 1
+  },
+  {
+    "id": "oin-0095",
+    "tema": "inf-008",
+    "enunciado": "Assinale a alternativa correta a respeito da independência entre largura de banda e latência.",
+    "alternativas": [
+      "São métricas independentes, de modo que uma conexão pode ter alto volume de dados por segundo e, ainda assim, demorar para iniciar a resposta.",
+      "A latência é apenas uma unidade alternativa para expressar a largura de banda.",
+      "São métricas idênticas, representando exatamente o mesmo aspecto da qualidade de uma conexão.",
+      "A largura de banda sempre determina proporcionalmente o valor da latência de uma conexão."
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "O texto afirma expressamente que largura de banda e latência são métricas independentes, que afetam a experiência do usuário de formas diferentes.",
+      "exemplos": [
+        "Uma conexão de fibra óptica pode ter alta largura de banda e baixa latência, ao passo que uma conexão via satélite tem alta largura de banda, mas alta latência.",
+        "Melhorar a largura de banda de uma conexão não necessariamente reduz sua latência, pois são aspectos técnicos distintos."
+      ],
+      "dica": "Fixe: bandwidth (volume) e latência (tempo de resposta) são conceitos independentes um do outro."
+    },
+    "lote": 1
+  },
+  {
+    "id": "oin-0174",
+    "tema": "inf-017",
+    "enunciado": "Segundo o texto, o que caracteriza fundamentalmente uma rede social?",
+    "alternativas": [
+      "Um aplicativo de edição de texto que não permite compartilhamento de conteúdo com terceiros",
+      "Um programa exclusivo para troca de e-mails corporativos entre funcionários de uma empresa",
+      "Uma plataforma digital que permite criação de perfis e interação entre usuários por meio de compartilhamento de conteúdo, curtidas, comentários e conexões",
+      "Um sistema de armazenamento de arquivos em nuvem sem qualquer recurso de interação entre usuários"
+    ],
+    "gabarito": "C",
+    "explicacao": {
+      "texto": "O texto define redes sociais como plataformas digitais que permitem a criação de perfis pessoais ou institucionais e a interação entre usuários por meio de compartilhamento de conteúdo, curtidas, comentários e conexões.",
+      "exemplos": [
+        "Um usuário cria um perfil pessoal e passa a seguir outros perfis, curtindo e comentando publicações.",
+        "Uma instituição cria um perfil institucional para divulgar conteúdo e interagir com seguidores."
+      ],
+      "dica": "Associe 'rede social' sempre a perfis + interação (curtidas, comentários, conexões), não apenas a armazenamento de dados."
+    },
+    "lote": 1
+  },
+  {
+    "id": "oin-0175",
+    "tema": "inf-017",
+    "enunciado": "O feed de notícias de uma rede social, conforme descrito no texto, pode exibir publicações de que forma(s)?",
+    "alternativas": [
+      "De forma cronológica ou algorítmica, variando conforme a plataforma",
+      "Apenas por ordem alfabética do nome do autor da publicação",
+      "Somente publicações pagas, excluindo conteúdo orgânico do feed",
+      "Exclusivamente em ordem cronológica, nunca de forma algorítmica"
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "O texto afirma que o feed de notícias pode ter exibição cronológica ou algorítmica de publicações, variando conforme o foco de cada rede.",
+      "exemplos": [
+        "Um feed que mostra as publicações mais recentes primeiro é cronológico.",
+        "Um feed que prioriza publicações de maior engajamento é algorítmico."
+      ],
+      "dica": "Cuidado com alternativas que afirmem exclusividade ('sempre', 'exclusivamente'): o texto menciona as duas possibilidades."
+    },
+    "lote": 1
+  },
+  {
+    "id": "oin-0176",
+    "tema": "inf-017",
+    "enunciado": "O que o texto denomina 'alcance orgânico' de uma publicação?",
+    "alternativas": [
+      "O número de pessoas que visualizam a publicação exclusivamente por meio de anúncios pagos",
+      "O número de pessoas que visualizam a publicação naturalmente, sem impulsionamento pago",
+      "O número de comentários negativos recebidos por uma publicação específica",
+      "A quantidade total de curtidas recebidas, independentemente de como a publicação foi vista"
+    ],
+    "gabarito": "B",
+    "explicacao": {
+      "texto": "O texto define alcance orgânico como quantas pessoas visualizam uma publicação naturalmente, sem impulsionamento pago, em contraposição ao alcance obtido por anúncios pagos.",
+      "exemplos": [
+        "Uma publicação vista por seguidores no feed, sem pagamento à plataforma, representa alcance orgânico.",
+        "Uma empresa paga à rede social para que sua publicação apareça para mais pessoas, aumentando o alcance pago."
+      ],
+      "dica": "Alcance orgânico = sem pagamento; alcance pago = impulsionamento."
+    },
+    "lote": 1
+  },
+  {
+    "id": "oin-0177",
+    "tema": "inf-017",
+    "enunciado": "Como o texto denomina o alcance de uma publicação obtido por meio de anúncios pagos?",
+    "alternativas": [
+      "Alcance algorítmico",
+      "Impulsionamento (alcance pago)",
+      "Alcance orgânico",
+      "Alcance residual"
+    ],
+    "gabarito": "B",
+    "explicacao": {
+      "texto": "O texto contrapõe o alcance orgânico ao alcance obtido por meio de anúncios pagos, chamado de impulsionamento.",
+      "exemplos": [
+        "Uma empresa contrata um anúncio pago para que sua publicação alcance mais usuários além dos seguidores.",
+        "Um usuário paga para destacar uma publicação pessoal para um público maior do que o alcançado organicamente."
+      ],
+      "dica": "Sempre que a prova mencionar 'anúncio pago' relacionado a redes sociais, pense em impulsionamento."
+    },
+    "lote": 1
+  },
+  {
+    "id": "oin-0178",
+    "tema": "inf-017",
+    "enunciado": "De acordo com o texto, os algoritmos das redes sociais tendem a priorizar no feed de cada usuário:",
+    "alternativas": [
+      "Exclusivamente publicações de contas verificadas, independentemente do interesse do usuário",
+      "Conteúdos considerados relevantes conforme o histórico de interações do usuário",
+      "Apenas as publicações mais antigas, em ordem cronológica inversa",
+      "Somente conteúdos pagos, sem considerar qualquer critério de relevância pessoal"
+    ],
+    "gabarito": "B",
+    "explicacao": {
+      "texto": "O texto afirma que os algoritmos tendem a priorizar, no feed de cada usuário, conteúdos considerados relevantes conforme seu histórico de interações, e não simplesmente a ordem cronológica.",
+      "exemplos": [
+        "Um usuário que curte muitos vídeos de culinária passa a ver mais desse tipo de conteúdo no topo do feed.",
+        "Uma pessoa que interage pouco com determinado perfil passa a ver menos publicações desse perfil."
+      ],
+      "dica": "A palavra-chave é 'histórico de interações', não apenas cronologia."
+    },
+    "lote": 1
+  },
+  {
+    "id": "oin-0179",
+    "tema": "inf-017",
+    "enunciado": "É correto afirmar que o feed de notícias das redes sociais sempre exibe as publicações em estrita ordem cronológica de postagem?",
+    "alternativas": [
+      "Sim, pois os algoritmos apenas reorganizam comentários, nunca publicações",
+      "Não, pois o feed exibe exclusivamente conteúdo patrocinado",
+      "Sim, essa é a única forma de exibição possível em qualquer rede social",
+      "Não, pois a exibição pode ser cronológica ou algorítmica, conforme a plataforma"
+    ],
+    "gabarito": "D",
+    "explicacao": {
+      "texto": "O texto deixa claro que o feed de notícias pode ter exibição cronológica ou algorítmica, sendo um equívoco comum assumir que a ordem é sempre estritamente cronológica.",
+      "exemplos": [
+        "Uma rede social organiza o feed por relevância calculada por algoritmo, e não pela data da publicação.",
+        "Outra rede social pode optar por mostrar as publicações mais recentes primeiro, de forma cronológica."
+      ],
+      "dica": "Essa é uma pegadinha clássica de prova: nem todo feed é cronológico."
+    },
+    "lote": 1
+  },
+  {
+    "id": "oin-0180",
+    "tema": "inf-017",
+    "enunciado": "Quais recursos são citados no texto como disponibilizados pelas redes sociais, além do feed de notícias?",
+    "alternativas": [
+      "Apenas edição colaborativa de planilhas e apresentações",
+      "Exclusivamente chamadas telefônicas tradicionais via rede de telefonia",
+      "Somente armazenamento de arquivos em nuvem sem qualquer forma de comunicação",
+      "Mensagens privadas, grupos temáticos, transmissões ao vivo e sistemas de notificação"
+    ],
+    "gabarito": "D",
+    "explicacao": {
+      "texto": "O texto cita que as plataformas disponibilizam recursos como feed de notícias, mensagens privadas, grupos temáticos, transmissões ao vivo e sistemas de notificação.",
+      "exemplos": [
+        "Um usuário envia uma mensagem privada a outro usuário dentro da própria rede social.",
+        "Uma página realiza uma transmissão ao vivo para seus seguidores."
+      ],
+      "dica": "Memorize o conjunto de recursos citado: feed, mensagens privadas, grupos, lives e notificações."
+    },
+    "lote": 1
+  },
+  {
+    "id": "oin-0181",
+    "tema": "inf-017",
+    "enunciado": "No texto, as conexões entre usuários em redes sociais são exemplificadas por meio de quais ações?",
+    "alternativas": [
+      "Gravar o perfil em CD para compartilhamento",
+      "Seguir ou adicionar como amigo",
+      "Enviar fax com os dados do perfil",
+      "Imprimir e arquivar fisicamente o perfil"
+    ],
+    "gabarito": "B",
+    "explicacao": {
+      "texto": "O texto menciona a interação por meio de conexões (seguir, adicionar como amigo) como parte do funcionamento das redes sociais.",
+      "exemplos": [
+        "Um usuário clica em 'seguir' o perfil de uma página de notícias.",
+        "Dois usuários se tornam conectados ao 'adicionar como amigo' um ao outro."
+      ],
+      "dica": "Conexão em rede social = seguir / adicionar como amigo."
+    },
+    "lote": 1
+  },
+  {
+    "id": "oin-0182",
+    "tema": "inf-017",
+    "enunciado": "O texto afirma que os recursos das redes sociais variam principalmente em função de que fator?",
+    "alternativas": [
+      "Exclusivamente do número de usuários registrados na plataforma",
+      "Apenas da nacionalidade da empresa que criou a plataforma",
+      "Do foco de cada rede, como relacionamento pessoal, profissional ou vídeos curtos",
+      "Somente do idioma padrão configurado no dispositivo do usuário"
+    ],
+    "gabarito": "C",
+    "explicacao": {
+      "texto": "O texto indica que os recursos variam conforme o foco de cada rede (relacionamento pessoal, profissional, vídeos curtos, entre outros).",
+      "exemplos": [
+        "Uma rede voltada a contatos profissionais prioriza recursos de currículo e vagas de emprego.",
+        "Uma rede voltada a vídeos curtos prioriza recursos de edição e efeitos audiovisuais."
+      ],
+      "dica": "Foco da rede (pessoal, profissional, vídeos) explica a variação de recursos."
+    },
+    "lote": 1
+  },
+  {
+    "id": "oin-0183",
+    "tema": "inf-017",
+    "enunciado": "De acordo com o texto, quais tipos de conteúdo podem ser compartilhados em uma rede social?",
+    "alternativas": [
+      "Apenas arquivos executáveis de programas",
+      "Exclusivamente planilhas de cálculo",
+      "Somente documentos impressos digitalizados",
+      "Textos, imagens e vídeos"
+    ],
+    "gabarito": "D",
+    "explicacao": {
+      "texto": "O texto cita o compartilhamento de conteúdo como textos, imagens e vídeos entre as formas de interação em redes sociais.",
+      "exemplos": [
+        "Um usuário publica uma foto (imagem) em seu perfil.",
+        "Um usuário publica um vídeo curto comentando sobre um assunto do dia."
+      ],
+      "dica": "O texto lista textos, imagens e vídeos como tipos de conteúdo compartilhável."
+    },
+    "lote": 1
+  },
+  {
+    "id": "oin-0184",
+    "tema": "inf-018",
+    "enunciado": "Segundo o texto, a que se refere o conceito de privacidade em redes sociais?",
+    "alternativas": [
+      "Unicamente ao tempo de armazenamento dos dados nos servidores da plataforma",
+      "Ao conjunto de configurações e práticas que controlam quem pode visualizar, acessar ou interagir com as informações e publicações de um usuário",
+      "Exclusivamente à criptografia dos dados armazenados nos servidores da empresa dona da rede social",
+      "Apenas à possibilidade de alterar a senha de acesso periodicamente"
+    ],
+    "gabarito": "B",
+    "explicacao": {
+      "texto": "O texto define privacidade em redes sociais como o conjunto de configurações e práticas que controlam quem pode visualizar, acessar ou interagir com as informações e publicações de um usuário.",
+      "exemplos": [
+        "Um usuário restringe a visualização de suas fotos apenas para amigos.",
+        "Um usuário bloqueia o recebimento de mensagens diretas de pessoas desconhecidas."
+      ],
+      "dica": "Privacidade = controle de quem vê/acessa/interage, não apenas senha ou criptografia."
+    },
+    "lote": 1
+  },
+  {
+    "id": "oin-0185",
+    "tema": "inf-018",
+    "enunciado": "Quais opções de visibilidade de publicação são citadas no texto como oferecidas pelas plataformas?",
+    "alternativas": [
+      "Unicamente temporária ou permanente",
+      "Somente pública, sem outras opções",
+      "Apenas criptografada ou não criptografada",
+      "Apenas para amigos, público e personalizado"
+    ],
+    "gabarito": "D",
+    "explicacao": {
+      "texto": "O texto cita que as plataformas oferecem configurações específicas para restringir o público de cada publicação: apenas para amigos, público ou personalizado.",
+      "exemplos": [
+        "Um usuário publica uma foto configurando a visibilidade como 'apenas para amigos'.",
+        "Um usuário define uma publicação como 'personalizada', excluindo certos contatos específicos."
+      ],
+      "dica": "Decore as três opções: amigos, público, personalizado."
+    },
+    "lote": 1
+  },
+  {
+    "id": "oin-0186",
+    "tema": "inf-018",
+    "enunciado": "Além da visibilidade das publicações, o texto afirma que as plataformas permitem controlar o quê?",
+    "alternativas": [
+      "Unicamente o tema visual (claro ou escuro) do aplicativo",
+      "Somente o idioma de exibição da interface do aplicativo",
+      "Quem pode enviar solicitações de contato, marcar o usuário em conteúdos ou enviar mensagens diretas",
+      "Apenas a velocidade de carregamento das imagens publicadas"
+    ],
+    "gabarito": "C",
+    "explicacao": {
+      "texto": "O texto afirma que as plataformas permitem controlar quem pode enviar solicitações de contato, marcar o usuário em conteúdos ou enviar mensagens diretas.",
+      "exemplos": [
+        "Um usuário configura a conta para que apenas amigos possam marcá-lo em fotos.",
+        "Um usuário bloqueia o recebimento de solicitações de contato de desconhecidos."
+      ],
+      "dica": "Privacidade também controla marcações e solicitações de contato, não só a visibilidade de posts."
+    },
+    "lote": 1
+  },
+  {
+    "id": "oin-0187",
+    "tema": "inf-018",
+    "enunciado": "É correto afirmar, segundo o texto, que configurar um perfil como 'privado' impede totalmente que terceiros tenham acesso ao conteúdo compartilhado?",
+    "alternativas": [
+      "Não, pois informações publicadas podem ser capturadas, por exemplo por prints, e redistribuídas por quem já teve acesso autorizado",
+      "Não, mas apenas porque a plataforma exclui automaticamente o conteúdo após 24 horas",
+      "Sim, pois o perfil privado é uma barreira técnica absoluta contra qualquer forma de acesso",
+      "Sim, desde que o usuário nunca aceite novos seguidores após ativar a privacidade"
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "O texto trata como pegadinha recorrente em prova assumir que o perfil privado impede totalmente o acesso de terceiros: informações podem ser capturadas por prints e redistribuídas por quem já teve acesso autorizado, independentemente da configuração de privacidade.",
+      "exemplos": [
+        "Um amigo autorizado tira um print de uma publicação privada e o envia para terceiros fora da rede.",
+        "Uma pessoa com acesso autorizado compartilha, por fora da plataforma, um conteúdo originalmente restrito."
+      ],
+      "dica": "Perfil 'privado' não é garantia absoluta: prints e redistribuição por quem já tinha acesso são o ponto-chave dessa pegadinha."
+    },
+    "lote": 1
+  },
+  {
+    "id": "oin-0188",
+    "tema": "inf-018",
+    "enunciado": "Como, segundo o texto, informações de um perfil privado podem ser redistribuídas por terceiros?",
+    "alternativas": [
+      "Apenas por meio de invasão direta aos servidores da empresa responsável pela rede social",
+      "Unicamente por falha de criptografia na transmissão dos dados",
+      "Somente por ordem judicial que obrigue a plataforma a liberar os dados",
+      "Por meio de prints de tela feitos por quem já teve acesso autorizado ao conteúdo"
+    ],
+    "gabarito": "D",
+    "explicacao": {
+      "texto": "O texto explica que informações publicadas podem ser capturadas por meio de prints de tela e redistribuídas por quem já teve acesso autorizado a elas.",
+      "exemplos": [
+        "Alguém com acesso a um grupo fechado tira print de uma mensagem e a compartilha fora do grupo.",
+        "Um seguidor autorizado captura a tela de uma publicação restrita e a reenvia por outro aplicativo."
+      ],
+      "dica": "O mecanismo citado no texto é o print de tela feito por quem já tinha acesso legítimo."
+    },
+    "lote": 1
+  },
+  {
+    "id": "oin-0189",
+    "tema": "inf-018",
+    "enunciado": "Segundo o texto, dados de geolocalização embutidos automaticamente em fotos (metadados) podem:",
+    "alternativas": [
+      "Revelar informações sensíveis mesmo quando o texto da publicação não as menciona explicitamente",
+      "Ser completamente eliminados de forma automática por todas as redes sociais antes da publicação",
+      "Impedir qualquer identificação do local em que a foto foi tirada",
+      "Ser visíveis apenas para o próprio autor da publicação, nunca para terceiros"
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "O texto afirma que dados de geolocalização embutidos automaticamente em fotos (metadados) podem revelar informações sensíveis mesmo quando o texto da publicação não as menciona explicitamente.",
+      "exemplos": [
+        "Uma foto tirada com GPS ativado pode conter metadados indicando o local exato onde foi feita.",
+        "Uma publicação sem qualquer menção de localização no texto pode, ainda assim, expor o endereço por meio dos metadados da imagem."
+      ],
+      "dica": "Metadados de geolocalização são um risco citado mesmo sem o texto da publicação mencionar o local."
+    },
+    "lote": 1
+  },
+  {
+    "id": "oin-0190",
+    "tema": "inf-018",
+    "enunciado": "O conceito de privacidade em redes sociais, conforme o texto, abrange o controle sobre a visibilidade de quais elementos do usuário?",
+    "alternativas": [
+      "Perfil, postagens, lista de contatos e dados pessoais cadastrados",
+      "Unicamente o nome de usuário exibido publicamente",
+      "Apenas o número de telefone cadastrado na conta",
+      "Somente o histórico de senhas utilizadas anteriormente"
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "O texto afirma que a privacidade inclui a visibilidade do perfil, das postagens, da lista de contatos e dos dados pessoais cadastrados.",
+      "exemplos": [
+        "Um usuário oculta sua lista de amigos para que não seja visível a estranhos.",
+        "Um usuário restringe a visualização dos seus dados pessoais cadastrados apenas a contatos próximos."
+      ],
+      "dica": "Quatro elementos citados: perfil, postagens, lista de contatos, dados pessoais."
+    },
+    "lote": 1
+  },
+  {
+    "id": "oin-0191",
+    "tema": "inf-018",
+    "enunciado": "Segundo o texto, até que momento permanecem válidas as configurações de privacidade relacionadas a uma publicação original?",
+    "alternativas": [
+      "Elas deixam de existir automaticamente após um prazo de 24 horas em todas as plataformas",
+      "Elas são válidas apenas no momento da publicação original, não impedindo redistribuição posterior por quem teve acesso",
+      "Elas se aplicam retroativamente a qualquer cópia já feita do conteúdo, em qualquer lugar",
+      "Elas garantem proteção permanente e irrevogável contra qualquer forma de redistribuição"
+    ],
+    "gabarito": "B",
+    "explicacao": {
+      "texto": "O texto afirma que informações podem ser redistribuídas independentemente das configurações de privacidade vigentes no momento da publicação original, evidenciando que tais configurações não blindam o conteúdo após capturado por terceiros autorizados.",
+      "exemplos": [
+        "Uma publicação configurada como privada é capturada por print e depois repassada, mesmo após a configuração original.",
+        "Um conteúdo compartilhado apenas com amigos pode circular fora desse grupo após ser copiado por um deles."
+      ],
+      "dica": "A configuração de privacidade vale para o acesso inicial, mas não impede redistribuição posterior por quem já acessou."
+    },
+    "lote": 1
+  },
+  {
+    "id": "oin-0192",
+    "tema": "inf-018",
+    "enunciado": "Quem, segundo o texto, pode redistribuir um conteúdo originalmente restrito por configurações de privacidade?",
+    "alternativas": [
+      "Unicamente robôs automatizados (bots) de indexação de conteúdo",
+      "Pessoas que já tiveram acesso autorizado ao conteúdo compartilhado",
+      "Somente hackers que invadam a conta do autor da publicação",
+      "Apenas administradores da plataforma, mediante ordem judicial"
+    ],
+    "gabarito": "B",
+    "explicacao": {
+      "texto": "O texto afirma que o conteúdo pode ser capturado e redistribuído por quem já teve acesso autorizado a ele, independentemente das configurações de privacidade.",
+      "exemplos": [
+        "Um amigo autorizado a ver uma publicação privada a copia e envia para outra pessoa.",
+        "Um membro de um grupo fechado compartilha, fora do grupo, um conteúdo restrito que visualizou."
+      ],
+      "dica": "O risco está em quem já tinha acesso legítimo, não em invasores externos."
+    },
+    "lote": 1
+  },
+  {
+    "id": "oin-0193",
+    "tema": "inf-018",
+    "enunciado": "Dados de geolocalização em metadados de fotos representam um risco de privacidade especialmente porque:",
+    "alternativas": [
+      "Substituem completamente a necessidade de configurações de privacidade do perfil",
+      "Impedem que a foto seja visualizada por qualquer pessoa, mesmo o próprio autor",
+      "São sempre removidos automaticamente antes do upload em qualquer rede social",
+      "Podem revelar informações sensíveis de localização mesmo sem menção explícita no texto da publicação"
+    ],
+    "gabarito": "D",
+    "explicacao": {
+      "texto": "O texto destaca que os metadados de geolocalização podem revelar informações sensíveis mesmo quando o texto da publicação não as menciona explicitamente, sendo um risco adicional às configurações usuais de privacidade.",
+      "exemplos": [
+        "Uma foto publicada sem comentário sobre o local pode indicar, pelos metadados, o endereço residencial do autor.",
+        "Uma imagem compartilhada em uma rede social pode expor a localização de um evento não mencionado no texto."
+      ],
+      "dica": "O risco dos metadados é revelar localização de forma oculta, independente do texto escrito."
+    },
+    "lote": 1
+  },
+  {
+    "id": "oin-0194",
+    "tema": "inf-019",
+    "enunciado": "Segundo o texto, o que são grupos de discussão e fóruns?",
+    "alternativas": [
+      "Ambientes virtuais estruturados para troca assíncrona de mensagens entre usuários reunidos em torno de um tema ou interesse comum",
+      "Sistemas de armazenamento de arquivos sem qualquer possibilidade de interação entre usuários",
+      "Programas de videoconferência destinados exclusivamente a reuniões em tempo real",
+      "Aplicativos de mensagens instantâneas que exigem conexão simultânea de todos os participantes"
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "O texto define grupos de discussão e fóruns como ambientes virtuais estruturados para a troca assíncrona de mensagens entre usuários reunidos em torno de um tema ou interesse comum.",
+      "exemplos": [
+        "Um fórum de suporte técnico reúne usuários interessados em resolver problemas de um mesmo software.",
+        "Uma lista de discussão por e-mail reúne pessoas com interesse em um tema específico."
+      ],
+      "dica": "Fóruns/grupos de discussão = troca assíncrona em torno de um tema comum."
+    },
+    "lote": 1
+  },
+  {
+    "id": "oin-0195",
+    "tema": "inf-019",
+    "enunciado": "Qual a principal diferença, segundo o texto, entre a comunicação em fóruns e uma conversa em tempo real (chat)?",
+    "alternativas": [
+      "Nos fóruns a comunicação é obrigatoriamente síncrona, exigindo que todos estejam conectados ao mesmo tempo",
+      "Nos fóruns a comunicação é predominantemente assíncrona, não exigindo conexão simultânea dos participantes",
+      "Fóruns permitem apenas uma mensagem por usuário, enquanto chats permitem mensagens ilimitadas",
+      "Não há qualquer diferença entre fóruns e chats, sendo termos sinônimos no texto"
+    ],
+    "gabarito": "B",
+    "explicacao": {
+      "texto": "O texto afirma que, diferentemente de uma conversa em tempo real como um chat, a comunicação em fóruns é predominantemente assíncrona, não exigindo que os participantes estejam conectados simultaneamente para interagir.",
+      "exemplos": [
+        "Um usuário responde a um tópico de fórum dois dias depois da pergunta original ter sido postada.",
+        "Um participante lê e responde a uma discussão de fórum em um horário diferente do autor da postagem."
+      ],
+      "dica": "Assíncrono = não precisa de conexão simultânea; essa é a chave da diferença com o chat."
+    },
+    "lote": 1
+  },
+  {
+    "id": "oin-0196",
+    "tema": "inf-019",
+    "enunciado": "Como o texto descreve os fóruns tradicionais?",
+    "alternativas": [
+      "Restritos a comunicação em tempo real, sem possibilidade de resposta posterior",
+      "Sem qualquer organização, permitindo apenas uma única mensagem por usuário",
+      "Compostos exclusivamente por mensagens de voz, sem registro escrito",
+      "Estruturados em tópicos e subtópicos, com moderação e hierarquia de mensagens, como fóruns de suporte técnico"
+    ],
+    "gabarito": "D",
+    "explicacao": {
+      "texto": "O texto descreve os fóruns tradicionais como estruturados em tópicos e subtópicos, com moderação e hierarquia de mensagens, citando como exemplo fóruns de suporte técnico.",
+      "exemplos": [
+        "Um fórum de suporte técnico organiza as dúvidas em tópicos por categoria de produto.",
+        "Um moderador de fórum fixa um tópico importante no topo da lista de discussões."
+      ],
+      "dica": "Fórum tradicional: tópicos/subtópicos + moderação + hierarquia."
+    },
+    "lote": 1
+  },
+  {
+    "id": "oin-0197",
+    "tema": "inf-019",
+    "enunciado": "O texto diferencia os fóruns tradicionais dos grupos de discussão vinculados a redes sociais ou e-mail. Nestes últimos, o que ocorre com as mensagens trocadas?",
+    "alternativas": [
+      "São apagadas automaticamente após 24 horas, sem possibilidade de consulta posterior",
+      "São automaticamente replicadas para a caixa de entrada de todos os inscritos",
+      "São convertidas obrigatoriamente em mensagens de voz antes do envio",
+      "São enviadas apenas ao moderador do grupo, sem acesso dos demais participantes"
+    ],
+    "gabarito": "B",
+    "explicacao": {
+      "texto": "O texto afirma que, em listas de discussão por e-mail, as mensagens trocadas pelos participantes são automaticamente replicadas para a caixa de entrada de todos os inscritos.",
+      "exemplos": [
+        "Um participante de uma lista de discussão por e-mail recebe automaticamente todas as respostas enviadas pelos demais inscritos.",
+        "Uma mensagem enviada para uma lista de discussão chega simultaneamente à caixa de entrada de todos os membros cadastrados."
+      ],
+      "dica": "Lista de discussão por e-mail = replicação automática para todos os inscritos."
+    },
+    "lote": 1
+  },
+  {
+    "id": "oin-0198",
+    "tema": "inf-019",
+    "enunciado": "Segundo o texto, o que acontece com o histórico de mensagens em grupos de discussão e fóruns?",
+    "alternativas": [
+      "Fica disponível apenas para o criador original do fórum, sendo oculto dos demais participantes",
+      "Permanece acessível para consulta posterior, funcionando como uma base de conhecimento coletiva sobre o tema discutido",
+      "É apagado automaticamente assim que um novo tópico é criado pelo moderador",
+      "Só pode ser consultado mediante pagamento de uma taxa adicional à plataforma"
+    ],
+    "gabarito": "B",
+    "explicacao": {
+      "texto": "O texto afirma que, em ambos os casos (fóruns tradicionais e listas de discussão), o histórico de mensagens permanece acessível para consulta posterior, funcionando como uma base de conhecimento coletiva sobre o tema discutido.",
+      "exemplos": [
+        "Um novo usuário consulta tópicos antigos de um fórum de suporte técnico para resolver sua dúvida.",
+        "Um participante busca em mensagens antigas de uma lista de discussão informações sobre um problema já debatido."
+      ],
+      "dica": "Histórico acessível = base de conhecimento coletiva, em ambos os formatos citados."
+    },
+    "lote": 1
+  },
+  {
+    "id": "oin-0199",
+    "tema": "inf-019",
+    "enunciado": "Qual exemplo de fórum tradicional é citado explicitamente no texto?",
+    "alternativas": [
+      "Fórum de armazenamento de arquivos em nuvem",
+      "Fórum de videoconferência corporativa",
+      "Fórum de edição colaborativa de planilhas",
+      "Fórum de suporte técnico"
+    ],
+    "gabarito": "D",
+    "explicacao": {
+      "texto": "O texto cita, como exemplo de fórum tradicional estruturado em tópicos e subtópicos, com moderação e hierarquia, o fórum de suporte técnico.",
+      "exemplos": [
+        "Um usuário posta uma dúvida técnica em um fórum de suporte sobre determinado software.",
+        "Um moderador de fórum de suporte técnico organiza as respostas em subtópicos por tipo de problema."
+      ],
+      "dica": "O exemplo explícito do texto é o fórum de suporte técnico."
+    },
+    "lote": 1
+  },
+  {
+    "id": "oin-0200",
+    "tema": "inf-019",
+    "enunciado": "De acordo com o texto, o que os participantes de um fórum ou grupo de discussão podem fazer?",
+    "alternativas": [
+      "Ler, responder e iniciar novos tópicos de conversa que ficam registrados e organizados",
+      "Apenas visualizar mensagens sem qualquer possibilidade de resposta ou criação de tópicos",
+      "Somente excluir tópicos criados por outros usuários, sem poder criar novos",
+      "Exclusivamente editar mensagens de outros participantes sem autorização prévia"
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "O texto afirma que os participantes podem ler, responder e iniciar novos tópicos de conversa que ficam registrados e organizados cronologicamente ou por assunto.",
+      "exemplos": [
+        "Um participante inicia um novo tópico sobre um problema ainda não discutido no fórum.",
+        "Um usuário responde a um tópico já existente, complementando a discussão."
+      ],
+      "dica": "Três ações citadas: ler, responder, iniciar novos tópicos."
+    },
+    "lote": 1
+  },
+  {
+    "id": "oin-0201",
+    "tema": "inf-019",
+    "enunciado": "É correto afirmar, segundo o texto, que a participação em fóruns exige que os usuários estejam conectados ao mesmo tempo para que a comunicação ocorra?",
+    "alternativas": [
+      "Sim, a conexão simultânea é obrigatória em qualquer fórum ou grupo de discussão",
+      "Não, pois a comunicação é predominantemente assíncrona, dispensando conexão simultânea",
+      "Sim, mas apenas nos fóruns vinculados a redes sociais, nunca nos tradicionais",
+      "Não, mas apenas porque os fóruns tradicionais não permitem respostas"
+    ],
+    "gabarito": "B",
+    "explicacao": {
+      "texto": "O texto afirma expressamente que a comunicação em fóruns é predominantemente assíncrona, não exigindo que os participantes estejam conectados simultaneamente para interagir.",
+      "exemplos": [
+        "Um usuário lê e responde a um tópico de fórum horas depois de outro participante ter postado.",
+        "Uma pessoa consulta uma discussão antiga de um fórum e responde dias após a última interação."
+      ],
+      "dica": "Assincronismo é a característica central; não há exigência de conexão simultânea."
+    },
+    "lote": 1
+  },
+  {
+    "id": "oin-0202",
+    "tema": "inf-019",
+    "enunciado": "Segundo o texto, como fica organizado o registro das mensagens em um fórum?",
+    "alternativas": [
+      "Exclusivamente por data de exclusão do tópico",
+      "Apenas por ordem alfabética do nome do autor",
+      "Somente por número de curtidas recebidas",
+      "Cronologicamente ou por assunto"
+    ],
+    "gabarito": "D",
+    "explicacao": {
+      "texto": "O texto afirma que os tópicos de conversa ficam registrados e organizados cronologicamente ou por assunto.",
+      "exemplos": [
+        "Um fórum organiza os tópicos por assunto, agrupando discussões sobre o mesmo tema.",
+        "Outro fórum exibe os tópicos mais recentes no topo, em ordem cronológica."
+      ],
+      "dica": "Organização pode ser cronológica OU por assunto, conforme o texto."
+    },
+    "lote": 1
+  },
+  {
+    "id": "oin-0203",
+    "tema": "inf-019",
+    "enunciado": "Qual é a principal distinção, segundo o texto, entre fóruns tradicionais e grupos de discussão vinculados a redes sociais ou serviços de e-mail?",
+    "alternativas": [
+      "Não existe nenhuma diferença relevante entre esses dois modelos, segundo o texto",
+      "Fóruns tradicionais têm estrutura de tópicos, subtópicos, moderação e hierarquia, enquanto listas de e-mail replicam mensagens automaticamente para a caixa de entrada de todos os inscritos",
+      "Fóruns tradicionais não permitem registro de histórico, ao contrário das listas de e-mail",
+      "Grupos vinculados a redes sociais exigem conexão simultânea, enquanto fóruns tradicionais não"
+    ],
+    "gabarito": "B",
+    "explicacao": {
+      "texto": "O texto distingue fóruns tradicionais, estruturados em tópicos e subtópicos com moderação e hierarquia, de grupos de discussão vinculados a redes sociais ou e-mail, em que as mensagens são replicadas automaticamente para a caixa de entrada de todos os inscritos.",
+      "exemplos": [
+        "Um fórum de suporte técnico organiza mensagens hierarquicamente por tópico e subtópico.",
+        "Uma lista de discussão por e-mail envia cada nova mensagem diretamente à caixa de entrada de todos os participantes."
+      ],
+      "dica": "Guarde a distinção: fórum tradicional = estrutura hierárquica; lista de e-mail = replicação automática."
+    },
+    "lote": 1
+  },
+  {
+    "id": "oin-0204",
+    "tema": "inf-020",
+    "enunciado": "O que são ferramentas colaborativas, segundo o texto?",
+    "alternativas": [
+      "Aplicativos que funcionam apenas offline, sem qualquer dependência de conexão com a internet",
+      "Programas destinados exclusivamente ao armazenamento local de arquivos, sem acesso remoto",
+      "Sistemas de antivírus que impedem o acesso simultâneo de mais de um usuário a um arquivo",
+      "Aplicativos ou plataformas que permitem que múltiplos usuários trabalhem simultaneamente ou de forma coordenada sobre um mesmo conteúdo"
+    ],
+    "gabarito": "D",
+    "explicacao": {
+      "texto": "O texto define ferramentas colaborativas como aplicativos ou plataformas que permitem que múltiplos usuários trabalhem simultaneamente ou de forma coordenada sobre um mesmo conteúdo, documento ou projeto.",
+      "exemplos": [
+        "Vários colegas editam juntos o mesmo documento de texto em tempo real.",
+        "Uma equipe acompanha o progresso de tarefas em uma mesma plataforma de gestão de projetos."
+      ],
+      "dica": "Ferramenta colaborativa = múltiplos usuários + mesmo conteúdo + coordenação."
+    },
+    "lote": 1
+  },
+  {
+    "id": "oin-0205",
+    "tema": "inf-020",
+    "enunciado": "Onde, segundo o texto, o conteúdo trabalhado por ferramentas colaborativas geralmente fica armazenado?",
+    "alternativas": [
+      "Na nuvem",
+      "Apenas em CDs gravados individualmente por cada participante",
+      "Exclusivamente em pen drives distribuídos entre os usuários",
+      "Somente em servidores locais desconectados da internet"
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "O texto afirma que o conteúdo das ferramentas colaborativas geralmente fica armazenado na nuvem.",
+      "exemplos": [
+        "Um documento do Google Workspace é salvo automaticamente na nuvem, acessível de qualquer dispositivo.",
+        "Uma planilha do Microsoft 365 é armazenada em nuvem, permitindo acesso remoto por vários usuários."
+      ],
+      "dica": "Armazenamento em nuvem é o padrão citado para ferramentas colaborativas."
+    },
+    "lote": 1
+  },
+  {
+    "id": "oin-0206",
+    "tema": "inf-020",
+    "enunciado": "Quais exemplos de suítes de produtividade em nuvem são citados no texto como amplamente cobrados em concursos?",
+    "alternativas": [
+      "Unicamente aplicativos de mensagens instantâneas",
+      "Apenas programas de edição de imagem offline",
+      "Google Workspace e Microsoft 365",
+      "Somente sistemas operacionais de servidores locais"
+    ],
+    "gabarito": "C",
+    "explicacao": {
+      "texto": "O texto cita como exemplos amplamente cobrados em concursos as suítes de produtividade em nuvem, como Google Workspace e Microsoft 365.",
+      "exemplos": [
+        "Um usuário edita um documento de texto no Google Workspace em conjunto com colegas.",
+        "Uma equipe utiliza o Microsoft 365 para editar planilhas e apresentações de forma colaborativa."
+      ],
+      "dica": "Decore os dois exemplos citados: Google Workspace e Microsoft 365."
+    },
+    "lote": 1
+  },
+  {
+    "id": "oin-0207",
+    "tema": "inf-020",
+    "enunciado": "Qual é a característica técnica central das ferramentas colaborativas destacada no texto?",
+    "alternativas": [
+      "A impossibilidade de mais de um usuário acessar o mesmo documento ao mesmo tempo",
+      "A necessidade de reabertura manual do arquivo após cada alteração feita por outro usuário",
+      "A edição simultânea em tempo real, com alterações refletidas quase instantaneamente na tela dos demais colaboradores",
+      "A exigência de envio do arquivo por e-mail antes de qualquer edição colaborativa"
+    ],
+    "gabarito": "C",
+    "explicacao": {
+      "texto": "O texto destaca como característica técnica central a edição simultânea em tempo real, na qual as alterações feitas por um usuário são refletidas quase instantaneamente na tela dos demais colaboradores.",
+      "exemplos": [
+        "Dois usuários digitam ao mesmo tempo em um mesmo documento, vendo as alterações um do outro em segundos.",
+        "Um colaborador insere uma tabela em uma planilha e os demais veem a mudança quase imediatamente."
+      ],
+      "dica": "Edição simultânea em tempo real é a característica-chave cobrada em prova."
+    },
+    "lote": 1
+  },
+  {
+    "id": "oin-0208",
+    "tema": "inf-020",
+    "enunciado": "Como são geralmente identificadas, segundo o texto, as alterações feitas por diferentes colaboradores durante a edição simultânea?",
+    "alternativas": [
+      "Por meio de um relatório impresso gerado ao final do dia de trabalho",
+      "Por meio de um código numérico sequencial atribuído a cada usuário, sem indicação visual",
+      "Por meio de cursores ou marcações coloridas associadas a cada participante",
+      "Por meio de uma senha exclusiva exigida a cada nova alteração realizada"
+    ],
+    "gabarito": "C",
+    "explicacao": {
+      "texto": "O texto afirma que as alterações feitas por um usuário geralmente são identificadas por cursores ou marcações coloridas associadas a cada participante.",
+      "exemplos": [
+        "Durante a edição colaborativa, o cursor de cada usuário aparece em uma cor diferente na tela.",
+        "Uma marcação colorida indica o trecho do texto que está sendo editado por determinado colaborador."
+      ],
+      "dica": "Cursores/marcações coloridas identificam visualmente cada colaborador durante a edição simultânea."
+    },
+    "lote": 1
+  },
+  {
+    "id": "oin-0209",
+    "tema": "inf-020",
+    "enunciado": "Segundo o texto, como funcionava o modelo tradicional de edição offline, anterior às ferramentas colaborativas em nuvem?",
+    "alternativas": [
+      "As alterações eram incorporadas automaticamente e instantaneamente, sem necessidade de envio do arquivo",
+      "Não havia qualquer possibilidade de mais de uma pessoa editar o mesmo arquivo, mesmo em momentos diferentes",
+      "Um arquivo precisava ser salvo, enviado por e-mail e reaberto por outro usuário para que as alterações fossem incorporadas",
+      "O arquivo era editado simultaneamente por vários usuários, de forma idêntica ao modelo em nuvem"
+    ],
+    "gabarito": "C",
+    "explicacao": {
+      "texto": "O texto descreve o modelo tradicional de edição offline como aquele em que um arquivo precisava ser salvo, enviado por e-mail e reaberto por outro usuário para que as alterações fossem incorporadas.",
+      "exemplos": [
+        "Um funcionário salva um documento, envia por e-mail a um colega, que o reabre para continuar a edição.",
+        "Um arquivo é enviado por e-mail para revisão e só depois de reaberto recebe as alterações do revisor."
+      ],
+      "dica": "Modelo tradicional: salvar -> enviar por e-mail -> reabrir, sem edição simultânea."
+    },
+    "lote": 1
+  },
+  {
+    "id": "oin-0210",
+    "tema": "inf-020",
+    "enunciado": "Quais problemas o texto associa ao modelo tradicional de edição offline, em comparação com a edição colaborativa em tempo real?",
+    "alternativas": [
+      "Maior suscetibilidade a conflitos de versão e perda de dados",
+      "Impossibilidade total de qualquer tipo de edição do arquivo por mais de uma pessoa",
+      "Maior velocidade de sincronização entre os colaboradores do que no modelo em nuvem",
+      "Eliminação completa do risco de perda de dados em qualquer circunstância"
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "O texto afirma que o modelo tradicional de edição offline é um processo mais suscetível a conflitos de versão e perda de dados, em comparação à edição simultânea em tempo real.",
+      "exemplos": [
+        "Dois colegas editam cópias separadas do mesmo arquivo e, ao tentar juntá-las, surgem conflitos de versão.",
+        "Uma falha no envio por e-mail de um arquivo editado localmente resulta na perda das alterações feitas."
+      ],
+      "dica": "Conflitos de versão e perda de dados são os riscos do modelo tradicional, não do colaborativo."
+    },
+    "lote": 1
+  },
+  {
+    "id": "oin-0211",
+    "tema": "inf-020",
+    "enunciado": "Além da edição conjunta de documentos, o que mais as ferramentas colaborativas possibilitam, segundo o texto?",
+    "alternativas": [
+      "Somente o envio de faxes entre os membros da equipe",
+      "Apenas a impressão automática de documentos finalizados",
+      "Unicamente a gravação de chamadas telefônicas tradicionais",
+      "Comunicação integrada e acompanhamento do progresso das tarefas em tempo real"
+    ],
+    "gabarito": "D",
+    "explicacao": {
+      "texto": "O texto afirma que essas ferramentas possibilitam edição conjunta, comunicação integrada e acompanhamento do progresso das tarefas em tempo real.",
+      "exemplos": [
+        "Uma equipe usa um quadro de tarefas integrado à ferramenta para acompanhar o progresso de um projeto.",
+        "Os membros de uma equipe se comunicam por chat integrado à própria plataforma de edição colaborativa."
+      ],
+      "dica": "Além da edição, há comunicação integrada e acompanhamento de progresso das tarefas."
+    },
+    "lote": 1
+  },
+  {
+    "id": "oin-0212",
+    "tema": "inf-020",
+    "enunciado": "O texto cita editores colaborativos de quais tipos de conteúdo nas suítes de produtividade em nuvem?",
+    "alternativas": [
+      "Texto, planilhas e apresentações",
+      "Apenas vídeos e áudios",
+      "Somente imagens vetoriais",
+      "Unicamente bancos de dados relacionais"
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "O texto cita que essas suítes oferecem editores de texto, planilhas e apresentações colaborativos.",
+      "exemplos": [
+        "Uma equipe edita juntos um documento de texto para um relatório.",
+        "Um grupo colabora na construção de uma apresentação de slides para uma reunião."
+      ],
+      "dica": "Três tipos de editores citados: texto, planilhas e apresentações."
+    },
+    "lote": 1
+  },
+  {
+    "id": "oin-0213",
+    "tema": "inf-020",
+    "enunciado": "É correto afirmar, segundo o texto, que o modelo de edição simultânea em tempo real é equivalente ao modelo tradicional de edição offline quanto ao risco de conflitos de versão?",
+    "alternativas": [
+      "Sim, ambos os modelos apresentam exatamente o mesmo risco de conflitos de versão",
+      "Sim, mas apenas quando o arquivo é enviado por e-mail entre mais de três usuários",
+      "Não, pois o modelo colaborativo em nuvem nunca permite mais de um editor por vez",
+      "Não, pois o modelo tradicional é descrito como mais suscetível a conflitos de versão e perda de dados"
+    ],
+    "gabarito": "D",
+    "explicacao": {
+      "texto": "O texto afirma que o modelo tradicional, em que o arquivo precisa ser salvo, enviado e reaberto, é mais suscetível a conflitos de versão e perda de dados do que a edição simultânea em tempo real.",
+      "exemplos": [
+        "Um arquivo editado por e-mail gera duas versões conflitantes entre dois colegas.",
+        "Um documento colaborativo em nuvem incorpora as edições de vários usuários sem gerar versões conflitantes separadas."
+      ],
+      "dica": "O texto compara os dois modelos e aponta o tradicional como mais arriscado quanto a conflitos de versão."
+    },
+    "lote": 1
+  },
+  {
+    "id": "oin-0214",
+    "tema": "inf-021",
+    "enunciado": "Segundo o texto, em que consiste o compartilhamento de documentos em ferramentas colaborativas na nuvem?",
+    "alternativas": [
+      "Em conceder a outros usuários acesso a um arquivo armazenado em um serviço remoto, por link ou convite por e-mail",
+      "Em converter o arquivo para um formato impresso antes de enviá-lo a outros usuários",
+      "Em transferir definitivamente a propriedade do arquivo para outro usuário, perdendo o acesso original",
+      "Em criar uma cópia física do arquivo em um dispositivo de armazenamento externo"
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "O texto define o compartilhamento de documentos como conceder a outros usuários acesso a um arquivo armazenado em um serviço remoto, geralmente por meio do envio de um link de compartilhamento ou do convite direto pelo e-mail do destinatário.",
+      "exemplos": [
+        "Um usuário envia um link de compartilhamento de um documento para um colega por e-mail.",
+        "Um usuário convida diretamente outra pessoa pelo endereço de e-mail para acessar um arquivo."
+      ],
+      "dica": "Compartilhar = conceder acesso (por link ou convite), não transferir a propriedade."
+    },
+    "lote": 1
+  },
+  {
+    "id": "oin-0215",
+    "tema": "inf-021",
+    "enunciado": "Qual permissão, segundo o texto, permite apenas a leitura do documento, sem possibilidade de alteração?",
+    "alternativas": [
+      "Administrador",
+      "Editor",
+      "Visualizador",
+      "Comentarista"
+    ],
+    "gabarito": "C",
+    "explicacao": {
+      "texto": "O texto define a permissão de 'visualizador' como aquela que permite apenas a leitura, sem possibilidade de alteração do documento.",
+      "exemplos": [
+        "Um usuário com permissão de visualizador pode ler o documento, mas não pode modificar seu conteúdo.",
+        "Um cliente recebe acesso de visualizador a um relatório, podendo apenas consultá-lo."
+      ],
+      "dica": "Visualizador = apenas leitura, sem edição nem comentários."
+    },
+    "lote": 1
+  },
+  {
+    "id": "oin-0216",
+    "tema": "inf-021",
+    "enunciado": "Qual permissão citada no texto permite visualizar e inserir comentários, mas não editar o conteúdo diretamente?",
+    "alternativas": [
+      "Proprietário",
+      "Editor",
+      "Comentarista",
+      "Visualizador"
+    ],
+    "gabarito": "C",
+    "explicacao": {
+      "texto": "O texto define a permissão de 'comentarista' como aquela que permite visualizar e inserir comentários, mas não editar o conteúdo diretamente.",
+      "exemplos": [
+        "Um revisor com permissão de comentarista sugere alterações por meio de comentários, sem alterar o texto original.",
+        "Um colega insere uma observação em um trecho do documento sem poder modificá-lo diretamente."
+      ],
+      "dica": "Comentarista = visualiza + comenta, mas não edita o conteúdo diretamente."
+    },
+    "lote": 1
+  },
+  {
+    "id": "oin-0217",
+    "tema": "inf-021",
+    "enunciado": "Qual permissão citada no texto permite modificar o conteúdo do documento livremente?",
+    "alternativas": [
+      "Comentarista",
+      "Convidado",
+      "Editor",
+      "Visualizador"
+    ],
+    "gabarito": "C",
+    "explicacao": {
+      "texto": "O texto define a permissão de 'editor' como aquela que permite modificar o conteúdo do documento livremente.",
+      "exemplos": [
+        "Um colaborador com permissão de editor altera diretamente o texto de um relatório compartilhado.",
+        "Um membro da equipe, como editor, reorganiza os dados de uma planilha compartilhada."
+      ],
+      "dica": "Editor = pode modificar o conteúdo livremente."
+    },
+    "lote": 1
+  },
+  {
+    "id": "oin-0218",
+    "tema": "inf-021",
+    "enunciado": "Qual é a principal pegadinha de prova apontada pelo texto em relação ao compartilhamento de links de documentos?",
+    "alternativas": [
+      "Confundir a diferença entre link restrito a pessoas específicas e link 'para qualquer pessoa com o link'",
+      "Confundir a diferença entre documento impresso e documento digital compartilhado",
+      "Confundir a diferença entre e-mail corporativo e e-mail pessoal do destinatário",
+      "Confundir a diferença entre permissão de editor e permissão de administrador do sistema operacional"
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "O texto aponta como pegadinha recorrente a diferença entre compartilhar um link restrito a pessoas específicas e compartilhar um link 'para qualquer pessoa com o link'.",
+      "exemplos": [
+        "Uma empresa compartilha um documento apenas com e-mails cadastrados, restringindo o acesso.",
+        "Uma empresa compartilha um link aberto, permitindo acesso a qualquer pessoa que o receba, mesmo sem login."
+      ],
+      "dica": "A pegadinha central do texto é a distinção entre link restrito e link aberto a qualquer pessoa."
+    },
+    "lote": 1
+  },
+  {
+    "id": "oin-0219",
+    "tema": "inf-021",
+    "enunciado": "Quando um link de compartilhamento é restrito a pessoas específicas, segundo o texto, quem consegue acessar o documento?",
+    "alternativas": [
+      "Somente o criador original do documento, excluindo todos os demais usuários",
+      "Qualquer pessoa que receba o link, mesmo sem estar logada em uma conta",
+      "Qualquer pessoa conectada à mesma rede Wi-Fi do criador do documento",
+      "Apenas os usuários explicitamente autorizados, autenticados em suas contas"
+    ],
+    "gabarito": "D",
+    "explicacao": {
+      "texto": "O texto afirma que, no caso de link restrito a pessoas específicas, apenas os usuários explicitamente autorizados, autenticados em suas contas, conseguem acessar o documento.",
+      "exemplos": [
+        "Um colega convidado por e-mail precisa fazer login na própria conta para abrir o documento restrito.",
+        "Uma pessoa sem convite explícito, mesmo com o link em mãos, não consegue acessar o documento restrito."
+      ],
+      "dica": "Link restrito exige autenticação e autorização explícita do usuário."
+    },
+    "lote": 1
+  },
+  {
+    "id": "oin-0220",
+    "tema": "inf-021",
+    "enunciado": "Quando um documento é compartilhado com a opção 'qualquer pessoa com o link', segundo o texto, quem pode acessá-lo?",
+    "alternativas": [
+      "Qualquer pessoa que obtiver o endereço do link, mesmo sem estar logada ou ter sido previamente autorizada",
+      "Apenas usuários autenticados e previamente convidados por e-mail pelo autor do documento",
+      "Exclusivamente administradores de sistema da empresa responsável pela ferramenta",
+      "Somente pessoas que estejam fisicamente presentes no mesmo local que o autor do documento"
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "O texto afirma que, no caso de link 'para qualquer pessoa com o link', qualquer pessoa que obtiver o endereço, mesmo sem estar logada ou ser previamente autorizada, poderá acessar o documento conforme a permissão definida.",
+      "exemplos": [
+        "Um link aberto é repassado em um grupo de mensagens e qualquer integrante consegue abrir o documento.",
+        "Uma pessoa sem conta na plataforma acessa o documento apenas por ter recebido o link aberto."
+      ],
+      "dica": "Link aberto = acesso por qualquer um que tenha o endereço, sem exigência de login ou autorização prévia."
+    },
+    "lote": 1
+  },
+  {
+    "id": "oin-0221",
+    "tema": "inf-021",
+    "enunciado": "Qual risco o texto associa ao compartilhamento de um link 'para qualquer pessoa com o link'?",
+    "alternativas": [
+      "Risco de o arquivo perder formatação ao ser acessado por mais de um usuário simultaneamente",
+      "Risco de exposição caso o link seja repassado indevidamente a terceiros não autorizados",
+      "Risco de a ferramenta colaborativa bloquear definitivamente o documento compartilhado",
+      "Risco de o documento ser automaticamente excluído após o primeiro acesso de qualquer usuário"
+    ],
+    "gabarito": "B",
+    "explicacao": {
+      "texto": "O texto afirma que compartilhar um link aberto representa um risco de exposição caso o link seja repassado indevidamente.",
+      "exemplos": [
+        "Um link aberto enviado por engano a uma pessoa não autorizada permite que ela acesse o conteúdo do documento.",
+        "Um link 'para qualquer pessoa' é republicado em um canal público, expondo o documento a muito mais pessoas do que o pretendido."
+      ],
+      "dica": "O risco central é a exposição por repasse indevido do link aberto."
+    },
+    "lote": 1
+  },
+  {
+    "id": "oin-0222",
+    "tema": "inf-021",
+    "enunciado": "Além do envio de um link de compartilhamento, qual outra forma de conceder acesso a um documento é citada no texto?",
+    "alternativas": [
+      "Convite direto pelo endereço de e-mail do destinatário",
+      "Envio de uma mensagem de texto (SMS) com um código de acesso temporário",
+      "Gravação do arquivo em uma mídia física entregue pessoalmente",
+      "Publicação do conteúdo do documento em uma rede social aberta ao público"
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "O texto cita que o compartilhamento pode ocorrer por meio do envio de um link de compartilhamento ou do convite direto pelo endereço de e-mail do destinatário.",
+      "exemplos": [
+        "Um usuário convida um colega para acessar um documento informando diretamente o e-mail dele na ferramenta de compartilhamento.",
+        "Uma empresa adiciona o e-mail de um fornecedor para conceder acesso direto a uma planilha compartilhada."
+      ],
+      "dica": "Duas formas citadas: link de compartilhamento ou convite direto por e-mail."
+    },
+    "lote": 1
+  },
+  {
+    "id": "oin-0223",
+    "tema": "inf-021",
+    "enunciado": "Qual a diferença central entre as permissões de 'comentarista' e 'editor', segundo o texto?",
+    "alternativas": [
+      "O comentarista pode visualizar e inserir comentários, mas não editar o conteúdo diretamente, enquanto o editor pode modificar o conteúdo livremente",
+      "Não há diferença entre essas duas permissões, sendo termos sinônimos no texto",
+      "O comentarista pode editar livremente o conteúdo, enquanto o editor só pode visualizar o documento",
+      "O comentarista tem acesso irrestrito ao documento, superior até ao do editor"
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "O texto define claramente que o comentarista pode visualizar e inserir comentários, mas não editar o conteúdo diretamente, enquanto o editor pode modificar o conteúdo do documento livremente.",
+      "exemplos": [
+        "Um comentarista sugere uma correção via comentário, sem poder mudar o texto original diretamente.",
+        "Um editor altera diretamente um parágrafo do documento compartilhado."
+      ],
+      "dica": "Comentarista comenta sem editar; editor modifica livremente o conteúdo."
+    },
+    "lote": 1
+  },
+  {
+    "id": "oin-0224",
+    "tema": "inf-022",
+    "enunciado": "Segundo o texto, o que são comentários em um documento colaborativo?",
+    "alternativas": [
+      "Cópias completas do documento enviadas por e-mail a todos os colaboradores",
+      "Registros automáticos gerados pelo sistema sem qualquer intervenção do usuário",
+      "Alterações definitivas e irreversíveis realizadas diretamente no texto original do documento",
+      "Anotações inseridas em pontos específicos do documento, usadas para sugerir alterações, fazer perguntas ou apontar observações, sem modificar diretamente o conteúdo original"
+    ],
+    "gabarito": "D",
+    "explicacao": {
+      "texto": "O texto define comentários como anotações inseridas em pontos específicos de um documento colaborativo, utilizados para sugerir alterações, fazer perguntas ou apontar observações sem modificar diretamente o conteúdo original.",
+      "exemplos": [
+        "Um revisor insere um comentário pedindo esclarecimento sobre um trecho do texto, sem alterá-lo.",
+        "Um colega comenta sugerindo uma mudança em um parágrafo, deixando a decisão para o autor."
+      ],
+      "dica": "Comentário = anotação pontual, sem alterar diretamente o conteúdo original."
+    },
+    "lote": 1
+  },
+  {
+    "id": "oin-0225",
+    "tema": "inf-022",
+    "enunciado": "O que o texto afirma ser possível a partir de um comentário inserido em um documento colaborativo?",
+    "alternativas": [
+      "Que o comentário seja automaticamente convertido em uma alteração definitiva do texto original",
+      "Que o documento seja bloqueado para edição até que o comentário seja apagado",
+      "Que apenas o autor do documento visualize o conteúdo do comentário inserido",
+      "Que outros colaboradores respondam a ele, formando uma discussão encadeada (thread) sobre aquele trecho"
+    ],
+    "gabarito": "D",
+    "explicacao": {
+      "texto": "O texto afirma que os comentários permitem que outros colaboradores respondam ao comentário, formando uma discussão encadeada (thread) sobre aquele trecho.",
+      "exemplos": [
+        "Um colaborador responde a um comentário de outro, iniciando uma troca de mensagens sobre o trecho comentado.",
+        "Vários colegas respondem em sequência a um comentário inicial, formando uma thread de discussão."
+      ],
+      "dica": "Thread = discussão encadeada a partir de um comentário."
+    },
+    "lote": 1
+  },
+  {
+    "id": "oin-0226",
+    "tema": "inf-022",
+    "enunciado": "O que é o histórico de versões, segundo o texto?",
+    "alternativas": [
+      "Um arquivo separado que precisa ser criado manualmente a cada edição do documento",
+      "O recurso que registra automaticamente as alterações realizadas em um documento ao longo do tempo",
+      "Um recurso exclusivo para registrar apenas comentários, não alterações de texto",
+      "Uma lista de usuários que já visualizaram o documento, sem registro de alterações"
+    ],
+    "gabarito": "B",
+    "explicacao": {
+      "texto": "O texto define o histórico de versões como o recurso que registra automaticamente as alterações realizadas em um documento ao longo do tempo.",
+      "exemplos": [
+        "Um usuário consulta o histórico de versões para ver quem alterou um trecho do relatório.",
+        "Uma equipe verifica no histórico quando determinada mudança foi feita no documento."
+      ],
+      "dica": "Histórico de versões = registro automático de alterações ao longo do tempo."
+    },
+    "lote": 1
+  },
+  {
+    "id": "oin-0227",
+    "tema": "inf-022",
+    "enunciado": "Quais informações o histórico de versões permite visualizar, conforme o texto?",
+    "alternativas": [
+      "Somente o tamanho do arquivo em megabytes ao longo do tempo",
+      "Unicamente o idioma em que o documento foi originalmente escrito",
+      "Apenas o número total de palavras do documento em cada momento",
+      "Quem fez cada modificação e quando ela ocorreu, além de permitir restaurar uma versão anterior"
+    ],
+    "gabarito": "D",
+    "explicacao": {
+      "texto": "O texto afirma que o histórico de versões permite visualizar quem fez cada modificação, quando ela ocorreu e, principalmente, restaurar uma versão anterior do arquivo caso necessário.",
+      "exemplos": [
+        "Um gestor identifica no histórico qual colaborador alterou um valor em uma planilha.",
+        "Uma equipe restaura uma versão anterior de um documento após uma edição indevida."
+      ],
+      "dica": "Três elementos: quem alterou, quando alterou, e possibilidade de restaurar versão anterior."
+    },
+    "lote": 1
+  },
+  {
+    "id": "oin-0228",
+    "tema": "inf-022",
+    "enunciado": "É correto afirmar, segundo o texto, que o histórico de versões depende da inserção manual de comentários ou de um salvamento explícito do usuário?",
+    "alternativas": [
+      "Não, pois o sistema cria marcos de versão automaticamente com base na atividade de edição",
+      "Sim, mas apenas quando o documento é compartilhado com permissão de editor",
+      "Não, mas apenas em documentos armazenados localmente, sem conexão à nuvem",
+      "Sim, sem comentário ou salvamento manual não há qualquer registro de alteração"
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "O texto afirma que o histórico de versões não depende da inserção manual de comentários ou de um salvamento explícito, pois o sistema cria marcos de versão automaticamente com base na atividade de edição.",
+      "exemplos": [
+        "O Google Docs registra automaticamente um marco de versão mesmo sem o usuário clicar em 'salvar'.",
+        "Um documento colaborativo registra alterações no histórico mesmo quando o usuário não insere nenhum comentário."
+      ],
+      "dica": "Essa é a pegadinha central: não é necessário salvar manualmente para o histórico registrar alterações."
+    },
+    "lote": 1
+  },
+  {
+    "id": "oin-0229",
+    "tema": "inf-022",
+    "enunciado": "No exemplo do Google Docs citado no texto, como o sistema cria marcos de versão?",
+    "alternativas": [
+      "Apenas uma vez por dia, em horário programado pelo administrador do documento",
+      "Unicamente quando um comentário é inserido por outro colaborador no documento",
+      "Somente quando o usuário clica explicitamente em um botão de 'salvar versão'",
+      "Automaticamente, com base na atividade de edição, sem exigir salvamento manual do usuário"
+    ],
+    "gabarito": "D",
+    "explicacao": {
+      "texto": "O texto afirma que, em ferramentas como o Google Docs, o sistema cria marcos de versão automaticamente com base na atividade de edição, permitindo reverter o documento a um estado anterior mesmo sem salvamento manual.",
+      "exemplos": [
+        "Um usuário edita um documento no Google Docs ao longo do dia e o sistema registra marcos de versão sem que ele precise salvar manualmente.",
+        "Uma equipe reverte um documento do Google Docs a um estado anterior a partir de um marco criado automaticamente pelo sistema."
+      ],
+      "dica": "No Google Docs, os marcos são automáticos, vinculados à atividade de edição."
+    },
+    "lote": 1
+  },
+  {
+    "id": "oin-0230",
+    "tema": "inf-022",
+    "enunciado": "Qual é a diferença, segundo o texto, entre o modelo de histórico de versões automático e o modelo tradicional de arquivos locais?",
+    "alternativas": [
+      "No modelo tradicional, o histórico de versões também é criado automaticamente, assim como no modelo em nuvem",
+      "Não há qualquer diferença entre os dois modelos quanto à necessidade de salvamento",
+      "No modelo automático, é sempre necessário salvar manualmente para que qualquer alteração seja registrada",
+      "No modelo tradicional, a ausência de um 'salvar' explícito implicaria perda das alterações em caso de falha, o que não ocorre no modelo automático"
+    ],
+    "gabarito": "D",
+    "explicacao": {
+      "texto": "O texto afirma que, no modelo tradicional de arquivos locais, a ausência de um 'salvar' explícito implicaria perda das alterações em caso de falha, diferentemente do modelo automático em ferramentas como o Google Docs.",
+      "exemplos": [
+        "Um arquivo local não salvo é perdido após uma queda de energia inesperada.",
+        "Um documento em nuvem preserva as alterações recentes mesmo sem o usuário ter salvado manualmente, graças aos marcos automáticos."
+      ],
+      "dica": "Arquivo local sem salvar = risco de perda; documento em nuvem com histórico automático = alterações preservadas."
+    },
+    "lote": 1
+  },
+  {
+    "id": "oin-0231",
+    "tema": "inf-022",
+    "enunciado": "Segundo o texto, os comentários inseridos em um documento colaborativo têm a função de:",
+    "alternativas": [
+      "Sugerir alterações, fazer perguntas ou apontar observações, sem alterar diretamente o conteúdo original",
+      "Gerar automaticamente uma nova versão do documento a cada comentário inserido",
+      "Impedir que qualquer outro colaborador tenha acesso ao documento até a resposta do autor",
+      "Substituir definitivamente o conteúdo original do documento, eliminando a versão anterior"
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "O texto afirma que os comentários servem para sugerir alterações, fazer perguntas ou apontar observações sem modificar diretamente o conteúdo original do texto.",
+      "exemplos": [
+        "Um revisor comenta pedindo a revisão de um dado, sem alterar o número diretamente no texto.",
+        "Um colaborador insere uma pergunta como comentário sobre um trecho ambíguo do documento."
+      ],
+      "dica": "Comentário sugere, questiona ou observa, mas não altera diretamente o conteúdo."
+    },
+    "lote": 1
+  },
+  {
+    "id": "oin-0232",
+    "tema": "inf-022",
+    "enunciado": "O que, segundo o texto, o histórico de versões permite fazer com o documento, especialmente em caso de necessidade?",
+    "alternativas": [
+      "Restaurar uma versão anterior do arquivo",
+      "Excluir permanentemente todas as versões anteriores do arquivo",
+      "Converter o documento para outro formato de arquivo automaticamente",
+      "Impedir qualquer nova edição futura do documento"
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "O texto afirma que o histórico de versões permite, principalmente, restaurar uma versão anterior do arquivo caso necessário.",
+      "exemplos": [
+        "Uma equipe restaura a versão de ontem de um relatório após perceber um erro na edição mais recente.",
+        "Um usuário reverte um documento a um estado anterior após uma exclusão acidental de conteúdo."
+      ],
+      "dica": "A função principal destacada é a restauração de versões anteriores."
+    },
+    "lote": 1
+  },
+  {
+    "id": "oin-0233",
+    "tema": "inf-022",
+    "enunciado": "No modelo tradicional de arquivos locais descrito no texto, o que ocorreria em caso de falha caso o usuário não tivesse realizado um salvamento explícito?",
+    "alternativas": [
+      "Criação automática de um marco de versão recuperável",
+      "Nenhuma consequência, pois o sistema salvaria automaticamente",
+      "Perda das alterações realizadas desde o último salvamento",
+      "Envio automático de uma cópia de segurança por e-mail"
+    ],
+    "gabarito": "C",
+    "explicacao": {
+      "texto": "O texto afirma que, no modelo tradicional de arquivos locais, a ausência de um 'salvar' explícito implicaria perda das alterações em caso de falha.",
+      "exemplos": [
+        "Um usuário perde horas de trabalho em um documento local após uma queda de energia sem ter salvado.",
+        "Um arquivo editado localmente e não salvo é perdido após o fechamento inesperado do programa."
+      ],
+      "dica": "Sem salvamento manual no modelo tradicional, há risco real de perda de alterações em caso de falha."
+    },
+    "lote": 1
+  },
+  {
+    "id": "oin-0234",
+    "tema": "inf-023",
+    "enunciado": "Segundo o texto, o que é videoconferência?",
+    "alternativas": [
+      "Uma tecnologia de comunicação que permite a transmissão simultânea de áudio e vídeo entre dois ou mais participantes em pontos geográficos distintos",
+      "Uma ferramenta destinada apenas ao armazenamento de arquivos de vídeo na nuvem",
+      "Um recurso exclusivo para o envio de mensagens de texto entre usuários em tempo real",
+      "Um sistema de chamadas telefônicas tradicionais sem qualquer transmissão de imagem"
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "O texto define videoconferência como uma tecnologia de comunicação que permite a transmissão simultânea de áudio e vídeo entre dois ou mais participantes localizados em pontos geográficos distintos.",
+      "exemplos": [
+        "Uma reunião de trabalho realizada entre colegas que estão em cidades diferentes, com áudio e vídeo em tempo real.",
+        "Uma aula remota transmitida simultaneamente a alunos localizados em diferentes regiões."
+      ],
+      "dica": "Videoconferência = transmissão simultânea de áudio e vídeo entre pontos geográficos distintos."
+    },
+    "lote": 1
+  },
+  {
+    "id": "oin-0235",
+    "tema": "inf-023",
+    "enunciado": "Quais recursos adicionais de videoconferência são citados no texto?",
+    "alternativas": [
+      "Somente a impressão automática da transcrição da reunião ao final da sessão",
+      "Compartilhamento de tela, chat textual paralelo, gravação da sessão e divisão em salas menores (breakout rooms)",
+      "Apenas a possibilidade de enviar arquivos por correio postal durante a reunião",
+      "Unicamente a tradução simultânea automática para qualquer idioma do mundo"
+    ],
+    "gabarito": "B",
+    "explicacao": {
+      "texto": "O texto cita como recursos adicionais o compartilhamento de tela, chat textual paralelo, gravação da sessão e divisão em salas menores (breakout rooms).",
+      "exemplos": [
+        "Um apresentador compartilha a tela do computador para mostrar uma planilha durante a reunião.",
+        "Os participantes são divididos em salas menores (breakout rooms) para discutir um tema em grupos."
+      ],
+      "dica": "Quatro recursos citados: compartilhamento de tela, chat, gravação e breakout rooms."
+    },
+    "lote": 1
+  },
+  {
+    "id": "oin-0236",
+    "tema": "inf-023",
+    "enunciado": "Quais ferramentas de videoconferência são citadas no texto como exemplos amplamente cobrados em concursos?",
+    "alternativas": [
+      "Google Workspace, Microsoft 365 e Dropbox",
+      "Instagram, Facebook e LinkedIn",
+      "Zoom, Google Meet e Microsoft Teams",
+      "WhatsApp, Telegram e Signal"
+    ],
+    "gabarito": "C",
+    "explicacao": {
+      "texto": "O texto cita como exemplos amplamente cobrados ferramentas como Zoom, Google Meet e Microsoft Teams, cada uma com particularidades de interface, mas com funcionalidades essenciais semelhantes.",
+      "exemplos": [
+        "Uma empresa utiliza o Zoom para realizar reuniões remotas com clientes.",
+        "Uma equipe usa o Microsoft Teams para reuniões internas com compartilhamento de tela."
+      ],
+      "dica": "Decore os três exemplos citados: Zoom, Google Meet e Microsoft Teams."
+    },
+    "lote": 1
+  },
+  {
+    "id": "oin-0237",
+    "tema": "inf-023",
+    "enunciado": "Quais privilégios o texto atribui ao host (organizador) de uma videoconferência?",
+    "alternativas": [
+      "Somente compartilhar a própria tela, sem controle sobre os demais participantes",
+      "Admitir participantes da sala de espera, silenciar microfones de outros usuários e encerrar a sessão para todos",
+      "Apenas visualizar a lista de participantes, sem qualquer poder administrativo sobre a reunião",
+      "Exclusivamente gravar a sessão, sem possibilidade de silenciar ou admitir participantes"
+    ],
+    "gabarito": "B",
+    "explicacao": {
+      "texto": "O texto afirma que o host normalmente detém privilégios administrativos como admitir participantes da sala de espera, silenciar microfones de outros usuários e encerrar a sessão para todos.",
+      "exemplos": [
+        "Um organizador admite um participante que estava aguardando na sala de espera.",
+        "Um host silencia o microfone de um participante que está causando ruído na reunião."
+      ],
+      "dica": "Host = admite sala de espera, silencia microfones, encerra a sessão para todos."
+    },
+    "lote": 1
+  },
+  {
+    "id": "oin-0238",
+    "tema": "inf-023",
+    "enunciado": "Como o texto diferencia o host de uma videoconferência dos participantes comuns?",
+    "alternativas": [
+      "Os participantes comuns possuem mais privilégios administrativos do que o próprio host da reunião",
+      "Não há qualquer diferença de privilégios entre host e participantes comuns, segundo o texto",
+      "O host é sempre o participante que ingressou primeiro na sala, sem qualquer privilégio adicional",
+      "O host possui privilégios administrativos, enquanto os participantes comuns possuem acesso mais restrito às configurações da reunião"
+    ],
+    "gabarito": "D",
+    "explicacao": {
+      "texto": "O texto afirma que o host detém privilégios administrativos, enquanto os participantes comuns possuem acesso mais restrito às configurações da reunião.",
+      "exemplos": [
+        "Um participante comum não consegue silenciar o microfone de outro integrante da reunião.",
+        "Apenas o host consegue encerrar a videoconferência para todos os presentes."
+      ],
+      "dica": "Host tem privilégios administrativos; participante comum tem acesso restrito."
+    },
+    "lote": 1
+  },
+  {
+    "id": "oin-0239",
+    "tema": "inf-023",
+    "enunciado": "É correto afirmar, segundo o texto, que todas as ferramentas de videoconferência exigem obrigatoriamente a instalação de um aplicativo dedicado?",
+    "alternativas": [
+      "Não, mas apenas as ferramentas gratuitas dispensam a instalação de aplicativo",
+      "Sim, nenhuma delas permite participação sem instalação prévia de software",
+      "Sim, mas apenas para reuniões com mais de dez participantes simultâneos",
+      "Não, pois muitas permitem participação diretamente pelo navegador, sem necessidade de instalação"
+    ],
+    "gabarito": "D",
+    "explicacao": {
+      "texto": "O texto trata como pegadinha de prova supor que todas as ferramentas exigem obrigatoriamente instalação de aplicativo dedicado, afirmando que muitas permitem participação diretamente pelo navegador, sem necessidade de instalação prévia de software.",
+      "exemplos": [
+        "Um participante entra em uma videoconferência apenas pelo navegador, sem instalar nenhum programa.",
+        "Um convidado acessa a reunião por meio de um link, utilizando apenas o navegador do computador."
+      ],
+      "dica": "Pegadinha clássica: nem toda videoconferência exige app instalado; o navegador muitas vezes basta."
+    },
+    "lote": 1
+  },
+  {
+    "id": "oin-0240",
+    "tema": "inf-023",
+    "enunciado": "Segundo o texto, qual vantagem a instalação do aplicativo dedicado de videoconferência geralmente oferece?",
+    "alternativas": [
+      "Impossibilidade de participação sem conexão à internet",
+      "Recursos adicionais e maior estabilidade",
+      "Redução total do consumo de dados móveis",
+      "Obrigatoriedade de pagamento mensal pela plataforma"
+    ],
+    "gabarito": "B",
+    "explicacao": {
+      "texto": "O texto afirma que, embora muitas ferramentas permitam participação pelo navegador, a instalação do aplicativo geralmente oferece recursos adicionais e maior estabilidade.",
+      "exemplos": [
+        "Um usuário que instala o aplicativo dedicado tem acesso a recursos extras não disponíveis na versão web.",
+        "Uma reunião realizada pelo aplicativo instalado apresenta maior estabilidade de conexão do que pelo navegador."
+      ],
+      "dica": "Instalar o app = recursos extras + mais estabilidade, mas não é obrigatório segundo o texto."
+    },
+    "lote": 1
+  },
+  {
+    "id": "oin-0241",
+    "tema": "inf-023",
+    "enunciado": "O que são as chamadas 'salas menores' (breakout rooms), mencionadas no texto como recurso de videoconferência?",
+    "alternativas": [
+      "Uma divisão da reunião principal em grupos menores de participantes",
+      "Um recurso de armazenamento de arquivos de vídeo na nuvem",
+      "Um recurso exclusivo para gravação individual de cada participante",
+      "Uma sala de espera onde todos aguardam antes do início da reunião"
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "O texto cita a divisão em salas menores (breakout rooms) entre os recursos adicionais de uma videoconferência.",
+      "exemplos": [
+        "Um professor divide a turma em pequenos grupos de discussão usando salas menores (breakout rooms).",
+        "Uma equipe é separada em grupos de trabalho simultâneos dentro de uma mesma videoconferência."
+      ],
+      "dica": "Breakout rooms = divisão da reunião em grupos/salas menores."
+    },
+    "lote": 1
+  },
+  {
+    "id": "oin-0242",
+    "tema": "inf-023",
+    "enunciado": "A gravação da sessão, citada no texto como recurso de videoconferência, permite:",
+    "alternativas": [
+      "Traduzir automaticamente a fala dos participantes para outro idioma",
+      "Registrar a reunião para consulta ou reprodução posterior",
+      "Eliminar a necessidade de um host administrar a sessão",
+      "Impedir que qualquer participante entre atrasado na reunião"
+    ],
+    "gabarito": "B",
+    "explicacao": {
+      "texto": "O texto cita a gravação da sessão entre os recursos adicionais oferecidos pelas ferramentas de videoconferência, permitindo o registro da reunião.",
+      "exemplos": [
+        "Uma reunião é gravada para que ausentes possam assistir posteriormente.",
+        "Uma empresa grava uma videoconferência para documentar as decisões tomadas."
+      ],
+      "dica": "Gravação = registro da sessão para consulta/reprodução posterior."
+    },
+    "lote": 1
+  },
+  {
+    "id": "oin-0243",
+    "tema": "inf-023",
+    "enunciado": "Segundo o texto, os participantes comuns de uma videoconferência, em comparação ao host, possuem:",
+    "alternativas": [
+      "Privilégios administrativos idênticos aos do host em qualquer situação",
+      "Acesso mais restrito às configurações administrativas da reunião",
+      "Controle total sobre a sala de espera dos demais convidados",
+      "Poder de encerrar a sessão para todos os demais participantes"
+    ],
+    "gabarito": "B",
+    "explicacao": {
+      "texto": "O texto afirma que os participantes comuns possuem acesso mais restrito às configurações da reunião, em comparação aos privilégios administrativos do host.",
+      "exemplos": [
+        "Um participante comum não consegue admitir outros convidados que estão na sala de espera.",
+        "Um integrante da reunião, sem privilégios de host, não pode encerrar a sessão para os demais."
+      ],
+      "dica": "Participante comum = acesso restrito; host = privilégios administrativos completos."
+    },
+    "lote": 1
+  },
+  {
+    "id": "oin-0244",
+    "tema": "inf-024",
+    "enunciado": "Segundo o texto, qual é a estrutura padrão de um endereço de e-mail?",
+    "alternativas": [
+      "usuário#domínio",
+      "domínio.usuário@servidor",
+      "usuário@domínio",
+      "domínio@usuário"
+    ],
+    "gabarito": "C",
+    "explicacao": {
+      "texto": "O texto afirma que o endereço de e-mail é estruturado no formato 'usuário@domínio'.",
+      "exemplos": [
+        "O endereço joao@gmail.com segue o formato usuário@domínio.",
+        "O endereço contato@prf.gov.br também segue essa mesma estrutura padrão."
+      ],
+      "dica": "Memorize a estrutura: usuário antes do @, domínio depois."
+    },
+    "lote": 1
+  },
+  {
+    "id": "oin-0245",
+    "tema": "inf-024",
+    "enunciado": "O que identifica a parte do endereço de e-mail anterior ao símbolo '@', segundo o texto?",
+    "alternativas": [
+      "O protocolo de transmissão utilizado pela mensagem",
+      "A data de criação da conta de e-mail do destinatário",
+      "A caixa postal individual do destinatário dentro do servidor",
+      "O servidor de e-mail responsável por hospedar a caixa postal"
+    ],
+    "gabarito": "C",
+    "explicacao": {
+      "texto": "O texto afirma que a parte anterior ao símbolo '@' identifica a caixa postal individual do destinatário dentro do servidor.",
+      "exemplos": [
+        "Em joao@gmail.com, 'joao' identifica a caixa postal individual do usuário.",
+        "Em contato@prf.gov.br, 'contato' identifica a caixa postal específica dentro do domínio."
+      ],
+      "dica": "Antes do @ = identificação da caixa postal individual (usuário)."
+    },
+    "lote": 1
+  },
+  {
+    "id": "oin-0246",
+    "tema": "inf-024",
+    "enunciado": "O que identifica a parte do endereço de e-mail posterior ao símbolo '@', segundo o texto?",
+    "alternativas": [
+      "A senha de acesso à conta de e-mail do usuário",
+      "O domínio do servidor de e-mail responsável por hospedar a caixa postal",
+      "O número de mensagens armazenadas na caixa postal",
+      "O nome completo do titular da conta de e-mail"
+    ],
+    "gabarito": "B",
+    "explicacao": {
+      "texto": "O texto afirma que a parte posterior ao símbolo '@' identifica o domínio do servidor de e-mail responsável por hospedar essa caixa postal, como gmail.com ou prf.gov.br.",
+      "exemplos": [
+        "Em joao@gmail.com, 'gmail.com' identifica o domínio do servidor que hospeda a caixa postal.",
+        "Em contato@prf.gov.br, 'prf.gov.br' identifica o domínio do servidor responsável pela hospedagem."
+      ],
+      "dica": "Depois do @ = domínio do servidor de hospedagem."
+    },
+    "lote": 1
+  },
+  {
+    "id": "oin-0247",
+    "tema": "inf-024",
+    "enunciado": "Segundo o texto, em quais duas partes principais uma mensagem de e-mail é estruturada?",
+    "alternativas": [
+      "Protocolo de envio e protocolo de recebimento",
+      "Assunto e anexo, exclusivamente",
+      "Remetente e destinatário, apenas",
+      "Cabeçalho (header) e corpo da mensagem (body)"
+    ],
+    "gabarito": "D",
+    "explicacao": {
+      "texto": "O texto afirma que uma mensagem de e-mail é estruturada em duas partes principais: o cabeçalho (header) e o corpo da mensagem (body).",
+      "exemplos": [
+        "O cabeçalho de um e-mail traz o remetente, os destinatários, o assunto e a data de envio.",
+        "O corpo da mensagem traz o texto escrito pelo remetente, podendo incluir arquivos anexados."
+      ],
+      "dica": "Duas partes principais: header (cabeçalho) e body (corpo)."
+    },
+    "lote": 1
+  },
+  {
+    "id": "oin-0248",
+    "tema": "inf-024",
+    "enunciado": "O que o cabeçalho (header) de uma mensagem de e-mail contém, segundo o texto?",
+    "alternativas": [
+      "Somente o endereço IP do dispositivo utilizado para enviar o e-mail",
+      "Exclusivamente o texto escrito pelo remetente da mensagem",
+      "Metadados como remetente, destinatários, assunto e data de envio",
+      "Apenas os arquivos anexados enviados junto com a mensagem"
+    ],
+    "gabarito": "C",
+    "explicacao": {
+      "texto": "O texto afirma que o cabeçalho (header) contém metadados como remetente, destinatários, assunto e data de envio.",
+      "exemplos": [
+        "O campo 'De:' no cabeçalho de um e-mail indica o remetente da mensagem.",
+        "O campo 'Assunto:' no cabeçalho resume o tema tratado no corpo do e-mail."
+      ],
+      "dica": "Cabeçalho = metadados (remetente, destinatários, assunto, data), não o conteúdo em si."
+    },
+    "lote": 1
+  },
+  {
+    "id": "oin-0249",
+    "tema": "inf-024",
+    "enunciado": "O que o corpo da mensagem (body) de um e-mail contém, segundo o texto?",
+    "alternativas": [
+      "O conteúdo textual propriamente dito, podendo ainda incluir arquivos anexados",
+      "Apenas os metadados de remetente e destinatário da mensagem",
+      "Exclusivamente informações sobre os servidores intermediários por onde a mensagem trafegou",
+      "Somente o endereço de e-mail do destinatário, sem qualquer outro conteúdo"
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "O texto afirma que o corpo da mensagem (body) contém o conteúdo textual propriamente dito, podendo ainda incluir arquivos anexados.",
+      "exemplos": [
+        "O texto digitado pelo remetente de um e-mail compõe o corpo da mensagem.",
+        "Um arquivo PDF anexado a um e-mail integra, juntamente com o texto, o corpo da mensagem."
+      ],
+      "dica": "Corpo (body) = conteúdo textual + possíveis anexos."
+    },
+    "lote": 1
+  },
+  {
+    "id": "oin-0250",
+    "tema": "inf-024",
+    "enunciado": "Quais informações adicionais o cabeçalho de um e-mail carrega, conforme o texto, relevantes para rastreabilidade e segurança?",
+    "alternativas": [
+      "Apenas o número de versão do cliente de e-mail utilizado para o envio",
+      "Unicamente o histórico de senhas anteriores utilizadas pelo remetente",
+      "Os servidores intermediários por onde a mensagem trafegou e informações de autenticação do remetente",
+      "Somente a lista de contatos salvos na agenda do remetente"
+    ],
+    "gabarito": "C",
+    "explicacao": {
+      "texto": "O texto afirma que o cabeçalho carrega informações adicionais relevantes para rastreabilidade e segurança, como os servidores intermediários por onde a mensagem trafegou e informações de autenticação do remetente.",
+      "exemplos": [
+        "Uma análise do cabeçalho revela os servidores por onde o e-mail passou até chegar ao destinatário.",
+        "Informações de autenticação no cabeçalho ajudam a verificar se o remetente é legítimo."
+      ],
+      "dica": "Cabeçalho oculto traz dados de rastreabilidade: servidores intermediários e autenticação do remetente."
+    },
+    "lote": 1
+  },
+  {
+    "id": "oin-0251",
+    "tema": "inf-024",
+    "enunciado": "Como é possível, segundo o texto, visualizar as informações completas do cabeçalho de um e-mail, normalmente ocultas na visualização padrão?",
+    "alternativas": [
+      "Exclusivamente reinstalando o aplicativo de e-mail no dispositivo",
+      "Apenas solicitando ao administrador do servidor de e-mail por escrito",
+      "Somente entrando em contato diretamente com o remetente da mensagem",
+      "Por meio de uma opção específica do cliente de e-mail, como 'mostrar original' ou 'exibir código-fonte da mensagem'"
+    ],
+    "gabarito": "D",
+    "explicacao": {
+      "texto": "O texto afirma que o cabeçalho pode ser exibido na maioria dos clientes de e-mail por meio de uma opção específica, como 'mostrar original' ou 'exibir código-fonte da mensagem'.",
+      "exemplos": [
+        "Um usuário do Gmail utiliza a opção 'mostrar original' para visualizar o cabeçalho completo de um e-mail recebido.",
+        "Um analista de segurança exibe o código-fonte de uma mensagem suspeita para investigar os servidores por onde ela trafegou."
+      ],
+      "dica": "Opções citadas: 'mostrar original' ou 'exibir código-fonte da mensagem'."
+    },
+    "lote": 1
+  },
+  {
+    "id": "oin-0252",
+    "tema": "inf-024",
+    "enunciado": "Segundo o texto, como se comporta o endereço de e-mail quanto à diferenciação entre maiúsculas e minúsculas?",
+    "alternativas": [
+      "Nem o domínio nem a parte do usuário jamais podem ser tecnicamente sensíveis a maiúsculas e minúsculas",
+      "O domínio não diferencia maiúsculas de minúsculas, e a parte do usuário, embora tecnicamente possa ser sensível, é tratada na prática pela maioria dos provedores como não sensível",
+      "Apenas a parte do usuário é insensível a maiúsculas e minúsculas, enquanto o domínio é sempre sensível",
+      "Tanto o domínio quanto a parte do usuário são sempre sensíveis a maiúsculas e minúsculas em qualquer provedor"
+    ],
+    "gabarito": "B",
+    "explicacao": {
+      "texto": "O texto afirma que o endereço de e-mail não diferencia maiúsculas de minúsculas na parte do domínio, mas a parte do usuário, embora tecnicamente possa ser sensível a caixa, é tratada na prática pela maioria dos provedores como não sensível a maiúsculas e minúsculas.",
+      "exemplos": [
+        "Os endereços Joao@Gmail.com e joao@gmail.com normalmente chegam à mesma caixa postal na prática.",
+        "Alterar apenas a caixa das letras no domínio de um e-mail não resulta em um domínio diferente."
+      ],
+      "dica": "Domínio nunca diferencia caixa; parte do usuário é tecnicamente sensível, mas tratada como insensível na prática."
+    },
+    "lote": 1
   }
 ]

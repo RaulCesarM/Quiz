@@ -1650,5 +1650,1181 @@
       "dica": "Desconfie de alternativas com termos como 'exclusivamente' ou 'sem qualquer atuação', pois tendem a negar a ampliação de competências descrita no texto-síntese."
     },
     "lote": 1
+  },
+  {
+    "id": "ohp-0079",
+    "tema": "hist-001",
+    "enunciado": "Segundo o texto, no começo do século XX, de que modal de transporte o Brasil ainda dependia quase exclusivamente para se deslocar?",
+    "alternativas": [
+      "Do transporte aéreo regional.",
+      "Das rodovias pavimentadas interligando estados.",
+      "Das hidrovias interligando as capitais.",
+      "Das ferrovias."
+    ],
+    "gabarito": "D",
+    "explicacao": {
+      "texto": "O texto afirma que o começo do século XX marca a chegada do automóvel ao Brasil, mas o país ainda dependia quase exclusivamente das ferrovias para se deslocar.",
+      "exemplos": [
+        "Isso explica por que, nesse período, ainda não havia uma rede nacional de estradas pensada para ligar estados inteiros.",
+        "A dependência das ferrovias é o pano de fundo que contextualiza a posterior chegada do automóvel e a necessidade de regulamentação das estradas."
+      ],
+      "dica": "Associe 'começo do século XX' a 'ferrovias' e 'chegada do automóvel' como o fato novo que altera esse cenário."
+    },
+    "lote": 1
+  },
+  {
+    "id": "ohp-0080",
+    "tema": "hist-001",
+    "enunciado": "De acordo com o texto, como eram as primeiras rodovias brasileiras nesse período inicial?",
+    "alternativas": [
+      "Restritas ao uso exclusivo de veículos oficiais do governo.",
+      "Construídas majoritariamente com recursos estrangeiros desde a sua origem.",
+      "Precárias, de terra, servindo sobretudo o tráfego local.",
+      "Pavimentadas e já integradas em uma rede nacional."
+    ],
+    "gabarito": "C",
+    "explicacao": {
+      "texto": "O texto descreve que as primeiras rodovias eram precárias, de terra, e serviam sobretudo o tráfego local, não havendo ainda uma rede nacional de estradas pensada para ligar estados inteiros.",
+      "exemplos": [
+        "A precariedade das vias é apresentada como justificativa para a posterior regulamentação estatal da circulação de automóveis.",
+        "A ausência de uma rede nacional reforça o caráter ainda local e fragmentado do sistema viário da época."
+      ],
+      "dica": "O texto usa os termos 'precárias' e 'de terra' para qualificar as primeiras rodovias."
+    },
+    "lote": 1
+  },
+  {
+    "id": "ohp-0081",
+    "tema": "hist-001",
+    "enunciado": "Segundo o texto, o que o automóvel passou a representar no início do século XX?",
+    "alternativas": [
+      "Uma ameaça considerada irrelevante pelo poder público.",
+      "Um meio de transporte restrito apenas ao uso militar.",
+      "Um retrocesso em relação ao transporte ferroviário já consolidado.",
+      "Um símbolo de modernização e de integração territorial."
+    ],
+    "gabarito": "D",
+    "explicacao": {
+      "texto": "O texto afirma que o automóvel passou a representar um símbolo de modernização e de integração territorial, o que pressionou o poder público a regulamentar sua circulação.",
+      "exemplos": [
+        "Essa pressão levou ao planejamento de estradas de rodagem, movimento conhecido como rodoviarismo.",
+        "A associação do automóvel à modernização ajuda a explicar o empenho político posterior em abrir e regulamentar estradas."
+      ],
+      "dica": "Relacione 'símbolo de modernização e integração territorial' diretamente ao automóvel, não às ferrovias."
+    },
+    "lote": 1
+  },
+  {
+    "id": "ohp-0082",
+    "tema": "hist-001",
+    "enunciado": "Como o texto denomina o movimento de expansão do automóvel que pressionou o poder público a planejar estradas de rodagem?",
+    "alternativas": [
+      "Automobilismo de Estado.",
+      "Integracionismo viário.",
+      "Rodoviarismo.",
+      "Estradismo nacional."
+    ],
+    "gabarito": "C",
+    "explicacao": {
+      "texto": "O texto afirma que o automóvel pressionou o poder público a regulamentar sua circulação e a planejar estradas de rodagem, movimento que ficou conhecido como rodoviarismo.",
+      "exemplos": [
+        "O rodoviarismo é apresentado como o cenário que antecede a necessidade de normas de trânsito.",
+        "Esse movimento também antecede, segundo o texto, a criação de um órgão federal de fiscalização das estradas."
+      ],
+      "dica": "O nome do movimento é dado explicitamente no texto: 'rodoviarismo'."
+    },
+    "lote": 1
+  },
+  {
+    "id": "ohp-0083",
+    "tema": "hist-001",
+    "enunciado": "De acordo com o texto, a pressão para que o poder público regulamentasse a circulação de automóveis decorreu de quê?",
+    "alternativas": [
+      "De uma exigência formal feita pelas empresas ferroviárias.",
+      "De um acordo internacional assinado ainda no século XIX.",
+      "Da escassez de combustível enfrentada no período.",
+      "Do próprio crescimento do automóvel como símbolo de modernização e integração territorial."
+    ],
+    "gabarito": "D",
+    "explicacao": {
+      "texto": "O texto indica que o automóvel passou a representar um símbolo de modernização e de integração territorial, e isso pressionou o poder público a regulamentar sua circulação e a planejar estradas de rodagem.",
+      "exemplos": [
+        "A pressão descrita é de natureza política e social, ligada ao próprio significado atribuído ao automóvel.",
+        "Não há no texto menção a exigências de empresas ferroviárias, acordos internacionais ou escassez de combustível como causas dessa pressão."
+      ],
+      "dica": "A causa da pressão está no próprio significado que o automóvel passou a ter, não em fatores externos não mencionados."
+    },
+    "lote": 1
+  },
+  {
+    "id": "ohp-0084",
+    "tema": "hist-001",
+    "enunciado": "Segundo o texto, a criação de normas de trânsito e, depois, de um órgão federal de fiscalização das estradas foi:",
+    "alternativas": [
+      "Um projeto que antecedeu a chegada do automóvel ao Brasil.",
+      "Uma exigência imposta por organismos internacionais de trânsito.",
+      "Uma medida tomada independentemente do crescimento do uso do automóvel.",
+      "Uma consequência posterior do cenário de expansão do automóvel e de precariedade das vias."
+    ],
+    "gabarito": "D",
+    "explicacao": {
+      "texto": "O texto afirma que é esse cenário de expansão do automóvel e de precariedade das vias que antecede e explica a necessidade, nas décadas seguintes, de criar normas de trânsito e, depois, um órgão federal de fiscalização das estradas.",
+      "exemplos": [
+        "Ou seja, primeiro vem a expansão do automóvel e a precariedade das vias, e só depois surgem as normas e o órgão de fiscalização.",
+        "Essa ordem cronológica relaciona o rodoviarismo diretamente à origem das normas de trânsito federais."
+      ],
+      "dica": "Atente à ordem cronológica indicada pelo texto: expansão do automóvel e precariedade das vias vêm antes das normas e do órgão federal."
+    },
+    "lote": 1
+  },
+  {
+    "id": "ohp-0085",
+    "tema": "hist-001",
+    "enunciado": "Com base no texto, é correto afirmar que, no começo do século XX, o Brasil:",
+    "alternativas": [
+      "Havia abandonado totalmente o uso das ferrovias em favor do automóvel.",
+      "Já contava com uma malha rodoviária nacional plenamente consolidada.",
+      "Ainda não possuía uma rede nacional de estradas pensada para ligar estados inteiros.",
+      "Priorizava o transporte aéreo como alternativa às ferrovias."
+    ],
+    "gabarito": "C",
+    "explicacao": {
+      "texto": "O texto afirma explicitamente que não havia ainda uma rede nacional de estradas pensada para ligar estados inteiros, servindo as rodovias existentes sobretudo ao tráfego local.",
+      "exemplos": [
+        "Essa ausência de rede nacional é um dos elementos que caracteriza o cenário inicial descrito no texto.",
+        "É esse cenário, somado à chegada do automóvel, que explica a posterior pressão por regulamentação e planejamento de estradas."
+      ],
+      "dica": "Busque no texto a frase sobre a ausência de uma 'rede nacional de estradas' para ligar estados inteiros."
+    },
+    "lote": 1
+  },
+  {
+    "id": "ohp-0086",
+    "tema": "hist-002",
+    "enunciado": "Segundo o texto, em que ano foi aprovado o regulamento federal para autorizar e disciplinar o transporte de passageiros e mercadorias por automóveis entre dois ou mais estados?",
+    "alternativas": [
+      "1920.",
+      "1935.",
+      "1910.",
+      "1928."
+    ],
+    "gabarito": "C",
+    "explicacao": {
+      "texto": "O texto afirma que, em 1910, foi aprovado um regulamento para autorizar e disciplinar o serviço de transporte de passageiros e mercadorias por automóveis ligando dois ou mais estados.",
+      "exemplos": [
+        "Esse regulamento de 1910 é descrito como uma das primeiras normas federais a tratar do veículo automotor como meio de transporte entre regiões.",
+        "O texto situa esse marco antes da organização da inspetoria de veículos do Distrito Federal, ocorrida no início dos anos 1920."
+      ],
+      "dica": "O ano de 1910 é citado no texto junto à expressão 'ligando dois ou mais estados'."
+    },
+    "lote": 1
+  },
+  {
+    "id": "ohp-0087",
+    "tema": "hist-002",
+    "enunciado": "De acordo com o texto, o regulamento de 1910 tratava de qual tipo de serviço prestado por automóveis?",
+    "alternativas": [
+      "Transporte de passageiros e mercadorias ligando dois ou mais estados.",
+      "Emissão de carteiras de habilitação em todo o território nacional.",
+      "Fiscalização exclusiva do tráfego urbano no Distrito Federal.",
+      "Construção de estradas de rodagem financiadas pela União."
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "O texto indica que, em 1910, foi aprovado um regulamento para autorizar e disciplinar o serviço de transporte de passageiros e mercadorias por automóveis ligando dois ou mais estados.",
+      "exemplos": [
+        "Esse regulamento é descrito como uma das primeiras normas federais a tratar do veículo automotor como meio de transporte entre regiões.",
+        "O texto não atribui a esse regulamento funções de fiscalização urbana, emissão de habilitação ou construção de estradas."
+      ],
+      "dica": "Foque no objeto do regulamento de 1910: autorizar e disciplinar o transporte entre estados."
+    },
+    "lote": 1
+  },
+  {
+    "id": "ohp-0088",
+    "tema": "hist-002",
+    "enunciado": "Segundo o texto, qual órgão foi organizado no Distrito Federal no início dos anos 1920 para fiscalizar e inspecionar o tráfego?",
+    "alternativas": [
+      "A Polícia Rodoviária Federal.",
+      "Um departamento nacional de trânsito.",
+      "Uma inspetoria de veículos.",
+      "A Polícia das Estradas."
+    ],
+    "gabarito": "C",
+    "explicacao": {
+      "texto": "O texto afirma que, no início dos anos 1920, o Distrito Federal organizou uma inspetoria de veículos encarregada de fiscalizar e inspecionar o tráfego.",
+      "exemplos": [
+        "Essa inspetoria tinha atribuições de multar, apreender veículos e exigir documentação dos condutores.",
+        "O texto descreve essa inspetoria como um esboço, em escala local, do que décadas depois se tornaria a fiscalização rodoviária federal."
+      ],
+      "dica": "O nome do órgão citado é 'inspetoria de veículos', organizada no Distrito Federal."
+    },
+    "lote": 1
+  },
+  {
+    "id": "ohp-0089",
+    "tema": "hist-002",
+    "enunciado": "De acordo com o texto, quais eram as atribuições da inspetoria de veículos organizada no Distrito Federal no início dos anos 1920?",
+    "alternativas": [
+      "Emitir decretos sobre circulação internacional de automóveis.",
+      "Construir e pavimentar as rodovias federais.",
+      "Nomear os primeiros patrulheiros rodoviários federais.",
+      "Multar, apreender veículos e exigir documentação dos condutores."
+    ],
+    "gabarito": "D",
+    "explicacao": {
+      "texto": "O texto afirma que a inspetoria de veículos tinha atribuições de multar, apreender veículos e exigir documentação dos condutores.",
+      "exemplos": [
+        "Essas atribuições de fiscalização e inspeção do tráfego são descritas como um esboço local do que mais tarde se tornaria a fiscalização rodoviária federal.",
+        "O texto não menciona que essa inspetoria tivesse funções de construção de rodovias ou de edição de decretos federais."
+      ],
+      "dica": "As atribuições da inspetoria envolvem multar, apreender e exigir documentação — não construir estradas ou editar decretos."
+    },
+    "lote": 1
+  },
+  {
+    "id": "ohp-0090",
+    "tema": "hist-002",
+    "enunciado": "Segundo o texto, a atuação da inspetoria de veículos do Distrito Federal, na década de 1920, é descrita como:",
+    "alternativas": [
+      "Uma continuidade direta do regulamento de 1910 sobre transporte interestadual.",
+      "Uma iniciativa sem qualquer relação com a futura fiscalização rodoviária federal.",
+      "A própria fundação definitiva da Polícia Rodoviária Federal.",
+      "Um esboço, em escala local, do que décadas depois se tornaria a fiscalização rodoviária federal."
+    ],
+    "gabarito": "D",
+    "explicacao": {
+      "texto": "O texto afirma que a inspetoria de veículos representa um esboço, em escala local, do que décadas depois se tornaria a fiscalização rodoviária federal.",
+      "exemplos": [
+        "Essa caracterização sugere continuidade histórica entre iniciativas locais e a futura estrutura federal, sem confundir os dois momentos.",
+        "O texto trata a inspetoria como precedente, não como a própria fundação da futura PRF."
+      ],
+      "dica": "Atenção à expressão 'esboço, em escala local' usada pelo texto para qualificar a inspetoria."
+    },
+    "lote": 1
+  },
+  {
+    "id": "ohp-0091",
+    "tema": "hist-002",
+    "enunciado": "Com base no texto, o que as normas isoladas anteriores a 1928 demonstram sobre a atuação do Estado?",
+    "alternativas": [
+      "Que a regulamentação do automóvel surgiu primeiro em nível internacional.",
+      "Que o Estado só passou a se interessar pelo automóvel após 1928.",
+      "Que o Estado já reconhecia a necessidade de regular o automóvel bem antes de 1928.",
+      "Que inexistia qualquer regulamentação federal sobre veículos antes de 1928."
+    ],
+    "gabarito": "C",
+    "explicacao": {
+      "texto": "O texto conclui que essas normas isoladas mostram que, mesmo sem um órgão nacional de trânsito, o Estado já reconhecia a necessidade de regular o automóvel bem antes de 1928.",
+      "exemplos": [
+        "O regulamento federal de 1910 e a inspetoria de veículos do Distrito Federal, no início dos anos 1920, são apresentados como exemplos dessas normas isoladas.",
+        "Essas iniciativas são descritas como anteriores à existência de um órgão nacional de trânsito."
+      ],
+      "dica": "A conclusão do texto é que o reconhecimento estatal da necessidade de regulação é anterior a 1928."
+    },
+    "lote": 1
+  },
+  {
+    "id": "ohp-0092",
+    "tema": "hist-002",
+    "enunciado": "Segundo o texto, antes de existir qualquer polícia especializada em estradas, a situação da regulação federal sobre automóveis era de:",
+    "alternativas": [
+      "Regulação plena e centralizada em um único órgão nacional.",
+      "Delegação integral da regulação aos governos estaduais.",
+      "Ausência total de qualquer regulação, mesmo pontual.",
+      "Regulação pontual, por meio de normas isoladas, sem um órgão nacional de trânsito."
+    ],
+    "gabarito": "D",
+    "explicacao": {
+      "texto": "O texto afirma que, antes de existir qualquer polícia especializada em estradas, o poder público federal já regulava pontualmente a circulação de automóveis, ainda que sem um órgão nacional de trânsito.",
+      "exemplos": [
+        "O regulamento de 1910 sobre transporte interestadual e a inspetoria de veículos do Distrito Federal ilustram essa regulação pontual e isolada.",
+        "O texto destaca que essas normas eram isoladas, não configurando ainda uma estrutura nacional de trânsito."
+      ],
+      "dica": "O termo-chave do texto é 'regulava pontualmente', o que indica ausência de um órgão nacional, mas não ausência de regulação."
+    },
+    "lote": 1
+  },
+  {
+    "id": "ohp-0093",
+    "tema": "hist-003",
+    "enunciado": "Segundo o texto, qual lema estava associado à Presidência de Washington Luís?",
+    "alternativas": [
+      "\"Governar é abrir estradas\".",
+      "\"Ordem e progresso nas rodovias\".",
+      "\"Integrar para não entregar\".",
+      "\"Rodoviarismo para todos\"."
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "O texto afirma que Washington Luís assumiu a Presidência com o lema \"governar é abrir estradas\" e fez da construção e regulamentação rodoviária uma marca de seu governo.",
+      "exemplos": [
+        "Esse lema é apresentado como a síntese da política rodoviária do seu governo.",
+        "A associação do lema à abertura de estradas reforça o caráter central do tema rodoviário nesse período."
+      ],
+      "dica": "O lema citado literalmente no texto é 'governar é abrir estradas'."
+    },
+    "lote": 1
+  },
+  {
+    "id": "ohp-0094",
+    "tema": "hist-003",
+    "enunciado": "De acordo com o texto, o que o governo de Washington Luís fez da construção e regulamentação rodoviária?",
+    "alternativas": [
+      "Um tema evitado por falta de interesse popular.",
+      "Uma marca de seu governo.",
+      "Uma atribuição exclusiva dos governos estaduais.",
+      "Uma política secundária, sem relevância prática."
+    ],
+    "gabarito": "B",
+    "explicacao": {
+      "texto": "O texto afirma que Washington Luís fez da construção e regulamentação rodoviária uma marca de seu governo.",
+      "exemplos": [
+        "Essa marca se relaciona ao crescimento do uso do automóvel e à ausência de uma rede viária organizada no período.",
+        "O texto trata a abertura e manutenção de estradas como política de integração nacional, não como obra pública isolada."
+      ],
+      "dica": "Relacione 'marca de seu governo' à construção e regulamentação rodoviária, tema central do parágrafo."
+    },
+    "lote": 1
+  },
+  {
+    "id": "ohp-0095",
+    "tema": "hist-003",
+    "enunciado": "Segundo o texto, como o governo de Washington Luís tratou a abertura e manutenção de estradas de rodagem?",
+    "alternativas": [
+      "Como responsabilidade exclusiva da iniciativa privada.",
+      "Como pauta restrita aos estados do Sudeste.",
+      "Como tema de menor prioridade frente às ferrovias.",
+      "Como política de integração nacional, e não apenas como obra pública isolada."
+    ],
+    "gabarito": "D",
+    "explicacao": {
+      "texto": "O texto afirma que o governo tratou a abertura e manutenção de estradas de rodagem como política de integração nacional, e não apenas como obra pública isolada.",
+      "exemplos": [
+        "Esse tratamento reflete a percepção do automóvel como central ao projeto de desenvolvimento do país.",
+        "É nesse ambiente político que, segundo o texto, surge a primeira norma federal mais abrangente sobre circulação e policiamento das estradas."
+      ],
+      "dica": "O texto contrapõe 'política de integração nacional' a 'obra pública isolada' — a primeira é a correta."
+    },
+    "lote": 1
+  },
+  {
+    "id": "ohp-0096",
+    "tema": "hist-003",
+    "enunciado": "De acordo com o texto, o que motivou o tratamento das estradas de rodagem como política de integração nacional no governo de Washington Luís?",
+    "alternativas": [
+      "A pressão de organismos internacionais de financiamento.",
+      "Um acordo bilateral com países vizinhos sobre fronteiras rodoviárias.",
+      "O crescimento do uso do automóvel e a ausência de uma rede viária organizada.",
+      "A necessidade de substituir integralmente as ferrovias já existentes."
+    ],
+    "gabarito": "C",
+    "explicacao": {
+      "texto": "O texto afirma que, diante do crescimento do uso do automóvel e da ausência de uma rede viária organizada, o governo de Washington Luís tratou a abertura e manutenção de estradas como política de integração nacional.",
+      "exemplos": [
+        "Esses dois fatores — crescimento do automóvel e ausência de rede viária organizada — são apresentados como a justificativa direta dessa política.",
+        "Não há no texto menção a organismos internacionais, substituição das ferrovias ou acordos bilaterais como causas dessa política."
+      ],
+      "dica": "Busque no texto os dois fatores citados antes da expressão 'tratou a abertura e manutenção de estradas'."
+    },
+    "lote": 1
+  },
+  {
+    "id": "ohp-0097",
+    "tema": "hist-003",
+    "enunciado": "Segundo o texto, qual foi o papel do automóvel no projeto de desenvolvimento do país durante o governo de Washington Luís?",
+    "alternativas": [
+      "Ser utilizado apenas em caráter experimental e restrito.",
+      "Permanecer irrelevante frente às ferrovias.",
+      "Ser tratado como ameaça ao desenvolvimento nacional.",
+      "Ocupar um lugar central nesse projeto de desenvolvimento."
+    ],
+    "gabarito": "D",
+    "explicacao": {
+      "texto": "O texto afirma que o ambiente político desse governo era voltado a dar ao automóvel um lugar central no projeto de desenvolvimento do país.",
+      "exemplos": [
+        "Esse ambiente político é descrito como o que preparou o terreno para a criação da instituição que hoje é a PRF.",
+        "A centralidade do automóvel se conecta diretamente ao lema 'governar é abrir estradas'."
+      ],
+      "dica": "O texto usa a expressão 'lugar central no projeto de desenvolvimento do país' para o automóvel."
+    },
+    "lote": 1
+  },
+  {
+    "id": "ohp-0098",
+    "tema": "hist-003",
+    "enunciado": "De acordo com o texto, o que surgiu nesse ambiente político voltado à centralidade do automóvel no governo de Washington Luís?",
+    "alternativas": [
+      "A primeira norma federal mais abrangente sobre circulação e policiamento das estradas.",
+      "A primeira rodovia pavimentada ligando todos os estados.",
+      "O primeiro código de trânsito municipal do Distrito Federal.",
+      "A primeira carteira nacional de habilitação."
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "O texto afirma que, nesse ambiente político, surgiu a primeira norma federal mais abrangente sobre circulação e policiamento das estradas, preparando o terreno para a criação da instituição que hoje é a PRF.",
+      "exemplos": [
+        "Essa norma federal é apresentada como o passo imediatamente anterior à criação da instituição precursora da PRF.",
+        "O texto situa esse surgimento ainda no mesmo governo de Washington Luís."
+      ],
+      "dica": "O elemento citado no texto é uma 'norma federal mais abrangente sobre circulação e policiamento das estradas'."
+    },
+    "lote": 1
+  },
+  {
+    "id": "ohp-0099",
+    "tema": "hist-003",
+    "enunciado": "Segundo o texto, a criação da instituição que hoje é a PRF ocorreu:",
+    "alternativas": [
+      "Ainda no governo de Washington Luís, após o surgimento da primeira norma federal abrangente sobre as estradas.",
+      "Antes mesmo da adoção do lema \"governar é abrir estradas\".",
+      "Independentemente do contexto político desse governo.",
+      "Apenas após o fim do governo de Washington Luís."
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "O texto afirma que a norma federal abrangente sobre circulação e policiamento das estradas foi preparando o terreno para a criação, ainda no mesmo governo, da instituição que hoje é a PRF.",
+      "exemplos": [
+        "Isso indica uma sequência: lema de governo, política de integração via estradas, norma federal abrangente e, por fim, a criação da instituição precursora.",
+        "O texto situa todo esse processo dentro do mesmo governo de Washington Luís."
+      ],
+      "dica": "Preste atenção à expressão 'ainda no mesmo governo' usada pelo texto para situar a criação da instituição."
+    },
+    "lote": 1
+  },
+  {
+    "id": "ohp-0100",
+    "tema": "hist-004",
+    "enunciado": "Segundo o texto, qual é o marco oficial de criação da futura Polícia Rodoviária Federal?",
+    "alternativas": [
+      "O Decreto nº 18.323, de 24 de julho de 1928.",
+      "A criação da inspetoria de veículos do Distrito Federal.",
+      "A Lei federal de 1910 sobre transporte interestadual.",
+      "O Decreto nº 18.323, de 23 de julho de 1935."
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "O texto afirma que o marco oficial de criação da futura Polícia Rodoviária Federal é o Decreto nº 18.323, de 24 de julho de 1928, assinado pelo presidente Washington Luís.",
+      "exemplos": [
+        "Esse decreto aprovou o regulamento para a circulação internacional de automóveis no território brasileiro.",
+        "O mesmo decreto tratou da sinalização, da segurança do trânsito e da fiscalização das estradas de rodagem."
+      ],
+      "dica": "Memorize o número e a data exatos: Decreto nº 18.323, de 24 de julho de 1928."
+    },
+    "lote": 1
+  },
+  {
+    "id": "ohp-0101",
+    "tema": "hist-004",
+    "enunciado": "De acordo com o texto, quem assinou o Decreto nº 18.323, de 24 de julho de 1928?",
+    "alternativas": [
+      "O primeiro patrulheiro rodoviário federal, Antônio Félix Filho.",
+      "Um ministro responsável pela pasta de transportes.",
+      "O chefe da inspetoria de veículos do Distrito Federal.",
+      "O presidente Washington Luís."
+    ],
+    "gabarito": "D",
+    "explicacao": {
+      "texto": "O texto afirma expressamente que o Decreto nº 18.323, de 24 de julho de 1928, foi assinado pelo presidente Washington Luís.",
+      "exemplos": [
+        "Esse mesmo decreto aprovou o regulamento para a circulação internacional de automóveis no território brasileiro.",
+        "O decreto também tratou da sinalização, da segurança do trânsito e da fiscalização das estradas de rodagem."
+      ],
+      "dica": "O texto atribui a assinatura do decreto diretamente ao presidente Washington Luís."
+    },
+    "lote": 1
+  },
+  {
+    "id": "ohp-0102",
+    "tema": "hist-004",
+    "enunciado": "Segundo o texto, além de aprovar o regulamento para a circulação internacional de automóveis, de que outros temas tratou o Decreto nº 18.323?",
+    "alternativas": [
+      "Instituição de pedágios em todas as rodovias federais.",
+      "Regulamentação do transporte ferroviário de passageiros.",
+      "Sinalização, segurança do trânsito e fiscalização das estradas de rodagem.",
+      "Criação de carreira policial estruturada e abrangência nacional imediata."
+    ],
+    "gabarito": "C",
+    "explicacao": {
+      "texto": "O texto afirma que o decreto aprovou o regulamento para a circulação internacional de automóveis e, junto com isso, tratou da sinalização, da segurança do trânsito e da fiscalização das estradas de rodagem.",
+      "exemplos": [
+        "Esse conjunto de disposições criou a base para um serviço de policiamento rodoviário.",
+        "O texto esclarece que a instituição criada ainda não tinha estrutura de carreira nem abrangência nacional nesse momento."
+      ],
+      "dica": "O decreto tratou de sinalização, segurança e fiscalização — não de carreira estruturada, pedágios ou ferrovias."
+    },
+    "lote": 1
+  },
+  {
+    "id": "ohp-0103",
+    "tema": "hist-004",
+    "enunciado": "De acordo com o texto, com que nome a instituição precursora da PRF nasceu em 1928?",
+    "alternativas": [
+      "\"Inspetoria Geral de Tráfego\".",
+      "\"Polícia das Estradas\".",
+      "\"Polícia Rodoviária Federal\".",
+      "\"Departamento Nacional de Estradas\"."
+    ],
+    "gabarito": "B",
+    "explicacao": {
+      "texto": "O texto afirma que a instituição nasceu com o nome de \"Polícia das Estradas\", ainda sem a estrutura de carreira e a abrangência nacional que teria mais tarde.",
+      "exemplos": [
+        "Apesar do nome inicial diferente, o texto já atribui a essa instituição a missão que viria a caracterizá-la: garantir segurança e ordem na circulação pelas estradas do país.",
+        "A denominação \"Polícia Rodoviária Federal\" corresponde a uma fase posterior, não ao nome de nascimento da instituição."
+      ],
+      "dica": "O nome original, segundo o texto, é 'Polícia das Estradas', diferente do nome atual da instituição."
+    },
+    "lote": 1
+  },
+  {
+    "id": "ohp-0104",
+    "tema": "hist-004",
+    "enunciado": "Segundo o texto, a instituição nascida em 1928 já possuía, desde o início, estrutura de carreira e abrangência nacional?",
+    "alternativas": [
+      "Sim, desde a sua criação possuía estrutura de carreira plenamente organizada.",
+      "Não há qualquer menção no texto sobre esse aspecto da instituição.",
+      "Não; ela nasceu sem essa estrutura de carreira e sem a abrangência nacional que teria mais tarde.",
+      "Sim, mas apenas a abrangência nacional, sem estrutura de carreira."
+    ],
+    "gabarito": "C",
+    "explicacao": {
+      "texto": "O texto afirma que a instituição nasceu com o nome de \"Polícia das Estradas\", ainda sem a estrutura de carreira e a abrangência nacional que teria mais tarde.",
+      "exemplos": [
+        "Apesar dessa limitação inicial, já contava com a missão que viria a caracterizá-la: garantir segurança e ordem na circulação pelas estradas do país.",
+        "A estrutura de carreira e a abrangência nacional, segundo o texto, seriam conquistas de um momento posterior."
+      ],
+      "dica": "O texto é explícito ao dizer 'ainda sem a estrutura de carreira e a abrangência nacional que teria mais tarde'."
+    },
+    "lote": 1
+  },
+  {
+    "id": "ohp-0105",
+    "tema": "hist-004",
+    "enunciado": "De acordo com o texto, qual missão já caracterizava a instituição desde a sua criação em 1928?",
+    "alternativas": [
+      "Fiscalizar exclusivamente o transporte ferroviário de cargas.",
+      "Emitir licenciamento anual de todos os automóveis do país.",
+      "Arrecadar tributos sobre a circulação internacional de veículos.",
+      "Garantir segurança e ordem na circulação pelas estradas do país."
+    ],
+    "gabarito": "D",
+    "explicacao": {
+      "texto": "O texto afirma que, mesmo sem a estrutura de carreira e a abrangência nacional que teria mais tarde, a instituição já nasceu com a missão que viria a caracterizá-la: garantir segurança e ordem na circulação pelas estradas do país.",
+      "exemplos": [
+        "Essa missão se conecta diretamente ao conteúdo do Decreto nº 18.323, que tratou da sinalização, da segurança do trânsito e da fiscalização das estradas de rodagem.",
+        "A missão descrita não inclui arrecadação tributária, licenciamento de veículos ou fiscalização ferroviária."
+      ],
+      "dica": "A missão citada pelo texto é 'garantir segurança e ordem na circulação pelas estradas do país'."
+    },
+    "lote": 1
+  },
+  {
+    "id": "ohp-0106",
+    "tema": "hist-004",
+    "enunciado": "Segundo o texto, o regulamento aprovado pelo Decreto nº 18.323 tratava da circulação de automóveis em qual âmbito?",
+    "alternativas": [
+      "Circulação exclusivamente urbana no Distrito Federal.",
+      "Circulação de veículos oficiais do governo federal.",
+      "Circulação internacional de automóveis no território brasileiro.",
+      "Circulação restrita ao transporte de cargas entre fazendas."
+    ],
+    "gabarito": "C",
+    "explicacao": {
+      "texto": "O texto afirma que o decreto aprovou o regulamento para a circulação internacional de automóveis no território brasileiro.",
+      "exemplos": [
+        "Esse regulamento, junto com as disposições sobre sinalização, segurança e fiscalização, criou a base para um serviço de policiamento rodoviário.",
+        "O texto não restringe esse regulamento à circulação urbana, ao transporte de cargas ou a veículos oficiais."
+      ],
+      "dica": "O termo exato do texto é 'circulação internacional de automóveis no território brasileiro'."
+    },
+    "lote": 1
+  },
+  {
+    "id": "ohp-0107",
+    "tema": "hist-005",
+    "enunciado": "Segundo o texto, qual era a missão da Polícia das Estradas em comparação com a da PRF atual?",
+    "alternativas": [
+      "Inexistente, pois a instituição ainda não tinha missão definida.",
+      "Idêntica à da PRF atual em escopo e estrutura.",
+      "Bem mais modesta do que a da PRF atual.",
+      "Mais ampla do que a da PRF atual, por abranger todo o território."
+    ],
+    "gabarito": "C",
+    "explicacao": {
+      "texto": "O texto afirma que, sob o nome de Polícia das Estradas, a instituição criada em 1928 tinha uma missão bem mais modesta do que a da PRF atual.",
+      "exemplos": [
+        "Essa missão consistia em fiscalizar o cumprimento do regulamento de trânsito nas poucas estradas então abertas à circulação.",
+        "Também incluía orientar motoristas e aplicar penalidades a quem descumprisse as normas de segurança e sinalização."
+      ],
+      "dica": "O texto usa explicitamente a expressão 'missão bem mais modesta' ao comparar com a PRF atual."
+    },
+    "lote": 1
+  },
+  {
+    "id": "ohp-0108",
+    "tema": "hist-005",
+    "enunciado": "De acordo com o texto, quais eram as atribuições da Polícia das Estradas em seu período inicial?",
+    "alternativas": [
+      "Fiscalizar o cumprimento do regulamento de trânsito, orientar motoristas e aplicar penalidades.",
+      "Construir novas rodovias em todo o território nacional.",
+      "Administrar o licenciamento internacional de veículos automotores.",
+      "Coordenar o transporte ferroviário de passageiros e cargas."
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "O texto afirma que a missão da Polícia das Estradas era fiscalizar o cumprimento do regulamento de trânsito nas poucas estradas então abertas à circulação, orientar motoristas e aplicar penalidades a quem descumprisse as normas de segurança e sinalização.",
+      "exemplos": [
+        "Essas atribuições eram exercidas em um contexto de poucas estradas abertas à circulação.",
+        "O texto não atribui à Polícia das Estradas funções de construção viária, licenciamento internacional ou coordenação ferroviária."
+      ],
+      "dica": "As atribuições descritas são fiscalizar, orientar e penalizar — não construir estradas."
+    },
+    "lote": 1
+  },
+  {
+    "id": "ohp-0109",
+    "tema": "hist-005",
+    "enunciado": "Segundo o texto, havia, no período inicial da Polícia das Estradas, uma carreira policial estruturada e presença em todo o território nacional?",
+    "alternativas": [
+      "Sim, mas apenas a presença nacional, sem carreira estruturada.",
+      "Não; ainda não havia carreira policial estruturada nem presença em todo o território nacional.",
+      "O texto não aborda esse aspecto da instituição.",
+      "Sim, já havia carreira plenamente estruturada e presença nacional."
+    ],
+    "gabarito": "B",
+    "explicacao": {
+      "texto": "O texto afirma que não havia ainda uma carreira policial estruturada nem presença em todo o território nacional, concentrando-se a atuação nas rodovias de maior movimento.",
+      "exemplos": [
+        "Essa atuação concentrada se dava sobretudo na região Sudeste, onde o tráfego de automóveis já era mais intenso.",
+        "Esse período inicial é descrito como mais de organização e afirmação da própria existência do órgão do que de grande capilaridade."
+      ],
+      "dica": "O texto nega explicitamente a existência de carreira estruturada e de presença nacional nesse período."
+    },
+    "lote": 1
+  },
+  {
+    "id": "ohp-0110",
+    "tema": "hist-005",
+    "enunciado": "De acordo com o texto, em qual região a atuação da Polícia das Estradas se concentrava inicialmente?",
+    "alternativas": [
+      "Na região Sudeste, onde o tráfego de automóveis já era mais intenso.",
+      "Na região Sul, por fronteira com países vizinhos.",
+      "Na região Norte, devido à extensão das rodovias federais.",
+      "Na região Nordeste, por concentrar as capitais mais populosas."
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "O texto afirma que a atuação da Polícia das Estradas se concentrava nas rodovias de maior movimento, sobretudo na região Sudeste, onde o tráfego de automóveis já era mais intenso.",
+      "exemplos": [
+        "Essa concentração regional reflete a limitação de recursos e a ausência de presença em todo o território nacional nesse período inicial.",
+        "O texto associa essa concentração ao maior tráfego de automóveis já existente nessa região."
+      ],
+      "dica": "A região citada explicitamente pelo texto é a região Sudeste."
+    },
+    "lote": 1
+  },
+  {
+    "id": "ohp-0111",
+    "tema": "hist-005",
+    "enunciado": "Segundo o texto, como pode ser caracterizado o período inicial da Polícia das Estradas?",
+    "alternativas": [
+      "Mais de organização e afirmação da própria existência do órgão do que de grande capilaridade.",
+      "De plena consolidação nacional e expansão imediata da capilaridade.",
+      "De desmobilização gradual até a sua extinção.",
+      "De total ausência de qualquer atuação prática."
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "O texto afirma que esse período inicial é mais de organização e afirmação da própria existência do órgão do que de grande capilaridade.",
+      "exemplos": [
+        "Isso se relaciona à concentração da atuação nas rodovias de maior movimento, sobretudo na região Sudeste.",
+        "Essa caracterização reforça o caráter ainda incipiente da instituição nesse momento, sem presença em todo o território nacional."
+      ],
+      "dica": "O texto contrapõe 'organização e afirmação da existência' a 'grande capilaridade' — a primeira é o que caracteriza o período."
+    },
+    "lote": 1
+  },
+  {
+    "id": "ohp-0112",
+    "tema": "hist-005",
+    "enunciado": "De acordo com o texto, onde se concentrava a atuação da Polícia das Estradas em seu período inicial?",
+    "alternativas": [
+      "Em todas as rodovias do território nacional igualmente.",
+      "Nas fronteiras internacionais do país.",
+      "Nas rodovias de maior movimento.",
+      "Exclusivamente nas estradas de terra recém-abertas."
+    ],
+    "gabarito": "C",
+    "explicacao": {
+      "texto": "O texto afirma que, não havendo ainda carreira estruturada nem presença em todo o território, a atuação se concentrava nas rodovias de maior movimento, sobretudo na região Sudeste.",
+      "exemplos": [
+        "Esse recorte reflete a limitação de recursos da instituição em seu período inicial.",
+        "A concentração nas rodovias de maior movimento é apresentada como estratégia diante da falta de capilaridade nacional."
+      ],
+      "dica": "A expressão-chave do texto é 'rodovias de maior movimento', e não 'todo o território nacional'."
+    },
+    "lote": 1
+  },
+  {
+    "id": "ohp-0113",
+    "tema": "hist-005",
+    "enunciado": "Segundo o texto, quais normas a Polícia das Estradas buscava fazer cumprir ao fiscalizar e penalizar motoristas?",
+    "alternativas": [
+      "Normas tributárias relativas à importação de veículos.",
+      "Normas trabalhistas aplicáveis aos condutores profissionais.",
+      "Normas de segurança e sinalização, além do regulamento de trânsito vigente.",
+      "Normas ambientais sobre emissão de poluentes dos automóveis."
+    ],
+    "gabarito": "C",
+    "explicacao": {
+      "texto": "O texto afirma que a missão da Polícia das Estradas incluía fiscalizar o cumprimento do regulamento de trânsito, orientar motoristas e aplicar penalidades a quem descumprisse as normas de segurança e sinalização.",
+      "exemplos": [
+        "Essas atribuições eram exercidas nas poucas estradas então abertas à circulação.",
+        "O texto não menciona fiscalização de natureza tributária, trabalhista ou ambiental nesse período."
+      ],
+      "dica": "As normas fiscalizadas eram de trânsito, segurança e sinalização — não tributárias, trabalhistas ou ambientais."
+    },
+    "lote": 1
+  },
+  {
+    "id": "ohp-0114",
+    "tema": "hist-006",
+    "enunciado": "Segundo o texto, a que corresponde a data de 24 de julho de 1928 como referência oficial da instituição?",
+    "alternativas": [
+      "À criação do primeiro quadro de inspetores de tráfego.",
+      "Ao reconhecimento da categoria profissional de policiamento rodoviário.",
+      "À primeira patrulha efetiva nas rodovias Rio–São Paulo.",
+      "À assinatura do Decreto nº 18.323 pelo presidente Washington Luís."
+    ],
+    "gabarito": "D",
+    "explicacao": {
+      "texto": "O texto afirma que a data de 24 de julho de 1928 é a referência oficial da criação da instituição, por corresponder à assinatura do Decreto nº 18.323 pelo presidente Washington Luís.",
+      "exemplos": [
+        "É em torno dessa data que a Polícia Rodoviária Federal celebra seu aniversário institucional.",
+        "O texto distingue essa data do dia que homenageia a categoria profissional, celebrado em 23 de julho."
+      ],
+      "dica": "24 de julho se refere ao decreto de criação da instituição, assinado por Washington Luís."
+    },
+    "lote": 1
+  },
+  {
+    "id": "ohp-0115",
+    "tema": "hist-006",
+    "enunciado": "De acordo com o texto, o que a Polícia Rodoviária Federal celebra em torno de 24 de julho?",
+    "alternativas": [
+      "O Dia do Patrulheiro Rodoviário Federal.",
+      "Seu aniversário institucional.",
+      "A data de criação da inspetoria de veículos do Distrito Federal.",
+      "A assinatura do regulamento de 1910 sobre transporte interestadual."
+    ],
+    "gabarito": "B",
+    "explicacao": {
+      "texto": "O texto afirma que é em torno da data de 24 de julho que a Polícia Rodoviária Federal celebra seu aniversário institucional, distinto do dia que homenageia a categoria profissional.",
+      "exemplos": [
+        "Essa data corresponde à assinatura do Decreto nº 18.323 pelo presidente Washington Luís.",
+        "O texto distingue expressamente o aniversário institucional da data que homenageia a categoria profissional."
+      ],
+      "dica": "24 de julho é o aniversário institucional, não o dia da categoria profissional."
+    },
+    "lote": 1
+  },
+  {
+    "id": "ohp-0116",
+    "tema": "hist-006",
+    "enunciado": "Segundo o texto, qual data marca o reconhecimento da categoria de quem exerce a função de policiamento rodoviário?",
+    "alternativas": [
+      "23 de julho.",
+      "1º de agosto.",
+      "24 de julho.",
+      "10 de dezembro."
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "O texto afirma que 23 de julho marca o reconhecimento da categoria de quem exerce a função de policiamento rodoviário, em referência à criação do primeiro quadro de inspetores de tráfego, em 1935.",
+      "exemplos": [
+        "Essa data se distingue de 24 de julho, que marca o nascimento da instituição como órgão público em 1928.",
+        "O texto recomenda fixar essa distinção, por ser cobrada com frequência em prova."
+      ],
+      "dica": "23 de julho é a data da categoria profissional; 24 de julho é a data da instituição."
+    },
+    "lote": 1
+  },
+  {
+    "id": "ohp-0117",
+    "tema": "hist-006",
+    "enunciado": "De acordo com o texto, a que evento de 1935 se refere o reconhecimento da categoria profissional em 23 de julho?",
+    "alternativas": [
+      "À assinatura do Decreto nº 18.323.",
+      "À criação do primeiro quadro de inspetores de tráfego.",
+      "À organização da inspetoria de veículos do Distrito Federal.",
+      "À publicação do regulamento de transporte interestadual de 1910."
+    ],
+    "gabarito": "B",
+    "explicacao": {
+      "texto": "O texto afirma que 23 de julho marca o reconhecimento da categoria de quem exerce a função de policiamento rodoviário, em referência à criação do primeiro quadro de inspetores de tráfego, em 1935.",
+      "exemplos": [
+        "Essa referência de 1935 é distinta da criação da instituição em 1928, marcada pelo Decreto nº 18.323.",
+        "O texto situa essa distinção como um ponto frequentemente cobrado em provas."
+      ],
+      "dica": "O evento de 1935 citado é a criação do primeiro quadro de inspetores de tráfego."
+    },
+    "lote": 1
+  },
+  {
+    "id": "ohp-0118",
+    "tema": "hist-006",
+    "enunciado": "Segundo o texto, qual distinção entre datas é apresentada como frequentemente cobrada em prova?",
+    "alternativas": [
+      "A distinção entre a data de patrulhamento da rodovia Rio–Petrópolis e da rodovia Rio–São Paulo.",
+      "A distinção entre o ano de fundação da PRF e o ano de extinção da Polícia das Estradas.",
+      "A distinção entre a data de criação da inspetoria do Distrito Federal e a do regulamento de 1910.",
+      "A distinção entre 24 de julho (nascimento da instituição, 1928) e 23 de julho (reconhecimento da categoria, 1935)."
+    ],
+    "gabarito": "D",
+    "explicacao": {
+      "texto": "O texto afirma ser importante fixar a distinção entre 24 de julho, que marca o nascimento da instituição como órgão público (1928), e 23 de julho, que marca o reconhecimento da categoria profissional (1935).",
+      "exemplos": [
+        "O texto expressamente recomenda 'fixar essa distinção, cobrada com frequência em prova'.",
+        "Essa distinção de datas é o ponto central do trecho apresentado."
+      ],
+      "dica": "O texto não compara datas de rodovias nem de órgãos locais, mas sim as datas de 23 e 24 de julho."
+    },
+    "lote": 1
+  },
+  {
+    "id": "ohp-0119",
+    "tema": "hist-006",
+    "enunciado": "De acordo com o texto, qual presidente assinou o decreto correspondente à data de 24 de julho de 1928?",
+    "alternativas": [
+      "Um ministro designado pelo governo federal.",
+      "Antônio Félix Filho.",
+      "Washington Luís.",
+      "Getúlio Vargas."
+    ],
+    "gabarito": "C",
+    "explicacao": {
+      "texto": "O texto afirma que a data de 24 de julho de 1928 corresponde à assinatura do Decreto nº 18.323 pelo presidente Washington Luís.",
+      "exemplos": [
+        "Essa data é tomada como referência oficial da criação da instituição.",
+        "O texto distingue essa data da data de reconhecimento da categoria profissional, em 23 de julho de 1935."
+      ],
+      "dica": "O presidente associado ao Decreto nº 18.323 é Washington Luís."
+    },
+    "lote": 1
+  },
+  {
+    "id": "ohp-0120",
+    "tema": "hist-006",
+    "enunciado": "Segundo o texto, o Decreto nº 18.323 e a criação do primeiro quadro de inspetores de tráfego ocorreram, respectivamente, em que anos?",
+    "alternativas": [
+      "1920 e 1928.",
+      "1910 e 1928.",
+      "1928 e 1935.",
+      "1935 e 1928."
+    ],
+    "gabarito": "C",
+    "explicacao": {
+      "texto": "O texto situa a assinatura do Decreto nº 18.323 em 24 de julho de 1928 e a criação do primeiro quadro de inspetores de tráfego em 1935, data de referência para 23 de julho.",
+      "exemplos": [
+        "O texto recomenda fixar essa distinção cronológica entre as duas datas.",
+        "A ordem correta é 1928 para o decreto e 1935 para o quadro de inspetores, e não o inverso."
+      ],
+      "dica": "O decreto é anterior (1928); o quadro de inspetores é posterior (1935)."
+    },
+    "lote": 1
+  },
+  {
+    "id": "ohp-0121",
+    "tema": "hist-007",
+    "enunciado": "Segundo o texto, quem é lembrado como o primeiro patrulheiro rodoviário federal do Brasil?",
+    "alternativas": [
+      "Um inspetor de tráfego nomeado em 1928.",
+      "Washington Luís, apelidado de \"governador das estradas\".",
+      "O chefe da inspetoria de veículos do Distrito Federal.",
+      "Antônio Félix Filho, apelidado de \"Turquinho\"."
+    ],
+    "gabarito": "D",
+    "explicacao": {
+      "texto": "O texto afirma que Antônio Félix Filho, apelidado de \"Turquinho\", é lembrado como o primeiro patrulheiro rodoviário federal do Brasil.",
+      "exemplos": [
+        "Ele atuou a partir de 1935 fiscalizando rodovias de grande importância para a época.",
+        "Sua atuação pioneira é tomada como símbolo do início do patrulhamento rodoviário de fato nas estradas brasileiras."
+      ],
+      "dica": "O nome e o apelido do primeiro patrulheiro são dados explicitamente no texto: Antônio Félix Filho, 'Turquinho'."
+    },
+    "lote": 1
+  },
+  {
+    "id": "ohp-0122",
+    "tema": "hist-007",
+    "enunciado": "De acordo com o texto, a partir de que ano Antônio Félix Filho passou a atuar fiscalizando rodovias importantes da época?",
+    "alternativas": [
+      "A partir de 1920.",
+      "A partir de 1935.",
+      "A partir de 1910.",
+      "A partir de 1928."
+    ],
+    "gabarito": "B",
+    "explicacao": {
+      "texto": "O texto afirma que Antônio Félix Filho atuou, a partir de 1935, fiscalizando rodovias de grande importância para a época.",
+      "exemplos": [
+        "Entre essas rodovias estavam as ligações Rio–Petrópolis, Rio–São Paulo e a estrada União e Indústria.",
+        "Essas rotas eram essenciais para o tráfego entre os principais centros urbanos do país naquele momento."
+      ],
+      "dica": "O ano de início da atuação de Antônio Félix Filho, segundo o texto, é 1935."
+    },
+    "lote": 1
+  },
+  {
+    "id": "ohp-0123",
+    "tema": "hist-007",
+    "enunciado": "Segundo o texto, quais rodovias foram fiscalizadas por Antônio Félix Filho em sua atuação pioneira?",
+    "alternativas": [
+      "Belém–Brasília, Rio–Bahia e a estrada Transamazônica.",
+      "Rio–Petrópolis, Rio–São Paulo e a estrada União e Indústria.",
+      "Rio–Salvador, Recife–Fortaleza e a BR-101.",
+      "São Paulo–Curitiba, Rio–Vitória e a Via Dutra."
+    ],
+    "gabarito": "B",
+    "explicacao": {
+      "texto": "O texto afirma que Antônio Félix Filho atuou fiscalizando rodovias de grande importância, como as ligações Rio–Petrópolis, Rio–São Paulo e a estrada União e Indústria.",
+      "exemplos": [
+        "Essas rotas eram essenciais para o tráfego entre os principais centros urbanos do país naquele momento.",
+        "O texto não menciona rodovias como a Transamazônica, a Via Dutra ou a BR-101 nesse contexto."
+      ],
+      "dica": "As rodovias citadas são Rio–Petrópolis, Rio–São Paulo e a estrada União e Indústria."
+    },
+    "lote": 1
+  },
+  {
+    "id": "ohp-0124",
+    "tema": "hist-007",
+    "enunciado": "De acordo com o texto, qual era a importância das rotas fiscalizadas por Antônio Félix Filho naquele momento histórico?",
+    "alternativas": [
+      "Eram rotas destinadas exclusivamente ao transporte militar.",
+      "Eram rotas essenciais para o tráfego entre os principais centros urbanos do país.",
+      "Eram rotas internacionais que ligavam o Brasil a países vizinhos.",
+      "Eram rotas sem qualquer relevância econômica para a época."
+    ],
+    "gabarito": "B",
+    "explicacao": {
+      "texto": "O texto afirma que as rodovias fiscalizadas por Antônio Félix Filho eram rotas essenciais para o tráfego entre os principais centros urbanos do país naquele momento.",
+      "exemplos": [
+        "Essas rotas incluíam as ligações Rio–Petrópolis, Rio–São Paulo e a estrada União e Indústria.",
+        "A relevância dessas rotas reforça o caráter simbólico da atuação pioneira de Antônio Félix Filho."
+      ],
+      "dica": "O texto associa as rotas fiscalizadas à ligação entre os principais centros urbanos do país."
+    },
+    "lote": 1
+  },
+  {
+    "id": "ohp-0125",
+    "tema": "hist-007",
+    "enunciado": "Segundo o texto, como era, em termos de recursos, a atuação pioneira de Antônio Félix Filho?",
+    "alternativas": [
+      "Financiada integralmente por empresas privadas de transporte.",
+      "Plenamente estruturada, com apoio de uma equipe nacional.",
+      "Realizada em conjunto com forças policiais estaduais.",
+      "Isolada e com poucos recursos."
+    ],
+    "gabarito": "D",
+    "explicacao": {
+      "texto": "O texto afirma que a atuação pioneira de Antônio Félix Filho se deu ainda de forma isolada e com poucos recursos.",
+      "exemplos": [
+        "Mesmo assim, essa atuação é tomada como símbolo do início do patrulhamento rodoviário de fato nas estradas brasileiras.",
+        "Ela serve de referência simbólica para a categoria que viria a se consolidar nas décadas seguintes."
+      ],
+      "dica": "O texto descreve a atuação de Antônio Félix Filho como 'isolada e com poucos recursos'."
+    },
+    "lote": 1
+  },
+  {
+    "id": "ohp-0126",
+    "tema": "hist-007",
+    "enunciado": "De acordo com o texto, qual é o significado atribuído à atuação de Antônio Félix Filho para a categoria dos patrulheiros rodoviários?",
+    "alternativas": [
+      "Não possui relação alguma com a consolidação futura da categoria.",
+      "Representa o encerramento definitivo da atuação individual de patrulheiros.",
+      "Serve de referência simbólica para a categoria que viria a se consolidar nas décadas seguintes.",
+      "É irrelevante por ter ocorrido fora do território nacional."
+    ],
+    "gabarito": "C",
+    "explicacao": {
+      "texto": "O texto afirma que a atuação pioneira de Antônio Félix Filho é tomada como símbolo do início do patrulhamento rodoviário de fato, servindo de referência simbólica para a categoria que viria a se consolidar nas décadas seguintes.",
+      "exemplos": [
+        "Essa referência simbólica reforça seu papel como o primeiro patrulheiro rodoviário federal do Brasil.",
+        "O texto destaca o caráter pioneiro dessa atuação, mesmo diante da escassez de recursos da época."
+      ],
+      "dica": "A atuação de Antônio Félix Filho é apresentada como símbolo e referência para a categoria, não como encerramento ou fato irrelevante."
+    },
+    "lote": 1
+  },
+  {
+    "id": "ohp-0127",
+    "tema": "hist-007",
+    "enunciado": "Segundo o texto, qual é o apelido atribuído a Antônio Félix Filho?",
+    "alternativas": [
+      "\"Patrulheiro de Ferro\".",
+      "\"Turquinho\".",
+      "\"Governador das Estradas\".",
+      "\"Inspetor-mor\"."
+    ],
+    "gabarito": "B",
+    "explicacao": {
+      "texto": "O texto afirma que Antônio Félix Filho é apelidado de \"Turquinho\" e é lembrado como o primeiro patrulheiro rodoviário federal do Brasil.",
+      "exemplos": [
+        "Esse apelido acompanha seu nome na apresentação de sua atuação pioneira a partir de 1935.",
+        "O texto não atribui a ele os apelidos \"Governador das Estradas\", \"Inspetor-mor\" ou \"Patrulheiro de Ferro\"."
+      ],
+      "dica": "O apelido citado explicitamente pelo texto é 'Turquinho'."
+    },
+    "lote": 1
+  },
+  {
+    "id": "ohp-0128",
+    "tema": "hist-008",
+    "enunciado": "Segundo o texto, em que ano o patrulhamento rodoviário federal passou a ser uma atividade concreta, e não apenas prevista em regulamento?",
+    "alternativas": [
+      "Em 1928.",
+      "Em 1910.",
+      "Em 1920.",
+      "Em 1935."
+    ],
+    "gabarito": "D",
+    "explicacao": {
+      "texto": "O texto afirma que foi em 1935 que o patrulhamento rodoviário federal passou a ser uma atividade concreta e não apenas prevista em regulamento.",
+      "exemplos": [
+        "As primeiras rodovias efetivamente patrulhadas foram as que ligavam o Rio de Janeiro a Petrópolis e a São Paulo, além da estrada União e Indústria.",
+        "Essas vias eram de grande importância econômica e estratégica para a época."
+      ],
+      "dica": "O ano em que o patrulhamento se tornou concreto, segundo o texto, é 1935."
+    },
+    "lote": 1
+  },
+  {
+    "id": "ohp-0129",
+    "tema": "hist-008",
+    "enunciado": "De acordo com o texto, quais foram as primeiras rodovias efetivamente patrulhadas pelo serviço rodoviário federal?",
+    "alternativas": [
+      "As vias que conectavam Salvador a Recife.",
+      "As rodovias que ligavam Brasília às capitais do Nordeste.",
+      "As estradas de ligação entre Porto Alegre e Curitiba.",
+      "As que ligavam o Rio de Janeiro a Petrópolis e a São Paulo, além da estrada União e Indústria."
+    ],
+    "gabarito": "D",
+    "explicacao": {
+      "texto": "O texto afirma que as primeiras rodovias efetivamente patrulhadas foram justamente as que ligavam o Rio de Janeiro a Petrópolis e a São Paulo, além da estrada União e Indústria.",
+      "exemplos": [
+        "Essas vias são descritas como de grande importância econômica e estratégica para a época.",
+        "O texto relaciona essas rotas à lógica de concentração dos poucos patrulheiros disponíveis nos trechos de maior movimento."
+      ],
+      "dica": "As primeiras rodovias patrulhadas são Rio–Petrópolis, Rio–São Paulo e a estrada União e Indústria."
+    },
+    "lote": 1
+  },
+  {
+    "id": "ohp-0130",
+    "tema": "hist-008",
+    "enunciado": "Segundo o texto, qual era a importância das vias Rio–Petrópolis, Rio–São Paulo e da estrada União e Indústria para a época?",
+    "alternativas": [
+      "Eram vias de uso exclusivamente recreativo.",
+      "Eram vias restritas ao transporte de correspondências.",
+      "Eram vias de importância apenas simbólica, sem uso efetivo.",
+      "Eram vias de grande importância econômica e estratégica."
+    ],
+    "gabarito": "D",
+    "explicacao": {
+      "texto": "O texto afirma que essas vias eram de grande importância econômica e estratégica para a época, o que justificou terem sido as primeiras efetivamente patrulhadas.",
+      "exemplos": [
+        "Essa relevância econômica e estratégica explica a escolha dessas rotas como prioridade do patrulhamento.",
+        "O texto associa essa escolha à lógica de concentrar recursos escassos nos trechos mais relevantes."
+      ],
+      "dica": "O texto qualifica essas vias como de 'grande importância econômica e estratégica'."
+    },
+    "lote": 1
+  },
+  {
+    "id": "ohp-0131",
+    "tema": "hist-008",
+    "enunciado": "De acordo com o texto, qual lógica explica a escolha das rotas inicialmente patrulhadas pela fiscalização rodoviária federal?",
+    "alternativas": [
+      "Concentrar os poucos patrulheiros disponíveis nos trechos de maior movimento e relevância nacional.",
+      "Seguir sorteio aleatório entre as rodovias existentes.",
+      "Priorizar rodovias de menor movimento para testar os procedimentos.",
+      "Cobrir, desde logo, toda a malha viária do país de forma uniforme."
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "O texto afirma que a escolha dessas rotas reflete a lógica da fiscalização rodoviária nesse momento inicial: concentrar os poucos patrulheiros disponíveis nos trechos de maior movimento e relevância nacional.",
+      "exemplos": [
+        "Essa lógica se opõe à tentativa de cobrir, desde logo, toda a malha viária do país.",
+        "O texto apresenta essa concentração como estratégia diante da escassez de recursos humanos disponíveis."
+      ],
+      "dica": "A lógica correta é concentrar recursos nos trechos de maior movimento, e não cobrir toda a malha viária de uma vez."
+    },
+    "lote": 1
+  },
+  {
+    "id": "ohp-0132",
+    "tema": "hist-008",
+    "enunciado": "Segundo o texto, a estratégia inicial da fiscalização rodoviária federal evitava qual abordagem?",
+    "alternativas": [
+      "Tentar cobrir, desde logo, toda a malha viária do país.",
+      "Priorizar vias de grande importância econômica e estratégica.",
+      "Atuar nas ligações entre o Rio de Janeiro e outras cidades.",
+      "Concentrar patrulheiros nos trechos de maior movimento."
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "O texto afirma que a lógica da fiscalização nesse momento inicial era concentrar os poucos patrulheiros disponíveis nos trechos de maior movimento e relevância nacional, em vez de tentar cobrir, desde logo, toda a malha viária do país.",
+      "exemplos": [
+        "Essa opção estratégica está diretamente ligada à escassez de recursos humanos no período.",
+        "A escolha das rotas Rio–Petrópolis, Rio–São Paulo e União e Indústria exemplifica essa concentração de esforços."
+      ],
+      "dica": "A abordagem evitada, segundo o texto, era a tentativa de cobertura total e imediata da malha viária."
+    },
+    "lote": 1
+  },
+  {
+    "id": "ohp-0133",
+    "tema": "hist-008",
+    "enunciado": "De acordo com o texto, antes de 1935, a previsão do patrulhamento rodoviário federal existia apenas:",
+    "alternativas": [
+      "Em projetos de lei nunca aprovados.",
+      "Em regulamento, sem ainda ser uma atividade concreta.",
+      "Em acordos internacionais sobre trânsito.",
+      "Em prática plena, já consolidada nacionalmente."
+    ],
+    "gabarito": "B",
+    "explicacao": {
+      "texto": "O texto afirma que foi em 1935 que o patrulhamento rodoviário federal passou a ser uma atividade concreta e não apenas prevista em regulamento, o que indica que antes disso havia apenas previsão regulamentar.",
+      "exemplos": [
+        "Essa transição de previsão para atividade concreta é marcada pelo patrulhamento efetivo das rodovias Rio–Petrópolis, Rio–São Paulo e União e Indústria.",
+        "O texto não menciona acordos internacionais ou projetos de lei não aprovados como a situação anterior a 1935."
+      ],
+      "dica": "Antes de 1935, o patrulhamento era apenas previsto em regulamento, ainda não efetivamente concreto."
+    },
+    "lote": 1
+  },
+  {
+    "id": "ohp-0134",
+    "tema": "hist-008",
+    "enunciado": "Segundo o texto, as rotas Rio–Petrópolis, Rio–São Paulo e a estrada União e Indústria tinham em comum qual característica, além da importância econômica e estratégica?",
+    "alternativas": [
+      "Serem vias de grande movimento, o que as tornou prioritárias para o patrulhamento com recursos limitados.",
+      "Serem rotas administradas por governos estaduais distintos do federal.",
+      "Serem rotas recém-abertas e ainda pouco movimentadas.",
+      "Serem rotas de uso exclusivamente ferroviário até 1935."
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "O texto relaciona a escolha dessas rotas à lógica de concentrar os poucos patrulheiros disponíveis nos trechos de maior movimento e relevância nacional.",
+      "exemplos": [
+        "Essa característica de grande movimento é o que justificou a prioridade dessas vias no patrulhamento inicial.",
+        "O texto não descreve essas rotas como recém-abertas, ferroviárias ou de administração estadual."
+      ],
+      "dica": "O ponto em comum destacado pelo texto é o grande movimento dessas rotas, ligado à escassez de patrulheiros."
+    },
+    "lote": 1
   }
 ]

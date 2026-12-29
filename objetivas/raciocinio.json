@@ -397,5 +397,3445 @@
       "dica": "Média aritmética = soma de todos os valores ÷ número de valores do conjunto."
     },
     "lote": 1
+  },
+  {
+    "id": "rac-0020",
+    "tema": "rlm-001",
+    "enunciado": "Segundo o texto, a etapa de traduzir um problema para a linguagem algébrica consiste em:",
+    "alternativas": [
+      "Resolver a equação sem necessidade de definir incógnitas.",
+      "Substituir números por letras apenas após a equação já estar resolvida.",
+      "Verificar o resultado final comparando-o com o enunciado original.",
+      "Converter uma informação dada em língua portuguesa em uma expressão ou equação matemática equivalente, usando letras para representar valores desconhecidos."
+    ],
+    "gabarito": "D",
+    "explicacao": {
+      "texto": "O texto define a tradução algébrica exatamente como a conversão de uma informação em português para uma expressão ou equação matemática equivalente, usando incógnitas.",
+      "exemplos": [
+        "Transformar \"um número mais o seu triplo\" em x + 3x.",
+        "Transformar \"a idade de João é 5 a mais que o dobro da de Pedro\" em J = 2P + 5."
+      ],
+      "dica": "Sempre identifique primeiro o que a incógnita vai representar antes de montar a equação."
+    },
+    "lote": 1
+  },
+  {
+    "id": "rac-0021",
+    "tema": "rlm-001",
+    "enunciado": "De acordo com o texto, por que a etapa de tradução é considerada a mais crítica na resolução de problemas em concursos?",
+    "alternativas": [
+      "Porque é a única etapa que pode ser verificada ao final da resolução.",
+      "Porque exige o uso de calculadora, o que é proibido em concursos.",
+      "Porque um erro de interpretação leva a uma equação incorreta, mesmo que o restante do cálculo esteja certo.",
+      "Porque é a etapa que consome mais tempo de prova, independentemente de erros."
+    ],
+    "gabarito": "C",
+    "explicacao": {
+      "texto": "O texto afirma que essa etapa é a mais crítica pois um erro de interpretação leva a uma equação incorreta mesmo que todo o restante do cálculo esteja certo.",
+      "exemplos": [
+        "Errar a tradução de \"excede em\" já compromete toda a equação subsequente.",
+        "Mesmo resolvendo corretamente uma equação errada, a resposta final estará incorreta."
+      ],
+      "dica": "Releia a frase-chave do problema antes de montar a equação, pois o erro de origem contamina todo o cálculo."
+    },
+    "lote": 1
+  },
+  {
+    "id": "rac-0022",
+    "tema": "rlm-001",
+    "enunciado": "A tradução correta da frase \"um número mais o seu triplo é igual a 48\", segundo o texto, é:",
+    "alternativas": [
+      "3x = 48",
+      "x − 3x = 48",
+      "x + 3 = 48x",
+      "x + 3x = 48"
+    ],
+    "gabarito": "D",
+    "explicacao": {
+      "texto": "O texto apresenta exatamente esse exemplo, afirmando que a tradução correta é x + 3x = 48, e não 3x = 48 nem x + 3 = 48x.",
+      "exemplos": [
+        "Resolvendo x + 3x = 48, chega-se a 4x = 48, logo x = 12.",
+        "A forma 3x = 48 ignora a parcela \"um número\" somada ao triplo."
+      ],
+      "dica": "Cuidado: \"um número mais o seu triplo\" tem duas parcelas somadas, não apenas uma."
+    },
+    "lote": 1
+  },
+  {
+    "id": "rac-0023",
+    "tema": "rlm-001",
+    "enunciado": "Ao resolver a equação x + 3x = 48, conforme o exemplo do texto, obtém-se:",
+    "alternativas": [
+      "3x = 48, logo x = 16",
+      "4x = 48, logo x = 16",
+      "4x = 48, logo x = 12",
+      "4x = 44, logo x = 11"
+    ],
+    "gabarito": "C",
+    "explicacao": {
+      "texto": "O texto afirma: \"Resolvendo, 4x = 48, logo x = 12.\"",
+      "exemplos": [
+        "x + 3x é igual a 4x, pois soma-se o coeficiente 1 (implícito em x) com 3.",
+        "4x = 48 dividido por 4 resulta em x = 12."
+      ],
+      "dica": "Some sempre os coeficientes de termos semelhantes antes de isolar a incógnita."
+    },
+    "lote": 1
+  },
+  {
+    "id": "rac-0024",
+    "tema": "rlm-001",
+    "enunciado": "O texto cita como exemplo de \"pegadinha mais frequente em prova\" a frase: \"a idade de João é 5 anos a mais que o dobro da idade de Pedro\". A tradução correta apontada no texto é:",
+    "alternativas": [
+      "2·J + 5 = P",
+      "J = P + 5",
+      "P = 2·J + 5",
+      "J = 2·P + 5"
+    ],
+    "gabarito": "D",
+    "explicacao": {
+      "texto": "Segundo o texto, a tradução correta é J = 2·P + 5, e inverter a ordem (escrevendo 2·J + 5 = P) é o erro que a banca espera que o candidato cometa.",
+      "exemplos": [
+        "\"O dobro da idade de Pedro\" corresponde a 2·P, e não a 2·J.",
+        "Somar 5 ao dobro de Pedro dá exatamente a idade de João: J = 2P + 5."
+      ],
+      "dica": "Identifique de quem é a grandeza que está sendo dobrada antes de montar a equação."
+    },
+    "lote": 1
+  },
+  {
+    "id": "rac-0025",
+    "tema": "rlm-001",
+    "enunciado": "Segundo o texto, qual das alternativas abaixo é apontada como erro comum ao traduzir a frase \"a idade de João é 5 anos a mais que o dobro da idade de Pedro\"?",
+    "alternativas": [
+      "Escrever J = 2·P + 5, respeitando a ordem das incógnitas.",
+      "Resolver a equação antes de defini-la.",
+      "Definir J como a idade de João e P como a idade de Pedro.",
+      "Escrever 2·J + 5 = P, invertendo a ordem das incógnitas."
+    ],
+    "gabarito": "D",
+    "explicacao": {
+      "texto": "O texto afirma que inverter a ordem, escrevendo 2·J + 5 = P, é o erro que a banca espera que o candidato cometa.",
+      "exemplos": [
+        "O erro troca quem é \"o dobro de quem\" na equação.",
+        "A forma correta mantém João isolado e Pedro multiplicado por 2."
+      ],
+      "dica": "Monte a equação isolando a grandeza que o enunciado descreve como resultado (\"a idade de João é...\")."
+    },
+    "lote": 1
+  },
+  {
+    "id": "rac-0026",
+    "tema": "rlm-001",
+    "enunciado": "De acordo com o texto, quais são exemplos de palavras-chave que devem ser convertidas com cuidado para os operadores matemáticos corretos?",
+    "alternativas": [
+      "\"Maior que\", \"menor que\" e \"igual a\", apenas.",
+      "\"Multiplicação\", \"divisão\", \"potenciação\" e \"radiciação\".",
+      "\"O dobro de\", \"a metade de\", \"a soma\", \"a diferença\" e \"excede em\".",
+      "\"Conjunto\", \"elemento\" e \"pertence\"."
+    ],
+    "gabarito": "C",
+    "explicacao": {
+      "texto": "O texto lista exatamente essas expressões como palavras-chave que precisam de conversão cuidadosa: \"o dobro de\", \"a metade de\", \"a soma\", \"a diferença\" e \"excede em\".",
+      "exemplos": [
+        "\"O dobro de x\" traduz-se como 2x.",
+        "\"A diferença entre x e y\" traduz-se como x − y."
+      ],
+      "dica": "Crie um \"dicionário mental\" dessas expressões antes de montar equações em prova."
+    },
+    "lote": 1
+  },
+  {
+    "id": "rac-0027",
+    "tema": "rlm-001",
+    "enunciado": "Segundo o texto, qual é a consequência de um erro de interpretação na etapa de tradução algébrica, mesmo quando o restante do cálculo está correto?",
+    "alternativas": [
+      "Nenhuma, pois o erro se corrige automaticamente durante a resolução.",
+      "A equação permanece correta, pois o erro ocorre apenas na escrita final.",
+      "A equação montada fica incorreta, comprometendo o resultado final.",
+      "O candidato apenas perde tempo, mas chega à resposta certa."
+    ],
+    "gabarito": "C",
+    "explicacao": {
+      "texto": "O texto afirma que um erro de interpretação leva a uma equação incorreta mesmo que todo o restante do cálculo esteja certo.",
+      "exemplos": [
+        "Uma equação mal montada gera uma resposta numericamente \"certa\", mas para o problema errado.",
+        "Por isso a verificação do enunciado original é recomendada em textos relacionados."
+      ],
+      "dica": "Erro de tradução não se corrige depois: refaça a leitura do enunciado se o resultado parecer estranho."
+    },
+    "lote": 1
+  },
+  {
+    "id": "rac-0028",
+    "tema": "rlm-001",
+    "enunciado": "Considerando a lógica do exemplo \"um número mais o seu triplo é igual a 48\", qual seria a tradução correta para \"um número mais o seu dobro é igual a 30\", seguindo o mesmo padrão?",
+    "alternativas": [
+      "x + 2x = 30",
+      "x + 2 = 30x",
+      "2x = 30",
+      "x − 2x = 30"
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "Aplicando o mesmo raciocínio do texto — em que \"mais o seu triplo\" virou x + 3x — \"mais o seu dobro\" deve virar x + 2x, mantendo a soma entre o número e seu múltiplo.",
+      "exemplos": [
+        "Assim como x + 3x = 48 representa \"um número mais seu triplo\", x + 2x = 30 representa \"um número mais seu dobro\".",
+        "Resolvendo, 3x = 30, logo x = 10."
+      ],
+      "dica": "O padrão do texto mostra que \"mais o seu múltiplo\" sempre soma o número original à sua versão multiplicada."
+    },
+    "lote": 1
+  },
+  {
+    "id": "rac-0029",
+    "tema": "rlm-001",
+    "enunciado": "O texto afirma que erros como escrever 3x = 48 ou x + 3 = 48x para a frase \"um número mais o seu triplo é igual a 48\" são:",
+    "alternativas": [
+      "Exemplos de equações equivalentes à correta.",
+      "Traduções aceitas por todas as bancas de concurso.",
+      "Erros comuns de quem lê rápido demais.",
+      "Formas alternativas igualmente corretas de resolver o problema."
+    ],
+    "gabarito": "C",
+    "explicacao": {
+      "texto": "O texto classifica essas duas formas como \"erros comuns de quem lê rápido demais\", diferenciando-as da tradução correta x + 3x = 48.",
+      "exemplos": [
+        "3x = 48 ignora a parcela \"um número\" isolada.",
+        "x + 3 = 48x inverte indevidamente a posição dos termos."
+      ],
+      "dica": "Leia o enunciado com atenção a cada palavra antes de escrever a equação, evitando pressa."
+    },
+    "lote": 1
+  },
+  {
+    "id": "rac-0030",
+    "tema": "rlm-002",
+    "enunciado": "Segundo o texto, uma equação do 1º grau com uma incógnita é toda sentença matemática que pode ser reduzida à forma:",
+    "alternativas": [
+      "ax + b = 0, com a e b números reais e a = 0",
+      "ax² + b = 0, com a e b números reais e a ≠ 0",
+      "a + bx² = 0, com a e b números reais e b ≠ 0",
+      "ax + b = 0, com a e b números reais e a ≠ 0"
+    ],
+    "gabarito": "D",
+    "explicacao": {
+      "texto": "O texto define a equação do 1º grau exatamente como toda sentença que pode ser reduzida à forma ax + b = 0, com a e b reais e a ≠ 0.",
+      "exemplos": [
+        "2x + 4 = 10 pode ser reduzida a 2x + 4 − 10 = 0.",
+        "A condição a ≠ 0 garante que x realmente apareça na equação."
+      ],
+      "dica": "Se o coeficiente a fosse igual a zero, a incógnita x desapareceria da equação."
+    },
+    "lote": 1
+  },
+  {
+    "id": "rac-0031",
+    "tema": "rlm-002",
+    "enunciado": "No contexto de equações do 1º grau, o texto define a raiz ou solução da equação como:",
+    "alternativas": [
+      "Qualquer valor numérico presente na equação.",
+      "O valor de b na forma ax + b = 0.",
+      "O valor de a na forma ax + b = 0.",
+      "O valor de x que torna a igualdade verdadeira."
+    ],
+    "gabarito": "D",
+    "explicacao": {
+      "texto": "O texto afirma que resolver a equação significa encontrar o valor de x que torna a igualdade verdadeira, chamado de raiz ou solução da equação.",
+      "exemplos": [
+        "Em x + 2 = 5, a raiz é x = 3, pois torna a igualdade verdadeira.",
+        "Substituindo a raiz na equação original, ambos os lados ficam iguais."
+      ],
+      "dica": "A raiz é sempre um valor de x, não os coeficientes da equação."
+    },
+    "lote": 1
+  },
+  {
+    "id": "rac-0032",
+    "tema": "rlm-002",
+    "enunciado": "De acordo com o texto, duas equações são ditas equivalentes quando:",
+    "alternativas": [
+      "Representam retas paralelas no plano cartesiano.",
+      "Possuem os mesmos coeficientes a e b.",
+      "Possuem exatamente a mesma raiz, mesmo com formas algébricas diferentes.",
+      "Têm exatamente o mesmo número de termos."
+    ],
+    "gabarito": "C",
+    "explicacao": {
+      "texto": "O texto define equações equivalentes como aquelas que possuem exatamente a mesma raiz, mesmo com formas algébricas diferentes.",
+      "exemplos": [
+        "2x + 4 = 10 e x + 2 = 5 têm formas diferentes, mas a mesma raiz.",
+        "Equações equivalentes podem ser obtidas multiplicando ou dividindo todos os termos por um mesmo número."
+      ],
+      "dica": "Para verificar equivalência, basta comparar as raízes, não a aparência das equações."
+    },
+    "lote": 1
+  },
+  {
+    "id": "rac-0033",
+    "tema": "rlm-002",
+    "enunciado": "O texto apresenta como exemplo as equações 2x + 4 = 10 e x + 2 = 5. Segundo o texto, essas equações são equivalentes porque:",
+    "alternativas": [
+      "Ambas possuem os mesmos coeficientes.",
+      "Ambas não possuem solução real.",
+      "Ambas têm x = 5 como única solução.",
+      "Ambas têm x = 3 como única solução."
+    ],
+    "gabarito": "D",
+    "explicacao": {
+      "texto": "O texto afirma que as equações 2x + 4 = 10 e x + 2 = 5 são equivalentes, pois ambas têm x = 3 como única solução.",
+      "exemplos": [
+        "Substituindo x = 3 em 2x + 4 = 10: 2(3) + 4 = 10, verdadeiro.",
+        "Substituindo x = 3 em x + 2 = 5: 3 + 2 = 5, verdadeiro."
+      ],
+      "dica": "Sempre que possível, confirme a raiz substituindo-a de volta na equação original."
+    },
+    "lote": 1
+  },
+  {
+    "id": "rac-0034",
+    "tema": "rlm-002",
+    "enunciado": "Segundo o texto, a equação x + 2 = 5 foi obtida a partir de 2x + 4 = 10 por meio de qual operação?",
+    "alternativas": [
+      "Dividindo todos os termos da primeira por 2.",
+      "Multiplicando todos os termos da primeira por 2.",
+      "Subtraindo 4 de todos os termos da primeira.",
+      "Somando 2 a todos os termos da primeira."
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "O texto afirma explicitamente que a segunda equação foi obtida dividindo todos os termos da primeira por 2.",
+      "exemplos": [
+        "2x ÷ 2 = x; 4 ÷ 2 = 2; 10 ÷ 2 = 5, resultando em x + 2 = 5.",
+        "Dividir todos os termos por um mesmo número mantém a raiz da equação."
+      ],
+      "dica": "Dividir ou multiplicar ambos os membros de uma equação pelo mesmo número não altera sua raiz."
+    },
+    "lote": 1
+  },
+  {
+    "id": "rac-0035",
+    "tema": "rlm-002",
+    "enunciado": "Geometricamente, segundo o texto, a raiz de ax + b = 0 corresponde a que ponto da função afim associada f(x) = ax + b?",
+    "alternativas": [
+      "O coeficiente angular da reta.",
+      "O ponto em que a reta da função cruza o eixo x.",
+      "O ponto em que a reta passa pela origem do plano cartesiano.",
+      "O ponto em que a reta da função cruza o eixo y."
+    ],
+    "gabarito": "B",
+    "explicacao": {
+      "texto": "O texto afirma que a raiz de ax + b = 0 corresponde ao ponto em que a reta da função afim associada, f(x) = ax + b, cruza o eixo x.",
+      "exemplos": [
+        "No ponto em que a reta cruza o eixo x, o valor de f(x) é igual a zero.",
+        "Esse ponto é justamente onde ax + b = 0, ou seja, a própria raiz da equação."
+      ],
+      "dica": "Lembre-se: \"cruzar o eixo x\" significa que y (ou f(x)) vale zero naquele ponto."
+    },
+    "lote": 1
+  },
+  {
+    "id": "rac-0036",
+    "tema": "rlm-002",
+    "enunciado": "O texto menciona que a relação entre a raiz de ax + b = 0 e o gráfico da função afim é \"informação cobrada com frequência\" em questões que:",
+    "alternativas": [
+      "Tratam exclusivamente de sistemas lineares.",
+      "Exigem o uso de números complexos.",
+      "Envolvem apenas cálculo de porcentagem.",
+      "Misturam álgebra e interpretação gráfica."
+    ],
+    "gabarito": "D",
+    "explicacao": {
+      "texto": "O texto afirma que essa relação entre raiz e gráfico é informação cobrada com frequência em questões que misturam álgebra e interpretação gráfica.",
+      "exemplos": [
+        "Uma questão pode pedir a raiz a partir do gráfico da função afim, sem fornecer a equação diretamente.",
+        "Outra pode pedir o ponto de cruzamento com o eixo x a partir da equação algébrica."
+      ],
+      "dica": "Pratique associar a equação ax + b = 0 ao gráfico correspondente de f(x) = ax + b."
+    },
+    "lote": 1
+  },
+  {
+    "id": "rac-0037",
+    "tema": "rlm-002",
+    "enunciado": "Em uma equação do 1º grau reduzida à forma ax + b = 0, segundo o texto, a condição a ≠ 0 é necessária porque:",
+    "alternativas": [
+      "Sem essa condição, a equação teria infinitas soluções obrigatoriamente.",
+      "É uma convenção sem relação com a definição de equação do 1º grau.",
+      "É exigida pela própria definição de equação do 1º grau, na qual o expoente da incógnita x é igual a 1.",
+      "O valor de b sempre depende do valor de a para existir."
+    ],
+    "gabarito": "C",
+    "explicacao": {
+      "texto": "O texto define a equação do 1º grau como aquela em que a ≠ 0 e o expoente da incógnita x é igual a 1, de forma que a condição faz parte da própria definição.",
+      "exemplos": [
+        "Se a = 0, a expressão vira apenas b = 0, sem a incógnita x.",
+        "A presença de a ≠ 0 garante que x realmente influencia o valor da expressão."
+      ],
+      "dica": "Toda vez que vir \"ax + b = 0\", confirme mentalmente que a ≠ 0 é parte da definição, não um detalhe opcional."
+    },
+    "lote": 1
+  },
+  {
+    "id": "rac-0038",
+    "tema": "rlm-002",
+    "enunciado": "Qual das equações abaixo está na forma ax + b = 0 descrita pelo texto, com a e b reais e a ≠ 0?",
+    "alternativas": [
+      "5 = 0",
+      "5x² − 15 = 0",
+      "0x + 7 = 0",
+      "5x − 15 = 0"
+    ],
+    "gabarito": "D",
+    "explicacao": {
+      "texto": "Conforme a definição do texto, a equação deve ter a forma ax + b = 0 com a ≠ 0 e expoente de x igual a 1; 5x − 15 = 0 atende a esses requisitos.",
+      "exemplos": [
+        "Em 5x − 15 = 0, a = 5 (diferente de zero) e b = −15.",
+        "Em 0x + 7 = 0, a = 0, o que viola a condição a ≠ 0 exigida pelo texto."
+      ],
+      "dica": "Verifique sempre se o coeficiente de x é diferente de zero antes de classificar uma equação como de 1º grau."
+    },
+    "lote": 1
+  },
+  {
+    "id": "rac-0039",
+    "tema": "rlm-002",
+    "enunciado": "Considerando a definição do texto, se duas equações do 1º grau têm a mesma raiz x = 4, mas uma delas é 3x − 12 = 0 e a outra é 6x − 24 = 0, pode-se afirmar que elas são:",
+    "alternativas": [
+      "Equivalentes, pois possuem exatamente a mesma raiz.",
+      "Não equivalentes, pois possuem coeficientes diferentes.",
+      "Impossíveis, pois nenhuma delas tem solução real.",
+      "Indeterminadas, pois representam a mesma reta no plano."
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "Pela definição do texto, equações são equivalentes quando possuem exatamente a mesma raiz, mesmo com formas algébricas diferentes — como ocorre com 3x − 12 = 0 e 6x − 24 = 0, ambas com raiz x = 4.",
+      "exemplos": [
+        "6x − 24 = 0 é obtida multiplicando todos os termos de 3x − 12 = 0 por 2.",
+        "Substituindo x = 4 em ambas, as igualdades se confirmam."
+      ],
+      "dica": "Coeficientes diferentes não impedem que duas equações sejam equivalentes, desde que a raiz seja a mesma."
+    },
+    "lote": 1
+  },
+  {
+    "id": "rac-0040",
+    "tema": "rlm-003",
+    "enunciado": "Segundo o texto, resolver uma equação do 1º grau consiste em:",
+    "alternativas": [
+      "Isolar a incógnita em um dos membros da igualdade, aplicando operações inversas de forma equivalente aos dois lados.",
+      "Eliminar a incógnita da equação para simplificar o cálculo.",
+      "Multiplicar apenas um dos membros da igualdade pelo valor desejado.",
+      "Substituir a incógnita por um número aleatório até encontrar a resposta certa."
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "O texto define a resolução da equação como isolar a incógnita em um dos membros da igualdade, aplicando operações inversas de forma equivalente aos dois lados.",
+      "exemplos": [
+        "Em 3x − 7 = 8, soma-se 7 aos dois lados para isolar o termo com x.",
+        "Depois, divide-se os dois lados por 3 para isolar x completamente."
+      ],
+      "dica": "O objetivo final é sempre deixar a incógnita sozinha em um dos lados da igualdade."
+    },
+    "lote": 1
+  },
+  {
+    "id": "rac-0041",
+    "tema": "rlm-003",
+    "enunciado": "De acordo com o texto, quais operações inversas são aplicadas para isolar a incógnita em uma equação do 1º grau?",
+    "alternativas": [
+      "Adição/subtração e multiplicação/divisão.",
+      "Apenas adição, nunca subtração.",
+      "Apenas multiplicação, nunca divisão.",
+      "Potenciação e radiciação, apenas."
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "O texto afirma que se aplicam operações inversas (adição/subtração e multiplicação/divisão) de forma equivalente aos dois lados da equação.",
+      "exemplos": [
+        "Para desfazer uma subtração, soma-se o mesmo valor aos dois lados.",
+        "Para desfazer uma multiplicação, divide-se os dois lados pelo mesmo valor."
+      ],
+      "dica": "Cada operação tem sua inversa: some para desfazer subtração, divida para desfazer multiplicação."
+    },
+    "lote": 1
+  },
+  {
+    "id": "rac-0042",
+    "tema": "rlm-003",
+    "enunciado": "O texto descreve o \"princípio fundamental\" da resolução de equações como o princípio da equivalência, segundo o qual:",
+    "alternativas": [
+      "A incógnita deve sempre ficar do lado esquerdo da igualdade.",
+      "Cada lado da igualdade pode receber operações diferentes, desde que o resultado pareça correto.",
+      "Os números devem sempre ficar do lado direito da igualdade.",
+      "Tudo o que se faz de um lado da igualdade deve ser feito também do outro lado."
+    ],
+    "gabarito": "D",
+    "explicacao": {
+      "texto": "O texto afirma que o princípio fundamental é o da equivalência: tudo o que se faz de um lado da igualdade deve ser feito também do outro lado, preservando o equilíbrio da balança representada pelo sinal de igual.",
+      "exemplos": [
+        "Somar 7 apenas do lado esquerdo quebraria o equilíbrio da equação.",
+        "A imagem da balança ajuda a entender por que ambos os lados recebem a mesma operação."
+      ],
+      "dica": "Imagine a equação como uma balança: o que se adiciona ou remove de um prato deve ser feito também no outro."
+    },
+    "lote": 1
+  },
+  {
+    "id": "rac-0043",
+    "tema": "rlm-003",
+    "enunciado": "Segundo o texto, a igualdade em uma equação é comparada a qual imagem, para ilustrar o princípio da equivalência?",
+    "alternativas": [
+      "Um gráfico de barras.",
+      "Um conjunto de números reais.",
+      "Uma balança em equilíbrio.",
+      "Uma reta numérica infinita."
+    ],
+    "gabarito": "C",
+    "explicacao": {
+      "texto": "O texto afirma que o princípio da equivalência preserva o equilíbrio da balança representada pelo sinal de igual.",
+      "exemplos": [
+        "Assim como uma balança, a equação permanece equilibrada se a mesma operação for aplicada aos dois lados.",
+        "Se apenas um lado recebe uma operação, a balança (igualdade) perde o equilíbrio."
+      ],
+      "dica": "Visualize o sinal de igual como os dois pratos de uma balança que precisam permanecer equilibrados."
+    },
+    "lote": 1
+  },
+  {
+    "id": "rac-0044",
+    "tema": "rlm-003",
+    "enunciado": "A técnica popularmente chamada de \"passar para o outro lado trocando o sinal\", segundo o texto, corresponde na verdade a:",
+    "alternativas": [
+      "Ignorar o sinal do termo movido, pois ele não influencia o resultado.",
+      "Aplicar a operação inversa aos dois membros simultaneamente.",
+      "Multiplicar apenas o termo que está sendo movido por −1.",
+      "Trocar a posição da incógnita sem alterar nenhum sinal."
+    ],
+    "gabarito": "B",
+    "explicacao": {
+      "texto": "O texto afirma que a técnica de \"passar para o outro lado trocando o sinal\" nada mais é do que aplicar a operação inversa aos dois membros simultaneamente.",
+      "exemplos": [
+        "Em 3x − 7 = 8, \"passar o −7 para o outro lado como +7\" equivale a somar 7 aos dois lados.",
+        "O resultado visual de \"trocar o sinal\" é apenas um atalho para a operação inversa aplicada igualmente aos dois lados."
+      ],
+      "dica": "Entenda o \"truque\" como um atalho mental para a operação inversa aplicada aos dois lados, não como uma regra mágica isolada."
+    },
+    "lote": 1
+  },
+  {
+    "id": "rac-0045",
+    "tema": "rlm-003",
+    "enunciado": "Resolvendo a equação 3x − 7 = 8 conforme o exemplo do texto, os passos corretos são:",
+    "alternativas": [
+      "Subtrair 7 dos dois lados (3x = 1) e depois dividir os dois lados por 3.",
+      "Dividir os dois lados por 7 antes de qualquer outra operação.",
+      "Somar 7 aos dois lados (3x = 15) e depois dividir os dois lados por 3 (x = 5).",
+      "Somar 8 aos dois lados e depois multiplicar por 3."
+    ],
+    "gabarito": "C",
+    "explicacao": {
+      "texto": "O texto detalha exatamente esse exemplo: \"em 3x − 7 = 8, soma-se 7 aos dois lados (3x = 15) e depois divide-se os dois lados por 3, chegando a x = 5\".",
+      "exemplos": [
+        "3x − 7 + 7 = 8 + 7 resulta em 3x = 15.",
+        "3x ÷ 3 = 15 ÷ 3 resulta em x = 5."
+      ],
+      "dica": "Siga a ordem: primeiro isole o termo com a incógnita, depois elimine o coeficiente que a multiplica."
+    },
+    "lote": 1
+  },
+  {
+    "id": "rac-0046",
+    "tema": "rlm-003",
+    "enunciado": "Qual é o valor final de x na equação 3x − 7 = 8, segundo a resolução apresentada no texto?",
+    "alternativas": [
+      "x = 3",
+      "x = 1",
+      "x = 15",
+      "x = 5"
+    ],
+    "gabarito": "D",
+    "explicacao": {
+      "texto": "O texto afirma que, após somar 7 aos dois lados e dividir por 3, chega-se a x = 5.",
+      "exemplos": [
+        "3x = 15 dividido por 3 resulta em x = 5.",
+        "Substituindo x = 5 na equação original: 3(5) − 7 = 15 − 7 = 8, confirmando a igualdade."
+      ],
+      "dica": "Sempre confira a raiz encontrada substituindo-a na equação original."
+    },
+    "lote": 1
+  },
+  {
+    "id": "rac-0047",
+    "tema": "rlm-003",
+    "enunciado": "Segundo o texto, qual é a \"pegadinha mais comum\" ao resolver equações do 1º grau movendo termos entre os membros?",
+    "alternativas": [
+      "Trocar o sinal de todos os termos da equação, mesmo os que não foram movidos.",
+      "Esquecer de escrever o sinal de igual na equação final.",
+      "Esquecer de trocar o sinal de um termo ao movê-lo, ou trocar o sinal de apenas uma parcela quando há mais de um termo no lado de origem.",
+      "Multiplicar a equação inteira por −1 sem necessidade."
+    ],
+    "gabarito": "C",
+    "explicacao": {
+      "texto": "O texto afirma que a pegadinha mais comum é esquecer de trocar o sinal de um termo ao movê-lo entre os membros, ou trocar o sinal de apenas uma parcela quando o lado de origem tem mais de um termo.",
+      "exemplos": [
+        "Em uma equação com dois termos de um lado, esquecer de trocar o sinal de um deles ao movê-los gera erro.",
+        "Mover um termo sem trocar seu sinal quebra a equivalência da equação."
+      ],
+      "dica": "Ao mover vários termos de uma vez, confira se TODOS tiveram o sinal trocado, não apenas um deles."
+    },
+    "lote": 1
+  },
+  {
+    "id": "rac-0048",
+    "tema": "rlm-003",
+    "enunciado": "Aplicando o mesmo princípio do exemplo do texto (3x − 7 = 8), qual seria o primeiro passo correto para resolver a equação 5x + 3 = 18?",
+    "alternativas": [
+      "Multiplicar os dois lados por 3.",
+      "Somar 3 aos dois lados, obtendo 5x = 21.",
+      "Subtrair 3 dos dois lados, obtendo 5x = 15.",
+      "Dividir os dois lados por 5 antes de eliminar o termo independente."
+    ],
+    "gabarito": "C",
+    "explicacao": {
+      "texto": "Seguindo o princípio da equivalência descrito no texto, deve-se aplicar a operação inversa (subtração) aos dois lados para isolar o termo com x, assim como no exemplo em que se somou 7 aos dois lados de 3x − 7 = 8.",
+      "exemplos": [
+        "5x + 3 − 3 = 18 − 3 resulta em 5x = 15.",
+        "Em seguida, dividindo por 5, obtém-se x = 3."
+      ],
+      "dica": "Para eliminar um termo somado, aplique a operação inversa (subtração) aos dois lados da equação."
+    },
+    "lote": 1
+  },
+  {
+    "id": "rac-0049",
+    "tema": "rlm-003",
+    "enunciado": "Em uma equação do tipo 2x − 4 = x + 9, ao \"mover\" o termo x do lado direito para o esquerdo conforme o princípio descrito no texto, a forma correta é:",
+    "alternativas": [
+      "2x − x − 4 = 9, trocando o sinal do termo movido.",
+      "2x + x − 4 = 9, mantendo o sinal original do termo movido.",
+      "2x − 4 = 9, ignorando o termo x do lado direito.",
+      "2x − 4 − x = −9, trocando apenas o sinal do número 9."
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "Conforme o texto, mover um termo entre os membros equivale a aplicar a operação inversa aos dois lados; o termo \"x\" do lado direito, ao ser subtraído dos dois lados, passa para o esquerdo com sinal trocado, resultando em 2x − x − 4 = 9.",
+      "exemplos": [
+        "Subtraindo x dos dois lados de 2x − 4 = x + 9: 2x − x − 4 = 9.",
+        "Simplificando, x − 4 = 9, logo x = 13."
+      ],
+      "dica": "Lembre-se: o \"truque\" de trocar o sinal só funciona se você entender que é uma subtração (ou soma) aplicada aos dois lados."
+    },
+    "lote": 1
+  },
+  {
+    "id": "rac-0050",
+    "tema": "rlm-004",
+    "enunciado": "Segundo o texto, o que é necessário fazer antes de isolar a incógnita em uma equação do 1º grau com frações?",
+    "alternativas": [
+      "Multiplicar apenas o termo com a incógnita pelo maior denominador.",
+      "Eliminar os denominadores por meio do cálculo do mínimo múltiplo comum (MMC) entre eles.",
+      "Transformar a equação em um sistema linear.",
+      "Somar todos os numeradores, ignorando os denominadores."
+    ],
+    "gabarito": "B",
+    "explicacao": {
+      "texto": "O texto afirma que equações com frações exigem, antes de isolar a incógnita, a eliminação dos denominadores por meio do cálculo do MMC entre eles.",
+      "exemplos": [
+        "Em x/2 + x/3 = 5, o MMC entre 2 e 3 é 6.",
+        "O MMC permite multiplicar todos os termos por um mesmo número, eliminando as frações."
+      ],
+      "dica": "Sempre calcule o MMC de todos os denominadores presentes na equação antes de qualquer outro passo."
+    },
+    "lote": 1
+  },
+  {
+    "id": "rac-0051",
+    "tema": "rlm-004",
+    "enunciado": "De acordo com o texto, após calcular o MMC dos denominadores, o que se deve fazer para transformar a equação em uma equivalente sem frações?",
+    "alternativas": [
+      "Multiplicar todos os termos da equação por esse MMC.",
+      "Multiplicar apenas os termos que já possuem denominador.",
+      "Somar o MMC apenas ao termo independente.",
+      "Dividir todos os termos da equação por esse MMC."
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "O texto afirma que se deve multiplicar todos os termos da equação por esse MMC, transformando-a em uma equação equivalente sem frações.",
+      "exemplos": [
+        "Em x/2 + x/3 = 5, multiplicando todos os termos por 6, obtém-se 3x + 2x = 30.",
+        "O termo 5, mesmo sem denominador explícito, também deve ser multiplicado pelo MMC."
+      ],
+      "dica": "Não esqueça: TODOS os termos da equação devem ser multiplicados pelo MMC, mesmo os que não têm denominador."
+    },
+    "lote": 1
+  },
+  {
+    "id": "rac-0052",
+    "tema": "rlm-004",
+    "enunciado": "Segundo o texto, qual é o erro mais frequente em prova ao resolver equações do 1º grau com frações?",
+    "alternativas": [
+      "Esquecer de multiplicar também os termos que não têm denominador pelo MMC.",
+      "Calcular o MMC de forma errada na maioria das vezes.",
+      "Multiplicar os termos pelo MMC quando isso não é necessário.",
+      "Trocar o sinal dos termos ao isolar a incógnita."
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "O texto afirma que esse passo intermediário é o que mais gera erro em prova, pois o candidato esquece de multiplicar também os termos que não têm denominador, alterando indevidamente a equação original.",
+      "exemplos": [
+        "Em x/4 + 1 = 3, esquecer de multiplicar o \"1\" pelo MMC (4) altera a equação.",
+        "Multiplicar apenas os termos com fração gera uma equação diferente da original."
+      ],
+      "dica": "Revise cada termo da equação após multiplicar pelo MMC, garantindo que nenhum foi deixado de fora."
+    },
+    "lote": 1
+  },
+  {
+    "id": "rac-0053",
+    "tema": "rlm-004",
+    "enunciado": "Na equação x/2 + x/3 = 5, apresentada como exemplo no texto, qual é o MMC entre os denominadores 2 e 3?",
+    "alternativas": [
+      "5",
+      "3",
+      "6",
+      "2"
+    ],
+    "gabarito": "C",
+    "explicacao": {
+      "texto": "O texto afirma explicitamente: \"na equação x/2 + x/3 = 5, o MMC entre 2 e 3 é 6\".",
+      "exemplos": [
+        "Os múltiplos de 2 são 2, 4, 6, 8...; os múltiplos de 3 são 3, 6, 9...; o menor múltiplo comum é 6.",
+        "Multiplicando a equação original por 6, eliminam-se as frações."
+      ],
+      "dica": "O MMC entre dois números é o menor número que é múltiplo de ambos simultaneamente."
+    },
+    "lote": 1
+  },
+  {
+    "id": "rac-0054",
+    "tema": "rlm-004",
+    "enunciado": "Multiplicando todos os termos de x/2 + x/3 = 5 pelo MMC igual a 6, conforme o texto, obtém-se:",
+    "alternativas": [
+      "2x + 3x = 5",
+      "6x + 6x = 30",
+      "3x + 2x = 30",
+      "3x + 2x = 5"
+    ],
+    "gabarito": "C",
+    "explicacao": {
+      "texto": "O texto afirma: \"multiplicando todos os termos por 6, obtém-se 3x + 2x = 30, ou seja, 5x = 30, logo x = 6\".",
+      "exemplos": [
+        "(x/2)·6 = 3x; (x/3)·6 = 2x; 5·6 = 30.",
+        "Somando os termos com x: 3x + 2x = 5x."
+      ],
+      "dica": "Ao multiplicar uma fração pelo MMC, o denominador é cancelado, restando apenas o resultado da divisão multiplicado pelo numerador."
+    },
+    "lote": 1
+  },
+  {
+    "id": "rac-0055",
+    "tema": "rlm-004",
+    "enunciado": "Qual é o valor final de x na equação x/2 + x/3 = 5, segundo a resolução apresentada no texto?",
+    "alternativas": [
+      "x = 5",
+      "x = 30",
+      "x = 10",
+      "x = 6"
+    ],
+    "gabarito": "D",
+    "explicacao": {
+      "texto": "O texto afirma que, após a eliminação das frações, chega-se a 5x = 30, logo x = 6.",
+      "exemplos": [
+        "5x = 30 dividido por 5 resulta em x = 6.",
+        "Substituindo x = 6: 6/2 + 6/3 = 3 + 2 = 5, confirmando a igualdade."
+      ],
+      "dica": "Sempre confirme a solução substituindo o valor encontrado na equação original com frações."
+    },
+    "lote": 1
+  },
+  {
+    "id": "rac-0056",
+    "tema": "rlm-004",
+    "enunciado": "Segundo o texto, qual cuidado adicional surge quando há um número inteiro somado a uma fração, como em x/4 + 1 = 3?",
+    "alternativas": [
+      "O número inteiro deve ser ignorado no cálculo do MMC.",
+      "O termo igual a 1 também deve ser multiplicado pelo MMC.",
+      "Apenas o termo com fração deve ser multiplicado pelo MMC.",
+      "O MMC deve ser calculado apenas entre os números inteiros da equação."
+    ],
+    "gabarito": "B",
+    "explicacao": {
+      "texto": "O texto afirma que, nesse caso, \"o termo igual a 1 também deve ser multiplicado pelo MMC (nesse caso, 4)\".",
+      "exemplos": [
+        "Multiplicando x/4 + 1 = 3 por 4, obtém-se x + 4 = 12.",
+        "Se o \"1\" não fosse multiplicado por 4, a equação ficaria incorreta."
+      ],
+      "dica": "Todo termo da equação, inteiro ou fracionário, deve ser multiplicado pelo MMC, sem exceção."
+    },
+    "lote": 1
+  },
+  {
+    "id": "rac-0057",
+    "tema": "rlm-004",
+    "enunciado": "Resolvendo a equação x/4 + 1 = 3 conforme o texto, multiplicando todos os termos pelo MMC igual a 4, obtém-se:",
+    "alternativas": [
+      "x + 4 = 12",
+      "4x + 4 = 12",
+      "x + 1 = 3",
+      "x + 4 = 3"
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "O texto afirma: \"resultando em x + 4 = 12 e x = 8\", após multiplicar todos os termos de x/4 + 1 = 3 pelo MMC igual a 4.",
+      "exemplos": [
+        "(x/4)·4 = x; 1·4 = 4; 3·4 = 12.",
+        "A equação resultante x + 4 = 12 não possui mais frações."
+      ],
+      "dica": "Multiplique cada termo isoladamente pelo MMC, incluindo os números inteiros."
+    },
+    "lote": 1
+  },
+  {
+    "id": "rac-0058",
+    "tema": "rlm-004",
+    "enunciado": "Qual é o valor final de x na equação x/4 + 1 = 3, segundo a resolução apresentada no texto?",
+    "alternativas": [
+      "x = 12",
+      "x = 8",
+      "x = 3",
+      "x = 4"
+    ],
+    "gabarito": "B",
+    "explicacao": {
+      "texto": "O texto afirma que a resolução de x/4 + 1 = 3 resulta em x + 4 = 12 e x = 8.",
+      "exemplos": [
+        "x + 4 = 12 subtraindo 4 dos dois lados resulta em x = 8.",
+        "Substituindo x = 8: 8/4 + 1 = 2 + 1 = 3, confirmando a igualdade."
+      ],
+      "dica": "Após eliminar as frações, resolva a equação resultante normalmente, isolando a incógnita."
+    },
+    "lote": 1
+  },
+  {
+    "id": "rac-0059",
+    "tema": "rlm-004",
+    "enunciado": "Com base no procedimento descrito no texto para a equação x/2 + x/3 = 5, qual seria o MMC correto a ser usado para eliminar as frações na equação x/5 + x/2 = 7?",
+    "alternativas": [
+      "2",
+      "7",
+      "5",
+      "10"
+    ],
+    "gabarito": "D",
+    "explicacao": {
+      "texto": "Seguindo o mesmo procedimento do texto — calcular o MMC entre os denominadores presentes, como foi feito para 2 e 3 (MMC = 6) — o MMC entre 5 e 2 é 10.",
+      "exemplos": [
+        "Os múltiplos de 5 são 5, 10, 15...; os múltiplos de 2 são 2, 4, 6, 8, 10...; o menor comum é 10.",
+        "Multiplicando a equação por 10: 2x + 5x = 70, logo 7x = 70 e x = 10."
+      ],
+      "dica": "Para encontrar o MMC de dois números, liste seus múltiplos até encontrar o primeiro valor comum a ambos."
+    },
+    "lote": 1
+  },
+  {
+    "id": "rac-0060",
+    "tema": "rlm-005",
+    "enunciado": "Segundo o texto, resolver problemas com equações do 1º grau é a aplicação prática de toda a teoria algébrica, e o processo envolve, nessa ordem:",
+    "alternativas": [
+      "Verificar a resposta antes mesmo de montar a equação.",
+      "Resolver a equação antes de definir a incógnita.",
+      "Definir a incógnita, montar a equação que traduz as condições do problema e resolvê-la.",
+      "Montar a equação sem necessidade de definir a incógnita previamente."
+    ],
+    "gabarito": "C",
+    "explicacao": {
+      "texto": "O texto afirma que o candidato deve definir a incógnita, montar a equação que traduz as condições do problema e, por fim, resolvê-la, sempre verificando se a resposta é coerente com o contexto.",
+      "exemplos": [
+        "Primeiro, chama-se a idade do irmão mais novo de x.",
+        "Depois, monta-se a equação x + 2x = 30 com base no enunciado."
+      ],
+      "dica": "Siga sempre a ordem: definir incógnita, montar equação, resolver e verificar."
+    },
+    "lote": 1
+  },
+  {
+    "id": "rac-0061",
+    "tema": "rlm-005",
+    "enunciado": "De acordo com o texto, além de resolver a equação, o candidato deve sempre:",
+    "alternativas": [
+      "Arredondar a resposta para o número inteiro mais próximo, sempre.",
+      "Ignorar o contexto da questão, pois apenas o valor numérico importa.",
+      "Verificar se a resposta encontrada é coerente com o contexto da questão.",
+      "Multiplicar a resposta final por dois, por segurança."
+    ],
+    "gabarito": "C",
+    "explicacao": {
+      "texto": "O texto afirma que o candidato deve sempre verificar se a resposta encontrada é coerente com o contexto da questão.",
+      "exemplos": [
+        "Uma idade negativa indicaria erro na montagem da equação.",
+        "A verificação final evita que erros de interpretação passem despercebidos."
+      ],
+      "dica": "Nunca entregue a resposta de uma equação sem checar se ela faz sentido no contexto do problema."
+    },
+    "lote": 1
+  },
+  {
+    "id": "rac-0062",
+    "tema": "rlm-005",
+    "enunciado": "Segundo o texto, grandezas como idades, quantidades de pessoas ou de objetos não podem assumir, quando o enunciado exige números inteiros:",
+    "alternativas": [
+      "Valores maiores que 100.",
+      "Valores positivos ou pares.",
+      "Valores menores que 10.",
+      "Valores negativos ou fracionários."
+    ],
+    "gabarito": "D",
+    "explicacao": {
+      "texto": "O texto afirma que grandezas como idades, quantidades de pessoas ou de objetos, por exemplo, não podem assumir valores negativos ou fracionários quando o enunciado exige números inteiros.",
+      "exemplos": [
+        "Uma solução x = −3 para a idade de uma pessoa seria incoerente com o contexto.",
+        "Uma solução x = 4,5 para a quantidade de pessoas também seria incoerente."
+      ],
+      "dica": "Sempre avalie se o tipo de grandeza do problema (idade, quantidade) é compatível com o valor numérico encontrado."
+    },
+    "lote": 1
+  },
+  {
+    "id": "rac-0063",
+    "tema": "rlm-005",
+    "enunciado": "No problema \"A soma das idades de dois irmãos é 30 anos, e um deles tem o dobro da idade do outro\", apresentado no texto, chamando a idade do irmão mais novo de x, a equação montada é:",
+    "alternativas": [
+      "x + 2 = 30",
+      "x + 2x = 30",
+      "2x = 30",
+      "x − 2x = 30"
+    ],
+    "gabarito": "B",
+    "explicacao": {
+      "texto": "O texto afirma: \"chamando a idade do irmão mais novo de x, a equação é x + 2x = 30\".",
+      "exemplos": [
+        "\"Um deles tem o dobro da idade do outro\" traduz-se como 2x para o irmão mais velho.",
+        "A soma das duas idades (x e 2x) totaliza 30 anos."
+      ],
+      "dica": "Identifique a grandeza de referência (o irmão mais novo) antes de montar a equação com o dobro dela."
+    },
+    "lote": 1
+  },
+  {
+    "id": "rac-0064",
+    "tema": "rlm-005",
+    "enunciado": "Resolvendo a equação x + 2x = 30 do problema das idades dos irmãos, segundo o texto, obtém-se:",
+    "alternativas": [
+      "2x = 30, logo x = 15",
+      "3x = 30, logo x = 10",
+      "3x = 28, logo x = 9",
+      "3x = 30, logo x = 15"
+    ],
+    "gabarito": "B",
+    "explicacao": {
+      "texto": "O texto afirma: \"logo 3x = 30 e x = 10\".",
+      "exemplos": [
+        "x + 2x é igual a 3x, somando os coeficientes 1 e 2.",
+        "3x = 30 dividido por 3 resulta em x = 10."
+      ],
+      "dica": "Some sempre os coeficientes de termos semelhantes (x e 2x) antes de isolar a incógnita."
+    },
+    "lote": 1
+  },
+  {
+    "id": "rac-0065",
+    "tema": "rlm-005",
+    "enunciado": "Segundo o texto, qual é a idade do irmão mais velho no problema em que a soma das idades é 30 anos e um deles tem o dobro da idade do outro?",
+    "alternativas": [
+      "15 anos",
+      "20 anos",
+      "30 anos",
+      "10 anos"
+    ],
+    "gabarito": "B",
+    "explicacao": {
+      "texto": "O texto afirma: \"o irmão mais velho tem, portanto, 20 anos\", já que x = 10 representa o irmão mais novo e 2x = 20 representa o mais velho.",
+      "exemplos": [
+        "2x com x = 10 resulta em 20.",
+        "A soma 10 + 20 = 30 confirma a condição do enunciado."
+      ],
+      "dica": "Depois de encontrar x, calcule também as demais grandezas pedidas pelo problema (nesse caso, 2x)."
+    },
+    "lote": 1
+  },
+  {
+    "id": "rac-0066",
+    "tema": "rlm-005",
+    "enunciado": "O texto afirma que a verificação final da resposta no problema das idades dos irmãos (10 + 20 = 30, e 20 é o dobro de 10) tem qual finalidade?",
+    "alternativas": [
+      "Servir apenas como etapa opcional, sem função prática em prova.",
+      "Substituir a necessidade de resolver a equação corretamente.",
+      "Confirmar apenas que a soma das idades está correta, sem relação com a montagem da equação.",
+      "Prevenir erros de interpretação que passaram despercebidos durante a montagem da equação."
+    ],
+    "gabarito": "D",
+    "explicacao": {
+      "texto": "O texto afirma que a verificação final da resposta no enunciado original é a etapa que previne erros de interpretação que passaram despercebidos durante a montagem da equação.",
+      "exemplos": [
+        "Conferir que 10 + 20 = 30 valida a soma das idades do enunciado.",
+        "Conferir que 20 é o dobro de 10 valida a segunda condição do enunciado."
+      ],
+      "dica": "A verificação final deve confirmar TODAS as condições do enunciado, não apenas uma delas."
+    },
+    "lote": 1
+  },
+  {
+    "id": "rac-0067",
+    "tema": "rlm-005",
+    "enunciado": "Aplicando a mesma lógica do texto ao problema \"a soma de dois números é 60, e um deles é o dobro do outro\", chamando o menor número de x, a equação correta seria:",
+    "alternativas": [
+      "x − 2x = 60",
+      "2x = 60",
+      "x + 2x = 60",
+      "x + 2 = 60"
+    ],
+    "gabarito": "C",
+    "explicacao": {
+      "texto": "Seguindo o mesmo padrão do exemplo do texto, em que a soma das idades (x + 2x = 30) representava \"um deles tem o dobro da idade do outro\", a soma de dois números em que um é o dobro do outro segue a mesma estrutura: x + 2x = 60.",
+      "exemplos": [
+        "Resolvendo, 3x = 60, logo x = 20.",
+        "O maior número seria 2x = 40, e a soma 20 + 40 = 60 confirma o resultado."
+      ],
+      "dica": "Problemas com estrutura semelhante (\"soma de dois valores, um sendo o dobro do outro\") seguem o mesmo padrão de equação."
+    },
+    "lote": 1
+  },
+  {
+    "id": "rac-0068",
+    "tema": "rlm-005",
+    "enunciado": "Segundo o texto, por que grandezas como quantidades de pessoas não podem ser, por exemplo, iguais a 4,5 quando o problema exige números inteiros?",
+    "alternativas": [
+      "Porque apenas idades podem ser fracionárias, nunca quantidades de pessoas.",
+      "Porque o enunciado exige números inteiros, e uma quantidade fracionária de pessoas é incoerente com o contexto.",
+      "Porque números fracionários nunca são soluções válidas de equações do 1º grau.",
+      "Porque o MMC da equação impede valores fracionários como resposta."
+    ],
+    "gabarito": "B",
+    "explicacao": {
+      "texto": "O texto afirma que grandezas como quantidades de pessoas ou de objetos não podem assumir valores negativos ou fracionários quando o enunciado exige números inteiros, o que está ligado à etapa de verificar a coerência da resposta com o contexto.",
+      "exemplos": [
+        "Uma \"quantidade de pessoas\" igual a 4,5 não existe na prática.",
+        "Se a equação resultar em valor fracionário nesse contexto, é sinal de erro na montagem."
+      ],
+      "dica": "Sempre avalie se a natureza da grandeza do problema permite o tipo de valor numérico encontrado."
+    },
+    "lote": 1
+  },
+  {
+    "id": "rac-0069",
+    "tema": "rlm-005",
+    "enunciado": "No processo de resolução de problemas descrito no texto, qual é a etapa que vem imediatamente após \"montar a equação que traduz as condições do problema\"?",
+    "alternativas": [
+      "Definir uma nova incógnita para facilitar o cálculo.",
+      "Reescrever o enunciado original do problema.",
+      "Descartar a equação e montar outra equivalente.",
+      "Resolvê-la, verificando se a resposta é coerente com o contexto."
+    ],
+    "gabarito": "D",
+    "explicacao": {
+      "texto": "O texto descreve a sequência: definir a incógnita, montar a equação que traduz as condições do problema e, por fim, resolvê-la, sempre verificando se a resposta encontrada é coerente com o contexto da questão.",
+      "exemplos": [
+        "Depois de montar x + 2x = 30, o passo seguinte é resolver a equação, chegando a x = 10.",
+        "Em seguida, verifica-se que 10 e 20 satisfazem as condições do enunciado."
+      ],
+      "dica": "Memorize a sequência completa do método: definir, montar, resolver e verificar."
+    },
+    "lote": 1
+  },
+  {
+    "id": "rac-0070",
+    "tema": "rlm-006",
+    "enunciado": "Segundo o texto, um sistema linear 2 × 2 é um conjunto de duas equações do 1º grau com duas incógnitas que devem ser satisfeitas:",
+    "alternativas": [
+      "Apenas na segunda equação.",
+      "Uma de cada vez, em qualquer ordem.",
+      "Apenas na primeira equação.",
+      "Simultaneamente."
+    ],
+    "gabarito": "D",
+    "explicacao": {
+      "texto": "O texto define o sistema linear 2 × 2 como um conjunto de duas equações do 1º grau com duas incógnitas que devem ser satisfeitas simultaneamente.",
+      "exemplos": [
+        "O par (x, y) = (6, 4) deve satisfazer as duas equações ao mesmo tempo no exemplo do texto.",
+        "Resolver o sistema significa encontrar esse par ordenado único (ou os pares, conforme o caso)."
+      ],
+      "dica": "\"Simultaneamente\" significa que o mesmo par (x, y) precisa valer para as duas equações ao mesmo tempo."
+    },
+    "lote": 1
+  },
+  {
+    "id": "rac-0071",
+    "tema": "rlm-006",
+    "enunciado": "De acordo com o texto, resolver um sistema linear 2 × 2 significa:",
+    "alternativas": [
+      "Encontrar apenas o valor de x, ignorando y.",
+      "Transformar as duas equações em uma equação do 2º grau.",
+      "Encontrar apenas o valor de y, ignorando x.",
+      "Encontrar o par ordenado (x, y) que torna verdadeiras as duas equações ao mesmo tempo."
+    ],
+    "gabarito": "D",
+    "explicacao": {
+      "texto": "O texto afirma que resolver o sistema significa encontrar o par ordenado (x, y) que torna verdadeiras as duas equações ao mesmo tempo.",
+      "exemplos": [
+        "No exemplo x + y = 10 e x − y = 2, a solução é o par (6, 4).",
+        "Substituindo (6, 4) nas duas equações, ambas se tornam verdadeiras."
+      ],
+      "dica": "A solução de um sistema 2x2 é sempre um par ordenado, não um valor isolado."
+    },
+    "lote": 1
+  },
+  {
+    "id": "rac-0072",
+    "tema": "rlm-006",
+    "enunciado": "Segundo o texto, quanto ao número de soluções, um sistema linear 2 × 2 pode ser classificado como:",
+    "alternativas": [
+      "Possível e determinado (SPD), possível e indeterminado (SPI) ou impossível (SI).",
+      "Linear, quadrático ou cúbico.",
+      "Crescente, decrescente ou constante.",
+      "Positivo, negativo ou nulo."
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "O texto afirma que, quanto ao número de soluções, um sistema pode ser classificado como possível e determinado (SPD), possível e indeterminado (SPI) ou impossível (SI).",
+      "exemplos": [
+        "SPD tem exatamente uma solução.",
+        "SPI tem infinitas soluções, e SI não tem nenhuma solução."
+      ],
+      "dica": "Decore as três siglas e o que cada uma representa quanto ao número de soluções."
+    },
+    "lote": 1
+  },
+  {
+    "id": "rac-0073",
+    "tema": "rlm-006",
+    "enunciado": "O texto apresenta o sistema x + y = 10 e x − y = 2 como exemplo de sistema SPD. Qual é a solução única apontada no texto?",
+    "alternativas": [
+      "x = 6 e y = 4",
+      "x = 5 e y = 5",
+      "x = 8 e y = 2",
+      "x = 4 e y = 6"
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "O texto afirma: \"Um sistema é SPD quando existe exatamente um par (x, y) que satisfaz as duas equações, como em x + y = 10 e x − y = 2, cuja solução única é x = 6 e y = 4\".",
+      "exemplos": [
+        "Substituindo na primeira equação: 6 + 4 = 10, verdadeiro.",
+        "Substituindo na segunda equação: 6 − 4 = 2, verdadeiro."
+      ],
+      "dica": "Para confirmar a solução de um sistema, substitua o par ordenado em AMBAS as equações."
+    },
+    "lote": 1
+  },
+  {
+    "id": "rac-0074",
+    "tema": "rlm-006",
+    "enunciado": "Segundo o texto, um sistema é classificado como SPD (possível e determinado) quando:",
+    "alternativas": [
+      "As duas equações representam retas paralelas e distintas.",
+      "Existe exatamente um par (x, y) que satisfaz as duas equações.",
+      "Não existe nenhum par (x, y) que satisfaça as duas equações.",
+      "Existem infinitos pares (x, y) que satisfazem as duas equações."
+    ],
+    "gabarito": "B",
+    "explicacao": {
+      "texto": "O texto define: \"Um sistema é SPD quando existe exatamente um par (x, y) que satisfaz as duas equações\".",
+      "exemplos": [
+        "O sistema x + y = 10 e x − y = 2 é um exemplo de SPD, com solução única (6, 4).",
+        "Geometricamente, um SPD corresponde a duas retas que se cruzam em um único ponto."
+      ],
+      "dica": "SPD = solução única; associe a letra \"D\" de \"determinado\" a um único valor determinado para cada incógnita."
+    },
+    "lote": 1
+  },
+  {
+    "id": "rac-0075",
+    "tema": "rlm-006",
+    "enunciado": "O texto apresenta x + y = 5 e 2x + 2y = 10 como exemplo de qual classificação de sistema linear?",
+    "alternativas": [
+      "SPI (possível e indeterminado), pois as duas equações representam a mesma reta.",
+      "Nenhuma das classificações, pois o sistema não pode ser resolvido.",
+      "SPD (possível e determinado), pois há solução única.",
+      "SI (impossível), pois as retas são paralelas e distintas."
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "O texto afirma: \"É SPI quando as duas equações representam a mesma reta, gerando infinitas soluções (por exemplo, x + y = 5 e 2x + 2y = 10 são, na prática, a mesma equação)\".",
+      "exemplos": [
+        "2x + 2y = 10 é obtida multiplicando todos os termos de x + y = 5 por 2.",
+        "Como representam a mesma reta, qualquer par (x, y) que satisfaça uma satisfaz a outra."
+      ],
+      "dica": "Se uma equação do sistema é múltipla da outra (mesma reta), o sistema é SPI, com infinitas soluções."
+    },
+    "lote": 1
+  },
+  {
+    "id": "rac-0076",
+    "tema": "rlm-006",
+    "enunciado": "Segundo o texto, um sistema é classificado como SI (impossível) quando as duas equações representam:",
+    "alternativas": [
+      "Retas paralelas e distintas, situação em que nenhum par (x, y) satisfaz ambas ao mesmo tempo.",
+      "A mesma reta, gerando infinitas soluções.",
+      "Retas que se cruzam em exatamente um ponto.",
+      "Retas perpendiculares entre si."
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "O texto afirma: \"é SI quando as duas equações representam retas paralelas e distintas, como x + y = 5 e x + y = 8, situação em que nenhum par (x, y) pode satisfazer ambas ao mesmo tempo\".",
+      "exemplos": [
+        "x + y = 5 e x + y = 8 não podem ser satisfeitas pelo mesmo par (x, y), pois a soma não pode ser 5 e 8 ao mesmo tempo.",
+        "Geometricamente, retas paralelas e distintas nunca se cruzam."
+      ],
+      "dica": "SI = sem solução; associe retas paralelas (que nunca se cruzam) à ausência de soluções comuns."
+    },
+    "lote": 1
+  },
+  {
+    "id": "rac-0077",
+    "tema": "rlm-006",
+    "enunciado": "O texto apresenta x + y = 5 e x + y = 8 como exemplo de qual classificação de sistema linear?",
+    "alternativas": [
+      "SPD (possível e determinado)",
+      "SPI (possível e indeterminado)",
+      "Nenhuma classificação se aplica a esse sistema",
+      "SI (impossível)"
+    ],
+    "gabarito": "D",
+    "explicacao": {
+      "texto": "O texto afirma que esse é o exemplo de sistema SI: \"é SI quando as duas equações representam retas paralelas e distintas, como x + y = 5 e x + y = 8\".",
+      "exemplos": [
+        "As duas equações têm o mesmo coeficiente para x e y, mas termos independentes diferentes (5 e 8).",
+        "Isso indica retas paralelas, que nunca se encontram."
+      ],
+      "dica": "Quando duas equações têm os mesmos coeficientes de x e y, mas constantes diferentes, o sistema é impossível (SI)."
+    },
+    "lote": 1
+  },
+  {
+    "id": "rac-0078",
+    "tema": "rlm-006",
+    "enunciado": "Segundo o texto, por que o sistema formado por x + y = 5 e 2x + 2y = 10 é classificado como SPI, e não como SPD?",
+    "alternativas": [
+      "Porque o sistema possui coeficientes diferentes para x e y.",
+      "Porque o sistema não possui nenhuma solução válida.",
+      "Porque as duas equações representam retas paralelas e distintas, sem solução comum.",
+      "Porque as duas equações representam, na prática, a mesma reta, gerando infinitas soluções, e não uma única."
+    ],
+    "gabarito": "D",
+    "explicacao": {
+      "texto": "O texto explica que, como as duas equações são, na prática, a mesma equação (2x + 2y = 10 é o dobro de x + y = 5), elas representam a mesma reta, gerando infinitas soluções — por isso o sistema é SPI, e não SPD.",
+      "exemplos": [
+        "Qualquer par (x, y) que satisfaça x + y = 5 também satisfaz 2x + 2y = 10.",
+        "Por exemplo, (2, 3) satisfaz ambas as equações."
+      ],
+      "dica": "Antes de classificar um sistema, verifique se uma equação é múltipla da outra: isso indica SPI."
+    },
+    "lote": 1
+  },
+  {
+    "id": "rac-0079",
+    "tema": "rlm-006",
+    "enunciado": "Com base nas classificações apresentadas no texto, um sistema cujas duas equações representam retas que se cruzam em um único ponto do plano cartesiano é classificado como:",
+    "alternativas": [
+      "Nenhuma das classificações descritas no texto",
+      "SPD (possível e determinado)",
+      "SI (impossível)",
+      "SPI (possível e indeterminado)"
+    ],
+    "gabarito": "B",
+    "explicacao": {
+      "texto": "Segundo o texto, o sistema é SPD quando existe exatamente um par (x, y) que satisfaz as duas equações, o que corresponde geometricamente a duas retas que se cruzam em um único ponto, como no exemplo x + y = 10 e x − y = 2.",
+      "exemplos": [
+        "O ponto de cruzamento das retas representa a solução única do sistema.",
+        "No exemplo do texto, esse ponto é (6, 4)."
+      ],
+      "dica": "Relacione cada classificação (SPD, SPI, SI) à posição geométrica das retas: cruzam em um ponto, coincidem, ou são paralelas e distintas."
+    },
+    "lote": 1
+  },
+  {
+    "id": "rac-0080",
+    "tema": "rlm-007",
+    "enunciado": "Segundo o texto, o método da substituição para resolver sistemas lineares consiste em:",
+    "alternativas": [
+      "Somar as duas equações membro a membro diretamente.",
+      "Multiplicar as duas equações por números diferentes antes de qualquer outro passo.",
+      "Substituir as duas incógnitas por zero para testar a consistência do sistema.",
+      "Isolar uma das incógnitas em uma das equações e substituir essa expressão na outra equação."
+    ],
+    "gabarito": "D",
+    "explicacao": {
+      "texto": "O texto define o método da substituição como isolar uma das incógnitas em uma das equações e substituir essa expressão na outra equação, reduzindo o sistema a uma única equação do 1º grau.",
+      "exemplos": [
+        "No sistema { y = x + 3 ; 2x + y = 12 }, substitui-se y por (x + 3) na segunda equação.",
+        "Isso reduz o sistema a uma única equação com uma incógnita: 2x + (x + 3) = 12."
+      ],
+      "dica": "O nome \"substituição\" vem exatamente de substituir uma expressão isolada no lugar da incógnita na outra equação."
+    },
+    "lote": 1
+  },
+  {
+    "id": "rac-0081",
+    "tema": "rlm-007",
+    "enunciado": "De acordo com o texto, após substituir a expressão isolada na outra equação, o sistema é reduzido a:",
+    "alternativas": [
+      "Duas equações independentes sem relação entre si.",
+      "Uma equação do 2º grau com duas raízes.",
+      "Uma única equação do 1º grau com uma incógnita, que pode ser resolvida normalmente.",
+      "Um sistema com três equações e três incógnitas."
+    ],
+    "gabarito": "C",
+    "explicacao": {
+      "texto": "O texto afirma que a substituição reduz o sistema a uma única equação do 1º grau com uma incógnita, que pode ser resolvida normalmente.",
+      "exemplos": [
+        "No exemplo do texto, a substituição gera 2x + (x + 3) = 12, uma equação só com x.",
+        "Resolvendo essa equação, encontra-se x = 3."
+      ],
+      "dica": "O objetivo da substituição é sempre reduzir duas incógnitas a apenas uma, temporariamente."
+    },
+    "lote": 1
+  },
+  {
+    "id": "rac-0082",
+    "tema": "rlm-007",
+    "enunciado": "Segundo o texto, após encontrar o valor da primeira incógnita pelo método da substituição, o que se deve fazer para obter a segunda incógnita?",
+    "alternativas": [
+      "Substituir o valor encontrado na própria equação de onde a expressão foi tirada, sem necessidade de outra equação.",
+      "Descartar o valor encontrado, pois ele não é necessário para a segunda incógnita.",
+      "Substituir o valor encontrado de volta na expressão isolada inicialmente.",
+      "Resolver novamente o sistema do zero, ignorando o valor já encontrado."
+    ],
+    "gabarito": "C",
+    "explicacao": {
+      "texto": "O texto afirma que \"o valor encontrado é então substituído de volta para obter a segunda incógnita\", referindo-se à expressão isolada (y = x + 3 no exemplo).",
+      "exemplos": [
+        "Encontrado x = 3, substitui-se em y = x + 3, obtendo y = 6.",
+        "O par ordenado final da solução é (3, 6)."
+      ],
+      "dica": "Depois de achar uma incógnita, sempre volte à expressão isolada originalmente para achar a outra."
+    },
+    "lote": 1
+  },
+  {
+    "id": "rac-0083",
+    "tema": "rlm-007",
+    "enunciado": "Segundo o texto, o método da substituição é especialmente eficiente quando:",
+    "alternativas": [
+      "Uma das equações já apresenta uma incógnita isolada ou com coeficiente igual a 1.",
+      "Nenhuma das equações possui incógnita isolada.",
+      "O sistema possui mais de duas equações.",
+      "As duas equações têm coeficientes muito grandes para ambas as incógnitas."
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "O texto afirma que esse método é especialmente eficiente quando uma das equações já apresenta uma incógnita isolada ou com coeficiente igual a 1, evitando cálculos desnecessários com frações.",
+      "exemplos": [
+        "No exemplo, y = x + 3 já tem y isolado, facilitando a substituição direta.",
+        "Se nenhuma incógnita estivesse isolada, seria necessário isolar uma antes de substituir."
+      ],
+      "dica": "Procure, antes de escolher o método, se alguma equação do sistema já tem uma incógnita isolada ou com coeficiente 1."
+    },
+    "lote": 1
+  },
+  {
+    "id": "rac-0084",
+    "tema": "rlm-007",
+    "enunciado": "No sistema { y = x + 3 ; 2x + y = 12 }, apresentado como exemplo no texto, ao substituir y por (x + 3) na segunda equação, obtém-se:",
+    "alternativas": [
+      "2(x + 3) = 12",
+      "2x + (x + 3) = 12",
+      "2x + x = 12 + 3",
+      "x + (2x + 3) = 12"
+    ],
+    "gabarito": "B",
+    "explicacao": {
+      "texto": "O texto afirma: \"substitui-se y por (x + 3) na segunda equação: 2x + (x + 3) = 12\".",
+      "exemplos": [
+        "A segunda equação original é 2x + y = 12.",
+        "Substituindo y pela expressão isolada na primeira equação, chega-se a 2x + (x + 3) = 12."
+      ],
+      "dica": "Substitua a incógnita isolada exatamente onde ela aparece na outra equação do sistema, sem alterar os demais termos."
+    },
+    "lote": 1
+  },
+  {
+    "id": "rac-0085",
+    "tema": "rlm-007",
+    "enunciado": "Resolvendo a equação 2x + (x + 3) = 12 do exemplo do texto, obtém-se:",
+    "alternativas": [
+      "3x = 15, logo x = 5",
+      "3x = 12, logo x = 4",
+      "3x = 9, logo x = 3",
+      "2x = 9, logo x = 4,5"
+    ],
+    "gabarito": "C",
+    "explicacao": {
+      "texto": "O texto afirma: \"ou seja, 3x = 9, logo x = 3\".",
+      "exemplos": [
+        "2x + x + 3 = 12 simplifica para 3x + 3 = 12.",
+        "Subtraindo 3 dos dois lados: 3x = 9, logo x = 3."
+      ],
+      "dica": "Simplifique primeiro os termos semelhantes (2x e x) antes de isolar a incógnita."
+    },
+    "lote": 1
+  },
+  {
+    "id": "rac-0086",
+    "tema": "rlm-007",
+    "enunciado": "Segundo o texto, qual é o valor de y no sistema { y = x + 3 ; 2x + y = 12 }, após encontrar x = 3?",
+    "alternativas": [
+      "y = 3",
+      "y = 9",
+      "y = 6",
+      "y = 12"
+    ],
+    "gabarito": "C",
+    "explicacao": {
+      "texto": "O texto afirma: \"substituindo de volta em y = x + 3, obtém-se y = 6\".",
+      "exemplos": [
+        "y = x + 3 com x = 3 resulta em y = 3 + 3 = 6.",
+        "Verificando na segunda equação: 2(3) + 6 = 6 + 6 = 12, confirmando a solução."
+      ],
+      "dica": "Sempre confirme a solução encontrada substituindo o par (x, y) na equação original que não foi usada na última substituição."
+    },
+    "lote": 1
+  },
+  {
+    "id": "rac-0087",
+    "tema": "rlm-007",
+    "enunciado": "Segundo o texto, qual é a \"pegadinha mais comum\" ao aplicar o método da substituição?",
+    "alternativas": [
+      "Utilizar o método da adição em vez do método da substituição.",
+      "Substituir a expressão isolada corretamente na outra equação do sistema.",
+      "Esquecer de isolar qualquer incógnita antes de começar o método.",
+      "Substituir a expressão isolada na própria equação de onde ela foi tirada, em vez de na outra equação."
+    ],
+    "gabarito": "D",
+    "explicacao": {
+      "texto": "O texto afirma que a pegadinha mais comum é substituir a expressão isolada na própria equação de onde ela foi tirada, em vez de substituí-la na outra equação do sistema, o que gera uma identidade sem sentido (0 = 0) e nenhuma informação nova.",
+      "exemplos": [
+        "Substituir y = x + 3 na própria equação y = x + 3 geraria x + 3 = x + 3, ou seja, 0 = 0.",
+        "Essa identidade não fornece nenhuma informação nova sobre o valor de x."
+      ],
+      "dica": "Sempre substitua a expressão isolada na OUTRA equação do sistema, nunca na mesma de onde ela foi extraída."
+    },
+    "lote": 1
+  },
+  {
+    "id": "rac-0088",
+    "tema": "rlm-007",
+    "enunciado": "Segundo o texto, o que ocorre quando a expressão isolada é substituída, por engano, na própria equação de onde foi tirada?",
+    "alternativas": [
+      "Gera-se uma identidade sem sentido (0 = 0) e nenhuma informação nova.",
+      "O sistema passa a ser classificado como impossível (SI).",
+      "O sistema é resolvido corretamente, apenas de forma mais lenta.",
+      "Obtém-se diretamente o valor da segunda incógnita."
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "O texto afirma que esse erro gera uma identidade sem sentido (0 = 0) e nenhuma informação nova.",
+      "exemplos": [
+        "Substituir y = x + 3 em y = x + 3 resulta em x + 3 = x + 3, que se reduz a 0 = 0.",
+        "Essa identidade não permite encontrar o valor de x nem de y."
+      ],
+      "dica": "Se ao substituir você obtiver uma identidade do tipo 0 = 0, revise em qual equação fez a substituição."
+    },
+    "lote": 1
+  },
+  {
+    "id": "rac-0089",
+    "tema": "rlm-007",
+    "enunciado": "Com base no procedimento descrito no texto, ao resolver o sistema { x = y + 2 ; 3y + x = 10 } pelo método da substituição, a equação resultante após substituir x na segunda equação é:",
+    "alternativas": [
+      "y + (3y + 2) = 10",
+      "3y + (y + 2) = 10",
+      "3y + y = 10 + 2",
+      "3(y + 2) = 10"
+    ],
+    "gabarito": "B",
+    "explicacao": {
+      "texto": "Seguindo o mesmo procedimento do exemplo do texto — em que y foi substituído por (x + 3) na segunda equação, gerando 2x + (x + 3) = 12 — aqui x deve ser substituído por (y + 2) na segunda equação, gerando 3y + (y + 2) = 10.",
+      "exemplos": [
+        "Simplificando, 3y + y + 2 = 10, ou seja, 4y + 2 = 10.",
+        "Resolvendo, 4y = 8, logo y = 2, e x = y + 2 = 4."
+      ],
+      "dica": "Substitua sempre a incógnita isolada na equação em que ela aparece, exatamente como no exemplo do texto."
+    },
+    "lote": 1
+  },
+  {
+    "id": "rac-0090",
+    "tema": "rlm-008",
+    "enunciado": "Segundo o texto, o método da adição (ou soma) para resolver sistemas lineares consiste em:",
+    "alternativas": [
+      "Dividir as duas equações por um mesmo número antes de somá-las.",
+      "Isolar uma das incógnitas e substituí-la na outra equação.",
+      "Subtrair uma equação da outra sem qualquer ajuste prévio de coeficientes.",
+      "Multiplicar uma ou ambas as equações por números convenientes, de modo que os coeficientes de uma incógnita fiquem simétricos."
+    ],
+    "gabarito": "D",
+    "explicacao": {
+      "texto": "O texto define o método da adição como multiplicar uma ou ambas as equações por números convenientes, de modo que os coeficientes de uma das incógnitas fiquem simétricos (iguais em módulo, mas com sinais opostos).",
+      "exemplos": [
+        "No exemplo do texto, os coeficientes de y em 2x + 3y = 13 e 4x − 3y = 5 já são simétricos (+3 e −3).",
+        "Somando as duas equações, o termo em y é eliminado."
+      ],
+      "dica": "O objetivo do ajuste de coeficientes é sempre fazer com que uma das incógnitas se cancele ao somar as equações."
+    },
+    "lote": 1
+  },
+  {
+    "id": "rac-0091",
+    "tema": "rlm-008",
+    "enunciado": "De acordo com o texto, o que significa dizer que os coeficientes de uma incógnita ficam \"simétricos\" no método da adição?",
+    "alternativas": [
+      "São exatamente iguais, inclusive no sinal.",
+      "Ambos são iguais a zero.",
+      "São iguais em módulo, mas com sinais opostos.",
+      "Um é o dobro do outro, com o mesmo sinal."
+    ],
+    "gabarito": "C",
+    "explicacao": {
+      "texto": "O texto define coeficientes simétricos como \"iguais em módulo, mas com sinais opostos\".",
+      "exemplos": [
+        "+3 e −3 são simétricos, pois têm o mesmo módulo (3) e sinais opostos.",
+        "Ao somar +3y e −3y, o resultado é zero, eliminando a incógnita y."
+      ],
+      "dica": "Lembre-se: simétrico não significa \"igual\", mas \"igual em módulo e com sinal invertido\"."
+    },
+    "lote": 1
+  },
+  {
+    "id": "rac-0092",
+    "tema": "rlm-008",
+    "enunciado": "Segundo o texto, ao somar as duas equações membro a membro no método da adição, o que ocorre com a incógnita cujos coeficientes são simétricos?",
+    "alternativas": [
+      "Ela se torna uma incógnita de 2º grau.",
+      "Ela permanece inalterada na equação resultante.",
+      "Ela é eliminada, restando uma equação do 1º grau com uma única variável.",
+      "Ela dobra de valor, facilitando o cálculo posterior."
+    ],
+    "gabarito": "C",
+    "explicacao": {
+      "texto": "O texto afirma que, ao somar as duas equações membro a membro, essa incógnita é eliminada, restando uma equação do 1º grau com uma única variável.",
+      "exemplos": [
+        "No exemplo, somando 2x + 3y = 13 e 4x − 3y = 5, o termo em y desaparece.",
+        "Resta apenas uma equação com a incógnita x: 6x = 18."
+      ],
+      "dica": "A eliminação da incógnita é o objetivo central do método da adição: reduzir o sistema a uma equação com uma só variável."
+    },
+    "lote": 1
+  },
+  {
+    "id": "rac-0093",
+    "tema": "rlm-008",
+    "enunciado": "Segundo o texto, o método da adição é vantajoso quando:",
+    "alternativas": [
+      "O sistema possui apenas uma equação.",
+      "Nenhuma incógnita aparece isolada e os coeficientes permitem um ajuste simples por meio do MMC.",
+      "Os coeficientes das incógnitas são sempre iguais a 1.",
+      "Uma das incógnitas já aparece isolada em uma das equações."
+    ],
+    "gabarito": "B",
+    "explicacao": {
+      "texto": "O texto afirma que esse método é vantajoso quando nenhuma incógnita aparece isolada e os coeficientes permitem um ajuste simples por meio do MMC.",
+      "exemplos": [
+        "Em 2x + 3y = 13 e 4x − 3y = 5, nenhuma incógnita está isolada inicialmente.",
+        "Os coeficientes de y (3 e −3) já permitem a eliminação direta, sem necessidade de ajustes adicionais."
+      ],
+      "dica": "Avalie se alguma equação já tem incógnita isolada: se não tiver, o método da adição costuma ser mais prático."
+    },
+    "lote": 1
+  },
+  {
+    "id": "rac-0094",
+    "tema": "rlm-008",
+    "enunciado": "No sistema { 2x + 3y = 13 ; 4x − 3y = 5 }, apresentado como exemplo no texto, os coeficientes de y são descritos como:",
+    "alternativas": [
+      "Nulos em ambas as equações.",
+      "Já simétricos (+3 e −3).",
+      "Iguais e de mesmo sinal (+3 e +3).",
+      "Diferentes em módulo, exigindo multiplicação prévia."
+    ],
+    "gabarito": "B",
+    "explicacao": {
+      "texto": "O texto afirma: \"no sistema { 2x + 3y = 13 ; 4x − 3y = 5 }, os coeficientes de y já são simétricos (+3 e −3)\".",
+      "exemplos": [
+        "Isso permite somar as equações diretamente, sem necessidade de multiplicar por números convenientes antes.",
+        "Ao somar, o termo em y se cancela: +3y + (−3y) = 0."
+      ],
+      "dica": "Antes de aplicar ajustes com MMC, verifique se os coeficientes de alguma incógnita já são simétricos."
+    },
+    "lote": 1
+  },
+  {
+    "id": "rac-0095",
+    "tema": "rlm-008",
+    "enunciado": "Somando as equações 2x + 3y = 13 e 4x − 3y = 5 membro a membro, conforme o texto, obtém-se:",
+    "alternativas": [
+      "6y = 18",
+      "2x = 18",
+      "6x = 8",
+      "6x = 18"
+    ],
+    "gabarito": "D",
+    "explicacao": {
+      "texto": "O texto afirma: \"somando as equações membro a membro, obtém-se 6x = 18\".",
+      "exemplos": [
+        "2x + 4x = 6x, e 3y + (−3y) = 0.",
+        "13 + 5 = 18, resultando na equação 6x = 18."
+      ],
+      "dica": "Some os termos semelhantes de cada lado da igualdade separadamente: os termos em x, os termos em y e os termos independentes."
+    },
+    "lote": 1
+  },
+  {
+    "id": "rac-0096",
+    "tema": "rlm-008",
+    "enunciado": "Segundo o texto, qual é o valor de x obtido ao resolver 6x = 18 no exemplo do sistema { 2x + 3y = 13 ; 4x − 3y = 5 }?",
+    "alternativas": [
+      "x = 6",
+      "x = 2",
+      "x = 18",
+      "x = 3"
+    ],
+    "gabarito": "D",
+    "explicacao": {
+      "texto": "O texto afirma: \"obtém-se 6x = 18, logo x = 3\".",
+      "exemplos": [
+        "6x = 18 dividido por 6 resulta em x = 3.",
+        "Esse valor de x é então usado para encontrar y, substituindo em uma das equações originais."
+      ],
+      "dica": "Após eliminar uma incógnita, resolva a equação restante normalmente, dividindo pelo coeficiente da variável remanescente."
+    },
+    "lote": 1
+  },
+  {
+    "id": "rac-0097",
+    "tema": "rlm-008",
+    "enunciado": "Segundo o texto, substituindo x = 3 em uma das equações originais do sistema { 2x + 3y = 13 ; 4x − 3y = 5 }, o valor de y encontrado é:",
+    "alternativas": [
+      "y = 3",
+      "y = 7",
+      "y = 13/3",
+      "y = 7/3"
+    ],
+    "gabarito": "D",
+    "explicacao": {
+      "texto": "O texto afirma: \"substituindo em qualquer uma das equações originais chega-se a y = 7/3\".",
+      "exemplos": [
+        "Substituindo x = 3 em 2x + 3y = 13: 6 + 3y = 13, logo 3y = 7, ou seja, y = 7/3.",
+        "O mesmo resultado é obtido substituindo x = 3 na outra equação do sistema."
+      ],
+      "dica": "Qualquer uma das duas equações originais pode ser usada para encontrar a segunda incógnita, após descobrir a primeira."
+    },
+    "lote": 1
+  },
+  {
+    "id": "rac-0098",
+    "tema": "rlm-008",
+    "enunciado": "Segundo o texto, o que se deve fazer quando o resultado de um sistema linear não é um número inteiro, como no caso de y = 7/3?",
+    "alternativas": [
+      "Vale a pena reconferir a montagem das equações, já que provas de concurso costumam elaborar sistemas com soluções inteiras.",
+      "Descartar a equação e recomeçar o sistema do zero obrigatoriamente.",
+      "Aceitar o resultado sem qualquer verificação adicional, pois frações são sempre esperadas.",
+      "Arredondar o resultado para o número inteiro mais próximo automaticamente."
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "O texto afirma: \"caso o resultado não seja inteiro, vale a pena reconferir a montagem das equações, já que provas de concurso costumam elaborar sistemas com soluções inteiras\".",
+      "exemplos": [
+        "Um resultado fracionário pode indicar um erro de cópia ou de montagem do sistema original.",
+        "Reconferir os coeficientes das equações pode revelar o erro antes de prosseguir."
+      ],
+      "dica": "Resultados fracionários em questões de concurso são um sinal de alerta para reconferir a montagem do sistema."
+    },
+    "lote": 1
+  },
+  {
+    "id": "rac-0099",
+    "tema": "rlm-008",
+    "enunciado": "Com base no procedimento descrito no texto para o sistema { 2x + 3y = 13 ; 4x − 3y = 5 }, qual seria o primeiro passo ao aplicar o método da adição em um sistema cujos coeficientes de uma incógnita NÃO são simétricos de início?",
+    "alternativas": [
+      "Somar as equações imediatamente, independentemente dos coeficientes.",
+      "Multiplicar uma ou ambas as equações por números convenientes até que os coeficientes dessa incógnita fiquem simétricos.",
+      "Dividir as duas equações pelo mesmo número para zerar os coeficientes.",
+      "Substituir diretamente uma incógnita pela outra sem qualquer ajuste."
+    ],
+    "gabarito": "B",
+    "explicacao": {
+      "texto": "O texto afirma que o método da adição consiste em multiplicar uma ou ambas as equações por números convenientes, de modo que os coeficientes de uma das incógnitas fiquem simétricos, antes de somá-las; no exemplo dado isso já estava pronto, mas esse é o passo geral do método.",
+      "exemplos": [
+        "Se os coeficientes de y fossem +2 e −3, poderia ser necessário multiplicar as equações por 3 e por 2, respectivamente, para igualar os módulos.",
+        "Esse ajuste usa o mesmo princípio do MMC mencionado no texto."
+      ],
+      "dica": "Quando os coeficientes não são simétricos de início, use o MMC entre eles para decidir por quais números multiplicar cada equação."
+    },
+    "lote": 1
+  },
+  {
+    "id": "rac-0179",
+    "tema": "rlm-017",
+    "enunciado": "A função afim é toda função f: ℝ → ℝ definida por uma lei de formação do tipo f(x) = ax + b. Qual é a condição obrigatória sobre os coeficientes a e b para que essa função seja classificada como afim?",
+    "alternativas": [
+      "a deve ser um número inteiro e b um número racional",
+      "a e b são números reais, com b ≠ 0",
+      "a e b devem ser ambos positivos",
+      "a e b devem ser iguais entre si",
+      "a e b são números reais, com a ≠ 0"
+    ],
+    "gabarito": "E",
+    "explicacao": {
+      "texto": "A definição de função afim exige que a e b sejam números reais e que a seja diferente de zero; não há exigência sobre o sinal de b, que pode inclusive ser zero.",
+      "exemplos": [
+        "Em f(x) = 5x + 0, temos a = 5 (diferente de zero) e b = 0, e a função ainda é afim.",
+        "Em f(x) = -2x + 7, a = -2 ≠ 0 e b = 7, satisfazendo a condição."
+      ],
+      "dica": "Lembre-se: o que não pode ser zero é o coeficiente a, não o b."
+    },
+    "lote": 1
+  },
+  {
+    "id": "rac-0180",
+    "tema": "rlm-017",
+    "enunciado": "Quando, na lei de formação f(x) = ax + b de uma função afim, o coeficiente b é igual a zero, essa função recebe um nome especial. Qual é esse nome?",
+    "alternativas": [
+      "Função quadrática",
+      "Função constante",
+      "Função linear",
+      "Função afim pura",
+      "Função identidade"
+    ],
+    "gabarito": "C",
+    "explicacao": {
+      "texto": "Quando b = 0, a função afim f(x) = ax passa a ser chamada de função linear.",
+      "exemplos": [
+        "f(x) = 4x é uma função linear, pois b = 0.",
+        "f(x) = -x também é linear, já que b = 0 e a = -1."
+      ],
+      "dica": "Função linear é apenas um caso particular da função afim, com b = 0."
+    },
+    "lote": 1
+  },
+  {
+    "id": "rac-0181",
+    "tema": "rlm-017",
+    "enunciado": "Qual é o nome dado à função afim quando, simultaneamente, a = 1 e b = 0?",
+    "alternativas": [
+      "Função bijetora simples",
+      "Função linear genérica",
+      "Função nula",
+      "Função identidade",
+      "Função unitária"
+    ],
+    "gabarito": "D",
+    "explicacao": {
+      "texto": "Quando a = 1 e b = 0, a lei de formação se reduz a f(x) = x, que é chamada de função identidade.",
+      "exemplos": [
+        "f(x) = x é a função identidade, pois f(5) = 5.",
+        "Para qualquer x, f(x) = x devolve o próprio valor de entrada."
+      ],
+      "dica": "A função identidade devolve exatamente o valor que recebeu como entrada."
+    },
+    "lote": 1
+  },
+  {
+    "id": "rac-0182",
+    "tema": "rlm-017",
+    "enunciado": "Em relação ao gráfico de qualquer função afim f(x) = ax + b, assinale a alternativa correta.",
+    "alternativas": [
+      "É sempre uma parábola com concavidade voltada para cima",
+      "É sempre uma reta paralela ao eixo y",
+      "É sempre uma curva que passa pela origem",
+      "É sempre uma reta paralela ao eixo x",
+      "É sempre uma reta não paralela ao eixo y"
+    ],
+    "gabarito": "E",
+    "explicacao": {
+      "texto": "O gráfico de qualquer função afim é sempre uma reta não paralela ao eixo y, sendo que os coeficientes a e b determinam sua posição e inclinação.",
+      "exemplos": [
+        "O gráfico de f(x) = 2x + 1 é uma reta inclinada em relação ao eixo y.",
+        "O gráfico de f(x) = -3x + 4 também é uma reta não paralela ao eixo y."
+      ],
+      "dica": "Uma reta paralela ao eixo y não poderia representar uma função, pois haveria mais de um valor de y para um mesmo x."
+    },
+    "lote": 1
+  },
+  {
+    "id": "rac-0183",
+    "tema": "rlm-017",
+    "enunciado": "Na função afim f(x) = 3x − 2, qual é o valor do coeficiente linear b e em qual ponto a reta corta o eixo y?",
+    "alternativas": [
+      "b = −3; corta o eixo y em (0, −3)",
+      "b = 2; corta o eixo y em (0, 2)",
+      "b = −2; corta o eixo y em (−2, 0)",
+      "b = −2; corta o eixo y em (0, −2)",
+      "b = 3; corta o eixo y em (0, 3)"
+    ],
+    "gabarito": "D",
+    "explicacao": {
+      "texto": "Em f(x) = 3x − 2, tem-se a = 3 e b = −2, de modo que a reta corta o eixo y exatamente no ponto (0, −2).",
+      "exemplos": [
+        "Calculando f(0) = 3(0) − 2 = −2, confirma-se o ponto (0, −2).",
+        "Em f(x) = 3x − 2, o termo independente −2 é o próprio valor de b."
+      ],
+      "dica": "O ponto onde a reta corta o eixo y sempre tem abscissa igual a zero e ordenada igual a b."
+    },
+    "lote": 1
+  },
+  {
+    "id": "rac-0184",
+    "tema": "rlm-017",
+    "enunciado": "Considerando a função afim f(x) = 3x − 2, mencionada como exemplo, qual é o comportamento dessa função em relação ao crescimento, e por quê?",
+    "alternativas": [
+      "É crescente, pois o coeficiente b = −2 é negativo",
+      "É decrescente, pois o coeficiente a = 3 é positivo",
+      "É crescente, pois o coeficiente a = 3 é positivo",
+      "É constante, pois a função não depende de x",
+      "É decrescente, pois b é negativo"
+    ],
+    "gabarito": "C",
+    "explicacao": {
+      "texto": "A função f(x) = 3x − 2 é crescente porque seu coeficiente a é igual a 3, um valor positivo.",
+      "exemplos": [
+        "Como a = 3 > 0, à medida que x aumenta, f(x) também aumenta.",
+        "Se fosse a = −3, a função seria decrescente em vez de crescente."
+      ],
+      "dica": "O sinal de a, e não o de b, é o responsável por determinar se a função é crescente ou decrescente."
+    },
+    "lote": 1
+  },
+  {
+    "id": "rac-0185",
+    "tema": "rlm-017",
+    "enunciado": "Sobre a função afim f: ℝ → ℝ, dada por f(x) = ax + b, é correto afirmar que:",
+    "alternativas": [
+      "Apenas o coeficiente a determina a posição da reta, sendo b irrelevante",
+      "A posição da reta independe dos valores de a e b",
+      "Os coeficientes a e b determinam completamente a posição e a inclinação da reta no plano cartesiano",
+      "Apenas o coeficiente b determina a inclinação da reta",
+      "Somente funções com b = 0 possuem gráfico em forma de reta"
+    ],
+    "gabarito": "C",
+    "explicacao": {
+      "texto": "Os coeficientes a e b, juntos, determinam completamente a posição e a inclinação da reta que representa a função afim no plano cartesiano.",
+      "exemplos": [
+        "Alterar o valor de a muda a inclinação da reta, enquanto alterar b desloca a reta verticalmente.",
+        "Duas retas com mesmo a e b diferentes são paralelas, mas cortam o eixo y em pontos diferentes."
+      ],
+      "dica": "Pense em a como responsável pela inclinação e em b como responsável pela posição vertical da reta."
+    },
+    "lote": 1
+  },
+  {
+    "id": "rac-0186",
+    "tema": "rlm-017",
+    "enunciado": "Uma função f: ℝ → ℝ é definida por f(x) = 0x + 7, ou seja, com a = 0. De acordo com a definição apresentada, essa função pode ser classificada como função afim?",
+    "alternativas": [
+      "Sim, pois a = 0 caracteriza a função identidade",
+      "Não, pois a definição de função afim exige a ≠ 0",
+      "Sim, pois toda função do tipo f(x) = ax + b é afim",
+      "Sim, desde que b seja diferente de zero",
+      "Não, pois toda função afim exige b = 0"
+    ],
+    "gabarito": "B",
+    "explicacao": {
+      "texto": "A definição apresentada exige explicitamente que a ≠ 0; portanto, uma lei com a = 0 não se enquadra como função afim.",
+      "exemplos": [
+        "f(x) = 0x + 7 é, na verdade, uma função constante, não uma função afim.",
+        "Para ser afim, é necessário que o coeficiente a seja diferente de zero, garantindo a inclinação da reta."
+      ],
+      "dica": "Repare que a exigência a ≠ 0 é o que distingue a função afim de uma função constante."
+    },
+    "lote": 1
+  },
+  {
+    "id": "rac-0187",
+    "tema": "rlm-017",
+    "enunciado": "A respeito da relação entre a função linear e a função afim, assinale a alternativa correta.",
+    "alternativas": [
+      "A função linear é definida apenas para valores negativos de x",
+      "A função linear exige que a seja igual a zero",
+      "Toda função linear é um caso particular de função afim, com b = 0",
+      "Função linear e função afim são conceitos totalmente independentes",
+      "Toda função afim é um caso particular de função linear"
+    ],
+    "gabarito": "C",
+    "explicacao": {
+      "texto": "A função linear é definida como a função afim em que o coeficiente b é igual a zero, sendo portanto um caso particular dela.",
+      "exemplos": [
+        "f(x) = 6x é linear e também é um caso particular de f(x) = ax + b, com b = 0.",
+        "Já f(x) = 6x + 1 é afim, mas não é linear, pois b ≠ 0."
+      ],
+      "dica": "Toda função linear é afim, mas nem toda função afim é linear."
+    },
+    "lote": 1
+  },
+  {
+    "id": "rac-0188",
+    "tema": "rlm-017",
+    "enunciado": "Dada a função afim f(x) = ax + b, com a ≠ 0, assinale a alternativa que apresenta corretamente os nomes dos coeficientes a e b.",
+    "alternativas": [
+      "a é o termo independente e b é o coeficiente angular",
+      "a e b são ambos chamados de coeficientes lineares",
+      "a é o coeficiente linear e b é o coeficiente angular",
+      "a é o coeficiente angular e b é o coeficiente linear",
+      "a é a raiz da função e b é o vértice"
+    ],
+    "gabarito": "D",
+    "explicacao": {
+      "texto": "Na lei de formação da função afim, a é denominado coeficiente angular e b é denominado coeficiente linear.",
+      "exemplos": [
+        "Em f(x) = 4x + 9, o coeficiente angular é 4 e o coeficiente linear é 9.",
+        "Alterar o coeficiente linear desloca a reta para cima ou para baixo, sem mudar sua inclinação."
+      ],
+      "dica": "Associe 'angular' à inclinação (a) e 'linear' ao ponto onde a reta corta o eixo y (b)."
+    },
+    "lote": 1
+  },
+  {
+    "id": "rac-0189",
+    "tema": "rlm-018",
+    "enunciado": "Na lei de formação f(x) = ax + b de uma função afim, como é denominado o coeficiente a?",
+    "alternativas": [
+      "Discriminante",
+      "Coeficiente linear",
+      "Coeficiente angular ou declividade",
+      "Termo independente",
+      "Coeficiente de simetria"
+    ],
+    "gabarito": "C",
+    "explicacao": {
+      "texto": "O coeficiente a é chamado de coeficiente angular (ou declividade) e indica a inclinação da reta.",
+      "exemplos": [
+        "Em f(x) = 7x − 1, o coeficiente angular é 7.",
+        "Quanto maior o módulo do coeficiente angular, mais inclinada é a reta."
+      ],
+      "dica": "'Angular' remete diretamente à inclinação (ângulo) da reta."
+    },
+    "lote": 1
+  },
+  {
+    "id": "rac-0190",
+    "tema": "rlm-018",
+    "enunciado": "Se, em uma função afim f(x) = ax + b, o coeficiente a é negativo (a < 0), o que se pode concluir sobre o comportamento da função?",
+    "alternativas": [
+      "A função é constante",
+      "A função não possui gráfico definido",
+      "A função é crescente",
+      "A função é decrescente",
+      "A função passa obrigatoriamente pela origem"
+    ],
+    "gabarito": "D",
+    "explicacao": {
+      "texto": "Quando a < 0, a função afim é decrescente; quando a > 0, ela é crescente.",
+      "exemplos": [
+        "Em f(x) = −2x + 5, como a = −2 < 0, a função é decrescente.",
+        "Em f(x) = 2x + 5, como a = 2 > 0, a função seria crescente."
+      ],
+      "dica": "Basta observar o sinal de a: negativo indica decrescimento."
+    },
+    "lote": 1
+  },
+  {
+    "id": "rac-0191",
+    "tema": "rlm-018",
+    "enunciado": "O coeficiente linear b, na lei f(x) = ax + b, representa:",
+    "alternativas": [
+      "O valor em que a reta intercepta o eixo y, ou seja, f(0)",
+      "A inclinação da reta em relação ao eixo x",
+      "A taxa de crescimento da função",
+      "O valor de x para o qual f(x) = 0",
+      "O ponto de máximo da função"
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "O coeficiente b é o coeficiente linear e representa o valor em que a reta intercepta o eixo y, ou seja, o valor de f(0).",
+      "exemplos": [
+        "Em f(x) = 5x + 3, temos f(0) = 3, confirmando que b = 3.",
+        "O ponto (0, b) é sempre o ponto em que o gráfico cruza o eixo y."
+      ],
+      "dica": "Para achar b rapidamente, basta calcular f(0)."
+    },
+    "lote": 1
+  },
+  {
+    "id": "rac-0192",
+    "tema": "rlm-018",
+    "enunciado": "Qual fórmula permite calcular o coeficiente angular a de uma reta que passa pelos pontos (x1, y1) e (x2, y2)?",
+    "alternativas": [
+      "a = (x2 − y1) / (y2 − x1)",
+      "a = (y2 − y1) / (x2 − x1)",
+      "a = (y2 + y1) / (x2 + x1)",
+      "a = (x2 − x1) / (y2 − y1)",
+      "a = (y1 − y2) / (x1 + x2)"
+    ],
+    "gabarito": "B",
+    "explicacao": {
+      "texto": "O coeficiente angular pode ser obtido a partir de dois pontos distintos da reta pela razão a = (y2 − y1) / (x2 − x1).",
+      "exemplos": [
+        "Usando (1,5) e (3,9): a = (9 − 5)/(3 − 1) = 4/2 = 2.",
+        "Usando (0,1) e (2,5): a = (5 − 1)/(2 − 0) = 4/2 = 2."
+      ],
+      "dica": "Mantenha a mesma ordem dos pontos no numerador e no denominador para não inverter o sinal."
+    },
+    "lote": 1
+  },
+  {
+    "id": "rac-0193",
+    "tema": "rlm-018",
+    "enunciado": "Uma reta passa pelos pontos (1, 5) e (3, 9). Qual é o valor do coeficiente angular dessa reta?",
+    "alternativas": [
+      "a = 1/2",
+      "a = 8",
+      "a = −2",
+      "a = 4",
+      "a = 2"
+    ],
+    "gabarito": "E",
+    "explicacao": {
+      "texto": "Aplicando a fórmula a = (y2 − y1)/(x2 − x1) com os pontos (1,5) e (3,9), obtém-se a = (9 − 5)/(3 − 1) = 4/2 = 2.",
+      "exemplos": [
+        "(9 − 5) = 4 e (3 − 1) = 2, logo a = 4/2 = 2.",
+        "Se trocássemos a ordem apenas no numerador, obteríamos erroneamente a = −2."
+      ],
+      "dica": "Confira se subtraiu os y's e os x's respeitando a mesma ordem dos pontos."
+    },
+    "lote": 1
+  },
+  {
+    "id": "rac-0194",
+    "tema": "rlm-018",
+    "enunciado": "Qual é o erro comum (pegadinha) ao calcular o coeficiente angular a partir de dois pontos, segundo o texto?",
+    "alternativas": [
+      "Usar apenas um dos dois pontos fornecidos",
+      "Multiplicar os valores de y em vez de subtraí-los",
+      "Calcular o coeficiente linear no lugar do angular",
+      "Inverter a ordem da subtração em apenas um dos termos, numerador ou denominador, trocando o sinal do resultado",
+      "Somar os valores de x em vez de subtraí-los"
+    ],
+    "gabarito": "D",
+    "explicacao": {
+      "texto": "A pegadinha comum é inverter a ordem da subtração em apenas um dos termos do numerador ou do denominador, trocando o sinal do resultado.",
+      "exemplos": [
+        "Calcular (5 − 9)/(3 − 1) em vez de (9 − 5)/(3 − 1) inverte o sinal de a.",
+        "Misturar a ordem dos pontos em apenas o numerador gera um resultado com sinal trocado."
+      ],
+      "dica": "Sempre subtraia os y's e os x's na mesma ordem de pontos, do primeiro para o segundo."
+    },
+    "lote": 1
+  },
+  {
+    "id": "rac-0195",
+    "tema": "rlm-018",
+    "enunciado": "Em uma função afim, se o coeficiente angular a é positivo, o que ocorre com a função à medida que x aumenta?",
+    "alternativas": [
+      "Não é possível determinar sem conhecer b",
+      "O valor de f(x) diminui, pois a função é decrescente",
+      "O valor de f(x) aumenta, pois a função é crescente",
+      "O valor de f(x) permanece constante",
+      "O valor de f(x) se anula sempre"
+    ],
+    "gabarito": "C",
+    "explicacao": {
+      "texto": "Se a > 0, a função é crescente, ou seja, o valor de f(x) aumenta à medida que x aumenta.",
+      "exemplos": [
+        "Em f(x) = 4x + 1, com a = 4 > 0, a função cresce conforme x cresce.",
+        "Já com a = −4, a função decresceria à medida que x aumentasse."
+      ],
+      "dica": "O sinal de a já garante, isoladamente, se a função cresce ou decresce — não depende de b."
+    },
+    "lote": 1
+  },
+  {
+    "id": "rac-0196",
+    "tema": "rlm-018",
+    "enunciado": "O que representa, geometricamente, o coeficiente linear b de uma função afim f(x) = ax + b?",
+    "alternativas": [
+      "A ordenada do ponto onde a reta cruza o eixo y",
+      "A distância entre dois pontos quaisquer da reta",
+      "O coeficiente angular da reta",
+      "A abscissa do ponto onde a reta cruza o eixo x",
+      "A inclinação da reta em graus"
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "O coeficiente linear b representa o valor em que a reta intercepta o eixo y, ou seja, a ordenada do ponto (0, b).",
+      "exemplos": [
+        "Em f(x) = −x + 8, a reta cruza o eixo y em (0, 8).",
+        "O ponto de interseção com o eixo y tem sempre abscissa zero."
+      ],
+      "dica": "Não confunda a interceptação com o eixo y (dada por b) com a interceptação com o eixo x."
+    },
+    "lote": 1
+  },
+  {
+    "id": "rac-0197",
+    "tema": "rlm-018",
+    "enunciado": "Uma reta passa pelos pontos (0, 1) e (2, 5). Qual é o coeficiente angular dessa reta?",
+    "alternativas": [
+      "a = 5",
+      "a = 1/2",
+      "a = −2",
+      "a = 4",
+      "a = 2"
+    ],
+    "gabarito": "E",
+    "explicacao": {
+      "texto": "Aplicando a = (y2 − y1)/(x2 − x1) com os pontos (0,1) e (2,5): a = (5 − 1)/(2 − 0) = 4/2 = 2.",
+      "exemplos": [
+        "(5 − 1) = 4 e (2 − 0) = 2, logo a = 2.",
+        "Esse mesmo valor de a = 2 também aparece no exemplo dos pontos (1,5) e (3,9) do texto."
+      ],
+      "dica": "Repita o mesmo procedimento de subtração na ordem correta para qualquer par de pontos dados."
+    },
+    "lote": 1
+  },
+  {
+    "id": "rac-0198",
+    "tema": "rlm-018",
+    "enunciado": "Sobre os coeficientes a e b da função afim f(x) = ax + b, é correto afirmar que:",
+    "alternativas": [
+      "a indica a inclinação da reta, enquanto b indica onde ela intercepta o eixo y",
+      "Ambos os coeficientes indicam exclusivamente a inclinação da reta",
+      "a e b são sempre numericamente iguais",
+      "Ambos os coeficientes indicam exclusivamente onde a reta intercepta o eixo x",
+      "a indica onde a reta intercepta o eixo y, enquanto b indica sua inclinação"
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "O coeficiente a (angular) indica a inclinação da reta, enquanto o coeficiente b (linear) indica o ponto em que ela intercepta o eixo y.",
+      "exemplos": [
+        "Em f(x) = 3x + 2, a inclinação é dada por 3 e a interceptação com o eixo y ocorre em (0, 2).",
+        "Mudar apenas b desloca a reta verticalmente, sem alterar sua inclinação."
+      ],
+      "dica": "Associe sempre 'a' à inclinação e 'b' à posição vertical da reta."
+    },
+    "lote": 1
+  },
+  {
+    "id": "rac-0199",
+    "tema": "rlm-019",
+    "enunciado": "O zero (ou raiz) de uma função afim f(x) = ax + b é definido como:",
+    "alternativas": [
+      "O valor de x para o qual f(x) = 0",
+      "O ponto onde a reta cruza o eixo y",
+      "O valor máximo que a função pode assumir",
+      "O valor de b quando x = 0",
+      "O coeficiente angular da reta"
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "O zero (ou raiz) da função afim é o valor de x para o qual f(x) = 0.",
+      "exemplos": [
+        "Em f(x) = 2x − 6, o zero é o valor de x que satisfaz 2x − 6 = 0.",
+        "O zero da função não deve ser confundido com o valor de f(0), que é o coeficiente b."
+      ],
+      "dica": "Zero da função é sempre um valor de x, nunca um valor de y."
+    },
+    "lote": 1
+  },
+  {
+    "id": "rac-0200",
+    "tema": "rlm-019",
+    "enunciado": "Qual é a fórmula algébrica utilizada para encontrar o zero da função afim f(x) = ax + b?",
+    "alternativas": [
+      "x = −a/b",
+      "x = a/b",
+      "x = a − b",
+      "x = b/a",
+      "x = −b/a"
+    ],
+    "gabarito": "E",
+    "explicacao": {
+      "texto": "O zero da função afim é obtido isolando x na equação ax + b = 0, o que resulta em x = −b/a.",
+      "exemplos": [
+        "Em f(x) = 2x − 6, o zero é x = −(−6)/2 = 3.",
+        "Em f(x) = −4x + 8, o zero é x = −8/(−4) = 2."
+      ],
+      "dica": "Isole x na equação ax + b = 0 passo a passo para não errar o sinal."
+    },
+    "lote": 1
+  },
+  {
+    "id": "rac-0201",
+    "tema": "rlm-019",
+    "enunciado": "No plano cartesiano, o zero de uma função afim corresponde a qual ponto do gráfico?",
+    "alternativas": [
+      "O ponto onde a reta cruza o eixo y",
+      "O ponto onde a reta muda de inclinação",
+      "O ponto onde a reta cruza o eixo x",
+      "O ponto de interseção com a origem do plano",
+      "O ponto mais alto da reta"
+    ],
+    "gabarito": "C",
+    "explicacao": {
+      "texto": "O zero da função afim corresponde exatamente ao ponto onde a reta cruza o eixo x.",
+      "exemplos": [
+        "Em f(x) = 2x − 6, a reta cruza o eixo x no ponto (3, 0).",
+        "Já a interseção com o eixo y é dada pelo coeficiente b, e não pelo zero da função."
+      ],
+      "dica": "Associe 'zero da função' a 'cruzamento com o eixo x', nunca com o eixo y."
+    },
+    "lote": 1
+  },
+  {
+    "id": "rac-0202",
+    "tema": "rlm-019",
+    "enunciado": "Considere a função f(x) = 2x − 6, citada como exemplo no texto. Qual é o zero dessa função?",
+    "alternativas": [
+      "x = 2",
+      "x = 6",
+      "x = 3",
+      "x = −3",
+      "x = −6"
+    ],
+    "gabarito": "C",
+    "explicacao": {
+      "texto": "Em f(x) = 2x − 6, o zero é obtido por x = −b/a = −(−6)/2 = 3.",
+      "exemplos": [
+        "Substituindo x = 3: f(3) = 2(3) − 6 = 0, confirmando a raiz.",
+        "O gráfico dessa função cruza o eixo x exatamente no ponto (3, 0)."
+      ],
+      "dica": "Sempre confira substituindo o valor encontrado de volta na função, para validar que f(x) = 0."
+    },
+    "lote": 1
+  },
+  {
+    "id": "rac-0203",
+    "tema": "rlm-019",
+    "enunciado": "Ainda sobre a função f(x) = 2x − 6, para quais valores de x essa função é positiva, segundo o texto?",
+    "alternativas": [
+      "Para todo x real",
+      "Para x < 3",
+      "Para x > 3",
+      "Para x < 0",
+      "Para x = 3"
+    ],
+    "gabarito": "C",
+    "explicacao": {
+      "texto": "Como o zero é x = 3 e a > 0, a função tem o mesmo sinal de a à direita do zero; assim, para x > 3 a função é positiva.",
+      "exemplos": [
+        "Calculando f(4) = 2(4) − 6 = 2, valor positivo, confirmando x > 3.",
+        "Calculando f(2) = 2(2) − 6 = −2, valor negativo, para x < 3."
+      ],
+      "dica": "Para a > 0, a função é negativa antes do zero e positiva depois dele."
+    },
+    "lote": 1
+  },
+  {
+    "id": "rac-0204",
+    "tema": "rlm-019",
+    "enunciado": "De forma geral, quando o coeficiente a de uma função afim é positivo (a > 0), o sinal da função nos intervalos à esquerda e à direita do zero é, respectivamente:",
+    "alternativas": [
+      "Negativo à esquerda do zero e positivo à direita",
+      "Negativo em ambos os lados do zero",
+      "Positivo em ambos os lados do zero",
+      "Depende exclusivamente do valor de b",
+      "Positivo à esquerda do zero e negativo à direita"
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "Para a > 0, a função é negativa antes do zero e positiva depois dele, já que à direita do zero a função tem o mesmo sinal de a e à esquerda tem sinal oposto.",
+      "exemplos": [
+        "Em f(x) = 2x − 6 (a = 2 > 0), a função é negativa para x < 3 e positiva para x > 3.",
+        "Esse padrão se inverteria caso a fosse negativo."
+      ],
+      "dica": "Decore a regra: à direita do zero, sinal igual ao de a; à esquerda, sinal oposto."
+    },
+    "lote": 1
+  },
+  {
+    "id": "rac-0205",
+    "tema": "rlm-019",
+    "enunciado": "O gráfico de uma função afim, segundo o texto, é traçado no plano cartesiano a partir de:",
+    "alternativas": [
+      "No mínimo, dois pontos conhecidos",
+      "No mínimo, três pontos conhecidos",
+      "Apenas o zero da função",
+      "Apenas o coeficiente angular",
+      "No mínimo, quatro pontos conhecidos"
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "O gráfico da função afim é sempre uma reta, traçada no plano cartesiano a partir de, no mínimo, dois pontos conhecidos.",
+      "exemplos": [
+        "Basta conhecer o ponto (0, b) e o zero da função para traçar a reta.",
+        "Dois pontos quaisquer da reta já são suficientes, pois uma reta é determinada por dois pontos distintos."
+      ],
+      "dica": "Uma reta fica totalmente determinada ao se conhecerem dois de seus pontos."
+    },
+    "lote": 1
+  },
+  {
+    "id": "rac-0206",
+    "tema": "rlm-019",
+    "enunciado": "Em qual situação o valor de x que anula a função afim f(x) = ax + b não pode ser calculado pela fórmula x = −b/a?",
+    "alternativas": [
+      "Essa fórmula sempre pode ser aplicada, independentemente dos valores de a e b",
+      "Quando a reta corta o eixo y em um valor negativo",
+      "Quando a = 0, pois nesse caso a função não seria afim",
+      "Quando b = 0, pois a fórmula deixa de existir",
+      "Quando a e b são ambos positivos"
+    ],
+    "gabarito": "C",
+    "explicacao": {
+      "texto": "Como a definição de função afim exige a ≠ 0, a fórmula x = −b/a está sempre definida dentro desse contexto; o problema surgiria apenas se a = 0, o que descaracterizaria a função como afim.",
+      "exemplos": [
+        "Se a = 0, a divisão −b/a não é possível, mas nesse caso a função nem seria afim.",
+        "Com b = 0, a fórmula funciona normalmente e resulta em x = 0."
+      ],
+      "dica": "Lembre-se de que a condição a ≠ 0 da própria definição de função afim garante que a fórmula x = −b/a sempre possa ser calculada."
+    },
+    "lote": 1
+  },
+  {
+    "id": "rac-0207",
+    "tema": "rlm-019",
+    "enunciado": "Em uma função afim com a < 0 (decrescente), o que ocorre com o sinal da função à esquerda do zero?",
+    "alternativas": [
+      "A função é negativa à esquerda do zero",
+      "A função é nula em todo o intervalo à esquerda",
+      "A função muda de sinal apenas à direita do zero",
+      "Não é possível determinar o sinal sem mais informações",
+      "A função é positiva à esquerda do zero"
+    ],
+    "gabarito": "E",
+    "explicacao": {
+      "texto": "À esquerda do zero a função tem sinal oposto ao de a; assim, se a < 0, a função é positiva à esquerda do zero.",
+      "exemplos": [
+        "Em f(x) = −2x + 6 (a = −2 < 0), o zero é x = 3, e para x < 3 a função é positiva.",
+        "Para x > 3, nessa mesma função, o sinal passa a ser negativo, igual ao de a."
+      ],
+      "dica": "A regra de sinais se inverte conforme o sinal de a: sempre compare com o sinal de a à direita do zero e o oposto à esquerda."
+    },
+    "lote": 1
+  },
+  {
+    "id": "rac-0208",
+    "tema": "rlm-019",
+    "enunciado": "Qual é a importância prática de se determinar o zero de uma função afim, de acordo com o texto?",
+    "alternativas": [
+      "Calcular a distância entre dois pontos quaisquer da reta",
+      "Delimitar os intervalos em que a função é positiva, negativa ou nula",
+      "Determinar o valor de f(0)",
+      "Verificar se a função é do tipo quadrática",
+      "Determinar o coeficiente angular da reta"
+    ],
+    "gabarito": "B",
+    "explicacao": {
+      "texto": "O valor do zero delimita exatamente os intervalos em que a função é positiva, negativa ou nula.",
+      "exemplos": [
+        "Conhecendo o zero x = 3 de f(x) = 2x − 6, sabe-se que a função é negativa para x < 3 e positiva para x > 3.",
+        "Sem calcular o zero, não seria possível identificar com precisão esses intervalos de sinal."
+      ],
+      "dica": "O estudo de sinal de uma função afim sempre parte da localização do seu zero."
+    },
+    "lote": 1
+  },
+  {
+    "id": "rac-0209",
+    "tema": "rlm-020",
+    "enunciado": "Segundo o texto, a função afim é amplamente aplicada em problemas de concurso envolvendo quais situações?",
+    "alternativas": [
+      "Custo total, tarifas com taxa fixa mais valor variável, velocidade constante e conversão entre grandezas",
+      "Apenas problemas de geometria espacial",
+      "Exclusivamente cálculos de juros compostos",
+      "Somente problemas de probabilidade",
+      "Apenas situações envolvendo progressões geométricas"
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "A função afim é amplamente aplicada em problemas de concurso envolvendo custo total, tarifas com taxa fixa mais valor variável, velocidade constante e conversão entre grandezas.",
+      "exemplos": [
+        "Uma corrida de táxi com bandeirada fixa e valor por km é um exemplo clássico de aplicação.",
+        "A conversão entre Celsius e Fahrenheit também pode ser modelada por uma função afim."
+      ],
+      "dica": "Pense em qualquer situação com uma parte fixa somada a uma parte que varia proporcionalmente."
+    },
+    "lote": 1
+  },
+  {
+    "id": "rac-0210",
+    "tema": "rlm-020",
+    "enunciado": "Em um problema de função afim aplicada a custos, o que representa o coeficiente linear b?",
+    "alternativas": [
+      "A parte proporcional à variável x",
+      "A parte fixa do custo",
+      "A taxa de variação do custo por unidade",
+      "O valor total do custo",
+      "O zero da função de custo"
+    ],
+    "gabarito": "B",
+    "explicacao": {
+      "texto": "Sempre que existir uma parte fixa, ela corresponde ao coeficiente linear b, somada a uma parte proporcional a uma variável, representada pelo coeficiente angular a multiplicando x.",
+      "exemplos": [
+        "Na bandeirada de táxi de R$ 5,00, esse valor fixo corresponde ao coeficiente b.",
+        "Já o valor por quilômetro rodado corresponde ao coeficiente a."
+      ],
+      "dica": "Associe sempre 'parte fixa' a b e 'parte proporcional/variável' a a."
+    },
+    "lote": 1
+  },
+  {
+    "id": "rac-0211",
+    "tema": "rlm-020",
+    "enunciado": "Segundo o texto, qual é o primeiro passo para montar corretamente a lei de formação de um problema de função afim?",
+    "alternativas": [
+      "Identificar o vértice da função",
+      "Calcular imediatamente o zero da função",
+      "Calcular o discriminante da equação",
+      "Determinar o eixo de simetria do problema",
+      "Reconhecer no enunciado qual valor é fixo e qual é variável"
+    ],
+    "gabarito": "E",
+    "explicacao": {
+      "texto": "Reconhecer no enunciado qual valor é fixo e qual é variável é apontado como o primeiro passo para montar corretamente a lei de formação.",
+      "exemplos": [
+        "Em um problema de tarifa de táxi, identificar a bandeirada (fixa) e o valor por km (variável) é o passo inicial.",
+        "Sem essa identificação correta, a lei de formação pode ser montada de forma invertida."
+      ],
+      "dica": "Sempre leia o enunciado procurando qual quantia não muda (fixa) e qual depende de outra variável."
+    },
+    "lote": 1
+  },
+  {
+    "id": "rac-0212",
+    "tema": "rlm-020",
+    "enunciado": "Uma corrida de táxi tem bandeirada de R$ 5,00 e custa R$ 2,00 por quilômetro rodado. Qual lei de formação representa corretamente o custo C em função da distância x percorrida, segundo o exemplo do texto?",
+    "alternativas": [
+      "C(x) = 5x − 2",
+      "C(x) = 7x",
+      "C(x) = 5x + 2",
+      "C(x) = 2x − 5",
+      "C(x) = 2x + 5"
+    ],
+    "gabarito": "E",
+    "explicacao": {
+      "texto": "A lei de formação correta é C(x) = 2x + 5, em que 2 é o valor variável por quilômetro e 5 é a bandeirada fixa.",
+      "exemplos": [
+        "Para 10 km, C(10) = 2·10 + 5 = R$ 25,00.",
+        "Para 0 km, C(0) = 5, que corresponde exatamente à bandeirada fixa."
+      ],
+      "dica": "O valor fixo (bandeirada) é o termo independente, e o valor por km multiplica a variável x."
+    },
+    "lote": 1
+  },
+  {
+    "id": "rac-0213",
+    "tema": "rlm-020",
+    "enunciado": "Considerando a corrida de táxi com bandeirada de R$ 5,00 e R$ 2,00 por quilômetro, qual é o custo total de uma corrida de 10 km?",
+    "alternativas": [
+      "R$ 7,00",
+      "R$ 20,00",
+      "R$ 15,00",
+      "R$ 25,00",
+      "R$ 52,00"
+    ],
+    "gabarito": "D",
+    "explicacao": {
+      "texto": "O custo é dado por C(x) = 2x + 5; para x = 10, C(10) = 2·10 + 5 = R$ 25,00.",
+      "exemplos": [
+        "C(10) = 20 + 5 = 25.",
+        "Para uma corrida de 5 km, o custo seria C(5) = 2·5 + 5 = R$ 15,00."
+      ],
+      "dica": "Substitua x pela distância percorrida e aplique a lei de formação C(x) = 2x + 5."
+    },
+    "lote": 1
+  },
+  {
+    "id": "rac-0214",
+    "tema": "rlm-020",
+    "enunciado": "Qual é a pegadinha comum apontada pelo texto ao modelar problemas de função afim envolvendo valor fixo e valor variável?",
+    "alternativas": [
+      "Utilizar unidades de medida diferentes na mesma equação",
+      "Confundir qual valor é fixo e qual é variável, invertendo a lei de formação",
+      "Calcular o zero da função antes do necessário",
+      "Esquecer de considerar o coeficiente angular",
+      "Considerar que a função não é afim"
+    ],
+    "gabarito": "B",
+    "explicacao": {
+      "texto": "A pegadinha comum apontada é confundir qual valor é fixo e qual é variável, montando a função invertida.",
+      "exemplos": [
+        "Modelar a corrida de táxi como C(x) = 5x + 2 em vez de C(x) = 2x + 5 é um exemplo dessa pegadinha.",
+        "Esse erro altera completamente o resultado para qualquer distância diferente de 1 km."
+      ],
+      "dica": "Sempre verifique no enunciado qual grandeza se repete por unidade (variável) e qual aparece uma única vez (fixa)."
+    },
+    "lote": 1
+  },
+  {
+    "id": "rac-0215",
+    "tema": "rlm-020",
+    "enunciado": "Se a corrida de táxi do exemplo do texto fosse modelada incorretamente como C(x) = 5x + 2, qual seria o custo calculado (incorreto) para uma corrida de 10 km?",
+    "alternativas": [
+      "R$ 20,00",
+      "R$ 12,00",
+      "R$ 52,00",
+      "R$ 25,00",
+      "R$ 50,00"
+    ],
+    "gabarito": "C",
+    "explicacao": {
+      "texto": "Usando a lei invertida C(x) = 5x + 2 com x = 10, obtém-se C(10) = 5·10 + 2 = R$ 52,00, valor diferente do correto (R$ 25,00).",
+      "exemplos": [
+        "O texto afirma que essa inversão altera completamente o resultado para distâncias diferentes de 1 km.",
+        "Apenas em x = 1 km as duas leis (correta e invertida) coincidiriam: C(1) = 2 + 5 = 7 e C(1) = 5 + 2 = 7."
+      ],
+      "dica": "Observe como a inversão de a e b só não altera o resultado quando x = 1."
+    },
+    "lote": 1
+  },
+  {
+    "id": "rac-0216",
+    "tema": "rlm-020",
+    "enunciado": "Em problemas de função afim aplicados a velocidade constante, qual grandeza normalmente corresponde ao coeficiente angular a?",
+    "alternativas": [
+      "A distância total percorrida apenas no início",
+      "O zero da função de posição",
+      "O tempo total do percurso",
+      "A velocidade, que multiplica o tempo",
+      "A posição inicial, que é fixa"
+    ],
+    "gabarito": "D",
+    "explicacao": {
+      "texto": "Sempre que existir uma parte proporcional a uma variável, representada pelo coeficiente angular a multiplicando x, essa é a estrutura típica de problemas com velocidade constante, em que a velocidade multiplica o tempo decorrido.",
+      "exemplos": [
+        "Em uma função de posição S(t) = v·t + S0, o coeficiente v (velocidade) multiplica a variável tempo t.",
+        "A posição inicial S0, por sua vez, corresponde à parte fixa do problema."
+      ],
+      "dica": "Associe a grandeza que se repete a cada unidade de tempo (como a velocidade) ao coeficiente angular."
+    },
+    "lote": 1
+  },
+  {
+    "id": "rac-0217",
+    "tema": "rlm-020",
+    "enunciado": "Qual é a estrutura geral que caracteriza um problema de concurso que pode ser modelado por uma função afim, segundo o texto?",
+    "alternativas": [
+      "A existência de um valor que decresce exponencialmente",
+      "A existência de duas variáveis independentes",
+      "A presença obrigatória de uma taxa percentual",
+      "A existência de uma parte fixa somada a uma parte proporcional a uma variável",
+      "A ausência de qualquer valor fixo no problema"
+    ],
+    "gabarito": "D",
+    "explicacao": {
+      "texto": "O texto indica que esses problemas sempre existem sempre que há uma parte fixa (coeficiente linear b) somada a uma parte proporcional a uma variável (coeficiente angular a multiplicando x).",
+      "exemplos": [
+        "Uma tarifa de telefonia com assinatura fixa mais valor por minuto segue exatamente essa estrutura.",
+        "Um problema de conversão de unidades com um ajuste fixo também se encaixa nesse padrão."
+      ],
+      "dica": "Busque sempre por essas duas partes no enunciado: uma que não muda e outra que varia proporcionalmente."
+    },
+    "lote": 1
+  },
+  {
+    "id": "rac-0218",
+    "tema": "rlm-020",
+    "enunciado": "Em uma tarifa de táxi modelada por C(x) = 2x + 5, qual seria o custo de uma corrida de 0 km, e o que esse valor representa?",
+    "alternativas": [
+      "R$ 7,00, que representa o custo total mínimo",
+      "R$ 10,00, que representa o dobro da bandeirada",
+      "R$ 5,00, que representa a bandeirada fixa",
+      "R$ 2,00, que representa o valor variável",
+      "R$ 0,00, pois não houve deslocamento"
+    ],
+    "gabarito": "C",
+    "explicacao": {
+      "texto": "Calculando C(0) = 2·0 + 5 = 5, o resultado corresponde exatamente ao valor fixo da bandeirada, representado pelo coeficiente linear b.",
+      "exemplos": [
+        "C(0) sempre resulta no valor do coeficiente linear b da função.",
+        "Esse valor de R$ 5,00 seria cobrado mesmo que, hipoteticamente, a corrida tivesse 0 km rodado."
+      ],
+      "dica": "Calcular f(0) é uma forma direta de identificar o valor fixo (b) de qualquer função afim aplicada."
+    },
+    "lote": 1
+  },
+  {
+    "id": "rac-0219",
+    "tema": "rlm-021",
+    "enunciado": "A função quadrática é toda função f: ℝ → ℝ definida pela lei f(x) = ax² + bx + c. Qual condição deve ser satisfeita pelos coeficientes para que a função seja, de fato, quadrática?",
+    "alternativas": [
+      "a, b e c são reais, com c ≠ 0",
+      "a, b e c são reais, com b ≠ 0",
+      "a, b e c devem ser todos positivos",
+      "a, b e c são reais, com a ≠ 0",
+      "a, b e c devem ser números inteiros"
+    ],
+    "gabarito": "D",
+    "explicacao": {
+      "texto": "A função quadrática exige que a, b e c sejam reais, com a ≠ 0; não há exigência sobre b ou c serem diferentes de zero.",
+      "exemplos": [
+        "Em f(x) = 2x² + 0x + 0, temos a = 2 ≠ 0, e a função ainda é quadrática mesmo com b = c = 0.",
+        "Já se a = 0, a função deixaria de ser quadrática e passaria a ser, no máximo, afim."
+      ],
+      "dica": "A condição essencial recai sempre sobre o coeficiente a, que não pode ser zero."
+    },
+    "lote": 1
+  },
+  {
+    "id": "rac-0220",
+    "tema": "rlm-021",
+    "enunciado": "O gráfico de uma função quadrática é sempre representado por uma curva chamada:",
+    "alternativas": [
+      "Reta",
+      "Elipse",
+      "Circunferência",
+      "Hipérbole",
+      "Parábola"
+    ],
+    "gabarito": "E",
+    "explicacao": {
+      "texto": "O gráfico da função quadrática é sempre uma curva chamada parábola.",
+      "exemplos": [
+        "O gráfico de f(x) = x² é uma parábola com vértice na origem.",
+        "Diferente da reta da função afim, a parábola apresenta curvatura."
+      ],
+      "dica": "Memorize: função afim gera reta; função quadrática gera parábola."
+    },
+    "lote": 1
+  },
+  {
+    "id": "rac-0221",
+    "tema": "rlm-021",
+    "enunciado": "Qual é a principal diferença, apontada no texto, entre a função quadrática e a função afim?",
+    "alternativas": [
+      "A função quadrática apresenta uma taxa de variação que não é constante, enquanto a afim tem taxa de variação constante",
+      "A função afim é sempre decrescente, enquanto a quadrática é sempre crescente",
+      "A função quadrática só existe para valores positivos de x",
+      "A função quadrática não possui coeficientes, enquanto a afim possui",
+      "A função afim não pode ser representada graficamente"
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "Diferentemente da função afim, cujo gráfico é uma reta, a função quadrática apresenta uma taxa de variação que não é constante.",
+      "exemplos": [
+        "Na função afim, a taxa de variação é sempre igual ao coeficiente a, constante para qualquer x.",
+        "Já na função quadrática, essa taxa muda conforme o valor de x, gerando a curvatura da parábola."
+      ],
+      "dica": "A reta tem inclinação constante; a parábola, não — por isso sua taxa de variação muda."
+    },
+    "lote": 1
+  },
+  {
+    "id": "rac-0222",
+    "tema": "rlm-021",
+    "enunciado": "O que caracteriza o vértice da parábola, segundo o texto, em relação ao comportamento de crescimento da função quadrática?",
+    "alternativas": [
+      "É o único ponto em que a função muda de direção de crescimento",
+      "É o ponto médio entre o início e o fim do domínio da função",
+      "É o ponto em que a reta corta o eixo y",
+      "É o ponto onde o coeficiente a se anula",
+      "É o ponto em que a função sempre vale zero"
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "A taxa de variação não constante faz com que a parábola mude de direção de crescimento em um único ponto, chamado vértice.",
+      "exemplos": [
+        "Antes do vértice a função cresce (ou decresce) e depois dele o comportamento se inverte.",
+        "Em f(x) = x² − 4x, esse ponto de mudança de comportamento ocorre em x = 2."
+      ],
+      "dica": "O vértice é sempre o ponto de transição entre o trecho que cresce e o trecho que decresce (ou vice-versa)."
+    },
+    "lote": 1
+  },
+  {
+    "id": "rac-0223",
+    "tema": "rlm-021",
+    "enunciado": "Considere a função f(x) = x² − 4x, citada como exemplo no texto. Calculando f(0), f(1), f(2) e f(3), observa-se que a função decresce até um determinado ponto e depois volta a crescer. Em qual valor de x está o vértice dessa função?",
+    "alternativas": [
+      "x = 2",
+      "x = 4",
+      "x = 0",
+      "x = 1",
+      "x = 3"
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "Calculando f(0) = 0, f(1) = −3, f(2) = −4 e f(3) = −3, percebe-se que a função decresce até x = 2 e volta a crescer depois, evidenciando que o vértice está em x = 2.",
+      "exemplos": [
+        "f(2) = 2² − 4·2 = 4 − 8 = −4, o menor valor entre os calculados.",
+        "A partir de x = 2, os valores voltam a subir: f(3) = 9 − 12 = −3."
+      ],
+      "dica": "Observe que o menor valor calculado entre os pontos testados indica a posição aproximada do vértice."
+    },
+    "lote": 1
+  },
+  {
+    "id": "rac-0224",
+    "tema": "rlm-021",
+    "enunciado": "Ao calcular f(0), f(1), f(2) e f(3) para f(x) = x² − 4x, quais são, respectivamente, os valores obtidos?",
+    "alternativas": [
+      "4, −3, −4, −3",
+      "0, −3, −3, −4",
+      "0, 3, 4, 3",
+      "0, −4, −3, −3",
+      "0, −3, −4, −3"
+    ],
+    "gabarito": "E",
+    "explicacao": {
+      "texto": "Os valores calculados são f(0) = 0, f(1) = −3, f(2) = −4 e f(3) = −3, mostrando a simetria em torno do vértice x = 2.",
+      "exemplos": [
+        "f(1) = 1 − 4 = −3 e f(3) = 9 − 12 = −3, valores iguais, simétricos em torno do vértice.",
+        "f(2) = 4 − 8 = −4 é o menor valor entre os quatro calculados."
+      ],
+      "dica": "Perceba que f(1) e f(3) resultam no mesmo valor, evidenciando a simetria da parábola em torno de x = 2."
+    },
+    "lote": 1
+  },
+  {
+    "id": "rac-0225",
+    "tema": "rlm-021",
+    "enunciado": "Em relação ao conjunto de valores reais como domínio e contradomínio, a função quadrática é definida da mesma forma que a função afim, isto é:",
+    "alternativas": [
+      "Como uma função apenas de números naturais",
+      "Como uma função apenas de números racionais",
+      "Como uma função sem domínio definido",
+      "Como uma função f: ℝ → ℝ",
+      "Como uma função apenas de números inteiros positivos"
+    ],
+    "gabarito": "D",
+    "explicacao": {
+      "texto": "Assim como a função afim, a função quadrática é definida como toda função f: ℝ → ℝ, ou seja, de números reais em números reais.",
+      "exemplos": [
+        "Tanto f(x) = ax + b quanto f(x) = ax² + bx + c têm domínio e contradomínio nos reais.",
+        "Isso permite que x assuma qualquer valor real, positivo, negativo ou nulo."
+      ],
+      "dica": "Repare que a notação f: ℝ → ℝ aparece tanto na definição da função afim quanto na da quadrática."
+    },
+    "lote": 1
+  },
+  {
+    "id": "rac-0226",
+    "tema": "rlm-021",
+    "enunciado": "Qual é a lei geral de formação de uma função quadrática?",
+    "alternativas": [
+      "f(x) = a/x + b",
+      "f(x) = ax³ + bx² + c",
+      "f(x) = ax² + bx + c, com a, b, c reais e a ≠ 0",
+      "f(x) = ax + b, com a, b reais e a ≠ 0",
+      "f(x) = ax² + b, com b ≠ 0"
+    ],
+    "gabarito": "C",
+    "explicacao": {
+      "texto": "A função quadrática (ou função polinomial do 2º grau) é toda função definida pela lei f(x) = ax² + bx + c, com a, b e c reais e a ≠ 0.",
+      "exemplos": [
+        "Em f(x) = 2x² − 3x + 1, tem-se a = 2, b = −3 e c = 1.",
+        "Mesmo com b = 0 ou c = 0, a função continua sendo quadrática, desde que a ≠ 0."
+      ],
+      "dica": "Não confunda a lei da função quadrática (grau 2) com a da função afim (grau 1)."
+    },
+    "lote": 1
+  },
+  {
+    "id": "rac-0227",
+    "tema": "rlm-021",
+    "enunciado": "Por que a função quadrática também é chamada de função polinomial do 2º grau?",
+    "alternativas": [
+      "Porque ela é a soma de duas funções afins",
+      "Porque seu gráfico possui dois pontos de interseção com o eixo x, sempre",
+      "Porque o domínio dela possui apenas dois elementos",
+      "Porque possui exatamente dois coeficientes",
+      "Porque sua lei de formação possui o termo x elevado ao expoente 2 como maior grau"
+    ],
+    "gabarito": "E",
+    "explicacao": {
+      "texto": "A função quadrática é chamada de função polinomial do 2º grau porque sua lei de formação, f(x) = ax² + bx + c, tem como maior expoente de x o valor 2.",
+      "exemplos": [
+        "Em f(x) = ax² + bx + c, o termo x² é o de maior grau, igual a 2.",
+        "Já a função afim, de 1º grau, tem como maior expoente de x o valor 1."
+      ],
+      "dica": "O 'grau' do polinômio é dado pelo maior expoente de x presente na lei de formação."
+    },
+    "lote": 1
+  },
+  {
+    "id": "rac-0228",
+    "tema": "rlm-021",
+    "enunciado": "Com base no exemplo f(x) = x² − 4x do texto, é correto afirmar que, para essa função:",
+    "alternativas": [
+      "A função cresce no intervalo de x = 0 até x = 2, e decresce a partir de x = 2",
+      "A função decresce indefinidamente para todo x real",
+      "A função não possui nenhum ponto de mudança de comportamento",
+      "A função decresce no intervalo de x = 0 até x = 2, e cresce a partir de x = 2",
+      "A função é constante em todo o seu domínio"
+    ],
+    "gabarito": "D",
+    "explicacao": {
+      "texto": "Os valores calculados (f(0)=0, f(1)=−3, f(2)=−4, f(3)=−3) mostram que a função decresce até x = 2 e volta a crescer depois desse ponto.",
+      "exemplos": [
+        "De f(0) = 0 para f(2) = −4, os valores diminuem, caracterizando decréscimo.",
+        "De f(2) = −4 para f(3) = −3, os valores voltam a aumentar, caracterizando crescimento."
+      ],
+      "dica": "Compare os valores calculados em sequência para identificar se estão aumentando ou diminuindo."
+    },
+    "lote": 1
+  },
+  {
+    "id": "rac-0229",
+    "tema": "rlm-022",
+    "enunciado": "O que determina a concavidade da parábola representada por uma função quadrática f(x) = ax² + bx + c?",
+    "alternativas": [
+      "Exclusivamente o sinal do coeficiente b",
+      "A posição do vértice no plano cartesiano",
+      "Exclusivamente o sinal do coeficiente a",
+      "O valor do discriminante Δ",
+      "Exclusivamente o sinal do coeficiente c"
+    ],
+    "gabarito": "C",
+    "explicacao": {
+      "texto": "A concavidade da parábola é determinada exclusivamente pelo sinal do coeficiente a.",
+      "exemplos": [
+        "Em f(x) = 2x² − x + 1, como a = 2 > 0, a concavidade é voltada para cima.",
+        "Em f(x) = −3x² + x, como a = −3 < 0, a concavidade é voltada para baixo."
+      ],
+      "dica": "Guarde a regra: a > 0 → concavidade para cima; a < 0 → concavidade para baixo."
+    },
+    "lote": 1
+  },
+  {
+    "id": "rac-0230",
+    "tema": "rlm-022",
+    "enunciado": "Quando o coeficiente a de uma função quadrática é negativo (a < 0), qual é a concavidade da parábola e o que isso indica sobre a função?",
+    "alternativas": [
+      "Concavidade para baixo, indicando que a função possui um valor mínimo",
+      "Concavidade para cima, indicando que a função possui um valor mínimo",
+      "Concavidade para baixo, indicando que a função possui um valor máximo",
+      "Concavidade para cima, indicando que a função não possui extremos",
+      "Nenhuma concavidade definida, pois depende de b"
+    ],
+    "gabarito": "C",
+    "explicacao": {
+      "texto": "Quando a < 0, a concavidade é voltada para baixo, o que indica diretamente que a função possui um valor máximo.",
+      "exemplos": [
+        "Em f(x) = −x² + 4x, a = −1 < 0, logo a parábola tem concavidade para baixo e valor máximo.",
+        "Esse valor máximo ocorre exatamente no vértice da parábola."
+      ],
+      "dica": "Concavidade para baixo está sempre associada à existência de um valor máximo, nunca mínimo."
+    },
+    "lote": 1
+  },
+  {
+    "id": "rac-0231",
+    "tema": "rlm-022",
+    "enunciado": "Quando o coeficiente a de uma função quadrática é positivo (a > 0), o que se pode concluir sobre a existência de valor máximo ou mínimo?",
+    "alternativas": [
+      "Não é possível determinar sem calcular o discriminante",
+      "A função não possui nem máximo nem mínimo",
+      "A função possui um valor mínimo",
+      "A função possui um valor máximo",
+      "A função possui tanto máximo quanto mínimo"
+    ],
+    "gabarito": "C",
+    "explicacao": {
+      "texto": "Quando a > 0, a parábola tem concavidade voltada para cima, o que indica a existência de um valor mínimo.",
+      "exemplos": [
+        "Em f(x) = x² − 4x + 3, a = 1 > 0, logo a função possui um valor mínimo.",
+        "Esse valor mínimo é atingido exatamente no vértice da parábola."
+      ],
+      "dica": "Associe concavidade para cima a valor mínimo, e concavidade para baixo a valor máximo."
+    },
+    "lote": 1
+  },
+  {
+    "id": "rac-0232",
+    "tema": "rlm-022",
+    "enunciado": "O que é o eixo de simetria de uma parábola?",
+    "alternativas": [
+      "Uma reta vertical que passa pelo vértice, em relação à qual a parábola é simétrica",
+      "Uma reta que nunca intercepta a parábola",
+      "Uma reta horizontal que passa pela origem do plano cartesiano",
+      "O segmento que une as duas raízes da função",
+      "A reta tangente à parábola no seu ponto de máximo"
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "Toda parábola é simétrica em relação a uma reta vertical chamada eixo de simetria, que passa pelo vértice.",
+      "exemplos": [
+        "O eixo de simetria de f(x) = x² é a reta vertical x = 0.",
+        "Pontos simetricamente opostos em relação a esse eixo produzem o mesmo valor de f(x)."
+      ],
+      "dica": "Lembre-se de que o eixo de simetria é sempre vertical, nunca horizontal."
+    },
+    "lote": 1
+  },
+  {
+    "id": "rac-0233",
+    "tema": "rlm-022",
+    "enunciado": "Qual é a equação do eixo de simetria de uma parábola representada por f(x) = ax² + bx + c?",
+    "alternativas": [
+      "x = b / 2a",
+      "x = 2a / b",
+      "x = −b / a",
+      "x = −b / 2a",
+      "x = −c / 2a"
+    ],
+    "gabarito": "D",
+    "explicacao": {
+      "texto": "A equação do eixo de simetria é dada por x = −b / 2a.",
+      "exemplos": [
+        "Em f(x) = x² − 4x + 3, com a = 1 e b = −4, o eixo de simetria é x = −(−4)/(2·1) = 2.",
+        "Esse valor de x = 2 coincide com a abscissa do vértice da parábola."
+      ],
+      "dica": "A fórmula do eixo de simetria é idêntica à da abscissa do vértice (xv)."
+    },
+    "lote": 1
+  },
+  {
+    "id": "rac-0234",
+    "tema": "rlm-022",
+    "enunciado": "Segundo o texto, o eixo de simetria de uma parábola passa exatamente por qual ponto notável?",
+    "alternativas": [
+      "Pelo ponto médio entre o vértice e o eixo y",
+      "Pelo ponto onde a parábola cruza o eixo y",
+      "Por qualquer uma das raízes, isoladamente",
+      "Pela origem do plano cartesiano, sempre",
+      "Pelo vértice da parábola"
+    ],
+    "gabarito": "E",
+    "explicacao": {
+      "texto": "O eixo de simetria é a reta vertical que passa pelo vértice da parábola.",
+      "exemplos": [
+        "Em qualquer parábola, a abscissa do vértice coincide com a equação do eixo de simetria, x = −b/2a.",
+        "Isso vale independentemente do sinal de a, seja a parábola voltada para cima ou para baixo."
+      ],
+      "dica": "Associe sempre eixo de simetria a vértice: ambos compartilham a mesma abscissa x = −b/2a."
+    },
+    "lote": 1
+  },
+  {
+    "id": "rac-0235",
+    "tema": "rlm-022",
+    "enunciado": "De acordo com o texto, como o eixo de simetria se relaciona com as duas raízes de uma função quadrática?",
+    "alternativas": [
+      "O eixo de simetria não tem relação alguma com as raízes",
+      "O eixo de simetria é igual ao produto das duas raízes",
+      "O eixo de simetria está sempre à esquerda das duas raízes",
+      "O eixo de simetria é igual à soma das duas raízes",
+      "O eixo de simetria passa exatamente no ponto médio entre as duas raízes"
+    ],
+    "gabarito": "E",
+    "explicacao": {
+      "texto": "O eixo de simetria passa exatamente no ponto médio entre as duas raízes da função.",
+      "exemplos": [
+        "Se as raízes são 2 e 8, o ponto médio é (2+8)/2 = 5, que é o eixo de simetria.",
+        "Essa propriedade permite localizar o eixo de simetria sem usar diretamente a fórmula −b/2a."
+      ],
+      "dica": "Basta calcular a média aritmética das duas raízes para encontrar o eixo de simetria, quando elas são conhecidas."
+    },
+    "lote": 1
+  },
+  {
+    "id": "rac-0236",
+    "tema": "rlm-022",
+    "enunciado": "Se as raízes de uma função quadrática são 2 e 8, qual é o eixo de simetria dessa parábola, calculado pelo ponto médio entre as raízes?",
+    "alternativas": [
+      "x = 10",
+      "x = 4",
+      "x = 5",
+      "x = 6",
+      "x = 3"
+    ],
+    "gabarito": "C",
+    "explicacao": {
+      "texto": "O eixo de simetria é o ponto médio entre as raízes: x = (2 + 8)/2 = 5.",
+      "exemplos": [
+        "(2 + 8) = 10, e 10/2 = 5.",
+        "Esse valor x = 5 é exatamente a abscissa do vértice dessa parábola."
+      ],
+      "dica": "Lembre-se de que essa é apenas uma forma alternativa de obter o mesmo resultado da fórmula x = −b/2a."
+    },
+    "lote": 1
+  },
+  {
+    "id": "rac-0237",
+    "tema": "rlm-022",
+    "enunciado": "Qual é a utilidade prática de se utilizar o ponto médio entre as raízes para localizar o eixo de simetria, segundo o texto?",
+    "alternativas": [
+      "Permite calcular a soma dos coeficientes a, b e c",
+      "Permite localizar rapidamente o vértice sem calcular diretamente −b/2a",
+      "Permite determinar o valor de c diretamente",
+      "Permite determinar se a concavidade é para cima ou para baixo",
+      "Permite calcular o valor do discriminante Δ sem usar a fórmula de Bhaskara"
+    ],
+    "gabarito": "B",
+    "explicacao": {
+      "texto": "Essa simetria é a base para localizar rapidamente o vértice a partir dos zeros da função, sem que seja necessário calcular −b/2a diretamente.",
+      "exemplos": [
+        "Conhecendo as raízes 2 e 8, basta calcular a média (5) para achar a abscissa do vértice.",
+        "Esse atalho é especialmente útil quando as raízes já são conhecidas ou fáceis de calcular."
+      ],
+      "dica": "Use esse atalho sempre que as raízes forem conhecidas, evitando cálculos desnecessários com a fórmula −b/2a."
+    },
+    "lote": 1
+  },
+  {
+    "id": "rac-0238",
+    "tema": "rlm-022",
+    "enunciado": "Assinale a alternativa correta sobre a relação entre o sinal de a e a existência de valor máximo ou mínimo em uma função quadrática.",
+    "alternativas": [
+      "a > 0 indica valor máximo; a < 0 indica valor mínimo",
+      "Somente valores negativos de a geram algum extremo",
+      "O sinal de a não tem relação com valor máximo ou mínimo",
+      "Somente valores positivos de a geram algum extremo",
+      "a > 0 indica valor mínimo; a < 0 indica valor máximo"
+    ],
+    "gabarito": "E",
+    "explicacao": {
+      "texto": "O sinal de a indica, de forma direta, se a função possui um valor mínimo (quando a > 0, concavidade para cima) ou um valor máximo (quando a < 0, concavidade para baixo).",
+      "exemplos": [
+        "Em f(x) = 2x² + x, a = 2 > 0, logo há um valor mínimo.",
+        "Em f(x) = −2x² + x, a = −2 < 0, logo há um valor máximo."
+      ],
+      "dica": "Essa relação é direta e exclusiva: concavidade para cima sempre gera mínimo, nunca máximo."
+    },
+    "lote": 1
+  },
+  {
+    "id": "rac-0239",
+    "tema": "rlm-023",
+    "enunciado": "Qual é a fórmula utilizada para calcular os zeros (ou raízes) de uma função quadrática?",
+    "alternativas": [
+      "x = (−b ± √Δ) / a",
+      "x = (b ± √Δ) / 2a",
+      "x = (−b ± Δ) / 2a",
+      "x = −b / 2a ± Δ",
+      "x = (−b ± √Δ) / 2a"
+    ],
+    "gabarito": "E",
+    "explicacao": {
+      "texto": "Os zeros da função quadrática são obtidos pela fórmula de Bhaskara, x = (−b ± √Δ) / 2a.",
+      "exemplos": [
+        "Para resolver x² − 5x + 6 = 0, aplica-se a = 1, b = −5, c = 6 diretamente na fórmula.",
+        "O valor de Δ deve ser calculado antes de aplicar a fórmula de Bhaskara."
+      ],
+      "dica": "Memorize a fórmula completa: numerador −b ± √Δ, denominador 2a."
+    },
+    "lote": 1
+  },
+  {
+    "id": "rac-0240",
+    "tema": "rlm-023",
+    "enunciado": "Como é calculado o discriminante Δ de uma função quadrática f(x) = ax² + bx + c?",
+    "alternativas": [
+      "Δ = b² − 4ac",
+      "Δ = 4ac − b²",
+      "Δ = b² − 4a",
+      "Δ = a² − 4bc",
+      "Δ = b² + 4ac"
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "O discriminante é dado por Δ = b² − 4ac.",
+      "exemplos": [
+        "Para f(x) = x² − 4x + 3, Δ = (−4)² − 4·1·3 = 16 − 12 = 4.",
+        "Para f(x) = x² + 2x + 5, Δ = 2² − 4·1·5 = 4 − 20 = −16."
+      ],
+      "dica": "Não troque a ordem da subtração: é sempre b² menos 4ac, nessa ordem."
+    },
+    "lote": 1
+  },
+  {
+    "id": "rac-0241",
+    "tema": "rlm-023",
+    "enunciado": "Quando o discriminante Δ de uma função quadrática é maior que zero (Δ > 0), o que se pode concluir sobre as raízes da função?",
+    "alternativas": [
+      "A função possui raízes apenas complexas",
+      "A função não possui nenhuma raiz real",
+      "A função possui duas raízes reais e distintas",
+      "A função possui três raízes reais",
+      "A função possui uma única raiz real (dupla)"
+    ],
+    "gabarito": "C",
+    "explicacao": {
+      "texto": "Há duas raízes distintas quando Δ > 0, caso em que a parábola corta o eixo x em dois pontos.",
+      "exemplos": [
+        "Em f(x) = x² − 5x + 6, Δ = 25 − 24 = 1 > 0, logo há duas raízes distintas (2 e 3).",
+        "Isso corresponde graficamente a uma parábola que cruza o eixo x em dois pontos diferentes."
+      ],
+      "dica": "Δ positivo sempre implica duas raízes reais diferentes entre si."
+    },
+    "lote": 1
+  },
+  {
+    "id": "rac-0242",
+    "tema": "rlm-023",
+    "enunciado": "Quando Δ = 0 em uma função quadrática, o que ocorre com as raízes e com o gráfico da função?",
+    "alternativas": [
+      "A parábola se transforma em uma reta",
+      "Não há nenhuma raiz real, e a parábola não toca o eixo x",
+      "Há duas raízes distintas, e a parábola corta o eixo x em dois pontos",
+      "Há uma raiz dupla, e a parábola tangencia o eixo x em um único ponto, que coincide com o vértice",
+      "Há infinitas raízes reais"
+    ],
+    "gabarito": "D",
+    "explicacao": {
+      "texto": "Quando Δ = 0, há uma raiz dupla, e a parábola tangencia o eixo x em um único ponto, que coincide com o vértice.",
+      "exemplos": [
+        "Em f(x) = x² − 4x + 4, Δ = 16 − 16 = 0, e a única raiz é x = 2, que também é o vértice.",
+        "Nesse caso, o vértice da parábola toca exatamente o eixo x, sem cruzá-lo."
+      ],
+      "dica": "Δ = 0 é o caso-limite entre duas raízes distintas e nenhuma raiz real: a parábola apenas toca o eixo x."
+    },
+    "lote": 1
+  },
+  {
+    "id": "rac-0243",
+    "tema": "rlm-023",
+    "enunciado": "Quando o discriminante Δ de uma função quadrática é negativo (Δ < 0), o que se pode afirmar sobre o gráfico da função?",
+    "alternativas": [
+      "A parábola não toca o eixo x em nenhum ponto",
+      "A parábola se torna uma reta paralela ao eixo x",
+      "A parábola toca o eixo x em exatamente um ponto",
+      "A parábola corta o eixo x em dois pontos",
+      "A parábola coincide totalmente com o eixo x"
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "Quando Δ < 0, não há nenhuma raiz real, ou seja, a parábola não toca o eixo x.",
+      "exemplos": [
+        "Em f(x) = x² + x + 1, Δ = 1 − 4 = −3 < 0, logo a parábola não toca o eixo x.",
+        "Isso ocorre, por exemplo, quando a > 0 e Δ < 0, deixando a parábola inteiramente acima do eixo x."
+      ],
+      "dica": "Δ negativo significa ausência total de raízes reais, logo nenhuma interseção com o eixo x."
+    },
+    "lote": 1
+  },
+  {
+    "id": "rac-0244",
+    "tema": "rlm-023",
+    "enunciado": "Qual é a pegadinha de prova apontada pelo texto a respeito do número de raízes de uma função quadrática?",
+    "alternativas": [
+      "Supor erroneamente que o vértice está sempre na origem",
+      "Supor erroneamente que toda parábola possui duas raízes reais",
+      "Supor erroneamente que a parábola nunca tem raiz dupla",
+      "Supor erroneamente que Δ é sempre positivo",
+      "Supor erroneamente que toda parábola possui concavidade para cima"
+    ],
+    "gabarito": "B",
+    "explicacao": {
+      "texto": "A pegadinha de prova é supor erroneamente que toda parábola possui duas raízes reais, quando na verdade isso depende do sinal do discriminante.",
+      "exemplos": [
+        "Uma parábola com a > 0 e Δ < 0 está inteiramente acima do eixo x e nunca o cruza.",
+        "Esse é um caso em que a função não possui nenhuma raiz real, contrariando a suposição errada."
+      ],
+      "dica": "Sempre verifique o sinal de Δ antes de concluir quantas raízes reais uma função quadrática possui."
+    },
+    "lote": 1
+  },
+  {
+    "id": "rac-0245",
+    "tema": "rlm-023",
+    "enunciado": "Uma parábola tem concavidade voltada para cima (a > 0) e discriminante Δ < 0. O que se pode afirmar sobre essa parábola em relação ao eixo x?",
+    "alternativas": [
+      "Ela tangencia o eixo x em um único ponto",
+      "Ela está inteiramente abaixo do eixo x e nunca o cruza",
+      "Ela cruza o eixo x em exatamente dois pontos",
+      "Ela coincide totalmente com o eixo x",
+      "Ela está inteiramente acima do eixo x e nunca o cruza"
+    ],
+    "gabarito": "E",
+    "explicacao": {
+      "texto": "Uma parábola inteiramente acima do eixo x, com a > 0 e Δ < 0, nunca cruza esse eixo.",
+      "exemplos": [
+        "Em f(x) = x² + 2x + 5, a = 1 > 0 e Δ = 4 − 20 = −16 < 0, confirmando que a parábola fica acima do eixo x.",
+        "Isso significa que f(x) > 0 para todo x real nesse exemplo."
+      ],
+      "dica": "Associe a > 0 com Δ < 0 a uma parábola totalmente acima do eixo x, sem nenhuma raiz real."
+    },
+    "lote": 1
+  },
+  {
+    "id": "rac-0246",
+    "tema": "rlm-023",
+    "enunciado": "O número de raízes reais de uma função quadrática depende de qual elemento, segundo o texto?",
+    "alternativas": [
+      "Da posição do eixo de simetria",
+      "Exclusivamente do sinal do coeficiente a",
+      "Exclusivamente do sinal do coeficiente c",
+      "Do valor absoluto do coeficiente b",
+      "Exclusivamente do sinal do discriminante Δ"
+    ],
+    "gabarito": "E",
+    "explicacao": {
+      "texto": "O número de zeros reais depende exclusivamente do sinal do discriminante.",
+      "exemplos": [
+        "Se Δ > 0, há duas raízes; se Δ = 0, há uma raiz dupla; se Δ < 0, não há raízes reais.",
+        "O sinal de a, por si só, não determina quantas raízes reais existem, apenas a concavidade."
+      ],
+      "dica": "Não confunda o papel do coeficiente a (concavidade) com o papel do discriminante Δ (número de raízes)."
+    },
+    "lote": 1
+  },
+  {
+    "id": "rac-0247",
+    "tema": "rlm-023",
+    "enunciado": "Em uma função quadrática com Δ = 0, qual é a relação entre a raiz dupla encontrada e o vértice da parábola?",
+    "alternativas": [
+      "Não existe relação entre a raiz dupla e o vértice",
+      "A raiz dupla está sempre à direita do vértice",
+      "A raiz dupla coincide exatamente com o vértice da parábola",
+      "A raiz dupla está sempre à esquerda do vértice",
+      "A raiz dupla é o dobro do valor do vértice"
+    ],
+    "gabarito": "C",
+    "explicacao": {
+      "texto": "Quando Δ = 0, a parábola tangencia o eixo x em um único ponto, que coincide com o vértice.",
+      "exemplos": [
+        "Em f(x) = x² − 6x + 9, Δ = 36 − 36 = 0, e a raiz dupla x = 3 coincide com o vértice da parábola.",
+        "Esse é o único caso em que a raiz e o vértice compartilham exatamente a mesma abscissa e também tocam o eixo x."
+      ],
+      "dica": "Lembre-se: apenas quando Δ = 0 a raiz da função coincide com a abscissa do vértice sobre o eixo x."
+    },
+    "lote": 1
+  },
+  {
+    "id": "rac-0248",
+    "tema": "rlm-023",
+    "enunciado": "Os zeros (ou raízes) de uma função quadrática representam, graficamente, o quê?",
+    "alternativas": [
+      "O ponto em que a derivada da função se anula",
+      "A reta vertical que passa pelo vértice",
+      "O ponto mais alto ou mais baixo da parábola",
+      "Os pontos em que a parábola intercepta o eixo x",
+      "Os pontos em que a parábola intercepta o eixo y"
+    ],
+    "gabarito": "D",
+    "explicacao": {
+      "texto": "Os zeros da função quadrática são os pontos em que a parábola intercepta o eixo x.",
+      "exemplos": [
+        "Em f(x) = x² − 5x + 6, as raízes 2 e 3 correspondem aos pontos (2,0) e (3,0) no gráfico.",
+        "Já a interseção com o eixo y é obtida calculando f(0) = c, e não está relacionada aos zeros da função."
+      ],
+      "dica": "Associe sempre 'zero' ou 'raiz' da função quadrática à interseção com o eixo x, nunca com o eixo y."
+    },
+    "lote": 1
+  },
+  {
+    "id": "rac-0249",
+    "tema": "rlm-024",
+    "enunciado": "Quais são as coordenadas do vértice V(xv, yv) de uma função quadrática f(x) = ax² + bx + c?",
+    "alternativas": [
+      "xv = −b / a e yv = −Δ / 2a",
+      "xv = −b / 2a e yv = Δ / 4a",
+      "xv = −b / 2a e yv = −Δ / 4a",
+      "xv = −c / 2a e yv = −Δ / 4b",
+      "xv = b / 2a e yv = Δ / 4a"
+    ],
+    "gabarito": "C",
+    "explicacao": {
+      "texto": "O vértice da parábola é o ponto V(xv, yv), com coordenadas dadas por xv = −b / 2a e yv = −Δ / 4a.",
+      "exemplos": [
+        "Em f(x) = x² − 4x + 3, com a = 1, b = −4 e Δ = 4, tem-se xv = 2 e yv = −1.",
+        "Essas duas fórmulas são aplicadas sempre em conjunto para localizar totalmente o vértice."
+      ],
+      "dica": "Não confunda o sinal: yv tem um sinal negativo explícito na fórmula, −Δ/4a."
+    },
+    "lote": 1
+  },
+  {
+    "id": "rac-0250",
+    "tema": "rlm-024",
+    "enunciado": "O vértice da parábola representa o valor mínimo da função quando:",
+    "alternativas": [
+      "A concavidade é voltada para baixo (a < 0)",
+      "O coeficiente c é positivo",
+      "O discriminante Δ é igual a zero",
+      "A concavidade é voltada para cima (a > 0)",
+      "O coeficiente b é igual a zero"
+    ],
+    "gabarito": "D",
+    "explicacao": {
+      "texto": "O vértice representa o valor mínimo da função quando a > 0 (concavidade para cima), e o valor máximo quando a < 0.",
+      "exemplos": [
+        "Em f(x) = x² − 4x + 3, a = 1 > 0, logo o vértice representa um valor mínimo.",
+        "Se a função fosse f(x) = −x² + 4x − 3, o vértice representaria um valor máximo."
+      ],
+      "dica": "A relação entre concavidade e tipo de extremo (máximo ou mínimo) é a mesma vista para a função quadrática em geral."
+    },
+    "lote": 1
+  },
+  {
+    "id": "rac-0251",
+    "tema": "rlm-024",
+    "enunciado": "Na função f(x) = x² − 4x + 3, citada como exemplo no texto, quais são os valores de a, b e c?",
+    "alternativas": [
+      "a = 4, b = −1, c = 3",
+      "a = 1, b = −4, c = 3",
+      "a = 1, b = 4, c = 3",
+      "a = −1, b = −4, c = 3",
+      "a = 1, b = −4, c = −3"
+    ],
+    "gabarito": "B",
+    "explicacao": {
+      "texto": "Na função f(x) = x² − 4x + 3, tem-se a = 1, b = −4 e c = 3.",
+      "exemplos": [
+        "O coeficiente de x² é 1, o de x é −4, e o termo independente é 3.",
+        "Esses valores são usados em seguida para calcular Δ, xv e yv."
+      ],
+      "dica": "Compare termo a termo a expressão dada com a forma geral ax² + bx + c."
+    },
+    "lote": 1
+  },
+  {
+    "id": "rac-0252",
+    "tema": "rlm-024",
+    "enunciado": "Para a função f(x) = x² − 4x + 3, qual é o valor do discriminante Δ?",
+    "alternativas": [
+      "Δ = 4",
+      "Δ = 28",
+      "Δ = −4",
+      "Δ = 16",
+      "Δ = 12"
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "Com a = 1, b = −4 e c = 3, tem-se Δ = b² − 4ac = 16 − 12 = 4.",
+      "exemplos": [
+        "(−4)² = 16 e 4·1·3 = 12, logo Δ = 16 − 12 = 4.",
+        "Esse valor de Δ = 4 é, em seguida, usado para calcular yv = −Δ/4a."
+      ],
+      "dica": "Calcule separadamente b² e 4ac antes de subtrair, para evitar erros de sinal."
+    },
+    "lote": 1
+  },
+  {
+    "id": "rac-0253",
+    "tema": "rlm-024",
+    "enunciado": "Para a função f(x) = x² − 4x + 3, quais são as coordenadas do vértice V(xv, yv)?",
+    "alternativas": [
+      "xv = 2 e yv = −1",
+      "xv = 4 e yv = −1",
+      "xv = 2 e yv = −4",
+      "xv = −2 e yv = −1",
+      "xv = 2 e yv = 1"
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "Com a = 1, b = −4 e Δ = 4, calcula-se xv = 4/2 = 2 e yv = −4/4 = −1.",
+      "exemplos": [
+        "xv = −b/2a = −(−4)/(2·1) = 2.",
+        "yv = −Δ/4a = −4/(4·1) = −1."
+      ],
+      "dica": "Depois de calcular Δ, aplique diretamente as fórmulas de xv e yv, mantendo atenção aos sinais."
+    },
+    "lote": 1
+  },
+  {
+    "id": "rac-0254",
+    "tema": "rlm-024",
+    "enunciado": "Na função f(x) = x² − 4x + 3, o valor mínimo da função é atingido quando x assume qual valor, e qual é esse valor mínimo?",
+    "alternativas": [
+      "O valor mínimo é −1, atingido quando x = 4",
+      "O valor mínimo é 1, atingido quando x = 2",
+      "O valor mínimo é 2, atingido quando x = −1",
+      "O valor mínimo é −4, atingido quando x = 2",
+      "O valor mínimo é −1, atingido quando x = 2"
+    ],
+    "gabarito": "E",
+    "explicacao": {
+      "texto": "O valor mínimo da função é −1, atingido quando x = 2, que são exatamente as coordenadas do vértice (2, −1).",
+      "exemplos": [
+        "Como a = 1 > 0, a concavidade é para cima, confirmando que o vértice é um ponto de mínimo.",
+        "Substituindo x = 2 na função: f(2) = 4 − 8 + 3 = −1, confirmando o valor mínimo."
+      ],
+      "dica": "O valor mínimo da função é sempre a ordenada yv do vértice, quando a > 0."
+    },
+    "lote": 1
+  },
+  {
+    "id": "rac-0255",
+    "tema": "rlm-024",
+    "enunciado": "Qual é a pegadinha comum apontada pelo texto ao se calcular a coordenada yv do vértice de uma parábola?",
+    "alternativas": [
+      "Trocar o valor de a pelo valor de c na fórmula",
+      "Utilizar a fórmula de Bhaskara em vez da fórmula do vértice",
+      "Confundir xv com yv na fórmula final",
+      "Esquecer de calcular o discriminante Δ antes de xv",
+      "Esquecer o sinal negativo na fórmula, calculando yv = Δ/4a em vez de yv = −Δ/4a"
+    ],
+    "gabarito": "E",
+    "explicacao": {
+      "texto": "A pegadinha comum é esquecer o sinal negativo na fórmula, calculando yv = Δ/4a em vez de yv = −Δ/4a.",
+      "exemplos": [
+        "Isso inverteria o sinal do valor extremo encontrado, calculando yv = 1 em vez de yv = −1 no exemplo do texto.",
+        "Prestar atenção ao sinal negativo explícito na fórmula −Δ/4a evita esse erro."
+      ],
+      "dica": "Sempre inclua o sinal de menos antes de Δ/4a ao calcular yv, para não inverter o resultado."
+    },
+    "lote": 1
+  },
+  {
+    "id": "rac-0256",
+    "tema": "rlm-024",
+    "enunciado": "Se, ao calcular o vértice de f(x) = x² − 4x + 3, alguém esquecer o sinal negativo da fórmula de yv, qual resultado incorreto seria obtido?",
+    "alternativas": [
+      "yv = 2",
+      "yv = −4",
+      "yv = 1",
+      "yv = 4",
+      "yv = −1"
+    ],
+    "gabarito": "C",
+    "explicacao": {
+      "texto": "Calculando erroneamente yv = Δ/4a (sem o sinal negativo), obtém-se yv = 4/4 = 1, em vez do valor correto, yv = −1.",
+      "exemplos": [
+        "O valor correto é yv = −Δ/4a = −4/4 = −1.",
+        "O erro de sinal inverteria o valor extremo encontrado, de −1 para 1."
+      ],
+      "dica": "Compare sempre o resultado obtido com o sinal esperado: o vértice de uma concavidade para cima deve ter yv coerente com um mínimo."
+    },
+    "lote": 1
+  },
+  {
+    "id": "rac-0257",
+    "tema": "rlm-024",
+    "enunciado": "A coordenada yv do vértice de uma parábola representa, de forma geral:",
+    "alternativas": [
+      "O valor de f(0) da função",
+      "Sempre o valor máximo da função, independentemente do sinal de a",
+      "O valor mínimo da função, se a > 0, ou o valor máximo, se a < 0",
+      "O valor do discriminante Δ diretamente",
+      "Sempre o valor mínimo da função, independentemente do sinal de a"
+    ],
+    "gabarito": "C",
+    "explicacao": {
+      "texto": "O vértice representa o valor mínimo da função quando a > 0 e o valor máximo quando a < 0, sendo yv a ordenada desse ponto extremo.",
+      "exemplos": [
+        "Em f(x) = x² − 4x + 3 (a > 0), yv = −1 é o valor mínimo.",
+        "Em uma função com a < 0, o mesmo yv representaria, em vez disso, o valor máximo."
+      ],
+      "dica": "yv sempre representa o extremo da função, mas se é mínimo ou máximo depende do sinal de a."
+    },
+    "lote": 1
+  },
+  {
+    "id": "rac-0258",
+    "tema": "rlm-024",
+    "enunciado": "Qual é a fórmula utilizada para calcular a abscissa xv do vértice de uma parábola, e a que outra fórmula do texto ela é idêntica?",
+    "alternativas": [
+      "xv = −Δ / 4a, idêntica à fórmula do discriminante",
+      "xv = −b / 2a, idêntica à fórmula do eixo de simetria",
+      "xv = −b / a, idêntica à fórmula do zero da função afim",
+      "xv = b / 2a, idêntica à fórmula de Bhaskara completa",
+      "xv = c / a, idêntica à fórmula da soma das raízes"
+    ],
+    "gabarito": "B",
+    "explicacao": {
+      "texto": "A abscissa do vértice é dada por xv = −b / 2a, fórmula idêntica à do eixo de simetria da parábola.",
+      "exemplos": [
+        "Tanto o eixo de simetria quanto a abscissa do vértice são calculados por x = −b/2a.",
+        "Em f(x) = x² − 4x + 3, essa fórmula resulta em xv = 2, o mesmo valor do eixo de simetria dessa parábola."
+      ],
+      "dica": "Perceba que vértice e eixo de simetria compartilham a mesma coordenada x, pois o eixo passa justamente pelo vértice."
+    },
+    "lote": 1
   }
 ]

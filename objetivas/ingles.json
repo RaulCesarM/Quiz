@@ -313,5 +313,1685 @@
       "dica": "Para identificar a referência pronominal, procure o substantivo mais próximo e coerente, em número e sentido, que o pronome possa substituir."
     },
     "lote": 1
+  },
+  {
+    "id": "oig-0016",
+    "tema": "ing-002",
+    "enunciado": "A técnica de leitura rápida e superficial, utilizada para captar a ideia geral e o tema central de um texto sem se deter em detalhes, é denominada:",
+    "alternativas": [
+      "Skimming",
+      "Scanning",
+      "Proofreading",
+      "Close reading"
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "A alternativa correta é 'Skimming'.",
+      "exemplos": [
+        "Ao abrir a prova, o candidato passa os olhos pelo título e pelos parágrafos em 30 segundos para entender do que trata o texto — isso é skimming.",
+        "Um leitor que lê rapidamente as manchetes de um jornal para saber os assuntos do dia está aplicando a técnica de skimming."
+      ],
+      "dica": "Associe 'skim' a 'passar por cima' (como tirar a nata do leite): visão panorâmica, não detalhe."
+    },
+    "lote": 1
+  },
+  {
+    "id": "oig-0017",
+    "tema": "ing-002",
+    "enunciado": "No contexto das estratégias de leitura em provas de compreensão textual, o skimming é recomendado principalmente para:",
+    "alternativas": [
+      "Localizar uma data específica mencionada no texto",
+      "Obter uma visão geral do assunto antes de responder às questões",
+      "Memorizar literalmente todas as frases do texto",
+      "Traduzir palavra por palavra o vocabulário desconhecido"
+    ],
+    "gabarito": "B",
+    "explicacao": {
+      "texto": "A alternativa correta é 'Obter uma visão geral do assunto antes de responder às questões'.",
+      "exemplos": [
+        "Antes de responder às perguntas, o candidato faz o skimming do texto para saber se ele trata de meio ambiente, saúde ou trânsito.",
+        "Um revisor usa o skimming para checar rapidamente se um relatório longo aborda o tema esperado, sem ler cada parágrafo."
+      ],
+      "dica": "Skimming é sobre 'do que trata o texto', não sobre encontrar um dado específico."
+    },
+    "lote": 1
+  },
+  {
+    "id": "oig-0018",
+    "tema": "ing-002",
+    "enunciado": "Durante a aplicação da técnica de skimming, o leitor deve concentrar sua atenção especialmente em:",
+    "alternativas": [
+      "Apenas nos verbos irregulares presentes no texto",
+      "Nas notas de rodapé e referências bibliográficas",
+      "Título, subtítulos e primeira/última frases dos parágrafos",
+      "Na pontuação e nos sinais gráficos do texto"
+    ],
+    "gabarito": "C",
+    "explicacao": {
+      "texto": "A alternativa correta é 'Título, subtítulos e primeira/última frases dos parágrafos'.",
+      "exemplos": [
+        "Um candidato que lê somente o título, o subtítulo e a primeira frase de cada parágrafo consegue montar uma ideia geral do texto rapidamente.",
+        "Ao revisar um artigo científico, o pesquisador foca no título, no resumo e nas frases-tópico para decidir se vale a pena ler o texto todo."
+      ],
+      "dica": "Lembre-se: título + subtítulos + topic sentences = mapa do texto no skimming."
+    },
+    "lote": 1
+  },
+  {
+    "id": "oig-0019",
+    "tema": "ing-002",
+    "enunciado": "Assinale a alternativa que apresenta corretamente o momento mais adequado, em uma prova de compreensão textual, para realizar o skimming:",
+    "alternativas": [
+      "Depois de responder a todas as questões, como conferência final",
+      "Somente quando o texto contiver mais de três parágrafos",
+      "Apenas se o texto estiver escrito em linguagem muito formal",
+      "Antes de buscar as informações pontuais exigidas pelas perguntas"
+    ],
+    "gabarito": "D",
+    "explicacao": {
+      "texto": "A alternativa correta é 'Antes de buscar as informações pontuais exigidas pelas perguntas'.",
+      "exemplos": [
+        "O candidato faz o skimming logo no início da prova, antes de ler as perguntas, para já ter uma noção geral do texto.",
+        "Um estudante que folheia rapidamente o capítulo antes de estudá-lo a fundo está aplicando o skimming como primeira etapa de leitura."
+      ],
+      "dica": "Skimming é sempre a primeira leitura — um reconhecimento geral do terreno."
+    },
+    "lote": 1
+  },
+  {
+    "id": "oig-0020",
+    "tema": "ing-002",
+    "enunciado": "O skimming se diferencia de uma leitura detalhada e analítica porque:",
+    "alternativas": [
+      "Não se detém em detalhes específicos, buscando apenas a visão panorâmica do assunto",
+      "Exige tradução completa do texto para o português",
+      "Deve ser feito em voz alta para melhor fixação",
+      "É aplicável somente a textos literários"
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "A alternativa correta é 'Não se detém em detalhes específicos, buscando apenas a visão panorâmica do assunto'.",
+      "exemplos": [
+        "Ao fazer skimming de uma notícia, o leitor não para para entender cada dado estatístico citado, apenas capta do que se trata a notícia.",
+        "Diferente de uma leitura crítica aprofundada, o skimming de um relatório serve só para saber seu assunto geral, sem checar cada número."
+      ],
+      "dica": "O oposto do skimming é a leitura minuciosa e detalhada; skimming é superfície, não profundidade."
+    },
+    "lote": 1
+  },
+  {
+    "id": "oig-0021",
+    "tema": "ing-002",
+    "enunciado": "Em uma prova de concurso, ao se deparar com um texto longo em língua inglesa, a estratégia de skimming permite ao candidato:",
+    "alternativas": [
+      "Decorar o vocabulário técnico presente no texto",
+      "Formar uma visão panorâmica do assunto antes de buscar informações pontuais",
+      "Identificar erros gramaticais cometidos pelo autor",
+      "Contar o número exato de parágrafos do texto"
+    ],
+    "gabarito": "B",
+    "explicacao": {
+      "texto": "A alternativa correta é 'Formar uma visão panorâmica do assunto antes de buscar informações pontuais'.",
+      "exemplos": [
+        "Antes de ler as questões, o candidato passa os olhos pelo texto e entende que ele trata de educação a distância — isso orienta a leitura seguinte.",
+        "Um editor faz o skimming de um manuscrito para decidir rapidamente se o assunto se encaixa na revista, sem avaliar detalhes de estilo."
+      ],
+      "dica": "Pense em skimming como 'pré-visualização' do conteúdo, não como leitura definitiva."
+    },
+    "lote": 1
+  },
+  {
+    "id": "oig-0022",
+    "tema": "ing-002",
+    "enunciado": "Qual das situações abaixo exemplifica corretamente o uso da técnica de skimming?",
+    "alternativas": [
+      "Um candidato procura no texto a palavra 'however' para responder a uma questão específica",
+      "Um revisor corrige cada vírgula de um contrato jurídico",
+      "Um leitor passa os olhos pelo título e pelos parágrafos para entender o assunto geral do texto",
+      "Um tradutor converte cada palavra do texto para outro idioma"
+    ],
+    "gabarito": "C",
+    "explicacao": {
+      "texto": "A alternativa correta é 'Um leitor passa os olhos pelo título e pelos parágrafos para entender o assunto geral do texto'.",
+      "exemplos": [
+        "Antes de iniciar as questões, o candidato observa rapidamente o título e as primeiras frases dos parágrafos para captar o tema do texto.",
+        "Um leitor folheia uma revista buscando apenas se entender do que trata cada matéria, sem ler todas as palavras."
+      ],
+      "dica": "A palavra-chave é 'assunto geral': se a situação busca o todo, é skimming; se busca um detalhe, é outra técnica."
+    },
+    "lote": 1
+  },
+  {
+    "id": "oig-0023",
+    "tema": "ing-002",
+    "enunciado": "A observação de palavras repetidas ao longo de um texto, como parte da técnica de skimming, tem como objetivo principal:",
+    "alternativas": [
+      "Identificar erros de digitação cometidos pelo autor",
+      "Determinar o número total de páginas do texto",
+      "Substituir a necessidade de ler o título do texto",
+      "Ajudar a formar uma visão geral sobre o assunto tratado no texto"
+    ],
+    "gabarito": "D",
+    "explicacao": {
+      "texto": "A alternativa correta é 'Ajudar a formar uma visão geral sobre o assunto tratado no texto'.",
+      "exemplos": [
+        "Ao notar que a palavra 'pollution' se repete várias vezes, o leitor já percebe que o texto trata de poluição ambiental.",
+        "Um candidato percebe que 'traffic' e 'accidents' aparecem repetidamente e conclui que o tema central é segurança no trânsito."
+      ],
+      "dica": "Palavras repetidas funcionam como pistas lexicais do tema central do texto."
+    },
+    "lote": 1
+  },
+  {
+    "id": "oig-0024",
+    "tema": "ing-002",
+    "enunciado": "Sobre a técnica de skimming, é correto afirmar que:",
+    "alternativas": [
+      "É uma leitura rápida que visa captar tema central e organização global do texto",
+      "Deve substituir completamente a leitura detalhada do texto",
+      "É aplicada exclusivamente em textos jurídicos",
+      "Consiste em ler apenas a última palavra de cada parágrafo"
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "A alternativa correta é 'É uma leitura rápida que visa captar tema central e organização global do texto'.",
+      "exemplos": [
+        "O candidato faz o skimming para saber que o texto é uma notícia sobre segurança viária, antes de buscar detalhes específicos.",
+        "Um leitor passa rapidamente pelos subtítulos de um artigo e já entende sua organização geral em introdução, desenvolvimento e conclusão."
+      ],
+      "dica": "Skimming não substitui a leitura atenta posterior; é uma etapa preparatória."
+    },
+    "lote": 1
+  },
+  {
+    "id": "oig-0025",
+    "tema": "ing-002",
+    "enunciado": "Um candidato que, antes de responder às questões de uma prova, observa o título, os subtítulos e as frases iniciais e finais dos parágrafos de um texto está aplicando:",
+    "alternativas": [
+      "A técnica de scanning",
+      "A técnica de skimming",
+      "A técnica de tradução livre",
+      "A técnica de paráfrase"
+    ],
+    "gabarito": "B",
+    "explicacao": {
+      "texto": "A alternativa correta é 'A técnica de skimming'.",
+      "exemplos": [
+        "Esse procedimento de leitura rápida e panorâmica, antes de buscar respostas pontuais, caracteriza exatamente o skimming.",
+        "Um estudante que folheia um livro novo, lendo só títulos de capítulo e primeiras linhas, está fazendo skimming do conteúdo."
+      ],
+      "dica": "Reconheça o skimming pela descrição do comportamento: leitura rápida e panorâmica, não busca pontual."
+    },
+    "lote": 1
+  },
+  {
+    "id": "oig-0026",
+    "tema": "ing-003",
+    "enunciado": "A técnica de leitura dirigida e seletiva, empregada para localizar rapidamente uma informação específica no texto, como um nome ou uma data, é chamada de:",
+    "alternativas": [
+      "Skimming",
+      "Brainstorming",
+      "Scanning",
+      "Paraphrasing"
+    ],
+    "gabarito": "C",
+    "explicacao": {
+      "texto": "A alternativa correta é 'Scanning'.",
+      "exemplos": [
+        "Ao precisar encontrar o ano mencionado no texto, o candidato percorre o texto visualmente até localizar o número exato — isso é scanning.",
+        "Um leitor busca rapidamente o nome de uma cidade citada em um artigo, sem ler o texto inteiro, aplicando o scanning."
+      ],
+      "dica": "Associe 'scan' a 'escanear': busca visual de um alvo específico, não leitura geral."
+    },
+    "lote": 1
+  },
+  {
+    "id": "oig-0027",
+    "tema": "ing-003",
+    "enunciado": "Diferentemente do skimming, a técnica de scanning é aplicada quando o leitor:",
+    "alternativas": [
+      "Não sabe exatamente o que procura no texto",
+      "Deseja apenas identificar o tema geral do texto",
+      "Pretende traduzir o texto integralmente",
+      "Já sabe exatamente o que procura e busca localizá-lo no texto"
+    ],
+    "gabarito": "D",
+    "explicacao": {
+      "texto": "A alternativa correta é 'Já sabe exatamente o que procura e busca localizá-lo no texto'.",
+      "exemplos": [
+        "Sabendo que a pergunta pede uma data específica, o candidato volta ao texto e escaneia em busca desse dado, sem reler tudo.",
+        "Um pesquisador que já sabe o nome do autor que procura folheia rapidamente as páginas até encontrá-lo, sem ler cada linha."
+      ],
+      "dica": "Scanning pressupõe um alvo definido previamente; skimming busca o todo, sem alvo específico."
+    },
+    "lote": 1
+  },
+  {
+    "id": "oig-0028",
+    "tema": "ing-003",
+    "enunciado": "Em uma prova de compreensão textual, a técnica de scanning é mais adequada para responder a questões que:",
+    "alternativas": [
+      "Solicitam a localização de uma palavra-chave ou dado pontual mencionado no texto",
+      "Pedem um resumo geral do texto",
+      "Exigem a identificação da finalidade comunicativa do autor",
+      "Requerem a análise da estrutura gramatical do texto inteiro"
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "A alternativa correta é 'Solicitam a localização de uma palavra-chave ou dado pontual mencionado no texto'.",
+      "exemplos": [
+        "Quando a pergunta cita uma palavra específica do texto, o candidato escaneia o texto em busca dessa palavra-chave para localizar o trecho correspondente.",
+        "Uma questão que pergunta 'em que ano ocorreu o evento' exige que o candidato escaneie o texto até achar o número mencionado."
+      ],
+      "dica": "Pense na pergunta como uma 'lupa': se ela pede um dado pontual, a resposta está no scanning."
+    },
+    "lote": 1
+  },
+  {
+    "id": "oig-0029",
+    "tema": "ing-003",
+    "enunciado": "O scanning é descrito como uma leitura:",
+    "alternativas": [
+      "Uniforme e atenta a todos os detalhes do texto",
+      "Dirigida e seletiva, sem a necessidade de ler o texto inteiro com atenção uniforme",
+      "Feita exclusivamente em voz alta",
+      "Baseada apenas na tradução literal das palavras"
+    ],
+    "gabarito": "B",
+    "explicacao": {
+      "texto": "A alternativa correta é 'Dirigida e seletiva, sem a necessidade de ler o texto inteiro com atenção uniforme'.",
+      "exemplos": [
+        "Ao escanear o texto em busca de uma data, o candidato não presta atenção uniforme a cada palavra, apenas ao dado procurado.",
+        "Um revisor escaneia um contrato buscando apenas o valor numérico de uma cláusula, ignorando o restante do texto."
+      ],
+      "dica": "A palavra 'seletiva' é a chave: scanning ignora tudo que não é o alvo da busca."
+    },
+    "lote": 1
+  },
+  {
+    "id": "oig-0030",
+    "tema": "ing-003",
+    "enunciado": "Assinale a alternativa que exemplifica corretamente o uso da técnica de scanning em uma prova:",
+    "alternativas": [
+      "O candidato lê o texto inteiro do início ao fim antes de olhar as perguntas",
+      "O candidato resume o texto em poucas palavras",
+      "O candidato busca visualmente a palavra-chave da pergunta para localizar o trecho relevante",
+      "O candidato memoriza o vocabulário desconhecido do texto"
+    ],
+    "gabarito": "C",
+    "explicacao": {
+      "texto": "A alternativa correta é 'O candidato busca visualmente a palavra-chave da pergunta para localizar o trecho relevante'.",
+      "exemplos": [
+        "Após ler a pergunta, o candidato volta ao texto e procura a palavra citada na questão para localizar rapidamente a resposta.",
+        "Um funcionário escaneia um manual em busca apenas do número de telefone do suporte técnico, ignorando o restante do conteúdo."
+      ],
+      "dica": "Scanning em prova funciona como 'buscar pela palavra da pergunta' diretamente no texto."
+    },
+    "lote": 1
+  },
+  {
+    "id": "oig-0031",
+    "tema": "ing-003",
+    "enunciado": "Sobre a relação entre skimming e scanning, é correto afirmar que:",
+    "alternativas": [
+      "São sinônimos e podem ser usados indistintamente",
+      "O skimming é usado apenas para localizar números e datas",
+      "O scanning deve sempre preceder o skimming em qualquer prova",
+      "O scanning é aplicado geralmente depois que se sabe exatamente o que se procura, diferentemente do skimming"
+    ],
+    "gabarito": "D",
+    "explicacao": {
+      "texto": "A alternativa correta é 'O scanning é aplicado geralmente depois que se sabe exatamente o que se procura, diferentemente do skimming'.",
+      "exemplos": [
+        "Primeiro o candidato faz o skimming para entender o tema geral; depois, ao responder uma questão pontual, aplica o scanning.",
+        "Um leitor primeiro capta a ideia geral da reportagem (skimming) e só depois busca o nome do entrevistado (scanning)."
+      ],
+      "dica": "A ordem típica é: skimming primeiro (visão geral), scanning depois (busca pontual)."
+    },
+    "lote": 1
+  },
+  {
+    "id": "oig-0032",
+    "tema": "ing-003",
+    "enunciado": "Um candidato que precisa responder a uma questão do tipo 'what is the name of the author mentioned in the text?' deve utilizar principalmente a técnica de:",
+    "alternativas": [
+      "Scanning",
+      "Skimming",
+      "Resumo livre",
+      "Tradução simultânea"
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "A alternativa correta é 'Scanning'.",
+      "exemplos": [
+        "Para encontrar o nome do autor citado, o candidato escaneia o texto em busca desse nome específico, sem reler tudo.",
+        "Diante de uma pergunta sobre um dado pontual, o candidato aplica o scanning para localizar rapidamente a informação exata."
+      ],
+      "dica": "Perguntas com 'qual é o nome/data/número' pedem scanning, não leitura geral."
+    },
+    "lote": 1
+  },
+  {
+    "id": "oig-0033",
+    "tema": "ing-003",
+    "enunciado": "A principal vantagem do uso do scanning em provas de compreensão textual é:",
+    "alternativas": [
+      "Permitir a memorização de todo o vocabulário do texto",
+      "Agilizar a localização de informações pontuais exigidas pelas perguntas",
+      "Garantir a compreensão da finalidade comunicativa do autor",
+      "Substituir totalmente a necessidade de leitura do texto"
+    ],
+    "gabarito": "B",
+    "explicacao": {
+      "texto": "A alternativa correta é 'Agilizar a localização de informações pontuais exigidas pelas perguntas'.",
+      "exemplos": [
+        "Ao escanear o texto em busca da palavra-chave da pergunta, o candidato economiza tempo na localização da resposta.",
+        "Um candidato que domina o scanning consegue responder questões pontuais rapidamente, sem reler o texto por completo."
+      ],
+      "dica": "Scanning existe para ganhar tempo na busca de dados pontuais, não para compreensão profunda."
+    },
+    "lote": 1
+  },
+  {
+    "id": "oig-0034",
+    "tema": "ing-003",
+    "enunciado": "Em relação ao scanning, é correto afirmar que essa técnica:",
+    "alternativas": [
+      "Exige leitura atenta e uniforme de todo o texto",
+      "É recomendada apenas antes do skimming",
+      "Pode ser aplicada para localizar um nome, uma data ou um número específico no texto",
+      "Serve para identificar a ideia principal do texto"
+    ],
+    "gabarito": "C",
+    "explicacao": {
+      "texto": "A alternativa correta é 'Pode ser aplicada para localizar um nome, uma data ou um número específico no texto'.",
+      "exemplos": [
+        "O candidato escaneia o texto para localizar a data exata mencionada, sem se preocupar com os demais trechos.",
+        "Ao buscar um valor numérico citado no texto, o leitor aplica o scanning, ignorando o restante do conteúdo."
+      ],
+      "dica": "Scanning é sobre dados concretos: nomes, datas, números, palavras-chave."
+    },
+    "lote": 1
+  },
+  {
+    "id": "oig-0035",
+    "tema": "ing-003",
+    "enunciado": "Durante a resolução de uma questão objetiva que pede uma informação pontual do texto, o candidato retorna ao texto e 'escaneia' visualmente em busca da palavra-chave da pergunta. Esse procedimento é denominado:",
+    "alternativas": [
+      "Skimming",
+      "Brainstorming",
+      "Peer review",
+      "Scanning"
+    ],
+    "gabarito": "D",
+    "explicacao": {
+      "texto": "A alternativa correta é 'Scanning'.",
+      "exemplos": [
+        "O procedimento descrito de voltar ao texto e buscar a palavra-chave da pergunta é a definição exata de scanning.",
+        "Um candidato que localiza rapidamente o trecho relevante para responder a uma pergunta objetiva está aplicando o scanning."
+      ],
+      "dica": "A descrição 'escanear em busca da palavra-chave da pergunta' é a definição textual de scanning."
+    },
+    "lote": 1
+  },
+  {
+    "id": "oig-0036",
+    "tema": "ing-004",
+    "enunciado": "O assunto geral do qual um texto trata é denominado:",
+    "alternativas": [
+      "Tema",
+      "Ideia principal",
+      "Detalhe de apoio",
+      "Finalidade comunicativa"
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "A alternativa correta é 'Tema'.",
+      "exemplos": [
+        "Um texto sobre segurança no trânsito tem como tema geral o trânsito, ainda que trate de aspectos específicos como multas.",
+        "Um artigo que discute diferentes aspectos da educação a distância tem como tema a educação a distância."
+      ],
+      "dica": "Tema é o 'sobre o quê' amplo; main idea é a mensagem específica sobre esse tema."
+    },
+    "lote": 1
+  },
+  {
+    "id": "oig-0037",
+    "tema": "ing-004",
+    "enunciado": "A mensagem central que o autor deseja transmitir sobre o tema de um texto é chamada de:",
+    "alternativas": [
+      "Tema",
+      "Ideia principal (main idea)",
+      "Elemento paratextual",
+      "Pressuposição"
+    ],
+    "gabarito": "B",
+    "explicacao": {
+      "texto": "A alternativa correta é 'Ideia principal (main idea)'.",
+      "exemplos": [
+        "Em um texto sobre trânsito, a main idea pode ser 'a fiscalização reduz acidentes', uma mensagem específica sobre o tema geral.",
+        "Um texto cujo tema é saúde pode ter como ideia principal 'a prevenção é mais eficaz que o tratamento'."
+      ],
+      "dica": "Main idea responde 'o que o autor quer dizer sobre o tema', não apenas 'sobre o que fala'."
+    },
+    "lote": 1
+  },
+  {
+    "id": "oig-0038",
+    "tema": "ing-004",
+    "enunciado": "A ideia principal de um texto costuma ser expressa de forma mais explícita:",
+    "alternativas": [
+      "Apenas nas notas de rodapé do texto",
+      "Exclusivamente no título do texto",
+      "No primeiro ou no último parágrafo, ou na frase-tópico de cada parágrafo",
+      "Somente nas citações de outros autores presentes no texto"
+    ],
+    "gabarito": "C",
+    "explicacao": {
+      "texto": "A alternativa correta é 'No primeiro ou no último parágrafo, ou na frase-tópico de cada parágrafo'.",
+      "exemplos": [
+        "Ao ler o primeiro parágrafo de uma reportagem, o leitor já encontra a tese central que será desenvolvida ao longo do texto.",
+        "Em muitos textos, a última frase do parágrafo final retoma e resume a ideia principal defendida pelo autor."
+      ],
+      "dica": "Procure a main idea nas 'bordas' do texto: início, fim, ou frases-tópico dos parágrafos."
+    },
+    "lote": 1
+  },
+  {
+    "id": "oig-0039",
+    "tema": "ing-004",
+    "enunciado": "Em questões de prova que pedem para identificar a ideia principal de um texto, o candidato deve:",
+    "alternativas": [
+      "Escolher a alternativa que trata apenas de um detalhe secundário citado no texto",
+      "Escolher a alternativa que contenha o maior número de palavras do texto original",
+      "Escolher sempre a primeira alternativa apresentada na questão",
+      "Escolher a alternativa que melhor resume a mensagem central do texto, descartando detalhes"
+    ],
+    "gabarito": "D",
+    "explicacao": {
+      "texto": "A alternativa correta é 'Escolher a alternativa que melhor resume a mensagem central do texto, descartando detalhes'.",
+      "exemplos": [
+        "Entre as opções, o candidato descarta as que tratam apenas de exemplos citados e escolhe a que resume a mensagem central.",
+        "Uma alternativa que cita apenas um dado estatístico do texto não representa a ideia principal, apenas um detalhe de apoio."
+      ],
+      "dica": "Elimine alternativas que soam 'específicas demais' — detalhes não são a ideia principal."
+    },
+    "lote": 1
+  },
+  {
+    "id": "oig-0040",
+    "tema": "ing-004",
+    "enunciado": "Os exemplos, dados e citações utilizados por um autor para sustentar sua mensagem central são classificados como:",
+    "alternativas": [
+      "Detalhes de apoio",
+      "O tema do texto",
+      "A ideia principal do texto",
+      "Elementos paratextuais"
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "A alternativa correta é 'Detalhes de apoio'.",
+      "exemplos": [
+        "Ao citar uma pesquisa com números específicos para comprovar seu argumento, o autor está usando um detalhe de apoio.",
+        "Um exemplo de acidente específico mencionado no texto serve para sustentar a ideia central sobre segurança no trânsito, sendo um detalhe de apoio."
+      ],
+      "dica": "Detalhes de apoio sustentam a main idea, mas não devem ser confundidos com ela."
+    },
+    "lote": 1
+  },
+  {
+    "id": "oig-0041",
+    "tema": "ing-004",
+    "enunciado": "Assinale a alternativa correta sobre a diferença entre tema e ideia principal de um texto:",
+    "alternativas": [
+      "Tema e ideia principal são sempre idênticos e intercambiáveis",
+      "O tema é o assunto geral, enquanto a ideia principal é a mensagem específica do autor sobre esse tema",
+      "A ideia principal é sempre mais genérica que o tema",
+      "O tema só existe em textos literários, não em textos jornalísticos"
+    ],
+    "gabarito": "B",
+    "explicacao": {
+      "texto": "A alternativa correta é 'O tema é o assunto geral, enquanto a ideia principal é a mensagem específica do autor sobre esse tema'.",
+      "exemplos": [
+        "Dois textos podem ter o mesmo tema (trânsito), mas ideias principais diferentes, como 'fiscalizar mais' ou 'educar motoristas'.",
+        "O tema de um texto sobre poluição pode ser comum a vários artigos, mas cada um defende uma ideia principal distinta sobre o assunto."
+      ],
+      "dica": "Pense no tema como o 'guarda-chuva' e na main idea como a mensagem específica debaixo dele."
+    },
+    "lote": 1
+  },
+  {
+    "id": "oig-0042",
+    "tema": "ing-004",
+    "enunciado": "Para identificar corretamente a ideia principal de um parágrafo, o leitor deve buscar especialmente:",
+    "alternativas": [
+      "A última palavra do parágrafo, isoladamente",
+      "O número de linhas que o parágrafo possui",
+      "A frase-tópico do parágrafo",
+      "Os sinais de pontuação utilizados no parágrafo"
+    ],
+    "gabarito": "C",
+    "explicacao": {
+      "texto": "A alternativa correta é 'A frase-tópico do parágrafo'.",
+      "exemplos": [
+        "A frase-tópico, geralmente no início do parágrafo, anuncia a ideia central que será desenvolvida nas frases seguintes.",
+        "Ao identificar a frase-tópico de um parágrafo sobre educação, o leitor já sabe qual ideia será defendida e detalhada a seguir."
+      ],
+      "dica": "'Topic sentence' é o termo técnico em inglês para a frase que carrega a ideia principal do parágrafo."
+    },
+    "lote": 1
+  },
+  {
+    "id": "oig-0043",
+    "tema": "ing-004",
+    "enunciado": "Questões de prova do tipo 'what is the main idea of the text?' exigem que o candidato:",
+    "alternativas": [
+      "Identifique apenas um dado numérico citado no texto",
+      "Traduza o texto literalmente para o português",
+      "Conte o número de parágrafos do texto",
+      "Distinga a mensagem central do texto das informações que são apenas detalhes de apoio"
+    ],
+    "gabarito": "D",
+    "explicacao": {
+      "texto": "A alternativa correta é 'Distinga a mensagem central do texto das informações que são apenas detalhes de apoio'.",
+      "exemplos": [
+        "O candidato deve descartar alternativas que citam apenas exemplos pontuais e escolher a que resume o argumento central.",
+        "Ao responder esse tipo de questão, o candidato evita escolher opções que tratam de detalhes secundários do texto."
+      ],
+      "dica": "Main idea questions testam a capacidade de separar o essencial do acessório no texto."
+    },
+    "lote": 1
+  },
+  {
+    "id": "oig-0044",
+    "tema": "ing-004",
+    "enunciado": "Um texto que discute diversos exemplos de acidentes de trânsito para defender que 'a fiscalização rigorosa reduz acidentes' tem como ideia principal:",
+    "alternativas": [
+      "A defesa de que a fiscalização rigorosa reduz acidentes",
+      "Os exemplos específicos de acidentes citados",
+      "O tema geral do trânsito, sem especificar nenhuma mensagem",
+      "A quantidade de parágrafos usados para apresentar os exemplos"
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "A alternativa correta é 'A defesa de que a fiscalização rigorosa reduz acidentes'.",
+      "exemplos": [
+        "Os exemplos de acidentes são detalhes de apoio; a mensagem central defendida é a necessidade de fiscalização rigorosa.",
+        "Mesmo citando vários casos, a tese central do texto permanece sendo a relação entre fiscalização e redução de acidentes."
+      ],
+      "dica": "Separe sempre o 'argumento defendido' dos 'exemplos usados para defendê-lo'."
+    },
+    "lote": 1
+  },
+  {
+    "id": "oig-0045",
+    "tema": "ing-004",
+    "enunciado": "Em uma questão de prova, a alternativa que trata apenas de um dado específico citado no texto, sem representar a mensagem central defendida pelo autor, deve ser considerada:",
+    "alternativas": [
+      "A resposta correta sobre a ideia principal",
+      "Uma alternativa incorreta, por tratar de um detalhe secundário",
+      "O tema geral do texto",
+      "Um elemento paratextual do texto"
+    ],
+    "gabarito": "B",
+    "explicacao": {
+      "texto": "A alternativa correta é 'Uma alternativa incorreta, por tratar de um detalhe secundário'.",
+      "exemplos": [
+        "Uma alternativa que menciona apenas um exemplo pontual do texto é um distrator comum em questões sobre ideia principal.",
+        "O candidato deve descartar opções que citam apenas detalhes de apoio ao escolher a ideia principal do texto."
+      ],
+      "dica": "Distratores clássicos de 'main idea' citam detalhes verdadeiros do texto, mas não a mensagem central."
+    },
+    "lote": 1
+  },
+  {
+    "id": "oig-0046",
+    "tema": "ing-005",
+    "enunciado": "A intenção do autor ao escrever um texto, como informar, persuadir, instruir ou entreter, é denominada:",
+    "alternativas": [
+      "Tema do texto",
+      "Elemento paratextual",
+      "Finalidade comunicativa (purpose)",
+      "Informação explícita"
+    ],
+    "gabarito": "C",
+    "explicacao": {
+      "texto": "A alternativa correta é 'Finalidade comunicativa (purpose)'.",
+      "exemplos": [
+        "Um texto que busca convencer o leitor sobre a importância da vacinação tem finalidade persuasiva.",
+        "Um manual de instruções tem finalidade instrucional, pois busca ensinar o leitor a realizar uma tarefa."
+      ],
+      "dica": "Purpose = por que o autor escreveu; pergunte sempre 'para quê' o texto foi feito."
+    },
+    "lote": 1
+  },
+  {
+    "id": "oig-0047",
+    "tema": "ing-005",
+    "enunciado": "Um texto jornalístico que apenas relata os fatos de um acidente de trânsito, sem emitir opinião, tem finalidade predominantemente:",
+    "alternativas": [
+      "Persuasiva",
+      "Instrutiva",
+      "Humorística",
+      "Informativa"
+    ],
+    "gabarito": "D",
+    "explicacao": {
+      "texto": "A alternativa correta é 'Informativa'.",
+      "exemplos": [
+        "Ao apenas narrar os fatos ocorridos, sem tentar convencer o leitor de nada, o texto cumpre função informativa.",
+        "Uma notícia que descreve horário, local e vítimas de um acidente, sem opinar, tem finalidade informativa."
+      ],
+      "dica": "Relato de fatos sem opinião = finalidade informativa."
+    },
+    "lote": 1
+  },
+  {
+    "id": "oig-0048",
+    "tema": "ing-005",
+    "enunciado": "Quando um texto busca convencer o leitor da necessidade de maior fiscalização no trânsito, sua finalidade comunicativa é:",
+    "alternativas": [
+      "Persuasiva",
+      "Informativa",
+      "Descritiva neutra",
+      "Meramente narrativa"
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "A alternativa correta é 'Persuasiva'.",
+      "exemplos": [
+        "O texto apresenta argumentos para convencer o leitor de que a fiscalização deve aumentar, caracterizando finalidade persuasiva.",
+        "Um editorial que defende uma política pública específica busca persuadir o leitor, não apenas informá-lo."
+      ],
+      "dica": "Se o texto tenta 'convencer', a finalidade é persuasiva, mesmo que também informe fatos."
+    },
+    "lote": 1
+  },
+  {
+    "id": "oig-0049",
+    "tema": "ing-005",
+    "enunciado": "Questões de prova que perguntam 'why did the author write this text?' estão investigando:",
+    "alternativas": [
+      "O tema geral do texto",
+      "A finalidade comunicativa do autor",
+      "A estrutura gramatical empregada",
+      "O número de parágrafos do texto"
+    ],
+    "gabarito": "B",
+    "explicacao": {
+      "texto": "A alternativa correta é 'A finalidade comunicativa do autor'.",
+      "exemplos": [
+        "Essa pergunta busca saber a intenção do autor: informar, persuadir, instruir, entre outras possibilidades.",
+        "Ao responder essa questão, o candidato deve identificar se o autor quis alertar, criticar ou simplesmente relatar fatos."
+      ],
+      "dica": "'Why' sobre a escrita do texto = pergunta direta sobre purpose."
+    },
+    "lote": 1
+  },
+  {
+    "id": "oig-0050",
+    "tema": "ing-005",
+    "enunciado": "Um texto que tem como objetivo ensinar o leitor a realizar um procedimento passo a passo apresenta finalidade comunicativa:",
+    "alternativas": [
+      "Persuasiva",
+      "Informativa neutra",
+      "Instrutiva",
+      "Crítica"
+    ],
+    "gabarito": "C",
+    "explicacao": {
+      "texto": "A alternativa correta é 'Instrutiva'.",
+      "exemplos": [
+        "Um manual que orienta como preencher um formulário passo a passo tem finalidade instrutiva.",
+        "Um tutorial que ensina a instalar um programa de computador busca instruir o leitor sobre o procedimento."
+      ],
+      "dica": "Textos do tipo 'como fazer' têm finalidade instrutiva, voltada ao ensino de um procedimento."
+    },
+    "lote": 1
+  },
+  {
+    "id": "oig-0051",
+    "tema": "ing-005",
+    "enunciado": "Identificar a finalidade comunicativa de um texto auxilia o leitor principalmente a:",
+    "alternativas": [
+      "Memorizar o vocabulário técnico do texto",
+      "Contar o número de pressuposições presentes no texto",
+      "Traduzir o texto palavra por palavra",
+      "Compreender o tom e a estrutura esperada do texto"
+    ],
+    "gabarito": "D",
+    "explicacao": {
+      "texto": "A alternativa correta é 'Compreender o tom e a estrutura esperada do texto'.",
+      "exemplos": [
+        "Saber que o texto é persuasivo ajuda o leitor a esperar argumentos e tentativas de convencimento ao longo da leitura.",
+        "Reconhecer que o texto é instrutivo faz o leitor esperar uma sequência organizada de passos a seguir."
+      ],
+      "dica": "A finalidade orienta expectativas sobre tom (formal/informal) e estrutura (argumentativa, narrativa etc.)."
+    },
+    "lote": 1
+  },
+  {
+    "id": "oig-0052",
+    "tema": "ing-005",
+    "enunciado": "Um mesmo tema, como acidentes de trânsito, pode ser abordado em textos com finalidades comunicativas diferentes porque:",
+    "alternativas": [
+      "A finalidade depende da intenção do autor, que pode optar por informar, persuadir ou alertar sobre o mesmo assunto",
+      "O tema sempre determina uma única finalidade possível",
+      "Apenas textos jornalísticos podem tratar desse tema",
+      "A finalidade comunicativa é sempre idêntica à ideia principal do texto"
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "A alternativa correta é 'A finalidade depende da intenção do autor, que pode optar por informar, persuadir ou alertar sobre o mesmo assunto'.",
+      "exemplos": [
+        "Um texto sobre trânsito pode apenas relatar fatos (informativo) ou defender mais fiscalização (persuasivo), a depender da intenção do autor.",
+        "Dois artigos sobre o mesmo acidente podem ter finalidades distintas: um informativo, outro de alerta à população."
+      ],
+      "dica": "O tema não define a finalidade; a intenção do autor sobre esse tema é que a define."
+    },
+    "lote": 1
+  },
+  {
+    "id": "oig-0053",
+    "tema": "ing-005",
+    "enunciado": "Um texto cujo objetivo é alertar o leitor sobre os riscos do uso do celular ao dirigir tem finalidade comunicativa classificada como:",
+    "alternativas": [
+      "Instrutiva",
+      "De alerta",
+      "Puramente descritiva",
+      "Neutra e sem intenção específica"
+    ],
+    "gabarito": "B",
+    "explicacao": {
+      "texto": "A alternativa correta é 'De alerta'.",
+      "exemplos": [
+        "O texto busca chamar atenção do leitor para um perigo específico, caracterizando finalidade de alerta.",
+        "Uma campanha que avisa sobre os riscos de dirigir sob efeito de álcool tem finalidade de alertar o público."
+      ],
+      "dica": "Textos de alerta chamam atenção para um risco, diferente de apenas informar fatos neutros."
+    },
+    "lote": 1
+  },
+  {
+    "id": "oig-0054",
+    "tema": "ing-005",
+    "enunciado": "Assinale a alternativa que relaciona corretamente a finalidade comunicativa 'criticar' a uma característica típica do texto:",
+    "alternativas": [
+      "O texto apenas descreve um procedimento técnico neutro",
+      "O texto lista datas e números sem qualquer julgamento",
+      "O texto apresenta uma avaliação negativa ou aponta falhas sobre algo",
+      "O texto tem exclusivamente função de entretenimento"
+    ],
+    "gabarito": "C",
+    "explicacao": {
+      "texto": "A alternativa correta é 'O texto apresenta uma avaliação negativa ou aponta falhas sobre algo'.",
+      "exemplos": [
+        "Um texto que critica a falta de fiscalização aponta falhas em uma política pública, emitindo avaliação negativa.",
+        "Um artigo de opinião que condena uma lei de trânsito apresenta finalidade crítica em relação ao tema."
+      ],
+      "dica": "Criticar implica julgamento, geralmente apontando problemas ou falhas em algo."
+    },
+    "lote": 1
+  },
+  {
+    "id": "oig-0055",
+    "tema": "ing-005",
+    "enunciado": "A finalidade comunicativa 'entreter' é mais característica de textos que:",
+    "alternativas": [
+      "Apresentam exclusivamente dados estatísticos oficiais",
+      "Instruem o leitor sobre um procedimento técnico complexo",
+      "Têm como único objetivo relatar fatos de forma neutra",
+      "Buscam provocar prazer, diversão ou interesse estético no leitor"
+    ],
+    "gabarito": "D",
+    "explicacao": {
+      "texto": "A alternativa correta é 'Buscam provocar prazer, diversão ou interesse estético no leitor'.",
+      "exemplos": [
+        "Uma crônica humorística sobre o trânsito urbano busca divertir o leitor, caracterizando finalidade de entretenimento.",
+        "Um conto que narra de forma leve e cômica uma situação cotidiana tem finalidade predominantemente de entreter."
+      ],
+      "dica": "Entreter está ligado a prazer e diversão, não a informar dados técnicos ou instruir procedimentos."
+    },
+    "lote": 1
+  },
+  {
+    "id": "oig-0056",
+    "tema": "ing-006",
+    "enunciado": "A informação dita de forma direta e literal no texto, sem necessidade de inferência, é denominada:",
+    "alternativas": [
+      "Informação explícita",
+      "Informação implícita",
+      "Pressuposição",
+      "Finalidade comunicativa"
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "A alternativa correta é 'Informação explícita'.",
+      "exemplos": [
+        "Se o texto afirma diretamente 'o acidente ocorreu às 14h', essa é uma informação explícita, bastando localizá-la.",
+        "Quando o texto diz literalmente o nome do responsável por um projeto, essa informação é explícita."
+      ],
+      "dica": "Explícito = dito com todas as letras no texto; basta localizar, não inferir."
+    },
+    "lote": 1
+  },
+  {
+    "id": "oig-0057",
+    "tema": "ing-006",
+    "enunciado": "A técnica de leitura mais adequada para localizar uma informação explícita no texto é:",
+    "alternativas": [
+      "Skimming",
+      "Scanning",
+      "Inferência lógica",
+      "Paráfrase criativa"
+    ],
+    "gabarito": "B",
+    "explicacao": {
+      "texto": "A alternativa correta é 'Scanning'.",
+      "exemplos": [
+        "Como a informação está dita literalmente, basta escanear o texto em busca do trecho correspondente para confirmá-la.",
+        "Para confirmar um dado explícito, o leitor aplica o scanning, localizando diretamente a frase que contém a resposta."
+      ],
+      "dica": "Informação explícita + busca pontual = scanning é a ferramenta certa."
+    },
+    "lote": 1
+  },
+  {
+    "id": "oig-0058",
+    "tema": "ing-006",
+    "enunciado": "Questões de prova que utilizam a expressão 'according to the text' geralmente exigem que o candidato:",
+    "alternativas": [
+      "Infira uma conclusão não dita no texto",
+      "Opine sobre a finalidade comunicativa do autor",
+      "Localize a frase exata do texto que confirma a resposta",
+      "Traduza o texto integralmente"
+    ],
+    "gabarito": "C",
+    "explicacao": {
+      "texto": "A alternativa correta é 'Localize a frase exata do texto que confirma a resposta'.",
+      "exemplos": [
+        "Essa expressão direciona o candidato a buscar literalmente no texto o trecho que sustenta a alternativa correta.",
+        "Ao ler 'according to the text', o candidato sabe que a resposta estará dita explicitamente em algum trecho do texto."
+      ],
+      "dica": "'According to the text' é sinal de busca por informação explícita, não por inferência."
+    },
+    "lote": 1
+  },
+  {
+    "id": "oig-0059",
+    "tema": "ing-006",
+    "enunciado": "Em questões sobre informação explícita, a alternativa correta costuma ser apresentada:",
+    "alternativas": [
+      "De forma totalmente diferente da frase original do texto",
+      "Apenas como uma opinião pessoal do candidato",
+      "Como uma dedução distante do conteúdo do texto",
+      "De forma muito próxima, às vezes quase idêntica, ao trecho original do texto"
+    ],
+    "gabarito": "D",
+    "explicacao": {
+      "texto": "A alternativa correta é 'De forma muito próxima, às vezes quase idêntica, ao trecho original do texto'.",
+      "exemplos": [
+        "Como a informação é explícita, a alternativa correta tende a reproduzir quase literalmente o trecho do texto.",
+        "Ao comparar a alternativa com o texto, o candidato percebe grande semelhança literal entre ambos, confirmando que é explícita."
+      ],
+      "dica": "Quanto mais parecida a alternativa com o texto original, maior a chance de ser informação explícita."
+    },
+    "lote": 1
+  },
+  {
+    "id": "oig-0060",
+    "tema": "ing-006",
+    "enunciado": "A principal diferença entre informação explícita e inferência textual é que a informação explícita:",
+    "alternativas": [
+      "Está diretamente afirmada no texto, sem necessidade de dedução",
+      "Exige raciocínio lógico complexo para ser deduzida",
+      "Nunca pode ser confirmada diretamente no texto",
+      "É sempre mais difícil de localizar do que uma inferência"
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "A alternativa correta é 'Está diretamente afirmada no texto, sem necessidade de dedução'.",
+      "exemplos": [
+        "Enquanto a inferência exige dedução, a informação explícita já está afirmada diretamente, bastando localizá-la.",
+        "Um dado explícito como uma data citada no texto não exige nenhum raciocínio adicional para ser confirmado."
+      ],
+      "dica": "Explícito = sem necessidade de deduzir; inferência = exige raciocínio sobre o que não foi dito diretamente."
+    },
+    "lote": 1
+  },
+  {
+    "id": "oig-0061",
+    "tema": "ing-006",
+    "enunciado": "Ao responder a uma questão sobre informação explícita, o candidato não necessita de:",
+    "alternativas": [
+      "Localizar o trecho correspondente no texto",
+      "Interpretação mais profunda do conteúdo",
+      "Leitura atenta do trecho relevante",
+      "Confirmação da resposta com base no texto"
+    ],
+    "gabarito": "B",
+    "explicacao": {
+      "texto": "A alternativa correta é 'Interpretação mais profunda do conteúdo'.",
+      "exemplos": [
+        "Como a informação já está dita literalmente, não é necessária uma interpretação mais profunda, apenas localização.",
+        "Basta encontrar a frase exata no texto para confirmar a resposta, sem necessidade de deduções complexas."
+      ],
+      "dica": "Informação explícita dispensa interpretação profunda — é localização direta."
+    },
+    "lote": 1
+  },
+  {
+    "id": "oig-0062",
+    "tema": "ing-006",
+    "enunciado": "Um texto que afirma diretamente 'the meeting was held on Monday' apresenta, em relação a essa data, uma informação:",
+    "alternativas": [
+      "Implícita",
+      "Pressuposta",
+      "Explícita",
+      "Inferida"
+    ],
+    "gabarito": "C",
+    "explicacao": {
+      "texto": "A alternativa correta é 'Explícita'.",
+      "exemplos": [
+        "Como a data está dita literalmente no texto, trata-se de uma informação explícita, facilmente localizável.",
+        "Ao ler a frase, o candidato confirma a data diretamente, sem necessidade de deduzir nada."
+      ],
+      "dica": "Afirmação direta e literal de um dado = informação explícita, por definição."
+    },
+    "lote": 1
+  },
+  {
+    "id": "oig-0063",
+    "tema": "ing-006",
+    "enunciado": "Sobre as questões de prova baseadas em informação explícita, é correto afirmar que:",
+    "alternativas": [
+      "Costumam exigir extrapolação além do conteúdo do texto",
+      "Nunca podem ser respondidas por meio da técnica de scanning",
+      "Exigem sempre conhecimento prévio externo ao texto",
+      "Costumam apresentar a resposta de forma muito próxima ao texto original"
+    ],
+    "gabarito": "D",
+    "explicacao": {
+      "texto": "A alternativa correta é 'Costumam apresentar a resposta de forma muito próxima ao texto original'.",
+      "exemplos": [
+        "Como a informação é explícita, a alternativa correta geralmente reproduz quase literalmente o trecho do texto.",
+        "O candidato percebe que a resposta correta é praticamente idêntica a uma frase presente no texto original."
+      ],
+      "dica": "Informação explícita não exige conhecimento externo nem extrapolação — está no próprio texto."
+    },
+    "lote": 1
+  },
+  {
+    "id": "oig-0064",
+    "tema": "ing-006",
+    "enunciado": "Assinale a alternativa que descreve corretamente uma informação explícita presente em um texto:",
+    "alternativas": [
+      "Um dado afirmado de forma direta e literal no texto",
+      "Uma ideia sugerida, mas não afirmada diretamente",
+      "Uma suposição assumida como verdadeira pelo autor, sem ser dita",
+      "Uma conclusão lógica obtida por meio de raciocínio do leitor"
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "A alternativa correta é 'Um dado afirmado de forma direta e literal no texto'.",
+      "exemplos": [
+        "Um dado afirmado diretamente no texto, sem necessidade de dedução, é a definição exata de informação explícita.",
+        "Se o texto diz claramente 'o evento ocorreu em março', essa é uma informação explícita."
+      ],
+      "dica": "Explícito é sinônimo de 'dito abertamente'; não confunda com sugestão ou suposição."
+    },
+    "lote": 1
+  },
+  {
+    "id": "oig-0065",
+    "tema": "ing-006",
+    "enunciado": "Em uma prova, o tipo de informação buscado por meio da técnica de scanning é, predominantemente, a informação:",
+    "alternativas": [
+      "Implícita",
+      "Explícita",
+      "Pressuposta",
+      "Subjetiva do leitor"
+    ],
+    "gabarito": "B",
+    "explicacao": {
+      "texto": "A alternativa correta é 'Explícita'.",
+      "exemplos": [
+        "Como o scanning busca localizar dados pontuais ditos diretamente no texto, ele se relaciona com a informação explícita.",
+        "Ao escanear o texto em busca de uma data citada literalmente, o candidato está buscando informação explícita."
+      ],
+      "dica": "Scanning combina com explícito: ambos tratam de dados diretos e localizáveis no texto."
+    },
+    "lote": 1
+  },
+  {
+    "id": "oig-0066",
+    "tema": "ing-007",
+    "enunciado": "A capacidade de deduzir uma informação que não está dita explicitamente no texto, mas que pode ser concluída logicamente a partir do que foi afirmado, é chamada de:",
+    "alternativas": [
+      "Informação explícita",
+      "Finalidade comunicativa",
+      "Inferência textual",
+      "Elemento paratextual"
+    ],
+    "gabarito": "C",
+    "explicacao": {
+      "texto": "A alternativa correta é 'Inferência textual'.",
+      "exemplos": [
+        "Se o texto afirma que 'todos os motoristas experientes relataram cansaço', pode-se inferir que a fadiga é um problema comum, mesmo sem essa afirmação direta.",
+        "Ao combinar pistas textuais com raciocínio lógico, o leitor conclui algo que o texto não disse literalmente — isso é inferência."
+      ],
+      "dica": "Inferência = juntar pistas do texto com lógica para concluir algo não dito diretamente."
+    },
+    "lote": 1
+  },
+  {
+    "id": "oig-0067",
+    "tema": "ing-007",
+    "enunciado": "Questões de prova que utilizam a expressão 'it can be inferred that' exigem do candidato:",
+    "alternativas": [
+      "A localização literal de uma frase do texto",
+      "A tradução exata do trecho mencionado",
+      "A identificação do número de parágrafos do texto",
+      "Uma conclusão lógica baseada em pistas textuais, não afirmada diretamente"
+    ],
+    "gabarito": "D",
+    "explicacao": {
+      "texto": "A alternativa correta é 'Uma conclusão lógica baseada em pistas textuais, não afirmada diretamente'.",
+      "exemplos": [
+        "Essa expressão sinaliza que a resposta não está dita diretamente, mas pode ser deduzida a partir das pistas do texto.",
+        "Ao ler essa expressão, o candidato sabe que deve ir além do literal, mas sem extrapolar o que o texto permite concluir."
+      ],
+      "dica": "'It can be inferred that' é sinal claro de questão de inferência, não de busca literal."
+    },
+    "lote": 1
+  },
+  {
+    "id": "oig-0068",
+    "tema": "ing-007",
+    "enunciado": "Uma inferência textual correta deve ser, necessariamente:",
+    "alternativas": [
+      "Sustentada pelo texto, sem extrapolar além do que ele permite concluir",
+      "Apenas plausível no mundo real, mesmo sem relação direta com o texto",
+      "Baseada exclusivamente em conhecimento prévio do candidato",
+      "Independente de qualquer pista textual apresentada"
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "A alternativa correta é 'Sustentada pelo texto, sem extrapolar além do que ele permite concluir'.",
+      "exemplos": [
+        "Mesmo que uma conclusão pareça plausível na realidade, ela só é inferência correta se sustentada pelo próprio texto.",
+        "O candidato deve descartar alternativas plausíveis no mundo real, mas que o texto não permite concluir logicamente."
+      ],
+      "dica": "Nem toda ideia plausível é uma inferência válida: ela precisa estar ancorada no texto."
+    },
+    "lote": 1
+  },
+  {
+    "id": "oig-0069",
+    "tema": "ing-007",
+    "enunciado": "A principal diferença entre uma questão de informação explícita e uma questão de inferência é que a última:",
+    "alternativas": [
+      "Pode ser respondida apenas com a técnica de scanning",
+      "Exige que o candidato vá além da informação literal do texto",
+      "Dispensa qualquer leitura prévia do texto",
+      "Nunca utiliza pistas textuais como base"
+    ],
+    "gabarito": "B",
+    "explicacao": {
+      "texto": "A alternativa correta é 'Exige que o candidato vá além da informação literal do texto'.",
+      "exemplos": [
+        "Enquanto a explícita basta localizar, a inferência exige combinar pistas do texto com raciocínio lógico do leitor.",
+        "Ao responder uma questão de inferência, o candidato deduz algo que vai além do que está dito literalmente."
+      ],
+      "dica": "Inferência sempre exige um passo lógico a mais além da simples localização de um trecho."
+    },
+    "lote": 1
+  },
+  {
+    "id": "oig-0070",
+    "tema": "ing-007",
+    "enunciado": "Assinale a alternativa que representa corretamente um exemplo de inferência textual válida:",
+    "alternativas": [
+      "Concluir uma informação idêntica a uma frase literal do texto",
+      "Inventar um fato totalmente alheio ao conteúdo do texto",
+      "Deduzir, a partir de pistas do texto, uma conclusão lógica não afirmada diretamente",
+      "Repetir exatamente o título do texto como resposta"
+    ],
+    "gabarito": "C",
+    "explicacao": {
+      "texto": "A alternativa correta é 'Deduzir, a partir de pistas do texto, uma conclusão lógica não afirmada diretamente'.",
+      "exemplos": [
+        "Se o texto menciona que motoristas cansados cometem mais erros, pode-se inferir que o cansaço compromete a segurança, mesmo sem essa frase exata.",
+        "A partir da afirmação de que 'poucos motoristas dormem bem antes de viagens longas', infere-se que a privação de sono é comum nessas viagens."
+      ],
+      "dica": "Inferência válida sempre decorre logicamente das pistas dadas, sem contradizer o texto."
+    },
+    "lote": 1
+  },
+  {
+    "id": "oig-0071",
+    "tema": "ing-007",
+    "enunciado": "Em uma questão de inferência, uma alternativa deve ser descartada quando:",
+    "alternativas": [
+      "For sustentada logicamente pelas pistas apresentadas no texto",
+      "Utilizar vocabulário diferente do texto original",
+      "For semanticamente relacionada ao tema do texto",
+      "Extrapolar além do que o texto efetivamente permite concluir"
+    ],
+    "gabarito": "D",
+    "explicacao": {
+      "texto": "A alternativa correta é 'Extrapolar além do que o texto efetivamente permite concluir'.",
+      "exemplos": [
+        "Uma alternativa que vai além do que as pistas textuais permitem concluir deve ser descartada, mesmo que pareça plausível.",
+        "Se o texto não oferece base suficiente para uma conclusão, mesmo que ela seja interessante, ela não é a inferência correta."
+      ],
+      "dica": "Extrapolação é o erro mais comum em questões de inferência — cuidado com conclusões 'grandes demais'."
+    },
+    "lote": 1
+  },
+  {
+    "id": "oig-0072",
+    "tema": "ing-007",
+    "enunciado": "A expressão em inglês 'the text suggests that' é tipicamente utilizada em questões que avaliam:",
+    "alternativas": [
+      "A capacidade de inferência do candidato",
+      "A localização de uma informação explícita",
+      "O conhecimento gramatical sobre tempos verbais",
+      "A contagem de parágrafos do texto"
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "A alternativa correta é 'A capacidade de inferência do candidato'.",
+      "exemplos": [
+        "Essa expressão indica que a resposta deve ser deduzida a partir de pistas textuais, caracterizando questão de inferência.",
+        "Ao ler 'the text suggests that', o candidato sabe que precisa raciocinar sobre o que o texto sugere, não apenas localizar uma frase."
+      ],
+      "dica": "'Suggests' já indica que não há afirmação direta — é preciso inferir, não apenas localizar."
+    },
+    "lote": 1
+  },
+  {
+    "id": "oig-0073",
+    "tema": "ing-007",
+    "enunciado": "Para resolver corretamente uma questão de inferência textual, o candidato deve combinar:",
+    "alternativas": [
+      "Apenas seu conhecimento pessoal sobre o assunto, ignorando o texto",
+      "Pistas textuais com raciocínio lógico próprio",
+      "Exclusivamente a tradução literal de cada palavra",
+      "O número de vezes que uma palavra se repete no texto"
+    ],
+    "gabarito": "B",
+    "explicacao": {
+      "texto": "A alternativa correta é 'Pistas textuais com raciocínio lógico próprio'.",
+      "exemplos": [
+        "A inferência correta nasce da combinação entre o que o texto sugere e o raciocínio lógico aplicado pelo leitor.",
+        "Ao unir as pistas dadas no texto com lógica, o candidato chega a uma conclusão que não está dita diretamente."
+      ],
+      "dica": "Inferência = pistas do texto + lógica do leitor, sempre ancorada no que foi afirmado."
+    },
+    "lote": 1
+  },
+  {
+    "id": "oig-0074",
+    "tema": "ing-007",
+    "enunciado": "Sobre a inferência textual, é correto afirmar que ela:",
+    "alternativas": [
+      "Deve ser idêntica a uma frase explícita do texto",
+      "É sempre falsa, pois não está escrita no texto",
+      "Pode ser concluída logicamente a partir do que foi afirmado no texto, mesmo sem estar dita diretamente",
+      "Independe totalmente do conteúdo apresentado pelo autor"
+    ],
+    "gabarito": "C",
+    "explicacao": {
+      "texto": "A alternativa correta é 'Pode ser concluída logicamente a partir do que foi afirmado no texto, mesmo sem estar dita diretamente'.",
+      "exemplos": [
+        "A inferência correta decorre logicamente das afirmações do texto, ainda que não esteja expressa literalmente.",
+        "Mesmo sem estar escrita, uma conclusão pode ser válida se decorrer logicamente do que o texto afirma."
+      ],
+      "dica": "Inferência não é 'inventar', é 'deduzir' com base no que já foi dito."
+    },
+    "lote": 1
+  },
+  {
+    "id": "oig-0075",
+    "tema": "ing-007",
+    "enunciado": "Um candidato que escolhe uma alternativa plausível no mundo real, mas sem relação direta com o que o texto afirma, comete o erro de:",
+    "alternativas": [
+      "Aplicar corretamente a técnica de scanning",
+      "Localizar corretamente uma informação explícita",
+      "Identificar corretamente a finalidade comunicativa",
+      "Extrapolar além do que o texto permite inferir"
+    ],
+    "gabarito": "D",
+    "explicacao": {
+      "texto": "A alternativa correta é 'Extrapolar além do que o texto permite inferir'.",
+      "exemplos": [
+        "Mesmo sendo plausível na realidade, a alternativa deve ser descartada se o texto não oferece base para essa conclusão.",
+        "O erro comum em questões de inferência é escolher opções 'verdadeiras no mundo', mas não sustentadas pelo texto específico."
+      ],
+      "dica": "Lembre-se: a inferência precisa vir do texto, não do seu conhecimento geral sobre o mundo."
+    },
+    "lote": 1
+  },
+  {
+    "id": "oig-0076",
+    "tema": "ing-008",
+    "enunciado": "As informações sugeridas, mas não afirmadas diretamente pelo texto, são denominadas:",
+    "alternativas": [
+      "Informações implícitas",
+      "Informações explícitas",
+      "Elementos paratextuais",
+      "Finalidades comunicativas"
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "A alternativa correta é 'Informações implícitas'.",
+      "exemplos": [
+        "Se o texto sugere algo sem afirmá-lo diretamente, como uma emoção do personagem, trata-se de informação implícita.",
+        "Ao descrever que 'o motorista segurava o volante com as mãos trêmulas', o texto sugere nervosismo sem afirmá-lo diretamente."
+      ],
+      "dica": "Implícito = sugerido nas entrelinhas, sem afirmação direta no texto."
+    },
+    "lote": 1
+  },
+  {
+    "id": "oig-0077",
+    "tema": "ing-008",
+    "enunciado": "As ideias que o autor assume como verdadeiras e conhecidas pelo leitor, sem a necessidade de declará-las explicitamente, são chamadas de:",
+    "alternativas": [
+      "Informações explícitas",
+      "Pressuposições (presuppositions)",
+      "Elementos paratextuais",
+      "Técnicas de scanning"
+    ],
+    "gabarito": "B",
+    "explicacao": {
+      "texto": "A alternativa correta é 'Pressuposições (presuppositions)'.",
+      "exemplos": [
+        "A frase 'ele parou de fumar' pressupõe que ele fumava antes, sem que isso precise ser dito diretamente.",
+        "Ao afirmar 'ainda há congestionamentos na cidade', o autor pressupõe que já havia congestionamentos anteriormente."
+      ],
+      "dica": "Pressuposição é a 'base assumida' por trás de uma afirmação, dada como certa pelo autor."
+    },
+    "lote": 1
+  },
+  {
+    "id": "oig-0078",
+    "tema": "ing-008",
+    "enunciado": "A frase 'Even experienced drivers struggle with fatigue' pressupõe que:",
+    "alternativas": [
+      "Apenas motoristas inexperientes sofrem com o cansaço",
+      "Nenhum motorista enfrenta problemas de fadiga",
+      "A fadiga é, em geral, um problema para motoristas",
+      "A experiência elimina totalmente os efeitos do cansaço"
+    ],
+    "gabarito": "C",
+    "explicacao": {
+      "texto": "A alternativa correta é 'A fadiga é, em geral, um problema para motoristas'.",
+      "exemplos": [
+        "A palavra 'even' (até mesmo) indica que a fadiga já é esperada como problema geral entre motoristas, antes mesmo de citar os experientes.",
+        "Ao dizer que até os experientes sofrem, o texto pressupõe que a fadiga é uma dificuldade comum entre motoristas em geral."
+      ],
+      "dica": "A palavra 'even' costuma sinalizar uma pressuposição: algo já era esperado antes do caso citado."
+    },
+    "lote": 1
+  },
+  {
+    "id": "oig-0079",
+    "tema": "ing-008",
+    "enunciado": "Diferentemente da informação explícita, a informação implícita:",
+    "alternativas": [
+      "Está dita de forma direta e literal no texto",
+      "Não pode ser alvo de questões de interpretação",
+      "É sempre idêntica a uma pressuposição",
+      "É sugerida pelo texto, sem ser afirmada diretamente"
+    ],
+    "gabarito": "D",
+    "explicacao": {
+      "texto": "A alternativa correta é 'É sugerida pelo texto, sem ser afirmada diretamente'.",
+      "exemplos": [
+        "Enquanto a explícita basta localizar, a implícita exige que o leitor perceba o que está sugerido nas entrelinhas.",
+        "Um texto que descreve uma cena de forma indireta sugere uma informação implícita, sem afirmá-la diretamente."
+      ],
+      "dica": "Explícito = dito; implícito = sugerido. São conceitos complementares, mas distintos."
+    },
+    "lote": 1
+  },
+  {
+    "id": "oig-0080",
+    "tema": "ing-008",
+    "enunciado": "As pressuposições de um texto servem, principalmente, para:",
+    "alternativas": [
+      "Servir de base assumida como verdadeira para o restante do argumento",
+      "Substituir totalmente a necessidade de leitura do restante do texto",
+      "Confundir o leitor com informações contraditórias",
+      "Demonstrar erros gramaticais cometidos pelo autor"
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "A alternativa correta é 'Servir de base assumida como verdadeira para o restante do argumento'.",
+      "exemplos": [
+        "Ao assumir que algo já é verdadeiro, o autor constrói seu argumento sobre essa base pressuposta, sem precisar prová-la.",
+        "A pressuposição de que 'a fadiga é um problema comum' serve de alicerce para o argumento sobre segurança no trânsito."
+      ],
+      "dica": "Pressuposições funcionam como alicerces não ditos sobre os quais o argumento do texto se constrói."
+    },
+    "lote": 1
+  },
+  {
+    "id": "oig-0081",
+    "tema": "ing-008",
+    "enunciado": "Questões de prova sobre informação implícita costumam exigir do candidato uma interpretação:",
+    "alternativas": [
+      "Mais superficial do que a exigida em questões de informação explícita",
+      "Mais sutil, voltada a captar o que está sugerido, mas não afirmado diretamente",
+      "Baseada exclusivamente na tradução literal do texto",
+      "Relacionada apenas à contagem de parágrafos do texto"
+    ],
+    "gabarito": "B",
+    "explicacao": {
+      "texto": "A alternativa correta é 'Mais sutil, voltada a captar o que está sugerido, mas não afirmado diretamente'.",
+      "exemplos": [
+        "Como a informação não está dita diretamente, o candidato precisa de uma leitura mais atenta às sugestões do texto.",
+        "Captar uma pressuposição exige perceber o que o autor assume como já sabido, exigindo leitura mais sutil."
+      ],
+      "dica": "Questões implícitas exigem mais sutileza que as de informação explícita, por não estarem ditas abertamente."
+    },
+    "lote": 1
+  },
+  {
+    "id": "oig-0082",
+    "tema": "ing-008",
+    "enunciado": "Assinale a alternativa que apresenta corretamente um exemplo de pressuposição textual:",
+    "alternativas": [
+      "A frase 'o relatório foi publicado em 2020' informa explicitamente uma data",
+      "A frase 'o texto trata de trânsito' identifica o tema do texto",
+      "A frase 'ele parou de fumar' pressupõe que ele fumava anteriormente",
+      "A frase 'o autor critica a lei' identifica a finalidade comunicativa"
+    ],
+    "gabarito": "C",
+    "explicacao": {
+      "texto": "A alternativa correta é 'A frase 'ele parou de fumar' pressupõe que ele fumava anteriormente'.",
+      "exemplos": [
+        "Dizer que alguém 'parou' de fazer algo pressupõe, necessariamente, que a ação ocorria antes, sem necessidade de prová-la no texto.",
+        "A pressuposição está embutida na própria construção da frase, sendo assumida como verdadeira pelo leitor."
+      ],
+      "dica": "Verbos como 'parar de', 'continuar', 'ainda' costumam carregar pressuposições embutidas na frase."
+    },
+    "lote": 1
+  },
+  {
+    "id": "oig-0083",
+    "tema": "ing-008",
+    "enunciado": "Sobre informações implícitas e pressuposições, é correto afirmar que ambas:",
+    "alternativas": [
+      "Precisam estar escritas literalmente no texto para serem identificadas",
+      "São sempre idênticas à ideia principal do texto",
+      "Correspondem exclusivamente a elementos paratextuais",
+      "Não são afirmadas diretamente, mas podem ser percebidas ou assumidas pelo leitor"
+    ],
+    "gabarito": "D",
+    "explicacao": {
+      "texto": "A alternativa correta é 'Não são afirmadas diretamente, mas podem ser percebidas ou assumidas pelo leitor'.",
+      "exemplos": [
+        "Tanto a informação implícita quanto a pressuposição dependem da percepção do leitor sobre o que não foi dito diretamente.",
+        "O leitor atento percebe que certas ideias, embora não ditas, estão sugeridas ou assumidas ao longo do texto."
+      ],
+      "dica": "O traço comum entre implícito e pressuposto é: nenhum dos dois é afirmado de forma direta no texto."
+    },
+    "lote": 1
+  },
+  {
+    "id": "oig-0084",
+    "tema": "ing-008",
+    "enunciado": "A frase 'Ainda há muitos acidentes causados por excesso de velocidade' pressupõe que:",
+    "alternativas": [
+      "Já existiam acidentes causados por excesso de velocidade anteriormente",
+      "Nunca houve acidentes causados por excesso de velocidade",
+      "O excesso de velocidade deixou de ser um problema",
+      "Todos os acidentes de trânsito têm a mesma causa"
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "A alternativa correta é 'Já existiam acidentes causados por excesso de velocidade anteriormente'.",
+      "exemplos": [
+        "A palavra 'ainda' pressupõe a continuidade de uma situação que já existia antes, sem necessidade de afirmá-la diretamente.",
+        "Ao usar 'ainda há', o autor assume que o leitor já sabe que esse problema existia anteriormente."
+      ],
+      "dica": "A palavra 'ainda' é um forte indício de pressuposição sobre continuidade de uma situação anterior."
+    },
+    "lote": 1
+  },
+  {
+    "id": "oig-0085",
+    "tema": "ing-008",
+    "enunciado": "Questões de interpretação mais sutil, que exigem perceber o que o autor assume como verdadeiro sem declarar explicitamente, estão relacionadas ao conceito de:",
+    "alternativas": [
+      "Scanning",
+      "Pressuposição (presupposition)",
+      "Elemento paratextual",
+      "Finalidade persuasiva"
+    ],
+    "gabarito": "B",
+    "explicacao": {
+      "texto": "A alternativa correta é 'Pressuposição (presupposition)'.",
+      "exemplos": [
+        "Esse tipo de questão exige que o candidato identifique a base assumida pelo autor, não afirmada diretamente no texto.",
+        "Ao reconhecer que uma frase pressupõe um fato anterior, o candidato demonstra domínio sobre o conceito de pressuposição."
+      ],
+      "dica": "Pressuposição é exatamente a ideia assumida como verdadeira, sem necessidade de prova explícita no texto."
+    },
+    "lote": 1
+  },
+  {
+    "id": "oig-0086",
+    "tema": "ing-009",
+    "enunciado": "Os componentes que acompanham o texto principal e ajudam a situá-lo, como título, subtítulo e nome do autor, são denominados:",
+    "alternativas": [
+      "Informações implícitas",
+      "Pressuposições",
+      "Elementos paratextuais",
+      "Técnicas de inferência"
+    ],
+    "gabarito": "C",
+    "explicacao": {
+      "texto": "A alternativa correta é 'Elementos paratextuais'.",
+      "exemplos": [
+        "O título, o subtítulo e a data de publicação de uma reportagem são exemplos de elementos paratextuais que acompanham o texto.",
+        "Antes de ler o corpo da notícia, o leitor observa o nome do autor e a fonte, que são elementos paratextuais."
+      ],
+      "dica": "Paratextual = 'ao lado' do texto principal: título, subtítulo, legendas, autor, fonte, data."
+    },
+    "lote": 1
+  },
+  {
+    "id": "oig-0087",
+    "tema": "ing-009",
+    "enunciado": "Entre os exemplos de elementos paratextuais citados no texto, NÃO se inclui:",
+    "alternativas": [
+      "O título do texto",
+      "A legenda de uma imagem",
+      "O nome do autor",
+      "O conteúdo integral do corpo do texto"
+    ],
+    "gabarito": "D",
+    "explicacao": {
+      "texto": "A alternativa correta é 'O conteúdo integral do corpo do texto'.",
+      "exemplos": [
+        "O corpo do texto é o próprio texto principal, não um elemento paratextual que o acompanha.",
+        "Diferente do título ou da legenda, o conteúdo integral do texto é o objeto principal da leitura, não um elemento paratextual."
+      ],
+      "dica": "Paratextual é o que 'cerca' o texto; o corpo do texto em si não entra nessa categoria."
+    },
+    "lote": 1
+  },
+  {
+    "id": "oig-0088",
+    "tema": "ing-009",
+    "enunciado": "A principal função dos elementos paratextuais, especialmente título e subtítulo, em uma prova de compreensão textual é:",
+    "alternativas": [
+      "Antecipar o tema central e ajudar o candidato a prever o conteúdo do texto",
+      "Substituir totalmente a leitura do corpo do texto",
+      "Confundir o candidato com informações irrelevantes",
+      "Apresentar exclusivamente dados gramaticais do texto"
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "A alternativa correta é 'Antecipar o tema central e ajudar o candidato a prever o conteúdo do texto'.",
+      "exemplos": [
+        "Ao ler o título e o subtítulo antes do corpo do texto, o candidato já antecipa sobre o que tratará a leitura detalhada.",
+        "O subtítulo de uma reportagem frequentemente resume o assunto principal, orientando a leitura que virá a seguir."
+      ],
+      "dica": "Título e subtítulo funcionam como um 'resumo prévio' que orienta a leitura detalhada posterior."
+    },
+    "lote": 1
+  },
+  {
+    "id": "oig-0089",
+    "tema": "ing-009",
+    "enunciado": "Os elementos paratextuais funcionam, segundo o texto, como:",
+    "alternativas": [
+      "Um obstáculo à compreensão do texto principal",
+      "Um primeiro filtro de compreensão que orienta a leitura mais detalhada",
+      "Uma técnica exclusiva de scanning",
+      "Um tipo de informação sempre implícita"
+    ],
+    "gabarito": "B",
+    "explicacao": {
+      "texto": "A alternativa correta é 'Um primeiro filtro de compreensão que orienta a leitura mais detalhada'.",
+      "exemplos": [
+        "Antes de se aprofundar no texto, o leitor usa título, subtítulo e demais elementos paratextuais como orientação inicial.",
+        "Esse primeiro filtro ajuda o candidato a já ter expectativas sobre o conteúdo antes da leitura completa do texto."
+      ],
+      "dica": "Pense nos elementos paratextuais como uma 'porta de entrada' que prepara o leitor para o texto principal."
+    },
+    "lote": 1
+  },
+  {
+    "id": "oig-0090",
+    "tema": "ing-009",
+    "enunciado": "Assinale a alternativa que apresenta corretamente um elemento paratextual:",
+    "alternativas": [
+      "A frase-tópico do segundo parágrafo do texto",
+      "A conclusão lógica obtida por inferência",
+      "A data de publicação do texto",
+      "A pressuposição embutida em uma frase do texto"
+    ],
+    "gabarito": "C",
+    "explicacao": {
+      "texto": "A alternativa correta é 'A data de publicação do texto'.",
+      "exemplos": [
+        "A data de publicação acompanha o texto, mas não faz parte do seu corpo principal, sendo um elemento paratextual.",
+        "Assim como o nome do autor, a data de publicação situa o texto sem integrar seu conteúdo central."
+      ],
+      "dica": "Data de publicação, autor e fonte são elementos paratextuais clássicos, citados no próprio material de estudo."
+    },
+    "lote": 1
+  },
+  {
+    "id": "oig-0091",
+    "tema": "ing-009",
+    "enunciado": "A legenda de uma imagem que acompanha uma reportagem é classificada como:",
+    "alternativas": [
+      "Informação implícita",
+      "Pressuposição do autor",
+      "Ideia principal do texto",
+      "Elemento paratextual"
+    ],
+    "gabarito": "D",
+    "explicacao": {
+      "texto": "A alternativa correta é 'Elemento paratextual'.",
+      "exemplos": [
+        "A legenda acompanha e situa a imagem, funcionando como elemento paratextual, assim como título e subtítulo.",
+        "Ao ler a legenda de uma foto antes do texto, o leitor já obtém uma pista sobre o assunto tratado na reportagem."
+      ],
+      "dica": "Legendas de imagens entram na mesma categoria de título e subtítulo: elementos que cercam o texto principal."
+    },
+    "lote": 1
+  },
+  {
+    "id": "oig-0092",
+    "tema": "ing-009",
+    "enunciado": "Em provas de concurso, observar o título e o subtítulo de um texto antes de iniciar a leitura detalhada é uma estratégia que se relaciona diretamente com:",
+    "alternativas": [
+      "O uso dos elementos paratextuais para antecipar o conteúdo",
+      "A técnica de scanning exclusivamente",
+      "A identificação de pressuposições complexas",
+      "A tradução literal do texto para o português"
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "A alternativa correta é 'O uso dos elementos paratextuais para antecipar o conteúdo'.",
+      "exemplos": [
+        "Essa estratégia usa exatamente os elementos paratextuais como primeira pista sobre o assunto do texto.",
+        "Ao observar o título antes de ler o texto todo, o candidato já começa a formar expectativas sobre o conteúdo."
+      ],
+      "dica": "Essa estratégia de 'olhar antes de ler' é justamente o uso dos elementos paratextuais."
+    },
+    "lote": 1
+  },
+  {
+    "id": "oig-0093",
+    "tema": "ing-009",
+    "enunciado": "O nome do veículo de publicação onde um texto foi divulgado, como um jornal ou revista, é chamado no texto de:",
+    "alternativas": [
+      "Tema",
+      "Fonte",
+      "Pressuposição",
+      "Informação implícita"
+    ],
+    "gabarito": "B",
+    "explicacao": {
+      "texto": "A alternativa correta é 'Fonte'.",
+      "exemplos": [
+        "O texto cita 'fonte (veículo de publicação)' como um dos elementos paratextuais que acompanham o texto principal.",
+        "Saber que uma notícia foi publicada em determinado jornal (a fonte) ajuda o leitor a situar o contexto do texto."
+      ],
+      "dica": "Fonte = veículo que publicou o texto; é citada explicitamente como elemento paratextual no material."
+    },
+    "lote": 1
+  },
+  {
+    "id": "oig-0094",
+    "tema": "ing-009",
+    "enunciado": "Sobre os elementos paratextuais, é correto afirmar que eles:",
+    "alternativas": [
+      "Só existem em textos de ficção literária",
+      "Substituem a necessidade de leitura do texto principal em qualquer situação",
+      "Fornecem pistas importantes antes mesmo da leitura do corpo do texto",
+      "Nunca são considerados em provas de compreensão textual"
+    ],
+    "gabarito": "C",
+    "explicacao": {
+      "texto": "A alternativa correta é 'Fornecem pistas importantes antes mesmo da leitura do corpo do texto'.",
+      "exemplos": [
+        "Título, subtítulo, data e autor antecipam informações relevantes antes mesmo de o leitor começar o corpo do texto.",
+        "Em provas, observar esses elementos previamente já orienta o candidato sobre o que esperar do texto."
+      ],
+      "dica": "Elementos paratextuais adiantam pistas, mas não substituem a leitura do texto principal."
+    },
+    "lote": 1
+  },
+  {
+    "id": "oig-0095",
+    "tema": "ing-009",
+    "enunciado": "Um candidato que, ao observar o título e o subtítulo de um texto antes da leitura completa, já consegue prever parte do conteúdo que será abordado, está se beneficiando:",
+    "alternativas": [
+      "Da técnica de scanning aplicada ao corpo do texto",
+      "De uma pressuposição criada pelo próprio candidato",
+      "Da finalidade comunicativa exclusivamente persuasiva do texto",
+      "Da função dos elementos paratextuais como filtro inicial de compreensão"
+    ],
+    "gabarito": "D",
+    "explicacao": {
+      "texto": "A alternativa correta é 'Da função dos elementos paratextuais como filtro inicial de compreensão'.",
+      "exemplos": [
+        "Título e subtítulo, como elementos paratextuais, cumprem justamente essa função de antecipar o conteúdo central do texto.",
+        "Esse primeiro filtro de compreensão, citado no material, é fornecido pelos elementos paratextuais antes da leitura detalhada."
+      ],
+      "dica": "Prever o conteúdo a partir do título/subtítulo é o uso prático dos elementos paratextuais como filtro inicial."
+    },
+    "lote": 1
   }
 ]

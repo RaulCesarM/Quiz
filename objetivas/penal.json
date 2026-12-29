@@ -439,5 +439,3302 @@
       "dica": "Incitação (art. 286): estimular a prática FUTURA de crime; apologia (art. 287): enaltecer crime/criminoso JÁ ocorrido; associação criminosa (art. 288): juntar-se em grupo para praticar crimes."
     },
     "lote": 1
+  },
+  {
+    "id": "ope-0022",
+    "tema": "pen-001",
+    "enunciado": "Sobre o princípio da legalidade penal, previsto no art. 1º do Código Penal e no art. 5º, XXXIX, da CF/88, assinale a alternativa correta.",
+    "alternativas": [
+      "Admite a criação de crimes por costume quando a conduta for socialmente reprovável.",
+      "Estabelece que não há crime sem lei anterior que o defina, nem pena sem prévia cominação legal.",
+      "Autoriza a criação de penas por medida provisória em matéria de segurança pública.",
+      "Permite a criação de tipos penais por meio de decreto presidencial em casos de urgência."
+    ],
+    "gabarito": "B",
+    "explicacao": {
+      "texto": "O princípio da legalidade penal impõe ao Estado o dever de descrever previamente, em lei formal emanada do Poder Legislativo, as condutas criminosas e as respectivas sanções, vedando-se a criação de tipos penais e penas por costume, analogia in malam partem, decreto ou medida provisória.",
+      "exemplos": [
+        "Uma lei que tipifica uma nova conduta só vale para fatos cometidos após sua entrada em vigor.",
+        "Um decreto do Poder Executivo não pode, por si só, criar um novo tipo penal."
+      ],
+      "dica": "Lembre-se da redação literal do art. 5º, XXXIX, da CF/88."
+    },
+    "lote": 1
+  },
+  {
+    "id": "ope-0023",
+    "tema": "pen-001",
+    "enunciado": "O princípio da legalidade penal se desdobra em quatro aspectos. Assinale a alternativa que apresenta corretamente esses desdobramentos.",
+    "alternativas": [
+      "Reserva legal, proporcionalidade, anterioridade e retroatividade in pejus.",
+      "Reserva legal, taxatividade, anterioridade e irretroatividade da lei mais severa.",
+      "Anterioridade, culpabilidade, ofensividade e taxatividade.",
+      "Taxatividade, fragmentariedade, subsidiariedade e irretroatividade."
+    ],
+    "gabarito": "B",
+    "explicacao": {
+      "texto": "A pegadinha clássica de prova está em confundir os quatro desdobramentos do princípio: a reserva legal, a taxatividade ou determinação, a anterioridade e a irretroatividade da lei mais severa.",
+      "exemplos": [
+        "A exigência de que a lei descreva a conduta de forma clara ilustra a taxatividade.",
+        "A vedação de aplicar lei penal a fato anterior à sua vigência ilustra a anterioridade."
+      ],
+      "dica": "São quatro desdobramentos específicos do princípio da legalidade, não confundir com princípios de outros institutos penais."
+    },
+    "lote": 1
+  },
+  {
+    "id": "ope-0024",
+    "tema": "pen-001",
+    "enunciado": "Quanto à reserva legal, desdobramento do princípio da legalidade penal, é correto afirmar que",
+    "alternativas": [
+      "costumes locais podem fundamentar a criação de novos tipos penais.",
+      "apenas a lei em sentido estrito pode criar crimes e cominar penas.",
+      "medidas provisórias podem criar crimes em situações de relevância e urgência.",
+      "decretos regulamentares podem complementar a definição de crimes e penas."
+    ],
+    "gabarito": "B",
+    "explicacao": {
+      "texto": "A reserva legal estabelece que só lei em sentido estrito cria crimes e penas, vedando-se a criação de tipos penais e penas por costume, decreto ou medida provisória.",
+      "exemplos": [
+        "Um projeto de lei aprovado pelo Congresso Nacional pode criar um novo crime.",
+        "Uma resolução administrativa não pode, por si só, cominar pena privativa de liberdade."
+      ],
+      "dica": "Reserva legal remete à ideia de lei em sentido estrito, emanada do Poder Legislativo."
+    },
+    "lote": 1
+  },
+  {
+    "id": "ope-0025",
+    "tema": "pen-001",
+    "enunciado": "A taxatividade, ou determinação, enquanto desdobramento do princípio da legalidade penal, exige que",
+    "alternativas": [
+      "a conduta criminosa seja definida por analogia quando a lei for omissa.",
+      "a lei penal seja editada exclusivamente por meio de lei complementar.",
+      "a lei descreva a conduta criminosa de forma clara e precisa, vedando-se tipos penais vagos.",
+      "a lei seja aplicada retroativamente sempre que for mais benéfica ao réu."
+    ],
+    "gabarito": "C",
+    "explicacao": {
+      "texto": "A taxatividade ou determinação exige que a lei descreva a conduta de forma clara e precisa, vedando tipos vagos.",
+      "exemplos": [
+        "Um tipo penal que descreve exatamente a conduta proibida atende à taxatividade.",
+        "Uma norma penal vaga e genérica violaria a taxatividade."
+      ],
+      "dica": "Pense na ideia de precisão na redação do tipo penal."
+    },
+    "lote": 1
+  },
+  {
+    "id": "ope-0026",
+    "tema": "pen-001",
+    "enunciado": "Sobre a analogia em matéria penal, é correto afirmar que",
+    "alternativas": [
+      "é admitida no Direito Penal somente in bonam partem, isto é, para beneficiar o réu.",
+      "é admitida tanto para beneficiar quanto para prejudicar o réu, desde que fundamentada.",
+      "equivale, em tudo, à interpretação analógica, sendo ambas admitidas em prejuízo do agente.",
+      "é vedada em qualquer hipótese, inclusive para beneficiar o acusado."
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "Muitas bancas também cobram que a analogia é admitida no Direito Penal, mas somente in bonam parte, isto é, para beneficiar o réu, jamais para criar ou agravar incriminação.",
+      "exemplos": [
+        "Aplicar por analogia uma causa de diminuição de pena a situação semelhante não prevista expressamente, em benefício do réu, é admissível.",
+        "Criar um novo crime por analogia para prejudicar o acusado é vedado."
+      ],
+      "dica": "A analogia in malam partem é vedada; apenas a analogia in bonam partem é admitida."
+    },
+    "lote": 1
+  },
+  {
+    "id": "ope-0027",
+    "tema": "pen-001",
+    "enunciado": "Assinale a alternativa que corretamente distingue analogia e interpretação analógica em Direito Penal.",
+    "alternativas": [
+      "Ambas são vedadas em qualquer hipótese que prejudique o réu, sem distinção.",
+      "A interpretação analógica somente pode ser utilizada para beneficiar o réu, assim como a analogia.",
+      "A analogia in malam partem é admitida quando a lei prevê fórmulas genéricas após exemplos casuísticos.",
+      "A interpretação analógica é admitida mesmo em prejuízo do agente quando a própria lei prevê fórmulas genéricas após exemplos casuísticos, diferentemente da analogia in malam partem."
+    ],
+    "gabarito": "D",
+    "explicacao": {
+      "texto": "A analogia é distinguida da interpretação analógica, esta sim admitida mesmo em prejuízo do agente quando a própria lei prevê fórmulas genéricas após exemplos casuísticos.",
+      "exemplos": [
+        "Um tipo penal que lista meios específicos e depois usa a expressão 'ou qualquer outro meio' permite interpretação analógica.",
+        "Usar esse mesmo recurso para agravar a pena do réu não constitui analogia in malam partem vedada, pois decorre da própria estrutura legal."
+      ],
+      "dica": "A interpretação analógica decorre de previsão legal expressa com fórmula genérica após exemplos."
+    },
+    "lote": 1
+  },
+  {
+    "id": "ope-0028",
+    "tema": "pen-001",
+    "enunciado": "O princípio da legalidade penal veda expressamente a criação de crimes e penas por",
+    "alternativas": [
+      "costume, analogia in malam partem, decreto ou medida provisória.",
+      "emenda constitucional aprovada em dois turnos.",
+      "lei ordinária aprovada pelo Congresso Nacional.",
+      "lei complementar que verse sobre matéria penal."
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "Veda-se a criação de tipos penais e penas por costume, analogia in malam partem, decreto ou medida provisória.",
+      "exemplos": [
+        "Um costume social reprovável não pode, por si só, criar um crime.",
+        "Uma medida provisória não pode cominar pena privativa de liberdade."
+      ],
+      "dica": "Pense nas fontes que NÃO podem criar crimes e penas segundo o texto."
+    },
+    "lote": 1
+  },
+  {
+    "id": "ope-0029",
+    "tema": "pen-001",
+    "enunciado": "A anterioridade, enquanto desdobramento do princípio da legalidade penal, significa que",
+    "alternativas": [
+      "a lei penal incriminadora deve ser anterior ao fato praticado pelo agente.",
+      "a lei penal deve ser editada antes da instauração do inquérito policial.",
+      "a lei penal deve sempre retroagir para beneficiar o réu, independentemente do momento do fato.",
+      "a lei penal pode ser aplicada a fatos futuros, desde que publicada antes do julgamento."
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "A anterioridade determina que a lei deve ser anterior ao fato, sendo um dos quatro desdobramentos do princípio da legalidade penal.",
+      "exemplos": [
+        "Uma conduta só é crime se, no momento em que foi praticada, já havia lei que a definisse como tal.",
+        "Uma lei publicada após o fato não pode ser usada para incriminar o agente."
+      ],
+      "dica": "Anterioridade refere-se ao momento da lei em relação ao fato, não ao julgamento."
+    },
+    "lote": 1
+  },
+  {
+    "id": "ope-0030",
+    "tema": "pen-001",
+    "enunciado": "Sobre a irretroatividade da lei penal mais severa, desdobramento do princípio da legalidade, é correto afirmar que",
+    "alternativas": [
+      "a lei penal mais gravosa não pode retroagir para alcançar fatos praticados antes de sua vigência.",
+      "a lei penal mais gravosa deve sempre retroagir, por força do princípio da legalidade.",
+      "a irretroatividade é regra apenas para normas processuais penais, não para normas penais materiais.",
+      "a irretroatividade somente se aplica às contravenções penais, não aos crimes."
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "A irretroatividade da lei mais severa é um dos quatro desdobramentos do princípio da legalidade penal, vedando-se a aplicação retroativa de lei penal mais gravosa.",
+      "exemplos": [
+        "Uma lei que aumenta a pena de um crime não pode ser aplicada a fatos cometidos antes de sua vigência.",
+        "Uma lei que cria um novo tipo penal não retroage para alcançar condutas anteriores."
+      ],
+      "dica": "Pense no sentido oposto da retroatividade benéfica: aqui se trata da lei mais severa."
+    },
+    "lote": 1
+  },
+  {
+    "id": "ope-0031",
+    "tema": "pen-002",
+    "enunciado": "Nos termos do art. 5º, XL, da CF/88 e do art. 2º, parágrafo único, do Código Penal, a lei penal",
+    "alternativas": [
+      "retroagirá sempre, independentemente de beneficiar ou prejudicar o réu.",
+      "não retroagirá em nenhuma hipótese, nem mesmo para beneficiar o réu.",
+      "não retroagirá, salvo para beneficiar o réu.",
+      "retroagirá apenas quando expressamente determinado por decreto regulamentador."
+    ],
+    "gabarito": "C",
+    "explicacao": {
+      "texto": "O art. 5º, XL, da Constituição Federal e o art. 2º, parágrafo único, do Código Penal consagram a regra de que a lei penal não retroagirá, salvo para beneficiar o réu.",
+      "exemplos": [
+        "Uma lei que descriminaliza uma conduta retroage para beneficiar quem já respondia por ela.",
+        "Uma lei que aumenta a pena de um crime não retroage para alcançar fatos anteriores."
+      ],
+      "dica": "A regra geral é a irretroatividade; a exceção é a retroatividade benéfica."
+    },
+    "lote": 1
+  },
+  {
+    "id": "ope-0032",
+    "tema": "pen-002",
+    "enunciado": "A retroatividade da lei penal benéfica, segundo o texto, pode alcançar",
+    "alternativas": [
+      "apenas processos em curso, sem possibilidade de atingir sentenças já transitadas em julgado.",
+      "somente os casos ainda não denunciados pelo Ministério Público.",
+      "unicamente os inquéritos policiais em andamento.",
+      "até mesmo fatos já definitivamente julgados, inclusive após o trânsito em julgado da sentença condenatória."
+    ],
+    "gabarito": "D",
+    "explicacao": {
+      "texto": "A retroatividade é exceção aplicável exclusivamente quando a nova lei for mais favorável ao agente, alcançando até mesmo fatos já definitivamente julgados, inclusive após o trânsito em julgado da sentença condenatória.",
+      "exemplos": [
+        "Um condenado com sentença transitada em julgado pode ser beneficiado por lei posterior mais favorável.",
+        "A redução de pena por lei nova pode ser aplicada mesmo após o trânsito em julgado."
+      ],
+      "dica": "A retroatividade benéfica é exceção ampla, que pode romper inclusive a coisa julgada."
+    },
+    "lote": 1
+  },
+  {
+    "id": "ope-0033",
+    "tema": "pen-002",
+    "enunciado": "Sobre a chamada combinação de leis (lex tertia), prevalece no STF e na doutrina majoritária o entendimento de que",
+    "alternativas": [
+      "o juiz pode livremente combinar partes mais benéficas de duas leis distintas para criar norma mais favorável ao réu.",
+      "a combinação de leis é admitida apenas em sede de revisão criminal.",
+      "o juiz não pode combinar partes mais benéficas de duas leis distintas para criar uma terceira norma inexistente.",
+      "a combinação de leis é expressamente autorizada pelo Código Penal em seu art. 2º."
+    ],
+    "gabarito": "C",
+    "explicacao": {
+      "texto": "A pegadinha mais recorrente envolve a chamada combinação de leis (lex tertia): prevalece no STF e na doutrina majoritária o entendimento de que o juiz não pode combinar partes mais benéficas de duas leis distintas para criar uma terceira norma inexistente, sob pena de o julgador atuar como legislador positivo.",
+      "exemplos": [
+        "Não pode o juiz aplicar o preceito primário de uma lei e o preceito secundário de outra para formar uma terceira norma.",
+        "A proibição da lex tertia impede que o julgador atue como legislador positivo."
+      ],
+      "dica": "Pense no papel do juiz: ele aplica a lei, não a cria (vedação ao legislador positivo)."
+    },
+    "lote": 1
+  },
+  {
+    "id": "ope-0034",
+    "tema": "pen-002",
+    "enunciado": "A retroatividade benéfica da lei penal, segundo o texto de referência, pode ser aplicada",
+    "alternativas": [
+      "exclusivamente por meio de habeas corpus.",
+      "até mesmo de ofício pelo juiz ou pelo tribunal.",
+      "apenas mediante requerimento expresso da defesa técnica.",
+      "unicamente quando houver manifestação favorável do Ministério Público."
+    ],
+    "gabarito": "B",
+    "explicacao": {
+      "texto": "A retroatividade benéfica é aplicada mesmo de ofício pelo juiz ou pelo tribunal, podendo ocorrer inclusive na fase de execução penal.",
+      "exemplos": [
+        "O juiz pode reconhecer de ofício a aplicação de lei penal mais benéfica, sem pedido da defesa.",
+        "O tribunal pode aplicar a retroatividade benéfica mesmo sem recurso específico sobre o tema."
+      ],
+      "dica": "A retroatividade benéfica independe de provocação da parte."
+    },
+    "lote": 1
+  },
+  {
+    "id": "ope-0035",
+    "tema": "pen-002",
+    "enunciado": "Quando a retroatividade benéfica ocorre na fase de execução penal, a competência para sua aplicação será",
+    "alternativas": [
+      "do Supremo Tribunal Federal, em qualquer hipótese de execução penal.",
+      "do juízo da condenação, ainda que já tenha havido trânsito em julgado.",
+      "do Tribunal de Justiça, por meio de ação rescisória obrigatória.",
+      "do juízo da execução, nos termos da Súmula 611 do STF."
+    ],
+    "gabarito": "D",
+    "explicacao": {
+      "texto": "A retroatividade benéfica pode ocorrer inclusive na fase de execução penal, hipótese em que a competência será do juízo da execução, nos termos da Súmula 611 do STF, e não mais do juízo da condenação.",
+      "exemplos": [
+        "Um condenado que já cumpre pena pode ter lei mais benéfica aplicada pelo juízo da execução.",
+        "Não é necessário remeter o caso ao juízo da condenação para aplicar a lei mais favorável."
+      ],
+      "dica": "Lembre-se do teor da Súmula 611 do STF sobre competência na execução penal."
+    },
+    "lote": 1
+  },
+  {
+    "id": "ope-0036",
+    "tema": "pen-002",
+    "enunciado": "A irretroatividade da lei penal, conforme a regra constitucional, constitui",
+    "alternativas": [
+      "regra restrita ao direito processual penal, não ao direito penal material.",
+      "a regra geral quanto à lei penal mais gravosa.",
+      "uma exceção pontual, aplicável apenas às contravenções penais.",
+      "a regra geral aplicável a qualquer lei penal, benéfica ou gravosa."
+    ],
+    "gabarito": "B",
+    "explicacao": {
+      "texto": "A irretroatividade é a regra geral quanto à lei penal mais gravosa, enquanto a retroatividade é exceção aplicável exclusivamente quando a nova lei for mais favorável ao agente.",
+      "exemplos": [
+        "Uma lei que agrava a situação do réu não pode retroagir.",
+        "A regra geral protege o réu contra o agravamento retroativo de sua situação penal."
+      ],
+      "dica": "Diferencie regra geral (irretroatividade da lei mais gravosa) de exceção (retroatividade benéfica)."
+    },
+    "lote": 1
+  },
+  {
+    "id": "ope-0037",
+    "tema": "pen-002",
+    "enunciado": "Assinale a alternativa correta sobre a vedação à lex tertia no Direito Penal.",
+    "alternativas": [
+      "Sua vedação decorre do entendimento de que o julgador não pode atuar como legislador positivo.",
+      "Sua vedação decorre exclusivamente de texto expresso do Código Penal.",
+      "Aplica-se apenas quando as duas leis em conflito forem posteriores ao fato.",
+      "Sua admissão é pacífica na doutrina e na jurisprudência do STF."
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "Prevalece no STF e na doutrina majoritária o entendimento de que o juiz não pode combinar partes mais benéficas de duas leis distintas para criar uma terceira norma inexistente, sob pena de o julgador atuar como legislador positivo.",
+      "exemplos": [
+        "Permitir a combinação criaria uma norma que o Legislativo nunca aprovou.",
+        "O STF rejeita a criação judicial de uma terceira lei a partir de duas normas distintas."
+      ],
+      "dica": "O fundamento da vedação é a separação de funções entre legislar e julgar."
+    },
+    "lote": 1
+  },
+  {
+    "id": "ope-0038",
+    "tema": "pen-002",
+    "enunciado": "Após o trânsito em julgado de sentença condenatória, a retroatividade da lei penal mais benéfica",
+    "alternativas": [
+      "ainda pode ser reconhecida, alcançando o condenado mesmo nessa fase.",
+      "só pode ser reconhecida mediante revisão criminal julgada procedente.",
+      "fica definitivamente afastada, em razão da coisa julgada.",
+      "depende de nova ação penal para produzir efeitos."
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "A retroatividade é exceção aplicável exclusivamente quando a nova lei for mais favorável ao agente, alcançando até mesmo fatos já definitivamente julgados, inclusive após o trânsito em julgado da sentença condenatória.",
+      "exemplos": [
+        "Um condenado cuja pena foi reduzida por lei posterior pode requerer o ajuste mesmo após o trânsito em julgado.",
+        "A competência nesse caso passa a ser do juízo da execução."
+      ],
+      "dica": "A retroatividade benéfica supera até a coisa julgada."
+    },
+    "lote": 1
+  },
+  {
+    "id": "ope-0039",
+    "tema": "pen-002",
+    "enunciado": "A regra de que a lei penal não retroagirá, salvo para beneficiar o réu, está prevista",
+    "alternativas": [
+      "exclusivamente na Constituição Federal, sem reprodução na legislação infraconstitucional.",
+      "apenas no art. 2º, parágrafo único, do Código Penal, sem correspondência constitucional.",
+      "no art. 5º, XXXIX, da CF/88, que trata da legalidade penal.",
+      "no art. 5º, XL, da CF/88 e no art. 2º, parágrafo único, do Código Penal."
+    ],
+    "gabarito": "D",
+    "explicacao": {
+      "texto": "O art. 5º, XL, da Constituição Federal e o art. 2º, parágrafo único, do Código Penal consagram a regra de que a lei penal não retroagirá, salvo para beneficiar o réu.",
+      "exemplos": [
+        "A Constituição Federal consagra a irretroatividade, salvo para beneficiar o réu, em seu art. 5º, XL.",
+        "O Código Penal reproduz essa regra no art. 2º, parágrafo único."
+      ],
+      "dica": "Observe a dupla previsão: constitucional e infraconstitucional."
+    },
+    "lote": 1
+  },
+  {
+    "id": "ope-0040",
+    "tema": "pen-002",
+    "enunciado": "Sobre a proibição da lex tertia, é correto afirmar que ela se relaciona com a ideia de que",
+    "alternativas": [
+      "o juiz, ao julgar, não pode criar uma norma penal inexistente combinando partes de duas leis.",
+      "é vedado ao Ministério Público oferecer denúncia com base em mais de uma lei penal.",
+      "o legislador não pode editar duas leis penais tratando do mesmo fato em período de tempo próximo.",
+      "é proibida a edição de leis penais temporárias ou excepcionais."
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "Prevalece no STF e na doutrina majoritária o entendimento de que o juiz não pode combinar partes mais benéficas de duas leis distintas para criar uma terceira norma inexistente, sob pena de o julgador atuar como legislador positivo.",
+      "exemplos": [
+        "Não pode o juiz somar o benefício de uma lei com o benefício de outra para criar regime inexistente.",
+        "A vedação busca preservar a separação entre as funções de legislar e julgar."
+      ],
+      "dica": "A vedação recai sobre a atuação judicial, não sobre a atividade legislativa em si."
+    },
+    "lote": 1
+  },
+  {
+    "id": "ope-0041",
+    "tema": "pen-003",
+    "enunciado": "No sistema penal brasileiro, a culpabilidade é compreendida como",
+    "alternativas": [
+      "juízo de reprovação pessoal que recai sobre o autor de um fato típico e ilícito.",
+      "requisito exclusivo para a configuração da tipicidade da conduta.",
+      "pressuposto que dispensa a análise da ilicitude do fato praticado.",
+      "elemento que substitui a exigência de dolo ou culpa na conduta do agente."
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "A culpabilidade é compreendida como juízo de reprovação pessoal que recai sobre o autor de um fato típico e ilícito, servindo de pressuposto para a aplicação da pena.",
+      "exemplos": [
+        "Um agente inimputável pode praticar fato típico e ilícito, mas não sofrer juízo de reprovação pessoal (culpabilidade).",
+        "A culpabilidade pressupõe que o fato já seja típico e ilícito."
+      ],
+      "dica": "Culpabilidade é juízo de reprovação, servindo de pressuposto para a aplicação da pena."
+    },
+    "lote": 1
+  },
+  {
+    "id": "ope-0042",
+    "tema": "pen-003",
+    "enunciado": "O princípio da responsabilidade penal subjetiva, consagrado pela culpabilidade, exige",
+    "alternativas": [
+      "a presença de dolo ou culpa na conduta do agente, afastando-se a responsabilidade penal objetiva.",
+      "a comprovação de reincidência do agente para a configuração do crime.",
+      "apenas a demonstração do resultado lesivo, independentemente do nexo psicológico.",
+      "a presença de dolo e culpa simultaneamente em toda conduta criminosa."
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "Esse princípio exige a presença de dolo ou culpa na conduta do agente, afastando-se por completo a responsabilidade penal objetiva, ou seja, a punição por mero resultado causado sem nexo psicológico ou normativo com a vontade do agente.",
+      "exemplos": [
+        "Um agente só responde penalmente se agiu com dolo ou culpa em relação ao resultado.",
+        "A punição por mero resultado causado, sem dolo ou culpa, seria responsabilidade objetiva, vedada no Direito Penal."
+      ],
+      "dica": "Responsabilidade subjetiva é o oposto de responsabilidade objetiva (mero resultado)."
+    },
+    "lote": 1
+  },
+  {
+    "id": "ope-0043",
+    "tema": "pen-003",
+    "enunciado": "Na teoria analítica tripartite do crime, adotada majoritariamente, o crime é composto por",
+    "alternativas": [
+      "tipicidade, antijuridicidade e imputabilidade, apenas.",
+      "fato típico, culpável e punível, nessa ordem de análise.",
+      "fato típico, ilícito e culpável.",
+      "dolo, culpa e preterdolo, de forma cumulativa."
+    ],
+    "gabarito": "C",
+    "explicacao": {
+      "texto": "Um erro comum de prova é confundir culpabilidade como elemento do crime (na teoria analítica tripartite, adotada majoritariamente, o crime é fato típico, ilícito e culpável) com culpabilidade como pressuposto de aplicação da pena.",
+      "exemplos": [
+        "Para haver crime, a conduta deve ser típica, ilícita e culpável.",
+        "A ausência de qualquer um desses elementos pode descaracterizar o crime ou afastar a pena, conforme o caso."
+      ],
+      "dica": "Lembre-se da estrutura tripartite clássica do crime."
+    },
+    "lote": 1
+  },
+  {
+    "id": "ope-0044",
+    "tema": "pen-003",
+    "enunciado": "O debate sobre a natureza jurídica da culpabilidade como elemento do crime ou como pressuposto de aplicação da pena divide, segundo o texto,",
+    "alternativas": [
+      "garantistas e punitivistas.",
+      "monistas e dualistas da ação penal.",
+      "finalistas e causalistas.",
+      "objetivistas e subjetivistas da tipicidade."
+    ],
+    "gabarito": "C",
+    "explicacao": {
+      "texto": "Um erro comum de prova é confundir culpabilidade como elemento do crime [...] com culpabilidade como pressuposto de aplicação da pena, debate que divide finalistas e causalistas quanto à sua natureza jurídica.",
+      "exemplos": [
+        "Para os finalistas, a culpabilidade tem determinada configuração estrutural.",
+        "Para os causalistas, a abordagem da culpabilidade apresenta diferenças teóricas relevantes."
+      ],
+      "dica": "São duas correntes doutrinárias clássicas da teoria do delito."
+    },
+    "lote": 1
+  },
+  {
+    "id": "ope-0045",
+    "tema": "pen-003",
+    "enunciado": "São elementos essenciais da culpabilidade, segundo o texto de referência,",
+    "alternativas": [
+      "imputabilidade, dolo e nexo de causalidade.",
+      "imputabilidade, potencial consciência da ilicitude e exigibilidade de conduta diversa.",
+      "tipicidade, antijuridicidade e exigibilidade de conduta diversa.",
+      "dolo, culpa e potencial consciência da ilicitude."
+    ],
+    "gabarito": "B",
+    "explicacao": {
+      "texto": "A culpabilidade se estrutura em três elementos essenciais: imputabilidade, potencial consciência da ilicitude e exigibilidade de conduta diversa.",
+      "exemplos": [
+        "Um menor de idade é considerado inimputável, afastando a culpabilidade por ausência de imputabilidade.",
+        "Quem não tinha como saber que a conduta era ilícita pode ter afastada a potencial consciência da ilicitude."
+      ],
+      "dica": "São três elementos clássicos que estruturam o juízo de culpabilidade."
+    },
+    "lote": 1
+  },
+  {
+    "id": "ope-0046",
+    "tema": "pen-003",
+    "enunciado": "A ausência de um dos elementos da culpabilidade (imputabilidade, potencial consciência da ilicitude ou exigibilidade de conduta diversa) pode configurar",
+    "alternativas": [
+      "excludente de ilicitude, afastando o caráter antijurídico da conduta.",
+      "causa dirimente da culpabilidade, afastando a pena sem afastar a existência do crime em sua estrutura típica e ilícita.",
+      "causa de extinção da punibilidade equiparada à prescrição.",
+      "excludente de tipicidade, tornando o fato penalmente irrelevante desde a origem."
+    ],
+    "gabarito": "B",
+    "explicacao": {
+      "texto": "A ausência de qualquer um deles pode configurar causa dirimente da culpabilidade, afastando a pena sem afastar a existência do crime em sua estrutura típica e ilícita.",
+      "exemplos": [
+        "Um inimputável pratica fato típico e ilícito, mas não é penalmente culpável.",
+        "A ausência de culpabilidade afasta a pena, mas o fato continua sendo crime em sua estrutura típica e ilícita."
+      ],
+      "dica": "A exclusão da culpabilidade não afeta a tipicidade nem a ilicitude do fato."
+    },
+    "lote": 1
+  },
+  {
+    "id": "ope-0047",
+    "tema": "pen-003",
+    "enunciado": "Assinale a alternativa correta sobre a responsabilidade penal objetiva no Direito Penal brasileiro.",
+    "alternativas": [
+      "É admitida sempre que houver nexo de causalidade entre conduta e resultado.",
+      "É afastada por completo, exigindo-se dolo ou culpa na conduta do agente.",
+      "É a regra geral para os crimes culposos, dispensando-se o nexo psicológico.",
+      "É admitida de forma excepcional, quando o resultado for particularmente grave."
+    ],
+    "gabarito": "B",
+    "explicacao": {
+      "texto": "Esse princípio exige a presença de dolo ou culpa na conduta do agente, afastando-se por completo a responsabilidade penal objetiva, ou seja, a punição por mero resultado causado sem nexo psicológico ou normativo com a vontade do agente.",
+      "exemplos": [
+        "Não se pune alguém apenas por ter causado um resultado, sem dolo ou culpa.",
+        "A simples relação de causa e efeito, sem elemento subjetivo, não basta para responsabilização penal."
+      ],
+      "dica": "O princípio da responsabilidade subjetiva afasta totalmente a responsabilidade objetiva."
+    },
+    "lote": 1
+  },
+  {
+    "id": "ope-0048",
+    "tema": "pen-003",
+    "enunciado": "A culpabilidade, enquanto pressuposto de aplicação da pena, serve para",
+    "alternativas": [
+      "fundamentar o juízo de reprovação pessoal necessário à imposição da sanção penal.",
+      "excluir automaticamente a ilicitude de qualquer conduta praticada por inimputável.",
+      "substituir a necessidade de comprovação do dolo ou da culpa no processo penal.",
+      "dispensar a análise da tipicidade formal da conduta praticada."
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "A culpabilidade [...] é compreendida como juízo de reprovação pessoal que recai sobre o autor de um fato típico e ilícito, servindo de pressuposto para a aplicação da pena.",
+      "exemplos": [
+        "Sem culpabilidade, não há fundamento para a imposição de pena ao agente.",
+        "A culpabilidade pressupõe que o fato já seja típico e ilícito, servindo de base à sanção."
+      ],
+      "dica": "A culpabilidade conecta reprovação pessoal e aplicação da pena."
+    },
+    "lote": 1
+  },
+  {
+    "id": "ope-0049",
+    "tema": "pen-003",
+    "enunciado": "Sobre a imputabilidade como elemento da culpabilidade, é correto afirmar que sua ausência",
+    "alternativas": [
+      "exclui automaticamente a ilicitude da conduta praticada.",
+      "pode configurar causa dirimente da culpabilidade, sem afastar a tipicidade e a ilicitude do fato.",
+      "impede a instauração de qualquer procedimento investigatório.",
+      "torna o fato atípico desde a sua origem."
+    ],
+    "gabarito": "B",
+    "explicacao": {
+      "texto": "A culpabilidade se estrutura em três elementos essenciais: imputabilidade, potencial consciência da ilicitude e exigibilidade de conduta diversa, de modo que a ausência de qualquer um deles pode configurar causa dirimente da culpabilidade, afastando a pena sem afastar a existência do crime em sua estrutura típica e ilícita.",
+      "exemplos": [
+        "Um agente inimputável pratica fato típico e ilícito, mas não é culpável.",
+        "A ausência de imputabilidade pode levar à aplicação de medida de segurança, e não de pena."
+      ],
+      "dica": "A imputabilidade é um dos três elementos da culpabilidade, não da tipicidade ou da ilicitude."
+    },
+    "lote": 1
+  },
+  {
+    "id": "ope-0050",
+    "tema": "pen-003",
+    "enunciado": "A exigibilidade de conduta diversa, como elemento da culpabilidade, relaciona-se com a ideia de que",
+    "alternativas": [
+      "a conduta deve ser dolosa, jamais culposa, para que se analise a culpabilidade.",
+      "o resultado da conduta deve ser sempre previsível para configurar o crime.",
+      "o agente deve, obrigatoriamente, ser maior de 18 anos para ser considerado culpável.",
+      "é possível exigir-se do agente comportamento diferente daquele que efetivamente adotou."
+    ],
+    "gabarito": "D",
+    "explicacao": {
+      "texto": "A culpabilidade se estrutura em três elementos essenciais: imputabilidade, potencial consciência da ilicitude e exigibilidade de conduta diversa.",
+      "exemplos": [
+        "Em situações de coação irresistível, pode não ser exigível conduta diversa do agente.",
+        "A ausência de exigibilidade de conduta diversa pode afastar a culpabilidade, mesmo com fato típico e ilícito."
+      ],
+      "dica": "Pense em situações em que não se poderia exigir do agente agir de outro modo."
+    },
+    "lote": 1
+  },
+  {
+    "id": "ope-0051",
+    "tema": "pen-004",
+    "enunciado": "O princípio da intervenção mínima orienta que o Direito Penal",
+    "alternativas": [
+      "deve atuar preventivamente, antes de esgotados os demais ramos do ordenamento jurídico.",
+      "deve ser aplicado de forma automática sempre que houver lesão a interesse particular.",
+      "deve proteger a integralidade das relações sociais, sem qualquer limitação material.",
+      "somente deve atuar quando os demais ramos do ordenamento jurídico se mostrarem insuficientes para a proteção de um bem jurídico relevante."
+    ],
+    "gabarito": "D",
+    "explicacao": {
+      "texto": "O princípio da intervenção mínima orienta que o Direito Penal somente deve atuar quando os demais ramos do ordenamento jurídico se mostrarem insuficientes para a proteção de um bem jurídico relevante, reservando-se a tutela penal para as condutas mais graves e lesivas à convivência social.",
+      "exemplos": [
+        "Um conflito que pode ser resolvido pelo Direito Civil não deve, em regra, ser tratado pelo Direito Penal.",
+        "A tutela penal é reservada às condutas mais graves e lesivas à convivência social."
+      ],
+      "dica": "Pense na ideia de 'última ratio' do Direito Penal."
+    },
+    "lote": 1
+  },
+  {
+    "id": "ope-0052",
+    "tema": "pen-004",
+    "enunciado": "Do princípio da intervenção mínima decorrem dois subprincípios, quais sejam",
+    "alternativas": [
+      "a taxatividade e a irretroatividade.",
+      "a culpabilidade e a ofensividade.",
+      "a legalidade e a anterioridade.",
+      "a fragmentariedade e a subsidiariedade."
+    ],
+    "gabarito": "D",
+    "explicacao": {
+      "texto": "Desse princípio decorrem dois subprincípios importantes: a fragmentariedade [...] e a subsidiariedade.",
+      "exemplos": [
+        "A fragmentariedade trata do objeto da proteção penal.",
+        "A subsidiariedade trata do momento de atuação do Direito Penal."
+      ],
+      "dica": "São dois subprincípios específicos derivados da intervenção mínima."
+    },
+    "lote": 1
+  },
+  {
+    "id": "ope-0053",
+    "tema": "pen-004",
+    "enunciado": "Segundo o princípio da fragmentariedade, o Direito Penal",
+    "alternativas": [
+      "protege apenas fragmentos ou parcelas dos bens jurídicos mais importantes, não a integralidade das relações sociais.",
+      "deve intervir antes de qualquer outro ramo do Direito, de forma prioritária.",
+      "deve proteger integralmente todos os bens jurídicos tutelados pelo ordenamento jurídico.",
+      "somente atua quando os demais ramos do Direito se mostrarem insuficientes, no momento da aplicação."
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "A fragmentariedade, segundo a qual o Direito Penal protege apenas fragmentos ou parcelas dos bens jurídicos mais importantes, e não a integralidade de todas as relações sociais.",
+      "exemplos": [
+        "Nem toda mentira é crime, ainda que moralmente reprovável; apenas condutas específicas e graves são tipificadas.",
+        "O Direito Penal não protege todas as relações sociais, mas apenas parcelas relevantes delas."
+      ],
+      "dica": "Fragmentariedade relaciona-se ao objeto (parcela dos bens jurídicos), não ao momento de atuação."
+    },
+    "lote": 1
+  },
+  {
+    "id": "ope-0054",
+    "tema": "pen-004",
+    "enunciado": "Segundo o princípio da subsidiariedade, o Direito Penal",
+    "alternativas": [
+      "protege apenas fragmentos ou parcelas dos bens jurídicos mais importantes.",
+      "atua apenas quando os demais ramos do Direito não forem suficientes para resolver o conflito.",
+      "deve ser aplicado de forma concomitante com os demais ramos do Direito, sem ordem de prioridade.",
+      "substitui integralmente a atuação do Direito Civil e do Direito Administrativo."
+    ],
+    "gabarito": "B",
+    "explicacao": {
+      "texto": "A subsidiariedade, pela qual o Direito Penal atua apenas quando os demais ramos do Direito (civil, administrativo, trabalhista) não forem suficientes para resolver o conflito.",
+      "exemplos": [
+        "Se o Direito Administrativo já resolve satisfatoriamente determinado conflito, não há necessidade de tutela penal.",
+        "O Direito Penal intervém apenas quando o Direito Civil ou Trabalhista se mostrarem insuficientes."
+      ],
+      "dica": "Subsidiariedade relaciona-se ao momento/forma de atuação (quando os outros ramos falharem)."
+    },
+    "lote": 1
+  },
+  {
+    "id": "ope-0055",
+    "tema": "pen-004",
+    "enunciado": "A distinção entre fragmentariedade e subsidiariedade, frequentemente cobrada em provas, pode ser corretamente descrita da seguinte forma:",
+    "alternativas": [
+      "a fragmentariedade refere-se ao momento de intervenção penal, e a subsidiariedade, ao objeto protegido.",
+      "ambas se referem exclusivamente ao momento de intervenção do Direito Penal, sem diferença de conteúdo.",
+      "a fragmentariedade é um caráter quanto ao objeto (ultima ratio qualitativa), e a subsidiariedade é uma característica quanto à forma de atuação (ultima ratio quantitativa).",
+      "a fragmentariedade é exclusiva do Direito Penal econômico, e a subsidiariedade, do Direito Penal comum."
+    ],
+    "gabarito": "C",
+    "explicacao": {
+      "texto": "A fragmentariedade é um caráter do Direito Penal, revelando que ele protege apenas parcela dos bens jurídicos tutelados pelo ordenamento (ultima ratio em sentido qualitativo, quanto ao objeto), enquanto a subsidiariedade é uma característica quanto à forma de atuação [...] (ultima ratio em sentido quantitativo, quanto ao momento de intervenção).",
+      "exemplos": [
+        "A fragmentariedade revela que o Direito Penal protege apenas parcela dos bens jurídicos tutelados pelo ordenamento.",
+        "A subsidiariedade indica que o Direito Penal só deve intervir quando outros ramos jurídicos falharem."
+      ],
+      "dica": "Fragmentariedade = objeto (o que é protegido); subsidiariedade = forma/momento de atuação."
+    },
+    "lote": 1
+  },
+  {
+    "id": "ope-0056",
+    "tema": "pen-004",
+    "enunciado": "A subsidiariedade do Direito Penal também fundamenta, segundo o texto de referência,",
+    "alternativas": [
+      "o princípio da insignificância no âmbito da tipicidade material.",
+      "a regra da irretroatividade da lei penal mais gravosa.",
+      "o princípio da consunção no concurso aparente de normas.",
+      "a aplicação da analogia in bonam partem."
+    ],
+    "gabarito": "C",
+    "explicacao": {
+      "texto": "Vale lembrar que a subsidiariedade também fundamenta o princípio da consunção no concurso aparente de normas, quando um tipo penal mais grave absorve o menos grave que lhe serviu de meio de execução.",
+      "exemplos": [
+        "Quando um crime-meio é absorvido pelo crime-fim mais grave, aplica-se o princípio da consunção.",
+        "A ideia de que a norma menos grave cede à mais grave que a absorve reflete a lógica da subsidiariedade."
+      ],
+      "dica": "O texto relaciona expressamente subsidiariedade e consunção."
+    },
+    "lote": 1
+  },
+  {
+    "id": "ope-0057",
+    "tema": "pen-004",
+    "enunciado": "Assinale a alternativa que corretamente associa a fragmentariedade à sua classificação doutrinária.",
+    "alternativas": [
+      "Ultima ratio em sentido qualitativo, quanto ao objeto.",
+      "Prima ratio em sentido quantitativo, quanto ao objeto protegido.",
+      "Ultima ratio em sentido quantitativo, quanto ao momento de intervenção.",
+      "Prima ratio em sentido qualitativo, quanto à forma de atuação."
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "A fragmentariedade é um caráter do Direito Penal [...] (ultima ratio em sentido qualitativo, quanto ao objeto).",
+      "exemplos": [
+        "O Direito Penal não protege todos os bens jurídicos, mas apenas fragmentos relevantes deles.",
+        "Essa seleção de bens jurídicos protegidos caracteriza a fragmentariedade como ultima ratio qualitativa."
+      ],
+      "dica": "Fragmentariedade está ligada ao 'objeto' da proteção penal, por isso é qualitativa."
+    },
+    "lote": 1
+  },
+  {
+    "id": "ope-0058",
+    "tema": "pen-004",
+    "enunciado": "Assinale a alternativa que corretamente associa a subsidiariedade à sua classificação doutrinária.",
+    "alternativas": [
+      "Prima ratio em sentido qualitativo, quanto ao momento de intervenção.",
+      "Ultima ratio em sentido qualitativo, quanto ao objeto protegido.",
+      "Ultima ratio em sentido quantitativo, quanto ao momento de intervenção.",
+      "Prima ratio em sentido quantitativo, quanto ao objeto protegido."
+    ],
+    "gabarito": "C",
+    "explicacao": {
+      "texto": "A subsidiariedade é uma característica quanto à forma de atuação, no sentido de que o Direito Penal só deve intervir quando outros ramos jurídicos falharem (ultima ratio em sentido quantitativo, quanto ao momento de intervenção).",
+      "exemplos": [
+        "O Direito Penal só intervém depois de esgotados os demais ramos do Direito.",
+        "Essa ordem de atuação caracteriza a subsidiariedade como ultima ratio quantitativa."
+      ],
+      "dica": "Subsidiariedade relaciona-se ao 'momento' em que o Direito Penal pode intervir."
+    },
+    "lote": 1
+  },
+  {
+    "id": "ope-0059",
+    "tema": "pen-004",
+    "enunciado": "Sobre o princípio da intervenção mínima, é correto afirmar que a tutela penal deve ser reservada",
+    "alternativas": [
+      "a todas as condutas que causem qualquer desconforto social, independentemente da gravidade.",
+      "a condutas que, embora leves, sejam de grande repercussão midiática.",
+      "às condutas mais graves e lesivas à convivência social.",
+      "exclusivamente às condutas praticadas por reincidentes."
+    ],
+    "gabarito": "C",
+    "explicacao": {
+      "texto": "O princípio da intervenção mínima [...] reserva a tutela penal para as condutas mais graves e lesivas à convivência social.",
+      "exemplos": [
+        "Um conflito de vizinhança de pequena monta normalmente não exige tutela penal.",
+        "Condutas gravemente lesivas à convivência social justificam a intervenção do Direito Penal."
+      ],
+      "dica": "A reserva da tutela penal relaciona-se à gravidade da conduta, não à repercussão ou à reincidência."
+    },
+    "lote": 1
+  },
+  {
+    "id": "ope-0060",
+    "tema": "pen-004",
+    "enunciado": "No concurso aparente de normas, quando um tipo penal mais grave absorve o menos grave que lhe serviu de meio de execução, aplica-se o princípio",
+    "alternativas": [
+      "da consunção, fundamentado na subsidiariedade.",
+      "da subsidiariedade expressa, fundamentado na legalidade.",
+      "da alternatividade, fundamentado na taxatividade.",
+      "da especialidade, fundamentado na fragmentariedade."
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "A subsidiariedade também fundamenta o princípio da consunção no concurso aparente de normas, quando um tipo penal mais grave absorve o menos grave que lhe serviu de meio de execução.",
+      "exemplos": [
+        "Quem comete falsificação de documento apenas como meio para a prática de estelionato pode ter a falsificação absorvida pelo estelionato.",
+        "O crime-fim mais grave absorve o crime-meio, nos termos da consunção."
+      ],
+      "dica": "O texto associa diretamente esse fenômeno ao princípio da consunção."
+    },
+    "lote": 1
+  },
+  {
+    "id": "ope-0061",
+    "tema": "pen-005",
+    "enunciado": "O princípio da ofensividade, ou lesividade, exige que a conduta tipificada como crime",
+    "alternativas": [
+      "decorra exclusivamente de omissão do agente em relação a dever jurídico.",
+      "cause efetiva lesão ou perigo concreto de lesão a um bem jurídico tutelado.",
+      "seja sempre dolosa, excluindo-se a modalidade culposa de qualquer tipo penal.",
+      "seja formalmente prevista em lei, independentemente de qualquer potencial lesivo."
+    ],
+    "gabarito": "B",
+    "explicacao": {
+      "texto": "O princípio da ofensividade, ou lesividade, exige que a conduta tipificada como crime cause efetiva lesão ou perigo concreto de lesão a um bem jurídico tutelado, de modo que não se admite a punição de condutas meramente formais, sem potencial lesivo real.",
+      "exemplos": [
+        "Uma conduta sem qualquer potencial de lesão a bem jurídico não deveria ser punida, segundo esse princípio.",
+        "A simples subsunção formal ao tipo penal não basta se não houver lesividade material."
+      ],
+      "dica": "Ofensividade está ligada à necessidade de lesão ou perigo concreto, não à mera formalidade típica."
+    },
+    "lote": 1
+  },
+  {
+    "id": "ope-0062",
+    "tema": "pen-005",
+    "enunciado": "O princípio da insignificância, também chamado de bagatela própria, é construção jurisprudencial consolidada pelo",
+    "alternativas": [
+      "Superior Tribunal de Justiça, com exclusividade.",
+      "Supremo Tribunal Federal.",
+      "Conselho Nacional de Justiça.",
+      "legislador ordinário, por meio de lei específica."
+    ],
+    "gabarito": "B",
+    "explicacao": {
+      "texto": "É desse princípio que deriva o princípio da insignificância, ou bagatela própria, construção jurisprudencial consolidada pelo Supremo Tribunal Federal que determina a atipicidade material da conduta quando, a despeito da tipicidade formal, a lesão ao bem jurídico for ínfima a ponto de não justificar a intervenção penal.",
+      "exemplos": [
+        "O princípio da insignificância não tem previsão expressa em lei, sendo fruto de construção jurisprudencial.",
+        "A jurisprudência consolidada pelo STF determina a atipicidade material em casos de lesão ínfima."
+      ],
+      "dica": "O texto atribui a consolidação dessa construção jurisprudencial a um tribunal específico."
+    },
+    "lote": 1
+  },
+  {
+    "id": "ope-0063",
+    "tema": "pen-005",
+    "enunciado": "A aplicação do princípio da insignificância, segundo o STF, exige a presença simultânea de quatro vetores, quais sejam",
+    "alternativas": [
+      "dolo, culpa, nexo causal e resultado naturalístico.",
+      "tipicidade formal, ilicitude, culpabilidade e punibilidade.",
+      "fragmentariedade, subsidiariedade, taxatividade e anterioridade.",
+      "mínima ofensividade da conduta, ausência de periculosidade social da ação, reduzido grau de reprovabilidade do comportamento e inexpressividade da lesão jurídica provocada."
+    ],
+    "gabarito": "D",
+    "explicacao": {
+      "texto": "Para a aplicação do princípio da insignificância, o STF exige a presença simultânea de quatro vetores: mínima ofensividade da conduta, ausência de periculosidade social da ação, reduzido grau de reprovabilidade do comportamento e inexpressividade da lesão jurídica provocada.",
+      "exemplos": [
+        "Um furto de valor ínfimo, sem violência e sem reprovabilidade elevada, pode atrair a insignificância.",
+        "A ausência de qualquer um dos quatro vetores pode afastar a aplicação do princípio."
+      ],
+      "dica": "São quatro vetores específicos exigidos cumulativamente pelo STF."
+    },
+    "lote": 1
+  },
+  {
+    "id": "ope-0064",
+    "tema": "pen-005",
+    "enunciado": "A insignificância, ou bagatela própria, tem como efeito",
+    "alternativas": [
+      "excluir a tipicidade material da conduta, apesar de presente a tipicidade formal.",
+      "excluir a ilicitude da conduta praticada pelo agente.",
+      "extinguir a punibilidade do agente após o trânsito em julgado da condenação.",
+      "afastar apenas a culpabilidade, mantendo-se a tipicidade material."
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "A insignificância (bagatela própria, que exclui a tipicidade material desde a origem).",
+      "exemplos": [
+        "Mesmo havendo adequação formal ao tipo penal, a lesão ínfima pode afastar a tipicidade material.",
+        "O fato nasce atípico materialmente, desde a origem, quando reconhecida a insignificância."
+      ],
+      "dica": "A insignificância atua no plano da tipicidade material, não da ilicitude, culpabilidade ou punibilidade."
+    },
+    "lote": 1
+  },
+  {
+    "id": "ope-0065",
+    "tema": "pen-005",
+    "enunciado": "A chamada bagatela imprópria distingue-se da insignificância porque, na bagatela imprópria,",
+    "alternativas": [
+      "há exclusão da ilicitude da conduta em razão de legítima defesa.",
+      "há exclusão da culpabilidade por ausência de potencial consciência da ilicitude.",
+      "o fato nasce penalmente relevante, mas a aplicação da pena se torna desnecessária em razão de circunstâncias supervenientes.",
+      "o fato já nasce atipicamente irrelevante, excluindo-se a tipicidade material desde a origem."
+    ],
+    "gabarito": "C",
+    "explicacao": {
+      "texto": "A bagatela imprópria, instituto diverso em que o fato nasce penalmente relevante, mas a aplicação da pena se torna desnecessária em razão de circunstâncias supervenientes, como o acordo e o adimplemento integral de danos ou o perdão judicial.",
+      "exemplos": [
+        "O acordo e o adimplemento integral de danos após o fato pode tornar desnecessária a aplicação da pena.",
+        "O perdão judicial é outro exemplo de circunstância superveniente que afasta a necessidade da pena."
+      ],
+      "dica": "Na bagatela imprópria, o fato é relevante desde o início, mas a pena se torna desnecessária depois."
+    },
+    "lote": 1
+  },
+  {
+    "id": "ope-0066",
+    "tema": "pen-005",
+    "enunciado": "São exemplos de circunstâncias supervenientes que caracterizam a bagatela imprópria, segundo o texto,",
+    "alternativas": [
+      "a legítima defesa e o estado de necessidade.",
+      "a coação moral irresistível e a obediência hierárquica.",
+      "o acordo e o adimplemento integral de danos ou o perdão judicial.",
+      "a prescrição da pretensão punitiva e a decadência do direito de queixa."
+    ],
+    "gabarito": "C",
+    "explicacao": {
+      "texto": "A aplicação da pena se torna desnecessária em razão de circunstâncias supervenientes, como o acordo e o adimplemento integral de danos ou o perdão judicial.",
+      "exemplos": [
+        "Um agente que repara integralmente o dano causado pode ter afastada a necessidade da pena.",
+        "O perdão judicial é hipótese expressamente mencionada como circunstância superveniente."
+      ],
+      "dica": "O texto cita exemplos específicos de circunstâncias supervenientes ligadas à bagatela imprópria."
+    },
+    "lote": 1
+  },
+  {
+    "id": "ope-0067",
+    "tema": "pen-005",
+    "enunciado": "A principal diferença entre bagatela própria e bagatela imprópria, segundo o texto, está relacionada",
+    "alternativas": [
+      "à natureza dolosa ou culposa da conduta praticada.",
+      "à existência ou não de trânsito em julgado da sentença condenatória.",
+      "ao momento e ao fundamento de sua incidência.",
+      "à competência do juízo responsável pela análise do caso."
+    ],
+    "gabarito": "C",
+    "explicacao": {
+      "texto": "Não se confundindo os dois institutos quanto ao momento e ao fundamento de sua incidência.",
+      "exemplos": [
+        "Na bagatela própria, a irrelevância é verificada desde a origem do fato.",
+        "Na bagatela imprópria, a irrelevância da pena surge apenas depois, por circunstância superveniente."
+      ],
+      "dica": "Pense no 'quando' (momento) e no 'porquê' (fundamento) de cada instituto incidir."
+    },
+    "lote": 1
+  },
+  {
+    "id": "ope-0068",
+    "tema": "pen-005",
+    "enunciado": "Assinale a alternativa correta sobre o princípio da ofensividade e sua relação com o princípio da insignificância.",
+    "alternativas": [
+      "O princípio da insignificância é totalmente independente do princípio da ofensividade.",
+      "É do princípio da ofensividade que deriva o princípio da insignificância.",
+      "O princípio da ofensividade deriva do princípio da insignificância, e não o contrário.",
+      "Ambos os princípios dizem respeito exclusivamente à fase de execução penal."
+    ],
+    "gabarito": "B",
+    "explicacao": {
+      "texto": "É desse princípio que deriva o princípio da insignificância, ou bagatela própria.",
+      "exemplos": [
+        "A exigência de lesão real a bem jurídico fundamenta a atipicidade material em casos de lesão ínfima.",
+        "A insignificância é desdobramento lógico da exigência de ofensividade da conduta."
+      ],
+      "dica": "Observe a relação de origem entre os dois princípios conforme descrita no texto."
+    },
+    "lote": 1
+  },
+  {
+    "id": "ope-0069",
+    "tema": "pen-005",
+    "enunciado": "Sobre a tipicidade formal e a tipicidade material no contexto do princípio da insignificância, é correto afirmar que",
+    "alternativas": [
+      "pode haver tipicidade formal sem tipicidade material, quando a lesão ao bem jurídico for ínfima.",
+      "a ausência de tipicidade formal é pressuposto para a aplicação da insignificância.",
+      "a tipicidade formal e a tipicidade material são sempre idênticas e indissociáveis.",
+      "a tipicidade material é irrelevante para a análise da insignificância."
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "A despeito da tipicidade formal, a lesão ao bem jurídico for ínfima a ponto de não justificar a intervenção penal.",
+      "exemplos": [
+        "Um furto de objeto de valor ínfimo pode se adequar formalmente ao tipo penal, mas carecer de relevância material.",
+        "Reconhecida a insignificância, afasta-se a tipicidade material, mesmo presente a formal."
+      ],
+      "dica": "A insignificância pressupõe adequação formal ao tipo, mas ausência de relevância material da lesão."
+    },
+    "lote": 1
+  },
+  {
+    "id": "ope-0070",
+    "tema": "pen-005",
+    "enunciado": "O princípio que exige que não se admita a punição de condutas meramente formais, sem potencial lesivo real, é denominado",
+    "alternativas": [
+      "princípio da legalidade.",
+      "princípio da ofensividade ou lesividade.",
+      "princípio da culpabilidade.",
+      "princípio da fragmentariedade."
+    ],
+    "gabarito": "B",
+    "explicacao": {
+      "texto": "O princípio da ofensividade, ou lesividade, exige que a conduta tipificada como crime cause efetiva lesão ou perigo concreto de lesão a um bem jurídico tutelado, de modo que não se admite a punição de condutas meramente formais, sem potencial lesivo real.",
+      "exemplos": [
+        "Uma conduta sem qualquer perigo concreto ao bem jurídico não deveria ser criminalizada por esse princípio.",
+        "A exigência de lesão ou perigo concreto é o núcleo do princípio da ofensividade."
+      ],
+      "dica": "O enunciado descreve textualmente o conceito de ofensividade/lesividade."
+    },
+    "lote": 1
+  },
+  {
+    "id": "ope-0071",
+    "tema": "pen-006",
+    "enunciado": "A sucessão de leis penais no tempo disciplina-se pelo",
+    "alternativas": [
+      "art. 1º do Código Penal, que trata exclusivamente do princípio da legalidade.",
+      "art. 107 do Código Penal, que trata das causas de extinção da punibilidade.",
+      "art. 5º, XXXIX, da CF/88, exclusivamente, sem correspondência no Código Penal.",
+      "art. 2º do Código Penal, que estabelece regras conforme a lei nova seja mais benéfica ou mais gravosa."
+    ],
+    "gabarito": "D",
+    "explicacao": {
+      "texto": "A sucessão de leis penais no tempo ocorre quando uma lei nova substitui a lei vigente à época do fato, disciplinando-se pelo art. 2º do Código Penal, que estabelece regras distintas conforme a nova lei seja mais benéfica (novatio legis in mellius) ou mais gravosa (novatio legis in pejus) ao agente.",
+      "exemplos": [
+        "Quando uma nova lei altera a pena de um crime, aplica-se a regra do art. 2º do CP.",
+        "A distinção entre novatio legis in mellius e in pejus está ligada a esse dispositivo."
+      ],
+      "dica": "O dispositivo central da sucessão de leis penais no tempo é o art. 2º do CP."
+    },
+    "lote": 1
+  },
+  {
+    "id": "ope-0072",
+    "tema": "pen-006",
+    "enunciado": "O critério decisivo para a solução dos conflitos intertemporais de leis penais é",
+    "alternativas": [
+      "a data da sentença condenatória proferida no processo.",
+      "a comparação do conteúdo das normas sucessivas, aplicando-se a lei mais favorável ao réu.",
+      "a data do oferecimento da denúncia pelo Ministério Público.",
+      "a vigência da lei no momento do trânsito em julgado da condenação."
+    ],
+    "gabarito": "B",
+    "explicacao": {
+      "texto": "O critério decisivo para a solução desses conflitos intertemporais não é a data da sentença, mas sim a comparação do conteúdo das normas sucessivas, aplicando-se sempre a lei mais favorável ao réu, ainda que não seja a vigente à época do fato nem a vigente ao tempo do julgamento.",
+      "exemplos": [
+        "Mesmo que a sentença seja proferida sob a vigência de uma lei, pode-se aplicar lei diversa se mais favorável.",
+        "A comparação leva em conta o conteúdo das normas, não apenas a ordem cronológica de vigência."
+      ],
+      "dica": "O critério não é temporal (data da sentença), mas material (conteúdo mais favorável)."
+    },
+    "lote": 1
+  },
+  {
+    "id": "ope-0073",
+    "tema": "pen-006",
+    "enunciado": "A lei penal mais favorável ao réu deve ser aplicada",
+    "alternativas": [
+      "somente se for a lei vigente à época do fato praticado pelo agente.",
+      "somente se for a lei vigente ao tempo do julgamento da ação penal.",
+      "apenas quando coincidir simultaneamente com a lei vigente à época do fato e a lei vigente ao julgamento.",
+      "ainda que não seja a vigente à época do fato nem a vigente ao tempo do julgamento."
+    ],
+    "gabarito": "D",
+    "explicacao": {
+      "texto": "Aplicando-se sempre a lei mais favorável ao réu, ainda que não seja a vigente à época do fato nem a vigente ao tempo do julgamento.",
+      "exemplos": [
+        "Uma lei intermediária, já revogada ao tempo do julgamento, pode ser aplicada se for a mais benéfica.",
+        "A comparação busca a norma mais favorável entre todas as sucessivamente vigentes."
+      ],
+      "dica": "A lei mais favorável pode ser uma 'lei intermediária', distinta das vigentes no fato e no julgamento."
+    },
+    "lote": 1
+  },
+  {
+    "id": "ope-0074",
+    "tema": "pen-006",
+    "enunciado": "A aferição da lei penal mais benéfica deve ser feita",
+    "alternativas": [
+      "exclusivamente com base na pena mínima cominada em abstrato pela norma.",
+      "sem considerar os efeitos secundários da condenação, apenas a pena principal.",
+      "em abstrato, de forma genérica, sem análise das particularidades do caso concreto.",
+      "em concreto, caso a caso, considerando-se todas as consequências jurídicas da condenação."
+    ],
+    "gabarito": "D",
+    "explicacao": {
+      "texto": "Importa destacar que a aferição da lei mais benéfica deve ser feita em concreto, caso a caso, considerando-se todas as consequências jurídicas da condenação (pena, regime, efeitos secundários), e não de forma abstrata ou genérica.",
+      "exemplos": [
+        "Deve-se considerar a pena, o regime de cumprimento e os efeitos secundários da condenação.",
+        "Uma lei pode ser mais favorável quanto à pena, mas não quanto a outros efeitos, exigindo análise global."
+      ],
+      "dica": "A análise deve ser concreta e completa, não meramente abstrata."
+    },
+    "lote": 1
+  },
+  {
+    "id": "ope-0075",
+    "tema": "pen-006",
+    "enunciado": "Após o trânsito em julgado da condenação, a competência para aplicar a lei penal mais benéfica é",
+    "alternativas": [
+      "do Tribunal de Justiça, mediante ação rescisória obrigatória.",
+      "do juízo da execução penal, conforme a Súmula 611 do STF.",
+      "do juízo da condenação, que deve ser reaberto para tanto.",
+      "do Supremo Tribunal Federal, exclusivamente por meio de recurso extraordinário."
+    ],
+    "gabarito": "B",
+    "explicacao": {
+      "texto": "A competência para aplicar a lei penal mais benéfica após o trânsito em julgado é do juízo da execução penal, conforme a Súmula 611 do STF, sendo incorreto afirmar que tal competência permaneceria com o juízo da condenação ou exigiria rescisão da sentença.",
+      "exemplos": [
+        "Um condenado que já cumpre pena pode requerer diretamente ao juízo da execução a aplicação da lei mais benéfica.",
+        "Não é necessário reabrir o processo perante o juízo da condenação."
+      ],
+      "dica": "Lembre-se novamente da Súmula 611 do STF quanto à competência pós-trânsito em julgado."
+    },
+    "lote": 1
+  },
+  {
+    "id": "ope-0076",
+    "tema": "pen-006",
+    "enunciado": "É incorreto afirmar, segundo o texto de referência, que a competência para aplicar lei penal mais benéfica após o trânsito em julgado",
+    "alternativas": [
+      "permaneceria com o juízo da condenação ou exigiria rescisão da sentença.",
+      "é reconhecida independentemente de nova sentença condenatória.",
+      "seria do juízo da execução penal, conforme a Súmula 611 do STF.",
+      "pode ser exercida sem necessidade de ação de revisão criminal."
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "Sendo incorreto afirmar que tal competência permaneceria com o juízo da condenação ou exigiria rescisão da sentença.",
+      "exemplos": [
+        "Afirmar que a competência seria do juízo da condenação está em desacordo com a Súmula 611 do STF.",
+        "O texto expressamente afasta a exigência de rescisão da sentença para a aplicação da lei mais benéfica."
+      ],
+      "dica": "Atenção: a questão pede a alternativa incorreta, que é justamente a afirmação contrária ao texto."
+    },
+    "lote": 1
+  },
+  {
+    "id": "ope-0077",
+    "tema": "pen-006",
+    "enunciado": "A novatio legis in mellius, mencionada no contexto da sucessão de leis penais no tempo, refere-se à lei nova que é",
+    "alternativas": [
+      "equivalente à lei anterior, sem qualquer alteração de conteúdo.",
+      "mais gravosa ao agente, em contraposição à abolitio criminis.",
+      "mais benéfica ao agente, em contraposição à novatio legis in pejus.",
+      "aplicável apenas às contravenções penais, e não aos crimes."
+    ],
+    "gabarito": "C",
+    "explicacao": {
+      "texto": "A sucessão de leis penais no tempo [...] estabelece regras distintas conforme a nova lei seja mais benéfica (novatio legis in mellius) ou mais gravosa (novatio legis in pejus) ao agente.",
+      "exemplos": [
+        "Uma lei que reduz a pena de um crime é exemplo de novatio legis in mellius.",
+        "Uma lei que aumenta a pena de um crime seria, ao contrário, novatio legis in pejus."
+      ],
+      "dica": "Mellius remete a 'melhor'; pejus remete a 'pior' (mais gravosa)."
+    },
+    "lote": 1
+  },
+  {
+    "id": "ope-0078",
+    "tema": "pen-006",
+    "enunciado": "Ao considerar todas as consequências jurídicas da condenação para aferir a lei mais benéfica, deve-se analisar",
+    "alternativas": [
+      "unicamente a existência ou não de antecedentes criminais do agente.",
+      "apenas a pena privativa de liberdade cominada em abstrato.",
+      "a pena, o regime de cumprimento e os efeitos secundários da condenação.",
+      "exclusivamente os efeitos extrapenais da condenação."
+    ],
+    "gabarito": "C",
+    "explicacao": {
+      "texto": "Considerando-se todas as consequências jurídicas da condenação (pena, regime, efeitos secundários), e não de forma abstrata ou genérica.",
+      "exemplos": [
+        "Uma lei pode prever pena menor, mas regime mais gravoso, exigindo análise conjunta.",
+        "Os efeitos secundários da condenação também integram essa análise global."
+      ],
+      "dica": "O texto lista expressamente três aspectos a serem considerados na análise concreta."
+    },
+    "lote": 1
+  },
+  {
+    "id": "ope-0079",
+    "tema": "pen-006",
+    "enunciado": "Assinale a alternativa correta sobre o momento de aferição da lei penal mais benéfica.",
+    "alternativas": [
+      "Deve-se aplicar sempre a lei vigente ao tempo do fato, independentemente de leis posteriores mais favoráveis.",
+      "Deve-se aplicar sempre a lei vigente ao tempo do julgamento, ainda que menos favorável ao réu.",
+      "Deve-se comparar o conteúdo das normas sucessivas, e não simplesmente observar a data da sentença.",
+      "Deve-se observar exclusivamente a data da sentença condenatória para definir a lei aplicável."
+    ],
+    "gabarito": "C",
+    "explicacao": {
+      "texto": "O critério decisivo para a solução desses conflitos intertemporais não é a data da sentença, mas sim a comparação do conteúdo das normas sucessivas, aplicando-se sempre a lei mais favorável ao réu.",
+      "exemplos": [
+        "Mesmo com sentença já proferida sob lei anterior, pode ser aplicada lei posterior mais benéfica.",
+        "A comparação de conteúdo prevalece sobre a mera observação da data da sentença."
+      ],
+      "dica": "O critério decisivo é o conteúdo, não a cronologia da sentença."
+    },
+    "lote": 1
+  },
+  {
+    "id": "ope-0080",
+    "tema": "pen-007",
+    "enunciado": "A abolitio criminis é a hipótese em que",
+    "alternativas": [
+      "a lei nova altera o regime de cumprimento de pena, sem afetar a tipicidade.",
+      "a lei nova apenas reduz a pena de conduta que permanece sendo crime.",
+      "a lei nova aumenta a pena de conduta já prevista como crime.",
+      "a lei nova descriminaliza conduta anteriormente prevista como crime."
+    ],
+    "gabarito": "D",
+    "explicacao": {
+      "texto": "A abolitio criminis é a hipótese em que a lei nova descriminaliza conduta anteriormente prevista como crime, deixando de considerá-la ilícito penal, nos termos do art. 2º, caput, do Código Penal.",
+      "exemplos": [
+        "Se uma conduta antes criminosa deixa de ser prevista como crime, há abolitio criminis.",
+        "A descriminalização faz cessar a execução e os efeitos penais da condenação."
+      ],
+      "dica": "Abolitio criminis = abolição do crime, isto é, a conduta deixa de ser ilícito penal."
+    },
+    "lote": 1
+  },
+  {
+    "id": "ope-0081",
+    "tema": "pen-007",
+    "enunciado": "A abolitio criminis está prevista, como causa de extinção da punibilidade, no",
+    "alternativas": [
+      "art. 107, III, do Código Penal.",
+      "art. 1º do Código Penal, referente à legalidade.",
+      "art. 2º, parágrafo único, do Código Penal.",
+      "art. 5º, XL, da Constituição Federal, exclusivamente."
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "Trata-se de causa de extinção da punibilidade, prevista expressamente no art. 107, III, do CP, fazendo cessar imediatamente a execução e os efeitos penais da condenação, ainda que já tenha havido trânsito em julgado da sentença condenatória.",
+      "exemplos": [
+        "A descriminalização de uma conduta extingue a punibilidade do agente, nos termos do art. 107, III, do CP.",
+        "Mesmo após o trânsito em julgado, a abolitio criminis faz cessar a execução da pena."
+      ],
+      "dica": "A causa de extinção da punibilidade está no rol do art. 107 do CP."
+    },
+    "lote": 1
+  },
+  {
+    "id": "ope-0082",
+    "tema": "pen-007",
+    "enunciado": "A abolitio criminis faz cessar imediatamente a execução e os efeitos penais da condenação",
+    "alternativas": [
+      "ainda que já tenha havido trânsito em julgado da sentença condenatória.",
+      "apenas se ainda não houver trânsito em julgado da sentença condenatória.",
+      "somente mediante ação de revisão criminal julgada procedente.",
+      "exclusivamente nos casos de crimes de menor potencial ofensivo."
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "Fazendo cessar imediatamente a execução e os efeitos penais da condenação, ainda que já tenha havido trânsito em julgado da sentença condenatória.",
+      "exemplos": [
+        "Um condenado que cumpre pena por conduta descriminalizada deve ter a execução cessada.",
+        "Não é necessário aguardar ou propor revisão criminal para que a abolitio criminis produza efeitos."
+      ],
+      "dica": "A abolitio criminis atinge até sentenças já definitivamente transitadas em julgado."
+    },
+    "lote": 1
+  },
+  {
+    "id": "ope-0083",
+    "tema": "pen-007",
+    "enunciado": "A principal distinção entre abolitio criminis e o princípio da continuidade normativo-típica está em que",
+    "alternativas": [
+      "a continuidade normativo-típica é hipótese de aumento de pena, enquanto a abolitio criminis é hipótese de diminuição de pena.",
+      "na abolitio criminis a conduta permanece crime sob outra nomenclatura, enquanto na continuidade normativo-típica há revogação total da figura típica.",
+      "na abolitio criminis há revogação da figura típica sem que a conduta continue sendo crime, enquanto na continuidade normativo-típica a conduta permanece prevista como crime em outro dispositivo.",
+      "ambas as hipóteses extinguem a punibilidade do agente de forma idêntica."
+    ],
+    "gabarito": "C",
+    "explicacao": {
+      "texto": "Na abolitio criminis há verdadeira revogação da figura típica, sem que a conduta continue sendo crime sob qualquer roupagem; já na continuidade normativo-típica, a conduta é formalmente revogada de um tipo penal, mas permanece prevista como crime em outro dispositivo, com outra nomenclatura.",
+      "exemplos": [
+        "Se uma conduta deixa de existir em um artigo, mas passa a estar prevista em outro com outra nomenclatura, há continuidade normativo-típica, não abolitio criminis.",
+        "Na abolitio criminis, não há mais previsão de crime para aquela conduta em lugar algum."
+      ],
+      "dica": "Na continuidade normativo-típica a conduta migra de tipo, mas continua sendo crime."
+    },
+    "lote": 1
+  },
+  {
+    "id": "ope-0084",
+    "tema": "pen-007",
+    "enunciado": "Na continuidade normativo-típica, ocorre",
+    "alternativas": [
+      "mera migração da descrição típica, subsistindo os efeitos penais da condenação anterior.",
+      "revogação total da conduta, que deixa de ser crime em qualquer dispositivo legal.",
+      "extinção da punibilidade, cessando os efeitos penais da condenação anterior.",
+      "aplicação retroativa da analogia in malam partem."
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "Não havendo extinção da punibilidade, mas mera migração da descrição típica, de modo que os efeitos penais da condenação anterior subsistem.",
+      "exemplos": [
+        "Um condenado por conduta migrada para outro tipo penal continua sujeito aos efeitos da condenação anterior.",
+        "Não há cessação da execução penal, diferentemente do que ocorre na abolitio criminis."
+      ],
+      "dica": "Na continuidade normativo-típica não há extinção da punibilidade, pois a conduta continua sendo crime."
+    },
+    "lote": 1
+  },
+  {
+    "id": "ope-0085",
+    "tema": "pen-007",
+    "enunciado": "Quanto aos efeitos extrapenais da condenação em caso de abolitio criminis, é correto afirmar, segundo entendimento majoritário, que",
+    "alternativas": [
+      "a abolitio criminis extingue também os efeitos extrapenais da condenação, incluindo a obrigação de reparar o dano civil.",
+      "a abolitio criminis é incompatível com a manutenção de qualquer efeito da condenação, seja penal ou extrapenal.",
+      "a abolitio criminis não impede a subsistência dos efeitos extrapenais da condenação, como a obrigação de reparar o dano civil.",
+      "a abolitio criminis somente afeta os efeitos extrapenais, mantendo-se os efeitos penais principais."
+    ],
+    "gabarito": "C",
+    "explicacao": {
+      "texto": "A abolitio criminis faz cessar os efeitos penais principais e secundários, mas, segundo entendimento majoritário, não impede a subsistência dos efeitos extrapenais da condenação, como a obrigação de reparar o dano civil.",
+      "exemplos": [
+        "Mesmo descriminalizada a conduta, pode subsistir o dever de indenizar a vítima no âmbito cível.",
+        "Os efeitos penais da condenação cessam, mas a reparação civil do dano pode permanecer."
+      ],
+      "dica": "A abolitio criminis atinge os efeitos penais (principais e secundários), mas não necessariamente os extrapenais."
+    },
+    "lote": 1
+  },
+  {
+    "id": "ope-0086",
+    "tema": "pen-007",
+    "enunciado": "A abolitio criminis, nos termos do art. 2º, caput, do Código Penal, decorre de",
+    "alternativas": [
+      "lei nova que apenas altera o quantum da pena cominada ao crime.",
+      "ato administrativo que suspende temporariamente a vigência de um tipo penal.",
+      "decisão judicial que reconhece a prescrição da pretensão punitiva.",
+      "lei nova que deixa de considerar determinada conduta como ilícito penal."
+    ],
+    "gabarito": "D",
+    "explicacao": {
+      "texto": "A abolitio criminis é a hipótese em que a lei nova descriminaliza conduta anteriormente prevista como crime, deixando de considerá-la ilícito penal, nos termos do art. 2º, caput, do Código Penal.",
+      "exemplos": [
+        "Uma lei que revoga expressamente um tipo penal, sem substituí-lo por outro, configura abolitio criminis.",
+        "A mera alteração da pena, sem descriminalização, não configura abolitio criminis."
+      ],
+      "dica": "A abolitio criminis decorre de lei, não de decisão judicial ou ato administrativo."
+    },
+    "lote": 1
+  },
+  {
+    "id": "ope-0087",
+    "tema": "pen-007",
+    "enunciado": "Na continuidade normativo-típica, embora a conduta seja formalmente revogada de um tipo penal, ela permanece prevista como crime",
+    "alternativas": [
+      "em outro dispositivo, com outra nomenclatura.",
+      "apenas na forma de contravenção penal, nunca de crime.",
+      "exclusivamente em lei especial, nunca no Código Penal.",
+      "somente se houver manifestação expressa do STF em controle concentrado."
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "A conduta é formalmente revogada de um tipo penal, mas permanece prevista como crime em outro dispositivo, com outra nomenclatura, não havendo extinção da punibilidade, mas mera migração da descrição típica.",
+      "exemplos": [
+        "Uma conduta revogada de um artigo pode ser reencontrada, com outro nome, em artigo diverso do mesmo ou de outro diploma legal.",
+        "Isso evita a aplicação indevida da abolitio criminis quando, na verdade, há apenas migração típica."
+      ],
+      "dica": "A conduta não desaparece do ordenamento penal, apenas muda de local/nomenclatura."
+    },
+    "lote": 1
+  },
+  {
+    "id": "ope-0088",
+    "tema": "pen-007",
+    "enunciado": "Assinale a alternativa correta sobre os efeitos da abolitio criminis.",
+    "alternativas": [
+      "Não produz qualquer efeito sobre condenações já transitadas em julgado.",
+      "Faz cessar os efeitos penais principais e secundários da condenação.",
+      "Produz efeitos exclusivamente para fatos ainda não denunciados.",
+      "Faz cessar apenas os efeitos extrapenais, mantendo-se os efeitos penais."
+    ],
+    "gabarito": "B",
+    "explicacao": {
+      "texto": "A abolitio criminis faz cessar os efeitos penais principais e secundários, mas, segundo entendimento majoritário, não impede a subsistência dos efeitos extrapenais da condenação.",
+      "exemplos": [
+        "Com a abolitio criminis, cessam tanto a pena principal quanto efeitos penais secundários, como a reincidência.",
+        "Isso ocorre mesmo que a condenação já tenha transitado em julgado."
+      ],
+      "dica": "Atenção à abrangência dos efeitos penais atingidos pela abolitio criminis."
+    },
+    "lote": 1
+  },
+  {
+    "id": "ope-0089",
+    "tema": "pen-007",
+    "enunciado": "Sobre a diferença entre abolitio criminis e continuidade normativo-típica quanto à punibilidade, é correto afirmar que",
+    "alternativas": [
+      "na continuidade normativo-típica há sempre extinção da punibilidade, diferentemente da abolitio criminis.",
+      "nenhuma das duas hipóteses produz qualquer efeito sobre a punibilidade do agente.",
+      "na abolitio criminis há extinção da punibilidade, o que não ocorre na continuidade normativo-típica.",
+      "em ambas as hipóteses há extinção da punibilidade do agente, sem qualquer distinção prática."
+    ],
+    "gabarito": "C",
+    "explicacao": {
+      "texto": "Na continuidade normativo-típica [...] não havendo extinção da punibilidade, mas mera migração da descrição típica, de modo que os efeitos penais da condenação anterior subsistem.",
+      "exemplos": [
+        "Quando a conduta é efetivamente descriminalizada, extingue-se a punibilidade (abolitio criminis).",
+        "Quando a conduta apenas migra para outro tipo penal, a punibilidade não se extingue (continuidade normativo-típica)."
+      ],
+      "dica": "Apenas a abolitio criminis extingue a punibilidade; a continuidade normativo-típica não."
+    },
+    "lote": 1
+  },
+  {
+    "id": "ope-0090",
+    "tema": "pen-008",
+    "enunciado": "A novatio legis in mellius, ou lei penal mais benéfica, é a lei posterior ao fato que",
+    "alternativas": [
+      "de qualquer modo favorece o agente, seja reduzindo a pena, criando causa de diminuição, abrandando o regime ou estabelecendo requisito mais favorável para benefícios penais.",
+      "altera exclusivamente normas de natureza processual penal, sem reflexo na pena.",
+      "descriminaliza totalmente a conduta, extinguindo a punibilidade do agente.",
+      "agrava a situação do agente, aumentando a pena cominada ao crime."
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "A novatio legis in mellius, ou lei penal mais benéfica, é a lei posterior ao fato que, de qualquer modo, favorece o agente, seja reduzindo a pena, criando causa de diminuição, abrandando o regime de cumprimento ou estabelecendo requisito mais favorável para benefícios penais.",
+      "exemplos": [
+        "Uma lei que reduz a pena mínima de um crime é exemplo de novatio legis in mellius.",
+        "Uma lei que cria causa de diminuição de pena antes inexistente também se enquadra nessa hipótese."
+      ],
+      "dica": "Novatio legis in mellius torna o tratamento penal mais brando, sem descriminalizar a conduta."
+    },
+    "lote": 1
+  },
+  {
+    "id": "ope-0091",
+    "tema": "pen-008",
+    "enunciado": "Nos termos do art. 2º, parágrafo único, do Código Penal, a lei penal mais benéfica",
+    "alternativas": [
+      "somente se aplica a fatos ocorridos após sua entrada em vigor.",
+      "retroage para alcançar fatos anteriores à sua vigência, inclusive casos já decididos por sentença condenatória transitada em julgado.",
+      "depende de ação de revisão criminal julgada procedente para produzir efeitos.",
+      "não pode ser aplicada após o trânsito em julgado da sentença condenatória."
+    ],
+    "gabarito": "B",
+    "explicacao": {
+      "texto": "Essa lei retroage para alcançar fatos anteriores à sua vigência, aplicando-se inclusive aos casos já decididos por sentença condenatória transitada em julgado, em decorrência do mandamento constitucional do art. 5º, XL, da CF/88.",
+      "exemplos": [
+        "Um condenado com sentença já transitada em julgado pode ter a pena ajustada por lei posterior mais benéfica.",
+        "Não é necessário propor revisão criminal para obter esse ajuste."
+      ],
+      "dica": "A retroatividade benéfica supera inclusive a coisa julgada."
+    },
+    "lote": 1
+  },
+  {
+    "id": "ope-0092",
+    "tema": "pen-008",
+    "enunciado": "A retroatividade da lei penal mais benéfica decorre, segundo o texto, do mandamento constitucional previsto no",
+    "alternativas": [
+      "art. 37, caput, da CF/88.",
+      "art. 1º, parágrafo único, da CF/88.",
+      "art. 5º, XXXIX, da CF/88.",
+      "art. 5º, XL, da CF/88."
+    ],
+    "gabarito": "D",
+    "explicacao": {
+      "texto": "Aplicando-se inclusive aos casos já decididos por sentença condenatória transitada em julgado, em decorrência do mandamento constitucional do art. 5º, XL, da CF/88.",
+      "exemplos": [
+        "A retroatividade benéfica tem fundamento constitucional direto, não apenas infraconstitucional.",
+        "Esse mandamento constitucional ampara a aplicação da novatio legis in mellius."
+      ],
+      "dica": "O inciso XL do art. 5º da CF/88 trata especificamente da irretroatividade, salvo para beneficiar o réu."
+    },
+    "lote": 1
+  },
+  {
+    "id": "ope-0093",
+    "tema": "pen-008",
+    "enunciado": "A principal diferença entre a novatio legis in mellius e a abolitio criminis está em que",
+    "alternativas": [
+      "a abolitio criminis somente se aplica a contravenções penais, e a novatio legis in mellius, apenas a crimes.",
+      "a abolitio criminis descriminaliza por completo a conduta, extinguindo a punibilidade, enquanto a novatio legis in mellius apenas torna o tratamento penal mais brando, sem deixar de considerar o fato como crime.",
+      "ambas as hipóteses extinguem igualmente a punibilidade do agente.",
+      "a novatio legis in mellius descriminaliza por completo a conduta, enquanto a abolitio criminis apenas reduz a pena cominada."
+    ],
+    "gabarito": "B",
+    "explicacao": {
+      "texto": "É fundamental distinguir a novatio legis in mellius da abolitio criminis: enquanto esta descriminaliza por completo a conduta, extinguindo a punibilidade, aquela apenas torna o tratamento penal mais brando, sem deixar de considerar o fato como crime.",
+      "exemplos": [
+        "Uma lei que descriminaliza totalmente uma conduta configura abolitio criminis.",
+        "Uma lei que apenas reduz a pena de um crime que continua existindo configura novatio legis in mellius."
+      ],
+      "dica": "Abolitio criminis = fim do crime; novatio legis in mellius = crime continua, mas tratamento mais brando."
+    },
+    "lote": 1
+  },
+  {
+    "id": "ope-0094",
+    "tema": "pen-008",
+    "enunciado": "A retroatividade da lei penal mais benéfica é considerada",
+    "alternativas": [
+      "mera faculdade do magistrado, que pode negá-la discricionariamente.",
+      "direito que depende de requerimento expresso formulado em ação de revisão criminal.",
+      "benefício condicionado à concordância do Ministério Público.",
+      "direito subjetivo do condenado, devendo ser reconhecida mesmo de ofício pelo magistrado."
+    ],
+    "gabarito": "D",
+    "explicacao": {
+      "texto": "A retroatividade da lei mais benéfica é direito subjetivo do condenado e deve ser reconhecida mesmo de ofício pelo magistrado.",
+      "exemplos": [
+        "O juiz pode aplicar de ofício a lei mais benéfica ao condenado, independentemente de pedido.",
+        "Não se exige a concordância do Ministério Público para o reconhecimento desse direito."
+      ],
+      "dica": "É direito subjetivo, reconhecível até de ofício, sem depender de provocação específica."
+    },
+    "lote": 1
+  },
+  {
+    "id": "ope-0095",
+    "tema": "pen-008",
+    "enunciado": "Após o trânsito em julgado, a competência para aplicar a novatio legis in mellius é",
+    "alternativas": [
+      "do juízo da execução penal, conforme a Súmula 611 do STF, não se exigindo ação de revisão criminal.",
+      "do Tribunal do Júri, quando o crime for doloso contra a vida.",
+      "do juízo da condenação, mediante reabertura do processo originário.",
+      "exclusivamente do Supremo Tribunal Federal, em sede de recurso extraordinário."
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "Sendo a competência, após o trânsito em julgado, do juízo da execução penal (Súmula 611 do STF), e não exigindo ação de revisão criminal para sua aplicação.",
+      "exemplos": [
+        "Um condenado pode requerer diretamente ao juízo da execução a aplicação de lei mais benéfica.",
+        "Não há necessidade de ação de revisão criminal para esse fim."
+      ],
+      "dica": "Novamente a Súmula 611 do STF define a competência do juízo da execução."
+    },
+    "lote": 1
+  },
+  {
+    "id": "ope-0096",
+    "tema": "pen-008",
+    "enunciado": "São exemplos de formas pelas quais a novatio legis in mellius pode favorecer o agente, segundo o texto,",
+    "alternativas": [
+      "exclusivamente a descriminalização total da conduta praticada.",
+      "unicamente a concessão de indulto ou graça presidencial.",
+      "apenas a extinção da punibilidade pela prescrição.",
+      "redução da pena, criação de causa de diminuição, abrandamento do regime de cumprimento ou requisito mais favorável para benefícios penais."
+    ],
+    "gabarito": "D",
+    "explicacao": {
+      "texto": "A novatio legis in mellius, ou lei penal mais benéfica, é a lei posterior ao fato que, de qualquer modo, favorece o agente, seja reduzindo a pena, criando causa de diminuição, abrandando o regime de cumprimento ou estabelecendo requisito mais favorável para benefícios penais.",
+      "exemplos": [
+        "Uma lei que torna mais fácil a progressão de regime beneficia o condenado sem descriminalizar a conduta.",
+        "Uma lei que cria nova causa de diminuição de pena também é exemplo de novatio legis in mellius."
+      ],
+      "dica": "São quatro exemplos específicos de benefícios trazidos pela lei nova, sem envolver descriminalização."
+    },
+    "lote": 1
+  },
+  {
+    "id": "ope-0097",
+    "tema": "pen-008",
+    "enunciado": "É incorreto afirmar sobre a novatio legis in mellius que",
+    "alternativas": [
+      "é a lei posterior ao fato que favorece o agente de algum modo.",
+      "retroage mesmo a casos já decididos por sentença condenatória transitada em julgado.",
+      "a competência para sua aplicação, após o trânsito em julgado, é do juízo da execução penal.",
+      "sua aplicação, após o trânsito em julgado, exige necessariamente ação de revisão criminal."
+    ],
+    "gabarito": "D",
+    "explicacao": {
+      "texto": "Sendo a competência, após o trânsito em julgado, do juízo da execução penal (Súmula 611 do STF), e não exigindo ação de revisão criminal para sua aplicação.",
+      "exemplos": [
+        "O texto afirma que a competência é do juízo da execução, sem necessidade de revisão criminal.",
+        "Exigir ação de revisão criminal contraria expressamente o que dispõe o texto de referência."
+      ],
+      "dica": "A alternativa incorreta é a que contraria o texto, que dispensa expressamente a revisão criminal."
+    },
+    "lote": 1
+  },
+  {
+    "id": "ope-0098",
+    "tema": "pen-008",
+    "enunciado": "A novatio legis in mellius distingue-se da abolitio criminis, principalmente, porque",
+    "alternativas": [
+      "nela o fato continua sendo crime, apenas com tratamento penal mais brando.",
+      "nela o fato deixa de ser crime, havendo extinção da punibilidade.",
+      "nela há sempre aumento do prazo prescricional do crime.",
+      "nela há sempre redução do prazo prescricional do crime."
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "É fundamental distinguir a novatio legis in mellius da abolitio criminis: enquanto esta descriminaliza por completo a conduta, extinguindo a punibilidade, aquela apenas torna o tratamento penal mais brando, sem deixar de considerar o fato como crime.",
+      "exemplos": [
+        "Uma lei que apenas abranda o regime de cumprimento de pena não descriminaliza a conduta.",
+        "O fato continua sendo crime, apenas com consequências penais mais brandas."
+      ],
+      "dica": "A manutenção do caráter criminoso do fato é o traço distintivo central da novatio legis in mellius."
+    },
+    "lote": 1
+  },
+  {
+    "id": "ope-0099",
+    "tema": "pen-008",
+    "enunciado": "O reconhecimento da retroatividade da lei penal mais benéfica, segundo o texto, pode ocorrer",
+    "alternativas": [
+      "somente após manifestação favorável do Ministério Público em todas as hipóteses.",
+      "mesmo de ofício pelo magistrado, sendo direito subjetivo do condenado.",
+      "unicamente em sede de habeas corpus impetrado perante tribunal superior.",
+      "apenas mediante provocação exclusiva da defesa técnica, nunca de ofício."
+    ],
+    "gabarito": "B",
+    "explicacao": {
+      "texto": "A retroatividade da lei mais benéfica é direito subjetivo do condenado e deve ser reconhecida mesmo de ofício pelo magistrado.",
+      "exemplos": [
+        "O juiz da execução pode, por iniciativa própria, aplicar a lei mais benéfica ao condenado.",
+        "Trata-se de direito subjetivo, não de mera liberalidade do julgador."
+      ],
+      "dica": "O reconhecimento de ofício pelo magistrado é expressamente afirmado no texto."
+    },
+    "lote": 1
+  },
+  {
+    "id": "ope-0180",
+    "tema": "pen-017",
+    "enunciado": "Nos termos do art. 8º do Código Penal, a pena cumprida no estrangeiro em relação ao mesmo crime:",
+    "alternativas": [
+      "Só é considerada no Brasil nos casos de extraterritorialidade condicionada, nunca na incondicionada.",
+      "Atenua a pena imposta no Brasil, quando diversas, ou nela é computada, quando idênticas, aplicando-se a regra tanto à extraterritorialidade incondicionada quanto à condicionada.",
+      "Sempre impede que o Brasil processe e julgue o agente pelo mesmo fato praticado no exterior.",
+      "Extingue automaticamente a punibilidade do agente no Brasil, independentemente da pena aplicada no exterior."
+    ],
+    "gabarito": "B",
+    "explicacao": {
+      "texto": "O art. 8º do Código Penal estabelece que a pena cumprida no estrangeiro atenua a pena imposta no Brasil pelo mesmo crime, quando diversas, ou nela é computada, quando idênticas, aplicando-se essa regra aos casos de extraterritorialidade, tanto incondicionada quanto condicionada.",
+      "exemplos": [
+        "Agente cumpriu pena de reclusão no exterior por homicídio; essa pena é computada na pena de reclusão aplicada no Brasil pelo mesmo fato, por serem idênticas as espécies de pena.",
+        "Agente cumpriu pena restritiva de direitos no exterior, mas no Brasil é condenado a pena privativa de liberdade pelo mesmo crime; nesse caso, por serem diversas, a pena estrangeira apenas atenua a pena brasileira."
+      ],
+      "dica": "Decore o par 'penas diversas = atenua / penas idênticas = computa' e lembre que a regra vale para as duas modalidades de extraterritorialidade."
+    },
+    "lote": 1
+  },
+  {
+    "id": "ope-0181",
+    "tema": "pen-017",
+    "enunciado": "Qual a finalidade do mecanismo previsto no art. 8º do Código Penal?",
+    "alternativas": [
+      "Evitar o excesso punitivo decorrente da dupla persecução penal por soberanias distintas, sem impedir que o Brasil processe e julgue o agente pelo mesmo fato praticado no exterior.",
+      "Impedir definitivamente que o Brasil exerça jurisdição sobre fatos já julgados no exterior.",
+      "Conceder indulto automático ao agente que cumpriu pena no estrangeiro.",
+      "Substituir a jurisdição brasileira pela estrangeira sempre que houver sentença condenatória no exterior."
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "Trata-se de mecanismo que evita o excesso punitivo decorrente da dupla persecução penal por soberanias distintas, sem, contudo, impedir que o Brasil processe e julgue o agente pelo mesmo fato praticado no exterior.",
+      "exemplos": [
+        "O Brasil pode processar e julgar o agente por fato também julgado no exterior, mas deve computar ou atenuar a pena já cumprida lá, evitando bis in idem material quanto à sanção.",
+        "Ainda que absolvido tecnicamente no exterior por questão processual local, o Brasil pode julgar o mesmo fato com base em sua própria jurisdição extraterritorial."
+      ],
+      "dica": "O art. 8º resolve o excesso de pena, não a competência: o Brasil continua podendo julgar o fato."
+    },
+    "lote": 1
+  },
+  {
+    "id": "ope-0182",
+    "tema": "pen-017",
+    "enunciado": "O reconhecimento da sentença penal estrangeira, disciplinado pelo art. 9º do Código Penal, é hoje de competência de qual órgão para fins de homologação?",
+    "alternativas": [
+      "Do Superior Tribunal de Justiça, desde a Emenda Constitucional 45/2004, e não mais do Supremo Tribunal Federal.",
+      "Do Tribunal Regional Federal do local em que o agente tiver domicílio no Brasil.",
+      "Do Supremo Tribunal Federal, que mantém a competência originária desde a Constituição de 1988.",
+      "Do Ministro da Justiça, mediante ato administrativo, sem necessidade de manifestação do Poder Judiciário."
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "A pegadinha de prova está em identificar que a competência para homologação é do STJ, e não mais do STF, desde a Emenda Constitucional 45/2004.",
+      "exemplos": [
+        "Um pedido de homologação de sentença penal estrangeira protocolado hoje deve ser dirigido ao STJ, não ao STF.",
+        "Questões de concurso frequentemente trocam STJ por STF justamente para explorar essa mudança trazida pela EC 45/2004."
+      ],
+      "dica": "Grave: homologação de sentença estrangeira (cível ou penal) é hoje atribuição do STJ, não do STF."
+    },
+    "lote": 1
+  },
+  {
+    "id": "ope-0183",
+    "tema": "pen-017",
+    "enunciado": "De acordo com o texto, o reconhecimento da sentença penal estrangeira pode produzir no Brasil, mediante homologação pelo STJ, quais efeitos?",
+    "alternativas": [
+      "Apenas a extinção da punibilidade do agente no território nacional.",
+      "Efeitos civis, como reparação do dano e restituição, ou o efeito de sujeitar o condenado a medida de segurança.",
+      "Somente a inscrição do nome do condenado em cadastro de antecedentes criminais brasileiro.",
+      "Exclusivamente a conversão automática da pena estrangeira em pena de prisão simples no Brasil."
+    ],
+    "gabarito": "B",
+    "explicacao": {
+      "texto": "Já o reconhecimento da sentença penal estrangeira, disciplinado pelo art. 9º do Código Penal, pode produzir, no Brasil, efeitos civis (reparação do dano, restituição e outros efeitos civis) de forma automática, mediante simples homologação pelo Superior Tribunal de Justiça, ou efeitos de sujeitar o condenado a medida de segurança, hipótese que depende de homologação e exige, cumulativamente, a existência de tratado de extradição com o país de origem da sentença ou, na ausência deste, requisição do Ministro da Justiça.",
+      "exemplos": [
+        "A vítima que busca reparação civil no Brasil pode requerer a homologação da sentença estrangeira para obter título executivo quanto ao dano sofrido.",
+        "Para sujeitar o condenado estrangeiro a medida de segurança no Brasil, além da homologação, exige-se tratado de extradição com o país de origem ou requisição do Ministro da Justiça."
+      ],
+      "dica": "Separe os dois efeitos: civis (mais simples) e medida de segurança (exige requisito adicional cumulativo)."
+    },
+    "lote": 1
+  },
+  {
+    "id": "ope-0184",
+    "tema": "pen-017",
+    "enunciado": "Para que a sentença penal estrangeira homologada produza o efeito de sujeitar o condenado a medida de segurança no Brasil, o art. 9º do CP exige, cumulativamente:",
+    "alternativas": [
+      "A existência de tratado de extradição, sendo dispensável a homologação pelo STJ.",
+      "A homologação da sentença e a existência de tratado de extradição com o país de origem ou, na ausência deste, requisição do Ministro da Justiça.",
+      "Requisição do Ministro da Justiça e aprovação do Senado Federal, sem necessidade de homologação judicial.",
+      "Apenas a homologação da sentença, sendo dispensável qualquer tratado ou requisição."
+    ],
+    "gabarito": "B",
+    "explicacao": {
+      "texto": "...hipótese que depende de homologação e exige, cumulativamente, a existência de tratado de extradição com o país de origem da sentença ou, na ausência deste, requisição do Ministro da Justiça.",
+      "exemplos": [
+        "Havendo tratado de extradição com o país de origem da sentença, a homologação pelo STJ basta para sujeitar o condenado à medida de segurança.",
+        "Não havendo tratado, a hipótese só se viabiliza mediante requisição do Ministro da Justiça, somada à homologação."
+      ],
+      "dica": "Memorize a fórmula: homologação + (tratado de extradição OU requisição do Ministro da Justiça)."
+    },
+    "lote": 1
+  },
+  {
+    "id": "ope-0185",
+    "tema": "pen-017",
+    "enunciado": "Quanto aos efeitos civis da sentença penal estrangeira homologada, é correto afirmar que:",
+    "alternativas": [
+      "Os efeitos civis só se produzem após o cumprimento integral da pena no exterior.",
+      "Somente o Ministério Público pode requerer a homologação para efeitos civis.",
+      "Os efeitos civis dependem sempre de tratado de extradição entre os países envolvidos.",
+      "A homologação para esses efeitos pode ser requerida pelo próprio interessado."
+    ],
+    "gabarito": "D",
+    "explicacao": {
+      "texto": "...para efeitos civis, a homologação pode ser requerida pelo próprio interessado.",
+      "exemplos": [
+        "A vítima interessada na reparação do dano pode, ela mesma, requerer ao STJ a homologação da sentença penal estrangeira para fins civis.",
+        "Não é necessário que o Estado brasileiro provoque a homologação; o particular prejudicado pode fazê-lo diretamente."
+      ],
+      "dica": "Para efeitos civis, o legitimado a requerer a homologação é o próprio interessado, diferentemente da hipótese de medida de segurança."
+    },
+    "lote": 1
+  },
+  {
+    "id": "ope-0186",
+    "tema": "pen-017",
+    "enunciado": "Assinale a alternativa que corretamente distingue as hipóteses de extraterritorialidade da lei penal brasileira mencionadas no texto:",
+    "alternativas": [
+      "A regra do art. 8º do CP aplica-se exclusivamente aos casos de extraterritorialidade condicionada.",
+      "A regra do art. 8º do CP aplica-se tanto aos casos de extraterritorialidade incondicionada quanto aos de extraterritorialidade condicionada.",
+      "A extraterritorialidade incondicionada foi revogada pela Emenda Constitucional 45/2004.",
+      "A regra do art. 8º do CP aplica-se exclusivamente aos casos de extraterritorialidade incondicionada."
+    ],
+    "gabarito": "B",
+    "explicacao": {
+      "texto": "...aplicando-se essa regra aos casos de extraterritorialidade, tanto incondicionada quanto condicionada.",
+      "exemplos": [
+        "Em crime cometido por brasileiro no exterior (hipótese de extraterritorialidade condicionada), a pena lá cumprida é computada ou atenua a pena brasileira.",
+        "Também em hipóteses de extraterritorialidade incondicionada, aplica-se o mesmo regime de atenuação ou cômputo da pena cumprida no exterior."
+      ],
+      "dica": "O art. 8º não distingue as espécies de extraterritorialidade: aplica-se a ambas."
+    },
+    "lote": 1
+  },
+  {
+    "id": "ope-0187",
+    "tema": "pen-017",
+    "enunciado": "Segundo o texto, quando as penas cumprida no exterior e imposta no Brasil forem idênticas, a consequência prevista no art. 8º do CP é:",
+    "alternativas": [
+      "A pena cumprida no estrangeiro é desconsiderada para qualquer efeito.",
+      "A pena cumprida no estrangeiro apenas atenua a pena imposta no Brasil.",
+      "A pena imposta no Brasil é automaticamente extinta.",
+      "A pena cumprida no estrangeiro é computada na pena imposta no Brasil."
+    ],
+    "gabarito": "D",
+    "explicacao": {
+      "texto": "O art. 8º do Código Penal estabelece que a pena cumprida no estrangeiro atenua a pena imposta no Brasil pelo mesmo crime, quando diversas, ou nela é computada, quando idênticas.",
+      "exemplos": [
+        "Pena de reclusão cumprida no exterior e pena de reclusão aplicada no Brasil pelo mesmo crime: hipótese de identidade, logo, computa-se a pena já cumprida.",
+        "Caso as espécies de pena sejam diferentes, a consequência muda de computar para apenas atenuar."
+      ],
+      "dica": "Idênticas = computa; diversas = atenua. Não inverta os termos em prova."
+    },
+    "lote": 1
+  },
+  {
+    "id": "ope-0188",
+    "tema": "pen-017",
+    "enunciado": "O texto aponta uma 'pegadinha' clássica de prova a respeito do art. 9º do CP. Essa pegadinha consiste em:",
+    "alternativas": [
+      "Confundir o art. 9º com o art. 8º do Código Penal, que trata da extraterritorialidade da lei penal.",
+      "Confundir a competência de homologação, que é do STJ desde a EC 45/2004, com a antiga competência do STF, e desconhecer que o próprio interessado pode requerer a homologação para efeitos civis.",
+      "Supor que a homologação da sentença estrangeira é sempre automática, mesmo para fins de medida de segurança.",
+      "Acreditar que o reconhecimento da sentença estrangeira é regulado pelo Código de Processo Penal, e não pelo Código Penal."
+    ],
+    "gabarito": "B",
+    "explicacao": {
+      "texto": "A pegadinha de prova está em identificar que a competência para homologação é do STJ, e não mais do STF, desde a Emenda Constitucional 45/2004, e que, para efeitos civis, a homologação pode ser requerida pelo próprio interessado.",
+      "exemplos": [
+        "Uma questão pode afirmar, erradamente, que a homologação compete ao STF, buscando confundir o candidato desatento à EC 45/2004.",
+        "Outra pegadinha é afirmar que só o Estado pode requerer a homologação para efeitos civis, quando na verdade o próprio interessado pode fazê-lo."
+      ],
+      "dica": "Sempre que a questão falar em homologação de sentença estrangeira, confira se menciona corretamente o STJ, e não o STF."
+    },
+    "lote": 1
+  },
+  {
+    "id": "ope-0189",
+    "tema": "pen-017",
+    "enunciado": "Sobre os arts. 8º e 9º do Código Penal, é correto afirmar que:",
+    "alternativas": [
+      "O art. 8º trata do cômputo ou atenuação da pena cumprida no exterior, enquanto o art. 9º disciplina o reconhecimento da sentença penal estrangeira para efeitos civis e de medida de segurança.",
+      "Os dois dispositivos foram revogados pela Emenda Constitucional 45/2004.",
+      "Ambos os dispositivos tratam exclusivamente da homologação de sentenças estrangeiras para fins civis.",
+      "O art. 9º trata da extraterritorialidade da lei penal brasileira, enquanto o art. 8º disciplina a homologação de sentenças."
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "O art. 8º do Código Penal estabelece que a pena cumprida no estrangeiro atenua a pena imposta no Brasil... Já o reconhecimento da sentença penal estrangeira, disciplinado pelo art. 9º do Código Penal, pode produzir, no Brasil, efeitos civis... ou efeitos de sujeitar o condenado a medida de segurança.",
+      "exemplos": [
+        "Art. 8º: cômputo/atenuação de pena já cumprida no exterior pelo mesmo crime.",
+        "Art. 9º: homologação da sentença estrangeira para gerar efeitos civis ou de medida de segurança no Brasil."
+      ],
+      "dica": "Separe mentalmente: art. 8º = pena cumprida no exterior; art. 9º = reconhecimento/homologação da sentença estrangeira."
+    },
+    "lote": 1
+  },
+  {
+    "id": "ope-0190",
+    "tema": "pen-018",
+    "enunciado": "O conceito analítico de crime tem por finalidade:",
+    "alternativas": [
+      "Decompor a infração penal em seus elementos constitutivos, permitindo análise sistemática e sequencial de cada um deles para verificar a existência do delito.",
+      "Unificar, em um único elemento, a tipicidade, a ilicitude e a culpabilidade.",
+      "Definir o crime exclusivamente a partir de seu resultado naturalístico, dispensando a análise da conduta.",
+      "Classificar os crimes segundo a pena cominada em abstrato, sem qualquer análise de seus elementos."
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "O conceito analítico de crime é aquele que busca decompor a infração penal em seus elementos constitutivos, permitindo análise sistemática e sequencial de cada um deles para fins de verificação da existência do delito.",
+      "exemplos": [
+        "Diante de um homicídio, o aplicador analisa separadamente a tipicidade, a ilicitude e a culpabilidade da conduta.",
+        "A análise sequencial permite identificar, por exemplo, que o fato é típico, mas foi praticado em legítima defesa, afastando a ilicitude."
+      ],
+      "dica": "Conceito analítico = decomposição do crime em elementos, analisados em sequência lógica."
+    },
+    "lote": 1
+  },
+  {
+    "id": "ope-0191",
+    "tema": "pen-018",
+    "enunciado": "Segundo a teoria tripartite, prevalente no Brasil, o crime é composto por quais elementos, analisados em ordem lógica e sucessiva?",
+    "alternativas": [
+      "Fato típico, ilícito (ou antijurídico) e culpável.",
+      "Fato típico, culpável e punível.",
+      "Conduta, resultado e punibilidade.",
+      "Tipicidade, imputabilidade e periculosidade."
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "No Brasil, prevalece a teoria tripartite, segundo a qual o crime é fato típico, ilícito (ou antijurídico) e culpável, sendo esses três elementos analisados em ordem lógica e sucessiva, de modo que a ausência de qualquer um deles impede a configuração da infração penal.",
+      "exemplos": [
+        "Faltando a tipicidade (ex.: conduta atípica), nem se avança para a análise da ilicitude ou da culpabilidade.",
+        "Presentes fato típico e ilícito, mas ausente a culpabilidade (ex.: inimputabilidade), a teoria tripartite entende que não há crime."
+      ],
+      "dica": "Tripartite = fato típico + ilícito + culpável, em ordem sucessiva; falta de qualquer um impede o crime."
+    },
+    "lote": 1
+  },
+  {
+    "id": "ope-0192",
+    "tema": "pen-018",
+    "enunciado": "Para a teoria bipartite do crime, mencionada no texto como divergente da tripartite:",
+    "alternativas": [
+      "O crime é apenas fato típico e culpável, sendo a ilicitude mero pressuposto de aplicação da pena.",
+      "A culpabilidade é o único elemento do crime, dispensando-se a análise da tipicidade e da ilicitude.",
+      "O crime exige quatro elementos: fato típico, ilícito, culpável e punível.",
+      "O crime é apenas fato típico e ilícito, sendo a culpabilidade mero pressuposto de aplicação da pena, e não elemento do crime."
+    ],
+    "gabarito": "D",
+    "explicacao": {
+      "texto": "É fundamental distinguir a teoria tripartite da teoria bipartite, também defendida por parte da doutrina, para a qual o crime é apenas fato típico e ilícito, sendo a culpabilidade mero pressuposto de aplicação da pena, e não elemento do crime.",
+      "exemplos": [
+        "Para os bipartidos, um fato típico e ilícito já configura crime, ainda que o agente seja inimputável.",
+        "A culpabilidade, nessa visão, só interfere na possibilidade de aplicar a pena, não na existência do crime em si."
+      ],
+      "dica": "Bipartite = fato típico + ilícito; culpabilidade vira pressuposto de pena, não elemento do crime."
+    },
+    "lote": 1
+  },
+  {
+    "id": "ope-0193",
+    "tema": "pen-018",
+    "enunciado": "Qual é o reflexo prático direto apontado no texto entre as teorias tripartite e bipartite quanto à existência de causa excludente de culpabilidade, como a inexigibilidade de conduta diversa?",
+    "alternativas": [
+      "Ambas as teorias entendem que essa causa afasta integralmente a existência do crime, sem qualquer divergência prática.",
+      "Para os tripartidos, essa causa jamais afasta a punibilidade, apenas a tipicidade do fato.",
+      "Para os bipartidos, essa causa afasta a tipicidade da conduta, e não a culpabilidade.",
+      "Para os bipartidos, essa causa não afasta o crime, mas apenas a possibilidade de punir; para os tripartidos, a ausência de culpabilidade afasta a própria existência do crime."
+    ],
+    "gabarito": "D",
+    "explicacao": {
+      "texto": "Essa divergência tem reflexo prático direto: para os bipartidos, a existência de causa excludente de culpabilidade (como a inexigibilidade de conduta diversa) não afasta o crime, mas apenas a possibilidade de punir; já para os tripartidos, majoritários em concurso público, a ausência de culpabilidade afasta a própria existência do crime.",
+      "exemplos": [
+        "Um agente que age sob inexigibilidade de conduta diversa: para os bipartidos, há crime, mas o agente não pode ser punido.",
+        "Para os tripartidos, nessa mesma situação, nem sequer existe crime, por faltar a culpabilidade."
+      ],
+      "dica": "Bipartite: há crime, mas sem punição. Tripartite: não há crime."
+    },
+    "lote": 1
+  },
+  {
+    "id": "ope-0194",
+    "tema": "pen-018",
+    "enunciado": "De acordo com o texto, a teoria tripartite do crime é:",
+    "alternativas": [
+      "Aplicável apenas aos crimes culposos, não aos dolosos.",
+      "Minoritária em concurso público, prevalecendo a bipartite nas bancas examinadoras.",
+      "Unanimemente rejeitada pela doutrina penal brasileira.",
+      "Majoritária em concurso público."
+    ],
+    "gabarito": "D",
+    "explicacao": {
+      "texto": "...já para os tripartidos, majoritários em concurso público, a ausência de culpabilidade afasta a própria existência do crime.",
+      "exemplos": [
+        "Em provas de concurso, a resposta padrão costuma adotar a teoria tripartite, salvo indicação expressa em contrário no enunciado.",
+        "Doutrinadores minoritários sustentam a teoria bipartite, mas ela não é a posição cobrada como regra geral."
+      ],
+      "dica": "Para fins de concurso público, adote a teoria tripartite como regra, salvo ressalva expressa da questão."
+    },
+    "lote": 1
+  },
+  {
+    "id": "ope-0195",
+    "tema": "pen-018",
+    "enunciado": "Ainda que, para os tripartidos, a ausência de culpabilidade afaste a própria existência do crime, o texto ressalva que o fato típico e ilícito persistem para quais finalidades?",
+    "alternativas": [
+      "Para fins de reincidência do próprio agente inimputável.",
+      "Para fins de extinção da punibilidade e prescrição da pretensão punitiva.",
+      "Para fins de participação de terceiros e de aplicação de medida de segurança a inimputáveis.",
+      "Para fins exclusivamente de reparação civil do dano, sem qualquer efeito penal."
+    ],
+    "gabarito": "C",
+    "explicacao": {
+      "texto": "...ainda que o fato típico e ilícito persista para fins de participação de terceiros e de aplicação de medida de segurança a inimputáveis.",
+      "exemplos": [
+        "Um partícipe imputável que colabora com autor inimputável pode responder pelo crime, pois o fato típico e ilícito persiste.",
+        "Ao inimputável autor do fato típico e ilícito pode ser aplicada medida de segurança, ainda que não haja crime para ele, na ótica tripartida."
+      ],
+      "dica": "Mesmo sem culpabilidade, fato típico + ilícito sustentam participação de terceiros e medida de segurança ao inimputável."
+    },
+    "lote": 1
+  },
+  {
+    "id": "ope-0196",
+    "tema": "pen-018",
+    "enunciado": "Segundo o texto, quem defende a teoria bipartite do crime?",
+    "alternativas": [
+      "A totalidade da doutrina penal brasileira, de forma unânime.",
+      "Exclusivamente o legislador, por meio de texto expresso do Código Penal.",
+      "Nenhum doutrinador relevante, tratando-se de teoria já superada e sem defensores.",
+      "Parte da doutrina, em contraposição à teoria tripartite, majoritária em concurso público."
+    ],
+    "gabarito": "D",
+    "explicacao": {
+      "texto": "É fundamental distinguir a teoria tripartite da teoria bipartite, também defendida por parte da doutrina...",
+      "exemplos": [
+        "Parte da doutrina sustenta a teoria bipartite, tratando a culpabilidade como pressuposto de pena.",
+        "A maioria doutrinária e a posição cobrada em concursos, contudo, seguem a teoria tripartite."
+      ],
+      "dica": "Bipartite: 'parte da doutrina'; tripartite: majoritária, inclusive em concursos."
+    },
+    "lote": 1
+  },
+  {
+    "id": "ope-0197",
+    "tema": "pen-018",
+    "enunciado": "Qual é o exemplo de causa excludente de culpabilidade mencionado expressamente no texto?",
+    "alternativas": [
+      "O estado de necessidade.",
+      "O estrito cumprimento de dever legal.",
+      "A inexigibilidade de conduta diversa.",
+      "A legítima defesa."
+    ],
+    "gabarito": "C",
+    "explicacao": {
+      "texto": "...a existência de causa excludente de culpabilidade (como a inexigibilidade de conduta diversa)...",
+      "exemplos": [
+        "O texto cita a inexigibilidade de conduta diversa como exemplo de causa que exclui a culpabilidade.",
+        "Essa causa é utilizada para ilustrar a divergência prática entre tripartidos e bipartidos quanto à existência do crime."
+      ],
+      "dica": "O exemplo expressamente citado no texto é a inexigibilidade de conduta diversa, excludente de culpabilidade."
+    },
+    "lote": 1
+  },
+  {
+    "id": "ope-0198",
+    "tema": "pen-018",
+    "enunciado": "Para a teoria tripartite, a ausência de qualquer um dos três elementos do crime (fato típico, ilícito, culpável) acarreta:",
+    "alternativas": [
+      "A conversão automática do crime doloso em culposo.",
+      "Apenas a redução da pena a ser aplicada.",
+      "A aplicação obrigatória de medida de segurança ao agente.",
+      "O impedimento da configuração da infração penal."
+    ],
+    "gabarito": "D",
+    "explicacao": {
+      "texto": "...sendo esses três elementos analisados em ordem lógica e sucessiva, de modo que a ausência de qualquer um deles impede a configuração da infração penal.",
+      "exemplos": [
+        "Se falta a tipicidade, não há crime, independentemente de haver ilicitude ou culpabilidade.",
+        "Se o fato é típico e ilícito, mas falta a culpabilidade, para os tripartidos também não há crime."
+      ],
+      "dica": "Na teoria tripartite, a falta de qualquer um dos três elementos impede a configuração do crime."
+    },
+    "lote": 1
+  },
+  {
+    "id": "ope-0199",
+    "tema": "pen-019",
+    "enunciado": "O fato típico, primeiro elemento do conceito analítico de crime, consiste em:",
+    "alternativas": [
+      "Juízo de reprovabilidade da conduta em face das circunstâncias pessoais do agente.",
+      "Correspondência entre a conduta do agente e a intenção do legislador ao editar a norma penal.",
+      "Correspondência entre a conduta praticada pelo agente e o modelo de comportamento proibido descrito abstratamente na lei penal (tipo penal).",
+      "Contrariedade da conduta ao ordenamento jurídico como um todo, extrapenal inclusive."
+    ],
+    "gabarito": "C",
+    "explicacao": {
+      "texto": "O fato típico é o primeiro elemento do conceito analítico de crime e consiste na correspondência entre a conduta praticada pelo agente e o modelo de comportamento proibido descrito abstratamente na lei penal (tipo penal).",
+      "exemplos": [
+        "A conduta de subtrair coisa alheia móvel corresponde ao tipo penal do furto, descrito abstratamente no art. 155 do CP.",
+        "Se a conduta não encontra correspondência em nenhum tipo penal, não há fato típico, por mais reprovável que seja moralmente."
+      ],
+      "dica": "Fato típico = adequação da conduta concreta ao tipo penal abstrato."
+    },
+    "lote": 1
+  },
+  {
+    "id": "ope-0200",
+    "tema": "pen-019",
+    "enunciado": "Segundo a teoria finalista da ação, adotada predominantemente pelo Código Penal brasileiro após a Reforma de 1984, o fato típico é composto por quais elementos essenciais?",
+    "alternativas": [
+      "Conduta, culpabilidade, punibilidade e tipicidade material.",
+      "Conduta (dolosa ou culposa), resultado, nexo de causalidade entre conduta e resultado, e tipicidade (formal e material).",
+      "Tipicidade formal, antijuridicidade, culpabilidade e punibilidade.",
+      "Dolo, culpa, imputabilidade e potencial consciência da ilicitude."
+    ],
+    "gabarito": "B",
+    "explicacao": {
+      "texto": "Segundo a teoria finalista da ação, adotada predominantemente pelo Código Penal brasileiro após a Reforma de 1984, o fato típico é composto por quatro elementos essenciais: conduta (dolosa ou culposa), resultado, nexo de causalidade entre conduta e resultado, e tipicidade (formal e material).",
+      "exemplos": [
+        "Em um homicídio, analisam-se a conduta dolosa do agente, o resultado morte, o nexo entre a conduta e a morte, e a tipicidade da conduta frente ao art. 121 do CP.",
+        "A ausência de nexo de causalidade, por exemplo, impede a configuração do fato típico, mesmo havendo conduta e resultado."
+      ],
+      "dica": "Quatro elementos do fato típico: conduta, resultado, nexo causal e tipicidade (formal e material)."
+    },
+    "lote": 1
+  },
+  {
+    "id": "ope-0201",
+    "tema": "pen-019",
+    "enunciado": "Qual teoria da ação foi adotada predominantemente pelo Código Penal brasileiro após a Reforma de 1984?",
+    "alternativas": [
+      "A teoria causalista (naturalista) da ação.",
+      "A teoria finalista da ação.",
+      "A teoria constitucionalista do delito.",
+      "A teoria social da ação, em sua formulação originária."
+    ],
+    "gabarito": "B",
+    "explicacao": {
+      "texto": "Segundo a teoria finalista da ação, adotada predominantemente pelo Código Penal brasileiro após a Reforma de 1984, o fato típico é composto por quatro elementos essenciais...",
+      "exemplos": [
+        "A Reforma de 1984 trouxe a conduta finalista para dentro do fato típico, diferenciando dolo e culpa já nesse elemento.",
+        "Por isso, dolo e culpa são hoje analisados dentro da conduta, elemento do fato típico, e não apenas na culpabilidade."
+      ],
+      "dica": "Reforma de 1984 = adoção predominante da teoria finalista da ação."
+    },
+    "lote": 1
+  },
+  {
+    "id": "ope-0202",
+    "tema": "pen-019",
+    "enunciado": "A pegadinha mais recorrente em prova sobre os crimes de mera conduta e formais, segundo o texto, envolve o fato de que esses crimes:",
+    "alternativas": [
+      "Dispensam qualquer conduta humana, bastando o resultado para a consumação.",
+      "Prescindem do elemento resultado naturalístico para sua consumação, diferentemente dos crimes materiais, nos quais o resultado naturalístico integra o tipo e é indispensável.",
+      "Exigem resultado naturalístico para a consumação, assim como os crimes materiais.",
+      "São sempre culposos, nunca dolosos, diferentemente dos crimes materiais."
+    ],
+    "gabarito": "B",
+    "explicacao": {
+      "texto": "A pegadinha mais recorrente em prova envolve os crimes de mera conduta e os crimes formais, que prescindem do elemento resultado naturalístico para sua consumação, diferentemente dos crimes materiais, nos quais o resultado naturalístico integra o tipo e é indispensável para a consumação.",
+      "exemplos": [
+        "No crime de violação de domicílio (mera conduta), a consumação ocorre independentemente de resultado naturalístico.",
+        "No homicídio (crime material), a morte da vítima é resultado naturalístico indispensável à consumação."
+      ],
+      "dica": "Mera conduta/formal: dispensam resultado naturalístico. Material: exige resultado naturalístico."
+    },
+    "lote": 1
+  },
+  {
+    "id": "ope-0203",
+    "tema": "pen-019",
+    "enunciado": "Nos crimes materiais, segundo o texto, o resultado naturalístico:",
+    "alternativas": [
+      "Somente é exigido quando o crime for culposo, nunca quando doloso.",
+      "Integra o tipo penal e é indispensável para a consumação do crime.",
+      "É irrelevante, bastando a mera prática da conduta para a consumação.",
+      "É presumido pela lei, dispensando comprovação em concreto."
+    ],
+    "gabarito": "B",
+    "explicacao": {
+      "texto": "...diferentemente dos crimes materiais, nos quais o resultado naturalístico integra o tipo e é indispensável para a consumação.",
+      "exemplos": [
+        "No crime de dano, a efetiva destruição da coisa (resultado naturalístico) é indispensável à consumação.",
+        "Sem a produção do resultado naturalístico, o crime material fica, no máximo, na forma tentada."
+      ],
+      "dica": "Crime material: resultado naturalístico é elemento do tipo e condição de consumação."
+    },
+    "lote": 1
+  },
+  {
+    "id": "ope-0204",
+    "tema": "pen-019",
+    "enunciado": "A tipicidade, elemento do fato típico, desdobra-se em quais espécies, segundo o texto?",
+    "alternativas": [
+      "Tipicidade objetiva e tipicidade subjetiva, ambas relacionadas exclusivamente ao dolo do agente.",
+      "Tipicidade absoluta e tipicidade relativa, conforme a espécie de pena cominada.",
+      "Tipicidade formal (adequação da conduta à letra da lei) e tipicidade material (efetiva lesão ou perigo de lesão relevante ao bem jurídico).",
+      "Tipicidade direta e tipicidade por extensão, aplicável apenas ao concurso de pessoas."
+    ],
+    "gabarito": "C",
+    "explicacao": {
+      "texto": "Além disso, é importante destacar que a tipicidade se desdobra em tipicidade formal (adequação da conduta à letra da lei) e tipicidade material (efetiva lesão ou perigo de lesão relevante ao bem jurídico)...",
+      "exemplos": [
+        "A subtração de um objeto de valor ínfimo pode ter tipicidade formal (adequação ao tipo do furto), mas não tipicidade material.",
+        "A tipicidade material exige lesão ou perigo de lesão relevante ao bem jurídico tutelado, não bastando a mera subsunção formal."
+      ],
+      "dica": "Formal = letra da lei; material = lesão/perigo de lesão relevante ao bem jurídico."
+    },
+    "lote": 1
+  },
+  {
+    "id": "ope-0205",
+    "tema": "pen-019",
+    "enunciado": "A tipicidade material, segundo o texto, é a base dogmática para a aplicação de qual princípio?",
+    "alternativas": [
+      "O princípio da legalidade, que impede a criação de tipos penais por analogia.",
+      "O princípio da consunção, aplicável ao concurso aparente de normas.",
+      "O princípio da insignificância, que afasta a tipicidade material mesmo diante de perfeita tipicidade formal.",
+      "O princípio da adequação social, que exclui a tipicidade formal da conduta."
+    ],
+    "gabarito": "C",
+    "explicacao": {
+      "texto": "...sendo esta última a base dogmática para a aplicação do princípio da insignificância, que afasta a tipicidade material mesmo diante de perfeita tipicidade formal.",
+      "exemplos": [
+        "Subtração de um objeto de valor irrisório pode ter tipicidade formal perfeita, mas o princípio da insignificância afasta a tipicidade material.",
+        "Sem lesão relevante ao bem jurídico, aplica-se a insignificância, mesmo que a conduta se ajuste perfeitamente à letra do tipo penal."
+      ],
+      "dica": "Insignificância atua sobre a tipicidade material, não sobre a formal."
+    },
+    "lote": 1
+  },
+  {
+    "id": "ope-0206",
+    "tema": "pen-019",
+    "enunciado": "É possível que uma conduta apresente tipicidade formal perfeita e, ainda assim, seja considerada atípica? Segundo o texto:",
+    "alternativas": [
+      "Não, pois tipicidade formal perfeita sempre implica tipicidade material.",
+      "Sim, mas apenas nos crimes culposos, nunca nos dolosos.",
+      "Sim, quando aplicado o princípio da insignificância, que afasta a tipicidade material mesmo com tipicidade formal perfeita.",
+      "Não, pois a tipicidade material é irrelevante para a configuração do fato típico."
+    ],
+    "gabarito": "C",
+    "explicacao": {
+      "texto": "...sendo esta última a base dogmática para a aplicação do princípio da insignificância, que afasta a tipicidade material mesmo diante de perfeita tipicidade formal.",
+      "exemplos": [
+        "Mesmo com perfeita adequação formal ao tipo de furto, a insignificância do valor subtraído pode afastar a tipicidade material.",
+        "Isso demonstra que tipicidade formal e material são analisadas separadamente, podendo uma existir sem a outra."
+      ],
+      "dica": "Tipicidade formal perfeita não garante tipicidade material: o princípio da insignificância pode afastar esta última."
+    },
+    "lote": 1
+  },
+  {
+    "id": "ope-0207",
+    "tema": "pen-019",
+    "enunciado": "Quantos e quais são os elementos essenciais do fato típico segundo a teoria finalista adotada pelo Código Penal brasileiro?",
+    "alternativas": [
+      "Dois: conduta e resultado, apenas.",
+      "Cinco: conduta, resultado, nexo causal, tipicidade e punibilidade.",
+      "Quatro: conduta, resultado, nexo de causalidade e tipicidade.",
+      "Três: conduta, resultado e culpabilidade."
+    ],
+    "gabarito": "C",
+    "explicacao": {
+      "texto": "...o fato típico é composto por quatro elementos essenciais: conduta (dolosa ou culposa), resultado, nexo de causalidade entre conduta e resultado, e tipicidade (formal e material).",
+      "exemplos": [
+        "Para configurar o fato típico de um crime material, é preciso verificar conduta, resultado, nexo causal e tipicidade, nessa ordem lógica.",
+        "A ausência de qualquer um desses quatro elementos afasta o fato típico."
+      ],
+      "dica": "Decore: são quatro elementos do fato típico (conduta, resultado, nexo causal, tipicidade), não três ou cinco."
+    },
+    "lote": 1
+  },
+  {
+    "id": "ope-0208",
+    "tema": "pen-019",
+    "enunciado": "A diferenciação entre crimes de mera conduta/formais e crimes materiais, apontada no texto como a principal pegadinha de prova, está relacionada a qual elemento do fato típico?",
+    "alternativas": [
+      "A culpabilidade do agente.",
+      "A tipicidade formal, exclusivamente.",
+      "O nexo de causalidade, isoladamente considerado.",
+      "O resultado naturalístico."
+    ],
+    "gabarito": "D",
+    "explicacao": {
+      "texto": "A pegadinha mais recorrente em prova envolve os crimes de mera conduta e os crimes formais, que prescindem do elemento resultado naturalístico para sua consumação, diferentemente dos crimes materiais, nos quais o resultado naturalístico integra o tipo e é indispensável para a consumação.",
+      "exemplos": [
+        "Crimes formais e de mera conduta dispensam o resultado naturalístico.",
+        "Crimes materiais exigem o resultado naturalístico como elemento indispensável à consumação."
+      ],
+      "dica": "A distinção-chave entre essas espécies de crime está na exigência (ou não) do resultado naturalístico."
+    },
+    "lote": 1
+  },
+  {
+    "id": "ope-0209",
+    "tema": "pen-020",
+    "enunciado": "A conduta, primeiro elemento do fato típico, é definida no texto como:",
+    "alternativas": [
+      "Qualquer movimento corpóreo humano, independentemente de voluntariedade ou finalidade.",
+      "Ação ou omissão humana, voluntária e consciente, dirigida a uma finalidade, conforme a teoria finalista.",
+      "Omissão de dever jurídico, exclusivamente, não abrangendo condutas comissivas.",
+      "Resultado jurídico decorrente de fato natural, sem participação humana direta."
+    ],
+    "gabarito": "B",
+    "explicacao": {
+      "texto": "A conduta, primeiro elemento do fato típico, é a ação ou omissão humana, voluntária e consciente, dirigida a uma finalidade, conforme a teoria finalista consagrada pelo Código Penal brasileiro.",
+      "exemplos": [
+        "Um ato reflexo, sem voluntariedade, não configura conduta penalmente relevante.",
+        "Já a ação de desferir um golpe contra a vítima, voluntária e dirigida a um fim, caracteriza conduta."
+      ],
+      "dica": "Conduta = ação ou omissão humana + voluntária + consciente + finalística."
+    },
+    "lote": 1
+  },
+  {
+    "id": "ope-0210",
+    "tema": "pen-020",
+    "enunciado": "Segundo o texto, o resultado naturalístico é exigido:",
+    "alternativas": [
+      "Apenas nos crimes materiais, sendo perceptível no plano físico.",
+      "Nunca é exigido pelo ordenamento penal brasileiro.",
+      "Somente nos crimes omissivos próprios.",
+      "Em todo e qualquer crime, inclusive nos de mera conduta."
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "O resultado, por sua vez, é a modificação do mundo exterior provocada pela conduta, podendo ser naturalístico (quando perceptível no plano físico, exigido apenas nos crimes materiais) ou jurídico/normativo (lesão ou perigo de lesão ao bem jurídico tutelado, presente em todo crime, inclusive nos de mera conduta).",
+      "exemplos": [
+        "No homicídio, crime material, o resultado naturalístico (morte) é exigido para a consumação.",
+        "Na violação de domicílio, crime de mera conduta, não há resultado naturalístico, mas há resultado jurídico (lesão ao bem jurídico inviolabilidade do domicílio)."
+      ],
+      "dica": "Resultado naturalístico: só em crimes materiais. Resultado jurídico/normativo: em todo crime."
+    },
+    "lote": 1
+  },
+  {
+    "id": "ope-0211",
+    "tema": "pen-020",
+    "enunciado": "O resultado jurídico ou normativo, mencionado no texto, consiste em:",
+    "alternativas": [
+      "Lesão ou perigo de lesão ao bem jurídico tutelado, presente em todo crime, inclusive nos de mera conduta.",
+      "Efeito automático da sentença penal condenatória sobre o patrimônio do agente.",
+      "Modificação perceptível apenas no plano físico, exigida somente nos crimes materiais.",
+      "Consequência extrapenal da condenação, como a perda de cargo público."
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "...ou jurídico/normativo (lesão ou perigo de lesão ao bem jurídico tutelado, presente em todo crime, inclusive nos de mera conduta).",
+      "exemplos": [
+        "Mesmo em crimes de mera conduta, há lesão ou perigo de lesão ao bem jurídico tutelado, caracterizando o resultado jurídico.",
+        "No porte ilegal de arma (crime de perigo abstrato), o resultado jurídico está no perigo gerado ao bem jurídico segurança pública."
+      ],
+      "dica": "Resultado jurídico/normativo está presente em todo crime, diferente do naturalístico, restrito aos materiais."
+    },
+    "lote": 1
+  },
+  {
+    "id": "ope-0212",
+    "tema": "pen-020",
+    "enunciado": "O nexo causal, disciplinado pelo art. 13 do Código Penal, adota qual teoria segundo o texto?",
+    "alternativas": [
+      "A teoria da relevância causal, distinta da equivalência dos antecedentes.",
+      "A teoria da causalidade adequada, em sua formulação pura.",
+      "A teoria da equivalência dos antecedentes causais (conditio sine qua non).",
+      "A teoria da imputação objetiva, com exclusão da conditio sine qua non."
+    ],
+    "gabarito": "C",
+    "explicacao": {
+      "texto": "O nexo causal, disciplinado pelo art. 13 do Código Penal, é o liame que une a conduta ao resultado, adotando o Código a teoria da equivalência dos antecedentes causais (conditio sine qua non), segundo a qual causa é toda ação ou omissão sem a qual o resultado não teria ocorrido.",
+      "exemplos": [
+        "Se, eliminando mentalmente a conduta do agente, o resultado não ocorreria, há nexo causal pela teoria da equivalência dos antecedentes.",
+        "Essa teoria amplia bastante o rol de causas, exigindo depois outros critérios (como o dolo e a culpa) para limitar a responsabilidade penal."
+      ],
+      "dica": "Nexo causal do art. 13 = teoria da equivalência dos antecedentes causais (conditio sine qua non)."
+    },
+    "lote": 1
+  },
+  {
+    "id": "ope-0213",
+    "tema": "pen-020",
+    "enunciado": "Pela teoria da conditio sine qua non, adotada pelo art. 13 do CP, considera-se causa:",
+    "alternativas": [
+      "Exclusivamente fatos naturais, excluindo-se condutas humanas do nexo causal.",
+      "Somente a conduta dolosa, excluindo-se condutas culposas do nexo causal.",
+      "Apenas a ação ou omissão imediatamente anterior ao resultado.",
+      "Toda ação ou omissão sem a qual o resultado não teria ocorrido."
+    ],
+    "gabarito": "D",
+    "explicacao": {
+      "texto": "...adotando o Código a teoria da equivalência dos antecedentes causais (conditio sine qua non), segundo a qual causa é toda ação ou omissão sem a qual o resultado não teria ocorrido.",
+      "exemplos": [
+        "Tanto quem vende a arma quanto quem efetua o disparo podem, em tese, ser considerados causas do resultado morte, pela equivalência dos antecedentes.",
+        "Esse amplo alcance da teoria é depois temperado por outros elementos do tipo, como o dolo e a previsibilidade."
+      ],
+      "dica": "Conditio sine qua non: elimine mentalmente a conduta; se o resultado desaparece, há nexo causal."
+    },
+    "lote": 1
+  },
+  {
+    "id": "ope-0214",
+    "tema": "pen-020",
+    "enunciado": "Sobre a causa absolutamente independente, segundo a pegadinha clássica de prova indicada no texto:",
+    "alternativas": [
+      "É irrelevante para fins de imputação penal, pois já está abrangida pela conditio sine qua non.",
+      "Só rompe o nexo causal quando for superveniente, nunca quando preexistente ou concomitante.",
+      "Por si só produz o resultado, rompendo o nexo causal em qualquer de suas modalidades, de modo que exclui a imputação do resultado ao agente, que responde apenas pelos atos já praticados.",
+      "Não rompe o nexo causal em nenhuma hipótese, respondendo o agente sempre pelo resultado final."
+    ],
+    "gabarito": "C",
+    "explicacao": {
+      "texto": "...a causa absolutamente independente (que por si só produz o resultado, rompendo o nexo causal em qualquer de suas modalidades) exclui a imputação do resultado ao agente, que responde apenas pelos atos já praticados.",
+      "exemplos": [
+        "Vítima baleada que morre, antes, por envenenamento de terceiro totalmente alheio ao agente: causa absolutamente independente.",
+        "O atirador responde apenas pela tentativa de homicídio (atos praticados), não pelo resultado morte, pois a causa absolutamente independente rompeu o nexo."
+      ],
+      "dica": "Causa absolutamente independente sempre rompe o nexo causal, em qualquer modalidade (preexistente, concomitante ou superveniente)."
+    },
+    "lote": 1
+  },
+  {
+    "id": "ope-0215",
+    "tema": "pen-020",
+    "enunciado": "A causa relativamente independente superveniente que, por si só, produz o resultado, nos termos do art. 13, § 1º, do CP:",
+    "alternativas": [
+      "Não exclui a imputação do resultado, respondendo o agente pelo resultado final independentemente da causa superveniente.",
+      "Aplica-se exclusivamente às causas preexistentes, nunca às supervenientes.",
+      "Exclui a imputação do resultado ao agente, que responde apenas pelos atos anteriormente praticados.",
+      "Só é relevante nos crimes culposos, sendo irrelevante nos crimes dolosos."
+    ],
+    "gabarito": "C",
+    "explicacao": {
+      "texto": "...já a causa relativamente independente superveniente que, por si só, produz o resultado, também exclui a imputação deste ao agente, nos termos do art. 13, § 1º, do CP, respondendo o agente apenas pelos atos anteriormente praticados.",
+      "exemplos": [
+        "Vítima baleada que, durante o transporte à ambulância, morre em decorrência de acidente de trânsito: causa superveniente relativamente independente que, por si só, produziu o resultado.",
+        "O agente responde apenas pela tentativa de homicídio, e não pelo homicídio consumado, nesse caso."
+      ],
+      "dica": "Superveniente relativamente independente que por si só produz o resultado também rompe o nexo (art. 13, §1º)."
+    },
+    "lote": 1
+  },
+  {
+    "id": "ope-0216",
+    "tema": "pen-020",
+    "enunciado": "Segundo o texto, as causas relativamente independentes que NÃO rompem o nexo causal (preexistentes, concomitantes ou supervenientes que não produzem por si só o resultado):",
+    "alternativas": [
+      "Transformam automaticamente o crime doloso em crime culposo.",
+      "Sempre excluem a imputação do resultado ao agente, tal como as causas absolutamente independentes.",
+      "Não excluem a imputação, aplicando-se a teoria da conditio sine qua non em sua plenitude.",
+      "Só são relevantes quando o agente agir com dolo eventual."
+    ],
+    "gabarito": "C",
+    "explicacao": {
+      "texto": "...ao passo que as causas relativamente independentes que não rompem o nexo (preexistentes, concomitantes ou supervenientes que não produzem por si só o resultado) não excluem a imputação, aplicando-se a teoria da conditio sine qua non em sua plenitude.",
+      "exemplos": [
+        "Vítima hemofílica (causa preexistente) que morre por sangramento mais intenso em razão do ferimento: não rompe o nexo, agente responde pelo resultado.",
+        "Infecção hospitalar decorrente do ferimento (causa concomitante/superveniente que não produz por si só o resultado): não rompe o nexo causal."
+      ],
+      "dica": "Se a causa relativamente independente NÃO produz por si só o resultado, o nexo não se rompe: aplica-se a conditio sine qua non integralmente."
+    },
+    "lote": 1
+  },
+  {
+    "id": "ope-0217",
+    "tema": "pen-020",
+    "enunciado": "Quanto à classificação das concausas quanto ao momento em que ocorrem, o texto menciona que podem ser:",
+    "alternativas": [
+      "Apenas preexistentes ou supervenientes, não havendo concausas concomitantes.",
+      "Apenas concomitantes, pois as demais não têm relevância jurídico-penal.",
+      "Preexistentes, concomitantes ou supervenientes.",
+      "Dolosas, culposas ou preterdolosas."
+    ],
+    "gabarito": "C",
+    "explicacao": {
+      "texto": "...ao passo que as causas relativamente independentes que não rompem o nexo (preexistentes, concomitantes ou supervenientes que não produzem por si só o resultado) não excluem a imputação...",
+      "exemplos": [
+        "Concausa preexistente: já existia antes da conduta do agente (ex.: doença prévia da vítima).",
+        "Concausa superveniente: surge depois da conduta do agente (ex.: acidente durante o transporte da vítima ferida)."
+      ],
+      "dica": "Concausas, quanto ao tempo: preexistentes, concomitantes e supervenientes."
+    },
+    "lote": 1
+  },
+  {
+    "id": "ope-0218",
+    "tema": "pen-020",
+    "enunciado": "O que diferencia a causa absolutamente independente da causa relativamente independente, segundo a lógica exposta no texto?",
+    "alternativas": [
+      "A causa relativamente independente é sempre dolosa, enquanto a absolutamente independente é sempre culposa.",
+      "A causa absolutamente independente não guarda qualquer relação com a conduta do agente, enquanto a relativamente independente tem origem de algum modo ligada a essa conduta.",
+      "Não há diferença relevante entre as duas espécies para fins de imputação do resultado.",
+      "A causa absolutamente independente sempre decorre da conduta do agente, enquanto a relativamente independente jamais decorre dela."
+    ],
+    "gabarito": "B",
+    "explicacao": {
+      "texto": "A pegadinha clássica de prova envolve as concausas: a causa absolutamente independente (...) exclui a imputação do resultado ao agente (...); já a causa relativamente independente superveniente que, por si só, produz o resultado, também exclui a imputação deste ao agente, nos termos do art. 13, § 1º, do CP.",
+      "exemplos": [
+        "Causa absolutamente independente: origem totalmente alheia à conduta do agente (ex.: raio atinge a vítima já baleada).",
+        "Causa relativamente independente: tem alguma relação com a conduta anterior do agente, mas pode ou não romper o nexo, conforme produza ou não, por si só, o resultado."
+      ],
+      "dica": "Absoluta = nenhuma relação com a conduta do agente; relativa = origem de algum modo ligada à conduta anterior."
+    },
+    "lote": 1
+  },
+  {
+    "id": "ope-0219",
+    "tema": "pen-021",
+    "enunciado": "Os crimes omissivos impróprios, comissivos por omissão ou impuros, estão previstos em qual dispositivo do Código Penal?",
+    "alternativas": [
+      "Art. 13, § 1º, do Código Penal.",
+      "Art. 135 do Código Penal.",
+      "Art. 18, parágrafo único, do Código Penal.",
+      "Art. 13, § 2º, do Código Penal."
+    ],
+    "gabarito": "D",
+    "explicacao": {
+      "texto": "A relevância penal da omissão é tratada no art. 13, § 2º, do Código Penal, que trata dos chamados crimes omissivos impróprios, comissivos por omissão ou impuros...",
+      "exemplos": [
+        "A mãe que, podendo evitar a morte do filho (posição de garante), se omite dolosamente, responde pelo resultado morte com base no art. 13, § 2º.",
+        "O salva-vidas que, em serviço, deixa de socorrer o banhista em perigo também pode responder pelo resultado, na condição de garantidor."
+      ],
+      "dica": "Omissivo impróprio = art. 13, §2º, CP. Não confundir com art. 13, §1º (concausas supervenientes)."
+    },
+    "lote": 1
+  },
+  {
+    "id": "ope-0220",
+    "tema": "pen-021",
+    "enunciado": "Nos crimes omissivos impróprios, o agente que tem o dever jurídico de agir para evitar o resultado e se omite:",
+    "alternativas": [
+      "Não responde por crime algum, salvo se houver previsão típica expressa da omissão.",
+      "Responde apenas por crime de omissão de socorro, independentemente do resultado.",
+      "Responde apenas por contravenção penal, nunca por crime.",
+      "Responde como se tivesse causado o resultado mediante ação."
+    ],
+    "gabarito": "D",
+    "explicacao": {
+      "texto": "...nos quais o agente, tendo o dever jurídico de agir para evitar o resultado, se omite e por essa omissão responde como se tivesse causado o resultado mediante ação.",
+      "exemplos": [
+        "O garantidor que se omite diante do perigo de morte da vítima pode responder por homicídio, como se tivesse agido comissivamente.",
+        "A omissão do garantidor é equiparada, para fins de responsabilização, à causação ativa do resultado."
+      ],
+      "dica": "No omissivo impróprio, a omissão do garantidor equivale, juridicamente, à causação do resultado por ação."
+    },
+    "lote": 1
+  },
+  {
+    "id": "ope-0221",
+    "tema": "pen-021",
+    "enunciado": "O dever de agir do garantidor, segundo o texto, surge em quantas hipóteses, e quais são elas?",
+    "alternativas": [
+      "Quatro hipóteses, incluindo o parentesco por afinidade como critério autônomo.",
+      "Apenas uma hipótese: a imposição legal do dever de cuidado, proteção ou vigilância.",
+      "Duas hipóteses: previsão legal expressa e assunção voluntária de responsabilidade, não havendo hipótese de ingerência.",
+      "Três hipóteses taxativas: quando a lei impõe o dever de cuidado, proteção ou vigilância; quando o agente assumiu a responsabilidade de impedir o resultado; ou quando criou o risco da ocorrência do resultado com seu comportamento anterior (ingerência)."
+    ],
+    "gabarito": "D",
+    "explicacao": {
+      "texto": "Esse dever de agir, conhecido como posição de garantidor ou garante, surge em três hipóteses taxativas: quando a lei impõe o dever de cuidado, proteção ou vigilância, quando o agente de outra forma assumiu a responsabilidade de impedir o resultado, ou quando, com seu comportamento anterior, o agente criou o risco da ocorrência do resultado (ingerência).",
+      "exemplos": [
+        "Os pais têm dever legal de cuidado em relação aos filhos menores (primeira hipótese).",
+        "Quem conduz um grupo em uma trilha perigosa e assume a responsabilidade por sua segurança enquadra-se na segunda hipótese; quem cria o perigo com conduta anterior (ingerência) se enquadra na terceira."
+      ],
+      "dica": "As três fontes da posição de garante: lei, assunção voluntária e ingerência (criação do risco)."
+    },
+    "lote": 1
+  },
+  {
+    "id": "ope-0222",
+    "tema": "pen-021",
+    "enunciado": "A hipótese em que o agente, com seu comportamento anterior, cria o risco da ocorrência do resultado é conhecida, segundo o texto, como:",
+    "alternativas": [
+      "Conditio sine qua non.",
+      "Posição de garante originária.",
+      "Ingerência.",
+      "Adequação social."
+    ],
+    "gabarito": "C",
+    "explicacao": {
+      "texto": "...ou quando, com seu comportamento anterior, o agente criou o risco da ocorrência do resultado (ingerência).",
+      "exemplos": [
+        "Quem, por brincadeira, empurra outrem para uma piscina funda e depois se omite em socorrê-lo, criou o risco por comportamento anterior (ingerência).",
+        "A ingerência gera o dever de agir justamente porque o próprio agente deu causa à situação de perigo."
+      ],
+      "dica": "Ingerência = criação do risco pelo próprio comportamento anterior do agente."
+    },
+    "lote": 1
+  },
+  {
+    "id": "ope-0223",
+    "tema": "pen-021",
+    "enunciado": "O crime de omissão de socorro, previsto no art. 135 do CP e citado no texto como exemplo, é classificado como:",
+    "alternativas": [
+      "Crime omissivo impróprio, que exige a posição de garantidor para sua configuração.",
+      "Crime comissivo por omissão, equiparado à ação para fins de imputação de resultado.",
+      "Crime material, que exige resultado naturalístico para sua consumação.",
+      "Crime omissivo próprio ou puro, que se consuma com a simples abstenção de ajuda, independentemente de resultado naturalístico e sem exigência da posição de garantidor."
+    ],
+    "gabarito": "D",
+    "explicacao": {
+      "texto": "...como o crime de omissão de socorro do art. 135 do CP, que se consuma com a simples abstenção de ajuda, independentemente de qualquer resultado naturalístico e sem exigência da posição de garantidor.",
+      "exemplos": [
+        "Qualquer pessoa, garantidora ou não, que deixa de prestar socorro a quem está em perigo, pode responder por omissão de socorro.",
+        "Não se exige que a vítima efetivamente sofra dano para a consumação do crime de omissão de socorro; basta a abstenção da ajuda devida."
+      ],
+      "dica": "Art. 135 CP = omissivo próprio/puro: não exige garante nem resultado naturalístico."
+    },
+    "lote": 1
+  },
+  {
+    "id": "ope-0224",
+    "tema": "pen-021",
+    "enunciado": "Diferentemente dos crimes omissivos próprios, nos omissivos impróprios o resultado é imputado ao garantidor:",
+    "alternativas": [
+      "Apenas quando o agente for funcionário público no exercício de suas funções.",
+      "Por presunção absoluta de causalidade, dispensando qualquer análise do dever jurídico de agir.",
+      "Independentemente de o agente ostentar qualquer posição de garantia, bastando a mera omissão.",
+      "Por força da norma de extensão do art. 13, § 2º, exigindo-se que o agente efetivamente ostente uma das três posições de garantia legalmente previstas."
+    ],
+    "gabarito": "D",
+    "explicacao": {
+      "texto": "Nos omissivos impróprios, por outro lado, o resultado é imputado ao garantidor por força da norma de extensão do art. 13, § 2º, exigindo-se, para a responsabilização, que o agente efetivamente ostente uma das três posições de garantia legalmente previstas, sob pena de responsabilidade penal objetiva vedada pelo ordenamento.",
+      "exemplos": [
+        "Um vizinho qualquer, sem posição de garante, que se omite diante do afogamento de uma criança desconhecida, não responde pelo resultado morte como se tivesse causado.",
+        "Já o salva-vidas em serviço, garantidor por lei, pode responder pelo resultado, se comprovada sua omissão e capacidade de agir."
+      ],
+      "dica": "Sem posição de garante comprovada, não há imputação do resultado ao omitente: evita-se responsabilidade penal objetiva."
+    },
+    "lote": 1
+  },
+  {
+    "id": "ope-0225",
+    "tema": "pen-021",
+    "enunciado": "Caso o resultado seja imputado a quem não ostenta qualquer das três posições de garantia legalmente previstas, haveria, segundo o texto, violação a qual princípio?",
+    "alternativas": [
+      "Princípio da insignificância.",
+      "Princípio da consunção.",
+      "Princípio da especialidade.",
+      "Vedação à responsabilidade penal objetiva."
+    ],
+    "gabarito": "D",
+    "explicacao": {
+      "texto": "...exigindo-se, para a responsabilização, que o agente efetivamente ostente uma das três posições de garantia legalmente previstas, sob pena de responsabilidade penal objetiva vedada pelo ordenamento.",
+      "exemplos": [
+        "Imputar o resultado a quem simplesmente presenciou o fato, sem posição de garante, seria responsabilizar objetivamente alguém sem nexo normativo suficiente.",
+        "Por isso, a lei exige a efetiva comprovação da posição de garantidor antes de equiparar a omissão à causação do resultado."
+      ],
+      "dica": "A exigência da posição de garante serve justamente para afastar a responsabilidade penal objetiva."
+    },
+    "lote": 1
+  },
+  {
+    "id": "ope-0226",
+    "tema": "pen-021",
+    "enunciado": "O crime de omissão de socorro se consuma:",
+    "alternativas": [
+      "Somente se a vítima vier a falecer em razão da falta de socorro.",
+      "Com a simples abstenção de ajuda, independentemente de qualquer resultado naturalístico.",
+      "Somente se o agente ostentar posição de garantidor em relação à vítima.",
+      "Apenas quando praticado por agente público no exercício da função."
+    ],
+    "gabarito": "B",
+    "explicacao": {
+      "texto": "...como o crime de omissão de socorro do art. 135 do CP, que se consuma com a simples abstenção de ajuda, independentemente de qualquer resultado naturalístico e sem exigência da posição de garantidor.",
+      "exemplos": [
+        "Basta que alguém, podendo fazê-lo sem risco pessoal, deixe de prestar socorro a quem está em perigo, para se consumar o crime.",
+        "Ainda que a vítima seja socorrida por terceiro logo em seguida, a omissão de socorro já se consumou com a abstenção do agente."
+      ],
+      "dica": "Omissão de socorro: crime de mera conduta omissiva, consuma-se com a simples abstenção."
+    },
+    "lote": 1
+  },
+  {
+    "id": "ope-0227",
+    "tema": "pen-021",
+    "enunciado": "É correto afirmar, a partir do texto, que:",
+    "alternativas": [
+      "Nos crimes omissivos próprios, exige-se sempre a posição de garantidor, ao contrário dos impróprios.",
+      "Não há distinção relevante entre crimes omissivos próprios e impróprios para fins de imputação do resultado.",
+      "Nos crimes omissivos próprios, a conduta omissiva já está prevista expressamente no tipo penal, ao passo que nos impróprios o resultado é imputado por força de norma de extensão.",
+      "Os crimes omissivos impróprios dispensam qualquer previsão legal, bastando o dever moral de agir."
+    ],
+    "gabarito": "C",
+    "explicacao": {
+      "texto": "É essencial não confundir os crimes omissivos impróprios com os crimes omissivos próprios ou puros, nos quais a própria conduta omissiva já está prevista expressamente no tipo penal... Nos omissivos impróprios, por outro lado, o resultado é imputado ao garantidor por força da norma de extensão do art. 13, § 2º...",
+      "exemplos": [
+        "Omissivo próprio: a lei já descreve a omissão como núcleo do tipo (ex.: art. 135, omissão de socorro).",
+        "Omissivo impróprio: a omissão é equiparada à ação por norma de extensão (art. 13, §2º), exigindo posição de garante."
+      ],
+      "dica": "Próprio = conduta omissiva já no tipo; impróprio = equiparação via norma de extensão + posição de garante."
+    },
+    "lote": 1
+  },
+  {
+    "id": "ope-0228",
+    "tema": "pen-021",
+    "enunciado": "Nos crimes omissivos impróprios, a omissão do garantidor é equiparada, para fins de responsabilização, a qual conduta?",
+    "alternativas": [
+      "A nenhuma conduta, pois a omissão impura é sempre impunível.",
+      "À mera contravenção penal, independentemente do resultado.",
+      "Ao crime de omissão de socorro do art. 135 do CP, em todas as hipóteses.",
+      "À causação do resultado mediante ação."
+    ],
+    "gabarito": "D",
+    "explicacao": {
+      "texto": "...o agente, tendo o dever jurídico de agir para evitar o resultado, se omite e por essa omissão responde como se tivesse causado o resultado mediante ação.",
+      "exemplos": [
+        "O garantidor que se omite diante da possibilidade de evitar a morte da vítima responde como se a tivesse causado por ação.",
+        "Essa equiparação depende da comprovação de que o agente ostentava uma das três posições de garantia legalmente previstas."
+      ],
+      "dica": "No omissivo impróprio, a omissão do garante é juridicamente equiparada à ação causadora do resultado."
+    },
+    "lote": 1
+  },
+  {
+    "id": "ope-0229",
+    "tema": "pen-022",
+    "enunciado": "A causa superveniente relativamente independente que, por si só, produz o resultado é tratada em qual dispositivo e constitui exceção a qual teoria?",
+    "alternativas": [
+      "Art. 135 do CP, constituindo exceção à teoria da imputação objetiva.",
+      "Art. 13, § 1º, do CP, constituindo exceção à teoria da equivalência dos antecedentes causais (conditio sine qua non).",
+      "Art. 13, § 2º, do CP, constituindo exceção à teoria finalista da ação.",
+      "Art. 18, I, do CP, constituindo exceção à teoria do assentimento."
+    ],
+    "gabarito": "B",
+    "explicacao": {
+      "texto": "A causa superveniente relativamente independente que, por si só, produz o resultado é tratada no art. 13, § 1º, do Código Penal e constitui exceção à teoria da equivalência dos antecedentes causais (conditio sine qua non).",
+      "exemplos": [
+        "Em regra, a conditio sine qua non amplia o nexo causal; o art. 13, §1º, cria uma exceção que rompe esse nexo em hipótese específica.",
+        "Trata-se de uma das poucas hipóteses em que o Código Penal limita expressamente a teoria da equivalência dos antecedentes."
+      ],
+      "dica": "Art. 13, §1º é exceção pontual à regra geral da conditio sine qua non."
+    },
+    "lote": 1
+  },
+  {
+    "id": "ope-0230",
+    "tema": "pen-022",
+    "enunciado": "Por que a causa superveniente mencionada no art. 13, § 1º, do CP é chamada de 'relativamente', e não 'absolutamente', independente?",
+    "alternativas": [
+      "Porque depende de decisão judicial para ser classificada como relativa em cada caso concreto.",
+      "Porque não guarda nenhuma relação com a conduta anterior do agente, sendo totalmente estranha a ela.",
+      "Porque somente se aplica a crimes culposos, nunca a crimes dolosos.",
+      "Porque, embora tenha origem relacionada à conduta anterior do agente, ela rompe o nexo causal por ser, isoladamente considerada, suficiente para produzir o resultado."
+    ],
+    "gabarito": "D",
+    "explicacao": {
+      "texto": "Nessa hipótese, embora a causa superveniente tenha origem relacionada à conduta anterior do agente (daí ser relativamente, e não absolutamente, independente), ela rompe o nexo causal porque, isoladamente considerada, seria suficiente para produzir o resultado.",
+      "exemplos": [
+        "O acidente da ambulância que transporta a vítima baleada tem relação com a conduta do agente (o disparo), mas é causa que, isoladamente, já produziria a morte.",
+        "Por isso, apesar de 'relativamente' independente, ela rompe o nexo causal, tal como ocorre com as causas absolutamente independentes."
+      ],
+      "dica": "'Relativamente' = tem origem ligada à conduta anterior; mesmo assim rompe o nexo por ser, isoladamente, suficiente para o resultado."
+    },
+    "lote": 1
+  },
+  {
+    "id": "ope-0231",
+    "tema": "pen-022",
+    "enunciado": "Qual a consequência, para o agente, do reconhecimento de causa superveniente relativamente independente que, por si só, produz o resultado?",
+    "alternativas": [
+      "O agente responde integralmente pelo resultado final, como se a causa superveniente não existisse.",
+      "O agente responde pelo resultado final, mas com pena reduzida pela metade.",
+      "O agente fica isento de qualquer responsabilidade penal, inclusive pelos atos já praticados.",
+      "O agente responde apenas pelos atos até então praticados, e não pelo resultado final."
+    ],
+    "gabarito": "D",
+    "explicacao": {
+      "texto": "...de modo que o agente responde apenas pelos atos até então praticados, e não pelo resultado final.",
+      "exemplos": [
+        "No exemplo da ambulância que sofre acidente, o atirador responde apenas pela tentativa de homicídio, não pelo homicídio consumado.",
+        "Os atos já praticados (o disparo e seus efeitos até o momento da causa superveniente) é que fundamentam a responsabilização."
+      ],
+      "dica": "Rompido o nexo, responde-se apenas pelos atos praticados até ali, nunca pelo resultado final."
+    },
+    "lote": 1
+  },
+  {
+    "id": "ope-0232",
+    "tema": "pen-022",
+    "enunciado": "O exemplo clássico mencionado no texto, amplamente repetido em provas, é o da vítima baleada que:",
+    "alternativas": [
+      "Se recusa a receber tratamento médico e, por isso, falece, isentando o autor do disparo de qualquer responsabilidade.",
+      "Falece em razão de infecção hospitalar decorrente do próprio ferimento, hipótese em que o autor do disparo responde por homicídio consumado.",
+      "Durante o transporte à ambulância, vem a falecer em decorrência de acidente de trânsito ou desabamento do teto do hospital, hipótese em que o autor do disparo responde apenas por tentativa de homicídio.",
+      "Falece em razão de complicação típica do tratamento do ferimento, hipótese em que se rompe o nexo causal."
+    ],
+    "gabarito": "C",
+    "explicacao": {
+      "texto": "O exemplo clássico, amplamente repetido em provas, é o da vítima baleada que, durante o transporte à ambulância, vem a falecer em decorrência de acidente de trânsito ou desabamento do teto do hospital: nesse caso, a morte decorreu de causa superveniente relativamente independente que, por si só, produziu o resultado, de modo que o autor do disparo responde apenas por tentativa de homicídio, e não pelo homicídio consumado.",
+      "exemplos": [
+        "Acidente de trânsito durante o transporte da vítima: causa superveniente que, isoladamente, já produziria a morte.",
+        "Desabamento do teto do hospital sobre a vítima: mesma lógica, rompe o nexo causal entre o disparo e a morte."
+      ],
+      "dica": "O exemplo do acidente/desabamento durante o transporte é o caso-escola da causa superveniente que rompe o nexo."
+    },
+    "lote": 1
+  },
+  {
+    "id": "ope-0233",
+    "tema": "pen-022",
+    "enunciado": "No exemplo da vítima baleada que morre em acidente de trânsito durante o transporte à ambulância, por qual crime responde o autor do disparo?",
+    "alternativas": [
+      "Por tentativa de homicídio, e não por homicídio consumado.",
+      "Por homicídio consumado, pois o nexo causal não se rompe nessa hipótese.",
+      "Por nenhum crime, pois a causa superveniente exclui toda e qualquer responsabilidade penal.",
+      "Por homicídio culposo, independentemente do dolo inicial do disparo."
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "...de modo que o autor do disparo responde apenas por tentativa de homicídio, e não pelo homicídio consumado.",
+      "exemplos": [
+        "O disparo, por si, não causou a morte; quem causou foi o acidente de trânsito, causa superveniente que, isoladamente, produziu o resultado.",
+        "Por isso, o autor do disparo só responde pelos atos praticados até ali: a tentativa de homicídio."
+      ],
+      "dica": "Rompido o nexo pela causa superveniente, a resposta penal recua para a tentativa."
+    },
+    "lote": 1
+  },
+  {
+    "id": "ope-0234",
+    "tema": "pen-022",
+    "enunciado": "Segundo o texto, qual é a 'pegadinha' que não se pode confundir com a hipótese da causa superveniente que, por si só, produz o resultado?",
+    "alternativas": [
+      "A hipótese de erro de tipo, que afasta o dolo, mas não o nexo causal.",
+      "A causa superveniente que não produz, por si só, o resultado, como a infecção hospitalar decorrente do ferimento ou a complicação médica típica do tratamento, casos em que o nexo causal não se rompe.",
+      "A hipótese de legítima defesa putativa, que é totalmente estranha ao nexo causal.",
+      "A causa absolutamente independente, que jamais guarda relação com a conduta do agente."
+    ],
+    "gabarito": "B",
+    "explicacao": {
+      "texto": "A pegadinha está em não confundir essa hipótese com a causa superveniente que não produz, por si só, o resultado, como a infecção hospitalar decorrente do ferimento ou a complicação médica típica do tratamento do ferimento, casos em que o nexo causal não se rompe e o agente responde pelo resultado morte, por se tratar de desdobramento causal normal da conduta inicial.",
+      "exemplos": [
+        "Vítima baleada que morre de infecção hospitalar decorrente do próprio ferimento: nexo causal não se rompe.",
+        "Vítima que morre de complicação típica do tratamento do ferimento (ex.: reação a anestesia relacionada ao procedimento cirúrgico decorrente do tiro): também não rompe o nexo."
+      ],
+      "dica": "Infecção hospitalar e complicação típica do tratamento NÃO rompem o nexo: são desdobramento causal normal."
+    },
+    "lote": 1
+  },
+  {
+    "id": "ope-0235",
+    "tema": "pen-022",
+    "enunciado": "No caso de a vítima baleada falecer em razão de infecção hospitalar decorrente do próprio ferimento, o agente responde:",
+    "alternativas": [
+      "Apenas por tentativa de homicídio, pois o nexo causal se rompe nessa hipótese.",
+      "Por lesão corporal seguida de morte, afastando-se o dolo de matar.",
+      "Por nenhum crime, pois a infecção é sempre considerada causa absolutamente independente.",
+      "Pelo resultado morte, por se tratar de desdobramento causal normal da conduta inicial."
+    ],
+    "gabarito": "D",
+    "explicacao": {
+      "texto": "...casos em que o nexo causal não se rompe e o agente responde pelo resultado morte, por se tratar de desdobramento causal normal da conduta inicial.",
+      "exemplos": [
+        "A infecção hospitalar é consequência previsível e comum de um ferimento grave, não rompendo o nexo com a conduta inicial.",
+        "Assim, diferentemente do acidente de trânsito durante o transporte, a infecção hospitalar mantém a responsabilidade do agente pelo resultado morte."
+      ],
+      "dica": "Infecção hospitalar decorrente do ferimento = desdobramento causal normal; agente responde pelo resultado morte."
+    },
+    "lote": 1
+  },
+  {
+    "id": "ope-0236",
+    "tema": "pen-022",
+    "enunciado": "O que diferencia, na prática, a causa superveniente que rompe o nexo causal (art. 13, §1º) da causa superveniente que não o rompe, segundo o texto?",
+    "alternativas": [
+      "A primeira produz, por si só, o resultado (ex.: acidente de trânsito, desabamento), enquanto a segunda é desdobramento causal normal da conduta inicial (ex.: infecção hospitalar, complicação típica do tratamento).",
+      "A primeira ocorre antes da conduta do agente, e a segunda ocorre durante a conduta.",
+      "Não há diferença prática relevante entre as duas hipóteses, respondendo o agente igualmente em ambos os casos.",
+      "A primeira é sempre dolosa e a segunda sempre culposa."
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "...a morte decorreu de causa superveniente relativamente independente que, por si só, produziu o resultado... A pegadinha está em não confundir essa hipótese com a causa superveniente que não produz, por si só, o resultado, como a infecção hospitalar decorrente do ferimento ou a complicação médica típica do tratamento do ferimento, casos em que o nexo causal não se rompe...",
+      "exemplos": [
+        "Acidente de trânsito/desabamento: causa que, isolada, já mataria a vítima — rompe o nexo.",
+        "Infecção hospitalar/complicação típica do tratamento: decorrência esperada do ferimento — não rompe o nexo."
+      ],
+      "dica": "Pergunte: essa causa, isoladamente, bastaria para o resultado e é estranha ao desdobramento esperado do ferimento? Se sim, rompe o nexo."
+    },
+    "lote": 1
+  },
+  {
+    "id": "ope-0237",
+    "tema": "pen-022",
+    "enunciado": "Segundo o texto, a complicação médica típica do tratamento do ferimento:",
+    "alternativas": [
+      "Exclui totalmente a responsabilidade penal do agente.",
+      "Rompe o nexo causal, respondendo o agente apenas por tentativa.",
+      "É sempre considerada causa absolutamente independente.",
+      "Não rompe o nexo causal, respondendo o agente pelo resultado morte."
+    ],
+    "gabarito": "D",
+    "explicacao": {
+      "texto": "...como a infecção hospitalar decorrente do ferimento ou a complicação médica típica do tratamento do ferimento, casos em que o nexo causal não se rompe e o agente responde pelo resultado morte, por se tratar de desdobramento causal normal da conduta inicial.",
+      "exemplos": [
+        "Uma reação adversa típica a um procedimento necessário para tratar o ferimento causado pelo agente não rompe o nexo causal.",
+        "O agente, nesse caso, responde pelo resultado morte, pois se trata de desdobramento esperado da conduta inicial."
+      ],
+      "dica": "Complicação médica típica do tratamento = desdobramento causal normal, não rompe o nexo."
+    },
+    "lote": 1
+  },
+  {
+    "id": "ope-0238",
+    "tema": "pen-022",
+    "enunciado": "A causa superveniente relativamente independente que, por si só, produz o resultado constitui exceção à regra geral do nexo causal porque:",
+    "alternativas": [
+      "O Código Penal não prevê expressamente essa exceção, tratando-se de construção puramente doutrinária.",
+      "Ela exige, para romper o nexo, que o agente tenha agido com culpa, e não com dolo.",
+      "Mesmo tendo origem relacionada à conduta anterior do agente, ela é, isoladamente considerada, suficiente para produzir o resultado, rompendo o nexo.",
+      "Ela nunca guarda qualquer relação com a conduta anterior do agente, sendo sempre absolutamente independente."
+    ],
+    "gabarito": "C",
+    "explicacao": {
+      "texto": "A causa superveniente relativamente independente que, por si só, produz o resultado é tratada no art. 13, § 1º, do Código Penal e constitui exceção à teoria da equivalência dos antecedentes causais (conditio sine qua non). Nessa hipótese, embora a causa superveniente tenha origem relacionada à conduta anterior do agente (...) ela rompe o nexo causal porque, isoladamente considerada, seria suficiente para produzir o resultado.",
+      "exemplos": [
+        "O acidente de trânsito durante o transporte da vítima baleada é causa relacionada à conduta anterior (o disparo), mas suficiente, por si só, para produzir a morte.",
+        "Por isso, apesar da relação com a conduta anterior, a lei trata essa hipótese como exceção que rompe o nexo causal."
+      ],
+      "dica": "A exceção do art. 13, §1º, está justamente em romper o nexo apesar de a causa ter alguma relação com a conduta anterior do agente."
+    },
+    "lote": 1
+  },
+  {
+    "id": "ope-0239",
+    "tema": "pen-023",
+    "enunciado": "O crime doloso, nos termos do art. 18, I, do Código Penal, é aquele em que o agente:",
+    "alternativas": [
+      "Quis o resultado ou assumiu o risco de produzi-lo.",
+      "Deu causa ao resultado por imprudência, negligência ou imperícia.",
+      "Previu o resultado, mas confiou sinceramente que ele não ocorreria.",
+      "Não quis nem assumiu o risco de produzir o resultado, mas o causou por falta de cuidado."
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "O crime doloso é aquele em que o agente quis o resultado ou assumiu o risco de produzi-lo, nos termos do art. 18, I, do Código Penal, que consagra duas espécies de dolo: o dolo direto... e o dolo eventual...",
+      "exemplos": [
+        "O agente que aponta a arma e atira para matar quis diretamente o resultado morte.",
+        "O agente que atira em direção a um grupo de pessoas, aceitando o risco de matar alguém, atua com dolo eventual, mas ainda assim com dolo."
+      ],
+      "dica": "Art. 18, I, CP: dolo = quis o resultado (direto) ou assumiu o risco de produzi-lo (eventual)."
+    },
+    "lote": 1
+  },
+  {
+    "id": "ope-0240",
+    "tema": "pen-023",
+    "enunciado": "O art. 18, I, do Código Penal consagra quais espécies de dolo?",
+    "alternativas": [
+      "Dolo direto e dolo eventual.",
+      "Dolo direto, dolo eventual e dolo alternativo, como categorias totalmente distintas e autônomas no texto legal.",
+      "Dolo específico e dolo genérico, apenas.",
+      "Dolo de dano e dolo de perigo, exclusivamente."
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "...nos termos do art. 18, I, do Código Penal, que consagra duas espécies de dolo: o dolo direto, em que há vontade consciente dirigida à produção do resultado, e o dolo eventual, em que o agente não quer diretamente o resultado, mas prevê sua possível ocorrência e, mesmo assim, age, assumindo o risco de produzi-lo.",
+      "exemplos": [
+        "Dolo direto: o agente quer matar e atira para isso.",
+        "Dolo eventual: o agente não quer especificamente matar, mas prevê a possibilidade e age mesmo assim, assumindo o risco."
+      ],
+      "dica": "O texto fala em duas espécies de dolo: direto e eventual."
+    },
+    "lote": 1
+  },
+  {
+    "id": "ope-0241",
+    "tema": "pen-023",
+    "enunciado": "No dolo direto, segundo o texto, há:",
+    "alternativas": [
+      "Confiança sincera de que o resultado não ocorrerá.",
+      "Vontade consciente dirigida à produção do resultado.",
+      "Ausência completa de previsão do resultado.",
+      "Mera previsão do resultado, sem vontade de produzi-lo."
+    ],
+    "gabarito": "B",
+    "explicacao": {
+      "texto": "...o dolo direto, em que há vontade consciente dirigida à produção do resultado...",
+      "exemplos": [
+        "Quem planeja e executa um homicídio, querendo efetivamente a morte da vítima, age com dolo direto.",
+        "A vontade consciente dirigida ao resultado é o traço distintivo do dolo direto frente ao eventual."
+      ],
+      "dica": "Dolo direto = vontade consciente e dirigida ao resultado (quer o resultado)."
+    },
+    "lote": 1
+  },
+  {
+    "id": "ope-0242",
+    "tema": "pen-023",
+    "enunciado": "No dolo eventual, segundo o texto, o agente:",
+    "alternativas": [
+      "Quer diretamente o resultado e o planeja detalhadamente.",
+      "Não quer diretamente o resultado, mas prevê sua possível ocorrência e, mesmo assim, age, assumindo o risco de produzi-lo.",
+      "Nunca prevê a possibilidade do resultado, agindo por mera imprudência.",
+      "Confia sinceramente que, por sua habilidade, o resultado não ocorrerá."
+    ],
+    "gabarito": "B",
+    "explicacao": {
+      "texto": "...o dolo eventual, em que o agente não quer diretamente o resultado, mas prevê sua possível ocorrência e, mesmo assim, age, assumindo o risco de produzi-lo (teoria do assentimento ou da assunção do risco, adotada pelo Código Penal).",
+      "exemplos": [
+        "Agente que dirige em alta velocidade em via movimentada, prevendo a possibilidade de atropelar alguém, e mesmo assim continua, indiferente ao risco.",
+        "Agente que atira contra um grupo, prevendo que pode acertar terceiro além da vítima pretendida, e assume esse risco."
+      ],
+      "dica": "Dolo eventual = prevê o resultado como possível e, mesmo assim, age, assumindo o risco."
+    },
+    "lote": 1
+  },
+  {
+    "id": "ope-0243",
+    "tema": "pen-023",
+    "enunciado": "Qual teoria do dolo eventual foi adotada pelo Código Penal brasileiro, segundo o texto?",
+    "alternativas": [
+      "A teoria da representação, isoladamente considerada, sem exigência de assentimento.",
+      "A teoria do assentimento ou da assunção do risco.",
+      "A teoria da probabilidade, distinta da teoria do assentimento.",
+      "A teoria da vontade, aplicável exclusivamente ao dolo direto."
+    ],
+    "gabarito": "B",
+    "explicacao": {
+      "texto": "...o agente não quer diretamente o resultado, mas prevê sua possível ocorrência e, mesmo assim, age, assumindo o risco de produzi-lo (teoria do assentimento ou da assunção do risco, adotada pelo Código Penal).",
+      "exemplos": [
+        "O agente que, mesmo prevendo o risco, assente com sua eventual ocorrência e segue agindo, enquadra-se na teoria do assentimento.",
+        "Essa teoria é a referência adotada pelo Código Penal para distinguir dolo eventual de culpa consciente."
+      ],
+      "dica": "Dolo eventual no CP brasileiro = teoria do assentimento/assunção do risco."
+    },
+    "lote": 1
+  },
+  {
+    "id": "ope-0244",
+    "tema": "pen-023",
+    "enunciado": "Qual é a principal distinção cobrada em prova, segundo o texto, entre dolo eventual e culpa consciente?",
+    "alternativas": [
+      "No dolo eventual, o agente não prevê o resultado; na culpa consciente, o agente sempre prevê e deseja o resultado.",
+      "Na culpa consciente, o agente assume o risco do resultado; no dolo eventual, o agente confia que o resultado não ocorrerá.",
+      "No dolo eventual, o agente se mostra indiferente ou aceita o risco do resultado; na culpa consciente, o agente acredita sinceramente que, com sua habilidade ou cautela, o resultado não ocorrerá.",
+      "Não há distinção relevante entre dolo eventual e culpa consciente, sendo tratados da mesma forma pela lei penal."
+    ],
+    "gabarito": "C",
+    "explicacao": {
+      "texto": "A principal distinção cobrada em prova é entre dolo eventual e culpa consciente: em ambos o agente prevê o resultado como possível, mas, no dolo eventual, ele se mostra indiferente ou aceita o risco de que o resultado ocorra (\"dane-se, aconteça o que acontecer\"), enquanto na culpa consciente o agente acredita sinceramente que, com sua habilidade ou cautela, o resultado não ocorrerá, confiando em sua não produção.",
+      "exemplos": [
+        "Motorista que, mesmo prevendo o risco de atropelar alguém dirigindo em excesso de velocidade, segue indiferente: dolo eventual.",
+        "Motorista experiente que acredita, de boa-fé, que sua perícia evitará qualquer acidente, apesar de dirigir rápido: culpa consciente."
+      ],
+      "dica": "Em ambos há previsão do resultado; a diferença está na indiferença/aceitação (dolo eventual) versus confiança sincera na não ocorrência (culpa consciente)."
+    },
+    "lote": 1
+  },
+  {
+    "id": "ope-0245",
+    "tema": "pen-023",
+    "enunciado": "Em acidentes de trânsito com múltiplas infrações e alta velocidade, segundo o texto, a jurisprudência frequentemente debate se o condutor agiu com:",
+    "alternativas": [
+      "Dolo eventual, respondendo por homicídio doloso, ou culpa consciente, respondendo por homicídio culposo no trânsito.",
+      "Culpa inconsciente, respondendo sempre por contravenção penal de trânsito.",
+      "Dolo direto, respondendo sempre por homicídio qualificado.",
+      "Erro de tipo, que sempre afasta integralmente a responsabilidade penal."
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "Essa distinção é crucial, por exemplo, em acidentes de trânsito com múltiplas infrações e alta velocidade, em que a jurisprudência frequentemente debate se o condutor agiu com dolo eventual (respondendo por homicídio doloso) ou culpa consciente (respondendo por homicídio culposo no trânsito), análise que depende das circunstâncias concretas do caso e não de presunções abstratas.",
+      "exemplos": [
+        "Condutor que participa de 'racha' em via pública, ultrapassando sinais vermelhos em alta velocidade e matando pedestre, pode ser enquadrado em dolo eventual.",
+        "Condutor que comete uma única infração pontual, sem reiteração de condutas de risco, tende a ser mais associado à culpa consciente, conforme as circunstâncias do caso."
+      ],
+      "dica": "Trânsito: múltiplas infrações + alta velocidade reiterada reforça a tese de dolo eventual; análise sempre depende do caso concreto."
+    },
+    "lote": 1
+  },
+  {
+    "id": "ope-0246",
+    "tema": "pen-023",
+    "enunciado": "A análise sobre dolo eventual ou culpa consciente em acidentes de trânsito, segundo o texto, depende de:",
+    "alternativas": [
+      "Exclusivamente da velocidade do veículo no momento do acidente, sem outros critérios.",
+      "Das circunstâncias concretas do caso, e não de presunções abstratas.",
+      "Da quantidade de vítimas envolvidas no acidente, isoladamente considerada.",
+      "De presunção legal absoluta, que classifica automaticamente o fato como dolo eventual."
+    ],
+    "gabarito": "B",
+    "explicacao": {
+      "texto": "...análise que depende das circunstâncias concretas do caso e não de presunções abstratas.",
+      "exemplos": [
+        "Dois acidentes com velocidade semelhante podem ter enquadramentos diferentes, conforme as circunstâncias específicas de cada caso.",
+        "Por isso, não se pode presumir abstratamente dolo eventual apenas pela alta velocidade, sendo necessária análise concreta."
+      ],
+      "dica": "Não existe presunção abstrata: cada caso de trânsito exige análise das circunstâncias concretas para definir dolo eventual ou culpa consciente."
+    },
+    "lote": 1
+  },
+  {
+    "id": "ope-0247",
+    "tema": "pen-023",
+    "enunciado": "No dolo eventual, a postura do agente em relação ao resultado previsto como possível é descrita no texto pela expressão:",
+    "alternativas": [
+      "Indiferença ou aceitação do risco de que o resultado ocorra (\"dane-se, aconteça o que acontecer\").",
+      "Total ausência de previsão quanto à possibilidade do resultado.",
+      "Confiança sincera de que o resultado não ocorrerá, por sua habilidade ou cautela.",
+      "Certeza absoluta da produção do resultado, buscada deliberadamente."
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "...no dolo eventual, ele se mostra indiferente ou aceita o risco de que o resultado ocorra (\"dane-se, aconteça o que acontecer\")...",
+      "exemplos": [
+        "O agente que, prevendo o risco de matar terceiro, pensa 'não importa, vou continuar agindo do mesmo jeito', revela a indiferença típica do dolo eventual.",
+        "Essa indiferença distingue o dolo eventual da culpa consciente, em que há confiança sincera na não produção do resultado."
+      ],
+      "dica": "A expressão-chave do dolo eventual é a indiferença/aceitação do risco, não a confiança na não ocorrência."
+    },
+    "lote": 1
+  },
+  {
+    "id": "ope-0248",
+    "tema": "pen-023",
+    "enunciado": "O crime doloso, conforme o art. 18, I, do Código Penal, pode se manifestar por meio de qual par de espécies de dolo, segundo o texto?",
+    "alternativas": [
+      "Dolo específico e dolo genérico, categorias que substituem, no texto, o dolo direto e o eventual.",
+      "Dolo de propósito e dolo de ímpeto, únicas espécies mencionadas pelo texto.",
+      "Dolo normativo e dolo natural, consagrados expressamente pelo art. 18, I, do CP.",
+      "Dolo direto, com vontade consciente dirigida ao resultado, e dolo eventual, com previsão e assunção do risco de produzi-lo."
+    ],
+    "gabarito": "D",
+    "explicacao": {
+      "texto": "...nos termos do art. 18, I, do Código Penal, que consagra duas espécies de dolo: o dolo direto, em que há vontade consciente dirigida à produção do resultado, e o dolo eventual, em que o agente não quer diretamente o resultado, mas prevê sua possível ocorrência e, mesmo assim, age, assumindo o risco de produzi-lo.",
+      "exemplos": [
+        "Dolo direto: o agente deseja e busca diretamente o resultado morte.",
+        "Dolo eventual: o agente não busca o resultado, mas age aceitando o risco de produzi-lo."
+      ],
+      "dica": "O art. 18, I, do CP consagra apenas duas espécies de dolo: direto e eventual."
+    },
+    "lote": 1
+  },
+  {
+    "id": "ope-0249",
+    "tema": "pen-024",
+    "enunciado": "O crime culposo, nos termos do art. 18, II, do Código Penal, é aquele em que o agente:",
+    "alternativas": [
+      "Quis o resultado ou assumiu o risco de produzi-lo.",
+      "Agiu sem qualquer previsibilidade objetiva do resultado, ainda que tenha violado o dever de cuidado.",
+      "Sem querer o resultado nem assumir o risco de produzi-lo, dá causa a ele por imprudência, negligência ou imperícia.",
+      "Previu o resultado e, indiferente, aceitou sua possível ocorrência."
+    ],
+    "gabarito": "C",
+    "explicacao": {
+      "texto": "O crime culposo é aquele em que o agente, sem querer o resultado nem assumir o risco de produzi-lo, dá causa a ele por imprudência, negligência ou imperícia, conforme o art. 18, II, do Código Penal, exigindo-se ainda a previsibilidade objetiva do resultado e a quebra do dever objetivo de cuidado exigível nas circunstâncias.",
+      "exemplos": [
+        "Motorista que, por excesso de velocidade não intencional, atropela pedestre, sem querer ou assumir o risco do resultado: age com imprudência.",
+        "Médico que, por falta de habilidade técnica, comete erro em procedimento cirúrgico: pode configurar imperícia."
+      ],
+      "dica": "Culpa = não quer nem assume o risco, mas causa o resultado por imprudência, negligência ou imperícia (art. 18, II)."
+    },
+    "lote": 1
+  },
+  {
+    "id": "ope-0250",
+    "tema": "pen-024",
+    "enunciado": "Além da imprudência, negligência ou imperícia, o crime culposo exige, segundo o texto:",
+    "alternativas": [
+      "A previsibilidade objetiva do resultado e a quebra do dever objetivo de cuidado exigível nas circunstâncias.",
+      "A existência de resultado naturalístico em qualquer hipótese, inclusive nos crimes de mera conduta.",
+      "A assunção do risco de produzir o resultado, tal como no dolo eventual.",
+      "A vontade consciente dirigida à produção do resultado."
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "...exigindo-se ainda a previsibilidade objetiva do resultado e a quebra do dever objetivo de cuidado exigível nas circunstâncias.",
+      "exemplos": [
+        "Se o resultado for absolutamente imprevisível para qualquer pessoa, falta a previsibilidade objetiva, afastando a culpa.",
+        "A quebra do dever de cuidado se verifica, por exemplo, quando o agente ultrapassa limites de velocidade estabelecidos para a via."
+      ],
+      "dica": "Culpa exige: imprudência/negligência/imperícia + previsibilidade objetiva + quebra do dever objetivo de cuidado."
+    },
+    "lote": 1
+  },
+  {
+    "id": "ope-0251",
+    "tema": "pen-024",
+    "enunciado": "Segundo o texto, a negligência consiste em:",
+    "alternativas": [
+      "Falta de precaução, um comportamento omissivo diante do dever de cuidado.",
+      "Atuação precipitada ou sem cautela.",
+      "Falta de aptidão técnica para o exercício de arte, profissão ou ofício.",
+      "Vontade consciente dirigida à produção do resultado."
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "A imprudência é a atuação precipitada ou sem cautela, a negligência é a falta de precaução, um comportamento omissivo diante do dever de cuidado, e a imperícia é a falta de aptidão técnica para o exercício de arte, profissão ou ofício...",
+      "exemplos": [
+        "Deixar uma arma de fogo ao alcance de uma criança, sem qualquer cuidado, configura negligência.",
+        "Não verificar o estado dos freios do veículo antes de uma viagem longa também pode caracterizar negligência."
+      ],
+      "dica": "Negligência = falta de precaução (omissiva); imprudência = ação precipitada; imperícia = falta de aptidão técnica."
+    },
+    "lote": 1
+  },
+  {
+    "id": "ope-0252",
+    "tema": "pen-024",
+    "enunciado": "A imperícia, segundo o texto, é especialmente relevante para quais crimes culposos?",
+    "alternativas": [
+      "Os crimes dolosos com resultado qualificado pela culpa.",
+      "Os crimes omissivos próprios, como a omissão de socorro.",
+      "Os praticados exclusivamente no trânsito de veículos automotores.",
+      "Os praticados no exercício de atividade profissional."
+    ],
+    "gabarito": "D",
+    "explicacao": {
+      "texto": "...a imperícia é a falta de aptidão técnica para o exercício de arte, profissão ou ofício, distinção importante especialmente para os crimes culposos praticados no exercício de atividade profissional.",
+      "exemplos": [
+        "Um engenheiro que, por falta de aptidão técnica, erra um cálculo estrutural causando desabamento, pode responder por crime culposo baseado em imperícia.",
+        "Já um motorista amador que comete erro de direção por falta de cautela comum pratica, em regra, imprudência, e não imperícia."
+      ],
+      "dica": "Imperícia liga-se à falta de aptidão técnica no exercício de profissão, arte ou ofício."
+    },
+    "lote": 1
+  },
+  {
+    "id": "ope-0253",
+    "tema": "pen-024",
+    "enunciado": "Segundo a pegadinha clássica de prova apontada no texto, em regra:",
+    "alternativas": [
+      "A tentativa de crime culposo só é admitida quando houver imperícia do agente.",
+      "Admite-se livremente a tentativa de crime culposo, em qualquer hipótese.",
+      "A culpa imprópria é espécie autônoma de culpa, distinta do dolo, inadmitindo tentativa.",
+      "Não se admite tentativa de crime culposo, exceto na controvertida culpa imprópria, que é, na verdade, espécie de dolo por extensão."
+    ],
+    "gabarito": "D",
+    "explicacao": {
+      "texto": "A pegadinha clássica de prova é lembrar que, em regra, não se admite tentativa de crime culposo (exceto na controvertida culpa imprópria, que é, na verdade, espécie de dolo por extensão)...",
+      "exemplos": [
+        "Não existe, como regra, 'tentativa de homicídio culposo', já que a culpa não comporta o iter criminis fracionado da mesma forma que o dolo.",
+        "A culpa imprópria, por ser tecnicamente dolo (ex.: descriminantes putativas por erro evitável), pode comportar discussão sobre tentativa."
+      ],
+      "dica": "Regra: sem tentativa no crime culposo. Exceção controvertida: culpa imprópria, que é dolo por extensão."
+    },
+    "lote": 1
+  },
+  {
+    "id": "ope-0254",
+    "tema": "pen-024",
+    "enunciado": "O crime culposo, segundo o texto, só é punível:",
+    "alternativas": [
+      "Quando o resultado for absolutamente imprevisível para o agente.",
+      "Apenas quando praticado no exercício de atividade profissional regulamentada.",
+      "Em qualquer hipótese, independentemente de previsão legal específica.",
+      "Quando houver expressa previsão legal nesse sentido, nos termos do art. 18, parágrafo único, do CP."
+    ],
+    "gabarito": "D",
+    "explicacao": {
+      "texto": "...e que o crime culposo só é punível quando houver expressa previsão legal nesse sentido, nos termos do art. 18, parágrafo único, do CP, prevalecendo no sistema brasileiro a regra da excepcionalidade do crime culposo em relação ao doloso.",
+      "exemplos": [
+        "Se a lei não prevê expressamente a modalidade culposa de determinado crime, a conduta culposa correspondente é atípica.",
+        "O homicídio culposo tem previsão expressa (art. 121, §3º, CP), diferentemente de outros tipos que só admitem a forma dolosa."
+      ],
+      "dica": "Culpa só é punível com previsão legal expressa: regra da excepcionalidade do crime culposo (art. 18, parágrafo único)."
+    },
+    "lote": 1
+  },
+  {
+    "id": "ope-0255",
+    "tema": "pen-024",
+    "enunciado": "No sistema brasileiro, segundo o texto, prevalece a regra de que o crime culposo é:",
+    "alternativas": [
+      "Excepcional em relação ao doloso.",
+      "A regra geral, sendo o crime doloso a exceção.",
+      "Equiparado ao doloso em todas as hipóteses de punibilidade.",
+      "Sempre mais grave que o crime doloso correspondente."
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "...prevalecendo no sistema brasileiro a regra da excepcionalidade do crime culposo em relação ao doloso.",
+      "exemplos": [
+        "A maioria dos tipos penais só prevê a forma dolosa, sendo a modalidade culposa exceção expressa em poucos crimes.",
+        "Essa excepcionalidade reforça a necessidade de previsão legal específica para punir a conduta culposa."
+      ],
+      "dica": "No Brasil, o crime culposo é exceção; o doloso é a regra geral de punibilidade."
+    },
+    "lote": 1
+  },
+  {
+    "id": "ope-0256",
+    "tema": "pen-024",
+    "enunciado": "Qual é a diferença, segundo o texto, entre culpa consciente e culpa inconsciente?",
+    "alternativas": [
+      "A culpa consciente é punida mais severamente que a culpa inconsciente, havendo distinção de tratamento penal entre elas.",
+      "Na culpa inconsciente há previsão do resultado e aceitação do risco; na culpa consciente não há qualquer previsão.",
+      "A culpa inconsciente equivale ao dolo eventual, enquanto a culpa consciente equivale ao dolo direto.",
+      "Na culpa consciente há previsão do resultado, mas o agente confia que não ocorrerá; na culpa inconsciente sequer há previsão do resultado, embora fosse previsível."
+    ],
+    "gabarito": "D",
+    "explicacao": {
+      "texto": "Outro ponto relevante é a distinção entre culpa consciente (em que há previsão do resultado, mas o agente confia que não ocorrerá) e culpa inconsciente (em que sequer há previsão do resultado, embora fosse previsível), ambas igualmente puníveis a título de culpa, sem distinção de tratamento penal entre si.",
+      "exemplos": [
+        "Motorista que prevê o risco de acidente, mas confia que, por sua habilidade, nada acontecerá: culpa consciente.",
+        "Motorista que nem sequer cogita a possibilidade de acidente, apesar de ser previsível nas circunstâncias: culpa inconsciente."
+      ],
+      "dica": "Consciente = prevê e confia que não ocorrerá; inconsciente = nem prevê, embora fosse previsível. Ambas puníveis igualmente."
+    },
+    "lote": 1
+  },
+  {
+    "id": "ope-0257",
+    "tema": "pen-024",
+    "enunciado": "Segundo o texto, a culpa consciente e a culpa inconsciente, quanto ao tratamento penal, são:",
+    "alternativas": [
+      "Igualmente puníveis a título de culpa, sem distinção de tratamento penal entre si.",
+      "Equiparadas ao dolo eventual para fins de dosimetria da pena.",
+      "Tratadas de forma totalmente distinta, com penas automaticamente diferentes.",
+      "Puníveis apenas a culpa consciente, sendo a inconsciente atípica."
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "...ambas igualmente puníveis a título de culpa, sem distinção de tratamento penal entre si.",
+      "exemplos": [
+        "Tanto quem prevê e confia que o resultado não ocorrerá quanto quem nem chega a prevê-lo respondem a título de culpa, sem diferença formal de tratamento.",
+        "A distinção entre consciente e inconsciente é relevante para a teoria do crime, mas não gera, por si, penas diferentes."
+      ],
+      "dica": "Culpa consciente e inconsciente recebem o mesmo tratamento penal, apesar da diferença conceitual."
+    },
+    "lote": 1
+  },
+  {
+    "id": "ope-0258",
+    "tema": "pen-024",
+    "enunciado": "Para a configuração do crime culposo, segundo o texto, exige-se a quebra de qual padrão de conduta?",
+    "alternativas": [
+      "A vontade consciente dirigida à produção do resultado.",
+      "A assunção deliberada do risco de produzir o resultado.",
+      "O dever subjetivo de cuidado, aferido conforme as características pessoais do agente.",
+      "O dever objetivo de cuidado exigível nas circunstâncias."
+    ],
+    "gabarito": "D",
+    "explicacao": {
+      "texto": "...exigindo-se ainda a previsibilidade objetiva do resultado e a quebra do dever objetivo de cuidado exigível nas circunstâncias.",
+      "exemplos": [
+        "Dirigir acima da velocidade permitida para a via, em condições normais, representa quebra do dever objetivo de cuidado.",
+        "A aferição do dever de cuidado leva em conta o comportamento esperado de uma pessoa comum nas mesmas circunstâncias, e não as particularidades subjetivas do agente."
+      ],
+      "dica": "O crime culposo exige quebra do dever objetivo (não subjetivo) de cuidado, aferido pelas circunstâncias do caso."
+    },
+    "lote": 1
   }
 ]
