@@ -1,7 +1,7 @@
 [
   {
     "id": "rlm-0001",
-    "tema": "Condicional",
+    "tema": "rlm-072",
     "ref": "",
     "enunciado": "A negação da proposição “Se o servidor estuda, então ele é aprovado” é “Se o servidor não estuda, então ele não é aprovado”.",
     "gabarito": "E",
@@ -17,7 +17,7 @@
   },
   {
     "id": "rlm-0002",
-    "tema": "Condicional",
+    "tema": "rlm-072",
     "ref": "",
     "enunciado": "A proposição “Se chove, então a rua fica molhada” é logicamente equivalente a “Se a rua não fica molhada, então não chove”.",
     "gabarito": "C",
@@ -33,7 +33,7 @@
   },
   {
     "id": "rlm-0003",
-    "tema": "Proposições e tabela-verdade",
+    "tema": "rlm-071",
     "ref": "",
     "enunciado": "Uma proposição composta por quatro proposições simples distintas tem tabela-verdade com 16 linhas.",
     "gabarito": "C",
@@ -49,7 +49,7 @@
   },
   {
     "id": "rlm-0004",
-    "tema": "Proposições e tabela-verdade",
+    "tema": "rlm-071",
     "ref": "",
     "enunciado": "A tabela-verdade de uma proposição composta por cinco proposições simples distintas tem 10 linhas.",
     "gabarito": "E",
@@ -65,7 +65,7 @@
   },
   {
     "id": "rlm-0005",
-    "tema": "Proposições e tabela-verdade",
+    "tema": "rlm-071",
     "ref": "",
     "enunciado": "A frase “Feche a porta da viatura!” é uma proposição lógica.",
     "gabarito": "E",
@@ -81,7 +81,7 @@
   },
   {
     "id": "rlm-0006",
-    "tema": "Conjunção",
+    "tema": "rlm-073",
     "ref": "",
     "enunciado": "A conjunção P ∧ Q é verdadeira somente quando P e Q são ambas verdadeiras.",
     "gabarito": "C",
@@ -97,7 +97,7 @@
   },
   {
     "id": "rlm-0007",
-    "tema": "Disjunção",
+    "tema": "rlm-073",
     "ref": "",
     "enunciado": "A disjunção P ∨ Q é verdadeira somente quando P e Q são ambas verdadeiras.",
     "gabarito": "E",
@@ -113,7 +113,7 @@
   },
   {
     "id": "rlm-0008",
-    "tema": "Bicondicional",
+    "tema": "rlm-075",
     "ref": "",
     "enunciado": "A bicondicional P ↔ Q é verdadeira quando P e Q têm valores lógicos diferentes.",
     "gabarito": "E",
@@ -129,7 +129,7 @@
   },
   {
     "id": "rlm-0009",
-    "tema": "Negações",
+    "tema": "rlm-074",
     "ref": "",
     "enunciado": "A negação de “O motorista usa cinto e respeita o limite de velocidade” é “O motorista não usa cinto ou não respeita o limite de velocidade”.",
     "gabarito": "C",
@@ -145,7 +145,7 @@
   },
   {
     "id": "rlm-0010",
-    "tema": "Negações",
+    "tema": "rlm-074",
     "ref": "",
     "enunciado": "A negação de “O condutor está habilitado ou o veículo está licenciado” é “O condutor não está habilitado ou o veículo não está licenciado”.",
     "gabarito": "E",
@@ -161,7 +161,7 @@
   },
   {
     "id": "rlm-0011",
-    "tema": "Negações",
+    "tema": "rlm-074",
     "ref": "",
     "enunciado": "A negação de “Todos os agentes estão de plantão” é “Nenhum agente está de plantão”.",
     "gabarito": "E",
@@ -177,7 +177,7 @@
   },
   {
     "id": "rlm-0012",
-    "tema": "Negações",
+    "tema": "rlm-074",
     "ref": "",
     "enunciado": "A negação de “Algum veículo foi multado” é “Nenhum veículo foi multado”.",
     "gabarito": "C",
@@ -193,7 +193,7 @@
   },
   {
     "id": "rlm-0013",
-    "tema": "Equivalências",
+    "tema": "rlm-075",
     "ref": "",
     "enunciado": "A proposição “Se o motorista bebeu, então não pode dirigir” é equivalente a “O motorista não bebeu ou não pode dirigir”.",
     "gabarito": "C",
@@ -209,7 +209,7 @@
   },
   {
     "id": "rlm-0014",
-    "tema": "Tautologia, contradição e contingência",
+    "tema": "rlm-076",
     "ref": "",
     "enunciado": "A proposição P ∨ ~P é uma tautologia.",
     "gabarito": "C",
@@ -225,7 +225,7 @@
   },
   {
     "id": "rlm-0015",
-    "tema": "Tautologia, contradição e contingência",
+    "tema": "rlm-076",
     "ref": "",
     "enunciado": "A proposição P ∧ ~P é uma tautologia.",
     "gabarito": "E",
@@ -241,7 +241,7 @@
   },
   {
     "id": "rlm-0016",
-    "tema": "Condicional",
+    "tema": "rlm-072",
     "ref": "",
     "enunciado": "Se P é falsa, a condicional P → Q é verdadeira, qualquer que seja o valor lógico de Q.",
     "gabarito": "C",
@@ -257,7 +257,7 @@
   },
   {
     "id": "rlm-0017",
-    "tema": "Argumentação",
+    "tema": "rlm-071",
     "ref": "",
     "enunciado": "O argumento “Se chove, a pista fica escorregadia. A pista está escorregadia. Logo, choveu.” é válido.",
     "gabarito": "E",
@@ -273,7 +273,7 @@
   },
   {
     "id": "rlm-0018",
-    "tema": "Argumentação",
+    "tema": "rlm-071",
     "ref": "",
     "enunciado": "O argumento “Se o radar registrou excesso, haverá multa. Não houve multa. Logo, o radar não registrou excesso.” é válido.",
     "gabarito": "C",
@@ -809,7 +809,7 @@
   },
   {
     "id": "rlm-0051",
-    "tema": "Equivalências",
+    "tema": "rlm-075",
     "ref": "",
     "enunciado": "A proposição “O motorista para no acostamento ou recebe multa” é equivalente a “Se o motorista não para no acostamento, então recebe multa”.",
     "gabarito": "C",
@@ -825,7 +825,7 @@
   },
   {
     "id": "rlm-0052",
-    "tema": "Equivalências",
+    "tema": "rlm-075",
     "ref": "",
     "enunciado": "A proposição P ↔ Q é equivalente a (P → Q) ∨ (Q → P).",
     "gabarito": "E",
@@ -841,7 +841,7 @@
   },
   {
     "id": "rlm-0053",
-    "tema": "Negações",
+    "tema": "rlm-074",
     "ref": "",
     "enunciado": "A negação de “O condutor estava alcoolizado ou em alta velocidade” é “O condutor não estava alcoolizado e não estava em alta velocidade”.",
     "gabarito": "C",
@@ -857,7 +857,7 @@
   },
   {
     "id": "rlm-0054",
-    "tema": "Negações",
+    "tema": "rlm-074",
     "ref": "",
     "enunciado": "A negação de “Todo condutor usa cinto de segurança” é “Nenhum condutor usa cinto de segurança”.",
     "gabarito": "E",
@@ -873,7 +873,7 @@
   },
   {
     "id": "rlm-0055",
-    "tema": "Negações",
+    "tema": "rlm-074",
     "ref": "",
     "enunciado": "A negação de “O agente fiscalizou e multou” é “O agente não fiscalizou ou não multou”.",
     "gabarito": "C",
@@ -889,7 +889,7 @@
   },
   {
     "id": "rlm-0056",
-    "tema": "Condicional",
+    "tema": "rlm-072",
     "ref": "",
     "enunciado": "A proposição P → Q é uma contingência.",
     "gabarito": "C",
@@ -905,7 +905,7 @@
   },
   {
     "id": "rlm-0057",
-    "tema": "Condicional",
+    "tema": "rlm-072",
     "ref": "",
     "enunciado": "A condicional P → Q é falsa quando P é falsa e Q é verdadeira.",
     "gabarito": "E",
@@ -921,7 +921,7 @@
   },
   {
     "id": "rlm-0058",
-    "tema": "Disjunção exclusiva",
+    "tema": "rlm-076",
     "ref": "",
     "enunciado": "A disjunção exclusiva “ou P ou Q” é verdadeira somente quando P e Q têm valores lógicos diferentes.",
     "gabarito": "C",
@@ -937,7 +937,7 @@
   },
   {
     "id": "rlm-0059",
-    "tema": "Tautologia, contradição e contingência",
+    "tema": "rlm-076",
     "ref": "",
     "enunciado": "A proposição (P ∧ Q) → P é uma contradição.",
     "gabarito": "E",
@@ -953,7 +953,7 @@
   },
   {
     "id": "rlm-0060",
-    "tema": "Condicional",
+    "tema": "rlm-072",
     "ref": "",
     "enunciado": "Se P é verdadeira, Q é falsa e R é verdadeira, então a proposição (P ∧ Q) → R é verdadeira.",
     "gabarito": "C",
@@ -969,7 +969,7 @@
   },
   {
     "id": "rlm-0061",
-    "tema": "Argumentação",
+    "tema": "rlm-071",
     "ref": "",
     "enunciado": "O argumento “Se o veículo está sem licenciamento, ele é removido. O veículo está sem licenciamento. Logo, ele é removido” é válido.",
     "gabarito": "C",
@@ -985,7 +985,7 @@
   },
   {
     "id": "rlm-0062",
-    "tema": "Argumentação",
+    "tema": "rlm-071",
     "ref": "",
     "enunciado": "O argumento “Se o veículo está sem licenciamento, ele é removido. O veículo foi removido. Logo, ele estava sem licenciamento” é válido.",
     "gabarito": "E",
@@ -1001,7 +1001,7 @@
   },
   {
     "id": "rlm-0063",
-    "tema": "Argumentação",
+    "tema": "rlm-071",
     "ref": "",
     "enunciado": "O argumento “Todos os agentes são concursados. Nenhum concursado é estagiário. Logo, nenhum agente é estagiário” é válido.",
     "gabarito": "C",
@@ -1017,7 +1017,7 @@
   },
   {
     "id": "rlm-0064",
-    "tema": "Argumentação",
+    "tema": "rlm-071",
     "ref": "",
     "enunciado": "O argumento “Todos os policiais são servidores. Alguns servidores são atletas. Logo, alguns policiais são atletas” é válido.",
     "gabarito": "E",

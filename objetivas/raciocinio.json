@@ -1,7 +1,7 @@
 [
   {
     "id": "rac-0001",
-    "tema": "Condicional",
+    "tema": "rlm-072",
     "enunciado": "Considere a proposição condicional: \"Se um motorista está embriagado, então ele representa risco no trânsito.\" A negação dessa proposição é logicamente equivalente a:",
     "alternativas": [
       "O motorista está embriagado e ele não representa risco no trânsito.",
@@ -22,7 +22,7 @@
   },
   {
     "id": "rac-0002",
-    "tema": "Proposições e tabela-verdade",
+    "tema": "rlm-071",
     "enunciado": "Considere a proposição simples p: \"O guarda está de plantão\". Em relação ao conceito de proposição lógica e tabela-verdade, é correto afirmar que:",
     "alternativas": [
       "Uma proposição lógica é toda sentença declarativa que pode ser julgada como verdadeira ou falsa, mas nunca ambas ao mesmo tempo",
@@ -43,7 +43,7 @@
   },
   {
     "id": "rac-0003",
-    "tema": "Conjunção",
+    "tema": "rlm-073",
     "enunciado": "Considere as proposições p: \"O policial está no posto\" e q: \"O policial está armado\". A conjunção \"p ∧ q\" (p e q) será considerada verdadeira quando:",
     "alternativas": [
       "Pelo menos uma das proposições p ou q for verdadeira",
@@ -64,7 +64,7 @@
   },
   {
     "id": "rac-0004",
-    "tema": "Disjunção",
+    "tema": "rlm-073",
     "enunciado": "Considere as proposições p: \"O motorista será multado\" e q: \"O veículo será apreendido\". A disjunção \"p ∨ q\" (p ou q) será falsa somente quando:",
     "alternativas": [
       "Pelo menos uma das proposições, p ou q, for verdadeira",
@@ -85,7 +85,7 @@
   },
   {
     "id": "rac-0005",
-    "tema": "Disjunção exclusiva",
+    "tema": "rlm-076",
     "enunciado": "Considere as proposições p: \"O candidato será aprovado na prova objetiva\" e q: \"O candidato será eliminado do concurso\". A disjunção exclusiva \"p ⊻ q\" (ou p, ou q) é verdadeira quando:",
     "alternativas": [
       "Exatamente uma das proposições, p ou q, for verdadeira, e a outra for falsa",
@@ -106,7 +106,7 @@
   },
   {
     "id": "rac-0006",
-    "tema": "Bicondicional",
+    "tema": "rlm-075",
     "enunciado": "Considere as proposições p: \"O veículo está licenciado\" e q: \"O veículo pode circular legalmente\". A proposição bicondicional \"p ↔ q\" (p se e somente se q) é verdadeira quando:",
     "alternativas": [
       "p e q possuem o mesmo valor lógico, ou seja, ambas verdadeiras ou ambas falsas",
@@ -127,7 +127,7 @@
   },
   {
     "id": "rac-0007",
-    "tema": "Tautologia, contradição e contingência",
+    "tema": "rlm-076",
     "enunciado": "Em relação à classificação de proposições compostas quanto ao resultado de sua tabela-verdade, é correto afirmar que:",
     "alternativas": [
       "Uma tautologia é uma proposição composta cujo resultado na tabela-verdade é sempre verdadeiro, independentemente dos valores lógicos das proposições simples que a compõem",
@@ -148,7 +148,7 @@
   },
   {
     "id": "rac-0008",
-    "tema": "Negações",
+    "tema": "rlm-074",
     "enunciado": "Considere a proposição: \"Todos os policiais do batalhão estão armados\". A negação lógica correta dessa proposição é:",
     "alternativas": [
       "Nenhum policial do batalhão está armado",
@@ -169,7 +169,7 @@
   },
   {
     "id": "rac-0009",
-    "tema": "Equivalências",
+    "tema": "rlm-075",
     "enunciado": "A proposição condicional \"Se chove, então a pista fica escorregadia\" é logicamente equivalente a qual das proposições abaixo?",
     "alternativas": [
       "Se a pista não fica escorregadia, então não chove",
@@ -190,7 +190,7 @@
   },
   {
     "id": "rac-0010",
-    "tema": "Argumentação",
+    "tema": "rlm-071",
     "enunciado": "Em relação aos argumentos lógicos, é correto afirmar que um argumento é considerado válido quando:",
     "alternativas": [
       "Todas as suas premissas são necessariamente verdadeiras na realidade, independentemente da estrutura lógica do raciocínio",

@@ -1,7 +1,7 @@
 [
   {
     "id": "inf-0001",
-    "tema": "Planilhas",
+    "tema": "inf-020",
     "ref": "",
     "enunciado": "Em uma planilha do Microsoft Excel em português, a fórmula =SOMA(A1:A4) soma apenas os valores das células A1 e A4.",
     "gabarito": "E",
@@ -193,7 +193,7 @@
   },
   {
     "id": "inf-0013",
-    "tema": "Criptografia",
+    "tema": "inf-069",
     "ref": "Doutrina técnica",
     "enunciado": "Na criptografia simétrica, utiliza-se a mesma chave para cifrar e decifrar a informação.",
     "gabarito": "C",
@@ -209,7 +209,7 @@
   },
   {
     "id": "inf-0014",
-    "tema": "Criptografia",
+    "tema": "inf-069",
     "ref": "Doutrina técnica",
     "enunciado": "Na criptografia assimétrica, a mensagem cifrada com a chave pública do destinatário só pode ser decifrada com a chave privada correspondente.",
     "gabarito": "C",
@@ -225,7 +225,7 @@
   },
   {
     "id": "inf-0015",
-    "tema": "Criptografia",
+    "tema": "inf-069",
     "ref": "Doutrina técnica",
     "enunciado": "A assinatura digital garante a confidencialidade da mensagem, impedindo que terceiros leiam seu conteúdo.",
     "gabarito": "E",
@@ -241,7 +241,7 @@
   },
   {
     "id": "inf-0016",
-    "tema": "Criptografia",
+    "tema": "inf-069",
     "ref": "ICP-Brasil",
     "enunciado": "O certificado digital é um registro eletrônico que associa uma entidade a uma chave pública e é emitido por uma autoridade certificadora.",
     "gabarito": "C",
@@ -721,7 +721,7 @@
   },
   {
     "id": "inf-0046",
-    "tema": "Planilhas",
+    "tema": "inf-020",
     "ref": "Microsoft Excel",
     "enunciado": "No Excel em português, a fórmula =SE(A1>=7;\"Aprovado\";\"Reprovado\") retorna Aprovado quando o valor de A1 for igual a 7.",
     "gabarito": "C",
@@ -737,7 +737,7 @@
   },
   {
     "id": "inf-0047",
-    "tema": "Planilhas",
+    "tema": "inf-020",
     "ref": "Microsoft Excel",
     "enunciado": "No Excel, ao copiar a fórmula =$A$1*B1 da célula C1 para a célula C2, ela se torna =$A$1*B2.",
     "gabarito": "C",
@@ -753,7 +753,7 @@
   },
   {
     "id": "inf-0048",
-    "tema": "Planilhas",
+    "tema": "inf-020",
     "ref": "Microsoft Excel",
     "enunciado": "No Excel, ao copiar a fórmula =A1+B1 da célula C1 para a célula D2, ela permanecerá =A1+B1.",
     "gabarito": "E",
@@ -769,7 +769,7 @@
   },
   {
     "id": "inf-0049",
-    "tema": "Editores de texto",
+    "tema": "inf-021",
     "ref": "Microsoft Word",
     "enunciado": "No Microsoft Word, o recurso Controlar Alterações registra as modificações feitas no documento, permitindo aceitá-las ou rejeitá-las posteriormente.",
     "gabarito": "C",
@@ -801,7 +801,7 @@
   },
   {
     "id": "inf-0051",
-    "tema": "Editores de texto",
+    "tema": "inf-021",
     "ref": "LibreOffice Writer e Microsoft Word",
     "enunciado": "No LibreOffice Writer, o atalho Ctrl+B aplica negrito ao texto selecionado, enquanto no Microsoft Word em português o atalho equivalente é Ctrl+N.",
     "gabarito": "C",
@@ -817,7 +817,7 @@
   },
   {
     "id": "inf-0052",
-    "tema": "Editores de texto",
+    "tema": "inf-021",
     "ref": "Microsoft Word",
     "enunciado": "No Microsoft Word em português, o atalho Ctrl+S salva o documento.",
     "gabarito": "E",
@@ -833,7 +833,7 @@
   },
   {
     "id": "inf-0053",
-    "tema": "Editores de texto",
+    "tema": "inf-021",
     "ref": "LibreOffice Writer",
     "enunciado": "O formato nativo de documentos de texto do LibreOffice Writer é o .odt, do padrão OpenDocument.",
     "gabarito": "C",
@@ -849,7 +849,7 @@
   },
   {
     "id": "inf-0054",
-    "tema": "Editores de texto",
+    "tema": "inf-021",
     "ref": "Microsoft Word",
     "enunciado": "No Word, quebra de página e quebra de seção têm o mesmo efeito: ambas permitem usar orientações de página diferentes em partes do documento.",
     "gabarito": "E",
@@ -865,7 +865,7 @@
   },
   {
     "id": "inf-0055",
-    "tema": "Editores de texto",
+    "tema": "inf-021",
     "ref": "Microsoft Word",
     "enunciado": "O recurso Controlar Alterações registra inserções, exclusões e mudanças de formatação, que depois podem ser aceitas ou rejeitadas.",
     "gabarito": "C",
@@ -881,7 +881,7 @@
   },
   {
     "id": "inf-0056",
-    "tema": "Planilhas",
+    "tema": "inf-020",
     "ref": "Excel e Calc",
     "enunciado": "No Excel, a função =MÉDIA(A1:A4) ignora as células vazias do intervalo no cálculo.",
     "gabarito": "C",
@@ -897,7 +897,7 @@
   },
   {
     "id": "inf-0057",
-    "tema": "Planilhas",
+    "tema": "inf-020",
     "ref": "Excel e Calc",
     "enunciado": "Se a célula A1 contiver o valor 7, a fórmula =SE(A1>7;\"Aprovado\";\"Reprovado\") retornará Aprovado.",
     "gabarito": "E",
@@ -913,7 +913,7 @@
   },
   {
     "id": "inf-0058",
-    "tema": "Planilhas",
+    "tema": "inf-020",
     "ref": "Excel e Calc",
     "enunciado": "A fórmula =CONT.SE(A1:A10;\">5\") conta as células do intervalo cujo valor é maior que 5.",
     "gabarito": "C",
@@ -929,7 +929,7 @@
   },
   {
     "id": "inf-0059",
-    "tema": "Planilhas",
+    "tema": "inf-020",
     "ref": "Excel e Calc",
     "enunciado": "A função PROCV procura um valor na primeira linha de uma tabela e retorna um valor da mesma coluna.",
     "gabarito": "E",
@@ -945,7 +945,7 @@
   },
   {
     "id": "inf-0060",
-    "tema": "Planilhas",
+    "tema": "inf-020",
     "ref": "Excel",
     "enunciado": "No Excel, a divisão de um número por zero gera o erro #DIV/0!.",
     "gabarito": "C",
@@ -961,7 +961,7 @@
   },
   {
     "id": "inf-0061",
-    "tema": "Planilhas",
+    "tema": "inf-020",
     "ref": "LibreOffice Calc",
     "enunciado": "No LibreOffice Calc, as fórmulas devem começar obrigatoriamente com o sinal @.",
     "gabarito": "E",
@@ -1537,7 +1537,7 @@
   },
   {
     "id": "inf-0097",
-    "tema": "Banco de dados",
+    "tema": "inf-066",
     "ref": "Banco de dados relacional",
     "enunciado": "A chave primária identifica de forma única cada registro da tabela e não pode ter valor nulo nem repetido.",
     "gabarito": "C",
@@ -1553,7 +1553,7 @@
   },
   {
     "id": "inf-0098",
-    "tema": "Banco de dados",
+    "tema": "inf-066",
     "ref": "Banco de dados relacional",
     "enunciado": "Em um banco de dados relacional, a chave estrangeira deve ter valores únicos em sua tabela.",
     "gabarito": "E",
@@ -1569,7 +1569,7 @@
   },
   {
     "id": "inf-0099",
-    "tema": "Banco de dados",
+    "tema": "inf-066",
     "ref": "SQL",
     "enunciado": "Em SQL, o comando SELECT é usado para consultar dados, e o INSERT, para incluir novos registros.",
     "gabarito": "C",
@@ -1585,7 +1585,7 @@
   },
   {
     "id": "inf-0100",
-    "tema": "Banco de dados",
+    "tema": "inf-066",
     "ref": "SQL",
     "enunciado": "Em SQL, o comando DELETE remove a estrutura da tabela do banco de dados.",
     "gabarito": "E",
