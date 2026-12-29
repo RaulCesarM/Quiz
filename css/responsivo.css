@@ -8,8 +8,14 @@
 @media(max-width:900px){.sim-blocks{grid-template-columns:1fr}.sim-subject{grid-template-columns:1fr}.exam-layout{grid-template-columns:1fr;padding:12px}.pv-cart-btn{display:block}.pv-side{position:static}.pv-side:not(.open) .pv-cart,.pv-side:not(.open) .pv-side-note,.pv-side:not(.open) .pv-entregar-top{display:none}.pv-side:not(.open){padding:12px}.pv-side:not(.open) .pv-side-head{margin:0}}
 /* Cartao-resposta (pv-side) no desktop: mesma receita do .st-sidebar (sticky + 1 scroll só, dentro do proprio
    container, nunca no body nem aninhado no .pv-cart) — o top precisa ser maior que a altura do .pv-top (o
-   cabecalho sticky do simulado com X/titulo/cronometro+barra), senao o cartao sobe e fica por cima dele. */
-@media(min-width:901px){.pv-side{top:104px;max-height:calc(100vh - 120px);overflow-y:auto;overscroll-behavior:contain}.pv-side .pv-cart{overflow:visible;max-height:none}}
+   cabecalho sticky do simulado com X/titulo/cronometro+barra), senao o cartao sobe e fica por cima dele.
+   O .pv-cart nunca pode ter altura própria capada (max-height/overflow): ele e o botão "Entregar prova"
+   são blocos soltos dentro do .pv-side (não tem grid/flex no pai), então a altura real do .pv-cart é o
+   que empurra o botão pra baixo dele. Capar o .pv-cart só por dentro de uma media query faz o botão flutuar
+   por cima das últimas linhas em qualquer largura fora dela (é exatamente esse bug que já apareceu 2x) —
+   por isso essa regra fica incondicional, fora de @media, valendo em qualquer largura/zoom. */
+@media(min-width:901px){.pv-side{top:104px;max-height:calc(100vh - 120px);overflow-y:auto;overscroll-behavior:contain}}
+.pv-side .pv-cart{overflow:visible;max-height:none}
 @media(max-width:850px){.site-header{display:contents}.site-header .nav{position:fixed;left:0;right:0;top:auto;bottom:0;z-index:20;background:var(--card);border-top:1px solid var(--rule);border-bottom:0;padding:4px 8px calc(6px + env(safe-area-inset-bottom));box-shadow:none}.site-header .nav-in{width:100%;max-width:680px;min-height:0;margin:0 auto;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;overflow:visible}.nav-brand{display:none!important}.nav a{display:flex;flex-direction:column;flex:none;align-items:center;justify-content:center;gap:2px;min-height:54px;padding:0 4px;border-radius:0;font-size:12px}.nav .ico{width:20px;height:20px}.site-footer{display:none}.app{max-width:680px;min-height:100vh;flex:0 0 auto;padding:12px 12px calc(84px + env(safe-area-inset-bottom))}body[data-view=prova] .app{padding:0 12px 30px}.pag{padding:20px 12px 30px}.st-layout{grid-template-columns:1fr}.st-sidebar{position:static;max-height:350px;overflow:auto}.topic-list{padding-left:15px}}
 @media(max-width:540px){.site-footer-in{flex-direction:column;align-items:flex-start}.nav-in{justify-content:space-around}.nav a{font-size:11px;min-height:52px}.kpis{grid-template-columns:repeat(3,minmax(0,1fr))}.kpi{padding:9px}.kpi b{font-size:22px}}
 @media(min-width:851px){

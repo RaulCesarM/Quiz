@@ -5,8 +5,9 @@
 // aparecendo até o Claude trocá-las no próximo lote (ver GET /api/desempenho). O site pede a rodada inteira de uma vez.
 // "instante" funciona como em /api/questoes: as páginas seguintes usam só as respostas dadas até ele.
 // Também devolve, por matéria e tema (de todas as matérias), o total de perguntas, as tentativas, os acertos,
-// os erros para revisar e os votos, e, por dia (fuso de São Paulo), quantas perguntas você respondeu e
-// acertou nos últimos 400 dias: meta diária, sequência e progresso semanal e mensal da Stamina.
+// os erros para revisar e os votos; por dia (fuso de São Paulo), quantas perguntas você respondeu e
+// acertou nos últimos 400 dias: meta diária, sequência e progresso semanal e mensal da Stamina; e, por
+// matéria e dia, o mesmo total/acertos dos últimos 120 dias (diasMateria), pra tela de Rotina.
 import { sql, json, semBanco, falha, metodo, instante } from './_db.js';
 
 export default async function handler(req, res) {
@@ -25,7 +26,7 @@ export default async function handler(req, res) {
   const inst = instante(req.query.instante);
   try {
     const agora = inst || (await sql`select now()::text as agora`)[0].agora;
-    const [linhas, temas, dias] = await Promise.all([
+    const [linhas, temas, dias, diasMateria] = await Promise.all([
       sql`
         with u as (
           select distinct on (objetiva_id) objetiva_id, acertou
@@ -71,10 +72,18 @@ export default async function handler(req, res) {
                count(*)::int as n, count(*) filter (where acertou)::int as c
         from respostas_obj
         where respondida_em > now() - interval '400 days'
-        group by 1 order by 1`
+        group by 1 order by 1`,
+      sql`
+        select o.materia,
+               to_char(r.respondida_em at time zone 'America/Sao_Paulo', 'YYYY-MM-DD') as dia,
+               count(*)::int as n, count(*) filter (where r.acertou)::int as c
+        from respostas_obj r
+        join objetivas o on o.id = r.objetiva_id
+        where r.respondida_em > now() - interval '120 days'
+        group by 1, 2 order by 2, 1`
     ]);
     const total = linhas.length ? linhas[0].total : 0;
-    json(res, 200, { total, instante: agora, itens: linhas.map(({ total: _t, ...q }) => q), temas, dias });
+    json(res, 200, { total, instante: agora, itens: linhas.map(({ total: _t, ...q }) => q), temas, dias, diasMateria });
   } catch (e) {
     falha(res, e);
   }
