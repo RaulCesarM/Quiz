@@ -1607,5 +1607,2549 @@
     },
     "lote": 2,
     "origem": "banca"
+  },
+  {
+    "id": "fis-101",
+    "tema": "fis-001",
+    "ref": "",
+    "enunciado": "O Sistema Internacional de Unidades possui sete unidades de base, entre elas o metro, o quilograma, o segundo, o ampère, o kelvin, o mol e a candela, sendo unidades como o newton e o joule derivadas dessas sete.",
+    "gabarito": "C",
+    "mecanica": "afirmacao_direta",
+    "explicacao": {
+      "porque": "O texto lista exatamente essas sete unidades de base e afirma que newton e joule são derivados delas.",
+      "fundamento": "Definição das unidades de base do SI.",
+      "pegadinha": "Nenhuma pegadinha; é uma transcrição fiel do texto.",
+      "dica": "Memorize as sete grandezas de base: comprimento, massa, tempo, corrente, temperatura, quantidade de matéria e intensidade luminosa."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "fis-102",
+    "tema": "fis-001",
+    "ref": "",
+    "enunciado": "Para converter uma velocidade expressa em km/h para m/s, deve-se multiplicar o valor por 3,6.",
+    "gabarito": "E",
+    "mecanica": "inversao_operacao",
+    "explicacao": {
+      "porque": "O texto afirma o oposto: para transformar km/h em m/s divide-se por 3,6, e multiplica-se por 3,6 no sentido inverso (m/s para km/h).",
+      "fundamento": "1 km/h = 1000 m / 3600 s, logo 1 km/h = 1/3,6 m/s.",
+      "pegadinha": "Trocar o sentido da conversão é o erro mais comum cobrado em prova.",
+      "dica": "Lembre-se: de km/h para m/s, divide; de m/s para km/h, multiplica."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "fis-103",
+    "tema": "fis-001",
+    "ref": "",
+    "enunciado": "Um veículo trafegando a 108 km/h está se deslocando a aproximadamente 30 m/s.",
+    "gabarito": "C",
+    "mecanica": "calculo_conversao",
+    "explicacao": {
+      "porque": "O texto apresenta esse exemplo exato: 108 km/h (= 30 m/s).",
+      "fundamento": "108 / 3,6 = 30 m/s.",
+      "pegadinha": "Nenhuma; é um dado explícito do texto.",
+      "dica": "Confira a conversão dividindo por 3,6 e verificando se o resultado é coerente com a ordem de grandeza."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "fis-104",
+    "tema": "fis-001",
+    "ref": "",
+    "enunciado": "Um limite de via de 80 km/h corresponde a aproximadamente 80 m/s.",
+    "gabarito": "E",
+    "mecanica": "confusao_unidades",
+    "explicacao": {
+      "porque": "O texto indica que 80 km/h equivale a aproximadamente 22,2 m/s, e não 80 m/s.",
+      "fundamento": "80 / 3,6 ≈ 22,2 m/s.",
+      "pegadinha": "Confundir o valor numérico em km/h com o valor em m/s, ignorando a conversão.",
+      "dica": "Sempre converta antes de comparar velocidades dadas em unidades diferentes."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "fis-105",
+    "tema": "fis-001",
+    "ref": "",
+    "enunciado": "Unidades como o newton e o joule são consideradas unidades derivadas do SI, obtidas por relações matemáticas entre as grandezas de base.",
+    "gabarito": "C",
+    "mecanica": "afirmacao_direta",
+    "explicacao": {
+      "porque": "O texto afirma expressamente que todas as demais unidades, como newton, joule e m/s, são derivadas das sete unidades de base.",
+      "fundamento": "Unidades derivadas resultam de combinações das unidades de base do SI.",
+      "pegadinha": "Nenhuma; é transcrição do texto.",
+      "dica": "Associe unidades compostas (força, energia, velocidade) à ideia de derivação das unidades de base."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "fis-106",
+    "tema": "fis-001",
+    "ref": "",
+    "enunciado": "O quilograma, unidade de massa, é classificado como uma unidade derivada do Sistema Internacional.",
+    "gabarito": "E",
+    "mecanica": "troca_categoria",
+    "explicacao": {
+      "porque": "O texto classifica o quilograma como uma das sete unidades de base, e não como unidade derivada.",
+      "fundamento": "As sete unidades de base do SI incluem explicitamente o quilograma para massa.",
+      "pegadinha": "Inverter a categoria de uma unidade (de base para derivada) é pegadinha comum de interpretação.",
+      "dica": "Decore a lista fechada das sete unidades de base; tudo fora dela é derivado."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "fis-107",
+    "tema": "fis-001",
+    "ref": "",
+    "enunciado": "O prefixo mili, utilizado em conversões de distâncias em radares e sinalização viária, corresponde ao fator 10⁻³.",
+    "gabarito": "C",
+    "mecanica": "afirmacao_direta",
+    "explicacao": {
+      "porque": "O texto cita exatamente mili (10⁻³) como um dos prefixos do SI exigidos em prova.",
+      "fundamento": "Prefixos do SI: quilo (10³), centi (10⁻²), mili (10⁻³).",
+      "pegadinha": "Nenhuma; valor numérico conforme o texto.",
+      "dica": "Memorize a escala dos prefixos mais cobrados: quilo, centi e mili."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "fis-108",
+    "tema": "fis-001",
+    "ref": "",
+    "enunciado": "O prefixo centi corresponde ao fator 10⁻³ nas conversões de unidades do SI.",
+    "gabarito": "E",
+    "mecanica": "troca_valor",
+    "explicacao": {
+      "porque": "O texto define centi como 10⁻², e não 10⁻³, que corresponde ao prefixo mili.",
+      "fundamento": "Centi = 10⁻²; mili = 10⁻³.",
+      "pegadinha": "Trocar o valor numérico entre prefixos semelhantes (centi e mili) é pegadinha clássica.",
+      "dica": "Não confunda centi com mili: centi tem duas casas, mili tem três."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "fis-109",
+    "tema": "fis-002",
+    "ref": "",
+    "enunciado": "A massa é uma grandeza escalar, pois fica totalmente definida por um número e sua unidade, sem necessidade de direção ou sentido.",
+    "gabarito": "C",
+    "mecanica": "afirmacao_direta",
+    "explicacao": {
+      "porque": "O texto cita massa expressamente como exemplo de grandeza escalar.",
+      "fundamento": "Grandeza escalar é definida apenas por módulo e unidade.",
+      "pegadinha": "Nenhuma; conforme o texto.",
+      "dica": "Associe grandezas escalares a valores 'simples': massa, tempo, temperatura, energia."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "fis-110",
+    "tema": "fis-002",
+    "ref": "",
+    "enunciado": "A velocidade é classificada como grandeza escalar, pois basta informar seu módulo para descrevê-la completamente.",
+    "gabarito": "E",
+    "mecanica": "troca_categoria",
+    "explicacao": {
+      "porque": "O texto classifica a velocidade como grandeza vetorial, que exige módulo, direção e sentido.",
+      "fundamento": "Grandezas vetoriais citadas no texto: velocidade, aceleração, força e deslocamento.",
+      "pegadinha": "Tratar uma grandeza vetorial como se fosse escalar é erro comum de interpretação.",
+      "dica": "Decore as vetoriais do texto: velocidade, aceleração, força, deslocamento."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "fis-111",
+    "tema": "fis-002",
+    "ref": "",
+    "enunciado": "A força é uma grandeza vetorial, exigindo a especificação de direção e sentido além do módulo.",
+    "gabarito": "C",
+    "mecanica": "afirmacao_direta",
+    "explicacao": {
+      "porque": "O texto lista força entre as grandezas vetoriais citadas.",
+      "fundamento": "Grandeza vetorial exige módulo, direção e sentido.",
+      "pegadinha": "Nenhuma; conforme o texto.",
+      "dica": "Fixe o conjunto de vetoriais citadas no texto para não confundir com as escalares."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "fis-112",
+    "tema": "fis-002",
+    "ref": "",
+    "enunciado": "A temperatura é classificada como grandeza vetorial, pois necessita de direção e sentido para sua descrição completa.",
+    "gabarito": "E",
+    "mecanica": "troca_categoria",
+    "explicacao": {
+      "porque": "O texto classifica a temperatura como grandeza escalar, não vetorial.",
+      "fundamento": "Grandezas escalares citadas no texto: massa, tempo, temperatura, energia, distância percorrida.",
+      "pegadinha": "Inverter a classificação de uma grandeza escalar para vetorial é pegadinha recorrente.",
+      "dica": "Revise a lista de escalares do texto antes de julgar afirmações sobre classificação."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "fis-113",
+    "tema": "fis-002",
+    "ref": "",
+    "enunciado": "Duas viaturas podem apresentar a mesma velocidade escalar, como 80 km/h, mas possuir vetores velocidade diferentes caso estejam em sentidos opostos de uma via.",
+    "gabarito": "C",
+    "mecanica": "afirmacao_direta",
+    "explicacao": {
+      "porque": "O texto apresenta exatamente esse exemplo para diferenciar velocidade escalar de vetor velocidade.",
+      "fundamento": "Vetores com mesmo módulo e sentidos opostos são vetores distintos.",
+      "pegadinha": "Nenhuma; conforme o texto.",
+      "dica": "Lembre que o velocímetro só informa o módulo (velocidade escalar), não o vetor completo."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "fis-114",
+    "tema": "fis-002",
+    "ref": "",
+    "enunciado": "Dois vetores com o mesmo módulo são sempre considerados iguais, independentemente de sua direção ou sentido.",
+    "gabarito": "E",
+    "mecanica": "generalizacao_indevida",
+    "explicacao": {
+      "porque": "O texto afirma expressamente que essa é a pegadinha clássica de prova: vetores com mesmo módulo mas direções ou sentidos distintos são diferentes.",
+      "fundamento": "Um vetor só é definido por completo quando módulo, direção e sentido coincidem.",
+      "pegadinha": "Considerar apenas o módulo para afirmar igualdade entre vetores é a pegadinha citada no texto.",
+      "dica": "Para vetores serem iguais, módulo, direção e sentido devem coincidir simultaneamente."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "fis-115",
+    "tema": "fis-002",
+    "ref": "",
+    "enunciado": "O tempo é um exemplo de grandeza escalar, segundo a classificação apresentada no texto.",
+    "gabarito": "C",
+    "mecanica": "afirmacao_direta",
+    "explicacao": {
+      "porque": "O texto cita tempo entre os exemplos de grandezas escalares.",
+      "fundamento": "Grandeza escalar: definida por número e unidade.",
+      "pegadinha": "Nenhuma; conforme o texto.",
+      "dica": "Associe tempo, massa e temperatura como escalares clássicas."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "fis-116",
+    "tema": "fis-002",
+    "ref": "",
+    "enunciado": "O velocímetro de um veículo indica o vetor velocidade completo, incluindo direção e sentido do movimento.",
+    "gabarito": "E",
+    "mecanica": "extrapolacao_texto",
+    "explicacao": {
+      "porque": "O texto afirma que o velocímetro indica apenas o módulo do vetor velocidade (velocidade escalar), não o vetor completo.",
+      "fundamento": "Velocidade escalar é apenas o módulo da velocidade vetorial.",
+      "pegadinha": "Atribuir ao velocímetro informações que ele não fornece (direção e sentido) é erro de interpretação.",
+      "dica": "O velocímetro mostra só a intensidade (módulo); direção e sentido não aparecem nele."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "fis-117",
+    "tema": "fis-002",
+    "ref": "",
+    "enunciado": "O deslocamento é uma grandeza vetorial, pois sua descrição completa exige módulo, direção e sentido.",
+    "gabarito": "C",
+    "mecanica": "afirmacao_direta",
+    "explicacao": {
+      "porque": "O texto lista deslocamento entre as grandezas vetoriais citadas.",
+      "fundamento": "Deslocamento é grandeza vetorial por definição.",
+      "pegadinha": "Nenhuma; conforme o texto.",
+      "dica": "Fixe deslocamento como vetorial, distinto de distância percorrida (escalar)."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "fis-118",
+    "tema": "fis-002",
+    "ref": "",
+    "enunciado": "A energia é classificada pelo texto como grandeza vetorial, exigindo direção e sentido para sua descrição.",
+    "gabarito": "E",
+    "mecanica": "troca_categoria",
+    "explicacao": {
+      "porque": "O texto classifica energia como grandeza escalar, não vetorial.",
+      "fundamento": "Grandezas escalares citadas: massa, tempo, temperatura, energia, distância percorrida.",
+      "pegadinha": "Trocar a classificação de energia é pegadinha de interpretação baseada na lista do texto.",
+      "dica": "Releia a lista de escalares e vetoriais do texto para não inverter as categorias."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "fis-119",
+    "tema": "fis-003",
+    "ref": "",
+    "enunciado": "Para vetores perpendiculares entre si, o módulo do vetor resultante é calculado pelo Teorema de Pitágoras, dado por R = √(A² + B²).",
+    "gabarito": "C",
+    "mecanica": "afirmacao_direta",
+    "explicacao": {
+      "porque": "O texto apresenta exatamente essa fórmula para vetores perpendiculares.",
+      "fundamento": "Teorema de Pitágoras aplicado à composição de vetores ortogonais.",
+      "pegadinha": "Nenhuma; conforme o texto.",
+      "dica": "Associe vetores perpendiculares sempre ao uso do Teorema de Pitágoras, nunca à soma simples."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "fis-120",
+    "tema": "fis-003",
+    "ref": "",
+    "enunciado": "Quando dois vetores não são colineares, o módulo do vetor resultante deve ser obtido pela soma direta de seus módulos (A + B).",
+    "gabarito": "E",
+    "mecanica": "simplificacao_indevida",
+    "explicacao": {
+      "porque": "O texto afirma que somar diretamente os módulos (A + B) quando os vetores não são colineares é um erro grave, pois seria necessário decompor os vetores ou aplicar Pitágoras.",
+      "fundamento": "A soma algébrica simples só vale para vetores de mesma direção.",
+      "pegadinha": "A pegadinha citada no texto é justamente somar módulos de vetores não colineares diretamente.",
+      "dica": "Antes de somar módulos, verifique se os vetores têm a mesma direção; se não, use componentes ou Pitágoras."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "fis-121",
+    "tema": "fis-003",
+    "ref": "",
+    "enunciado": "Quando dois vetores possuem a mesma direção e o mesmo sentido, o módulo do vetor resultante é dado pela soma simples dos módulos.",
+    "gabarito": "C",
+    "mecanica": "afirmacao_direta",
+    "explicacao": {
+      "porque": "O texto afirma que, no mesmo sentido, a resultante é a soma dos módulos.",
+      "fundamento": "Vetores colineares de mesmo sentido se somam algebricamente.",
+      "pegadinha": "Nenhuma; conforme o texto.",
+      "dica": "Para vetores de mesma direção: mesmo sentido soma, sentidos opostos subtraem."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "fis-122",
+    "tema": "fis-003",
+    "ref": "",
+    "enunciado": "A decomposição vetorial consiste em substituir dois ou mais vetores por um único vetor que produza o mesmo efeito do conjunto original.",
+    "gabarito": "E",
+    "mecanica": "inversao_conceito",
+    "explicacao": {
+      "porque": "O texto define o oposto: a decomposição substitui um único vetor por duas ou mais componentes (geralmente ortogonais), e não o contrário.",
+      "fundamento": "Decomposição vetorial: de um vetor para suas componentes ortogonais.",
+      "pegadinha": "Inverter os conceitos de decomposição e composição (soma) vetorial é pegadinha de leitura.",
+      "dica": "Decomposição vai de 1 vetor para várias componentes; soma vai de vários vetores para 1 resultante."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "fis-123",
+    "tema": "fis-003",
+    "ref": "",
+    "enunciado": "Na travessia de um rio por um barco empurrado lateralmente pela correnteza, a resultante da velocidade deve ser obtida por decomposição vetorial ou pelo Teorema de Pitágoras, e não pela soma direta dos módulos.",
+    "gabarito": "C",
+    "mecanica": "afirmacao_direta",
+    "explicacao": {
+      "porque": "O texto cita exatamente essa aplicação prática como exemplo de composição de velocidades perpendiculares.",
+      "fundamento": "Vetores perpendiculares (velocidade do barco e da correnteza) exigem Pitágoras, não soma direta.",
+      "pegadinha": "Nenhuma; conforme o texto.",
+      "dica": "Lembre-se do exemplo do rio/vento lateral como aplicação clássica de vetores perpendiculares."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "fis-124",
+    "tema": "fis-004",
+    "ref": "",
+    "enunciado": "A trajetória de um corpo depende do referencial adotado, podendo um mesmo movimento parecer retilíneo para um observador e curvilíneo para outro.",
+    "gabarito": "C",
+    "mecanica": "afirmacao_direta",
+    "explicacao": {
+      "porque": "O texto afirma expressamente essa dependência da trajetória em relação ao referencial escolhido.",
+      "fundamento": "Trajetória é relativa ao referencial, assim como o próprio movimento.",
+      "pegadinha": "Nenhuma; conforme o texto.",
+      "dica": "Associe sempre trajetória e movimento à ideia de relatividade ao referencial escolhido."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "fis-125",
+    "tema": "fis-004",
+    "ref": "",
+    "enunciado": "A distância percorrida é uma grandeza vetorial, pois depende da direção e do sentido do deslocamento do corpo.",
+    "gabarito": "E",
+    "mecanica": "troca_categoria",
+    "explicacao": {
+      "porque": "O texto define a distância percorrida como grandeza escalar, sempre positiva, soma de todos os trechos trafegados.",
+      "fundamento": "Distância percorrida: grandeza escalar; deslocamento: grandeza vetorial.",
+      "pegadinha": "Confundir distância percorrida (escalar) com deslocamento (vetorial) é a pegadinha central do texto.",
+      "dica": "Distância percorrida nunca é negativa e não tem direção; deslocamento sim."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "fis-126",
+    "tema": "fis-004",
+    "ref": "",
+    "enunciado": "O deslocamento é definido como a diferença entre a posição final e a posição inicial do móvel (ΔS = S - S0).",
+    "gabarito": "C",
+    "mecanica": "afirmacao_direta",
+    "explicacao": {
+      "porque": "O texto apresenta exatamente essa definição e fórmula para deslocamento.",
+      "fundamento": "Deslocamento é a variação de posição, não o caminho percorrido.",
+      "pegadinha": "Nenhuma; conforme o texto.",
+      "dica": "Memorize a fórmula ΔS = S - S0 como definição de deslocamento."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "fis-127",
+    "tema": "fis-004",
+    "ref": "",
+    "enunciado": "O deslocamento de um veículo é sempre igual à distância total percorrida por ele durante o trajeto.",
+    "gabarito": "E",
+    "mecanica": "generalizacao_indevida",
+    "explicacao": {
+      "porque": "O texto afirma que o deslocamento pode ser nulo mesmo que o veículo tenha percorrido uma grande distância, mostrando que os dois conceitos não são sempre iguais.",
+      "fundamento": "Deslocamento considera apenas posições inicial e final; distância soma todo o trajeto.",
+      "pegadinha": "Assumir que deslocamento e distância percorrida sempre coincidem é o erro central apontado no texto.",
+      "dica": "Pense no trajeto de ida e volta: distância é grande, mas deslocamento pode ser zero."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "fis-128",
+    "tema": "fis-004",
+    "ref": "",
+    "enunciado": "Um policial que sai da base, patrulha a rodovia e retorna ao ponto de partida apresenta deslocamento nulo, mesmo tendo percorrido uma distância considerável.",
+    "gabarito": "C",
+    "mecanica": "afirmacao_direta",
+    "explicacao": {
+      "porque": "O texto apresenta exatamente esse exemplo para ilustrar a diferença entre distância percorrida e deslocamento.",
+      "fundamento": "Se a posição final coincide com a inicial, o deslocamento é zero, independente da distância percorrida.",
+      "pegadinha": "Nenhuma; conforme o texto.",
+      "dica": "Use o exemplo do trajeto de ida e volta como referência para questões sobre deslocamento nulo."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "fis-129",
+    "tema": "fis-004",
+    "ref": "",
+    "enunciado": "O referencial é fixo e imutável, de modo que a trajetória de um corpo não pode ser interpretada de formas diferentes por observadores distintos.",
+    "gabarito": "E",
+    "mecanica": "inversao_conceito",
+    "explicacao": {
+      "porque": "O texto afirma o oposto: a trajetória depende do referencial escolhido, podendo parecer retilínea para um observador e curvilínea para outro.",
+      "fundamento": "Referencial é uma escolha, e a descrição do movimento muda conforme essa escolha.",
+      "pegadinha": "Afirmar que o referencial é único e fixo contraria a definição apresentada no texto.",
+      "dica": "Lembre-se: não existe movimento absoluto, apenas em relação a um referencial."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "fis-130",
+    "tema": "fis-004",
+    "ref": "",
+    "enunciado": "A posição é o valor que localiza o móvel em um instante específico em uma trajetória orientada, geralmente medida a partir de uma origem adotada.",
+    "gabarito": "C",
+    "mecanica": "afirmacao_direta",
+    "explicacao": {
+      "porque": "O texto define posição exatamente dessa forma.",
+      "fundamento": "Posição é a medida da localização do móvel ao longo da trajetória orientada.",
+      "pegadinha": "Nenhuma; conforme o texto.",
+      "dica": "Associe posição a um valor numérico referenciado a uma origem na trajetória."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "fis-131",
+    "tema": "fis-004",
+    "ref": "",
+    "enunciado": "A distância percorrida por um veículo pode assumir valores negativos quando o veículo retorna ao ponto de origem.",
+    "gabarito": "E",
+    "mecanica": "extrapolacao_texto",
+    "explicacao": {
+      "porque": "O texto afirma que a distância percorrida é sempre positiva, por ser a soma de todos os trechos trafegados.",
+      "fundamento": "Distância percorrida é uma grandeza escalar sempre positiva.",
+      "pegadinha": "Atribuir sinal negativo a uma grandeza definida no texto como sempre positiva é erro de interpretação.",
+      "dica": "Distância percorrida soma módulos de trechos, por isso nunca é negativa."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "fis-132",
+    "tema": "fis-004",
+    "ref": "",
+    "enunciado": "A trajetória de um corpo pode ser retilínea, curvilínea ou circular, dependendo do movimento e do referencial considerado.",
+    "gabarito": "C",
+    "mecanica": "afirmacao_direta",
+    "explicacao": {
+      "porque": "O texto afirma expressamente essas três possibilidades para a trajetória.",
+      "fundamento": "Classificação da trajetória conforme o formato do caminho percorrido.",
+      "pegadinha": "Nenhuma; conforme o texto.",
+      "dica": "Fixe os três tipos de trajetória citados: retilínea, curvilínea e circular."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "fis-133",
+    "tema": "fis-004",
+    "ref": "",
+    "enunciado": "O deslocamento é uma grandeza escalar, pois é definido apenas pela diferença numérica entre duas posições.",
+    "gabarito": "E",
+    "mecanica": "troca_categoria",
+    "explicacao": {
+      "porque": "O texto apresenta o deslocamento como grandeza vetorial, ainda que calculado pela diferença de posições, pois envolve direção e sentido no trajeto considerado.",
+      "fundamento": "Deslocamento é classificado como grandeza vetorial no contexto de cinemática.",
+      "pegadinha": "Tratar o deslocamento como escalar só porque seu cálculo envolve uma subtração é erro de interpretação.",
+      "dica": "Associe deslocamento sempre a vetor, mesmo quando expresso por uma fórmula numérica simples."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "fis-134",
+    "tema": "fis-005",
+    "ref": "",
+    "enunciado": "A velocidade escalar média é definida pela razão entre a variação de espaço e o intervalo de tempo correspondente, expressa por Vm = ΔS / Δt.",
+    "gabarito": "C",
+    "mecanica": "afirmacao_direta",
+    "explicacao": {
+      "porque": "O texto apresenta exatamente essa definição e fórmula para velocidade escalar média.",
+      "fundamento": "Vm = ΔS / Δt é a definição clássica de velocidade escalar média.",
+      "pegadinha": "Nenhuma; conforme o texto.",
+      "dica": "Memorize a fórmula Vm = ΔS / Δt como base para resolver questões de cinemática."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "fis-135",
+    "tema": "fis-005",
+    "ref": "",
+    "enunciado": "A velocidade escalar instantânea corresponde ao limite da velocidade média quando o intervalo de tempo considerado tende ao infinito.",
+    "gabarito": "E",
+    "mecanica": "troca_valor",
+    "explicacao": {
+      "porque": "O texto afirma que a velocidade instantânea é o limite da velocidade média quando o intervalo de tempo tende a zero, não ao infinito.",
+      "fundamento": "Velocidade instantânea: limite de Vm quando Δt → 0.",
+      "pegadinha": "Trocar 'tende a zero' por 'tende ao infinito' é pegadinha clássica de leitura em definições de limite.",
+      "dica": "Associe velocidade instantânea a um intervalo de tempo cada vez menor, tendendo a zero."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "fis-136",
+    "tema": "fis-005",
+    "ref": "",
+    "enunciado": "Um radar fixo de fiscalização mede a velocidade instantânea do veículo em um ponto específico da via.",
+    "gabarito": "C",
+    "mecanica": "afirmacao_direta",
+    "explicacao": {
+      "porque": "O texto afirma exatamente que um radar fixo mede a velocidade instantânea em um ponto específico da via.",
+      "fundamento": "Radares fixos capturam a velocidade no instante em que o veículo passa pelo ponto de medição.",
+      "pegadinha": "Nenhuma; conforme o texto.",
+      "dica": "Associe radar fixo à velocidade instantânea e radar de dois pontos à velocidade média."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "fis-137",
+    "tema": "fis-005",
+    "ref": "",
+    "enunciado": "Para calcular a velocidade média de um trajeto com trechos percorridos em tempos diferentes, deve-se fazer a média aritmética simples das velocidades de cada trecho.",
+    "gabarito": "E",
+    "mecanica": "simplificacao_indevida",
+    "explicacao": {
+      "porque": "O texto afirma que essa é a pegadinha mais comum de prova, e que o correto é usar a razão entre a distância total e o tempo total (Vm = ΔS total / Δt total), e não a média aritmética simples quando os tempos são diferentes.",
+      "fundamento": "Velocidade média correta: Vm = distância total / tempo total.",
+      "pegadinha": "Usar média aritmética simples das velocidades com tempos de percurso diferentes é o erro explicitamente apontado no texto.",
+      "dica": "Sempre que os tempos dos trechos forem diferentes, calcule Vm pela razão entre totais, nunca pela média simples das velocidades."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "fis-138",
+    "tema": "fis-005",
+    "ref": "",
+    "enunciado": "Um radar do tipo 'pardal móvel' com dois pontos de controle pode calcular a velocidade média do veículo entre esses marcos, identificando quem reduz a velocidade apenas ao passar pelo equipamento fixo.",
+    "gabarito": "C",
+    "mecanica": "afirmacao_direta",
+    "explicacao": {
+      "porque": "O texto descreve exatamente esse funcionamento para o radar de dois pontos de controle.",
+      "fundamento": "Velocidade média entre dois marcos permite identificar reduções pontuais e artificiais de velocidade.",
+      "pegadinha": "Nenhuma; conforme o texto.",
+      "dica": "Relacione radares de dois pontos ao cálculo de velocidade média, não instantânea."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "fis-139",
+    "tema": "fis-005",
+    "ref": "",
+    "enunciado": "O velocímetro de um veículo indica a velocidade escalar média do trajeto percorrido até aquele momento.",
+    "gabarito": "E",
+    "mecanica": "troca_conceito",
+    "explicacao": {
+      "porque": "O texto afirma que o velocímetro indica a velocidade escalar instantânea, correspondente ao valor naquele determinado momento, e não a velocidade média do trajeto.",
+      "fundamento": "Velocidade instantânea: valor indicado pelo velocímetro em um dado momento.",
+      "pegadinha": "Confundir velocidade instantânea (velocímetro) com velocidade média é erro comum de interpretação.",
+      "dica": "O velocímetro sempre mostra o valor instantâneo, nunca a média do percurso."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "fis-140",
+    "tema": "fis-006",
+    "ref": "",
+    "enunciado": "A aceleração escalar média é definida pela razão entre a variação de velocidade (velocidade final menos velocidade inicial) e o intervalo de tempo decorrido.",
+    "gabarito": "C",
+    "mecanica": "definicao_direta",
+    "explicacao": {
+      "porque": "O item reproduz corretamente a definição de aceleração escalar média.",
+      "fundamento": "am = ΔV / Δt, em que ΔV é a variação de velocidade (V final menos V inicial) e Δt é o intervalo de tempo decorrido.",
+      "pegadinha": "Nenhuma: é a definição literal do conceito.",
+      "dica": "Memorize a fórmula am = ΔV/Δt e o que cada letra representa."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "fis-141",
+    "tema": "fis-006",
+    "ref": "",
+    "enunciado": "Uma aceleração escalar negativa indica, por si só, que o movimento do corpo está necessariamente ficando mais lento.",
+    "gabarito": "E",
+    "mecanica": "inversao_logica",
+    "explicacao": {
+      "porque": "O sinal da aceleração isoladamente não determina se o movimento é acelerado ou retardado.",
+      "fundamento": "O sinal da aceleração não indica, por si só, se o movimento é \"rápido\" ou \"devagar\": o que define se um movimento é acelerado ou retardado é a relação entre os sinais de velocidade e aceleração.",
+      "pegadinha": "A banca insinua que basta olhar o sinal da aceleração, ignorando que é preciso compará-lo ao sinal da velocidade.",
+      "dica": "Sempre compare o sinal da velocidade com o da aceleração antes de concluir se o movimento acelera ou retarda."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "fis-142",
+    "tema": "fis-006",
+    "ref": "",
+    "enunciado": "Um movimento é classificado como acelerado quando a velocidade e a aceleração possuem o mesmo sinal, resultando em aumento do módulo da velocidade.",
+    "gabarito": "C",
+    "mecanica": "definicao_direta",
+    "explicacao": {
+      "porque": "O item corresponde exatamente à regra apresentada no texto para movimento acelerado.",
+      "fundamento": "Quando ambos têm o mesmo sinal, o movimento é acelerado (o módulo da velocidade aumenta).",
+      "pegadinha": "Nenhuma: é a regra literal do texto.",
+      "dica": "Associe \"mesmo sinal\" a \"acelerado\" e \"sinais opostos\" a \"retardado\"."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "fis-143",
+    "tema": "fis-006",
+    "ref": "",
+    "enunciado": "O movimento é dito retardado quando a velocidade e a aceleração apresentam o mesmo sinal.",
+    "gabarito": "E",
+    "mecanica": "inversao_logica",
+    "explicacao": {
+      "porque": "O texto afirma o oposto: retardado ocorre quando os sinais são diferentes.",
+      "fundamento": "Quando têm sinais opostos, o movimento é retardado (o módulo da velocidade diminui), mesmo que a aceleração seja positiva.",
+      "pegadinha": "Troca proposital da condição: a banca inverte \"sinais opostos\" por \"mesmo sinal\".",
+      "dica": "Leia com atenção se a questão fala em \"mesmo sinal\" ou \"sinais opostos\" antes de marcar."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "fis-144",
+    "tema": "fis-006",
+    "ref": "",
+    "enunciado": "Um veículo em marcha à ré que está acelerando possui velocidade negativa e aceleração também negativa, caracterizando movimento acelerado.",
+    "gabarito": "C",
+    "mecanica": "aplicacao_direta",
+    "explicacao": {
+      "porque": "É exatamente o exemplo clássico citado no texto para ilustrar movimento acelerado com grandezas negativas.",
+      "fundamento": "Um veículo em marcha à ré que acelera possui velocidade negativa e aceleração também negativa (movimento acelerado).",
+      "pegadinha": "Nenhuma: é o exemplo dado explicitamente.",
+      "dica": "Decore o exemplo da marcha à ré: mesmo sinal (negativo e negativo) = acelerado."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "fis-145",
+    "tema": "fis-006",
+    "ref": "",
+    "enunciado": "Um veículo em marcha à ré que está freando possui velocidade negativa e aceleração também negativa, configurando movimento retardado.",
+    "gabarito": "E",
+    "mecanica": "pegadinha_classica",
+    "explicacao": {
+      "porque": "No exemplo do texto, o veículo em marcha à ré que freia tem aceleração positiva (sinal oposto ao da velocidade), não negativa.",
+      "fundamento": "o mesmo veículo freando possui velocidade negativa e aceleração positiva (movimento retardado).",
+      "pegadinha": "Essa é a pegadinha clássica de concurso citada no texto: a banca troca o sinal da aceleração na frenagem.",
+      "dica": "No exemplo da marcha à ré, freada = aceleração de sinal oposto à velocidade (positiva), não o mesmo sinal."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "fis-146",
+    "tema": "fis-006",
+    "ref": "",
+    "enunciado": "A aceleração escalar instantânea representa a taxa de variação da velocidade em um exato momento, sendo relevante na análise de uma frenagem brusca.",
+    "gabarito": "C",
+    "mecanica": "definicao_direta",
+    "explicacao": {
+      "porque": "O item reproduz corretamente o conceito de aceleração instantânea e sua aplicação citada no texto.",
+      "fundamento": "A aceleração escalar instantânea, por sua vez, representa a taxa de variação da velocidade em um exato momento, e é o valor relevante quando se analisa o comportamento do veículo ponto a ponto, como em uma frenagem brusca.",
+      "pegadinha": "Nenhuma: é a definição literal do texto.",
+      "dica": "Diferencie aceleração média (intervalo) de aceleração instantânea (ponto a ponto no tempo)."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "fis-147",
+    "tema": "fis-006",
+    "ref": "",
+    "enunciado": "Basta observar isoladamente se a aceleração é positiva ou negativa para concluir se um movimento é rápido ou devagar, dispensando a análise do sinal da velocidade.",
+    "gabarito": "E",
+    "mecanica": "pegadinha_classica",
+    "explicacao": {
+      "porque": "O texto afirma expressamente que o sinal da aceleração, isoladamente, não basta para essa conclusão.",
+      "fundamento": "O sinal da aceleração não indica, por si só, se o movimento é \"rápido\" ou \"devagar\".",
+      "pegadinha": "A banca tenta induzir a análise isolada de apenas uma grandeza, quando é necessária a comparação entre os sinais de velocidade e aceleração.",
+      "dica": "Nunca julgue o tipo de movimento olhando só o sinal da aceleração; sempre combine com o sinal da velocidade."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "fis-148",
+    "tema": "fis-006",
+    "ref": "",
+    "enunciado": "Quando a velocidade e a aceleração de um corpo possuem sinais opostos, o módulo da velocidade diminui ao longo do tempo.",
+    "gabarito": "C",
+    "mecanica": "definicao_direta",
+    "explicacao": {
+      "porque": "O item reproduz corretamente a regra de movimento retardado do texto.",
+      "fundamento": "quando têm sinais opostos, o movimento é retardado (o módulo da velocidade diminui).",
+      "pegadinha": "Nenhuma: é a regra literal do texto.",
+      "dica": "Sinais opostos entre V e a sempre indicam diminuição do módulo da velocidade (retardado)."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "fis-149",
+    "tema": "fis-006",
+    "ref": "",
+    "enunciado": "Um corpo com velocidade positiva e aceleração negativa está necessariamente em movimento acelerado, já que a aceleração atua sobre o corpo.",
+    "gabarito": "E",
+    "mecanica": "pegadinha_classica",
+    "explicacao": {
+      "porque": "Velocidade positiva e aceleração negativa são sinais opostos, o que caracteriza movimento retardado, e não acelerado.",
+      "fundamento": "quando têm sinais opostos, o movimento é retardado (o módulo da velocidade diminui), mesmo que a aceleração seja positiva.",
+      "pegadinha": "A banca insinua que a simples existência de aceleração (não nula) já implica movimento acelerado, ignorando a regra dos sinais.",
+      "dica": "Verifique sempre se os sinais de V e a coincidem (acelerado) ou divergem (retardado) antes de classificar o movimento."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "fis-150",
+    "tema": "fis-007",
+    "ref": "",
+    "enunciado": "No gráfico posição x tempo, a inclinação (coeficiente angular) da curva em cada ponto fornece a velocidade instantânea do móvel.",
+    "gabarito": "C",
+    "mecanica": "definicao_direta",
+    "explicacao": {
+      "porque": "O item reproduz corretamente a interpretação gráfica apresentada no texto.",
+      "fundamento": "No gráfico posição x tempo, a inclinação (coeficiente angular) da curva em cada ponto fornece a velocidade instantânea.",
+      "pegadinha": "Nenhuma: é a leitura literal do gráfico descrita no texto.",
+      "dica": "Posição x tempo → inclinação = velocidade."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "fis-151",
+    "tema": "fis-007",
+    "ref": "",
+    "enunciado": "No gráfico velocidade x tempo, a inclinação da reta fornece diretamente o deslocamento do móvel no intervalo considerado.",
+    "gabarito": "E",
+    "mecanica": "inversao_logica",
+    "explicacao": {
+      "porque": "A inclinação do gráfico velocidade x tempo fornece a aceleração; quem fornece o deslocamento é a área sob a curva.",
+      "fundamento": "no gráfico velocidade x tempo, a inclinação da reta fornece a aceleração, e a área sob a curva corresponde ao deslocamento no intervalo considerado.",
+      "pegadinha": "A banca troca as duas grandezas associadas ao gráfico v x t: inclinação (aceleração) por área (deslocamento).",
+      "dica": "Velocidade x tempo → inclinação = aceleração; área sob a curva = deslocamento."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "fis-152",
+    "tema": "fis-007",
+    "ref": "",
+    "enunciado": "A área sob a curva do gráfico velocidade x tempo corresponde ao deslocamento do móvel no intervalo considerado.",
+    "gabarito": "C",
+    "mecanica": "definicao_direta",
+    "explicacao": {
+      "porque": "O item reproduz corretamente a interpretação gráfica apresentada no texto.",
+      "fundamento": "a área sob a curva corresponde ao deslocamento no intervalo considerado.",
+      "pegadinha": "Nenhuma: é a leitura literal do gráfico descrita no texto.",
+      "dica": "Memorize: área do gráfico v x t = deslocamento."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "fis-153",
+    "tema": "fis-007",
+    "ref": "",
+    "enunciado": "No MRU, o gráfico posição x tempo tem formato de parábola, enquanto no MUV esse gráfico é uma reta inclinada.",
+    "gabarito": "E",
+    "mecanica": "inversao_logica",
+    "explicacao": {
+      "porque": "O texto afirma o contrário: no MRU o gráfico posição x tempo é reta inclinada, e no MUV é parábola.",
+      "fundamento": "no MRU, o gráfico posição x tempo é uma reta inclinada e o gráfico velocidade x tempo é uma reta horizontal; no MUV, o gráfico posição x tempo é uma parábola.",
+      "pegadinha": "A banca inverte os formatos de gráfico associados a cada tipo de movimento.",
+      "dica": "MRU → posição x tempo é reta; MUV → posição x tempo é parábola. Não inverta."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "fis-154",
+    "tema": "fis-007",
+    "ref": "",
+    "enunciado": "No MUV, o gráfico velocidade x tempo é representado por uma reta inclinada.",
+    "gabarito": "C",
+    "mecanica": "definicao_direta",
+    "explicacao": {
+      "porque": "O item reproduz corretamente a característica do gráfico velocidade x tempo no MUV.",
+      "fundamento": "no MUV, (...) o gráfico velocidade x tempo é uma reta inclinada.",
+      "pegadinha": "Nenhuma: é a descrição literal do texto.",
+      "dica": "MUV → velocidade x tempo é reta inclinada (aceleração constante e não nula)."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "fis-155",
+    "tema": "fis-007",
+    "ref": "",
+    "enunciado": "No MRU, o gráfico velocidade x tempo é uma reta inclinada, refletindo a variação constante da velocidade.",
+    "gabarito": "E",
+    "mecanica": "inversao_logica",
+    "explicacao": {
+      "porque": "No MRU a velocidade é constante, logo o gráfico velocidade x tempo é uma reta horizontal, e não inclinada.",
+      "fundamento": "no MRU, o gráfico posição x tempo é uma reta inclinada e o gráfico velocidade x tempo é uma reta horizontal.",
+      "pegadinha": "A banca atribui ao MRU uma característica (reta inclinada em v x t) que pertence ao MUV.",
+      "dica": "MRU → velocidade x tempo é reta horizontal, pois a velocidade não varia."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "fis-156",
+    "tema": "fis-007",
+    "ref": "",
+    "enunciado": "Quando há trechos de velocidade negativa no gráfico velocidade x tempo, a área correspondente, que fica abaixo do eixo do tempo, deve ser subtraída, e não somada, no cálculo do deslocamento total.",
+    "gabarito": "C",
+    "mecanica": "definicao_direta",
+    "explicacao": {
+      "porque": "O item reproduz corretamente a regra destacada no texto sobre áreas abaixo do eixo do tempo.",
+      "fundamento": "nesse caso, a área abaixo do eixo deve ser subtraída, e não somada, pois representa deslocamento em sentido contrário.",
+      "pegadinha": "Nenhuma: é a regra literal apresentada como a pegadinha mais frequente do tema.",
+      "dica": "Área acima do eixo soma, área abaixo do eixo subtrai no cálculo do deslocamento."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "fis-157",
+    "tema": "fis-007",
+    "ref": "",
+    "enunciado": "Os gráficos da cinemática têm utilidade limitada, sendo sempre necessário resolver as equações horárias para interpretar corretamente o movimento.",
+    "gabarito": "E",
+    "mecanica": "inversao_logica",
+    "explicacao": {
+      "porque": "O texto afirma que os gráficos são ferramentas essenciais justamente para interpretar o movimento sem a necessidade de resolver equações.",
+      "fundamento": "sendo ferramentas essenciais para interpretar o movimento sem a necessidade de resolver equações.",
+      "pegadinha": "A banca nega o papel central dos gráficos descrito no texto, afirmando que eles seriam dispensáveis.",
+      "dica": "Lembre-se: os gráficos substituem, e não dependem de, a resolução das equações horárias."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "fis-158",
+    "tema": "fis-008",
+    "ref": "",
+    "enunciado": "O Movimento Retilíneo Uniforme (MRU) ocorre em trajetória reta com velocidade escalar constante, ou seja, com aceleração nula.",
+    "gabarito": "C",
+    "mecanica": "definicao_direta",
+    "explicacao": {
+      "porque": "O item reproduz corretamente a definição de MRU apresentada no texto.",
+      "fundamento": "O Movimento Retilíneo Uniforme (MRU) é o movimento que ocorre em trajetória reta com velocidade escalar constante, ou seja, sem aceleração (a = 0).",
+      "pegadinha": "Nenhuma: é a definição literal do conceito.",
+      "dica": "MRU = trajetória reta + velocidade constante + aceleração zero."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "fis-159",
+    "tema": "fis-008",
+    "ref": "",
+    "enunciado": "No MRU, o móvel percorre distâncias diferentes em intervalos de tempo iguais, em razão da variação constante da velocidade.",
+    "gabarito": "E",
+    "mecanica": "inversao_logica",
+    "explicacao": {
+      "porque": "No MRU a velocidade é constante, de modo que o móvel percorre distâncias iguais em intervalos de tempo iguais, e não diferentes.",
+      "fundamento": "de modo que o móvel percorre distâncias iguais em intervalos de tempo iguais.",
+      "pegadinha": "A banca inverte a característica central do MRU, atribuindo variação de velocidade que na verdade não existe nesse movimento.",
+      "dica": "MRU: espaços iguais em tempos iguais, pois a velocidade é constante."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "fis-160",
+    "tema": "fis-008",
+    "ref": "",
+    "enunciado": "A equação horária da posição no MRU é dada por S = S0 + V·t, em que S0 é a posição inicial e V é a velocidade constante do móvel.",
+    "gabarito": "C",
+    "mecanica": "definicao_direta",
+    "explicacao": {
+      "porque": "O item reproduz corretamente a equação horária do MRU apresentada no texto.",
+      "fundamento": "Sua equação horária da posição é S = S0 + V·t, em que S0 é a posição inicial, V é a velocidade constante (...) e t é o tempo decorrido.",
+      "pegadinha": "Nenhuma: é a fórmula literal do texto.",
+      "dica": "Decore S = S0 + V·t e o significado de cada termo."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "fis-161",
+    "tema": "fis-008",
+    "ref": "",
+    "enunciado": "Na equação horária do MRU, a velocidade V é considerada negativa quando o movimento é progressivo e positiva quando é retrógrado.",
+    "gabarito": "E",
+    "mecanica": "inversao_logica",
+    "explicacao": {
+      "porque": "O texto estabelece o oposto: V é positiva se o movimento é progressivo e negativa se retrógrado.",
+      "fundamento": "V é a velocidade constante (positiva se o movimento é progressivo, negativa se retrógrado) e t é o tempo decorrido.",
+      "pegadinha": "A banca troca os sinais associados a movimento progressivo e retrógrado.",
+      "dica": "Progressivo = velocidade positiva; retrógrado = velocidade negativa. Não inverta essa associação."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "fis-162",
+    "tema": "fis-008",
+    "ref": "",
+    "enunciado": "No uso da equação do MRU, caso a velocidade esteja em km/h e o tempo em minutos, é obrigatório converter as unidades para uma base comum antes de aplicar a fórmula.",
+    "gabarito": "C",
+    "mecanica": "definicao_direta",
+    "explicacao": {
+      "porque": "O item reproduz corretamente a pegadinha de unidades destacada no texto sobre o MRU.",
+      "fundamento": "se a velocidade está em km/h e o tempo é dado em minutos, é obrigatório converter para uma base comum (geralmente horas ou segundos) antes de aplicar a fórmula, sob pena de erro grosseiro no resultado.",
+      "pegadinha": "Nenhuma: é a regra literal apontada como a pegadinha mais comum do tema.",
+      "dica": "Sempre confira se velocidade e tempo estão na mesma base de unidades antes de calcular."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "fis-163",
+    "tema": "fis-008",
+    "ref": "",
+    "enunciado": "É possível aplicar diretamente a equação horária do MRU mesmo quando a velocidade está em km/h e o tempo em minutos, sem necessidade de conversão de unidades.",
+    "gabarito": "E",
+    "mecanica": "pegadinha_classica",
+    "explicacao": {
+      "porque": "O texto afirma que, nesse caso, a conversão para uma base comum é obrigatória, sob pena de erro grosseiro no resultado.",
+      "fundamento": "é obrigatório converter para uma base comum (geralmente horas ou segundos) antes de aplicar a fórmula, sob pena de erro grosseiro no resultado.",
+      "pegadinha": "A banca tenta fazer o candidato ignorar a necessidade de padronizar as unidades antes do cálculo.",
+      "dica": "Unidades diferentes (km/h e min) nunca podem ser misturadas diretamente na fórmula do MRU."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "fis-164",
+    "tema": "fis-008",
+    "ref": "",
+    "enunciado": "A equação horária do MRU é amplamente utilizada em questões envolvendo fiscalização por radar e cálculo de tempo de percurso em rodovias.",
+    "gabarito": "C",
+    "mecanica": "definicao_direta",
+    "explicacao": {
+      "porque": "O item reproduz corretamente a aplicação prática do MRU citada no texto.",
+      "fundamento": "Essa é a base matemática para o cálculo de distâncias percorridas por veículos em velocidade constante, muito usada em questões envolvendo fiscalização por radar e cálculo de tempo de percurso em rodovias.",
+      "pegadinha": "Nenhuma: é a aplicação literal descrita no texto.",
+      "dica": "Associe o MRU a contextos de radar e cálculo de tempo de percurso, comuns em provas de trânsito."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "fis-165",
+    "tema": "fis-008",
+    "ref": "",
+    "enunciado": "No MRU, a velocidade escalar do móvel varia de forma constante ao longo de toda a trajetória percorrida.",
+    "gabarito": "E",
+    "mecanica": "inversao_logica",
+    "explicacao": {
+      "porque": "No MRU a velocidade escalar é constante (não varia), característica que define esse tipo de movimento.",
+      "fundamento": "é o movimento que ocorre em trajetória reta com velocidade escalar constante.",
+      "pegadinha": "A banca contradiz a própria definição do MRU, afirmando haver variação de velocidade onde ela é constante.",
+      "dica": "Se a questão disser que a velocidade \"varia\" no MRU, está errada: no MRU a velocidade é constante."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "fis-166",
+    "tema": "fis-008",
+    "ref": "",
+    "enunciado": "É preciso atenção ao sinal da velocidade quando dois referenciais adotam sentidos opostos como positivo.",
+    "gabarito": "C",
+    "mecanica": "definicao_direta",
+    "explicacao": {
+      "porque": "O item reproduz corretamente a observação final do texto sobre o cuidado com sinais e referenciais.",
+      "fundamento": "é preciso atenção ao sinal da velocidade quando dois referenciais adotam sentidos opostos como positivo.",
+      "pegadinha": "Nenhuma: é a advertência literal do texto.",
+      "dica": "Antes de resolver, confirme qual sentido cada referencial do problema considera positivo."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "fis-167",
+    "tema": "fis-008",
+    "ref": "",
+    "enunciado": "Na equação horária do MRU, a posição inicial S0 é um termo dispensável, pois a posição final depende apenas da velocidade e do tempo decorrido.",
+    "gabarito": "E",
+    "mecanica": "pegadinha_classica",
+    "explicacao": {
+      "porque": "Na equação S = S0 + V·t, a posição inicial S0 é somada ao produto V·t, sendo parte indispensável do cálculo da posição final.",
+      "fundamento": "Sua equação horária da posição é S = S0 + V·t, em que S0 é a posição inicial.",
+      "pegadinha": "A banca sugere que basta considerar V e t, ignorando a parcela S0 que desloca a origem do cálculo.",
+      "dica": "Nunca esqueça de somar S0 na equação horária do MRU; omiti-lo altera o resultado da posição."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "fis-168",
+    "tema": "fis-009",
+    "ref": "",
+    "enunciado": "Nos problemas de encontro no MRU, a estratégia padrão consiste em escrever a função horária de cada móvel e igualar S1 = S2, resolvendo a equação para encontrar o instante do encontro.",
+    "gabarito": "C",
+    "mecanica": "definicao_direta",
+    "explicacao": {
+      "porque": "O item reproduz corretamente a estratégia padrão descrita no texto para problemas de encontro.",
+      "fundamento": "A estratégia padrão é escrever a função horária da posição de cada móvel (S1 = S01 + V1·t e S2 = S02 + V2·t) e igualar S1 = S2, resolvendo a equação para encontrar o instante do encontro.",
+      "pegadinha": "Nenhuma: é o método literal descrito no texto.",
+      "dica": "Encontro: iguale as duas funções horárias de posição e resolva para t."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "fis-169",
+    "tema": "fis-009",
+    "ref": "",
+    "enunciado": "Em problemas de ultrapassagem, busca-se determinar exclusivamente o instante em que um móvel alcança o outro, sendo irrelevante a posição em que isso ocorre.",
+    "gabarito": "E",
+    "mecanica": "pegadinha_classica",
+    "explicacao": {
+      "porque": "O texto afirma que se busca determinar o instante e/ou a posição em que a ultrapassagem ocorre, não apenas o instante.",
+      "fundamento": "se busca determinar o instante e/ou a posição em que eles se cruzam (encontro) ou em que um alcança e passa o outro (ultrapassagem).",
+      "pegadinha": "A banca restringe indevidamente o objetivo do problema, descartando a possibilidade (e frequente necessidade) de calcular também a posição.",
+      "dica": "Encontro e ultrapassagem podem pedir o instante, a posição, ou ambos — leia o enunciado com atenção."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "fis-170",
+    "tema": "fis-009",
+    "ref": "",
+    "enunciado": "Quando um dos móveis parte em um instante posterior ao do outro, deve-se ajustar sua equação horária substituindo t por (t - t0) para considerar o atraso.",
+    "gabarito": "C",
+    "mecanica": "definicao_direta",
+    "explicacao": {
+      "porque": "O item reproduz corretamente o ajuste indicado no texto para móveis que partem em instantes diferentes.",
+      "fundamento": "exigindo o ajuste do tempo na equação horária do veículo que partiu depois (trocando t por t - t0).",
+      "pegadinha": "Nenhuma: é o procedimento literal descrito no texto.",
+      "dica": "Móvel atrasado: troque t por (t - t0) na sua equação horária antes de igualar as posições."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "fis-171",
+    "tema": "fis-009",
+    "ref": "",
+    "enunciado": "Ao resolver problemas de encontro em que os móveis se deslocam em sentidos opostos, o sinal da velocidade de cada um pode ser desconsiderado sem prejuízo para o resultado.",
+    "gabarito": "E",
+    "mecanica": "pegadinha_classica",
+    "explicacao": {
+      "porque": "O texto aponta exatamente o oposto: desconsiderar o sinal da velocidade em sentidos opostos é a pegadinha mais recorrente, levando a resultados sem sentido físico.",
+      "fundamento": "A pegadinha mais recorrente é desconsiderar o sinal da velocidade quando os móveis se deslocam em sentidos opostos (um em sentido positivo e outro negativo).",
+      "pegadinha": "A banca afirma como inofensivo justamente o erro apontado pelo texto como o mais recorrente no tema.",
+      "dica": "Em sentidos opostos, um móvel tem velocidade positiva e o outro negativa: nunca ignore esses sinais."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "fis-172",
+    "tema": "fis-009",
+    "ref": "",
+    "enunciado": "Após encontrar o instante do encontro entre dois móveis, esse valor pode ser substituído em qualquer uma das funções horárias para se obter a posição do encontro.",
+    "gabarito": "C",
+    "mecanica": "definicao_direta",
+    "explicacao": {
+      "porque": "O item reproduz corretamente o procedimento final descrito no texto para obter a posição do encontro.",
+      "fundamento": "resolvendo a equação para encontrar o instante do encontro, que depois é substituído em qualquer uma das funções para obter a posição.",
+      "pegadinha": "Nenhuma: é o procedimento literal descrito no texto.",
+      "dica": "Depois de achar t do encontro, substitua em S1(t) ou S2(t) — o resultado é o mesmo."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "fis-173",
+    "tema": "fis-009",
+    "ref": "",
+    "enunciado": "Ao resolver um problema de encontro, é irrelevante alinhar a origem e o instante inicial comuns às duas equações horárias antes de igualá-las.",
+    "gabarito": "E",
+    "mecanica": "pegadinha_classica",
+    "explicacao": {
+      "porque": "O texto afirma que esquecer de alinhar a origem e o instante inicial comuns é uma pegadinha que leva a resultados sem sentido físico, logo esse alinhamento é relevante.",
+      "fundamento": "ou esquecer de alinhar a origem e o instante inicial comuns às duas equações antes de igualá-las, o que leva a resultados sem sentido físico.",
+      "pegadinha": "A banca trata como dispensável um cuidado que o texto classifica como fonte de erro recorrente.",
+      "dica": "Antes de igualar S1 = S2, confirme que ambas as equações usam a mesma origem e o mesmo instante inicial."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "fis-174",
+    "tema": "fis-009",
+    "ref": "",
+    "enunciado": "Esquecer de alinhar a origem e o instante inicial comuns às duas equações horárias antes de igualá-las pode levar a resultados sem sentido físico.",
+    "gabarito": "C",
+    "mecanica": "definicao_direta",
+    "explicacao": {
+      "porque": "O item reproduz corretamente a consequência apontada no texto para esse erro comum.",
+      "fundamento": "esquecer de alinhar a origem e o instante inicial comuns às duas equações antes de igualá-las, o que leva a resultados sem sentido físico.",
+      "pegadinha": "Nenhuma: é a afirmação literal do texto.",
+      "dica": "Erros de alinhamento de origem/instante inicial geram respostas fisicamente incoerentes — sempre confira antes de igualar."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "fis-175",
+    "tema": "fis-009",
+    "ref": "",
+    "enunciado": "Nos problemas de encontro no MRU, os móveis envolvidos devem necessariamente partir do mesmo ponto do referencial adotado.",
+    "gabarito": "E",
+    "mecanica": "pegadinha_classica",
+    "explicacao": {
+      "porque": "O texto afirma que é comum que os móveis partam de pontos diferentes e/ou em instantes diferentes, não havendo exigência de partida do mesmo ponto.",
+      "fundamento": "é comum que os móveis partam de pontos diferentes e/ou em instantes diferentes (um com atraso em relação ao outro).",
+      "pegadinha": "A banca cria uma exigência inexistente, contrariando a descrição do texto sobre pontos de partida distintos.",
+      "dica": "Encontros no MRU frequentemente envolvem móveis que partem de pontos e instantes diferentes."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "fis-176",
+    "tema": "fis-009",
+    "ref": "",
+    "enunciado": "A função horária da posição de cada móvel em problemas de encontro é escrita na forma S = S0 + V·t.",
+    "gabarito": "C",
+    "mecanica": "definicao_direta",
+    "explicacao": {
+      "porque": "O item reproduz corretamente a forma geral da função horária usada no texto para resolver encontros.",
+      "fundamento": "escrever a função horária da posição de cada móvel (S1 = S01 + V1·t e S2 = S02 + V2·t).",
+      "pegadinha": "Nenhuma: é a forma literal da função horária apresentada.",
+      "dica": "Cada móvel tem sua própria função S = S0 + V·t antes de igualar as duas."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "fis-177",
+    "tema": "fis-009",
+    "ref": "",
+    "enunciado": "Desconsiderar o sinal da velocidade quando os móveis se deslocam em sentidos opostos não compromete a resolução correta do problema de encontro.",
+    "gabarito": "E",
+    "mecanica": "pegadinha_classica",
+    "explicacao": {
+      "porque": "O texto classifica exatamente essa desconsideração como a pegadinha mais recorrente, que compromete o resultado do problema.",
+      "fundamento": "A pegadinha mais recorrente é desconsiderar o sinal da velocidade quando os móveis se deslocam em sentidos opostos.",
+      "pegadinha": "A banca minimiza um erro que o texto trata como a falha mais frequente nesse tipo de questão.",
+      "dica": "Sentidos opostos exigem sinais opostos de velocidade na equação; ignorar isso invalida a solução."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "fis-178",
+    "tema": "fis-010",
+    "ref": "",
+    "enunciado": "A velocidade relativa entre dois móveis é obtida pela subtração vetorial de suas velocidades em relação a um referencial comum.",
+    "gabarito": "C",
+    "mecanica": "definicao_direta",
+    "explicacao": {
+      "porque": "O item reproduz corretamente a definição de velocidade relativa apresentada no texto.",
+      "fundamento": "a velocidade relativa entre dois móveis é obtida pela subtração vetorial de suas velocidades em relação a um referencial comum (Vrel = V1 - V2).",
+      "pegadinha": "Nenhuma: é a definição literal do texto.",
+      "dica": "Decore Vrel = V1 - V2, sempre em relação a um referencial comum."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "fis-179",
+    "tema": "fis-010",
+    "ref": "",
+    "enunciado": "Quando dois móveis se deslocam na mesma direção e sentido, a velocidade relativa entre eles é obtida pela soma dos módulos de suas velocidades.",
+    "gabarito": "E",
+    "mecanica": "pegadinha_classica",
+    "explicacao": {
+      "porque": "No mesmo sentido, a velocidade relativa é a diferença das velocidades, e não a soma; a soma se aplica a sentidos opostos.",
+      "fundamento": "se dois veículos se movem no mesmo sentido, a velocidade relativa entre eles é a diferença das velocidades (...); se os veículos se movem em sentidos opostos, a velocidade relativa é a soma das velocidades.",
+      "pegadinha": "A banca inverte as regras de soma e subtração associadas a mesmo sentido e sentidos opostos, reproduzindo a pegadinha citada no próprio texto.",
+      "dica": "Mesmo sentido → subtrai; sentidos opostos → soma. Não inverta essa regra."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "fis-180",
+    "tema": "fis-010",
+    "ref": "",
+    "enunciado": "Quando os veículos se movem em sentidos opostos, a velocidade relativa entre eles corresponde à soma das velocidades de cada um.",
+    "gabarito": "C",
+    "mecanica": "definicao_direta",
+    "explicacao": {
+      "porque": "O item reproduz corretamente a regra do texto para móveis em sentidos opostos.",
+      "fundamento": "se os veículos se movem em sentidos opostos, a velocidade relativa é a soma das velocidades.",
+      "pegadinha": "Nenhuma: é a regra literal do texto.",
+      "dica": "Sentidos opostos = velocidades se somam para formar a velocidade relativa (aproximação ou afastamento mais rápido)."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "fis-181",
+    "tema": "fis-010",
+    "ref": "",
+    "enunciado": "Colisões frontais tendem a produzir um impacto de intensidade semelhante ao de colisões traseiras ocorridas na mesma velocidade individual dos veículos.",
+    "gabarito": "E",
+    "mecanica": "inversao_logica",
+    "explicacao": {
+      "porque": "O texto explica que colisões frontais ocorrem com impacto muito mais violento do que colisões traseiras na mesma velocidade individual, por conta da soma das velocidades em sentidos opostos.",
+      "fundamento": "o que explica por que colisões frontais ocorrem com um impacto muito mais violento do que colisões traseiras na mesma velocidade individual.",
+      "pegadinha": "A banca nivela a intensidade de impactos que o texto expressamente diferencia como muito distintos.",
+      "dica": "Frontal (sentidos opostos) soma velocidades → impacto bem maior que o de colisão traseira (mesmo sentido)."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "fis-182",
+    "tema": "fis-010",
+    "ref": "",
+    "enunciado": "Uma viatura a 100 km/h perseguindo um veículo a 80 km/h, ambos no mesmo sentido, se aproxima dele a uma velocidade relativa de 20 km/h.",
+    "gabarito": "C",
+    "mecanica": "aplicacao_direta",
+    "explicacao": {
+      "porque": "É exatamente o exemplo numérico apresentado no texto para ilustrar a diferença de velocidades no mesmo sentido.",
+      "fundamento": "uma viatura a 100 km/h perseguindo um veículo a 80 km/h se aproxima a 20 km/h.",
+      "pegadinha": "Nenhuma: é o exemplo literal do texto (100 - 80 = 20 km/h).",
+      "dica": "Mesmo sentido: velocidade relativa = diferença dos módulos (100 - 80 = 20 km/h)."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "fis-183",
+    "tema": "fis-010",
+    "ref": "",
+    "enunciado": "O movimento relativo toma sempre como referência um ponto fixo, não sendo possível descrevê-lo tomando como referência outro corpo também em movimento.",
+    "gabarito": "E",
+    "mecanica": "inversao_logica",
+    "explicacao": {
+      "porque": "O texto define o movimento relativo exatamente como a descrição do movimento de um corpo tomando como referência outro corpo também em movimento, e não um ponto fixo.",
+      "fundamento": "O movimento relativo trata da descrição do movimento de um corpo tomando como referência outro corpo também em movimento, e não um ponto fixo.",
+      "pegadinha": "A banca inverte a própria definição de movimento relativo, atribuindo-lhe a característica de referencial fixo.",
+      "dica": "Movimento relativo = referencial é outro corpo em movimento, não um ponto fixo."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "fis-184",
+    "tema": "fis-010",
+    "ref": "",
+    "enunciado": "A pegadinha comum nesse tema é somar as velocidades quando os móveis vão no mesmo sentido, ou subtraí-las quando vão em sentidos opostos, invertendo a lógica correta.",
+    "gabarito": "C",
+    "mecanica": "definicao_direta",
+    "explicacao": {
+      "porque": "O item reproduz corretamente a pegadinha apontada pelo próprio texto.",
+      "fundamento": "A pegadinha comum é somar as velocidades quando os móveis vão no mesmo sentido, ou subtraí-las quando vão em sentidos opostos, invertendo a lógica correta.",
+      "pegadinha": "Nenhuma: é a afirmação literal do texto sobre o erro comum.",
+      "dica": "Grave a regra certa (mesmo sentido subtrai, sentidos opostos soma) para não cair na troca."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "fis-185",
+    "tema": "fis-010",
+    "ref": "",
+    "enunciado": "Quando os móveis se deslocam na mesma direção, a subtração vetorial de suas velocidades não se reduz à diferença algébrica dos módulos, sendo necessário um cálculo vetorial mais complexo.",
+    "gabarito": "E",
+    "mecanica": "pegadinha_classica",
+    "explicacao": {
+      "porque": "O texto afirma que, na mesma direção, a subtração vetorial se reduz sim à diferença algébrica dos módulos, respeitando os sinais de cada sentido adotado.",
+      "fundamento": "Quando os móveis se deslocam na mesma direção, essa subtração se reduz à diferença algébrica dos módulos, respeitando os sinais de cada sentido adotado.",
+      "pegadinha": "A banca nega uma simplificação que o texto expressamente admite para o caso de mesma direção.",
+      "dica": "Mesma direção simplifica o cálculo vetorial para uma simples diferença algébrica de módulos, respeitando sinais."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "fis-186",
+    "tema": "fis-011",
+    "ref": "",
+    "enunciado": "No Movimento Uniformemente Variado (MUV), a aceleração escalar é constante e diferente de zero, o que faz a velocidade escalar variar uniformemente com o tempo.",
+    "gabarito": "C",
+    "mecanica": "restatement_direct",
+    "explicacao": {
+      "porque": "O enunciado reproduz exatamente a definição de MUV apresentada no texto.",
+      "fundamento": "MUV: aceleração escalar constante e não nula; velocidade varia uniformemente com o tempo.",
+      "pegadinha": "Não há pegadinha aqui; é a definição literal do conceito.",
+      "dica": "Memorize a definição-base: MUV = aceleração constante ≠ 0."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "fis-187",
+    "tema": "fis-011",
+    "ref": "",
+    "enunciado": "A função horária V = V0 + a·t permite determinar a velocidade do móvel em qualquer instante, desde que se conheçam a velocidade inicial e a aceleração.",
+    "gabarito": "C",
+    "mecanica": "restatement_direct",
+    "explicacao": {
+      "porque": "É exatamente o que o texto afirma sobre a utilidade da função horária da velocidade.",
+      "fundamento": "V = V0 + a·t, com V0 e a conhecidos, fornece V em qualquer instante t.",
+      "pegadinha": "Nenhuma pegadinha; leitura direta do texto.",
+      "dica": "Associe a fórmula à ideia de 'previsão' da velocidade em qualquer tempo t."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "fis-188",
+    "tema": "fis-011",
+    "ref": "",
+    "enunciado": "No MUV, a velocidade escalar do móvel permanece constante ao longo do tempo, uma vez que a aceleração é constante.",
+    "gabarito": "E",
+    "mecanica": "contradicao_conceitual",
+    "explicacao": {
+      "porque": "Aceleração constante e diferente de zero implica justamente que a velocidade varia uniformemente, e não que permanece constante.",
+      "fundamento": "Velocidade constante caracteriza o Movimento Uniforme (MU), não o MUV.",
+      "pegadinha": "Troca de conceitos: confundir 'aceleração constante' com 'velocidade constante'.",
+      "dica": "Aceleração constante ≠ 0 sempre significa velocidade variando, nunca constante."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "fis-189",
+    "tema": "fis-011",
+    "ref": "",
+    "enunciado": "Se um veículo se move em sentido positivo e está freando até parar, a aceleração deve ter o mesmo sinal da velocidade.",
+    "gabarito": "E",
+    "mecanica": "pegadinha_sinal",
+    "explicacao": {
+      "porque": "O texto afirma o contrário: em frenagem, a aceleração deve ter sinal negativo, contrário ao da velocidade.",
+      "fundamento": "Movimento retardado: aceleração e velocidade possuem sinais opostos.",
+      "pegadinha": "Essa é a pegadinha central do tema: inverter o sinal da aceleração em frenagens.",
+      "dica": "Freou? Aceleração tem sinal contrário ao da velocidade. Decore essa regra."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "fis-190",
+    "tema": "fis-011",
+    "ref": "",
+    "enunciado": "Em um movimento retardado, a aceleração deve ter sinal contrário ao da velocidade, sob pena de se obter um resultado fisicamente absurdo.",
+    "gabarito": "C",
+    "mecanica": "restatement_direct",
+    "explicacao": {
+      "porque": "Reproduz corretamente a regra de sinais apontada no texto para frenagens.",
+      "fundamento": "Frenagem: sinal da aceleração oposto ao da velocidade.",
+      "pegadinha": "Sem pegadinha; afirmação correta e direta.",
+      "dica": "Guarde: frenagem = sinais opostos entre v e a."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "fis-191",
+    "tema": "fis-011",
+    "ref": "",
+    "enunciado": "No contexto de trânsito, a aceleração constante do MUV aparece apenas em situações de frenagem, não sendo aplicável a arrancadas de veículos.",
+    "gabarito": "E",
+    "mecanica": "pegadinha_interpretacao",
+    "explicacao": {
+      "porque": "O texto cita expressamente que a aceleração constante aparece tanto em frenagens quanto em arrancadas de veículos.",
+      "fundamento": "Aceleração constante no trânsito: frenagem e arrancada.",
+      "pegadinha": "Restringir indevidamente o alcance da afirmação do texto a apenas um dos dois casos citados.",
+      "dica": "Releia o texto: sempre que ele citar dois exemplos, desconfie de enunciados que mencionem só um deles como exclusivo."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "fis-192",
+    "tema": "fis-011",
+    "ref": "",
+    "enunciado": "A função horária da velocidade do MUV serve de base para o cálculo de tempo de reação e de frenagem em questões de segurança viária.",
+    "gabarito": "C",
+    "mecanica": "restatement_direct",
+    "explicacao": {
+      "porque": "É a aplicação prática mencionada diretamente no texto.",
+      "fundamento": "V = V0 + a·t como base para cálculos de segurança viária.",
+      "pegadinha": "Sem pegadinha; leitura literal do texto.",
+      "dica": "Relacione a fórmula de velocidade a aplicações práticas de trânsito citadas no texto."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "fis-193",
+    "tema": "fis-011",
+    "ref": "",
+    "enunciado": "Se o candidato ignorar o sinal negativo da aceleração em uma frenagem, obterá uma velocidade final menor do que a velocidade inicial.",
+    "gabarito": "E",
+    "mecanica": "pegadinha_sinal",
+    "explicacao": {
+      "porque": "O texto afirma o oposto: ignorar o sinal correto leva a uma velocidade final maior do que a inicial, resultado fisicamente absurdo para uma frenagem.",
+      "fundamento": "Erro de sinal em frenagem gera velocidade final maior que a inicial.",
+      "pegadinha": "Inverter o efeito do erro descrito no texto (maior vira menor).",
+      "dica": "No MUV de frenagem, o erro clássico produz velocidade final MAIOR, nunca menor."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "fis-194",
+    "tema": "fis-011",
+    "ref": "",
+    "enunciado": "Obter uma velocidade final maior do que a velocidade inicial em um cálculo de frenagem é um resultado fisicamente absurdo.",
+    "gabarito": "C",
+    "mecanica": "restatement_direct",
+    "explicacao": {
+      "porque": "O texto classifica exatamente esse resultado como fisicamente absurdo para uma frenagem.",
+      "fundamento": "Frenagem real: velocidade final deve ser menor (ou igual, se parar) que a inicial.",
+      "pegadinha": "Sem pegadinha; conclusão direta do texto.",
+      "dica": "Em frenagem, velocidade final > velocidade inicial é sinal de erro de sinal na aceleração."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "fis-195",
+    "tema": "fis-011",
+    "ref": "",
+    "enunciado": "A função horária V = V0 + a·t só pode ser aplicada corretamente quando a velocidade inicial do móvel for nula.",
+    "gabarito": "E",
+    "mecanica": "pegadinha_interpretacao",
+    "explicacao": {
+      "porque": "O texto não impõe essa restrição; a fórmula é geral e vale para qualquer V0, inclusive diferente de zero.",
+      "fundamento": "V = V0 + a·t é válida para qualquer velocidade inicial, nula ou não.",
+      "pegadinha": "Criar uma restrição inexistente no texto para a aplicação da fórmula.",
+      "dica": "Desconfie de enunciados que acrescentam condições ('só', 'apenas', 'somente') não mencionadas no texto-base."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "fis-196",
+    "tema": "fis-012",
+    "ref": "",
+    "enunciado": "A função horária da posição no MUV, S = S0 + V0·t + (a·t²)/2, é de segundo grau em t, razão pela qual seu gráfico posição x tempo tem formato de parábola.",
+    "gabarito": "C",
+    "mecanica": "restatement_direct",
+    "explicacao": {
+      "porque": "É exatamente a relação causal apresentada no texto entre o grau da equação e o formato do gráfico.",
+      "fundamento": "Equação do 2º grau em t ⇒ gráfico S x t em formato de parábola.",
+      "pegadinha": "Sem pegadinha; leitura direta do texto.",
+      "dica": "Grau da equação em t define o tipo de gráfico: 1º grau = reta, 2º grau = parábola."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "fis-197",
+    "tema": "fis-012",
+    "ref": "",
+    "enunciado": "A função horária da posição no MUV é de primeiro grau em relação ao tempo, de modo que seu gráfico posição x tempo é representado por uma reta.",
+    "gabarito": "E",
+    "mecanica": "contradicao_conceitual",
+    "explicacao": {
+      "porque": "O texto afirma que essa função é de segundo grau em t, e seu gráfico é uma parábola, não uma reta.",
+      "fundamento": "S = S0 + V0·t + (a·t²)/2 é quadrática em t (presença do termo t²).",
+      "pegadinha": "Trocar o grau da função (2º grau) e, consequentemente, o formato do gráfico (parábola vira reta).",
+      "dica": "Presença de t² na fórmula já denuncia que o gráfico não pode ser uma reta."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "fis-198",
+    "tema": "fis-012",
+    "ref": "",
+    "enunciado": "No cálculo da distância percorrida por um veículo com aceleração constante, o termo relativo à aceleração pode ser calculado como a·t², dispensando-se o fator 1/2 previsto na função horária da posição.",
+    "gabarito": "E",
+    "mecanica": "pegadinha_numerica",
+    "explicacao": {
+      "porque": "O texto indica que o esquecimento do fator 1/2 que multiplica o termo da aceleração é um dos erros mais frequentes e altera drasticamente o resultado.",
+      "fundamento": "O termo correto é (a·t²)/2, não a·t².",
+      "pegadinha": "Essa é a pegadinha numérica citada expressamente no texto: omissão do fator 1/2.",
+      "dica": "Sempre que ver 'a·t²' sem o '/2' em um enunciado, desconfie: a fórmula correta exige a divisão por 2."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "fis-199",
+    "tema": "fis-012",
+    "ref": "",
+    "enunciado": "O esquecimento do fator 1/2 na função horária da posição do MUV pode levar a conclusões erradas sobre se um veículo conseguiria parar a tempo de evitar uma colisão.",
+    "gabarito": "C",
+    "mecanica": "restatement_direct",
+    "explicacao": {
+      "porque": "O texto relaciona diretamente esse erro de cálculo com conclusões equivocadas sobre segurança viária.",
+      "fundamento": "Erro no fator 1/2 altera drasticamente a distância calculada, com impacto na análise de colisões.",
+      "pegadinha": "Sem pegadinha; conclusão direta do texto.",
+      "dica": "Erros de fórmula no MUV não são apenas teóricos: têm impacto prático em segurança viária, segundo o texto."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "fis-200",
+    "tema": "fis-013",
+    "ref": "",
+    "enunciado": "A Equação de Torricelli relaciona velocidade, aceleração e deslocamento sem depender explicitamente do tempo de movimento.",
+    "gabarito": "C",
+    "mecanica": "restatement_direct",
+    "explicacao": {
+      "porque": "É a característica central da equação de Torricelli apresentada no texto.",
+      "fundamento": "V² = V0² + 2·a·ΔS não contém o tempo t em sua expressão.",
+      "pegadinha": "Sem pegadinha; definição direta do texto.",
+      "dica": "Torricelli é a equação do MUV 'sem tempo' — útil quando t não é dado."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "fis-201",
+    "tema": "fis-013",
+    "ref": "",
+    "enunciado": "Para aplicar corretamente a Equação de Torricelli, é indispensável conhecer previamente o tempo de movimento do móvel.",
+    "gabarito": "E",
+    "mecanica": "contradicao_conceitual",
+    "explicacao": {
+      "porque": "O texto afirma o oposto: a equação é útil justamente quando o tempo não é fornecido ou não é relevante para o problema.",
+      "fundamento": "Torricelli é empregada quando o tempo não é conhecido ou é irrelevante.",
+      "pegadinha": "Inverter a utilidade da fórmula, tornando obrigatório o que o texto diz ser dispensável.",
+      "dica": "Se o enunciado disser que o tempo é 'indispensável' para Torricelli, desconfie: é o contrário."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "fis-202",
+    "tema": "fis-013",
+    "ref": "",
+    "enunciado": "Conhecendo apenas a velocidade inicial e a intensidade da desaceleração, é possível calcular a distância de frenagem de um veículo pela relação ΔS = V0² / (2·|a|).",
+    "gabarito": "C",
+    "mecanica": "restatement_direct",
+    "explicacao": {
+      "porque": "É a fórmula de distância de frenagem apresentada diretamente no texto, derivada de Torricelli com V = 0.",
+      "fundamento": "De V² = V0² + 2·a·ΔS, com V = 0, obtém-se ΔS = V0² / (2·|a|).",
+      "pegadinha": "Sem pegadinha; leitura direta do texto.",
+      "dica": "Decore a derivação: velocidade final zero (parada) leva a ΔS = V0²/(2|a|)."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "fis-203",
+    "tema": "fis-013",
+    "ref": "",
+    "enunciado": "Dobrar a velocidade inicial de um veículo dobra, na mesma proporção, a distância necessária para pará-lo.",
+    "gabarito": "E",
+    "mecanica": "pegadinha_numerica",
+    "explicacao": {
+      "porque": "O texto afirma que dobrar a velocidade inicial quadruplica a distância de frenagem, pois essa distância cresce com o quadrado da velocidade, e não de forma proporcional simples.",
+      "fundamento": "ΔS = V0²/(2|a|): relação quadrática com V0, não linear.",
+      "pegadinha": "Essa é a pegadinha numérica mais citada no texto: dependência quadrática confundida com proporcionalidade direta.",
+      "dica": "Velocidade e distância de frenagem: relação ao quadrado. Dobrou V0, quadruplicou ΔS."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "fis-204",
+    "tema": "fis-013",
+    "ref": "",
+    "enunciado": "A distância de frenagem de um veículo cresce com o quadrado da velocidade inicial, fato explorado em questões sobre segurança viária e limites de velocidade.",
+    "gabarito": "C",
+    "mecanica": "restatement_direct",
+    "explicacao": {
+      "porque": "É exatamente a conclusão destacada pelo texto como a pegadinha mais importante do tema.",
+      "fundamento": "ΔS = V0²/(2|a|): dependência quadrática em relação a V0.",
+      "pegadinha": "Sem pegadinha; afirmação correta e literal do texto.",
+      "dica": "Guarde essa relação quadrática: é o ponto mais cobrado sobre Torricelli no trânsito."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "fis-205",
+    "tema": "fis-013",
+    "ref": "",
+    "enunciado": "A Equação de Torricelli é pouco explorada em questões sobre distância de frenagem no contexto de trânsito, sendo mais comum o uso de outras fórmulas do MUV para esse fim.",
+    "gabarito": "E",
+    "mecanica": "pegadinha_interpretacao",
+    "explicacao": {
+      "porque": "O texto afirma o contrário: essa é, sem dúvida, a fórmula mais cobrada em questões de distância de frenagem.",
+      "fundamento": "Torricelli é apontada no texto como a fórmula mais cobrada nesse contexto específico.",
+      "pegadinha": "Inverter a relevância atribuída pelo texto à fórmula (de 'mais cobrada' para 'pouco explorada').",
+      "dica": "Fique atento a enunciados que invertem superlativos do texto ('mais' vira 'menos')."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "fis-206",
+    "tema": "fis-013",
+    "ref": "",
+    "enunciado": "A relação V² = V0² + 2·a·ΔS envolve as grandezas velocidade, aceleração e deslocamento.",
+    "gabarito": "C",
+    "mecanica": "restatement_direct",
+    "explicacao": {
+      "porque": "É a composição exata da equação de Torricelli apresentada no texto.",
+      "fundamento": "V, V0, a e ΔS são as grandezas da equação de Torricelli.",
+      "pegadinha": "Sem pegadinha; leitura literal da fórmula.",
+      "dica": "Memorize as três grandezas físicas da equação, além da velocidade inicial."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "fis-207",
+    "tema": "fis-013",
+    "ref": "",
+    "enunciado": "A Equação de Torricelli é especialmente útil justamente nos casos em que o tempo de movimento é conhecido e precisa ser usado diretamente no cálculo.",
+    "gabarito": "E",
+    "mecanica": "contradicao_conceitual",
+    "explicacao": {
+      "porque": "O texto afirma que a utilidade da equação está em dispensar o tempo, sendo empregada quando ele não é fornecido ou não é relevante.",
+      "fundamento": "Torricelli é útil quando o tempo não está disponível, não quando ele é conhecido e necessário.",
+      "pegadinha": "Inverter a condição de aplicabilidade descrita no texto.",
+      "dica": "Associe Torricelli à ausência do tempo no problema, nunca à sua necessidade direta."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "fis-208",
+    "tema": "fis-013",
+    "ref": "",
+    "enunciado": "ΔS, a distância percorrida pelo veículo até parar, pode ser calculada diretamente a partir da velocidade inicial e da desaceleração, sem que seja necessário conhecer o tempo de frenagem.",
+    "gabarito": "C",
+    "mecanica": "restatement_direct",
+    "explicacao": {
+      "porque": "O texto afirma que a equação permite calcular diretamente a distância de frenagem conhecendo apenas V0 e a desaceleração.",
+      "fundamento": "ΔS = V0²/(2|a|) não exige o valor do tempo de frenagem.",
+      "pegadinha": "Sem pegadinha; aplicação direta da fórmula descrita no texto.",
+      "dica": "Essa é a grande vantagem prática de Torricelli: dispensa o tempo no cálculo da distância de frenagem."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "fis-209",
+    "tema": "fis-013",
+    "ref": "",
+    "enunciado": "Triplicar a velocidade inicial de um veículo apenas triplica, na mesma proporção, a distância necessária para pará-lo.",
+    "gabarito": "E",
+    "mecanica": "pegadinha_numerica",
+    "explicacao": {
+      "porque": "Como o texto explicita que a distância de frenagem cresce com o quadrado da velocidade inicial, triplicar V0 multiplica ΔS por nove, e não por três.",
+      "fundamento": "ΔS = V0²/(2|a|): dependência quadrática, não linear, em relação a V0.",
+      "pegadinha": "Generalizar o exemplo do texto (dobrar quadruplica) para números maiores de forma linear, quando a relação é quadrática.",
+      "dica": "Toda vez que a velocidade inicial for multiplicada por k, a distância de frenagem é multiplicada por k², nunca por k."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "fis-210",
+    "tema": "fis-014",
+    "ref": "",
+    "enunciado": "No gráfico velocidade x tempo do MUV, a reta que representa V = V0 + a·t tem seu coeficiente angular correspondente à aceleração constante do movimento.",
+    "gabarito": "C",
+    "mecanica": "restatement_direct",
+    "explicacao": {
+      "porque": "É exatamente a correspondência gráfica descrita no texto.",
+      "fundamento": "Coeficiente angular da reta no gráfico v x t = aceleração.",
+      "pegadinha": "Sem pegadinha; leitura literal do texto.",
+      "dica": "No gráfico v x t: inclinação da reta = valor da aceleração."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "fis-211",
+    "tema": "fis-014",
+    "ref": "",
+    "enunciado": "A área sob a reta do gráfico velocidade x tempo, em um dado intervalo, fornece o deslocamento do móvel nesse intervalo.",
+    "gabarito": "C",
+    "mecanica": "restatement_direct",
+    "explicacao": {
+      "porque": "É a propriedade gráfica apresentada diretamente no texto.",
+      "fundamento": "Área sob a curva v x t = deslocamento no intervalo considerado.",
+      "pegadinha": "Sem pegadinha; afirmação direta do texto.",
+      "dica": "Grave: área no gráfico v x t representa sempre deslocamento."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "fis-212",
+    "tema": "fis-014",
+    "ref": "",
+    "enunciado": "No gráfico posição x tempo do MUV, a concavidade da parábola indica o sinal da velocidade inicial do móvel, e não o sinal da aceleração.",
+    "gabarito": "E",
+    "mecanica": "contradicao_conceitual",
+    "explicacao": {
+      "porque": "O texto afirma que a concavidade da parábola indica o sinal da aceleração (para cima se a>0, para baixo se a<0), não o sinal da velocidade inicial.",
+      "fundamento": "Concavidade da parábola no gráfico S x t está associada ao sinal de a, não ao de V0.",
+      "pegadinha": "Trocar a grandeza associada à concavidade (aceleração por velocidade inicial).",
+      "dica": "Concavidade da parábola no gráfico posição x tempo = sinal da aceleração, sempre."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "fis-213",
+    "tema": "fis-014",
+    "ref": "",
+    "enunciado": "No gráfico posição x tempo, a parábola tem concavidade voltada para cima quando a aceleração é positiva, e para baixo quando a aceleração é negativa.",
+    "gabarito": "C",
+    "mecanica": "restatement_direct",
+    "explicacao": {
+      "porque": "É exatamente a regra apresentada no texto sobre concavidade e sinal da aceleração.",
+      "fundamento": "a > 0 ⇒ concavidade para cima; a < 0 ⇒ concavidade para baixo.",
+      "pegadinha": "Sem pegadinha; afirmação literal do texto.",
+      "dica": "Associe sinal positivo da aceleração à concavidade para cima, e negativo à concavidade para baixo."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "fis-214",
+    "tema": "fis-014",
+    "ref": "",
+    "enunciado": "No gráfico velocidade x tempo, o instante em que a reta cruza o eixo do tempo indica o momento em que o móvel para ou inverte o sentido do movimento.",
+    "gabarito": "C",
+    "mecanica": "restatement_direct",
+    "explicacao": {
+      "porque": "É a interpretação gráfica apontada diretamente no texto para o ponto em que V = 0.",
+      "fundamento": "V = 0 no gráfico v x t corresponde à parada ou inversão de sentido do móvel.",
+      "pegadinha": "Sem pegadinha; leitura literal do texto.",
+      "dica": "Cruzamento da reta com o eixo do tempo no gráfico v x t = V igual a zero."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "fis-215",
+    "tema": "fis-014",
+    "ref": "",
+    "enunciado": "O ponto em que a reta do gráfico velocidade x tempo cruza o eixo do tempo é irrelevante para o cálculo da distância percorrida até a parada de um veículo em frenagem.",
+    "gabarito": "E",
+    "mecanica": "contradicao_conceitual",
+    "explicacao": {
+      "porque": "O texto classifica justamente esse ponto como crítico em questões de frenagem, pois delimita a área (deslocamento) relevante até a parada completa.",
+      "fundamento": "O ponto V = 0 delimita o intervalo de área relevante para o cálculo do deslocamento até a parada.",
+      "pegadinha": "Inverter a relevância do ponto crítico descrito no texto (de 'crítico' para 'irrelevante').",
+      "dica": "Esse ponto define o limite da área útil no gráfico v x t: nunca é irrelevante para a distância de frenagem."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "fis-216",
+    "tema": "fis-014",
+    "ref": "",
+    "enunciado": "O deslocamento total de um móvel até a parada pode ser obtido somando-se diretamente a área total do gráfico velocidade x tempo, sem necessidade de separar os trechos anteriores e posteriores a uma eventual inversão de sentido.",
+    "gabarito": "E",
+    "mecanica": "pegadinha_interpretacao",
+    "explicacao": {
+      "porque": "O texto aponta exatamente esse procedimento como o erro mais comum: somar indevidamente áreas que representam deslocamentos em sentidos opostos como se fossem a distância total percorrida.",
+      "fundamento": "Áreas de sentidos opostos no gráfico v x t devem ser tratadas separadamente quando se busca a distância total percorrida.",
+      "pegadinha": "Essa é a pegadinha central do tema: somar áreas de sinais opostos sem separá-las.",
+      "dica": "Antes de somar áreas no gráfico v x t, verifique se a reta cruza o eixo do tempo: se cruzar, separe os trechos."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "fis-217",
+    "tema": "fis-014",
+    "ref": "",
+    "enunciado": "Somar indevidamente, no gráfico velocidade x tempo, áreas que representam deslocamentos em sentidos opostos como se fossem a distância total percorrida é um erro comum em questões sobre o tema.",
+    "gabarito": "C",
+    "mecanica": "restatement_direct",
+    "explicacao": {
+      "porque": "É exatamente a pegadinha descrita no texto como a mais comum sobre esse gráfico.",
+      "fundamento": "Áreas com sinais opostos não devem ser somadas diretamente para obter a distância total.",
+      "pegadinha": "Sem pegadinha; afirmação direta do texto (descreve o próprio erro).",
+      "dica": "Reconheça esse erro clássico sempre que o enunciado tratar de inversão de sentido no gráfico v x t."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "fis-218",
+    "tema": "fis-014",
+    "ref": "",
+    "enunciado": "A função S = S0 + V0·t + (a·t²)/2 é representada, no gráfico posição x tempo, por uma reta inclinada.",
+    "gabarito": "E",
+    "mecanica": "contradicao_conceitual",
+    "explicacao": {
+      "porque": "O texto afirma que essa função é representada por uma parábola, e não por uma reta, no gráfico posição x tempo.",
+      "fundamento": "Função quadrática em t ⇒ gráfico em formato de parábola, não de reta.",
+      "pegadinha": "Trocar o formato do gráfico associado à função da posição (parábola por reta).",
+      "dica": "Reta inclinada é o gráfico de V = V0 + a·t; parábola é o gráfico de S = S0 + V0·t + (a·t²)/2."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "fis-219",
+    "tema": "fis-014",
+    "ref": "",
+    "enunciado": "A função V = V0 + a·t é representada, no gráfico velocidade x tempo, por uma reta inclinada cujo coeficiente angular corresponde à velocidade inicial do movimento, e não à aceleração.",
+    "gabarito": "E",
+    "mecanica": "contradicao_conceitual",
+    "explicacao": {
+      "porque": "O texto afirma que o coeficiente angular da reta no gráfico v x t corresponde à aceleração, e não à velocidade inicial (que é o valor onde a reta cruza o eixo vertical).",
+      "fundamento": "Coeficiente angular da reta em v x t = aceleração; o ponto de corte no eixo vertical = V0.",
+      "pegadinha": "Trocar a grandeza associada ao coeficiente angular (aceleração por velocidade inicial).",
+      "dica": "Coeficiente angular da reta em v x t é sempre a aceleração, nunca a velocidade inicial."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "fis-220",
+    "tema": "fis-015",
+    "ref": "",
+    "enunciado": "A queda livre é um caso particular do MUV em que o corpo é abandonado, com velocidade inicial nula, e se move verticalmente sob a ação exclusiva da aceleração da gravidade, desprezando-se a resistência do ar.",
+    "gabarito": "C",
+    "mecanica": "restatement_direct",
+    "explicacao": {
+      "porque": "É a definição de queda livre apresentada diretamente no texto.",
+      "fundamento": "Queda livre: V0 = 0, aceleração constante g, sem resistência do ar.",
+      "pegadinha": "Sem pegadinha; definição literal do texto.",
+      "dica": "Queda livre = MUV vertical com V0 = 0 e aceleração igual a g."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "fis-221",
+    "tema": "fis-015",
+    "ref": "",
+    "enunciado": "Na queda livre, corpos mais pesados caem com aceleração maior do que corpos mais leves, em razão de sua maior massa.",
+    "gabarito": "E",
+    "mecanica": "pegadinha_interpretacao",
+    "explicacao": {
+      "porque": "O texto afirma o contrário: na ausência de resistência do ar, todos os corpos caem com a mesma aceleração constante g, independentemente da massa.",
+      "fundamento": "g é a mesma para todos os corpos em queda livre, independentemente da massa.",
+      "pegadinha": "Essa é a pegadinha intuitiva clássica citada no texto: associar massa maior a queda mais rápida.",
+      "dica": "Desconfie sempre de afirmações que relacionem massa à velocidade de queda livre: a aceleração g é igual para todos."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "fis-222",
+    "tema": "fis-015",
+    "ref": "",
+    "enunciado": "Na ausência de resistência do ar, a aceleração de queda é idêntica para todos os corpos, independentemente de sua massa.",
+    "gabarito": "C",
+    "mecanica": "restatement_direct",
+    "explicacao": {
+      "porque": "É a afirmação central do texto sobre a queda livre.",
+      "fundamento": "Todos os corpos em queda livre têm a mesma aceleração g, independentemente da massa.",
+      "pegadinha": "Sem pegadinha; afirmação literal e correta do texto.",
+      "dica": "Esse é o princípio-chave da queda livre: aceleração igual para todos os corpos, sem resistência do ar."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "fis-223",
+    "tema": "fis-015",
+    "ref": "",
+    "enunciado": "Na queda livre, a altura percorrida pelo corpo em função do tempo é dada por h = g·t², sem a necessidade do fator 1/2 presente na função horária da posição do MUV.",
+    "gabarito": "E",
+    "mecanica": "pegadinha_numerica",
+    "explicacao": {
+      "porque": "O texto indica que as equações da queda livre são as mesmas do MUV, substituindo a por g e considerando V0 = 0, o que mantém o fator 1/2: h = (g·t²)/2.",
+      "fundamento": "h = (g·t²)/2, pois decorre de S = S0 + V0·t + (a·t²)/2 com S0 = 0, V0 = 0 e a = g.",
+      "pegadinha": "Omitir o fator 1/2 herdado da função horária da posição do MUV, mesmo caso específico da queda livre.",
+      "dica": "Queda livre usa as mesmas fórmulas do MUV: se o MUV tem fator 1/2, a queda livre também tem."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "fis-224",
+    "tema": "fis-015",
+    "ref": "",
+    "enunciado": "O valor de g adotado em provas deve ser sempre exatamente 9,8 m/s², sendo vedado o uso do valor 10 m/s² para simplificação dos cálculos.",
+    "gabarito": "E",
+    "mecanica": "pegadinha_numerica",
+    "explicacao": {
+      "porque": "O texto indica que o valor padrão de g costuma ser 9,8 m/s² ou, para simplificar os cálculos, 10 m/s², não havendo vedação ao uso do valor simplificado.",
+      "fundamento": "g pode ser adotado como 9,8 m/s² ou, por simplificação, 10 m/s², conforme o texto.",
+      "pegadinha": "Criar uma restrição ('vedado', 'sempre exatamente') inexistente no texto sobre o valor de g.",
+      "dica": "Desconfie de enunciados que proíbem algo que o texto trata como opção de simplificação."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "fis-225",
+    "tema": "fis-015",
+    "ref": "",
+    "enunciado": "O princípio de que todos os corpos caem com a mesma aceleração, na ausência de resistência do ar, foi demonstrado historicamente por Galileu, contrariando a física aristotélica anterior.",
+    "gabarito": "C",
+    "mecanica": "restatement_direct",
+    "explicacao": {
+      "porque": "É exatamente a referência histórica apresentada no texto.",
+      "fundamento": "Galileu demonstrou que a aceleração de queda independe da massa, contrariando Aristóteles.",
+      "pegadinha": "Sem pegadinha; afirmação histórica literal do texto.",
+      "dica": "Associe o princípio da igualdade de aceleração na queda livre ao nome de Galileu, citado no texto."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "fis-226",
+    "tema": "fis-016",
+    "ref": "",
+    "enunciado": "No lançamento vertical para cima, a aceleração da gravidade atua em sentido contrário ao do movimento inicial, fazendo com que a velocidade do corpo diminua uniformemente até se anular no ponto mais alto da trajetória.",
+    "gabarito": "C",
+    "mecanica": "afirmação literal do texto",
+    "explicacao": {
+      "porque": "O texto descreve exatamente esse comportamento do lançamento vertical para cima.",
+      "fundamento": "No lançamento para cima, a gravidade é contrária ao movimento, reduzindo a velocidade uniformemente até zerar no ponto mais alto.",
+      "pegadinha": "Não há pegadinha numérica aqui; a questão testa a leitura literal da descrição do movimento.",
+      "dica": "Associe lançamento para cima a uma desaceleração uniforme causada pela gravidade, que se opõe à velocidade inicial."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "fis-227",
+    "tema": "fis-016",
+    "ref": "",
+    "enunciado": "No lançamento vertical, quando o corpo retorna ao ponto de partida, sua velocidade apresenta módulo maior do que o da velocidade inicial de lançamento, devido ao efeito acumulado da gravidade durante a subida e a descida.",
+    "gabarito": "E",
+    "mecanica": "inversão do fato descrito no texto",
+    "explicacao": {
+      "porque": "O texto afirma que a velocidade de retorno ao ponto de partida tem o mesmo módulo da velocidade inicial, apenas com sentido oposto, e não um módulo maior.",
+      "fundamento": "A simetria do lançamento vertical (na ausência de resistência do ar) garante que o módulo da velocidade de retorno seja igual ao da velocidade de lançamento.",
+      "pegadinha": "A banca costuma inserir a ideia de que a velocidade 'aumenta' no retorno, contrariando a simetria do movimento descrita no texto.",
+      "dica": "Lembre-se: sem resistência do ar, subida e descida são simétricas em tempo e em módulo de velocidade."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "fis-228",
+    "tema": "fis-017",
+    "ref": "",
+    "enunciado": "O lançamento horizontal pode ser decomposto em dois movimentos independentes e simultâneos: um Movimento Retilíneo Uniforme na direção horizontal e uma queda livre na direção vertical.",
+    "gabarito": "C",
+    "mecanica": "afirmação literal do texto",
+    "explicacao": {
+      "porque": "O texto afirma exatamente essa decomposição em MRU horizontal e queda livre vertical.",
+      "fundamento": "A independência entre os movimentos horizontal e vertical é a base da análise do lançamento horizontal.",
+      "pegadinha": "Não há pegadinha numérica; testa-se a definição do movimento conforme descrita no texto.",
+      "dica": "Fixe a ideia de decomposição em dois movimentos simultâneos e independentes."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "fis-229",
+    "tema": "fis-017",
+    "ref": "",
+    "enunciado": "No lançamento horizontal, quanto maior a velocidade horizontal de lançamento, maior será o tempo que o corpo levará para atingir o solo, uma vez que o movimento horizontal influencia diretamente a queda vertical.",
+    "gabarito": "E",
+    "mecanica": "interpretação indevida de dependência entre eixos",
+    "explicacao": {
+      "porque": "O texto afirma que o tempo de queda é totalmente independente da velocidade horizontal de lançamento, dependendo apenas da altura e da gravidade.",
+      "fundamento": "Como os movimentos horizontal e vertical são independentes, a velocidade horizontal não altera o tempo de queda, apenas o alcance.",
+      "pegadinha": "Essa é a pegadinha mais explorada em prova, conforme o próprio texto destaca: o candidato tende a imaginar erroneamente essa dependência.",
+      "dica": "Separe mentalmente os dois eixos: o tempo de queda só depende de h e g."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "fis-230",
+    "tema": "fis-017",
+    "ref": "",
+    "enunciado": "O tempo total de queda no lançamento horizontal depende exclusivamente da altura de lançamento e da aceleração da gravidade, sendo calculado pela relação h = g·t²/2.",
+    "gabarito": "C",
+    "mecanica": "afirmação literal do texto",
+    "explicacao": {
+      "porque": "O texto apresenta exatamente essa relação e afirma a dependência exclusiva de h e g.",
+      "fundamento": "A equação h = g·t²/2 descreve a queda livre vertical componente do lançamento horizontal.",
+      "pegadinha": "Não há pegadinha numérica; é a reprodução direta da fórmula do texto.",
+      "dica": "Memorize que o tempo de queda só depende da altura e da gravidade."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "fis-231",
+    "tema": "fis-017",
+    "ref": "",
+    "enunciado": "Dois objetos lançados da mesma altura, sendo um deles apenas solto e o outro lançado horizontalmente com grande velocidade, atingem o solo exatamente no mesmo instante.",
+    "gabarito": "C",
+    "mecanica": "afirmação literal do texto",
+    "explicacao": {
+      "porque": "O texto apresenta esse exemplo exatamente como consequência da independência entre os movimentos horizontal e vertical.",
+      "fundamento": "Como o tempo de queda depende só de h e g, e ambos partem da mesma altura, chegam ao solo juntos.",
+      "pegadinha": "Não há pegadinha numérica; testa-se a compreensão direta do exemplo dado no texto.",
+      "dica": "Relacione esse exemplo clássico à independência entre os movimentos horizontal e vertical."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "fis-232",
+    "tema": "fis-017",
+    "ref": "",
+    "enunciado": "Durante o lançamento horizontal, a componente horizontal da velocidade do corpo varia ao longo do tempo, pois sofre a ação da aceleração da gravidade assim como a componente vertical.",
+    "gabarito": "E",
+    "mecanica": "inversão de propriedade do movimento",
+    "explicacao": {
+      "porque": "O texto afirma que a componente horizontal corresponde a um Movimento Retilíneo Uniforme, ou seja, com velocidade constante, pois não há força horizontal atuando.",
+      "fundamento": "Apenas a componente vertical sofre aceleração da gravidade; a horizontal permanece constante por ausência de força horizontal.",
+      "pegadinha": "A pegadinha está em estender a ação da gravidade para o eixo horizontal, quando ela atua exclusivamente no eixo vertical.",
+      "dica": "Grave: gravidade só afeta o eixo vertical no lançamento horizontal."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "fis-233",
+    "tema": "fis-017",
+    "ref": "",
+    "enunciado": "No lançamento horizontal, o alcance horizontal percorrido pelo corpo diminui à medida que se aumenta a velocidade horizontal de lançamento, embora o tempo de queda permaneça inalterado.",
+    "gabarito": "E",
+    "mecanica": "inversão de relação causal",
+    "explicacao": {
+      "porque": "O texto afirma que uma velocidade horizontal maior aumenta o alcance horizontal (distância percorrida), e não o diminui.",
+      "fundamento": "O alcance horizontal é o produto da velocidade horizontal pelo tempo de queda; logo, aumentar a velocidade aumenta o alcance.",
+      "pegadinha": "A pegadinha inverte a relação de proporcionalidade entre velocidade horizontal e alcance.",
+      "dica": "Associe velocidade horizontal maior a alcance maior, mantendo o tempo de queda constante."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "fis-234",
+    "tema": "fis-017",
+    "ref": "",
+    "enunciado": "No lançamento horizontal, a aceleração da gravidade só passa a atuar sobre o corpo a partir do instante em que ele atinge o ponto médio da trajetória, sendo nula logo após o lançamento.",
+    "gabarito": "E",
+    "mecanica": "negação da ação contínua da gravidade",
+    "explicacao": {
+      "porque": "O texto afirma que, a partir do lançamento, o corpo sofre a ação exclusiva da aceleração da gravidade, que é constante durante toda a trajetória, e não apenas a partir de um ponto intermediário.",
+      "fundamento": "A queda livre vertical é caracterizada por aceleração constante g desde o instante do lançamento até o solo.",
+      "pegadinha": "A pegadinha insere um atraso inexistente no início da ação da gravidade sobre o corpo.",
+      "dica": "Fixe que a gravidade atua de forma constante desde o instante do lançamento, sem qualquer atraso."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "fis-235",
+    "tema": "fis-017",
+    "ref": "",
+    "enunciado": "O movimento horizontal no lançamento horizontal é uniforme porque não há força horizontal atuando sobre o corpo após o lançamento.",
+    "gabarito": "C",
+    "mecanica": "afirmação literal do texto",
+    "explicacao": {
+      "porque": "O texto afirma explicitamente que o MRU horizontal ocorre por não haver força horizontal atuando.",
+      "fundamento": "Sem força horizontal, não há aceleração horizontal, o que caracteriza o MRU.",
+      "pegadinha": "Não há pegadinha numérica; reproduz diretamente a justificativa dada no texto.",
+      "dica": "Relembre que ausência de força horizontal implica velocidade horizontal constante."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "fis-236",
+    "tema": "fis-017",
+    "ref": "",
+    "enunciado": "Quanto maior a altura de lançamento de um corpo em lançamento horizontal, menor será o tempo necessário para que ele atinja o solo.",
+    "gabarito": "E",
+    "mecanica": "inversão de proporcionalidade",
+    "explicacao": {
+      "porque": "Pela relação h = g·t²/2, o tempo de queda aumenta com a altura, e não diminui.",
+      "fundamento": "Como t é proporcional à raiz quadrada de h, uma altura maior implica um tempo de queda maior.",
+      "pegadinha": "A pegadinha inverte a relação direta entre altura e tempo de queda estabelecida pela fórmula do texto.",
+      "dica": "Lembre-se: altura maior implica tempo de queda maior, nunca menor."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "fis-237",
+    "tema": "fis-017",
+    "ref": "",
+    "enunciado": "No instante do lançamento horizontal, a velocidade inicial na direção vertical do corpo é nula, começando a existir apenas a partir da ação da gravidade.",
+    "gabarito": "C",
+    "mecanica": "afirmação literal do texto",
+    "explicacao": {
+      "porque": "O texto afirma que a queda livre vertical ocorre com velocidade inicial vertical nula.",
+      "fundamento": "O lançamento horizontal parte com velocidade exclusivamente horizontal; a vertical surge pela ação da gravidade ao longo do tempo.",
+      "pegadinha": "Não há pegadinha numérica; reproduz a condição inicial descrita no texto.",
+      "dica": "Fixe que a velocidade vertical inicial é zero no lançamento horizontal."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "fis-238",
+    "tema": "fis-018",
+    "ref": "",
+    "enunciado": "No lançamento oblíquo, a componente horizontal da velocidade, dada por Vx = V0·cosθ, permanece constante durante todo o movimento.",
+    "gabarito": "C",
+    "mecanica": "afirmação literal do texto",
+    "explicacao": {
+      "porque": "O texto afirma exatamente essa constância da componente horizontal.",
+      "fundamento": "Sem força horizontal atuando, Vx permanece constante durante toda a trajetória.",
+      "pegadinha": "Não há pegadinha numérica; reproduz a definição do texto.",
+      "dica": "Fixe que Vx é constante e igual a V0·cosθ durante todo o voo."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "fis-239",
+    "tema": "fis-018",
+    "ref": "",
+    "enunciado": "A componente vertical da velocidade no lançamento oblíquo, dada por Vy = V0·senθ, varia uniformemente ao longo do tempo devido à ação da gravidade.",
+    "gabarito": "C",
+    "mecanica": "afirmação literal do texto",
+    "explicacao": {
+      "porque": "O texto afirma que Vy varia uniformemente devido à gravidade, caracterizando um lançamento vertical sobreposto.",
+      "fundamento": "A componente vertical sofre a ação constante da gravidade, variando uniformemente como em um MUV.",
+      "pegadinha": "Não há pegadinha numérica; reproduz a descrição do texto.",
+      "dica": "Associe a componente vertical do lançamento oblíquo a um lançamento vertical sobreposto."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "fis-240",
+    "tema": "fis-018",
+    "ref": "",
+    "enunciado": "No ponto mais alto da trajetória de um lançamento oblíquo, a velocidade do corpo é nula, voltando a existir apenas quando ele inicia a descida.",
+    "gabarito": "E",
+    "mecanica": "generalização indevida da anulação de Vy",
+    "explicacao": {
+      "porque": "O texto afirma que, no ponto mais alto, apenas a componente vertical se anula; a componente horizontal permanece constante, de modo que o corpo continua se movendo.",
+      "fundamento": "Vy = 0 no topo, mas Vx permanece igual à velocidade inicial horizontal, logo a velocidade resultante não é nula.",
+      "pegadinha": "Essa é a pegadinha mais comum apontada pelo próprio texto: tratar a velocidade total como nula no ponto mais alto.",
+      "dica": "No topo da parábola, só a componente vertical zera; a horizontal continua constante."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "fis-241",
+    "tema": "fis-018",
+    "ref": "",
+    "enunciado": "O tempo total de voo no lançamento oblíquo é o dobro do tempo necessário para o corpo atingir a altura máxima.",
+    "gabarito": "C",
+    "mecanica": "afirmação literal do texto",
+    "explicacao": {
+      "porque": "O texto afirma que o tempo total de voo é o dobro do tempo de subida até a altura máxima.",
+      "fundamento": "Pela simetria do movimento vertical, o tempo de subida é igual ao de descida, totalizando o dobro do tempo de subida.",
+      "pegadinha": "Não há pegadinha numérica; reproduz a relação de simetria descrita no texto.",
+      "dica": "Fixe: tempo total de voo = 2 × tempo de subida até a altura máxima."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "fis-242",
+    "tema": "fis-018",
+    "ref": "",
+    "enunciado": "O alcance horizontal máximo no lançamento oblíquo, na ausência de resistência do ar, é teoricamente obtido para um ângulo de lançamento de 45°.",
+    "gabarito": "C",
+    "mecanica": "afirmação literal do texto",
+    "explicacao": {
+      "porque": "O texto afirma exatamente que o alcance é maximizado teoricamente para θ = 45°.",
+      "fundamento": "Essa é uma propriedade conhecida do lançamento oblíquo sem resistência do ar, mencionada diretamente no texto.",
+      "pegadinha": "Não há pegadinha numérica; reproduz a condição teórica descrita no texto.",
+      "dica": "Memorize 45° como o ângulo de alcance máximo teórico."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "fis-243",
+    "tema": "fis-018",
+    "ref": "",
+    "enunciado": "No lançamento oblíquo, a componente horizontal da velocidade se anula no ponto mais alto da trajetória, assim como ocorre com a componente vertical.",
+    "gabarito": "E",
+    "mecanica": "inversão da propriedade que se anula no topo",
+    "explicacao": {
+      "porque": "O texto afirma que apenas a componente vertical se anula no ponto mais alto; a componente horizontal permanece constante.",
+      "fundamento": "Vx = V0·cosθ não depende da posição vertical do corpo, permanecendo constante durante toda a trajetória, inclusive no topo.",
+      "pegadinha": "A pegadinha estende a anulação de Vy, de forma indevida, para a componente horizontal.",
+      "dica": "Somente Vy zera no ponto mais alto; Vx nunca se anula durante o voo."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "fis-244",
+    "tema": "fis-018",
+    "ref": "",
+    "enunciado": "A trajetória parabólica descrita no lançamento oblíquo independe da ação da gravidade, decorrendo exclusivamente da velocidade inicial inclinada do corpo.",
+    "gabarito": "E",
+    "mecanica": "negação da causa do movimento",
+    "explicacao": {
+      "porque": "O texto afirma que a trajetória parabólica ocorre sob a ação exclusiva da gravidade, que é justamente a responsável por curvar a trajetória.",
+      "fundamento": "Sem gravidade, a componente vertical não variaria e a trajetória seria retilínea, e não parabólica.",
+      "pegadinha": "A pegadinha nega o papel da gravidade, que é a causa central da curvatura da trajetória descrita no texto.",
+      "dica": "Associe a forma parabólica da trajetória diretamente à ação da gravidade sobre a componente vertical."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "fis-245",
+    "tema": "fis-018",
+    "ref": "",
+    "enunciado": "No lançamento oblíquo, o movimento vertical corresponde a um lançamento vertical sobreposto ao movimento horizontal, estando sujeito à ação da gravidade.",
+    "gabarito": "C",
+    "mecanica": "afirmação literal do texto",
+    "explicacao": {
+      "porque": "O texto descreve exatamente o movimento vertical como um lançamento vertical sobreposto ao horizontal.",
+      "fundamento": "A componente vertical varia uniformemente devido à gravidade, caracterizando esse lançamento vertical sobreposto.",
+      "pegadinha": "Não há pegadinha numérica; reproduz a caracterização dada pelo texto.",
+      "dica": "Fixe a ideia de sobreposição: lançamento oblíquo = MRU horizontal + lançamento vertical."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "fis-246",
+    "tema": "fis-018",
+    "ref": "",
+    "enunciado": "No ponto de altura máxima de um lançamento oblíquo, a componente vertical da velocidade é igual a zero.",
+    "gabarito": "C",
+    "mecanica": "afirmação literal do texto",
+    "explicacao": {
+      "porque": "O texto afirma que o ponto de altura máxima é justamente o ponto em que Vy = 0.",
+      "fundamento": "A altura máxima é atingida quando a componente vertical da velocidade se anula, antes de o corpo iniciar a descida.",
+      "pegadinha": "Não há pegadinha numérica; reproduz diretamente a definição do texto.",
+      "dica": "Associe altura máxima a Vy = 0, sem confundir com a velocidade resultante."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "fis-247",
+    "tema": "fis-018",
+    "ref": "",
+    "enunciado": "O tempo total de voo no lançamento oblíquo é determinado exclusivamente pela componente horizontal do movimento, sendo independente do comportamento da componente vertical.",
+    "gabarito": "E",
+    "mecanica": "troca das componentes responsáveis pelo tempo de voo",
+    "explicacao": {
+      "porque": "O texto afirma que o tempo total de voo é determinado pelo componente vertical do movimento, e não pelo horizontal.",
+      "fundamento": "O tempo de voo depende de quando Vy se anula e de quando a altura retorna a zero, processo regido pela componente vertical.",
+      "pegadinha": "A pegadinha troca a componente responsável pela determinação do tempo de voo, atribuindo-a erroneamente à horizontal.",
+      "dica": "Lembre-se: quem determina o tempo de voo é a componente vertical, não a horizontal."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "fis-248",
+    "tema": "fis-019",
+    "ref": "",
+    "enunciado": "Na descrição vetorial do movimento, o vetor velocidade é sempre tangente à trajetória em cada ponto do movimento.",
+    "gabarito": "C",
+    "mecanica": "afirmação literal do texto",
+    "explicacao": {
+      "porque": "O texto afirma exatamente essa propriedade do vetor velocidade.",
+      "fundamento": "Por definição, o vetor velocidade instantânea é tangente à trajetória, qualquer que seja a forma do movimento.",
+      "pegadinha": "Não há pegadinha numérica; reproduz a propriedade descrita no texto.",
+      "dica": "Fixe: velocidade é sempre tangente à trajetória, mesmo em curvas."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "fis-249",
+    "tema": "fis-019",
+    "ref": "",
+    "enunciado": "O vetor aceleração em um movimento pode possuir apenas uma componente tangencial, não sendo possível a existência de uma componente normal ou centrípeta.",
+    "gabarito": "E",
+    "mecanica": "negação de uma das componentes da aceleração",
+    "explicacao": {
+      "porque": "O texto afirma que o vetor aceleração pode ter tanto componente tangencial quanto componente normal ou centrípeta.",
+      "fundamento": "A componente tangencial altera o módulo da velocidade e a normal altera sua direção; ambas podem coexistir.",
+      "pegadinha": "A pegadinha nega a existência da componente normal, contrariando o que o texto descreve explicitamente.",
+      "dica": "Lembre-se de que a aceleração pode ter componente tangencial e componente normal simultaneamente."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "fis-250",
+    "tema": "fis-019",
+    "ref": "",
+    "enunciado": "Em uma curva percorrida a velocidade escalar constante, não existe aceleração, já que o módulo da velocidade do corpo não se altera.",
+    "gabarito": "E",
+    "mecanica": "pegadinha de interpretação explicitada no texto",
+    "explicacao": {
+      "porque": "O texto afirma expressamente que essa conclusão é equivocada: havendo mudança de direção, existe aceleração centrípeta mesmo com módulo de velocidade constante.",
+      "fundamento": "A aceleração centrípeta decorre da mudança de direção do vetor velocidade, independentemente de seu módulo permanecer constante.",
+      "pegadinha": "O texto chama essa afirmação de 'a pegadinha mais relevante em prova', pois confunde ausência de aceleração tangencial com ausência total de aceleração.",
+      "dica": "Separe os conceitos: módulo constante anula a aceleração tangencial, mas não a centrípeta, quando há mudança de direção."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "fis-251",
+    "tema": "fis-019",
+    "ref": "",
+    "enunciado": "Mesmo que o módulo da velocidade de um veículo permaneça constante ao longo de uma curva, existe aceleração centrípeta sempre que a direção do vetor velocidade muda.",
+    "gabarito": "C",
+    "mecanica": "afirmação literal do texto",
+    "explicacao": {
+      "porque": "O texto afirma exatamente essa relação entre mudança de direção e existência de aceleração centrípeta.",
+      "fundamento": "A aceleração centrípeta está associada à variação da direção do vetor velocidade, não ao seu módulo.",
+      "pegadinha": "Não há pegadinha numérica; reproduz a conclusão central do texto sobre movimentos curvilíneos.",
+      "dica": "Associe curva com módulo de velocidade constante a presença de aceleração centrípeta."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "fis-252",
+    "tema": "fis-019",
+    "ref": "",
+    "enunciado": "A componente tangencial do vetor aceleração é responsável por alterar o módulo da velocidade, enquanto a componente normal ou centrípeta altera sua direção.",
+    "gabarito": "C",
+    "mecanica": "afirmação literal do texto",
+    "explicacao": {
+      "porque": "O texto atribui exatamente essas funções a cada uma das componentes da aceleração.",
+      "fundamento": "Tangencial altera módulo; normal (centrípeta) altera direção, conforme a decomposição vetorial descrita.",
+      "pegadinha": "Não há pegadinha numérica; reproduz a definição funcional de cada componente dada no texto.",
+      "dica": "Memorize: tangencial = módulo; normal/centrípeta = direção."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "fis-253",
+    "tema": "fis-019",
+    "ref": "",
+    "enunciado": "A componente normal ou centrípeta do vetor aceleração é responsável por alterar o módulo da velocidade do corpo em movimento.",
+    "gabarito": "E",
+    "mecanica": "troca de função entre componentes da aceleração",
+    "explicacao": {
+      "porque": "O texto atribui a alteração do módulo à componente tangencial, e não à normal/centrípeta, que altera a direção da velocidade.",
+      "fundamento": "A componente centrípeta está relacionada à curvatura da trajetória, atuando sobre a direção, não sobre o módulo da velocidade.",
+      "pegadinha": "A pegadinha troca as funções das duas componentes da aceleração descritas no texto.",
+      "dica": "Não confunda: quem altera o módulo é a tangencial; a centrípeta altera a direção."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "fis-254",
+    "tema": "fis-019",
+    "ref": "",
+    "enunciado": "O vetor posição, na descrição vetorial do movimento, indica a localização do móvel em relação à origem do sistema de referência adotado.",
+    "gabarito": "C",
+    "mecanica": "afirmação literal do texto",
+    "explicacao": {
+      "porque": "O texto define exatamente dessa forma o vetor posição.",
+      "fundamento": "O vetor posição relaciona a localização do móvel a um ponto de origem do sistema de referência.",
+      "pegadinha": "Não há pegadinha numérica; reproduz a definição do texto.",
+      "dica": "Fixe a definição básica de vetor posição em relação à origem do referencial."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "fis-255",
+    "tema": "fis-019",
+    "ref": "",
+    "enunciado": "Na descrição vetorial do movimento, o vetor velocidade é definido como a taxa de variação do vetor aceleração no tempo.",
+    "gabarito": "E",
+    "mecanica": "inversão das definições de velocidade e aceleração",
+    "explicacao": {
+      "porque": "O texto define a velocidade como a taxa de variação do vetor posição no tempo, e a aceleração como a taxa de variação do vetor velocidade no tempo, portanto a relação apresentada está invertida.",
+      "fundamento": "Cada grandeza vetorial deriva da anterior: posição → velocidade → aceleração, e não o contrário.",
+      "pegadinha": "A pegadinha inverte a relação de derivação entre posição, velocidade e aceleração estabelecida no texto.",
+      "dica": "Memorize a sequência: velocidade deriva da posição; aceleração deriva da velocidade."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "fis-256",
+    "tema": "fis-019",
+    "ref": "",
+    "enunciado": "Na abordagem vetorial do movimento, posição, velocidade e aceleração são decompostas em componentes ao longo dos eixos cartesianos, geralmente x e y.",
+    "gabarito": "C",
+    "mecanica": "afirmação literal do texto",
+    "explicacao": {
+      "porque": "O texto afirma exatamente essa forma de decomposição das grandezas vetoriais do movimento.",
+      "fundamento": "A decomposição em eixos cartesianos é a base da descrição vetorial de movimentos bidimensionais.",
+      "pegadinha": "Não há pegadinha numérica; reproduz a descrição geral do texto.",
+      "dica": "Fixe que posição, velocidade e aceleração são tratadas por componentes em x e y."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "fis-257",
+    "tema": "fis-019",
+    "ref": "",
+    "enunciado": "Em um movimento curvilíneo, como a trajetória de um veículo em uma curva, o vetor velocidade deixa de ser tangente à trajetória nos pontos em que o módulo da velocidade permanece constante.",
+    "gabarito": "E",
+    "mecanica": "condição indevida sobre a tangência da velocidade",
+    "explicacao": {
+      "porque": "O texto afirma que o vetor velocidade é sempre tangente à trajetória em cada ponto, independentemente de o módulo da velocidade ser ou não constante.",
+      "fundamento": "A tangência do vetor velocidade é uma propriedade geométrica do movimento, não depende de o módulo variar ou permanecer constante.",
+      "pegadinha": "A pegadinha condiciona indevidamente a tangência da velocidade à variação do seu módulo.",
+      "dica": "Lembre-se: a velocidade é sempre tangente à trajetória, com módulo constante ou não."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "fis-258",
+    "tema": "fis-020",
+    "ref": "",
+    "enunciado": "A distância de parada total de um veículo corresponde à soma da distância de reação com a distância de frenagem.",
+    "gabarito": "C",
+    "mecanica": "afirmação literal do texto",
+    "explicacao": {
+      "porque": "O texto define exatamente a distância de parada total como a soma dessas duas parcelas.",
+      "fundamento": "Dparada = Dreação + Dfrenagem, conforme apresentado no texto.",
+      "pegadinha": "Não há pegadinha numérica; testa-se a definição básica da distância de parada.",
+      "dica": "Fixe que a distância de parada sempre soma reação e frenagem, nunca considera apenas uma delas."
+    },
+    "lote": 1,
+    "origem": "banca"
+  },
+  {
+    "id": "fis-259",
+    "tema": "fis-020",
+    "ref": "",
+    "enunciado": "Na distância de parada de um veículo, a distância de reação cresce com o quadrado da velocidade, ao passo que a distância de frenagem cresce linearmente com a velocidade.",
+    "gabarito": "E",
+    "mecanica": "inversão das relações de proporcionalidade",
+    "explicacao": {
+      "porque": "O texto afirma o oposto: a distância de reação cresce linearmente com a velocidade (MRU), enquanto a distância de frenagem cresce com o quadrado da velocidade (Torricelli).",
+      "fundamento": "Dreação = V·treação (relação linear) e Dfrenagem = V²/(2·|a|) (relação quadrática), conforme o texto.",
+      "pegadinha": "A pegadinha inverte qual distância cresce linearmente e qual cresce quadraticamente com a velocidade.",
+      "dica": "Memorize: reação cresce linear com V; frenagem cresce com V²."
+    },
+    "lote": 1,
+    "origem": "banca"
   }
 ]
