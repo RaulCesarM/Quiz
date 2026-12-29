@@ -94,6 +94,9 @@
 
 
 .st-imagem-acao{min-height:30px;padding:0 12px;border-radius:7px;border:1px solid #2b3545;background:transparent;color:#aeb9c9;font:500 12px/1 inherit;cursor:pointer}
+.st-imagem-acao-icone{min-height:34px;min-width:34px;padding:0;display:inline-flex;align-items:center;justify-content:center}
+.st-imagem-acao-icone .ico{width:18px;height:18px}
+.st-imagem-acao-icone.ativo{border-color:var(--orange);color:var(--orange)}
 .st-imagem-atalho{flex:0 0 auto;align-self:end;min-height:36px;padding:0 14px;border-radius:7px;border:1px solid #2b3545;background:transparent;color:#aeb9c9;font:500 12px/1 inherit;cursor:pointer;white-space:nowrap}
 .st-imagem-atalho:hover{border-color:#44536a;color:#f0f4fa}
 /* O .sel2 padrão é grid de 2 colunas (Matéria/Tema); aqui viram flex pra caber um 3º item (o botão de

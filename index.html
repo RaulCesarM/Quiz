@@ -60,7 +60,10 @@ const ICO = {
   raio: '<svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M13 2 4 14h7l-1 8 9-12h-7l1-8z"/></svg>',
   prancheta: '<svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 4h6v3H9z"/><path d="M9 5H6v16h12V5h-3"/><path d="m9 14 2 2 4-4"/></svg>',
   x: '<svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>',
-  seta: '<svg class="ico seta" viewBox="0 0 24 24" aria-hidden="true" style="width:18px;height:18px;color:var(--mute)"><path d="m9 6 6 6-6 6"/></svg>'
+  seta: '<svg class="ico seta" viewBox="0 0 24 24" aria-hidden="true" style="width:18px;height:18px;color:var(--mute)"><path d="m9 6 6 6-6 6"/></svg>',
+  mais: '<svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>',
+  lixeira: '<svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16"/><path d="M9 7V4h6v3"/><path d="M6 7l1 13h10l1-13"/><path d="M10 11v6M14 11v6"/></svg>',
+  livro: '<svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v16H6.5A2.5 2.5 0 0 0 4 21.5z"/><path d="M4 5.5v16"/><path d="M8 8h8M8 12h8"/></svg>'
 };
 
 /* ============ A prova da PRF (edital de 2021, Cebraspe) ============ */
@@ -2331,7 +2334,7 @@ function imagemOverlay() {
   const palco = atual
     ? `<img class="st-imagem-grande" src="${srcDe(atual)}" alt="${esc(atual.nome)}" data-acao="alternar-imagem-cheia">`
     : '<p class="aviso">Nenhuma imagem colada nesta pasta ainda.</p>';
-  const acaoApagar = (atual && !atual.estatica) ? `<button type="button" class="st-imagem-acao" data-acao="apagar-imagem" data-st-img-id="${esc(atual.id)}">Apagar</button>` : '';
+  const acaoApagar = (atual && !atual.estatica) ? `<button type="button" class="st-imagem-acao st-imagem-acao-icone" data-acao="apagar-imagem" data-st-img-id="${esc(atual.id)}" aria-label="Apagar" title="Apagar">${ICO.lixeira}</button>` : '';
   const nomeAtualHtml = atual ? ` · <button type="button" class="st-imagem-nome" data-st-renomear data-st-img-id="${esc(atual.id)}" title="Clique para renomear">${esc(atual.nome)}</button>` : '';
   const fecharCheio = atual ? `<button type="button" class="st-imagem-fechar-cheio" data-acao="alternar-imagem-cheia" aria-label="Sair da tela cheia">✕</button>` : '';
   // Texto oficial do(s) artigo(s) do CTB mapeados pra essa ficha (domínio público, Lei 9.503/97) — é
@@ -2340,7 +2343,7 @@ function imagemOverlay() {
   const regraUnicaArquivo = PE_DA_LETRA_REGRA_UNICA[materia];
   const temPeDaLetra = artigos.length > 0 || !!regraUnicaArquivo;
   const botaoTextoHtml = temPeDaLetra
-    ? `<button type="button" class="st-imagem-acao" data-st-toggle-texto-lei>${ST_IMG_PASTA.verTexto ? 'Ocultar pé da letra' : 'Ver pé da letra'}</button>`
+    ? `<button type="button" class="st-imagem-acao st-imagem-acao-icone${ST_IMG_PASTA.verTexto ? ' ativo' : ''}" data-st-toggle-texto-lei aria-label="${ST_IMG_PASTA.verTexto ? 'Ocultar pé da letra' : 'Ver pé da letra'}" title="${ST_IMG_PASTA.verTexto ? 'Ocultar pé da letra' : 'Ver pé da letra'}" aria-pressed="${ST_IMG_PASTA.verTexto ? 'true' : 'false'}">${ICO.livro}</button>`
     : '';
   let textoLeiHtml = '';
   if (temPeDaLetra && ST_IMG_PASTA.verTexto) {
@@ -2387,10 +2390,10 @@ function imagemOverlay() {
     </div>`;
   return `<div class="st-imagem-overlay${cheio ? ' cheio' : ''}" data-acao="fechar-imagem-fundo" role="dialog" aria-label="Imagens de ${esc(nome)}">
     <header class="st-imagem-head"><b>${esc(nome)}${nomeAtualHtml}</b><div class="acts">
-      <button type="button" class="st-imagem-acao" data-st-add-imagem data-st-materia="${esc(materia)}" data-st-colar-tema="${esc(tema)}">${atual ? 'Adicionar outra' : 'Colar imagem'}</button>
+      <button type="button" class="st-imagem-acao st-imagem-acao-icone" data-st-add-imagem data-st-materia="${esc(materia)}" data-st-colar-tema="${esc(tema)}" aria-label="${atual ? 'Adicionar outra' : 'Colar imagem'}" title="${atual ? 'Adicionar outra' : 'Colar imagem'}">${ICO.mais}</button>
       ${botaoTextoHtml}
       ${acaoApagar}
-      <button type="button" class="st-imagem-acao fechar" data-acao="fechar-imagem">Fechar</button>
+      <button type="button" class="st-imagem-acao st-imagem-acao-icone fechar" data-acao="fechar-imagem" aria-label="Fechar" title="Fechar">${ICO.x}</button>
     </div></header>
     ${corpoHtml}
   </div>`;
@@ -2435,7 +2438,10 @@ function renderStamina(foco) {
   const pastaDaQuestaoAtual = q ? noTaxPorTema(q.materia, q.tema) : null;
   const pastaFolhaAtual = pastaDaQuestaoAtual && !(pastaDaQuestaoAtual.filhos || []).length ? pastaDaQuestaoAtual
     : (pastaSelecionada && !(pastaSelecionada.filhos || []).length ? pastaSelecionada : null);
-  const botaoImagens = pastaFolhaAtual ? `<button type="button" class="st-imagem-atalho" data-st-abrir-imagens data-st-manter-rodada data-st-materia="${esc(pastaDaQuestaoAtual ? q.materia : ST.materia)}" data-st-colar-tema="${esc(pastaFolhaAtual.id)}" data-st-pasta-nome="${esc(pastaFolhaAtual.nome)}">Imagens${(ST_IMGS_POR_NO.get(pastaFolhaAtual.id) || []).length ? ` (${(ST_IMGS_POR_NO.get(pastaFolhaAtual.id) || []).length})` : ''}</button>` : '';
+  // Conta igual a árvore (renderStTree): imagens de fábrica da ficha (n.imagens) + coladas pelo usuário
+  // (ST_IMGS_POR_NO) — antes só contava as coladas, então o número ficava menor que o da galeria real.
+  const nImagensPastaAtual = pastaFolhaAtual ? (pastaFolhaAtual.imagens || []).length + (ST_IMGS_POR_NO.get(pastaFolhaAtual.id) || []).length : 0;
+  const botaoImagens = pastaFolhaAtual ? `<button type="button" class="st-imagem-atalho" data-st-abrir-imagens data-st-manter-rodada data-st-materia="${esc(pastaDaQuestaoAtual ? q.materia : ST.materia)}" data-st-colar-tema="${esc(pastaFolhaAtual.id)}" data-st-pasta-nome="${esc(pastaFolhaAtual.nome)}">Imagens${nImagensPastaAtual ? ` (${nImagensPastaAtual})` : ''}</button>` : '';
   const menuMaterias = `<nav class="st-subject-nav" aria-label="Matérias da Stamina">${ms.map(s => `<button type="button" data-st-subject="${esc(s)}" aria-current="${ST.materia === s ? 'page' : 'false'}">${esc(curto(s))}</button>`).join('')}</nav>`;
   const tempo = `<label class="chk-mini st-timer"><input type="checkbox" id="st-tempo"${TEMPO_LIGADO ? ' checked' : ''}> 20 segundos por pergunta (sem resposta, pula)</label>`;
   // A imagem NUNCA substitui o treino: são dois componentes separados. O treino (corpo) sempre
