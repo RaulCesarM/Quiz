@@ -93,27 +93,28 @@ const META_STAMINA = 10;     // perguntas por dia
 const ROTINA_MIN_DIA = 10;   // perguntas mínimas da matéria do dia pra contar o selo verde da Rotina
 // Temas mais cobrados dentro de cada matéria, por incidência real em provas anteriores da Cebraspe (PRF/2018,
 // contagem de questões) + consenso de cursinhos sobre PRF/2021 (reta final) — pesquisado em 2026-12-30.
-// Só informativo (mostra foco de estudo); não existe contagem oficial nova equivalente para história/ferrovias/hidrovias
-// (matérias fora do edital oficial encontrado na pesquisa — por isso ficam sem lista aqui).
+// Capitulos reais tirados das proprias taxonomias do site (TAXONOMIA_PT, TAXONOMIA_CTB, TAXONOMIA_ADM2 etc,
+// mais abaixo neste arquivo) -- listas inteiras, nao so "mais cobrados", porque agora a Rotina roda por
+// elas aos poucos (ver temasDoDia) em vez de repetir a lista toda em todo dia daquela materia.
 const ROTINA_TEMAS = {
-  portugues: ['Interpretação de texto', 'Reescrita/substituição de palavras ou trechos', 'Pontuação (vírgula)', 'Crase', 'Conjunções e orações coordenadas/subordinadas'],
-  raciocinio: ['Sequências numéricas e projeções bidimensionais', 'Raciocínio lógico (proposições e argumentação)', 'Funções, conjuntos e progressões', 'Probabilidade básica'],
-  informatica: ['Internet', 'Segurança da informação', 'Intranet, navegadores e buscadores', 'Windows (conceitos e atalhos)'],
-  fisica: ['Balística e cinemática', 'Movimento circular', 'Colisões e conservação de energia'],
-  etica: ['Decreto 1.171/1994 — Código de Ética do Servidor Público Civil'],
-  geopolitica: ['Geopolítica brasileira', 'Globalização e temas internacionais'],
-  ingles: ['Interpretação de texto', 'Vocabulário básico', 'Tempos verbais e conectores'],
-  espanhol: ['Interpretação de texto', 'Vocabulário básico', 'Tempos verbais e conectores'],
-  transito: ['Resoluções do CONTRAN (14/98, 432/13, 552/08, 619/16, 789/20, 803/20)', 'Infrações administrativas e penalidades', 'Sistema Nacional de Trânsito', 'Normas gerais de circulação e conduta', 'Crimes de trânsito'],
-  administrativo: ['Licitações', 'Poder de polícia', 'Atos administrativos (atributos/requisitos)', 'Administração indireta', 'Agentes públicos / legislação da carreira PRF'],
-  constitucional: ['Art. 5º — direitos e deveres individuais e coletivos', 'Art. 144 — segurança pública', 'Nacionalidade e direitos políticos', 'Bens e competências da União (arts. 20–24)'],
-  penal: ['Crimes contra a Administração Pública', 'Crimes contra o patrimônio (roubo/furto)', 'Crimes contra a pessoa (vida)', 'Princípios (legalidade/anterioridade) e fato típico'],
-  'processo-penal': ['Prisão em flagrante', 'Busca e apreensão', 'Provas (corpo de delito, cadeia de custódia, perícia)', 'Inquérito policial e ação penal'],
-  'leg-especial': ['Lei de Drogas (11.343/06)', 'Estatuto do Desarmamento (10.826/03)', 'Abuso de Autoridade (13.869/19)', 'ECA (8.069/90)', 'Crimes Hediondos (8.072/90)', 'Identificação Criminal (12.037/09)'],
-  'direitos-humanos': ['Fontes, classificação e princípios do DIDH', 'Declaração Universal dos Direitos Humanos', 'Convenção Americana de Direitos Humanos', 'Interseção com a Constituição Federal'],
-  historia: ['Antecedentes e criação da PRF (rodoviarismo, Decreto 18.323/1928)', 'Primeira organização operacional (Polícia das Estradas, 1935)', 'DNER, expansão e capilaridade', 'Constitucionalização e bases legais (CF/88, art. 144 §2º)'],
-  ferrovias: ['Transporte de carga: contrato, preços, expedição, armazenagem e deveres', 'Transporte de passageiros: condições gerais e bagagens', 'Disposições gerais e da segurança', 'Infrações e penalidades'],
-  hidrovias: ['LESTA (Lei 9.537/97): pessoal, praticagem, medidas administrativas e penalidades', 'RLESTA (Decreto 2.596/98): infrações e medidas administrativas', 'Contexto constitucional da PRF em hidrovias (EC 142/2026)'],
+  portugues: ['Compreensão e interpretação', 'Tipos e gêneros textuais', 'Ortografia e acentuação', 'Coesão textual e tempos verbais', 'Classes de palavras', 'Sintaxe do período', 'Pontuação', 'Concordância', 'Regência', 'Crase', 'Colocação pronominal', 'Significação e reescrita', 'Correspondência oficial'],
+  raciocinio: ['Modelagem, equações e sistemas', 'Funções e análise gráfica', 'Taxas, razão, proporção e porcentagem', 'Sequências, PA e PG', 'Contagem e probabilidade', 'Estatística e análise de dados', 'Teoria dos conjuntos', 'Geometria, escalas e métrica'],
+  informatica: ['Internet e intranet', 'Navegação, busca, redes sociais e colaboração', 'Correio eletrônico', 'Sistemas operacionais Windows e Linux', 'Acesso remoto, transferência e multimídia', 'Redes de computadores', 'Transformação digital', 'Proteção e segurança', 'Computação em nuvem'],
+  fisica: ['Fundamentos e cinemática', 'Movimento circular', 'Leis de Newton e aplicações', 'Trabalho, potência e energia', 'Quantidade de movimento, impulso e colisões'],
+  etica: ['Fundamentos de ética, moral e cidadania', 'Ética, função pública e integridade', 'Política de governança pública', 'Código de Ética do Servidor', 'Sistema de Gestão da Ética', 'Alta Administração Federal', 'Transparência, acesso à informação e cidadania', 'Conflito de interesses e nepotismo'],
+  geopolitica: ['Brasil político, nação e território', 'Divisão inter-regional do trabalho e da produção', 'Estrutura urbana e metrópoles', 'População e migrações internas', 'Estrutura fundiária e espaço rural', 'Integração entre indústria, cidade e agricultura', 'Rede de transportes e infraestrutura', 'Internacionalização da economia e cultura', 'Geografia e gestão ambiental'],
+  ingles: ['Leitura e compreensão textual', 'Vocabulário e construção de sentido', 'Gramática aplicada à compreensão'],
+  espanhol: ['Leitura e compreensão textual', 'Vocabulário e construção de sentido', 'Gramática aplicada à compreensão'],
+  transito: ['Fundamentos do CTB e Sistema Nacional de Trânsito', 'Normas gerais de circulação e conduta', 'Pedestres, ciclistas e veículos de duas rodas', 'Cidadania, educação, saúde e meio ambiente', 'Sinalização viária e engenharia de tráfego', 'Veículos: classificação, segurança, registro e licenciamento', 'Habilitação de condutores', 'Infrações de trânsito', 'Penalidades, medidas administrativas e processo', 'Crimes de trânsito', 'Leis especiais e regulamentação vigente dos temas dos editais'],
+  administrativo: ['Regime jurídico-administrativo e princípios', 'Organização administrativa', 'Atos administrativos', 'Agentes públicos e Lei nº 8.112/1990', 'Carreira de Policial Rodoviário Federal', 'Poderes administrativos', 'Licitações', 'Controle da Administração Pública', 'Responsabilidade civil do Estado'],
+  constitucional: ['Poder constituinte', 'Direitos e garantias fundamentais', 'União e Poder Executivo', 'Defesa do Estado e segurança pública', 'Ordem social', 'Princípios Fundamentais da República (Arts. 1º a 4º)'],
+  penal: ['Princípios básicos', 'Aplicação da lei penal', 'Teoria do crime', 'Crimes contra a pessoa', 'Crimes contra o patrimônio', 'Crimes contra a dignidade sexual', 'Crimes contra a incolumidade pública', 'Crimes contra a fé pública', 'Crimes contra a Administração Pública'],
+  'processo-penal': ['Fundamentos', 'Inquérito policial e diligências', 'Ação penal', 'TCO e atos processuais', 'Teoria geral da prova', 'Local do crime, cadeia de custódia e perícia', 'Meios de prova pessoais e documentais', 'Reconhecimento, acareação e indícios', 'Busca e apreensão', 'Prisão e flagrante', 'Identificação criminal'],
+  'leg-especial': ['Documentos e identificação', 'Estatuto da Criança e do Adolescente', 'Crimes Hediondos', 'Polícia Rodoviária Federal', 'Juizados Especiais Criminais', 'Crimes de Tortura', 'Crimes Ambientais', 'Estatuto do Desarmamento', 'Lei de Drogas', 'Organizações Criminosas', 'SUSP', 'Abuso de Autoridade', 'Tráfico de Pessoas', 'Lei Maria da Penha'],
+  'direitos-humanos': ['Teoria geral dos direitos humanos', 'Afirmação histórica dos direitos humanos', 'Direitos humanos e responsabilidade do Estado', 'Direitos humanos na Constituição Federal', 'Política Nacional de Direitos Humanos', 'Constituição e tratados internacionais', 'Declaração Universal dos Direitos Humanos', 'Convenção Americana sobre Direitos Humanos'],
+  historia: ['Antecedentes e criação (rodoviarismo, Decreto 18.323/1928)', 'Primeira organização operacional (Polícia das Estradas, 1935)', 'DNER, expansão e capilaridade', 'Constitucionalização e bases legais (CF/88, art. 144 §2º)', 'Formação e evolução institucional'],
+  ferrovias: ['Contexto constitucional da PRF em ferrovias (EC 142/2026)', 'Disposições gerais (Decreto 1.832/1996, arts. 1º–16)', 'Transporte de carga: contrato, preços, expedição, armazenagem e deveres', 'Transporte de passageiros: condições gerais e bagagens', 'Da segurança', 'Infrações e penalidades', 'Disposições finais'],
+  hidrovias: ['Contexto constitucional da PRF em hidrovias (EC 142/2026)', 'LESTA (Lei 9.537/97): pessoal, praticagem, medidas administrativas e penalidades', 'RLESTA (Decreto 2.596/98): infrações e medidas administrativas'],
 };
 // Gera o ciclo de rotação por peso (algoritmo de round-robin ponderado suave, tipo nginx SWRR): cada matéria aparece
 // no ciclo na proporção do seu peso no edital (PESOS), sem nenhuma escolha do usuário. É puramente determinístico —
@@ -133,6 +134,29 @@ function gerarCicloRotina() {
 }
 const ROTINA_CICLO = gerarCicloRotina();
 const ROTINA_EPOCA = Date.UTC(2025, 0, 1); // âncora fixa só pra contar dias; não precisa ser nenhuma data especial
+
+// Marco a partir do qual a rotação de temas (sem repetir) passa a valer -- o usuário pediu pra contar a
+// partir de 1/1/2027 porque 2026 é só período de teste do app e vai ser resetado; antes disso mostra a
+// lista inteira (sem rodar), depois disso roda POR_DIA_TEMAS itens por vez, cobrindo tudo antes de repetir.
+const ROTINA_TEMAS_EPOCA_DIAS = Math.round((Date.UTC(2027, 0, 1) - ROTINA_EPOCA) / 86400000);
+const POR_DIA_TEMAS = 2;
+function temasDoDia(diaStr, materiaDia) {
+  const lista = ROTINA_TEMAS[materiaDia] || [];
+  if (!lista.length) return lista;
+  const diasAlvo = Math.round((new Date(diaStr + 'T00:00:00Z').getTime() - ROTINA_EPOCA) / 86400000);
+  if (diasAlvo < ROTINA_TEMAS_EPOCA_DIAS) return lista; // ainda no período de teste: mostra tudo, sem rodar
+  const n = ROTINA_CICLO.length;
+  let ocorrencia = 0;
+  for (let d = ROTINA_TEMAS_EPOCA_DIAS; d <= diasAlvo; d++) {
+    const idx = ((d % n) + n) % n;
+    if (ROTINA_CICLO[idx] === materiaDia) ocorrencia++;
+  }
+  const porDia = Math.min(POR_DIA_TEMAS, lista.length);
+  const totalJanelas = Math.ceil(lista.length / porDia);
+  const janela = (ocorrencia - 1) % totalJanelas;
+  const ini = janela * porDia;
+  return lista.slice(ini, ini + porDia);
+}
 function materiaDoDia(diaStr) {
   const dias = Math.round((new Date(diaStr + 'T00:00:00Z').getTime() - ROTINA_EPOCA) / 86400000);
   const n = ROTINA_CICLO.length, idx = ((dias % n) + n) % n;
@@ -595,13 +619,13 @@ function renderRotina() {
   if (diaSelNoMes) {
     const materiaSel = materiaDoDia(ROT_DIA_SEL), st = statusRotinaDia(ROT_DIA_SEL, materiaSel);
     const dataFmt = new Date(ROT_DIA_SEL + 'T00:00:00').toLocaleDateString('pt-BR', { weekday: 'long', day: 'numeric', month: 'long' });
-    const temas = ROTINA_TEMAS[materiaSel] || [];
+    const temas = temasDoDia(ROT_DIA_SEL, materiaSel);
     const ehHoje = ROT_DIA_SEL === hojeStrV;
     painel = `<div class="card rot-editor">
       <b style="text-transform:capitalize">${esc(dataFmt)}</b>
       <span class="pill-materia">${esc(curto(materiaSel))} · peso ${PESOS[materiaSel]} na prova</span>
       <p class="nota">${st.n ? `${st.c} de ${st.n} na Stamina nesse dia${st.meta ? ' · meta de 90% batida' : (st.n < ROTINA_MIN_DIA ? ` · faltam ${ROTINA_MIN_DIA - st.n} perguntas pra valer` : ' · ainda não chegou em 90%')}` : 'Sem respostas da Stamina ainda nesse dia.'}</p>
-      ${temas.length ? `<div><span class="nota">Temas mais cobrados dessa matéria:</span><ol class="rot-temas">${temas.map(t => `<li>${esc(t)}</li>`).join('')}</ol></div>` : ''}
+      ${temas.length ? `<div><span class="nota">Foco de hoje nessa matéria (sem repetir até cobrir tudo):</span><ol class="rot-temas">${temas.map(t => `<li>${esc(t)}</li>`).join('')}</ol></div>` : ''}
       ${ehHoje ? `<button type="button" class="btn azul largo" data-rot-comecar="${esc(materiaSel)}">Começar sessão de hoje na Stamina</button>` : ''}
     </div>`;
     // Só aparece no layout web (ver .rot-progresso em responsivo.css): dois anéis de progresso, um
