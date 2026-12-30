@@ -2460,7 +2460,11 @@ function imagemOverlay() {
     ? `<img class="st-imagem-grande" src="${srcDe(atual)}" alt="${esc(atual.nome)}" data-acao="alternar-imagem-cheia">`
     : '<p class="aviso">Nenhuma imagem colada nesta pasta ainda.</p>';
   const acaoApagar = (atual && !atual.estatica) ? `<button type="button" class="st-imagem-acao st-imagem-acao-icone" data-acao="apagar-imagem" data-st-img-id="${esc(atual.id)}" aria-label="Apagar" title="Apagar">${ICO.lixeira}</button>` : '';
-  const nomeAtualHtml = atual ? ` · <button type="button" class="st-imagem-nome" data-st-renomear data-st-img-id="${esc(atual.id)}" title="Clique para renomear">${esc(atual.nome)}</button>` : '';
+  // Só mostra o nome da imagem ao lado do nome da pasta quando forem diferentes (senão repete o
+  // mesmo texto duas vezes, já que o nome padrão de uma imagem colada é o nome do próprio arquivo,
+  // que às vezes é salvo com o nome igual ao do tema).
+  const mesmoNome = atual && atual.nome.trim().toLowerCase() === nome.trim().toLowerCase();
+  const nomeAtualHtml = (atual && !mesmoNome) ? ` · <button type="button" class="st-imagem-nome" data-st-renomear data-st-img-id="${esc(atual.id)}" title="Clique para renomear">${esc(atual.nome)}</button>` : (atual ? ` <button type="button" class="st-imagem-nome" data-st-renomear data-st-img-id="${esc(atual.id)}" title="Clique para dar um nome diferente a esta imagem">(renomear)</button>` : '');
   const fecharCheio = atual ? `<button type="button" class="st-imagem-fechar-cheio" data-acao="alternar-imagem-cheia" aria-label="Sair da tela cheia">✕</button>` : '';
   // Texto oficial do(s) artigo(s) do CTB mapeados pra essa ficha (domínio público, Lei 9.503/97) — é
   // consulta, não galeria: por isso vive dentro do mesmo overlay, sem ícone nem navegação própria.
