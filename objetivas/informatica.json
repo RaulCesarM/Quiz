@@ -3688,7 +3688,8 @@
     "explicacao": {
       "texto": "A confidencialidade é o princípio da tríade CID que trata exatamente do controle de quem pode acessar a informação. No cenário descrito, os dados sigilosos foram acessados e divulgados por pessoa sem autorização, caracterizando quebra de confidencialidade, ainda que o conteúdo da informação não tenha sido alterado (o que preservaria a integridade) e que o sistema tenha continuado acessível (o que preservaria a disponibilidade).",
       "exemplos": [
-        "Vazamento de dados pessoais de um banco de dados governamental é um exemplo clássico de quebra de confidencialidade."
+        "Vazamento de dados pessoais de um banco de dados governamental é um exemplo clássico de quebra de confidencialidade.",
+        "Já se o mesmo servidor tivesse alterado os dados sigilosos (sem divulgá-los), o princípio violado seria a integridade, não a confidencialidade."
       ],
       "dica": "Pergunte sempre: quem acessou (confidencialidade), o que foi alterado (integridade) ou o que ficou indisponível (disponibilidade)?"
     },
@@ -3708,7 +3709,8 @@
     "explicacao": {
       "texto": "O mnemônico consagrado para os pilares da segurança da informação é a sigla CID, equivalente à sigla CIA em inglês (Confidentiality, Integrity, Availability). As demais siglas listadas nas alternativas pertencem a outras áreas de conhecimento (LIMPE é de Direito Administrativo, SMART é de gestão de metas e PDCA é de gestão de processos), não sendo mnemônicos de segurança da informação.",
       "exemplos": [
-        "Em uma prova, se a questão perguntar 'quais são os três pilares clássicos da segurança da informação?', a resposta esperada é confidencialidade, integridade e disponibilidade."
+        "Em uma prova, se a questão perguntar 'quais são os três pilares clássicos da segurança da informação?', a resposta esperada é confidencialidade, integridade e disponibilidade.",
+        "Em inglês, o mesmo conceito aparece como CIA (Confidentiality, Integrity, Availability) — não confunda com a agência norte-americana de mesma sigla."
       ],
       "dica": "Não confunda CID (segurança da informação) com outras siglas de áreas distintas, como LIMPE (Direito Administrativo)."
     },
@@ -3728,7 +3730,8 @@
     "explicacao": {
       "texto": "A disponibilidade é o princípio da tríade CID relacionado ao acesso tempestivo e contínuo da informação por quem tem autorização para utilizá-la. Uma indisponibilidade de sistema, mesmo sem vazamento (confidencialidade) ou alteração de dados (integridade), já representa, por si só, uma violação do princípio da disponibilidade — e é considerada falha de segurança da informação, pois infraestrutura também integra esse domínio.",
       "exemplos": [
-        "Ataques de negação de serviço (DDoS) são o exemplo mais clássico de ataque direcionado especificamente à disponibilidade."
+        "Ataques de negação de serviço (DDoS) são o exemplo mais clássico de ataque direcionado especificamente à disponibilidade.",
+        "Um backup mal feito que impede a restauração do sistema após uma falha também compromete a disponibilidade, mesmo sem nenhum ataque externo."
       ],
       "dica": "Sempre que a prova falar em sistema 'fora do ar' ou 'inacessível', pense primeiro em disponibilidade."
     },
@@ -3768,7 +3771,10 @@
     "gabarito": "A",
     "explicacao": {
       "texto": "SMTP (Simple Mail Transfer Protocol) é o protocolo responsável pelo envio de mensagens de e-mail, tanto do cliente até o servidor quanto entre servidores. POP3 (Post Office Protocol versão 3) e IMAP (Internet Message Access Protocol) são protocolos de recebimento: o cliente de e-mail os usa para acessar as mensagens armazenadas no servidor.",
-      "exemplos": "Diferença chave entre POP3 e IMAP: o POP3 tipicamente baixa e remove as mensagens do servidor, enquanto o IMAP mantém as mensagens sincronizadas no servidor, permitindo acesso a partir de vários dispositivos.",
+      "exemplos": [
+        "Diferença chave entre POP3 e IMAP: o POP3 tipicamente baixa e remove as mensagens do servidor, enquanto o IMAP mantém as mensagens sincronizadas no servidor, permitindo acesso a partir de vários dispositivos.",
+        "Lembre: SMTP = Send (envia); POP3/IMAP = recebem/acessam."
+      ],
       "dica": "Lembre: SMTP = Send (envia); POP3/IMAP = recebem/acessam."
     },
     "lote": 903

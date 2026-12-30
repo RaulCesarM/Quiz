@@ -139,6 +139,12 @@ Aberto direto do disco (`file://`), o navegador bloqueia a leitura dos JSON. Par
 7. **Entregue na pasta do usuário** (`questoes/`) e diga quantos itens entraram por matéria e por origem.
 8. **O usuário publica:** `git add .`, `git commit -m "..."` (sempre com `-m`, senão o Git abre um editor e o commit é cancelado) e `git push`. A publicação grava o lote no banco; não há passo no site.
 
+## Erro recorrente de deploy: "exited with 1" no sincronizar.mjs (2026-12-30)
+
+Esse erro já apareceu várias vezes: `Command "node ferramentas/montar-site.mjs && node ferramentas/sincronizar.mjs" exited with 1`. A causa, toda vez que foi investigada, foi a mesma: algum item de `objetivas/<matéria>.json` com `explicacao.exemplos` fora do formato — string solta em vez de lista, ou lista com 1 ou 3 itens em vez de exatamente 2 (o `sincronizar.mjs` recusa o arquivo inteiro e não grava nada se qualquer item estiver errado; ver a checagem em "1. Conferir tudo antes de gravar qualquer coisa" dentro do script). Isso já afetou tanto lotes escritos por Claude quanto conteúdo mais antigo do próprio usuário.
+
+**Regra obrigatória: rode `node ferramentas/validar.mjs` depois de qualquer edição em `questoes/*.json` ou `objetivas/*.json`, e antes de todo `git commit` que toque nesses arquivos.** Esse script (criado em 2026-12-30) reproduz, 100% localmente e sem precisar de banco, exatamente as mesmas regras que o `sincronizar.mjs` aplica em produção — então, se ele disser "OK", o deploy não vai cair por causa de questão malformada. Se ele apontar problema, corrija todos antes de commitar (nunca commite sabendo que o validador está vermelho). Isso vale tanto para questões que Claude acabou de escrever quanto para arquivos que o usuário editou por fora.
+
 ## Formato da questão objetiva (Stamina)
 
 ```json
