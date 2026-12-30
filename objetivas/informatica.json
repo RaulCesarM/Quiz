@@ -3652,5 +3652,107 @@
       "dica": "Domínio nunca diferencia caixa; parte do usuário é tecnicamente sensível, mas tratada como insensível na prática."
     },
     "lote": 1
+  },
+  {
+    "id": "oin-0253",
+    "tema": "inf-069",
+    "enunciado": "Em questões de concurso sobre segurança da informação, é comum a cobrança da sigla mnemônica CID (ou, em inglês, CIA). O que essa sigla representa?",
+    "alternativas": [
+      "Confidencialidade, Integridade e Disponibilidade, os três pilares clássicos da segurança da informação",
+      "Criptografia, Identificação e Disponibilidade, os três requisitos de uma rede segura",
+      "Confidencialidade, Irretratabilidade e Disponibilidade, princípios exclusivos da assinatura digital",
+      "Certificação, Integridade e Delegação, conceitos usados apenas em sistemas de backup"
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "A sigla CID (do inglês CIA — Confidentiality, Integrity, Availability) é o mnemônico clássico para os três pilares fundamentais da segurança da informação. Confidencialidade garante que a informação só seja acessada por quem tem autorização; integridade garante que a informação se mantenha exata e completa, sem alterações indevidas; e disponibilidade garante que a informação esteja acessível a quem precisa dela, no momento em que for necessária.",
+      "exemplos": [
+        "Um ataque que criptografa arquivos e impede o acesso deles (ransomware) fere principalmente a disponibilidade.",
+        "A alteração indevida de um registro em banco de dados, sem autorização, fere a integridade da informação."
+      ],
+      "dica": "Decore CID: Confidencialidade, Integridade, Disponibilidade — nessa ordem, é a tríade básica cobrada em prova."
+    },
+    "lote": 99
+  },
+  {
+    "id": "oin-0254",
+    "tema": "inf-069",
+    "enunciado": "Uma questão de prova apresenta o seguinte cenário: um servidor público acessou, sem autorização, dados sigilosos de um sistema e os divulgou a terceiros, sem alterar nenhuma informação. Considerando a tríade mnemônica CID da segurança da informação, qual princípio foi violado?",
+    "alternativas": [
+      "A confidencialidade, pois a informação foi exposta a quem não tinha autorização para acessá-la",
+      "A integridade, pois os dados foram alterados indevidamente",
+      "A disponibilidade, pois o sistema ficou fora do ar para os usuários autorizados",
+      "Nenhum dos três princípios, pois não houve alteração nem exclusão de dados"
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "A confidencialidade é o princípio da tríade CID que trata exatamente do controle de quem pode acessar a informação. No cenário descrito, os dados sigilosos foram acessados e divulgados por pessoa sem autorização, caracterizando quebra de confidencialidade, ainda que o conteúdo da informação não tenha sido alterado (o que preservaria a integridade) e que o sistema tenha continuado acessível (o que preservaria a disponibilidade).",
+      "exemplos": [
+        "Vazamento de dados pessoais de um banco de dados governamental é um exemplo clássico de quebra de confidencialidade."
+      ],
+      "dica": "Pergunte sempre: quem acessou (confidencialidade), o que foi alterado (integridade) ou o que ficou indisponível (disponibilidade)?"
+    },
+    "lote": 99
+  },
+  {
+    "id": "oin-0255",
+    "tema": "inf-069",
+    "enunciado": "Qual mnemônico é utilizado em cursos de informática para concursos a fim de memorizar os três pilares fundamentais da segurança da informação?",
+    "alternativas": [
+      "A sigla CID/CIA, formada pelas iniciais de Confidencialidade, Integridade e Disponibilidade",
+      "A sigla LIMPE, formada pelas iniciais dos princípios da Administração Pública",
+      "A sigla SMART, usada para definição de metas de segurança",
+      "A sigla PDCA, usada para o ciclo de melhoria contínua de processos"
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "O mnemônico consagrado para os pilares da segurança da informação é a sigla CID, equivalente à sigla CIA em inglês (Confidentiality, Integrity, Availability). As demais siglas listadas nas alternativas pertencem a outras áreas de conhecimento (LIMPE é de Direito Administrativo, SMART é de gestão de metas e PDCA é de gestão de processos), não sendo mnemônicos de segurança da informação.",
+      "exemplos": [
+        "Em uma prova, se a questão perguntar 'quais são os três pilares clássicos da segurança da informação?', a resposta esperada é confidencialidade, integridade e disponibilidade."
+      ],
+      "dica": "Não confunda CID (segurança da informação) com outras siglas de áreas distintas, como LIMPE (Direito Administrativo)."
+    },
+    "lote": 99
+  },
+  {
+    "id": "oin-0256",
+    "tema": "inf-069",
+    "enunciado": "Um backup mal configurado fez com que um sistema de um órgão público ficasse fora do ar por 10 horas, impedindo que os servidores acessassem informações necessárias ao trabalho, embora nenhum dado tenha sido corrompido ou exposto indevidamente. À luz da tríade mnemônica CID, qual princípio foi diretamente afetado?",
+    "alternativas": [
+      "A disponibilidade, pois a informação deixou de estar acessível a quem tinha autorização para utilizá-la",
+      "A confidencialidade, pois dados sigilosos foram expostos durante a falha",
+      "A integridade, pois os dados foram alterados durante o período de indisponibilidade",
+      "Nenhum princípio foi afetado, pois o problema foi apenas de infraestrutura, e não de segurança da informação"
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "A disponibilidade é o princípio da tríade CID relacionado ao acesso tempestivo e contínuo da informação por quem tem autorização para utilizá-la. Uma indisponibilidade de sistema, mesmo sem vazamento (confidencialidade) ou alteração de dados (integridade), já representa, por si só, uma violação do princípio da disponibilidade — e é considerada falha de segurança da informação, pois infraestrutura também integra esse domínio.",
+      "exemplos": [
+        "Ataques de negação de serviço (DDoS) são o exemplo mais clássico de ataque direcionado especificamente à disponibilidade."
+      ],
+      "dica": "Sempre que a prova falar em sistema 'fora do ar' ou 'inacessível', pense primeiro em disponibilidade."
+    },
+    "lote": 99
+  },
+  {
+    "id": "oin-0257",
+    "tema": "inf-028",
+    "enunciado": "O mnemônico \"SMTP = Sua Mensagem Tá Partindo\" ajuda a lembrar a função do protocolo SMTP no envio de e-mails. Qual é a diferença de função entre SMTP, POP3 e IMAP?",
+    "alternativas": [
+      "SMTP recebe e-mails; POP3 e IMAP enviam e-mails",
+      "Os três protocolos têm a mesma função, apenas em portas diferentes",
+      "SMTP e POP3 enviam; apenas o IMAP recebe",
+      "SMTP envia e-mails; POP3 recebe e-mails, baixando-os e, por padrão, apagando-os do servidor; IMAP recebe e sincroniza as mensagens diretamente no servidor"
+    ],
+    "gabarito": "D",
+    "explicacao": {
+      "texto": "O SMTP é o protocolo responsável pelo envio de e-mails. Os protocolos de recebimento são o POP3, que por padrão baixa as mensagens para o dispositivo e as remove do servidor, e o IMAP, que mantém as mensagens sincronizadas no servidor, permitindo acesso a partir de múltiplos dispositivos sem perder o histórico.",
+      "exemplos": [
+        "Ao configurar um cliente de e-mail para ENVIAR mensagens, usa-se o protocolo SMTP.",
+        "Um usuário que acessa o mesmo e-mail pelo celular e pelo computador, vendo as mensagens sincronizadas, está usando IMAP."
+      ],
+      "dica": "SMTP é sempre envio; a dúvida maior fica entre POP3 (baixa e apaga do servidor) e IMAP (mantém tudo sincronizado no servidor)."
+    },
+    "lote": 901
   }
 ]

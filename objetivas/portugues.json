@@ -41508,5 +41508,191 @@
       "dica": "Embora pouco cobrado, esse detalhe (aviso = ofício entre Ministros) costuma aparecer em questões mais específicas sobre expedientes oficiais."
     },
     "lote": 10
+  },
+  {
+    "id": "pob-1971",
+    "tema": "por-156",
+    "enunciado": "Em relação ao uso da crase diante de nomes de lugares, os cursos de português para concursos costumam recomendar um macete mnemônico baseado na regência do verbo \"voltar\". O que esse macete afirma?",
+    "alternativas": [
+      "Se a pessoa \"volta da\" cidade, há crase (ex.: vou à Bahia); se \"volta de\" cidade, não há crase (ex.: vou a Brasília)",
+      "Se a pessoa \"vai para\" a cidade, há crase; se \"vai até\" a cidade, não há crase",
+      "Toda cidade admite crase, sem exceção, pois topônimos são sempre femininos",
+      "A crase só existe diante de nomes de lugares estrangeiros, nunca diante de cidades brasileiras"
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "O uso da crase diante de topônimos (nomes de lugares) depende de o lugar admitir o artigo feminino \"a\". Como nem sempre é fácil decidir isso de cabeça, um macete muito usado em cursinhos consiste em substituir mentalmente a pergunta \"para onde vou\" pela construção com o verbo voltar: se a resposta natural for \"eu volto da cidade X\", é sinal de que a cidade aceita o artigo \"a\" e, portanto, há crase (\"vou à cidade X\"); se a resposta natural for \"eu volto de cidade Y\", sem artigo, não há crase (\"vou a cidade Y\").",
+      "exemplos": [
+        "\"Vou à Bahia\" — testa-se: \"eu volto da Bahia\" (com artigo), logo há crase.",
+        "\"Vou a Brasília\" — testa-se: \"eu volto de Brasília\" (sem artigo), logo não há crase."
+      ],
+      "dica": "Pense no verbo voltar: 'volto DA' puxa crase; 'volto DE' (sem artigo) não puxa crase."
+    },
+    "lote": 99
+  },
+  {
+    "id": "pob-1972",
+    "tema": "por-156",
+    "enunciado": "Aplicando o macete \"Se volto da, crase há; se volto de, crase para quê?\" à frase \"Os policiais seguiram para Recife\", é correto afirmar que:",
+    "alternativas": [
+      "testando \"eu volto de Recife\", sem artigo, conclui-se que não há crase: \"seguiram para Recife\"",
+      "testando \"eu volto da Recife\", com artigo, conclui-se que há crase: \"seguiram para à Recife\"",
+      "o macete não se aplica a nomes de cidades, apenas a nomes de países",
+      "a crase é obrigatória porque \"Recife\" é uma palavra feminina"
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "Recife é um topônimo que, no uso culto da língua, não admite o artigo feminino \"a\": diz-se \"eu volto de Recife\", nunca \"eu volto da Recife\". Pelo macete mnemônico, isso indica que também não haverá crase quando a cidade for complemento de verbo que exige a preposição \"a\", como no caso de \"seguir para\" (equivalente, aqui, a \"ir a\").",
+      "exemplos": [
+        "\"Cheguei a Recife\" (sem crase), e não \"Cheguei à Recife\"."
+      ],
+      "dica": "Sempre monte a frase de teste com o verbo voltar antes de decidir pela crase em nomes de lugar."
+    },
+    "lote": 99
+  },
+  {
+    "id": "pob-1973",
+    "tema": "por-156",
+    "enunciado": "Qual é o mnemônico (macete) frequentemente ensinado em cursos preparatórios para concursos a fim de decidir se há crase antes do nome de uma cidade, estado ou país?",
+    "alternativas": [
+      "A frase \"Se volto da, crase há. Se volto de, crase para quê?\", que testa a regência do verbo voltar em relação ao topônimo",
+      "A sigla LIMPE, usada para lembrar os princípios que regem a crase",
+      "A regra do \"S\" final, segundo a qual só há crase em palavras terminadas em S",
+      "O macete da \"vírgula obrigatória\", que impõe crase sempre que houver vírgula antes do lugar"
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "Esse macete consagrado nos cursos de língua portuguesa para concursos orienta o candidato a reformular mentalmente a frase com o verbo \"voltar\": se o resultado natural leva o artigo (\"volto da cidade\"), a cidade aceita artigo feminino e, consequentemente, haverá crase quando precedida de preposição \"a\"; se o resultado dispensa o artigo (\"volto de cidade\"), não haverá crase.",
+      "exemplos": [
+        "\"Volto da França\" → há artigo → \"Fui à França\" (com crase).",
+        "\"Volto de Portugal\" → sem artigo → \"Fui a Portugal\" (sem crase)."
+      ],
+      "dica": "Associe sempre 'DA' a 'HÁ crase' e 'DE' a 'não há crase' para nomes de lugar."
+    },
+    "lote": 99
+  },
+  {
+    "id": "pob-1974",
+    "tema": "por-156",
+    "enunciado": "Um candidato precisa decidir se a frase \"A delegada viajou à Argentina para o curso de capacitação\" está correta quanto ao uso da crase. Usando o macete do verbo voltar, ele deve testar:",
+    "alternativas": [
+      "\"eu volto da Argentina\"; como a construção exige o artigo \"a\", confirma-se que a crase está correta em \"à Argentina\"",
+      "\"eu volto a Argentina\"; como não há artigo, a crase está incorreta e deveria ser \"a Argentina\"",
+      "\"eu vou à Argentina\", repetindo a própria frase original, o que não comprova nada sobre a crase",
+      "o macete do verbo voltar não serve para continentes nem países, apenas para cidades brasileiras"
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "Países que, no uso corrente, pedem artigo feminino (como \"a Argentina\", \"a França\", \"a Bahia\") formam naturalmente a expressão \"volto da Argentina\". Isso confirma, pelo macete mnemônico, que há crase quando esse topônimo é regido por preposição \"a\", tornando correta a grafia \"à Argentina\".",
+      "exemplos": [
+        "\"Ele mora na Argentina\" (artigo presente) reforça o mesmo padrão de \"volto da Argentina\"."
+      ],
+      "dica": "Se o lugar já é usado com 'na' ou 'da' no dia a dia, ele tende a aceitar crase quando precedido de 'a'."
+    },
+    "lote": 99
+  },
+  {
+    "id": "pob-1975",
+    "tema": "por-156",
+    "enunciado": "Sobre o alcance do macete mnemônico da crase com nomes de lugar (\"Se volto da, crase há; se volto de, crase para quê?\"), é correto afirmar que:",
+    "alternativas": [
+      "ele é um auxílio prático, mas não substitui o conhecimento de que a crase depende de o topônimo admitir ou não o artigo feminino \"a\"",
+      "ele é uma regra absoluta e infalível, sem qualquer exceção em provas de concurso",
+      "ele só vale para substantivos masculinos, nunca para nomes de lugares femininos",
+      "ele determina que toda crase antes de lugar é proibida, servindo apenas como regra negativa"
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "Macetes mnemônicos como o do verbo voltar são ferramentas de memorização que ajudam o candidato a agilizar a decisão em prova, mas continuam fundamentados na regra geral da crase: ela ocorre quando há fusão da preposição \"a\" exigida pelo termo regente com o artigo feminino \"a\" que acompanha o nome do lugar. Por isso, o macete funciona bem na imensa maioria dos casos, mas o entendimento da regra de base evita erros em situações mais específicas.",
+      "exemplos": [
+        "\"Vou a Roma\" (Roma não aceita artigo: não se diz \"a Roma é linda\" no sentido do topônimo com artigo obrigatório) — sem crase."
+      ],
+      "dica": "Use o macete como atalho rápido, mas lembre-se de que a base é sempre: preposição 'a' exigida + artigo feminino 'a' do lugar."
+    },
+    "lote": 99
+  },
+  {
+    "id": "pob-1976",
+    "tema": "por-157",
+    "enunciado": "O mnemônico \"Ve-Ma-Pro-Rep-Sin\" resume os principais casos em que a crase é proibida. Quais situações são essas?",
+    "alternativas": [
+      "Antes de Vírgula, Maiúscula, Pronome, Repetição, Sinônimo",
+      "Verbo, Marca, Produto, Repouso, Singular",
+      "Vogal, Masculino, Próclise, Regência, Sinal",
+      "Antes de Verbo, antes de palavra Masculina, antes de Pronome (em geral), entre palavras Repetidas, e com \"a\" no Singular antes de palavra no plural"
+    ],
+    "gabarito": "D",
+    "explicacao": {
+      "texto": "A crase é proibida: antes de Verbo (ex.: \"começou a estudar\"); antes de palavra Masculina (ex.: \"andar a pé\"); antes de Pronome, em geral (pessoais, demonstrativos, indefinidos, de tratamento — exceto senhora, senhorita e madame); entre palavras Repetidas (ex.: \"cara a cara\", \"dia a dia\"); e quando o \"a\" está no singular mas a palavra seguinte está no plural, sem artigo correspondente.",
+      "exemplos": [
+        "'Prefiro andar a pé a ficar esperando': crase proibida antes de verbo (ficar) e antes de palavra masculina (pé).",
+        "'Ela se referia a situações semelhantes': sem crase, pois 'situações' está no plural indeterminado, sem artigo definido correspondente."
+      ],
+      "dica": "Antes de verbo e antes de palavra masculina são os dois casos mais cobrados — para checar, troque a palavra feminina por uma masculina equivalente: se aparecer 'ao', há crase; se aparecer só 'a', não há."
+    },
+    "lote": 901
+  },
+  {
+    "id": "pob-1977",
+    "tema": "por-143",
+    "enunciado": "Observe as frases: 'O projeto visa [ ] melhorar a segurança' e 'O atraso implicou [ ] a perda do prazo'. Segundo a regência verbal padrão, qual opção completa corretamente as lacunas?",
+    "alternativas": [
+      "'a' na primeira (visar = transitivo indireto, exige a preposição 'a') e nenhuma preposição na segunda (implicar, no sentido de acarretar, é transitivo direto)",
+      "nenhuma preposição em nenhuma das duas",
+      "'a' em ambas as frases",
+      "'em' na primeira e 'a' na segunda"
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "O verbo \"visar\", no sentido de \"ter como objetivo\", é transitivo indireto e exige a preposição \"a\" (\"o projeto visa a melhorar a segurança\"); no sentido de \"mirar\" ou \"assinar\", é transitivo direto, sem preposição. Já o verbo \"implicar\", no sentido de \"acarretar\", é transitivo direto e não deve ser seguido de preposição (\"o atraso implicou a perda do prazo\"), apesar do uso coloquial \"implicar em\" ser disseminado.",
+      "exemplos": [
+        "'O gerente visou o documento' (visar = assinar, VTD, sem preposição).",
+        "'A falta de provas implicou a absolvição do réu' (implicar = acarretar, VTD, sem a preposição 'em')."
+      ],
+      "dica": "'Implicar em' é um dos usos coloquiais mais cobrados como erro em prova — na norma-padrão, quando significa 'acarretar', o verbo é transitivo direto, sem preposição."
+    },
+    "lote": 901
+  },
+  {
+    "id": "pob-1978",
+    "tema": "por-134",
+    "enunciado": "Compare as frases: 'Precisa-se de policiais' e 'Vendem-se casas'. Qual é a função sintática do 'se' em cada uma delas?",
+    "alternativas": [
+      "Em ambas, partícula apassivadora",
+      "Na primeira, índice de indeterminação do sujeito (o verbo fica sempre no singular); na segunda, partícula apassivadora (o verbo concorda com o sujeito paciente)",
+      "Em ambas, índice de indeterminação do sujeito",
+      "Na primeira, partícula apassivadora; na segunda, índice de indeterminação"
+    ],
+    "gabarito": "B",
+    "explicacao": {
+      "texto": "Quando acompanha verbo transitivo indireto, intransitivo ou de ligação (como \"precisar de\"), o \"se\" funciona como índice de indeterminação do sujeito, e o verbo permanece sempre na 3ª pessoa do singular. Quando acompanha verbo transitivo direto, o \"se\" é partícula apassivadora, formando voz passiva sintética, e o verbo concorda normalmente com o sujeito paciente.",
+      "exemplos": [
+        "'Aluga-se apartamento' (verbo no singular, pois 'apartamento' é sujeito paciente no singular — partícula apassivadora).",
+        "'Precisa-se de funcionários' (verbo sempre no singular, pois 'de funcionários' é objeto indireto, não sujeito — índice de indeterminação)."
+      ],
+      "dica": "Para diferenciar, tente a voz passiva analítica: se funcionar ('casas são vendidas'), é partícula apassivadora; se não funcionar, é índice de indeterminação do sujeito."
+    },
+    "lote": 901
+  },
+  {
+    "id": "pob-1979",
+    "tema": "por-119",
+    "enunciado": "Nas orações coordenadas sindéticas explicativas (como 'Estude, pois a prova será difícil'), qual é a regra de pontuação e quais são as principais conjunções explicativas empregadas?",
+    "alternativas": [
+      "Nunca são separadas por vírgula, e suas conjunções são 'mas', 'porém' e 'contudo'",
+      "São sempre introduzidas por 'portanto' e 'logo', sem vírgula",
+      "Vêm sempre separadas por vírgula da oração anterior, geralmente após um verbo no imperativo, e suas principais conjunções são 'pois' (antes do verbo), 'porque', 'que' e 'porquanto'",
+      "Só podem iniciar o período, nunca aparecer no meio dele"
+    ],
+    "gabarito": "C",
+    "explicacao": {
+      "texto": "As orações coordenadas sindéticas explicativas expressam justificativa para o que foi dito antes, geralmente após um verbo no imperativo, e são sempre separadas por vírgula. As principais conjunções explicativas são \"pois\" (antes do verbo, pois posposto ao verbo tem valor conclusivo), \"porque\", \"que\" e \"porquanto\".",
+      "exemplos": [
+        "'Estude, porque a prova será difícil' — oração explicativa, justifica o comando no imperativo.",
+        "'Ele não veio porque estava doente' — aqui, 'porque' tem valor causal (subordinada causal), não explicativo."
+      ],
+      "dica": "Explicativa normalmente vem depois de uma ordem, pedido ou afirmação enfática, justificando-a — e sempre é separada por vírgula."
+    },
+    "lote": 901
   }
 ]

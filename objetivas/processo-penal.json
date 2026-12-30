@@ -3757,5 +3757,89 @@
       "dica": "Junte tudo: sem violência + pena mínima < 4 anos + confissão formal/circunstanciada + sem reincidência + sem uso nos últimos 5 anos."
     },
     "lote": 1
+  },
+  {
+    "id": "ppn-0259",
+    "tema": "dpp-004",
+    "enunciado": "O mnemônico \"DEITA, IDOSO\" (também encontrado como D-O-I-S-I-E-O) reúne as principais características do inquérito policial. Qual das alternativas lista corretamente essas características?",
+    "alternativas": [
+      "Discricionário, Contraditório, Público, Definitivo, Judicial, Disponível, Obrigatório, Particular, Transparente, Voluntário",
+      "Escrito, Contraditório, Ampla defesa, Publicidade, Imparcialidade",
+      "Inquisitivo, Dispositivo, Oral, Sumário, Urgente",
+      "Discricionário, Escrito, Inquisitivo, Temporário, Administrativo, Indisponível, Dispensável, Oficial, Sigiloso, Oficioso"
+    ],
+    "gabarito": "D",
+    "explicacao": {
+      "texto": "O inquérito policial é procedimento administrativo, presidido pelo delegado de polícia, com as seguintes características centrais: é discricionário, escrito (todos os atos são reduzidos a termo), inquisitivo (não há contraditório nem ampla defesa, pois ainda não há acusação formal), temporário (tem prazo para conclusão), de natureza administrativa, indisponível (o delegado não pode arquivá-lo por conta própria), dispensável (o titular da ação penal pode oferecer denúncia sem ele, se já tiver elementos suficientes), oficial, sigiloso na medida necessária à elucidação do fato, e oficioso (pode ser iniciado de ofício nos crimes de ação penal pública incondicionada).",
+      "exemplos": [
+        "Por ser inquisitivo, o investigado não tem direito a contraditório pleno durante o inquérito, embora tenha direito ao silêncio e à não autoincriminação.",
+        "Por ser indisponível, o delegado não pode determinar o arquivamento do inquérito; só o juiz pode homologar o arquivamento requerido pelo Ministério Público."
+      ],
+      "dica": "Não confunda 'indisponível' (o delegado não pode arquivar) com 'dispensável' (o MP pode denunciar mesmo sem inquérito, se já tiver prova suficiente) — a banca adora trocar esses dois conceitos."
+    },
+    "lote": 901
+  },
+  {
+    "id": "ppn-0260",
+    "tema": "dpp-060",
+    "enunciado": "O mnemônico \"P-I-P\" (próprio, impróprio, presumido) ajuda a lembrar as modalidades de flagrante previstas no art. 302 do CPP. O que diferencia o flagrante impróprio do flagrante presumido?",
+    "alternativas": [
+      "No impróprio, o agente é perseguido logo após o crime; no presumido, é encontrado logo depois com instrumentos ou objetos que façam presumir sua autoria",
+      "No impróprio, há mandado judicial; no presumido, não há necessidade de prova",
+      "No impróprio, o crime já foi julgado; no presumido, o crime ainda está em andamento",
+      "Não há diferença, são sinônimos do mesmo instituto"
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "O art. 302 do CPP prevê três modalidades principais de flagrante: próprio (o agente está cometendo a infração ou acaba de cometê-la), impróprio ou quase-flagrante (o agente é perseguido, logo após o crime, pela autoridade, pela vítima ou por qualquer pessoa, em situação que faça presumir ser o autor) e presumido ou ficto (o agente é encontrado, logo depois do crime, com instrumentos, armas, objetos ou papéis que façam presumir sua autoria, mesmo sem perseguição). A diferença central é o elemento temporal e a existência ou não de perseguição contínua.",
+      "exemplos": [
+        "Testemunha vê o furto, grita e várias pessoas perseguem o autor até prendê-lo dez minutos depois: flagrante impróprio.",
+        "Suspeito é abordado horas depois, sem perseguição, mas com os objetos furtados em sua posse: flagrante presumido."
+      ],
+      "dica": "Se houve perseguição ininterrupta até a prisão, é impróprio; se não houve perseguição mas o agente é encontrado depois com indícios da autoria, é presumido."
+    },
+    "lote": 901
+  },
+  {
+    "id": "ppn-0261",
+    "tema": "dpp-039a",
+    "enunciado": "O art. 158-B do CPP estabelece as etapas da cadeia de custódia dos vestígios de um crime. Qual é a ordem correta das duas primeiras etapas, logo após a descoberta do vestígio?",
+    "alternativas": [
+      "Isolamento e depois Fixação",
+      "Reconhecimento e depois Isolamento",
+      "Coleta e depois Reconhecimento",
+      "Fixação e depois Transporte"
+    ],
+    "gabarito": "B",
+    "explicacao": {
+      "texto": "A cadeia de custódia (art. 158-B do CPP, incluído pela Lei 13.964/2019) é o conjunto de procedimentos que visa garantir a rastreabilidade e a integridade de um vestígio, desde sua localização no local do crime até o descarte. As etapas, em ordem, são: reconhecimento, isolamento, fixação, coleta, acondicionamento, transporte, recebimento, processamento, armazenamento e descarte. Quebras na cadeia de custódia podem comprometer a validade da prova pericial.",
+      "exemplos": [
+        "Antes de mexer em qualquer vestígio, o agente deve reconhecê-lo como relevante e isolar a área, para só depois fotografá-lo (fixação) e coletá-lo.",
+        "Uma arma apreendida sem o devido isolamento do local pode ter sua idoneidade como prova questionada em juízo."
+      ],
+      "dica": "A lógica é cronológica: primeiro reconhecer que algo é um vestígio relevante, depois isolar o local para preservá-lo, só então fixar/documentar e coletar."
+    },
+    "lote": 901
+  },
+  {
+    "id": "ppn-0262",
+    "tema": "dpp-014",
+    "enunciado": "Segundo a regra geral do art. 10 do CPP, quais são os prazos para a conclusão do inquérito policial conduzido pela Polícia Civil, quando o indiciado está preso ou solto?",
+    "alternativas": [
+      "15 dias se preso; 30 dias se solto",
+      "30 dias se preso; 90 dias se solto",
+      "10 dias se preso; 30 dias se solto",
+      "5 dias se preso; 15 dias se solto"
+    ],
+    "gabarito": "C",
+    "explicacao": {
+      "texto": "A regra geral do art. 10 do CPP, aplicável à Polícia Civil (Justiça Estadual), estabelece prazo de 10 dias para conclusão do inquérito quando o indiciado está preso (contados da prisão), e de 30 dias quando está solto. Esses prazos variam conforme a esfera e a legislação especial: na Polícia Federal, o prazo é de 15 dias (prorrogáveis por mais 15) se preso, e 30 dias se solto; já na Lei de Drogas, o prazo é de 30 dias se preso e 90 dias se solto, podendo ser duplicados.",
+      "exemplos": [
+        "Inquérito da Polícia Civil com indiciado preso deve ser concluído em até 10 dias, sob pena de relaxamento da prisão por excesso de prazo.",
+        "Inquérito sobre tráfico de drogas com indiciado solto tem prazo de até 90 dias para conclusão."
+      ],
+      "dica": "Memorize em blocos: regra geral do CPP = 10/30; Polícia Federal = 15(+15)/30; Lei de Drogas = 30/90 (todos variam conforme preso ou solto)."
+    },
+    "lote": 901
   }
 ]

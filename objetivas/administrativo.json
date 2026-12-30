@@ -11906,5 +11906,936 @@
       "dica": "O poder disciplinar alcança quem tem vínculo jurídico específico com a Administração, seja servidor, seja contratado."
     },
     "lote": 1
+  },
+  {
+    "id": "oad-0568",
+    "tema": "adm-004",
+    "enunciado": "O mnemônico LIMPE é amplamente utilizado para memorizar os princípios expressos da Administração Pública previstos no art. 37, caput, da CF/88. O que cada letra representa?",
+    "alternativas": [
+      "Legalidade, Impessoalidade, Moralidade, Publicidade e Eficiência",
+      "Legalidade, Isonomia, Moralidade, Probidade e Especialidade",
+      "Legitimidade, Impessoalidade, Moralidade, Publicidade e Economicidade",
+      "Legalidade, Impessoalidade, Motivação, Publicidade e Eficácia"
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "O LIMPE representa os cinco princípios expressos que regem a Administração Pública direta e indireta de qualquer dos Poderes, em qualquer esfera federativa, conforme o art. 37, caput, da CF/88. São eles: Legalidade (o administrador só pode agir conforme autorizado em lei), Impessoalidade (tratamento isonômico e vedação à promoção pessoal), Moralidade (atuação ética e proba), Publicidade (transparência dos atos estatais, salvo exceções constitucionais) e Eficiência (qualidade e rendimento na prestação do serviço, incluída pela EC nº 19/1998).",
+      "exemplos": [
+        "Um edital de concurso público divulgado amplamente atende ao princípio da publicidade.",
+        "A vedação de que uma autoridade coloque seu nome em obra pública é aplicação da impessoalidade."
+      ],
+      "dica": "LIMPE: L de Legalidade, I de Impessoalidade, M de Moralidade, P de Publicidade, E de Eficiência — os cinco expressos do art. 37, caput."
+    },
+    "lote": 900
+  },
+  {
+    "id": "oad-0569",
+    "tema": "adm-004",
+    "enunciado": "No mnemônico LIMPE, usado para lembrar os princípios constitucionais expressos da Administração Pública, a letra \"E\" final corresponde a qual princípio, incluído por emenda constitucional posterior à redação original do art. 37?",
+    "alternativas": [
+      "Eficiência, incluída pela Emenda Constitucional nº 19/1998",
+      "Especialidade, incluída pela Emenda Constitucional nº 45/2004",
+      "Economicidade, incluída pela Emenda Constitucional nº 19/1998",
+      "Exigibilidade, incluída pela Emenda Constitucional nº 18/1998"
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "Diferentemente dos demais princípios do caput do art. 37, que já constavam na redação originária da Constituição de 1988, o princípio da eficiência foi inserido posteriormente, pela Emenda Constitucional nº 19/1998 (conhecida como Reforma Administrativa), passando a exigir da Administração Pública qualidade, presteza e rendimento na prestação de seus serviços, e não apenas o estrito cumprimento formal da lei.",
+      "exemplos": [
+        "A avaliação periódica de desempenho do servidor estável, prevista no art. 41, §1º, III, da CF/88, é um reflexo direto do princípio da eficiência."
+      ],
+      "dica": "No LIMPE, o último \"E\" é o mais novo: Eficiência só entrou na Constituição com a EC 19/1998."
+    },
+    "lote": 900
+  },
+  {
+    "id": "oad-0570",
+    "tema": "adm-004",
+    "enunciado": "Qual mnemônico é tradicionalmente usado para memorizar os cinco princípios expressos no caput do art. 37 da Constituição Federal (Legalidade, Impessoalidade, Moralidade, Publicidade e Eficiência)?",
+    "alternativas": [
+      "LIMPE",
+      "LEITE",
+      "NONEP",
+      "COFO"
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "LIMPE é o mnemônico consagrado nos cursos preparatórios para lembrar os princípios expressos da Administração Pública no caput do art. 37 da CF/88, não devendo ser confundido com LEITE (atributos do ato administrativo), NONEP (espécies de atos administrativos) ou COFO (vícios sanáveis dos atos administrativos), que tratam de temas distintos dentro de Direito Administrativo.",
+      "exemplos": [
+        "Uma questão que pede os \"princípios expressos da Administração Pública\" está se referindo ao LIMPE."
+      ],
+      "dica": "Cada mnemônico tem seu tema: LIMPE é princípio, LEITE é atributo do ato, NONEP é espécie de ato."
+    },
+    "lote": 900
+  },
+  {
+    "id": "oad-0571",
+    "tema": "adm-004",
+    "enunciado": "A letra \"I\" do mnemônico LIMPE corresponde ao princípio da impessoalidade. Segundo a doutrina, esse princípio possui dupla face. Quais são elas?",
+    "alternativas": [
+      "Tratamento isonômico aos administrados e vedação à promoção pessoal de agentes públicos",
+      "Vedação ao nepotismo e obrigatoriedade de concurso público",
+      "Imparcialidade do julgador e vedação ao duplo grau de jurisdição administrativa",
+      "Neutralidade política do servidor e proibição de greve no serviço público"
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "A impessoalidade, representada pela letra \"I\" do LIMPE, impõe tratamento igualitário aos administrados, de modo que a Administração não pode fazer distinções pessoais não previstas em lei. Além disso, possui a face prevista no art. 37, §1º, da CF/88, que veda que a publicidade de atos, programas, obras e serviços públicos contenha nomes, símbolos ou imagens que caracterizem promoção pessoal de autoridades ou servidores públicos.",
+      "exemplos": [
+        "A colocação do nome do prefeito em placas de obras públicas viola a impessoalidade por configurar promoção pessoal."
+      ],
+      "dica": "Impessoalidade = isonomia no tratamento + proibição de promoção pessoal nos atos oficiais."
+    },
+    "lote": 900
+  },
+  {
+    "id": "oad-0572",
+    "tema": "adm-004",
+    "enunciado": "Sobre o princípio da publicidade, representado pela letra \"P\" do mnemônico LIMPE, é correto afirmar que:",
+    "alternativas": [
+      "É princípio relativo, comportando exceções constitucionais, como o sigilo imprescindível à segurança da sociedade e do Estado",
+      "É princípio absoluto, não admitindo qualquer exceção prevista na própria Constituição",
+      "Aplica-se somente aos atos da Administração direta, não alcançando autarquias e fundações públicas",
+      "Significa apenas a obrigatoriedade de publicação de leis, não se estendendo aos atos administrativos"
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "A publicidade garante a transparência e a divulgação dos atos estatais, permitindo o controle da Administração pelos administrados. Contudo, não é um princípio absoluto: o próprio texto constitucional, no art. 5º, XXXIII, ressalva o sigilo imprescindível à segurança da sociedade e do Estado, além de outras hipóteses de sigilo previstas em lei, como o resguardo da intimidade e do interesse social.",
+      "exemplos": [
+        "Informações sobre operações militares em andamento podem ser mantidas em sigilo com base nessa exceção constitucional."
+      ],
+      "dica": "P de Publicidade no LIMPE não é regra sem exceção: segurança do Estado pode justificar sigilo."
+    },
+    "lote": 900
+  },
+  {
+    "id": "oad-0573",
+    "tema": "adm-019",
+    "enunciado": "O mnemônico LEITE é usado para memorizar os atributos (características) do ato administrativo. O que cada letra representa?",
+    "alternativas": [
+      "Legitimidade, Exigibilidade, Imperatividade, Tipicidade e Executoriedade",
+      "Legalidade, Eficiência, Impessoalidade, Transparência e Economicidade",
+      "Legitimidade, Especialidade, Imperatividade, Taxatividade e Executoriedade",
+      "Legitimidade, Exigibilidade, Indisponibilidade, Tipicidade e Eficácia"
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "O LEITE sintetiza os atributos (ou características) que distinguem o ato administrativo dos atos de direito privado: Legitimidade (presunção de legitimidade e veracidade), Exigibilidade (possibilidade de a Administração compelir o administrado por meios indiretos de coerção, como multas), Imperatividade (poder de impor obrigações unilaterais), Tipicidade (correspondência do ato a figuras previamente definidas em lei) e Executoriedade (possibilidade de execução direta e imediata pela própria Administração, sem necessidade de ordem judicial).",
+      "exemplos": [
+        "A aplicação de multa de trânsito que condiciona a renovação do licenciamento do veículo é exemplo de exigibilidade.",
+        "A demolição administrativa de obra irregular que ameaça desabar é exemplo de executoriedade."
+      ],
+      "dica": "LEITE: Legitimidade, Exigibilidade, Imperatividade, Tipicidade, Executoriedade — os atributos do ato administrativo."
+    },
+    "lote": 900
+  },
+  {
+    "id": "oad-0574",
+    "tema": "adm-019",
+    "enunciado": "No mnemônico LEITE, a letra \"E\" inicial (Exigibilidade) e a letra \"E\" final (Executoriedade) representam atributos distintos, embora relacionados. Qual é a diferença essencial entre eles?",
+    "alternativas": [
+      "A exigibilidade compele o administrado por meios indiretos de coerção, enquanto a executoriedade permite o uso direto da força para executar o ato",
+      "A exigibilidade depende sempre de ordem judicial, enquanto a executoriedade dispensa qualquer formalidade",
+      "São sinônimos perfeitos, sem distinção prática reconhecida pela doutrina",
+      "A exigibilidade só existe em atos vinculados, enquanto a executoriedade só existe em atos discricionários"
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "A autoexecutoriedade, no sentido amplo, divide-se em exigibilidade e executoriedade propriamente dita. A exigibilidade é a possibilidade de a Administração compelir o administrado ao cumprimento da obrigação mediante meios indiretos de coerção, como a aplicação de multa. Já a executoriedade (ou autoexecutoriedade em sentido estrito) é a possibilidade de a Administração usar meios diretos de coerção material, como a força física, para executar o ato, a exemplo da demolição de uma construção irregular.",
+      "exemplos": [
+        "A inscrição de um débito em dívida ativa é meio indireto (exigibilidade); a apreensão de mercadoria irregular é meio direto (executoriedade)."
+      ],
+      "dica": "No LEITE, lembre: Exigibilidade = coação indireta; Executoriedade = coação direta e material."
+    },
+    "lote": 900
+  },
+  {
+    "id": "oad-0575",
+    "tema": "adm-019",
+    "enunciado": "Sobre o atributo da tipicidade, representado pela letra \"T\" do mnemônico LEITE, assinale a alternativa correta.",
+    "alternativas": [
+      "Exige que o ato administrativo corresponda a figuras previamente definidas em lei, garantindo segurança jurídica quanto aos efeitos esperados",
+      "Significa que todo ato administrativo deve ser praticado por autoridade com competência típica e exclusiva",
+      "Refere-se à exigência de que o ato seja sempre discricionário, nunca vinculado",
+      "Determina que o ato só produz efeitos após publicação no Diário Oficial"
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "A tipicidade é o atributo segundo o qual o ato administrativo deve corresponder a figuras (tipos) previamente definidas em lei para produzir determinados efeitos jurídicos, de modo que o administrado saiba de antemão quais consequências pode esperar de cada espécie de ato praticado pela Administração, reforçando a segurança jurídica e a legalidade da atuação estatal.",
+      "exemplos": [
+        "Uma licença para construir só gera o efeito jurídico correspondente porque a lei previamente tipificou essa espécie de ato e seus requisitos."
+      ],
+      "dica": "Tipicidade no LEITE = ato \"tipo certo\" previsto em lei, como nos tipos penais, mas na esfera administrativa."
+    },
+    "lote": 900
+  },
+  {
+    "id": "oad-0576",
+    "tema": "adm-019",
+    "enunciado": "Qual mnemônico é utilizado para memorizar os atributos (ou características) do ato administrativo, em contraposição aos elementos (requisitos) desse mesmo ato?",
+    "alternativas": [
+      "LEITE",
+      "LIMPE",
+      "COFIFOMOOB",
+      "CENORA"
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "LEITE é o mnemônico voltado especificamente aos atributos do ato administrativo (Legitimidade, Exigibilidade, Imperatividade, Tipicidade e Executoriedade), não devendo ser confundido com os elementos (ou requisitos) de validade do ato, memorizados por mnemônicos como COFIFOMOOB (competência, finalidade, forma, motivo e objeto), nem com o LIMPE, que trata dos princípios constitucionais expressos da Administração.",
+      "exemplos": [
+        "Atributos dizem respeito às qualidades do ato já formado; elementos dizem respeito aos componentes necessários para sua formação válida."
+      ],
+      "dica": "Não confunda: LEITE é atributo (qualidade do ato pronto); COFIFOMOOB é elemento (peça de montagem do ato)."
+    },
+    "lote": 900
+  },
+  {
+    "id": "oad-0577",
+    "tema": "adm-024",
+    "enunciado": "O mnemônico NONEP é usado para memorizar as espécies de atos administrativos segundo a classificação de Hely Lopes Meirelles. O que cada letra representa?",
+    "alternativas": [
+      "Normativo, Ordinatório, Negocial, Enunciativo e Punitivo",
+      "Normativo, Ordinatório, Negocial, Executório e Processual",
+      "Normativo, Objetivo, Negocial, Enunciativo e Preventivo",
+      "Normativo, Ordinatório, Neutro, Enunciativo e Punitivo"
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "O NONEP sintetiza as cinco espécies de atos administrativos quanto ao seu conteúdo, segundo a doutrina clássica de Hely Lopes Meirelles: atos Normativos (gerais e abstratos, explicitam a lei), Ordinatórios (disciplinam o funcionamento interno da Administração e a conduta de seus agentes), Negociais (manifestação de vontade coincidente com a pretensão do particular), Enunciativos (apenas atestam ou certificam situação de fato ou de direito preexistente) e Punitivos (aplicam sanções administrativas).",
+      "exemplos": [
+        "Um decreto regulamentar é ato normativo; uma portaria de designação é ato ordinatório; uma licença para construir é ato negocial."
+      ],
+      "dica": "NONEP: Normativo, Ordinatório, Negocial, Enunciativo, Punitivo — as cinco espécies de atos administrativos."
+    },
+    "lote": 900
+  },
+  {
+    "id": "oad-0578",
+    "tema": "adm-024",
+    "enunciado": "Dentro da classificação sintetizada pelo mnemônico NONEP, os atos ordinatórios se distinguem dos atos normativos principalmente por qual característica?",
+    "alternativas": [
+      "Os ordinatórios disciplinam o funcionamento interno da Administração e a conduta de seus agentes, enquanto os normativos explicitam a lei com efeitos gerais e abstratos",
+      "Os ordinatórios têm efeitos externos sobre particulares, enquanto os normativos têm efeitos apenas internos",
+      "Os ordinatórios são sempre editados pelo Chefe do Poder Executivo, enquanto os normativos podem ser editados por qualquer servidor",
+      "Os ordinatórios dependem de publicação em Diário Oficial, enquanto os normativos produzem efeitos independentemente de publicidade"
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "Os atos normativos (como decretos regulamentares, instruções normativas e resoluções) têm caráter geral e abstrato, explicitando o conteúdo da lei para sua fiel execução. Já os atos ordinatórios (como portarias, ordens de serviço, circulares e avisos) decorrem do poder hierárquico e disciplinam o funcionamento interno da Administração e a conduta funcional dos agentes públicos, tendo, em regra, destinatários determinados dentro da estrutura administrativa.",
+      "exemplos": [
+        "Uma circular que orienta servidores sobre o preenchimento de formulário interno é ato ordinatório, não normativo."
+      ],
+      "dica": "No NONEP, \"ordinatório\" lembra \"ordem interna\"; \"normativo\" lembra \"norma geral, abstrata\"."
+    },
+    "lote": 900
+  },
+  {
+    "id": "oad-0579",
+    "tema": "adm-024",
+    "enunciado": "Qual mnemônico é utilizado para memorizar as cinco espécies de atos administrativos quanto ao conteúdo (Normativo, Ordinatório, Negocial, Enunciativo e Punitivo)?",
+    "alternativas": [
+      "NONEP",
+      "LEITE",
+      "CENORA",
+      "COFO"
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "O NONEP é o mnemônico consagrado para as espécies de atos administrativos segundo o conteúdo do ato. Não deve ser confundido com LEITE (atributos do ato), CENORA (atos indelegáveis) ou COFO (vícios sanáveis dos atos administrativos), cada um voltado a um aspecto diferente da teoria do ato administrativo.",
+      "exemplos": [
+        "Uma questão que pergunta sobre \"as espécies de atos quanto ao conteúdo\" remete diretamente ao NONEP."
+      ],
+      "dica": "NONEP = espécie (o que o ato é); os demais mnemônicos tratam de outros aspectos do ato administrativo."
+    },
+    "lote": 900
+  },
+  {
+    "id": "oad-0580",
+    "tema": "adm-024",
+    "enunciado": "O mnemônico R3D2 é empregado para memorizar as subespécies dos atos administrativos normativos (categoria \"N\" do NONEP). O que cada letra/número representa?",
+    "alternativas": [
+      "Resoluções, Regulamentos, Regimentos, Decretos e Deliberações",
+      "Regulamentos, Regimentos, Resoluções, Decisões e Diretrizes",
+      "Resoluções, Regimentos, Recomendações, Decretos e Diretrizes",
+      "Regulamentos, Resoluções, Recursos, Decretos e Despachos"
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "O R3D2 (numa alusão lúdica ao robô R2-D2) organiza as principais subespécies de atos administrativos normativos: Resoluções (expedidas por altas autoridades do Executivo ou colegiados para disciplinar matéria de sua competência), Regulamentos (detalham a lei e dependem de outro ato para ter eficácia, como anexos de decreto), Regimentos (tratam do funcionamento interno de órgãos colegiados), Decretos (atos privativos do Chefe do Executivo, em regra para executar leis) e Deliberações (decisões de colegiados, gerais ou individuais).",
+      "exemplos": [
+        "O regimento interno do Congresso Nacional é exemplo de regimento; o Regulamento de Produtos Controlados, anexo a decreto, é exemplo de regulamento."
+      ],
+      "dica": "R3D2: três \"R\" (Resoluções, Regulamentos, Regimentos) e dois \"D\" (Decretos, Deliberações) — todos atos normativos."
+    },
+    "lote": 900
+  },
+  {
+    "id": "oad-0581",
+    "tema": "adm-024",
+    "enunciado": "Dentro do mnemônico R3D2, qual subespécie de ato normativo é descrita como aquela que detalha a lei e depende de outro ato (como um decreto) para produzir eficácia, a exemplo de normas técnicas anexas?",
+    "alternativas": [
+      "Regulamento",
+      "Regimento",
+      "Resolução",
+      "Deliberação"
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "O regulamento, dentro da subclassificação dos atos normativos representada pelo R3D2, é o ato que detalha e operacionaliza o conteúdo da lei, mas, diferentemente do decreto, costuma depender de outro instrumento normativo para ter eficácia, sendo comum sua edição como anexo a um decreto do Chefe do Executivo, a exemplo do Regulamento de Produtos Controlados, anexo ao Decreto nº 10.030/2019.",
+      "exemplos": [
+        "Um regulamento técnico sobre fiscalização de produtos controlados, veiculado como anexo de decreto presidencial."
+      ],
+      "dica": "No R3D2, o regulamento é o \"detalhe técnico\" da lei, muitas vezes anexado a um decreto."
+    },
+    "lote": 900
+  },
+  {
+    "id": "oad-0582",
+    "tema": "adm-024",
+    "enunciado": "O mnemônico CAIO PODE é utilizado para memorizar as subespécies dos atos administrativos ordinatórios (categoria \"O\" do NONEP). O que cada letra representa?",
+    "alternativas": [
+      "Circulares, Avisos, Instruções, Ordens de serviço, Portarias, Ofícios e Despachos",
+      "Circulares, Autorizações, Instruções, Ofícios, Portarias, Ordens e Decisões",
+      "Certidões, Atestados, Instruções, Ordens de serviço, Pareceres, Ofícios e Despachos",
+      "Comunicados, Avisos, Instruções, Ordens de serviço, Permissões, Ofícios e Despachos"
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "O CAIO PODE reúne as principais subespécies de atos ordinatórios, decorrentes do poder hierárquico da Administração: Circulares (ordens escritas de um superior para orientar subordinados sobre a execução de serviço), Avisos (emitidos por Ministros de Estado sobre assuntos de seus ministérios), Instruções (estabelecem diretrizes e procedimentos internos), Ordens de serviço (autorizam início de obras ou serviços), Portarias (emitidas por chefes de órgãos, como para designar servidores), Ofícios (comunicações oficiais entre autoridades) e Despachos (decisões em requerimentos e processos administrativos).",
+      "exemplos": [
+        "Uma portaria que designa comissão de sindicância é ato ordinatório típico do dia a dia administrativo."
+      ],
+      "dica": "CAIO PODE: Circulares, Avisos, Instruções, Ordens de serviço, Portarias, Ofícios, DEspachos — todos ordinatórios."
+    },
+    "lote": 900
+  },
+  {
+    "id": "oad-0583",
+    "tema": "adm-024",
+    "enunciado": "No mnemônico CAIO PODE, a letra \"P\" corresponde às portarias. Qual é a função típica desse ato ordinatório na rotina administrativa?",
+    "alternativas": [
+      "Instrumentalizar decisões administrativas internas, como a designação de servidores ou a instauração de processos administrativos",
+      "Regulamentar, com força de lei, matéria de competência exclusiva do Chefe do Executivo",
+      "Certificar situação de fato preexistente para fins de prova perante terceiros",
+      "Aplicar sanção pecuniária decorrente do exercício do poder de polícia"
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "A portaria é ato ordinatório emitido por chefes de órgãos ou entidades para disciplinar questões internas da Administração, sendo comumente utilizada para designar servidores para o exercício de função ou cargo, abrir sindicâncias e processos administrativos disciplinares, ou dar publicidade a decisões de natureza organizacional, sem caráter de inovação do ordenamento jurídico externo.",
+      "exemplos": [
+        "A portaria que institui comissão de processo administrativo disciplinar contra um servidor é exemplo clássico desse ato."
+      ],
+      "dica": "No CAIO PODE, Portaria = ato interno de chefia, não confundir com Decreto (normativo, externo)."
+    },
+    "lote": 900
+  },
+  {
+    "id": "oad-0584",
+    "tema": "adm-024",
+    "enunciado": "O mnemônico HAV PARDAL (lido \"ave pardal\") é utilizado para memorizar as subespécies de atos administrativos negociais (categoria \"N\" do NONEP). O que cada letra representa?",
+    "alternativas": [
+      "Homologação, Autorização, Visto, Permissão, Aprovação, Renúncia, Dispensa, Admissão e Licença",
+      "Homologação, Autuação, Visto, Punição, Aprovação, Recurso, Dispensa, Admissão e Licença",
+      "Habilitação, Autorização, Vinculação, Permissão, Aprovação, Renúncia, Despacho, Admissão e Licença",
+      "Homologação, Autorização, Visto, Permissão, Apostila, Renúncia, Dispensa, Admissão e Licitação"
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "O HAV PARDAL reúne as subespécies de atos negociais, categoria em que a Administração manifesta vontade coincidente com a pretensão de um particular: Homologação (reconhece a legalidade de ato jurídico já praticado), Autorização (discricionária e precária, permite atividade de interesse predominante do particular), Visto (reconhece a forma de outro ato, sem concordar necessariamente com o conteúdo), Permissão (consente uso privativo de bem público, também discricionária e precária), Aprovação (controle prévio ou posterior de um ato), Renúncia (extingue crédito ou direito da Administração), Dispensa (libera o particular de exigência legal), Admissão (concede direito a serviço público quando preenchidos os requisitos) e Licença (ato vinculado que reconhece direito subjetivo do interessado).",
+      "exemplos": [
+        "A licença para dirigir e o alvará de construção são exemplos de licença, ato vinculado dentro do HAV PARDAL.",
+        "A autorização para uso de alto-falantes em via pública é ato discricionário e precário, revogável a qualquer tempo."
+      ],
+      "dica": "HAV PARDAL (\"ave pardal\"): Homologação, Autorização, Visto, Permissão, Aprovação, Renúncia, Dispensa, Admissão, Licença."
+    },
+    "lote": 900
+  },
+  {
+    "id": "oad-0585",
+    "tema": "adm-024",
+    "enunciado": "Dentro do mnemônico HAV PARDAL, duas espécies de atos negociais são frequentemente confundidas em prova: licença e autorização. Qual a distinção correta entre elas?",
+    "alternativas": [
+      "A licença é ato vinculado, concedida quando preenchidos os requisitos legais; a autorização é ato discricionário e precário, revogável a qualquer tempo sem indenização",
+      "A licença é ato discricionário e precário; a autorização é ato vinculado e definitivo",
+      "Ambas são atos vinculados, diferindo apenas quanto ao prazo de validade",
+      "Ambas são atos discricionários, diferindo apenas quanto à autoridade competente para concedê-las"
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "A licença é ato administrativo vinculado, pelo qual a Administração reconhece que o interessado preencheu todos os requisitos legais, sendo obrigada a concedê-la, como ocorre na licença para dirigir ou para construir. Já a autorização é ato discricionário e precário, pelo qual a Administração faculta ao particular o exercício de atividade de seu exclusivo ou predominante interesse, podendo ser revogada a qualquer tempo, sem direito a indenização, como no caso da autorização para uso de alto-falantes em via pública.",
+      "exemplos": [
+        "Uma banca de prova frequentemente inverte essas naturezas, atribuindo discricionariedade à licença: essa é a pegadinha clássica do tema."
+      ],
+      "dica": "No HAV PARDAL, Licença = vinculada e definitiva; Autorização = discricionária e precária."
+    },
+    "lote": 900
+  },
+  {
+    "id": "oad-0586",
+    "tema": "adm-024",
+    "enunciado": "Qual mnemônico é usado para memorizar as subespécies de atos administrativos negociais, incluindo homologação, autorização, visto, permissão, aprovação, renúncia, dispensa, admissão e licença?",
+    "alternativas": [
+      "HAV PARDAL",
+      "CAIO PODE",
+      "CAPA",
+      "MAID"
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "HAV PARDAL (lido \"ave pardal\") é o mnemônico específico para os atos negociais dentro da classificação NONEP. CAIO PODE refere-se aos atos ordinatórios, CAPA aos atos enunciativos e MAID aos atos punitivos, cada mnemônico tratando de uma categoria distinta dentro da classificação das espécies de atos administrativos.",
+      "exemplos": [
+        "Uma questão sobre \"licença\" e \"autorização\" como espécies de ato está no universo do HAV PARDAL."
+      ],
+      "dica": "HAV PARDAL é negocial; associe o som de \"ave pardal\" à ideia de concordância (negócio) entre Administração e particular."
+    },
+    "lote": 900
+  },
+  {
+    "id": "oad-0587",
+    "tema": "adm-024",
+    "enunciado": "O mnemônico CAPA é utilizado para memorizar as subespécies de atos administrativos enunciativos (categoria \"E\" do NONEP). O que cada letra representa?",
+    "alternativas": [
+      "Certidões, Atestados, Pareceres e Apostilas",
+      "Certidões, Autorizações, Permissões e Aprovações",
+      "Circulares, Avisos, Portarias e Autos",
+      "Certidões, Atestados, Portarias e Avisos"
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "O CAPA reúne as subespécies de atos enunciativos, que apenas atestam ou certificam uma situação de fato ou de direito preexistente, sem criar, modificar ou extinguir direitos por si sós: Certidões (cópias fiéis de registros existentes, como certidão de casamento), Atestados (declaram fato conhecido pelo agente, sem registro formal prévio, como atestado de saúde), Pareceres (opiniões técnicas ou jurídicas emitidas por órgãos consultivos) e Apostilas (atualizam, corrigem ou complementam um documento ou contrato já existente).",
+      "exemplos": [
+        "O registro de reajuste de um contrato administrativo por simples apostila, sem necessidade de termo aditivo, é exemplo clássico desse ato enunciativo."
+      ],
+      "dica": "CAPA: Certidões, Atestados, Pareceres, Apostilas — atos que só \"contam\" um fato, sem criar direito novo."
+    },
+    "lote": 900
+  },
+  {
+    "id": "oad-0588",
+    "tema": "adm-024",
+    "enunciado": "Qual mnemônico é utilizado para memorizar as subespécies de atos administrativos punitivos (categoria \"P\" do NONEP)?",
+    "alternativas": [
+      "MAID",
+      "CAPA",
+      "CENORA",
+      "COFO"
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "O MAID reúne as subespécies de atos punitivos, que aplicam sanções administrativas no exercício do poder disciplinar ou do poder de polícia: Multa (imposição pecuniária decorrente do poder de polícia), Autuação interna (sanção disciplinar a servidores ou pessoas sujeitas a relação jurídica especial com a Administração), Interdição de atividade (veda a prática de atos sujeitos a controle estatal após descumprimento de determinações) e Destruição de coisa (inutilização de substâncias, alimentos ou objetos proibidos ou nocivos apreendidos pela Administração).",
+      "exemplos": [
+        "A interdição de um estabelecimento comercial por descumprimento de normas sanitárias é exemplo de ato punitivo do tipo \"interdição de atividade\"."
+      ],
+      "dica": "MAID: Multa, Autuação interna, Interdição, Destruição — todos atos de natureza punitiva/sancionatória."
+    },
+    "lote": 900
+  },
+  {
+    "id": "oad-0589",
+    "tema": "adm-016",
+    "enunciado": "O mnemônico CENORA é usado para memorizar as competências que são indelegáveis dentro da Administração Pública. O que cada sigla representa?",
+    "alternativas": [
+      "Competência Exclusiva, atos Normativos e decisão de Recursos Administrativos",
+      "Competência Específica, Normas gerais e Revogação de Atos",
+      "Competência Exclusiva, Nomeação e Recondução Administrativa",
+      "Centralização, Normatização e Revisão de Atos"
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "O CENORA sintetiza as três hipóteses em que a Lei nº 9.784/1999 (art. 13) veda expressamente a delegação de competência administrativa: matérias de Competência Exclusiva do órgão ou autoridade, edição de atos de caráter Normativo e decisão de Recursos Administrativos. Fora dessas hipóteses, a delegação de competência é instrumento amplo, admitido inclusive a órgãos ou agentes não subordinados hierarquicamente ao delegante.",
+      "exemplos": [
+        "Um recurso administrativo interposto contra decisão de um órgão não pode ter seu julgamento delegado a outro servidor, por força do CENORA."
+      ],
+      "dica": "CENORA: Competência Exclusiva, Normativos, Recursos Administrativos — o que NUNCA pode ser delegado."
+    },
+    "lote": 900
+  },
+  {
+    "id": "oad-0590",
+    "tema": "adm-016",
+    "enunciado": "Segundo o mnemônico CENORA e o art. 13 da Lei nº 9.784/1999, é correto afirmar que a decisão de recursos administrativos:",
+    "alternativas": [
+      "Não pode ser objeto de delegação de competência, por expressa vedação legal",
+      "Pode ser livremente delegada a qualquer servidor do órgão, independentemente de hierarquia",
+      "Só pode ser delegada quando o recurso tratar de matéria orçamentária",
+      "Pode ser delegada, desde que o delegado tenha mais de cinco anos de exercício no cargo"
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "O art. 13, III, da Lei nº 9.784/1999 veda expressamente a delegação de competência para a decisão de recursos administrativos, justamente para preservar a lógica de reapreciação por instância distinta daquela que praticou o ato originário, garantindo o duplo exame da questão por autoridades diversas dentro da estrutura hierárquica.",
+      "exemplos": [
+        "Se uma autoridade decide originalmente um pedido administrativo, o recurso contra essa decisão deve ser apreciado por instância superior, não podendo essa competência recursal ser delegada de volta."
+      ],
+      "dica": "No CENORA, o \"RA\" de Recursos Administrativos lembra que recurso sempre precisa de outra instância, nunca delegada."
+    },
+    "lote": 900
+  },
+  {
+    "id": "oad-0591",
+    "tema": "adm-016",
+    "enunciado": "Qual mnemônico resume as três matérias que a Administração Pública está proibida de delegar, nos termos do art. 13 da Lei nº 9.784/1999?",
+    "alternativas": [
+      "CENORA",
+      "COFO",
+      "LEITE",
+      "NONEP"
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "CENORA é o mnemônico voltado especificamente para as hipóteses de indelegabilidade de competência administrativa (competência exclusiva, atos normativos e decisão de recursos administrativos), distinto de LEITE (atributos do ato), NONEP (espécies de ato) e COFO (vícios sanáveis do ato administrativo).",
+      "exemplos": [
+        "Questões sobre \"o que não pode ser delegado\" remetem ao CENORA."
+      ],
+      "dica": "CENORA = indelegável; pense em algo que \"não sai do lugar\" (exclusivo, geral/normativo, ou de outra instância/recurso)."
+    },
+    "lote": 900
+  },
+  {
+    "id": "oad-0592",
+    "tema": "adm-016",
+    "enunciado": "Fora das hipóteses sintetizadas pelo mnemônico CENORA, a delegação de competência administrativa, segundo a Lei nº 9.784/1999, caracteriza-se por:",
+    "alternativas": [
+      "Transferência temporária do exercício da competência, não da titularidade, podendo ocorrer até mesmo entre órgãos ou agentes não subordinados hierarquicamente",
+      "Transferência definitiva da titularidade da competência, com perda de atribuição pelo órgão delegante",
+      "Transferência exclusiva entre órgãos de mesma hierarquia e mesma estrutura funcional",
+      "Transferência automática sempre que o delegante estiver em férias ou licença"
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "A delegação, fora das hipóteses do CENORA, é a transferência temporária do exercício (e não da titularidade) de atribuições a órgão ou agente hierarquicamente inferior, ou mesmo não subordinado, nos termos dos arts. 11 a 14 da Lei nº 9.784/1999. O delegante conserva a titularidade e pode revogar a delegação a qualquer tempo, respondendo o delegado apenas pelo exercício do poder temporariamente conferido.",
+      "exemplos": [
+        "Um Ministro de Estado pode delegar atribuições administrativas a um órgão de outra pasta, desde que a matéria não se enquadre no CENORA."
+      ],
+      "dica": "Delegação transfere o exercício, não o título; CENORA marca as exceções em que nem o exercício pode ser transferido."
+    },
+    "lote": 900
+  },
+  {
+    "id": "oad-0593",
+    "tema": "adm-061",
+    "enunciado": "O mnemônico \"C com C, D com D\" é usado para relacionar as duas espécies de abuso de poder com o elemento do ato administrativo que elas viciam. Qual é essa relação?",
+    "alternativas": [
+      "Excesso de poder vicia a Competência; Desvio de poder vicia a Finalidade",
+      "Excesso de poder vicia o Conteúdo; Desvio de poder vicia a Discricionariedade",
+      "Excesso de poder vicia a Competência; Desvio de poder vicia a Forma",
+      "Excesso de poder vicia a Competência; Desvio de poder vicia o Motivo"
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "O abuso de poder é gênero que se desdobra em duas espécies: o excesso de poder, que vicia o elemento Competência (o agente atua além dos limites de sua competência legal), e o desvio de poder ou desvio de finalidade, que vicia o elemento Finalidade (o agente atua dentro de sua competência, mas persegue finalidade diversa da prevista em lei para aquele ato). O mnemônico \"C com C, D com D\" ajuda a fixar essa correspondência: Competência com Competência (excesso), Desvio com finaliDade (os dois \"D\").",
+      "exemplos": [
+        "Um delegado que aplica penalidade de demissão quando só tinha competência para suspender comete excesso de poder (vício de competência).",
+        "Um prefeito que remove um servidor a pretexto de \"interesse do serviço\", mas na verdade para persegui-lo politicamente, comete desvio de finalidade."
+      ],
+      "dica": "\"C com C, D com D\": Competência com Competência (excesso); Desvio com (finali)Dade."
+    },
+    "lote": 900
+  },
+  {
+    "id": "oad-0594",
+    "tema": "adm-061",
+    "enunciado": "Com base no mnemônico \"C com C, D com D\", assinale a alternativa que descreve corretamente o excesso de poder.",
+    "alternativas": [
+      "Ocorre quando o agente público atua além dos limites de sua competência legal, extrapolando as atribuições que lhe foram conferidas",
+      "Ocorre quando o agente atua dentro de sua competência, mas com finalidade distinta daquela prevista em lei",
+      "Ocorre exclusivamente quando há violação do princípio da publicidade",
+      "Ocorre quando o ato administrativo não é precedido de processo administrativo prévio"
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "O excesso de poder, uma das duas espécies de abuso de poder, caracteriza-se pela atuação do agente público além dos limites de sua competência legal, vale dizer, o agente pratica ato para o qual não tinha atribuição, ou pratica ato mais gravoso do que aquele para o qual estava autorizado, tornando o ato nulo por vício de competência, passível de anulação tanto pela própria Administração (autotutela) quanto pelo Poder Judiciário.",
+      "exemplos": [
+        "Um fiscal autorizado apenas a notificar comete excesso de poder se, por conta própria, interditar o estabelecimento sem previsão legal para tanto."
+      ],
+      "dica": "Excesso de poder = \"foi além\" da competência; por isso, no mnemônico, \"C com C\" (competência com competência)."
+    },
+    "lote": 900
+  },
+  {
+    "id": "oad-0595",
+    "tema": "adm-061",
+    "enunciado": "O desvio de finalidade (ou desvio de poder), relacionado à letra \"D\" do mnemônico \"C com C, D com D\", é considerado vício mais sutil do que o excesso de poder porque:",
+    "alternativas": [
+      "O ato pode aparentar legalidade formal perfeita, escondendo intenção ilegítima do administrador quanto à finalidade perseguida",
+      "O ato sempre carece de qualquer forma de publicidade, dificultando seu conhecimento por terceiros",
+      "O ato nunca pode ser anulado pelo Poder Judiciário, apenas pela própria Administração",
+      "O ato é sempre discricionário e, por isso, insuscetível de qualquer controle"
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "O desvio de finalidade é vício sutil justamente porque o agente pratica o ato dentro dos limites formais de sua competência, de modo que o ato pode ostentar aparência de perfeita legalidade, escondendo, no entanto, a intenção ilegítima de perseguir interesse particular, de terceiro, ou finalidade pública distinta daquela que a lei autorizava para aquele ato específico, tornando mais difícil sua comprovação em juízo.",
+      "exemplos": [
+        "A remoção de um servidor sob o pretexto de \"necessidade do serviço\", mas com o real objetivo de afastá-lo por perseguição pessoal, configura desvio de finalidade."
+      ],
+      "dica": "No \"C com C, D com D\", o Desvio é mascarado: por fora parece legal, mas a finalidade (Dade) está torta."
+    },
+    "lote": 900
+  },
+  {
+    "id": "oad-0596",
+    "tema": "adm-025",
+    "enunciado": "O mnemônico COFO é utilizado para memorizar os vícios do ato administrativo que são sanáveis por convalidação. O que cada sigla representa?",
+    "alternativas": [
+      "Vícios relativos à COmpetência (não exclusiva) e à FOrma (quando não essencial)",
+      "Vícios relativos ao COnteúdo e à FOrma, sempre sanáveis independentemente da gravidade",
+      "Vícios relativos à COmpetência exclusiva e à FOrma essencial do ato",
+      "Vícios relativos à COnvalidação e à FOrmalidade dos atos vinculados"
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "O COFO indica os dois únicos elementos do ato administrativo cujo vício pode ser sanado por convalidação, com efeitos retroativos (ex tunc): a Competência, desde que não se trate de competência exclusiva (caso em que o vício é insanável), e a Forma, quando esta não for essencial à validade do ato (sendo insanável, por exemplo, quando a lei exige decreto e foi utilizada resolução, ou quando se dispensa processo disciplinar em demissão de servidor estável). Os vícios relativos à finalidade, ao motivo e ao objeto são, para a doutrina majoritária, insanáveis.",
+      "exemplos": [
+        "Um ato praticado por agente incompetente, mas cuja competência não é exclusiva, pode ser ratificado pela autoridade competente, sanando o vício."
+      ],
+      "dica": "COFO: só COmpetência (não exclusiva) e FOrma (não essencial) podem ser convalidados — o resto é insanável."
+    },
+    "lote": 900
+  },
+  {
+    "id": "oad-0597",
+    "tema": "adm-025",
+    "enunciado": "Segundo o mnemônico COFO, o vício de forma de um ato administrativo é sanável por convalidação quando:",
+    "alternativas": [
+      "A forma não for essencial à validade do ato, configurando mera irregularidade que não prejudica o administrado nem o conteúdo do ato",
+      "O ato tiver sido praticado por autoridade com competência exclusiva para a matéria",
+      "O ato versar sobre demissão de servidor estável sem o devido processo disciplinar",
+      "A forma exigida por lei for substituída por qualquer outra, independentemente da relevância"
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "O vício de forma é sanável quando não afeta os direitos do administrado nem o conteúdo do ato, configurando mera irregularidade formal, passível de convalidação. Por outro lado, o vício de forma é insanável quando a forma for essencial à validade do ato, como no caso de utilização de resolução onde a lei exige decreto, ou na dispensa do processo administrativo disciplinar para demitir servidor estável, hipóteses em que a nulidade é absoluta.",
+      "exemplos": [
+        "Um pequeno erro de digitação na data de um despacho, sem alterar seu conteúdo ou efeitos, é vício de forma sanável."
+      ],
+      "dica": "No COFO, a Forma só se convalida se for \"de mentirinha\" (mera irregularidade), nunca se for essencial."
+    },
+    "lote": 900
+  },
+  {
+    "id": "oad-0598",
+    "tema": "adm-025",
+    "enunciado": "Qual mnemônico sintetiza os dois elementos do ato administrativo cujo vício admite convalidação (competência não exclusiva e forma não essencial)?",
+    "alternativas": [
+      "COFO",
+      "CENORA",
+      "COFIFOMOOB",
+      "LEITE"
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "COFO é o mnemônico específico para os vícios sanáveis por convalidação, distinto de COFIFOMOOB (que trata dos elementos de formação do ato administrativo, válidos ou não) e de CENORA (que trata das hipóteses de indelegabilidade de competência administrativa).",
+      "exemplos": [
+        "Uma questão que pergunta \"quais vícios podem ser convalidados\" remete diretamente ao COFO."
+      ],
+      "dica": "COFO = pode consertar (COmpetência e FOrma); os demais elementos (finalidade, motivo, objeto) não têm conserto."
+    },
+    "lote": 900
+  },
+  {
+    "id": "oad-0599",
+    "tema": "adm-025",
+    "enunciado": "Com base no mnemônico COFO, é correto afirmar que os vícios relativos à finalidade, ao motivo e ao objeto do ato administrativo são, para a doutrina majoritária:",
+    "alternativas": [
+      "Insanáveis, não admitindo convalidação, de modo que o ato deve ser anulado",
+      "Sanáveis em qualquer circunstância, desde que haja manifestação de vontade do beneficiário",
+      "Sanáveis apenas quando o ato for praticado por autoridade de competência exclusiva",
+      "Irrelevantes para fins de controle de legalidade do ato administrativo"
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "Fora do COFO (competência não exclusiva e forma não essencial), os vícios relativos à finalidade, ao motivo e ao objeto do ato administrativo são considerados insanáveis pela doutrina majoritária, pois atingem o próprio núcleo substancial do ato, de modo que a única solução cabível é a anulação do ato pela Administração (autotutela) ou pelo Poder Judiciário, com efeitos retroativos (ex tunc).",
+      "exemplos": [
+        "Um ato praticado com desvio de finalidade não pode ser \"corrigido\"; deve necessariamente ser anulado, por atingir elemento insanável."
+      ],
+      "dica": "Fora do COFO, não tem jeito: finalidade, motivo e objeto viciados = anulação, nunca convalidação."
+    },
+    "lote": 900
+  },
+  {
+    "id": "oad-0600",
+    "tema": "adm-004",
+    "enunciado": "Em uma prova de concurso policial, o examinador trocou a ordem do mnemônico LIMPE, apresentando a alternativa \"Legalidade, Impessoalidade, Moralidade, Eficiência e Publicidade\" como se fosse a sequência correta dos princípios do art. 37, caput, da CF/88. Qual é o erro, considerando a essência do conteúdo cobrado?",
+    "alternativas": [
+      "Não há erro de conteúdo, pois a ordem de apresentação das letras não altera os cinco princípios efetivamente exigidos pela Constituição",
+      "O erro está em omitir o princípio da eficiência, que não constaria do rol do art. 37, caput",
+      "O erro está em incluir a publicidade, que seria um princípio implícito, não expresso",
+      "O erro está em incluir a impessoalidade, que seria princípio aplicável apenas às empresas estatais"
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "O mnemônico LIMPE é apenas um recurso de memorização; o que a Constituição exige, no art. 37, caput, são os cinco princípios em si (Legalidade, Impessoalidade, Moralidade, Publicidade e Eficiência), independentemente da ordem em que sejam enunciados. Por isso, uma alternativa que liste os cinco princípios corretos, ainda que em ordem diferente da sigla LIMPE, está certa quanto ao conteúdo, embora não reproduza a sigla na sequência originalmente memorizada.",
+      "exemplos": [
+        "Uma prova pode pedir \"assinale os princípios expressos do art. 37\" sem exigir que estejam na ordem exata do mnemônico."
+      ],
+      "dica": "O mnemônico é ferramenta de memorização; o que importa na prova é o conteúdo dos cinco princípios, não a ordem das letras."
+    },
+    "lote": 900
+  },
+  {
+    "id": "oad-0601",
+    "tema": "adm-019",
+    "enunciado": "Um candidato memorizou o LEITE para atributos do ato administrativo, mas confundiu as letras \"E\" (Exigibilidade) e \"E\" (Executoriedade) com o atributo da imperatividade. Qual é a diferença central entre imperatividade e os atributos representados pelas duas letras \"E\"?",
+    "alternativas": [
+      "A imperatividade é a capacidade de impor obrigações unilaterais, enquanto exigibilidade e executoriedade dizem respeito aos meios de compelir o cumprimento dessa obrigação, sejam indiretos ou diretos",
+      "A imperatividade só existe em atos vinculados, enquanto exigibilidade e executoriedade só existem em atos discricionários",
+      "São sinônimos absolutos, sem qualquer distinção reconhecida pela doutrina majoritária",
+      "A imperatividade depende de lei expressa, enquanto exigibilidade e executoriedade decorrem diretamente do princípio da legalidade"
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "A imperatividade é o atributo pelo qual a Administração impõe unilateralmente obrigações aos administrados, independentemente de sua concordância, estando presente desde a edição de todo ato que crie obrigação. Já a exigibilidade e a executoriedade dizem respeito aos meios de tornar efetivo o cumprimento dessa obrigação: a exigibilidade por meios indiretos (como multa) e a executoriedade por meios diretos de coerção material (como a força física), não sendo atributos presentes em todo e qualquer ato.",
+      "exemplos": [
+        "Um auto de infração que aplica multa é imperativo desde a sua edição, mas sua cobrança coercitiva direta normalmente depende de execução fiscal judicial, salvo previsão legal específica em contrário."
+      ],
+      "dica": "Imperatividade impõe a obrigação; exigibilidade e executoriedade tornam essa obrigação efetiva, por meios indiretos ou diretos."
+    },
+    "lote": 900
+  },
+  {
+    "id": "oad-0602",
+    "tema": "adm-024",
+    "enunciado": "Um policial rodoviário federal aplica diretamente uma multa de trânsito e determina a retenção do veículo para regularização, sem necessidade de prévia autorização judicial. Esse exemplo ilustra a aplicação combinada de qual par de conceitos do direito administrativo, frequentemente cobrados a partir do NONEP e do LEITE?",
+    "alternativas": [
+      "Ato administrativo punitivo (categoria do NONEP), dotado do atributo da autoexecutoriedade (categoria do LEITE)",
+      "Ato administrativo negocial (categoria do NONEP), dotado do atributo da tipicidade exclusiva (categoria do LEITE)",
+      "Ato administrativo enunciativo (categoria do NONEP), desprovido de qualquer atributo do LEITE",
+      "Ato administrativo normativo (categoria do NONEP), dotado exclusivamente da presunção de legitimidade"
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "A aplicação de multa e a retenção do veículo pela autoridade de trânsito são exemplos de atos administrativos punitivos (letra \"P\" do NONEP, no mnemônico MAID para suas subespécies), que se valem do atributo da autoexecutoriedade (letras do LEITE), permitindo que a própria Administração execute suas decisões sem necessidade de prévia manifestação do Poder Judiciário, por expressa previsão legal no exercício do poder de polícia de trânsito.",
+      "exemplos": [
+        "A retenção administrativa do veículo até a regularização de pendência é hipótese de executoriedade expressamente prevista no Código de Trânsito Brasileiro."
+      ],
+      "dica": "Um mesmo ato pode ser classificado por espécie (NONEP) e por atributo (LEITE) ao mesmo tempo — são classificações complementares."
+    },
+    "lote": 900
+  },
+  {
+    "id": "oad-0603",
+    "tema": "adm-016",
+    "enunciado": "Qual das alternativas a seguir reúne corretamente as três hipóteses de indelegabilidade de competência previstas no art. 13 da Lei nº 9.784/1999, sintetizadas pelo mnemônico CENORA?",
+    "alternativas": [
+      "Edição de atos de caráter normativo; decisão de recursos administrativos; matérias de competência exclusiva do órgão ou autoridade",
+      "Edição de atos de caráter normativo; concessão de férias a servidores; matérias orçamentárias de qualquer natureza",
+      "Decisão de recursos administrativos; nomeação de servidores efetivos; matérias de competência comum",
+      "Matérias de competência exclusiva; aplicação de penalidades leves; expedição de certidões"
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "O art. 13 da Lei nº 9.784/1999 veda a delegação nas seguintes hipóteses, sintetizadas pelo CENORA: edição de atos de caráter normativo, decisão de recursos administrativos e matérias de competência exclusiva do órgão ou autoridade. Fora dessas três hipóteses, a lei admite ampla delegação de competência, inclusive para órgãos ou agentes não subordinados hierarquicamente ao delegante.",
+      "exemplos": [
+        "Um órgão colegiado pode delegar a prática de atos de mero expediente, mas jamais a edição de normas gerais de sua competência exclusiva."
+      ],
+      "dica": "CENORA cobre justamente as três hipóteses do art. 13 da Lei 9.784/99: nada mais, nada menos."
+    },
+    "lote": 900
+  },
+  {
+    "id": "oad-0604",
+    "tema": "adm-061",
+    "enunciado": "Um agente de trânsito, competente apenas para aplicar advertência verbal a um condutor, decide por conta própria apreender a carteira de habilitação do motorista, sanção que a lei não lhe autoriza a aplicar. Essa conduta configura:",
+    "alternativas": [
+      "Excesso de poder, por atuação além dos limites da competência legalmente atribuída ao agente",
+      "Desvio de finalidade, por perseguição de interesse pessoal do agente contra o motorista",
+      "Exercício regular do poder de polícia, amparado pela discricionariedade administrativa",
+      "Mera irregularidade sanável por convalidação, sem necessidade de anulação do ato"
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "Quando o agente público pratica ato além dos limites de sua competência legal — como aplicar sanção para a qual não tinha atribuição —, configura-se o excesso de poder, espécie de abuso de poder que vicia o elemento competência do ato administrativo, conforme sintetiza o mnemônico \"C com C, D com D\". O ato é nulo e pode ser anulado tanto pela própria Administração, em autotutela, quanto pelo Poder Judiciário.",
+      "exemplos": [
+        "Diferente seria se o agente tivesse competência para a sanção, mas a aplicasse por motivo de perseguição pessoal: aí se configuraria desvio de finalidade, não excesso de poder."
+      ],
+      "dica": "Agente age além do que pode = excesso de poder (vício de competência), primeiro \"C\" do mnemônico."
+    },
+    "lote": 900
+  },
+  {
+    "id": "oad-0605",
+    "tema": "adm-024",
+    "enunciado": "Entre as subespécies de atos negociais sintetizadas pelo mnemônico HAV PARDAL, qual delas é descrita como ato unilateral, vinculado e posterior, pelo qual a Administração reconhece a legalidade de ato jurídico já praticado?",
+    "alternativas": [
+      "Homologação",
+      "Autorização",
+      "Permissão",
+      "Dispensa"
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "A homologação, primeira letra do HAV PARDAL, é o ato administrativo unilateral, vinculado e posterior pelo qual a Administração reconhece a legalidade de um ato jurídico já praticado, seja por ela mesma, seja por particular, atestando sua conformidade com as exigências legais antes de produzir determinados efeitos, como ocorre na homologação do resultado de uma licitação.",
+      "exemplos": [
+        "A homologação do resultado do procedimento licitatório confirma que todas as fases foram regularmente observadas, permitindo a adjudicação do objeto ao vencedor."
+      ],
+      "dica": "No HAV PARDAL, Homologação vem primeiro: é o \"carimbo final\" de legalidade sobre ato já praticado."
+    },
+    "lote": 900
+  },
+  {
+    "id": "oad-0606",
+    "tema": "adm-025",
+    "enunciado": "Um ato administrativo foi praticado por servidor incompetente, mas a matéria não era de competência exclusiva de nenhuma autoridade específica. Posteriormente, a autoridade competente ratificou o ato, sanando o vício, com efeitos retroativos. Esse instituto, relacionado ao mnemônico COFO, é denominado:",
+    "alternativas": [
+      "Convalidação",
+      "Revogação",
+      "Cassação",
+      "Caducidade"
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "A convalidação é o instituto pelo qual a Administração corrige um vício sanável do ato administrativo (relativo à competência não exclusiva ou à forma não essencial, conforme o COFO), preservando o ato no mundo jurídico com efeitos retroativos (ex tunc). Não se confunde com a revogação, que extingue ato válido por razões de conveniência e oportunidade, com efeitos prospectivos (ex nunc), nem com a cassação ou a caducidade, que são outras formas de extinção do ato administrativo.",
+      "exemplos": [
+        "A ratificação, pela autoridade competente, de um ato praticado por agente incompetente (mas de competência não exclusiva) é a forma mais comum de convalidação."
+      ],
+      "dica": "COFO permite convalidar: o vício \"desaparece\" com efeito retroativo, diferentemente da revogação, que olha só para frente."
+    },
+    "lote": 900
+  },
+  {
+    "id": "oad-0607",
+    "tema": "adm-019",
+    "enunciado": "O mnemônico \"PATI\" reúne os atributos (ou características) do ato administrativo. O que cada letra representa?",
+    "alternativas": [
+      "Publicidade, Autotutela, Transparência, Indisponibilidade",
+      "Proporcionalidade, Adequação, Taxatividade, Impessoalidade",
+      "Previsibilidade, Anulabilidade, Temporariedade, Irrevogabilidade",
+      "Presunção de legitimidade e veracidade, Autoexecutoriedade, Tipicidade, Imperatividade"
+    ],
+    "gabarito": "D",
+    "explicacao": {
+      "texto": "Os atributos do ato administrativo são as qualidades que o distinguem dos atos de direito privado: Presunção de legitimidade e veracidade (presume-se, até prova em contrário, que o ato foi praticado conforme a lei e que os fatos nele narrados são verdadeiros), Autoexecutoriedade (a Administração pode executar diretamente suas decisões, sem necessidade de prévia autorização judicial, nos casos previstos em lei ou em situações de urgência), Tipicidade (o ato deve corresponder a um tipo previamente definido em lei) e Imperatividade (o ato se impõe a terceiros independentemente de sua concordância).",
+      "exemplos": [
+        "A Administração pode demolir diretamente uma construção irregular, sem precisar de ordem judicial prévia: autoexecutoriedade.",
+        "Um ato administrativo presume-se legal até que se prove o contrário em processo próprio: presunção de legitimidade."
+      ],
+      "dica": "Tipicidade é o atributo menos lembrado — relaciona o ato administrativo a um tipo legal predefinido, de forma análoga (mas não idêntica) à tipicidade penal."
+    },
+    "lote": 901
+  },
+  {
+    "id": "oad-0608",
+    "tema": "adm-015",
+    "enunciado": "O mnemônico \"COMO FIOFÓ\" (ou CO-FI-FO-MO-OB) ajuda a lembrar os elementos (ou requisitos) do ato administrativo. Quais são eles?",
+    "alternativas": [
+      "Competência, Motivo, Finalidade, Objeto, Forma",
+      "Competência, Motivação, Fundamentação, Objeto, Forma",
+      "Causa, Objeto, Motivo, Finalidade, Oficialidade",
+      "Conveniência, Oportunidade, Motivo, Forma, Objeto"
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "Os elementos (ou requisitos) do ato administrativo são os componentes essenciais sem os quais o ato não se aperfeiçoa validamente: Competência (o agente precisa ter poder legal para praticar o ato), Finalidade (o ato deve atender ao interesse público), Forma (modo de exteriorização do ato, em regra escrita), Motivo (pressuposto de fato e de direito que autoriza a prática do ato) e Objeto (o efeito jurídico imediato que o ato produz). Competência e forma são sempre vinculados; motivo, objeto e finalidade podem admitir discricionariedade, conforme o ato.",
+      "exemplos": [
+        "Um delegado sem atribuição para determinada diligência pratica ato nulo por vício de competência.",
+        "Uma multa aplicada por motivo inexistente ou falso é anulável por vício no elemento motivo."
+      ],
+      "dica": "Competência e Forma são sempre elementos vinculados, mesmo em atos discricionários."
+    },
+    "lote": 901
+  },
+  {
+    "id": "oad-0609",
+    "tema": "adm-005",
+    "enunciado": "O mnemônico \"PRIMCESA\" reúne os principais princípios implícitos (não previstos expressamente no art. 37 da CF/88) que regem a Administração Pública. O que cada letra representa?",
+    "alternativas": [
+      "Publicidade, Razoabilidade, Impessoalidade, Moralidade, Continuidade, Eficiência, Segurança jurídica, Autonomia",
+      "Presunção de legitimidade, Razoabilidade, Indisponibilidade do interesse público, Motivação, Continuidade do serviço público, Especialidade, Supremacia do interesse público, Autotutela",
+      "Proporcionalidade, Responsabilidade, Interesse público, Motivação, Centralização, Especialização, Soberania, Arbitrariedade",
+      "Presunção, Reserva legal, Indivisibilidade, Moralidade, Coercibilidade, Economicidade, Subsidiariedade, Autoexecutoriedade"
+    ],
+    "gabarito": "B",
+    "explicacao": {
+      "texto": "Além dos princípios expressos do art. 37 da CF/88 (LIMPE), a doutrina reconhece diversos princípios implícitos: Presunção de legitimidade, Razoabilidade (e proporcionalidade), Indisponibilidade do interesse público, Motivação, Continuidade do serviço público, Especialidade (entidades da Administração Indireta vinculadas às finalidades de sua criação), Supremacia do interesse público sobre o particular, e Autotutela (poder-dever de a Administração rever seus próprios atos).",
+      "exemplos": [
+        "A Administração pode anular, de ofício, um ato administrativo ilegal, sem precisar recorrer ao Judiciário: autotutela (Súmulas 346 e 473 do STF).",
+        "Greve de servidores que paralisa totalmente um hospital público pode violar o princípio da continuidade do serviço público."
+      ],
+      "dica": "Não confunda princípios expressos (LIMPE, do art. 37 da CF) com os implícitos (PRIMCESA, construídos pela doutrina e jurisprudência)."
+    },
+    "lote": 901
+  },
+  {
+    "id": "oad-0610",
+    "tema": "adm-073",
+    "enunciado": "O mnemônico \"AVEIS\" resume hipóteses da inexigibilidade de licitação (art. 74 da Lei 14.133/2021), que ocorre quando há inviabilidade de competição. O que cada letra representa?",
+    "alternativas": [
+      "Autorizado, Vencedor, Emergencial, Interno, Social",
+      "Aprovado, Vinculado, Específico, Imediato, Sigiloso",
+      "Produtor, Exclusivo, Natureza, Singular",
+      "Autônomo, Vedado, Excepcional, Imparcial, Subsidiário"
+    ],
+    "gabarito": "C",
+    "explicacao": {
+      "texto": "A inexigibilidade de licitação ocorre quando há inviabilidade de competição — diferente da dispensa, em que a competição é viável, mas a lei autoriza não licitar por outras razões. O mnemônico AVEIS ajuda a lembrar: fornecedor exclusivo (Produtor único no mercado), serviços técnicos especializados de Natureza singular, e profissionais de notória especialização, hipóteses em que não há como comparar propostas, pois não existe concorrência possível.",
+      "exemplos": [
+        "Contratação de artista consagrado pela crítica especializada, mediante empresário exclusivo, para apresentação cultural: inexigibilidade.",
+        "Aquisição de peça de reposição fabricada por fornecedor exclusivo no mercado nacional: inexigibilidade por exclusividade do produtor."
+      ],
+      "dica": "Na dispensa, a licitação é possível mas a lei dispensa; na inexigibilidade, a licitação é impossível porque não há como competir."
+    },
+    "lote": 901
+  },
+  {
+    "id": "oad-0611",
+    "tema": "adm-070",
+    "enunciado": "O mnemônico \"ME-MA-ME-TE-MA-MA\" resume os critérios de julgamento das propostas previstos no art. 33 da Lei 14.133/2021. Quais são esses critérios, na ordem do macete?",
+    "alternativas": [
+      "Menor prazo, Maior garantia, Melhor marca, Tecnologia, Maior volume, Maior margem",
+      "Menor preço, Maior preço, Melhor qualidade, Técnica, Maior oferta, Maior lucro",
+      "Menor custo, Maior rapidez, Melhor currículo, Transparência, Maior experiência, Maior capital",
+      "Menor preço, Maior desconto, Melhor técnica ou conteúdo artístico, Técnica e preço, Maior lance (leilão), Maior retorno econômico"
+    ],
+    "gabarito": "D",
+    "explicacao": {
+      "texto": "O art. 33 da Lei 14.133/2021 prevê seis critérios de julgamento: Menor preço, Maior desconto, Melhor técnica ou conteúdo artístico, Técnica e preço, Maior lance (exclusivo da modalidade leilão) e Maior retorno econômico (exclusivo para contratos de eficiência, em que o contratado reduz despesas da Administração e é remunerado com base na economia gerada).",
+      "exemplos": [
+        "Pregão para aquisição de material de escritório comum costuma usar o critério de menor preço.",
+        "Contrato de eficiência energética, em que a empresa reduz o consumo de energia de um prédio público, usa o critério de maior retorno econômico."
+      ],
+      "dica": "Maior lance é exclusivo do leilão; maior retorno econômico é exclusivo do contrato de eficiência."
+    },
+    "lote": 901
+  },
+  {
+    "id": "oad-0612",
+    "tema": "adm-060",
+    "enunciado": "O mnemônico \"D-A-C\" resume os atributos do poder de polícia administrativa. Quais são eles?",
+    "alternativas": [
+      "Discricionariedade, Autoexecutoriedade, Coercibilidade",
+      "Delegabilidade, Autonomia, Continuidade",
+      "Discricionariedade, Arbitrariedade, Centralização",
+      "Dever, Autoridade, Competência"
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "Os atributos do poder de polícia são a Discricionariedade (margem de escolha quanto à oportunidade, conveniência e forma de atuação, dentro dos limites da lei), a Autoexecutoriedade (a Administração pode executar suas decisões diretamente, sem prévia autorização judicial) e a Coercibilidade (as medidas de polícia podem ser impostas coercitivamente ao administrado, independentemente de sua concordância).",
+      "exemplos": [
+        "A interdição imediata de um estabelecimento que ameaça a saúde pública, sem ordem judicial prévia, demonstra a autoexecutoriedade.",
+        "A apreensão coercitiva de mercadoria irregular, mesmo contra a vontade do comerciante, demonstra a coercibilidade."
+      ],
+      "dica": "Nem todo poder de polícia é discricionário — há atos vinculados, como a concessão de uma licença quando preenchidos todos os requisitos legais."
+    },
+    "lote": 901
+  },
+  {
+    "id": "oad-0613",
+    "tema": "adm-059",
+    "enunciado": "O mnemônico \"O-C-F-S\" descreve as quatro fases do ciclo de polícia administrativa, na ordem em que ocorrem. Quais são elas?",
+    "alternativas": [
+      "Ordem judicial, Comunicação, Fiscalização, Sanção penal",
+      "Ordem de polícia, Consentimento de polícia, Fiscalização de polícia, Sanção de polícia",
+      "Observação, Coleta, Fundamentação, Sentença",
+      "Ordem, Convocação, Fiscalização, Suspensão"
+    ],
+    "gabarito": "B",
+    "explicacao": {
+      "texto": "O ciclo de polícia compreende quatro fases: a Ordem de polícia (preceito legal primário que impõe a restrição), o Consentimento de polícia (ato que permite o exercício de um direito mediante verificação prévia de requisitos, como licença ou alvará), a Fiscalização de polícia (verificação do cumprimento das normas) e a Sanção de polícia (penalidade em caso de descumprimento). Ordem e sanção são, em regra, indelegáveis a particulares, enquanto consentimento e fiscalização podem, conforme entendimento do STF, ser delegados em certas condições.",
+      "exemplos": [
+        "A lei de trânsito que exige CNH para dirigir é a 'ordem de polícia'; a emissão da própria CNH é o 'consentimento de polícia'.",
+        "Uma empresa privada contratada para operar radares de fiscalização exerce a fase de 'fiscalização de polícia', delegável, mas a aplicação da multa (sanção) é sempre do órgão público."
+      ],
+      "dica": "As fases que envolvem coerção direta do Estado (ordem e sanção) são indelegáveis; consentimento e fiscalização admitem delegação em certas hipóteses."
+    },
+    "lote": 901
   }
 ]

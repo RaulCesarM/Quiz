@@ -11989,5 +11989,131 @@
     },
     "lote": 1,
     "gabarito": "B"
+  },
+  {
+    "id": "leg-0572",
+    "tema": "les-047a",
+    "enunciado": "O mnemônico \"P-B-N-N\" resume os requisitos cumulativos do tráfico privilegiado (art. 33, §4º, da Lei 11.343/2006), que permite a redução da pena de 1/6 a 2/3. Quais são eles?",
+    "alternativas": [
+      "Agente Primário, de Bons antecedentes, Não se dedique a atividades criminosas, Não integre organização criminosa",
+      "Pena mínima, Benefício legal, Natureza da droga, Necessidade processual",
+      "Primário, Bom comportamento carcerário, Nacionalidade brasileira, Notificado previamente",
+      "Proporcionalidade, Benignidade, Necessidade, Normalidade"
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "O tráfico privilegiado (art. 33, §4º, da Lei 11.343/2006) permite a redução da pena de 1/6 a 2/3 quando o agente, cumulativamente, for Primário, tiver Bons antecedentes, Não se dedicar às atividades criminosas e Não integrar organização criminosa. Segundo entendimento do STF e do STJ, o tráfico privilegiado não tem natureza hedionda (Súmula 512 do STJ), diferentemente do tráfico na forma simples, equiparado a hediondo.",
+      "exemplos": [
+        "Réu primário, sem antecedentes, flagrado com pequena quantidade de droga para revenda isolada, sem vínculo com organização criminosa, pode ter a pena reduzida pelo tráfico privilegiado.",
+        "Réu que, embora primário, integra uma organização criminosa de distribuição de drogas não faz jus ao benefício, por descumprir um dos quatro requisitos."
+      ],
+      "dica": "Os quatro requisitos são cumulativos — basta descumprir um deles para afastar o benefício da minorante."
+    },
+    "lote": 901
+  },
+  {
+    "id": "leg-0573",
+    "tema": "les-050a",
+    "enunciado": "O mnemônico \"T-I-E-V-A-P-F\" resume as causas de aumento de pena previstas no art. 40 da Lei 11.343/2006, aplicáveis aos crimes dos arts. 33 a 37. Qual alternativa representa corretamente algumas dessas causas?",
+    "alternativas": [
+      "Tentativa, Incapacidade, Estado de embriaguez, Vulnerabilidade da vítima",
+      "Transnacionalidade, Interestadualidade, Envolvimento de criança ou adolescente, Violência ou grave ameaça",
+      "Terceirização, Insolvência, Extradição, Violação de domicílio",
+      "Tipicidade, Ilicitude, Exigibilidade, Vontade"
+    ],
+    "gabarito": "B",
+    "explicacao": {
+      "texto": "O art. 40 da Lei 11.343/2006 prevê causas de aumento de pena de 1/6 a 2/3, entre elas: Transnacionalidade do delito (envolve mais de um país), Interestadualidade (envolve mais de um Estado da Federação), Envolvimento de criança ou adolescente, Violência ou grave ameaça, prática nas dependências ou imediações de estabelecimentos prisionais, de ensino ou hospitalares, entre outras, como o agente se prevalecer de função pública ou o financiamento da prática criminosa.",
+      "exemplos": [
+        "Tráfico de drogas que envolve o Brasil e outro país configura transnacionalidade, atraindo também a competência da Justiça Federal.",
+        "Utilizar um adolescente para o transporte da droga é causa de aumento de pena para o traficante adulto."
+      ],
+      "dica": "Transnacionalidade (mais de um país) não se confunde com interestadualidade (mais de um Estado brasileiro) — a transnacionalidade também desloca a competência para a Justiça Federal."
+    },
+    "lote": 901
+  },
+  {
+    "id": "leg-0574",
+    "tema": "les-044a",
+    "enunciado": "O mnemônico \"A-P-M (não há prisão!)\" resume as penas alternativas aplicáveis ao usuário de drogas (art. 28 da Lei 11.343/2006). Quais são elas?",
+    "alternativas": [
+      "Advertência, Prisão simples, Multa",
+      "Arresto, Prisão domiciliar, Monitoramento eletrônico",
+      "Advertência sobre os efeitos das drogas, Prestação de serviços à comunidade, Medida educativa de comparecimento a programa ou curso educativo",
+      "Apreensão, Perda de bens, Multa diária"
+    ],
+    "gabarito": "C",
+    "explicacao": {
+      "texto": "O art. 28 da Lei 11.343/2006 tipifica a conduta de quem adquire, guarda, tem em depósito, transporta ou traz consigo drogas para consumo pessoal, mas não prevê pena privativa de liberdade. As penas são: Advertência sobre os efeitos das drogas, Prestação de serviços à comunidade e Medida educativa de comparecimento a programa ou curso educativo, com prazo máximo de 5 meses para o agente primário e até 10 meses em caso de reincidência.",
+      "exemplos": [
+        "Um usuário flagrado com pequena quantidade de droga para consumo próprio pode ser encaminhado a um curso educativo, sem jamais ser preso por esse fato.",
+        "Mesmo em caso de reincidência no art. 28, a lei não admite conversão em pena privativa de liberdade, apenas o aumento dos prazos das penas alternativas."
+      ],
+      "dica": "O art. 28 da Lei de Drogas nunca admite prisão, nem mesmo em caso de reincidência."
+    },
+    "lote": 901
+  },
+  {
+    "id": "leg-0575",
+    "tema": "les-037",
+    "enunciado": "Qual é a distinção fundamental entre posse irregular de arma de fogo (art. 12 da Lei 10.826/2003) e porte ilegal de arma de fogo (art. 14 da mesma lei)?",
+    "alternativas": [
+      "Posse exige registro; Porte exige apenas o CRAF",
+      "Posse é crime mais grave que o porte",
+      "Não há distinção: são o mesmo crime com nomes diferentes",
+      "Posse é manter a arma dentro de casa ou no local de trabalho; Porte é andar com a arma fora desses locais"
+    ],
+    "gabarito": "D",
+    "explicacao": {
+      "texto": "A posse irregular (art. 12) consiste em possuir ou manter sob guarda arma de fogo, acessório ou munição de uso permitido, dentro de casa ou no local de trabalho, com pena de detenção de 1 a 3 anos e multa. Já o porte ilegal (art. 14) consiste em portar, deter, transportar ou ceder arma de fogo fora de casa ou do local de trabalho, com pena mais severa, de reclusão de 2 a 4 anos e multa — o porte é mais grave porque a arma circula em via pública.",
+      "exemplos": [
+        "Guardar uma arma registrada dentro de casa, sem registro atualizado, configura posse irregular (art. 12).",
+        "Sair de casa levando a mesma arma, sem porte válido, configura o crime mais grave de porte ilegal (art. 14)."
+      ],
+      "dica": "O local faz toda a diferença: dentro de casa ou do trabalho = posse (menos grave); fora desses locais = porte (mais grave)."
+    },
+    "lote": 901
+  },
+  {
+    "id": "leg-0576",
+    "tema": "les-025",
+    "enunciado": "O mnemônico \"IN-A-DI\" resume as finalidades da tortura-prova/tortura-confissão e da tortura-coação, previstas no art. 1º, I, da Lei 9.455/1997. Quais finalidades estão descritas no macete?",
+    "alternativas": [
+      "Obter INformação, declaração ou confissão; provocar Ação ou omissão de natureza criminosa; motivar Discriminação racial ou religiosa",
+      "Investigar, Apurar, Denunciar",
+      "Indiciar, Acusar, Defender",
+      "Intimidar, Agredir, Detectar"
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "O art. 1º, I, da Lei 9.455/1997 tipifica constranger alguém com violência ou grave ameaça, causando sofrimento físico ou mental, com três finalidades alternativas: obter informação, declaração ou confissão (tortura-prova/confissão), provocar ação ou omissão de natureza criminosa (tortura-coação), ou em razão de discriminação racial ou religiosa (tortura-discriminação).",
+      "exemplos": [
+        "Agente que tortura um suspeito para que ele confesse um crime pratica tortura-prova.",
+        "Agente que tortura a vítima para que ela pratique um ato criminoso em favor do torturador pratica tortura-coação."
+      ],
+      "dica": "Não confunda as finalidades do caput (obter confissão, provocar ação criminosa, discriminação) com a tortura de pessoa presa sob guarda do agente, tipificada separadamente no §1º."
+    },
+    "lote": 901
+  },
+  {
+    "id": "leg-0577",
+    "tema": "les-028b",
+    "enunciado": "Segundo o art. 1º, §5º, da Lei 9.455/1997, quais são os efeitos da condenação por crime de tortura em relação ao cargo, função ou emprego público do agente?",
+    "alternativas": [
+      "Suspensão do cargo por metade do prazo da pena, mediante decisão motivada",
+      "Perda automática do cargo, função ou emprego público, com interdição para seu exercício pelo dobro do prazo da pena aplicada",
+      "Advertência disciplinar, sem perda do cargo",
+      "Perda do cargo apenas se o agente for reincidente"
+    ],
+    "gabarito": "B",
+    "explicacao": {
+      "texto": "O art. 1º, §5º, da Lei 9.455/1997 determina que a condenação por tortura acarreta a perda automática do cargo, função ou emprego público, e a interdição para seu exercício pelo dobro do prazo da pena aplicada. É efeito automático, não dependendo de fundamentação específica na sentença (diferentemente da regra geral do art. 92 do CP).",
+      "exemplos": [
+        "Agente público condenado a 4 anos de reclusão por tortura perde automaticamente o cargo e fica interditado por 8 anos (o dobro da pena).",
+        "Diferentemente do art. 92 do CP, aqui não é preciso o juiz fundamentar especificamente a perda do cargo."
+      ],
+      "dica": "'Automático' é a palavra-chave: na Lei de Tortura, a perda do cargo não exige motivação específica do juiz."
+    },
+    "lote": 901
   }
 ]

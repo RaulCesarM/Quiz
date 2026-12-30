@@ -6920,5 +6920,89 @@
       "dica": "Junte as duas ideias centrais: representação completa das forças reais e importância de evitar erros de omissão/inclusão."
     },
     "lote": 1
+  },
+  {
+    "id": "ofs-0327",
+    "tema": "fis-030",
+    "enunciado": "O mnemônico \"F = m · a (Física Meu Amor)\" ajuda a lembrar a fórmula da Segunda Lei de Newton. O que essa fórmula estabelece?",
+    "alternativas": [
+      "A força resultante que atua sobre um corpo é diretamente proporcional à sua aceleração, sendo a massa a constante de proporcionalidade (F = m · a)",
+      "A força resultante é inversamente proporcional à massa do corpo",
+      "Todo corpo em repouso tende a permanecer em repouso, independentemente da força aplicada",
+      "A toda ação corresponde uma reação de mesma intensidade e sentido oposto"
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "A Segunda Lei de Newton estabelece que a força resultante que atua sobre um corpo é diretamente proporcional à sua aceleração, sendo a massa a constante de proporcionalidade: F = m · a, em que F é a força resultante (N), m é a massa (kg) e a é a aceleração (m/s²).",
+      "exemplos": [
+        "Um corpo de 10 kg submetido a uma força resultante de 20 N adquire aceleração de 2 m/s² (20 = 10 · a → a = 2 m/s²).",
+        "Quanto maior a massa de um corpo, menor será a aceleração produzida pela mesma força resultante aplicada sobre ele."
+      ],
+      "dica": "Não confunda massa (propriedade do corpo, constante) com peso (força, que varia conforme a gravidade local)."
+    },
+    "lote": 901
+  },
+  {
+    "id": "ofs-0328",
+    "tema": "fis-029",
+    "enunciado": "O mnemônico \"IN-DI-AÇÃO\" resume as três Leis de Newton. Qual delas é descrita como: 'todo corpo tende a permanecer em seu estado de repouso ou de movimento retilíneo uniforme, salvo se uma força resultante não nula atuar sobre ele'?",
+    "alternativas": [
+      "Segunda Lei de Newton (princípio fundamental da Dinâmica)",
+      "Primeira Lei de Newton (princípio da Inércia)",
+      "Terceira Lei de Newton (princípio da Ação e Reação)",
+      "Lei da Gravitação Universal"
+    ],
+    "gabarito": "B",
+    "explicacao": {
+      "texto": "O mnemônico IN-DI-AÇÃO resume as três leis de Newton: a Primeira Lei (Inércia) estabelece que todo corpo tende a permanecer em repouso ou MRU, salvo força resultante não nula; a Segunda Lei (Dinâmica) relaciona força, massa e aceleração; e a Terceira Lei (Ação e Reação) estabelece que, para toda ação, há reação de mesma intensidade e sentido oposto, atuando em corpos diferentes.",
+      "exemplos": [
+        "Um objeto parado sobre uma mesa permanece em repouso até que uma força seja aplicada: princípio da inércia.",
+        "Ao empurrar uma parede, ela empurra de volta com força igual e sentido oposto, mas as forças atuam em corpos diferentes e não se anulam."
+      ],
+      "dica": "Ação e reação atuam sempre em corpos diferentes, por isso NUNCA se anulam — essa é a pegadinha mais comum sobre a terceira lei de Newton."
+    },
+    "lote": 901
+  },
+  {
+    "id": "ofs-0329",
+    "tema": "fis-048",
+    "enunciado": "A fórmula \"EC = m·v²/2\" representa a energia cinética de um corpo. O que acontece com a energia cinética de um corpo se sua velocidade for dobrada, mantendo-se a massa constante?",
+    "alternativas": [
+      "A energia cinética dobra, na mesma proporção da velocidade",
+      "A energia cinética permanece igual",
+      "A energia cinética quadruplica, pois a velocidade aparece ao quadrado na fórmula",
+      "A energia cinética reduz à metade"
+    ],
+    "gabarito": "C",
+    "explicacao": {
+      "texto": "A energia cinética é calculada por Ec = m·v²/2. Como a velocidade aparece ao quadrado, se a velocidade for dobrada, mantendo-se a massa constante, a energia cinética quadruplica (2² = 4), pois a relação é quadrática, não linear.",
+      "exemplos": [
+        "Um carro que dobra sua velocidade de 40 km/h para 80 km/h quadruplica sua energia cinética, exigindo distância de frenagem muito maior que o dobro.",
+        "Essa relação quadrática explica por que pequenos aumentos de velocidade aumentam desproporcionalmente a gravidade de acidentes de trânsito."
+      ],
+      "dica": "Energia cinética cresce com o QUADRADO da velocidade, não de forma linear."
+    },
+    "lote": 901
+  },
+  {
+    "id": "ofs-0330",
+    "tema": "fis-049",
+    "enunciado": "A fórmula \"EPG = m·g·h\" representa a energia potencial gravitacional de um corpo. Em relação a qual referencial essa energia é medida?",
+    "alternativas": [
+      "Em relação apenas à massa do corpo, independentemente de qualquer altura",
+      "Em relação à velocidade do corpo no momento da queda",
+      "Em relação ao tempo total de queda do corpo",
+      "Em relação a uma altura (h) de referência, geralmente o solo ou outro nível arbitrário escolhido como referencial"
+    ],
+    "gabarito": "D",
+    "explicacao": {
+      "texto": "A energia potencial gravitacional é a energia associada à posição de um corpo em um campo gravitacional, calculada por Epg = m · g · h, em que h é a altura em relação a um referencial arbitrário (geralmente o solo). Por depender de um referencial, apenas a variação da energia potencial entre dois pontos tem significado físico absoluto.",
+      "exemplos": [
+        "Um objeto de 2 kg a 5 metros de altura do solo (g = 10 m/s²) tem Epg = 2 · 10 · 5 = 100 J em relação ao solo.",
+        "Se o referencial for alterado, a energia potencial do mesmo objeto, na mesma posição, mudará de valor, embora a física do problema permaneça a mesma."
+      ],
+      "dica": "A energia potencial gravitacional só tem sentido físico relativo a um referencial — o que importa fisicamente é a VARIAÇÃO entre dois pontos."
+    },
+    "lote": 901
   }
 ]

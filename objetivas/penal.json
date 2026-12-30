@@ -3736,5 +3736,89 @@
       "dica": "O crime culposo exige quebra do dever objetivo (não subjetivo) de cuidado, aferido pelas circunstâncias do caso."
     },
     "lote": 1
+  },
+  {
+    "id": "ope-0259",
+    "tema": "pen-046",
+    "enunciado": "O mnemônico \"PEIDA\" é usado para memorizar as hipóteses de lesão corporal de natureza gravíssima, previstas no art. 129, §2º, do Código Penal. O que cada letra representa?",
+    "alternativas": [
+      "Prisão, Encarceramento, Indulto, Detenção, Anistia",
+      "Periculosidade, Embriaguez, Imprudência, Dolo, Antijuridicidade",
+      "Perigo, Exposição, Inimputabilidade, Dano, Ameaça",
+      "Perda ou inutilização de membro/sentido/função; Enfermidade incurável; Incapacidade permanente para o trabalho; Deformidade permanente; Aborto"
+    ],
+    "gabarito": "D",
+    "explicacao": {
+      "texto": "A lesão corporal gravíssima (art. 129, §2º, CP) é a modalidade mais grave de lesão corporal, com pena de reclusão de 2 a 8 anos. O mnemônico PEIDA ajuda a lembrar suas cinco hipóteses: Perda ou inutilização de membro, sentido ou função; Enfermidade incurável; Incapacidade permanente para o trabalho; Deformidade permanente; e Aborto (quando o agente sabia da gravidez da vítima). Não confundir com a lesão grave (§1º), que tem hipóteses menos severas, como incapacidade por mais de 30 dias ou perigo de vida.",
+      "exemplos": [
+        "Perder a visão de um olho em agressão = perda de função/sentido → lesão gravíssima.",
+        "Agressão que causa aborto em vítima grávida, com ciência do agente = lesão corporal gravíssima qualificada pelo aborto."
+      ],
+      "dica": "Gravíssima é sempre mais grave que grave (§1º) e que seguida de morte (§3º, que é ainda mais grave) — PEIDA cobre só as 5 hipóteses do §2º."
+    },
+    "lote": 901
+  },
+  {
+    "id": "ope-0260",
+    "tema": "pen-011",
+    "enunciado": "O mnemônico \"L-U-T-A\" ajuda a lembrar as teorias adotadas pelo Código Penal para definir o tempo e o lugar do crime. Segundo o CP, quais teorias são essas?",
+    "alternativas": [
+      "Lugar: teoria da Ubiquidade; Tempo: teoria da Atividade",
+      "Lugar: teoria do Resultado; Tempo: teoria da Ubiquidade",
+      "Lugar: teoria da Atividade; Tempo: teoria do Resultado",
+      "Lugar e Tempo: ambos pela teoria da Ubiquidade"
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "O art. 4º do CP adota, para o tempo do crime, a teoria da Atividade: considera-se praticado o crime no momento da ação ou omissão, ainda que outro seja o momento do resultado. Já o art. 6º do CP adota, para o lugar do crime, a teoria da Ubiquidade (mista): considera-se praticado o crime tanto no lugar em que ocorreu a ação ou omissão quanto onde se produziu ou deveria produzir-se o resultado. O mnemônico L-U-T-A (Lugar-Ubiquidade / Tempo-Atividade) evita a troca comum entre as duas teorias.",
+      "exemplos": [
+        "Agente de 17 anos que atira e a vítima morre após ele completar 18 anos: pela teoria da atividade, considera-se menor, pois o que importa é o momento da conduta.",
+        "Crime iniciado no Brasil com resultado no exterior: pela teoria da ubiquidade, a lei brasileira pode ser aplicada por ter ocorrido parte da conduta ou do resultado em território nacional."
+      ],
+      "dica": "Lembre: Lugar = Ubiquidade (abrange os dois lugares); Tempo = Atividade (só importa o momento da conduta, não do resultado)."
+    },
+    "lote": 901
+  },
+  {
+    "id": "ope-0261",
+    "tema": "pen-072",
+    "enunciado": "O mnemônico \"PE-CO-CON-PRE\" reúne quatro crimes praticados por funcionário público contra a Administração Pública, previstos no Código Penal. Quais são eles, na ordem do macete?",
+    "alternativas": [
+      "Peculato, Concussão, Corrupção ativa, Prevaricação",
+      "Peculato, Corrupção passiva, Concussão, Prevaricação",
+      "Prevaricação, Corrupção passiva, Peculato, Condescendência",
+      "Concussão, Peculato, Corrupção passiva, Advocacia administrativa"
+    ],
+    "gabarito": "B",
+    "explicacao": {
+      "texto": "São crimes funcionais clássicos contra a Administração Pública: Peculato (art. 312 — apropriar-se ou desviar bem público em razão do cargo), Corrupção passiva (art. 317 — solicitar, receber ou aceitar promessa de vantagem indevida em razão da função), Concussão (art. 316 — exigir vantagem indevida, ainda que fora da função ou antes de assumi-la) e Prevaricação (art. 319 — retardar ou deixar de praticar ato de ofício, ou praticá-lo contra disposição expressa de lei, para satisfazer interesse ou sentimento pessoal). A diferença mais cobrada em prova é concussão x corrupção passiva: na concussão, o agente EXIGE (constrange); na corrupção passiva, o agente apenas SOLICITA, RECEBE ou ACEITA (sem constranger).",
+      "exemplos": [
+        "Policial que exige dinheiro para não autuar um motorista comete concussão (exigência, há coação).",
+        "Policial que aceita vantagem oferecida espontaneamente para não autuar comete corrupção passiva (não houve exigência)."
+      ],
+      "dica": "Concussão tem C de 'Cobra/exige'; corrupção passiva é mais 'passiva', o agente apenas aceita o que lhe oferecem."
+    },
+    "lote": 901
+  },
+  {
+    "id": "ope-0262",
+    "tema": "pen-035",
+    "enunciado": "O mnemônico \"P-A-I-N-I\" resume os requisitos do estado de necessidade (art. 24 do CP). Quais são eles?",
+    "alternativas": [
+      "Perigo iminente; Autorização judicial; Intenção lícita; Necessidade imediata",
+      "Prisão em flagrante; Ameaça; Indícios; Negligência; Imprudência",
+      "Perigo atual; não provocado voluntariamente pelo agente; Inevitabilidade do comportamento lesivo; Inexistência do dever legal de enfrentar o perigo",
+      "Proporcionalidade; Adequação; Imputabilidade; Necessidade; Ilicitude"
+    ],
+    "gabarito": "C",
+    "explicacao": {
+      "texto": "O estado de necessidade exclui a ilicitude quando o agente pratica o fato para salvar de perigo atual (não meramente iminente) direito próprio ou alheio, cujo sacrifício não era razoável exigir-se, desde que o perigo não tenha sido provocado voluntariamente pelo agente e que a conduta seja a única saída possível (inevitabilidade), além de não existir, para o agente, o dever legal de enfrentar o perigo (como ocorre com bombeiros e policiais em certas situações).",
+      "exemplos": [
+        "Pessoa que invade uma casa para se abrigar de uma enchente (perigo atual, inevitável) pode alegar estado de necessidade.",
+        "Um bombeiro que foge de um incêndio que deveria combater, em regra, não pode alegar estado de necessidade, por ter o dever legal de enfrentar o perigo."
+      ],
+      "dica": "Perigo precisa ser ATUAL (já em curso), não apenas iminente (prestes a ocorrer) — essa é a pegadinha mais cobrada em prova."
+    },
+    "lote": 901
   }
 ]

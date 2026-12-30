@@ -3837,5 +3837,68 @@
       "dica": "Perceba que vértice e eixo de simetria compartilham a mesma coordenada x, pois o eixo passa justamente pelo vértice."
     },
     "lote": 1
+  },
+  {
+    "id": "rac-0259",
+    "tema": "rlm-057",
+    "enunciado": "Para lembrar a diferença entre arranjo e combinação na hora da prova, muitos concurseiros usam o macete \"A ORDEM IMPORTA?\". Segundo esse mnemônico, em qual situação a ordem dos elementos escolhidos NÃO altera o resultado?",
+    "alternativas": [
+      "Na combinação, pois nela a ordem dos elementos não importa",
+      "No arranjo, pois nele a ordem sempre importa",
+      "Em ambos, pois ordem nunca importa em contagem",
+      "Em nenhum dos dois, pois ordem sempre importa"
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "O macete \"A ORDEM IMPORTA?\" serve para diferenciar arranjo de combinação: se a resposta à pergunta é SIM, o caso é de arranjo (ex.: pódio, senha, cargos distintos, onde trocar a ordem gera um resultado diferente); se a resposta é NÃO, o caso é de combinação (ex.: formar uma comissão, escolher um grupo de pessoas, onde o que importa é só quem foi escolhido, não a ordem da escolha).",
+      "exemplos": [
+        "Escolher 3 de 10 pessoas para formar uma comissão (ordem não importa) = combinação.",
+        "Definir 1º, 2º e 3º colocados entre 10 corredores (ordem importa) = arranjo."
+      ],
+      "dica": "Antes de montar a fórmula, pergunte: \"trocar a ordem dos escolhidos muda o resultado?\" Se sim, arranjo; se não, combinação."
+    },
+    "lote": 901
+  },
+  {
+    "id": "rac-0260",
+    "tema": "rlm-067",
+    "enunciado": "O mnemônico \"MÉ-ME-MO\" ajuda a lembrar as três medidas de tendência central mais cobradas em estatística básica. Quais são elas, na ordem do macete?",
+    "alternativas": [
+      "Média, Moda, Variância",
+      "Média, Mediana, Moda",
+      "Mediana, Moda, Desvio-padrão",
+      "Moda, Amplitude, Média"
+    ],
+    "gabarito": "B",
+    "explicacao": {
+      "texto": "As três medidas de tendência central (ou de posição) mais cobradas são a Média (soma dos valores dividida pela quantidade, sensível a valores extremos), a Mediana (valor central do rol ordenado, não sofre distorção por extremos) e a Moda (valor que mais se repete). O mnemônico MÉ-ME-MO ajuda a lembrar as três de uma vez, evitando confundi-las com medidas de dispersão (variância, desvio-padrão, amplitude).",
+      "exemplos": [
+        "No rol {2,2,3,10}: média = 4,25 (puxada pelo 10); mediana = 2,5; moda = 2.",
+        "Em distribuições simétricas, média = mediana = moda."
+      ],
+      "dica": "Tendência central responde 'qual é o valor típico/central dos dados?' — não confunda com dispersão, que mede o quanto os dados variam."
+    },
+    "lote": 901
+  },
+  {
+    "id": "rac-0261",
+    "tema": "rlm-070",
+    "enunciado": "O mnemônico \"A-V-D-C\" reúne as principais medidas de dispersão (variabilidade) estudadas em estatística. O que cada letra representa, na ordem do macete?",
+    "alternativas": [
+      "Assimetria, Variância, Distribuição, Curtose",
+      "Amostra, Valor, Dado, Cálculo",
+      "Amplitude, Variância, Desvio-padrão, Coeficiente de variação",
+      "Amplitude, Valor médio, Desvio, Correlação"
+    ],
+    "gabarito": "C",
+    "explicacao": {
+      "texto": "As medidas de dispersão indicam o quanto os dados se espalham em torno do valor central: Amplitude total (máximo menos mínimo), Variância (soma dos quadrados dos desvios em relação à média, dividida pelo número de dados), Desvio-padrão (raiz quadrada da variância, na mesma unidade dos dados) e Coeficiente de variação (desvio-padrão dividido pela média, útil para comparar a dispersão de conjuntos com escalas diferentes).",
+      "exemplos": [
+        "Dois conjuntos podem ter a mesma média, mas dispersões bem diferentes — por isso amplitude/variância/desvio-padrão completam a análise estatística.",
+        "CV = desvio-padrão / média: quanto maior o CV, mais heterogêneo é o conjunto de dados."
+      ],
+      "dica": "Dispersão mede o quanto os valores se afastam uns dos outros (e da média) — é o complemento das medidas de tendência central (MÉ-ME-MO)."
+    },
+    "lote": 901
   }
 ]
