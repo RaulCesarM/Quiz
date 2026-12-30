@@ -55,6 +55,7 @@ export default async function handler(req, res) {
                       when v.dificuldade is null then 3
                       when v.dificuldade = 'g' then 4
                       else 5 end,
+                 case when coalesce(o.lote, 1) >= 900 then 0 else 1 end,
                  md5(o.id || ${seed}::text)
         offset ${offset}::int limit ${limite}::int`,
       sql`

@@ -6,6 +6,7 @@
 // POST /api/simulados  { tipo, alvo, duracao_s, respostas: [{ id, r: "C" | "E" | "B" }] }  entrega a prova
 import { sql, json, semBanco, falha, ID_VALIDO } from './_db.js';
 
+// Prioridade dentro do grupo (nunca/errado/certo): lote >= 900 (questões recém-importadas) furam a fila.
 // Itens por matéria numa prova completa, como na PRF 2021 (a contagem por matéria é de cursinhos).
 export const PESOS = {
   portugues: 18, raciocinio: 6, informatica: 7, fisica: 5, etica: 6, geopolitica: 5, ingles: 8,
@@ -72,7 +73,7 @@ async function montar(req, res) {
              row_number() over (
                partition by case when ${erros}::boolean then 'todas' else materia end,
                             case when ${erros}::boolean then false else tem_texto end
-               order by grupo, case when em_foco then 0 else 1 end,
+               order by grupo, case when novo then 0 else 1 end, case when em_foco then 0 else 1 end,
                         md5(coalesce(md5(nullif(texto, '')), id) || ${seed}::text), id) as rn
       from b)
     select id, materia, materia_nome, bloco, tema, ref, texto, enunciado, gabarito, mecanica, explicacao, dificuldade, suspeito

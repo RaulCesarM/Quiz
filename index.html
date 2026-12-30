@@ -207,6 +207,8 @@ const local = {
     const ind = await this.indice(), focoSet = new Set((foco || []).map(([m, t]) => m + '|' + t));
     const plano = tipo === 'completa' || tipo === 'erros' ? ORDEM : tipo === 'bloco' ? ORDEM.filter(s => BLOCO_DE[s] === alvo) : tipo === 'materia' ? [alvo] : [];
     const grupo = q => q.ultimo_acerto === null ? 0 : (q.ultimo_acerto ? 2 : 1);
+    // Questões recem-importadas (lote >= 900, ver skills/simulado-prf) furam a fila dentro do seu grupo.
+    const novo = q => (q.lote >= 900) ? 0 : 1;
     const chave = q => fnv((q.texto ? 't' + fnv(q.texto) : q.id) + seed);
     let itens = [];
     for (const slug of plano) {
@@ -216,7 +218,7 @@ const local = {
       // Temas ligados aos pontos fracos da Stamina entram primeiro (um texto conta se algum item dele está em foco).
       const textosFoco = new Set(qs.filter(q => q.texto && focoSet.has(slug + '|' + q.tema)).map(q => q.texto));
       const foraDoFoco = q => (q.texto ? textosFoco.has(q.texto) : focoSet.has(slug + '|' + q.tema)) ? 0 : 1;
-      qs.sort((a, b) => grupo(a) - grupo(b) || foraDoFoco(a) - foraDoFoco(b) || chave(a) - chave(b) || (a.id < b.id ? -1 : 1));
+      qs.sort((a, b) => grupo(a) - grupo(b) || novo(a) - novo(b) || foraDoFoco(a) - foraDoFoco(b) || chave(a) - chave(b) || (a.id < b.id ? -1 : 1));
       if (tipo === 'erros') { itens.push(...qs); continue; }
       const n = tipo === 'materia' ? POR_MATERIA : PESOS[slug], com = qs.filter(q => q.texto), sem = qs.filter(q => !q.texto);
       const cota = !com.length ? 0 : !sem.length ? n : Math.min(Math.round(n * FRACAO_TEXTO), com.length);
@@ -294,7 +296,9 @@ const local = {
       const daMateria = materia === 'todas' ? todas : todas.filter(q => q.materia === materia);
       const pool = tema === 'todos' ? daMateria : tema === 'erros' ? daMateria.filter(q => q.ultimo_acerto === false) : tema === 'naocurti' ? daMateria.filter(q => q.dificuldade === 'n') : temasFiltro.length ? daMateria.filter(q => temasFiltro.includes(q.tema)) : daMateria.filter(q => q.tema === tema);
       const grupo = q => q.ultimo_acerto === null ? 0 : q.ultimo_acerto === false ? 1 : q.dificuldade === 'n' ? 2 : q.dificuldade === null ? 3 : q.dificuldade === 'g' ? 4 : 5;
-      this.rodadaObj = { k, pool: [...pool].sort((a, b) => grupo(a) - grupo(b) || fnv(a.id + seed) - fnv(b.id + seed)) };
+      // Questões recem-importadas (lote >= 900) furam a fila dentro do seu grupo.
+      const novo = q => (q.lote >= 900) ? 0 : 1;
+      this.rodadaObj = { k, pool: [...pool].sort((a, b) => grupo(a) - grupo(b) || novo(a) - novo(b) || fnv(a.id + seed) - fnv(b.id + seed)) };
     }
     const temas = [];
     for (const q of todas) {
