@@ -6928,5 +6928,87 @@
       "dica": "O núcleo é sempre o substantivo central, e os demais elementos apenas o modificam."
     },
     "lote": 1
+  },
+  {
+    "id": "oes-0331",
+    "tema": "esp-049",
+    "enunciado": "Para ajudar a memorizar os principais usos do verbo \"ser\" em espanhol, professores costumam utilizar o mnemônico em inglês DOCTOR. O que cada letra dessa sigla representa?",
+    "alternativas": [
+      "Description, Occupation, Characteristics, Time, Origin, Relationships (descrição, ocupação, características, tempo/horas, origem e relações)",
+      "Direction, Order, Condition, Tense, Occasion, Reason (direção, ordem, condição, tempo verbal, ocasião e razão)",
+      "Danger, Object, Category, Translation, Opinion, Result (perigo, objeto, categoria, tradução, opinião e resultado)",
+      "Destination, Origin, Country, Time, Occupation, Relation, na ordem DOCTR, sem a letra O repetida"
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "O verbo \"ser\" em espanhol é usado para características consideradas permanentes ou essenciais, e o mnemônico DOCTOR ajuda a lembrar seis desses contextos: Description (descrição de qualidades, como aparência e personalidade), Occupation (profissão), Characteristics (características de composição ou finalidade), Time (indicação de horas, dias e datas), Origin (origem ou nacionalidade) e Relationships (relações familiares ou pessoais).",
+      "exemplos": [
+        "\"Es policía\" (Occupation — profissão).",
+        "\"Son las tres de la tarde\" (Time — indicação de horas)."
+      ],
+      "dica": "DOCTOR: Description, Occupation, Characteristics, Time, Origin, Relationships — tudo o que é permanente ou essencial pede SER."
+    },
+    "lote": 99
+  },
+  {
+    "id": "oes-0332",
+    "tema": "esp-049",
+    "enunciado": "Assim como existe o mnemônico DOCTOR para o verbo \"ser\", os cursos de espanhol para concursos também utilizam a sigla PLACE para o verbo \"estar\". O que essa sigla representa?",
+    "alternativas": [
+      "Position, Location, Action, Condition, Emotion (posição, localização, ação em curso, condição temporária e emoção)",
+      "Permanence, Language, Attitude, Culture, Expression (permanência, idioma, atitude, cultura e expressão)",
+      "Place, Law, Address, Category, Event (lugar, lei, endereço, categoria e evento)",
+      "Person, Location, Age, Career, Ethnicity (pessoa, localização, idade, carreira e etnia)"
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "O verbo \"estar\" em espanhol expressa estados temporários, localização e ações em andamento, e o mnemônico PLACE sintetiza esses usos: Position (posição em que algo se encontra), Location (localização de pessoas ou coisas), Action (ação em progresso, geralmente com gerúndio), Condition (condição ou estado temporário) e Emotion (estado emocional momentâneo).",
+      "exemplos": [
+        "\"El coche está en la carretera\" (Location — localização).",
+        "\"Está cansado\" (Condition — condição temporária)."
+      ],
+      "dica": "PLACE: Position, Location, Action, Condition, Emotion — tudo o que é temporário, de lugar ou de estado pede ESTAR."
+    },
+    "lote": 99
+  },
+  {
+    "id": "oes-0333",
+    "tema": "esp-049",
+    "enunciado": "Um candidato precisa classificar a frase \"La agente está nerviosa antes del examen\" quanto ao uso do verbo \"estar\". Usando o mnemônico PLACE, a qual letra esse uso corresponde?",
+    "alternativas": [
+      "À letra E, de Emotion (emoção), pois \"nerviosa\" descreve um estado emocional temporário",
+      "À letra L, de Location (localização), pois a frase indica onde a agente se encontra",
+      "À letra A, de Action (ação em curso), pois há um gerúndio na frase",
+      "À letra C, de Condition, mas apenas porque a frase menciona um exame, e não um estado emocional"
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "No mnemônico PLACE, a letra E corresponde a Emotion (emoção), usada para estados emocionais momentâneos. \"Estar nerviosa\" descreve exatamente um estado emocional passageiro, ligado ao contexto (antes do exame), e não uma característica permanente da pessoa — por isso exige o verbo \"estar\", e não \"ser\".",
+      "exemplos": [
+        "\"Estoy feliz\" (Emotion), em oposição a \"Soy una persona feliz\" (Description, traço permanente de personalidade)."
+      ],
+      "dica": "Se o estado emocional é passageiro e ligado a uma situação específica, pense em 'E' de Emotion, dentro de PLACE."
+    },
+    "lote": 99
+  },
+  {
+    "id": "oes-0334",
+    "tema": "esp-049",
+    "enunciado": "Qual é o mnemônico em inglês utilizado nos cursos de espanhol para concursos a fim de lembrar os principais contextos em que se emprega o verbo \"ser\" (e não \"estar\")?",
+    "alternativas": [
+      "DOCTOR (Description, Occupation, Characteristics, Time, Origin, Relationships)",
+      "PLACE (Position, Location, Action, Condition, Emotion)",
+      "FANBOYS (For, And, Nor, But, Or, Yet, So)",
+      "SMART (Specific, Measurable, Achievable, Relevant, Time-bound)"
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "O mnemônico DOCTOR é o utilizado para o verbo \"ser\", reunindo os contextos de descrição, ocupação, características, tempo (horas e datas), origem e relações. O mnemônico PLACE, por sua vez, serve para o verbo \"estar\" (posição, localização, ação em curso, condição e emoção). As outras siglas listadas pertencem a outras áreas, como conjunções coordenativas em inglês (FANBOYS) e definição de metas (SMART).",
+      "exemplos": [
+        "\"Soy médico\" (Occupation, dentro de DOCTOR, logo usa-se SER)."
+      ],
+      "dica": "SER = DOCTOR (coisas permanentes); ESTAR = PLACE (coisas temporárias ou de lugar)."
+    },
+    "lote": 99
   }
 ]
