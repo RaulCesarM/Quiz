@@ -15,7 +15,7 @@
 <link rel="stylesheet" href="css/paginas.css">
 <link rel="stylesheet" href="css/responsivo.css">
 </head>
-<body data-view="inicio">
+<body data-view="rotina">
 <div class="site-shell">
   <header class="site-header">
     <nav class="nav" aria-label="Principal">
@@ -29,11 +29,11 @@
     </nav>
   </header>
   <div class="app web-density">
-  <section id="v-inicio" class="view" aria-label="Início"></section>
+  <section id="v-inicio" class="view" aria-label="Início" hidden></section>
   <section id="v-stamina" class="view" aria-label="Stamina diária" hidden></section>
   <section id="v-stamina-desempenho" class="view" aria-label="Desempenho da Stamina" hidden></section>
   <section id="v-simulado" class="view" aria-label="Simulado" hidden></section>
-  <section id="v-rotina" class="view" aria-label="Rotina de estudo" hidden></section>
+  <section id="v-rotina" class="view" aria-label="Rotina de estudo"></section>
   <section id="v-prova" class="view" aria-label="Simulado em andamento" hidden></section>
   <section id="v-resultado" class="view" aria-label="Resultado do simulado" hidden></section>
   <section id="v-desempenho" class="view" aria-label="Desempenho" hidden></section>
@@ -243,8 +243,22 @@ const local = {
     }
     return temas;
   },
-  async objetivas({ materia, tema, temas: temasJson, seed, offset, limite }) {
+  async objetivas({ materia, tema, temas: temasJson, seed, offset, limite, resumo }) {
     materia = materia || 'portugues';
+    // resumo=1: o que a tela inicial/Rotina precisa (sequência e calendário por matéria), sem
+    // baixar o conteúdo de nenhuma matéria — os contadores por pasta (OBJ.temas) ficam por conta
+    // do aquecimento em segundo plano de quando a Stamina é aberta de verdade (ver
+    // aquecerObjetivasEmSegundoPlano/temasDeTudoJaCarregado), igual já acontecia no modo banco.
+    if (resumo) {
+      const dias = Object.entries(this.HOD).map(([dia, v]) => typeof v === 'number' ? { dia, n: v, c: null } : { dia, n: v.n, c: v.c }).sort((a, b) => a.dia < b.dia ? -1 : 1);
+      const diasMateria = [];
+      for (const [dia, v] of Object.entries(this.HOD)) {
+        const m = typeof v === 'number' ? { portugues: { n: v, c: null } } : (v.m || {});
+        for (const [mat, pm] of Object.entries(m)) diasMateria.push({ materia: mat, dia, n: pm.n, c: pm.c });
+      }
+      diasMateria.sort((a, b) => a.dia < b.dia ? -1 : 1);
+      return { total: 0, itens: [], temas: [], dias, diasMateria };
+    }
     let temasFiltro = []; try { const a = JSON.parse(temasJson || '[]'); if (Array.isArray(a)) temasFiltro = a; } catch {}
     const todas = (await this.objArquivo(materia)).map(q => { const h = this.HO[q.id] || {}; return { ...q, ultimo_acerto: h.u ? h.u === 'c' : null, dificuldade: h.v || null }; });
     const k = materia + '|' + tema + '|' + temasFiltro.join('|') + '|' + seed;
@@ -380,6 +394,10 @@ const banco = {
   entregarProva: corpo => api.post('simulados', corpo),
   historico: () => api.get('simulados'),
   objetivas: p => api.get('objetivas', p),
+  // Mesmo endpoint, em modo resumo (sem a consulta pesada de itens): usado pelo aquecimento em
+  // segundo plano (aquecerObjetivasEmSegundoPlano) pra completar os contadores de pasta das
+  // matérias que ainda não foram abertas nesta sessão, sem travar quem já está treinando.
+  temasDeTudoJaCarregado: () => api.get('objetivas', { materia: 'todas', tema: 'todos', seed: 'aquecimento', offset: 0, limite: 1, resumo: 1 }).then(r => r.temas || []),
   responderObj: (q, resposta) => api.post('responder-objetiva', { id: q.id, resposta }),
   votarObj: (q, dificuldade) => api.post('votar', { id: q.id, tipo: 'objetiva', dificuldade }),
   resetar: o => api.post('resetar', { confirmar: 'APAGAR', escopo: o.escopo, votos: !!o.votos, materia: o.materia || undefined }),
@@ -457,7 +475,11 @@ const PENDENTES = new Set();
 function enviar(prom) { PENDENTES.add(prom); prom.finally(() => PENDENTES.delete(prom)).catch(() => {}); return prom; }
 async function atualizarObj() {
   await Promise.allSettled([...PENDENTES]);
-  try { const r = await dados.objetivas({ materia: 'todas', tema: 'todos', seed: 'resumo', offset: 0, limite: 1 }); OBJ = { temas: r.temas || [], dias: r.dias || [], diasMateria: r.diasMateria || [] }; } catch (e) {}
+  // resumo:1 pula a busca pesada de itens (que em modo banco exigiria ordenar a tabela inteira só
+  // pra devolver 1 linha, e em modo navegador exigiria baixar objetivas/*.json de toda matéria) —
+  // só precisamos de dias/diasMateria aqui (sequência e calendário da Rotina). OBJ.temas (contador
+  // por pasta) é preenchido sob demanda quando a Stamina é aberta de verdade.
+  try { const r = await dados.objetivas({ materia: 'todas', tema: 'todos', seed: 'resumo', offset: 0, limite: 1, resumo: 1 }); OBJ = { temas: r.temas || [], dias: r.dias || [], diasMateria: r.diasMateria || [] }; } catch (e) {}
 }
 async function atualizarTopicos() {
   try {
@@ -2916,7 +2938,7 @@ document.addEventListener('keydown', ev => {
 const VIEWS = ['inicio', 'stamina', 'stamina-desempenho', 'simulado', 'prova', 'resultado', 'desempenho', 'rotina'];
 const ABA_DA_VIEW = { inicio: 'inicio', stamina: 'stamina', 'stamina-desempenho': 'desempenho', simulado: 'simulado', prova: 'simulado', resultado: 'simulado', desempenho: 'desempenho', rotina: 'rotina' };
 function mostrarView() {
-  const v = VIEWS.includes(location.hash.slice(1)) ? location.hash.slice(1) : 'inicio';
+  const v = VIEWS.includes(location.hash.slice(1)) ? location.hash.slice(1) : 'rotina';
   VIEWS.forEach(n => { $('v-' + n).hidden = n !== v; });
   document.body.dataset.view = v;
   document.querySelectorAll('.nav a').forEach(a => { if (a.dataset.v === ABA_DA_VIEW[v]) a.setAttribute('aria-current', 'page'); else a.removeAttribute('aria-current'); });
@@ -2934,7 +2956,7 @@ addEventListener('hashchange', () => { mostrarView(); scrollTo(0, 0); });
 function irPara(v) { if (location.hash !== '#' + v) location.hash = v; else mostrarView(); }
 
 async function iniciar() {
-  $('v-inicio').innerHTML = '<div class="pag"><p class="aviso">Carregando…</p></div>';
+  $('v-rotina').innerHTML = '<div class="pag"><p class="aviso">Carregando…</p></div>';
   try { MATERIAS = await banco.materias(); dados = banco; MODO = 'banco'; }
   catch (e) {
     dados = local; MODO = 'navegador';

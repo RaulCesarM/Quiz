@@ -8,6 +8,9 @@
 // os erros para revisar e os votos; por dia (fuso de São Paulo), quantas perguntas você respondeu e
 // acertou nos últimos 400 dias: meta diária, sequência e progresso semanal e mensal da Stamina; e, por
 // matéria e dia, o mesmo total/acertos dos últimos 120 dias (diasMateria), pra tela de Rotina.
+// resumo=1: usado só pra abrir o app (Início/Rotina) ou aquecer os contadores de pasta em segundo
+// plano — pula a consulta de itens (que teria que ordenar a tabela inteira por md5 só pra devolver
+// 1 linha) e devolve itens vazios, mantendo temas/dias/diasMateria normalmente.
 import { sql, json, semBanco, falha, metodo, instante } from './_db.js';
 
 export default async function handler(req, res) {
@@ -23,11 +26,12 @@ export default async function handler(req, res) {
   const seed = String(req.query.seed || '0').slice(0, 40);
   const offset = Math.max(0, parseInt(req.query.offset, 10) || 0);
   const limite = Math.min(500, Math.max(1, parseInt(req.query.limite, 10) || 500));
+  const resumo = String(req.query.resumo || '') === '1';
   const inst = instante(req.query.instante);
   try {
     const agora = inst || (await sql`select now()::text as agora`)[0].agora;
     const [linhas, temas, dias, diasMateria] = await Promise.all([
-      sql`
+      resumo ? Promise.resolve([]) : sql`
         with u as (
           select distinct on (objetiva_id) objetiva_id, acertou
           from respostas_obj
