@@ -388,7 +388,7 @@ body[data-view=prova] .pv-top{background:rgba(17,26,42,.96);border-bottom:1px so
 .pv-cart-btn{display:none}
 
 /* ============ Rotina: calendário automático por peso do edital ============ */
-.rot-cal{display:flex;flex-direction:column;gap:10px}
+.rot-cal{display:flex;flex-direction:column;gap:10px;max-width:620px}
 .rot-cal-head{display:flex;align-items:center;justify-content:space-between}
 .rot-cal-head b{font-size:15px}
 .rot-semana-cab{display:grid;grid-template-columns:repeat(7,1fr);gap:4px;font-size:11px;color:var(--mute);text-align:center}
