@@ -2027,7 +2027,7 @@ function barra(rotulo, sub, partes, valor, dica) {
   const t = partes.map(p => `<i class="${p.c}" style="width:${Math.max(0, Math.min(100, p.w)).toFixed(1)}%"></i>`).join('');
   return `<div class="bar" title="${esc(dica)}"><span class="rotulo">${esc(rotulo)}${sub ? `<small>${esc(sub)}</small>` : ''}</span><span class="val">${valor}</span><div class="trilho">${t}</div></div>`;
 }
-const SIMG = { modo: 'semanas', grafico: 'periodo' };
+const SIMG = { modo: 'semanas', grafico: 'periodo', modoProg: 'grafico' };
 function somaDiasSim(de, ate) {
   let c = 0, e = 0;
   for (const d of (DES && DES.por_dia) || []) if (d.dia >= de && d.dia <= ate) { c += d.certas; e += d.erradas; }
@@ -2040,11 +2040,53 @@ function serieSimulado(modo) {
   if (modo === 'meses') for (let k = 5; k >= 0; k--) { const d = new Date(hoje.getFullYear(), hoje.getMonth() - k, 1), f = new Date(d.getFullYear(), d.getMonth() + 1, 0); out.push({ rot: d.toLocaleDateString('pt-BR', { month: 'short' }).replace('.', ''), nome: d.toLocaleDateString('pt-BR', { month: 'long', year: 'numeric' }), ...somaDiasSim(diaLocal(d), diaLocal(f)) }); }
   return out;
 }
+// Ajudas compartilhadas pelos dois Desempenho (Stamina e Simulado): resumo forte/fraca, card de
+// barras por matéria (ordenado da mais fraca pra mais forte, sem espremer 18 rotulos quebrando em
+// 2 linhas) e card "Temas pra revisar". Tudo reaproveita numeros que o app ja calcula (por_materia,
+// temas, fracosPorMateria) -- nao inventa nenhuma metrica nova.
+const convSimulado = s => Math.round((s.certas - s.erradas) / s.itens * 120);
+function resumoForteFraco(lista, minAmostra) {
+  minAmostra = minAmostra || 5;
+  const base = lista.filter(m => m.tentativas >= minAmostra);
+  const usar = base.length >= 2 ? base : lista.filter(m => m.tentativas > 0);
+  if (usar.length < 2) return '';
+  const ord = [...usar].sort((a, b) => (a.acerto ?? 1) - (b.acerto ?? 1));
+  const fraca = ord[0], forte = ord[ord.length - 1];
+  const chave = m => m.slug || m.materia;
+  if (chave(fraca) === chave(forte)) return '';
+  const nome = m => esc(m.curto || curto(m.slug));
+  return `<p class="sd-resumo">Mais forte: <b>${nome(forte)}</b> (${pct(forte.acerto)}%) · Mais fraca: <b>${nome(fraca)}</b> (${pct(fraca.acerto)}%)</p>`;
+}
+function cardMateriaBarras(lista, semDadosMsg) {
+  const comDados = (lista || []).filter(m => m.tentativas > 0);
+  if (!comDados.length) return `<div class="card sd-chart-card sd-chart-materia"><b style="font-size:16px">Acertos e erros por matéria</b><p class="nota" style="margin-top:6px">${semDadosMsg}</p></div>`;
+  const piores = [...comDados].sort((a, b) => (a.acerto ?? 1) - (b.acerto ?? 1)).slice(0, 8);
+  const linhas = piores.map(m => {
+    const erradas = m.erradas != null ? m.erradas : m.tentativas - m.certas;
+    const pc = m.tentativas ? Math.round(m.certas / m.tentativas * 100) : 0, pe = 100 - pc;
+    const nome = esc(m.curto || curto(m.slug));
+    return `<div class="sd-barra-row" title="${nome}: ${m.tentativas} respostas, ${m.certas} certas e ${erradas} erradas"><span class="nome">${nome}</span><span class="trilho"><i class="c" style="width:${pc}%"></i><i class="e" style="width:${pe}%;left:${pc}%"></i></span><span class="pctn">${pc}%</span></div>`;
+  }).join('');
+  const nota = comDados.length > 8 ? `<p class="nota" style="margin-top:6px">Mostrando as 8 com mais erro de ${comDados.length} matérias já respondidas.</p>` : '';
+  return `<div class="card sd-chart-card sd-chart-materia"><b style="font-size:16px">Acertos e erros por matéria</b><p class="leg2" style="margin:4px 0 2px"><span><i style="background:var(--sc)"></i>certas</span><span><i style="background:var(--se)"></i>erradas</span></p><div class="sd-barras">${linhas}</div>${nota}</div>`;
+}
+function cardTemasFracos(lista, semDadosMsg) {
+  if (!lista.length) return `<div class="card sd-chart-card sd-chart-temas"><b style="font-size:16px">Temas pra revisar</b><p class="nota" style="margin-top:6px">${semDadosMsg}</p></div>`;
+  const linhas = lista.map(t => `<li><span title="${esc(t.tema)}">${esc(t.tema)}</span><b>${t.rotMateria}${t.acerto != null ? ` · ${pct(t.acerto)}%` : ''}</b></li>`).join('');
+  return `<div class="card sd-chart-card sd-chart-temas"><b style="font-size:16px">Temas pra revisar</b><ol class="sd-temas-lista">${linhas}</ol></div>`;
+}
+function cardHistoricoSimulados(lista) {
+  if (!lista.length) return '<p class="nota" style="margin-top:10px">Nenhum simulado ainda.</p>';
+  const linhas = lista.map(s => {
+    const data = new Date(s.criado_em).toLocaleDateString('pt-BR', { day: '2-digit', month: '2-digit' });
+    return `<div class="sd-hist-row"><span>${esc(data)}</span><span>${s.certas}/${s.itens}</span><b>${sinal(convSimulado(s))}</b></div>`;
+  }).join('');
+  return `<div class="sd-hist-lista">${linhas}</div>`;
+}
 function renderDesempenho() {
   const el = $('v-desempenho');
   const S = HIST.simulados.slice(0, 8).reverse();
-  const conv = s => Math.round((s.certas - s.erradas) / s.itens * 120);
-  const titulo = S.length >= 2 ? `De ${sinal(conv(S[0]))} para ${sinal(conv(S[S.length - 1]))} pontos em ${S.length} simulados` : S.length === 1 ? `Primeiro simulado: ${sinal(conv(S[0]))} pontos em 120` : 'Faça seu primeiro simulado';
+  const titulo = S.length >= 2 ? `De ${sinal(convSimulado(S[0]))} para ${sinal(convSimulado(S[S.length - 1]))} pontos em ${S.length} simulados` : S.length === 1 ? `Primeiro simulado: ${sinal(convSimulado(S[0]))} pontos em 120` : 'Faça seu primeiro simulado';
   el.innerHTML = banda('desempenho') + `<div class="pag">
     ${performanceTabs('simulado')}
     <div class="sd-heading"><div><span class="eyebrow">DESEMPENHO · SIMULADO</span><h1 style="font-size:25px;margin-top:4px">Sua evolução na prova.</h1></div><div class="sd-actions"><button class="btn linha" id="sim-baixar">Baixar métricas</button><button class="btn perigo" id="reset-abrir" aria-expanded="false" aria-controls="reset-conf">Resetar desempenho</button></div></div>
@@ -2055,7 +2097,6 @@ function renderDesempenho() {
       <p class="nota" id="reset-msg" role="status"></p>
     </div>
     <div><h2 style="font-size:22px;line-height:1.2">${esc(titulo)}</h2></div>
-    <div class="sd-chart-toggle"><span class="seg" role="group" aria-label="Gráfico de desempenho"><button data-sd-chart-sim="periodo" aria-pressed="${SIMG.grafico === 'periodo'}">Por data</button><button data-sd-chart-sim="materia" aria-pressed="${SIMG.grafico === 'materia'}">Por matéria</button></span></div>
     <div id="simu-graf-wrap">${DES ? graficosSimuladoHtml() : '<p class="nota">Carregando…</p>'}</div>
   </div>`;
   carregarDetalhes();
@@ -2092,31 +2133,42 @@ function renderDesempenho() {
   };
 }
 const segBtnSim = (m, t) => `<button data-modo-sim="${m}" aria-pressed="${SIMG.modo === m}">${t}</button>`;
-// Dois gráficos no padrão da Stamina: progresso por dia (com seletor de período) e acertos/erros por matéria.
+const segProgModo = (m, t) => `<button data-sd-prog-modo="${m}" aria-pressed="${SIMG.modoProg === m}">${t}</button>`;
+// Progresso: por padrão o gráfico por período (semanas/meses/dias); "Histórico" troca pra lista dos
+// últimos simulados individuais. Sem nenhum simulado ainda, vira um atalho pra começar, em vez de um
+// gráfico vazio.
 function graficoProgressoSimulado() {
+  if (!HIST.simulados.length) {
+    return `<div class="card sd-chart-card sd-chart-periodo"><b style="font-size:16px">Seu progresso</b>
+      <p class="nota" style="margin-top:8px">Você ainda não fez nenhum simulado.</p>
+      <div class="acts" style="margin-top:10px"><a class="btn azul" href="#simulado">Fazer meu primeiro simulado</a><a class="btn cinza" href="#stamina">Ir pra Stamina</a></div></div>`;
+  }
+  const cabecalho = `<div style="display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap"><b style="font-size:16px">Seu progresso</b><span class="seg" role="group" aria-label="Ver como">${segProgModo('grafico', 'Gráfico')}${segProgModo('historico', 'Histórico')}</span></div>`;
+  if (SIMG.modoProg === 'historico') {
+    return `<div class="card sd-chart-card sd-chart-periodo">${cabecalho}${cardHistoricoSimulados(HIST.simulados.slice(0, 8))}</div>`;
+  }
   const Se = serieSimulado(SIMG.modo), ymax = Math.max(10, ...Se.map(x => x.n)), H = 58, h = v => (v / ymax * H).toFixed(1);
   const pc = x => x.n ? pct(x.c / x.n) + '%' : '';
   const cols = Se.map(x => `<div class="col" title="${esc(x.nome)}: ${x.n} resposta${x.n === 1 ? '' : 's'}${x.n ? `, ${x.c} certas e ${x.e} erradas` : ''}"><span>${x.n || ''}</span><span class="pilha">${x.c ? `<i class="c" style="height:${h(x.c)}px"></i>` : ''}${x.e ? `<i class="e" style="height:${h(x.e)}px"></i>` : ''}</span></div>`).join('');
-  return `<div class="card sd-chart-card sd-chart-periodo"><div style="display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap"><b style="font-size:16px">Seu progresso</b><span class="seg" role="group" aria-label="Período">${segBtnSim('semanas', 'Semanas')}${segBtnSim('meses', 'Meses')}${segBtnSim('dias', 'Dias')}</span></div>
-    <p class="leg2"><span><i style="background:var(--sc)"></i>certas</span><span><i style="background:var(--se)"></i>erradas</span></p>
+  return `<div class="card sd-chart-card sd-chart-periodo">${cabecalho}
+    <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;margin-top:4px"><p class="leg2" style="margin:0"><span><i style="background:var(--sc)"></i>certas</span><span><i style="background:var(--se)"></i>erradas</span></p><span class="seg" role="group" aria-label="Período">${segBtnSim('semanas', 'Semanas')}${segBtnSim('meses', 'Meses')}${segBtnSim('dias', 'Dias')}</span></div>
     <div class="cols-st" role="img" aria-label="${esc(Se.map(x => `${x.nome}: ${x.n} respostas, ${pc(x)} de acerto`).join('; '))}">${cols}</div>
     <div class="eixo-st" aria-hidden="true">${Se.map(x => `<span>${esc(x.rot)}</span>`).join('')}</div>
     <div class="eixo-st pc" aria-hidden="true">${Se.map(x => `<span>${x.n ? pc(x) : ''}</span>`).join('')}</div></div>`;
 }
-function graficoMateriasCE(porMateria) {
-  const ms = (porMateria || []).filter(m => m.tentativas > 0);
-  if (!ms.length) return '<div class="card sd-chart-card sd-chart-materia"><b style="font-size:16px">Acertos e erros por matéria</b><p class="nota" style="margin-top:6px">Faça simulados para ver aqui o que mais errou por matéria.</p></div>';
-  const maxM = Math.max(10, ...ms.map(m => m.tentativas)), h = v => (v / maxM * 58).toFixed(1);
-  const cols = ms.map(m => `<div class="col" title="${esc(m.curto || m.materia)}: ${m.tentativas} respostas, ${m.certas} certas e ${m.erradas} erradas"><span>${m.tentativas || ''}</span><span class="pilha">${m.certas ? `<i class="c" style="height:${h(m.certas)}px"></i>` : ''}${m.erradas ? `<i class="e" style="height:${h(m.erradas)}px"></i>` : ''}</span></div>`).join('');
-  return `<div class="card sd-chart-card sd-chart-materia"><b style="font-size:16px">Acertos e erros por matéria</b><p class="leg2"><span><i style="background:var(--sc)"></i>certas</span><span><i style="background:var(--se)"></i>erradas</span></p><div class="materias-chart-scroll"><div class="cols-st materias-chart" role="img" aria-label="${esc(ms.map(m => `${m.curto || m.materia}: ${m.certas} certas e ${m.erradas} erradas`).join('; '))}">${cols}</div><div class="eixo-st materias-eixo" aria-hidden="true">${ms.map(m => `<span title="${esc(m.curto || m.materia)}">${esc(m.curto || curto(m.slug))}</span>`).join('')}</div><div class="eixo-st pc materias-eixo" aria-hidden="true">${ms.map(m => `<span>${m.tentativas ? pct(m.certas / m.tentativas) + '%' : '–'}</span>`).join('')}</div></div></div>`;
-}
 function graficosSimuladoHtml() {
   if (!DES) return '<p class="nota">Carregando…</p>';
-  return `<div class="sd-charts" data-grafico="${SIMG.grafico}">${graficoProgressoSimulado()}${graficoMateriasCE(DES.por_materia)}</div>`;
+  const porMateria = (DES.por_materia || []).map(m => ({ ...m, acerto: m.tentativas ? m.certas / m.tentativas : null }));
+  const resumo = resumoForteFraco(porMateria);
+  const materiaCard = cardMateriaBarras(porMateria, 'Faça simulados ou pratique Certo/Errado pra ver aqui o que mais errou por matéria.');
+  const fracosFlat = (DES.temas || []).filter(t => t.tentativas > 0).slice(0, 6).map(t => ({ tema: t.tema, acerto: t.tentativas ? 1 - t.taxa_erro : null, rotMateria: esc(curto(t.slug) || t.materia) }));
+  const fracosCard = cardTemasFracos(fracosFlat, 'Responda mais Certo/Errado ou simulados pra aparecer aqui o que mais errou.');
+  return `${resumo}<div class="sd-chart-toggle"><span class="seg" role="group" aria-label="Gráfico de desempenho"><button data-sd-chart-sim="periodo" aria-pressed="${SIMG.grafico === 'periodo'}">Progresso</button><button data-sd-chart-sim="materia" aria-pressed="${SIMG.grafico === 'materia'}">Por matéria</button><button data-sd-chart-sim="temas" aria-pressed="${SIMG.grafico === 'temas'}">Temas fracos</button></span></div><div class="sd-charts" data-grafico="${SIMG.grafico}">${graficoProgressoSimulado()}${materiaCard}${fracosCard}</div>`;
 }
 $('v-desempenho').addEventListener('click', ev => {
   const chart = ev.target.closest('[data-sd-chart-sim]'); if (chart) { SIMG.grafico = chart.dataset.sdChartSim; const w = $('simu-graf-wrap'); if (w) w.innerHTML = graficosSimuladoHtml(); return; }
   const m = ev.target.closest('[data-modo-sim]'); if (m) { SIMG.modo = m.dataset.modoSim; const w = $('simu-graf-wrap'); if (w) w.innerHTML = graficosSimuladoHtml(); const n = document.querySelector('[data-modo-sim="' + SIMG.modo + '"]'); if (n) n.focus(); return; }
+  const pm = ev.target.closest('[data-sd-prog-modo]'); if (pm) { SIMG.modoProg = pm.dataset.sdProgModo; const w = $('simu-graf-wrap'); if (w) w.innerHTML = graficosSimuladoHtml(); return; }
 });
 async function carregarDetalhes() {
   const graficos = $('simu-graf-wrap'); if (!graficos) return;
@@ -2925,17 +2977,21 @@ function renderStDesempenho() {
     <div class="cols-st" role="img" aria-label="${esc(S.map(x => `${x.nome}: ${x.n} perguntas, ${pc(x)} de acerto`).join('; '))}">${cols}</div>
     <div class="eixo-st" aria-hidden="true">${S.map(x => `<span>${esc(x.rot)}</span>`).join('')}</div>
     <div class="eixo-st pc" aria-hidden="true">${S.map(x => `<span>${x.n ? pc(x) : ''}</span>`).join('')}</div></div>`;
-  // Matérias: barras empilhadas no mesmo padrão do gráfico por data.
-  const PM = porMateriaSt(), maxPM = Math.max(10, ...PM.map(m => m.tentativas)), hPM = v => (v / maxPM * 58).toFixed(1);
-  const siglaMateria = { portugues: 'Port.', transito: 'Trânsito', ferrovias: 'Ferrovias', hidrovias: 'Hidrovias', raciocinio: 'Racioc.', informatica: 'Inform.', fisica: 'Física', etica: 'Ética', geopolitica: 'Geopol.', ingles: 'Inglês', administrativo: 'Admin.', constitucional: 'Const.', penal: 'Penal', 'processo-penal': 'Proc. Penal', 'leg-especial': 'Leg. Esp.', 'direitos-humanos': 'Dir. Hum.' };
-  const colPM = PM.map(m => `<div class="col" title="${esc(curto(m.slug))}: ${m.tentativas} respostas, ${m.certas} certas e ${m.tentativas - m.certas} erradas"><span>${m.tentativas || ''}</span><span class="pilha">${m.certas ? `<i class="c" style="height:${hPM(m.certas)}px"></i>` : ''}${m.tentativas > m.certas ? `<i class="e" style="height:${hPM(m.tentativas - m.certas)}px"></i>` : ''}</span></div>`).join('');
-  const pmCard = `<div class="card sd-chart-card sd-chart-materia"><b style="font-size:16px">Acertos e erros por matéria</b><p class="leg2"><span><i style="background:var(--sc)"></i>certas</span><span><i style="background:var(--se)"></i>erradas</span></p><div class="materias-chart-scroll"><div class="cols-st materias-chart" role="img" aria-label="${esc(PM.map(m => `${curto(m.slug)}: ${m.certas} certas e ${m.tentativas - m.certas} erradas`).join('; '))}">${colPM}</div><div class="eixo-st materias-eixo" aria-hidden="true">${PM.map(m => `<span title="${esc(curto(m.slug))}">${esc(siglaMateria[m.slug] || curto(m.slug))}</span>`).join('')}</div><div class="eixo-st pc materias-eixo" aria-hidden="true">${PM.map(m => `<span>${m.tentativas ? pct(m.certas / m.tentativas) + '%' : '–'}</span>`).join('')}</div></div></div>`;
+  // Matérias: agora em barra horizontal ordenada da mais fraca pra mais forte (até 8), em vez de
+  // espremer as 18 em colunas verticais com rótulo quebrando em duas linhas.
+  const PM = porMateriaSt();
+  const resumo = resumoForteFraco(PM);
+  const pmCard = cardMateriaBarras(PM, 'Responda perguntas na Stamina pra ver aqui o que mais errou por matéria.');
+  const fracosFlat = Object.entries(fracosPorMateria()).flatMap(([slug, ts]) => ts.map(t => ({ tema: t.tema, acerto: t.acerto, peso: t.peso, rotMateria: esc(curto(slug)) })))
+    .sort((a, b) => b.peso - a.peso || (a.acerto ?? 1) - (b.acerto ?? 1)).slice(0, 6);
+  const fracosCard = cardTemasFracos(fracosFlat, 'Sem temas fracos por enquanto — vá bem que essa lista continua vazia!');
   el.innerHTML = bandaSt('stamina-desempenho') + `<div class="pag">
     ${performanceTabs('stamina')}
     <div class="sd-heading"><div><span class="eyebrow">DESEMPENHO · STAMINA</span><h1 style="font-size:25px;margin-top:4px">Sua rotina de estudos.</h1></div><div class="sd-actions"><button class="btn linha" id="sd-baixar">Baixar métricas</button></div></div>
     ${SD.msg ? `<p class="aviso ok" role="status">${esc(SD.msg)}</p>` : ''}
     <div><h2 style="font-size:22px;line-height:1.2">${esc(titulo)}</h2><p class="nota" style="margin-top:4px">${esc(comp)}</p></div>
-    ${kpis}<div class="sd-chart-toggle"><span class="seg" role="group" aria-label="Gráfico de desempenho"><button data-sd-chart="periodo" aria-pressed="${SD.grafico === 'periodo'}">Por data</button><button data-sd-chart="materia" aria-pressed="${SD.grafico === 'materia'}">Por matéria</button></span></div><div class="sd-charts" data-grafico="${SD.grafico}">${prog}${pmCard}</div>
+    ${resumo}
+    ${kpis}<div class="sd-chart-toggle"><span class="seg" role="group" aria-label="Gráfico de desempenho"><button data-sd-chart="periodo" aria-pressed="${SD.grafico === 'periodo'}">Progresso</button><button data-sd-chart="materia" aria-pressed="${SD.grafico === 'materia'}">Por matéria</button><button data-sd-chart="temas" aria-pressed="${SD.grafico === 'temas'}">Temas fracos</button></span></div><div class="sd-charts" data-grafico="${SD.grafico}">${prog}${pmCard}${fracosCard}</div>
   </div>`;
   SD.msg = '';
 }
