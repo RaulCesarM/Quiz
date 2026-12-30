@@ -245,6 +245,24 @@ A Stamina é treino, não simulado: a bateria pesa mais nos pontos fracos do que
 6. **Junte:** `python ferramentas/acrescentar.py novos/objetivas/<slug>.json` (recusa ids repetidos e mantém o formato do arquivo); isso cobre as perguntas novas. Para as remoções do passo 1 (ids em `votos.nao_curti`), edite `objetivas/<slug>.json` direto, tirando essas entradas da lista. Entregue `objetivas/<slug>.json` na pasta do usuário e diga quantas questões entraram por tema, quantas foram trocadas e por quê.
 7. **O usuário publica** com `git add .`, `git commit -m "..."` e `git push`; a publicação grava as questões novas no banco **e apaga do banco as que saíram do arquivo** (passo novo do `sincronizar.mjs`, só para a Stamina).
 
+## Mnemônicos: sempre pesquisar e gerar em par (2026-12-30)
+
+Antes de escrever QUALQUER pergunta nova (lote normal da Stamina ou qualquer outro pedido), pesquise na web se existe
+um mnemônico real e conhecido entre concurseiros pra aquele assunto específico (os clássicos de Direito Administrativo
+e Constitucional — LIMPE, SOCIDIVAPLU etc. — são só a ponta do iceberg; existem mnemônicos documentados pra praticamente
+toda matéria do edital, inclusive Trânsito, Penal, Processual Penal, Legislação Especial, Direitos Humanos, Português e
+Raciocínio). Só use um mnemônico confirmado em alguma fonte real (Estratégia Concursos, Gran Cursos, Direção Concursos,
+QConcursos etc.) — nunca invente um mnemônico que você não confirmou.
+
+- **Se existir mnemônico pro tema:** gere a pergunta **em par** — uma pergunta em cima do mnemônico (formato
+  preferencial: "O que significa o mnemônico X?" / "No mnemônico X, o que cada letra representa?", pedindo a expansão
+  certa) **e** uma pergunta comum sobre o mesmo conteúdo, sem citar nem depender do mnemônico (testando se o candidato
+  sabe o conteúdo de verdade, não só decorou a sigla). As duas entram no mesmo `tema`, com ids e `lote` normais.
+- **Se não existir mnemônico confirmado:** gere só a pergunta comum, como sempre — não force um mnemônico fraco ou
+  inventado só pra cumprir o par.
+- Isso vale daqui pra frente, pra qualquer lote novo, não só pro lote de mnemônicos já gerado em 2026-12-30 (ver
+  "Totais após esta sessão" mais abaixo pra números desse lote específico).
+
 ## Escala
 
 - **Lote 1 (2026-12-07):** 716 itens: 50 por matéria nas 14 matérias do edital (Trânsito com 66), incluindo os 12 exemplos originais. Trânsito só cobre o CTB; resoluções do Contran ainda não entraram.
