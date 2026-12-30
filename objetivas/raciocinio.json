@@ -3900,5 +3900,236 @@
       "dica": "Dispersão mede o quanto os valores se afastam uns dos outros (e da média) — é o complemento das medidas de tendência central (MÉ-ME-MO)."
     },
     "lote": 901
+  },
+  {
+    "id": "rac-0262",
+    "tema": "rlm-092",
+    "enunciado": "O mnemônico \"MA-NÉ\" ajuda a lembrar como negar uma proposição condicional \"se p, então q\" (p→q). Qual é a negação correta de \"Se chove, então a rua molha\"?",
+    "alternativas": [
+      "Chove e a rua não molha",
+      "Se não chove, então a rua não molha",
+      "Se a rua não molha, então não chove",
+      "Não chove ou a rua não molha"
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "A negação do condicional ~(p→q) é logicamente equivalente a p∧~q (mantém a primeira, troca o conectivo por \"e\", e nega a segunda) — daí o mnemônico MA-NÉ: MAntém a primeira, NÉga a segunda. A negação de \"Se chove, então a rua molha\" é, portanto, \"Chove e a rua não molha\". A pegadinha mais comum é tentar negar usando outro \"se...então\" (como \"Se não chove, então a rua não molha\"), o que está sempre errado: a negação de uma condicional nunca é outra condicional, é sempre uma conjunção.",
+      "exemplos": [
+        "Negação de \"Se estudo, então passo no concurso\": \"Estudo e não passo no concurso\".",
+        "\"Se a rua não molha, então não chove\" é a contrapositiva do condicional original (logicamente equivalente a ele, e não sua negação)."
+      ],
+      "dica": "A condicional só é falsa quando o antecedente é verdadeiro e o consequente é falso — por isso a negação afirma exatamente essa situação: antecedente verdadeiro (mantém) e consequente falso (nega)."
+    },
+    "lote": 902
+  },
+  {
+    "id": "rac-0263",
+    "tema": "rlm-092",
+    "enunciado": "O mnemônico \"NEGA TUDO E TROCA O SINAL\" resume as leis de De Morgan para a negação da conjunção e da disjunção. Qual é a negação correta de \"Pedro é policial e Maria é médica\"?",
+    "alternativas": [
+      "Pedro não é policial e Maria não é médica",
+      "Pedro não é policial ou Maria não é médica",
+      "Pedro é policial ou Maria é médica",
+      "Pedro não é policial e Maria é médica"
+    ],
+    "gabarito": "B",
+    "explicacao": {
+      "texto": "As leis de De Morgan estabelecem que a negação de uma conjunção \"p e q\" (~(p∧q)) é equivalente a \"~p ou ~q\" (nega-se cada proposição e troca-se o conectivo \"e\" por \"ou\"); e a negação de uma disjunção \"p ou q\" (~(p∨q)) é equivalente a \"~p e ~q\" (nega-se cada proposição e troca-se o conectivo \"ou\" por \"e\"). O mnemônico \"nega tudo e troca o sinal\" resume essa dupla operação. Assim, a negação de \"Pedro é policial e Maria é médica\" é \"Pedro não é policial ou Maria não é médica\".",
+      "exemplos": [
+        "Negação de \"Choveu ou o trânsito ficou lento\": \"Não choveu e o trânsito não ficou lento\" (ou→e).",
+        "Erro comum: negar apenas as partes sem trocar o conectivo, resultando em \"Pedro não é policial e Maria não é médica\" — isso mantém o 'e', mas a negação de uma conjunção exige trocar para 'ou'."
+      ],
+      "dica": "De Morgan sempre faz as duas coisas ao mesmo tempo: nega cada proposição individualmente E troca o conectivo (e↔ou) — esquecer de trocar o conectivo é o erro mais cobrado em prova."
+    },
+    "lote": 902
+  },
+  {
+    "id": "rac-0264",
+    "tema": "rlm-091",
+    "enunciado": "Das frases abaixo, qual delas é uma proposição lógica (sentença declarativa que pode ser julgada verdadeira ou falsa)?",
+    "alternativas": [
+      "Que belo dia!",
+      "Feche a porta, por favor",
+      "Brasília é a capital do Brasil",
+      "x + 2 = 5"
+    ],
+    "gabarito": "C",
+    "explicacao": {
+      "texto": "Uma proposição é toda sentença declarativa que pode ser julgada verdadeira ou falsa, mas nunca as duas coisas ao mesmo tempo. \"Brasília é a capital do Brasil\" é uma proposição (verdadeira). Frases exclamativas (\"Que belo dia!\"), imperativas (\"Feche a porta\") e sentenças abertas com variável não definida (\"x + 2 = 5\", sem saber o valor de x) não são proposições, pois não têm valor lógico definido isoladamente.",
+      "exemplos": [
+        "\"O Brasil fica na América do Sul\" é proposição (verdadeira).",
+        "\"Quantos anos você tem?\" não é proposição, pois é uma pergunta, sem valor de verdade."
+      ],
+      "dica": "Para testar se uma frase é proposição, pergunte: dá para dizer que ela é verdadeira ou falsa, sem ambiguidade? Perguntas, ordens, exclamações e sentenças com variável livre não passam nesse teste."
+    },
+    "lote": 902
+  },
+  {
+    "id": "rac-0265",
+    "tema": "rlm-093",
+    "enunciado": "A proposição composta \"Pedro é policial e Maria é médica\" (conjunção) é verdadeira em qual situação?",
+    "alternativas": [
+      "Quando pelo menos uma das duas afirmações é verdadeira",
+      "Quando as duas afirmações são falsas",
+      "Sempre, independentemente do valor das afirmações",
+      "Somente quando as duas afirmações (Pedro é policial, Maria é médica) são verdadeiras ao mesmo tempo"
+    ],
+    "gabarito": "D",
+    "explicacao": {
+      "texto": "A conjunção (conectivo \"e\", símbolo ∧) é verdadeira somente quando ambas as proposições que a compõem são verdadeiras simultaneamente; em qualquer outro caso, é falsa. Basta que uma das proposições seja falsa para que toda a conjunção seja falsa — por isso se diz que a conjunção é \"exigente\".",
+      "exemplos": [
+        "\"Pedro é policial e Maria é médica\" só é verdadeira se Pedro for de fato policial e Maria for de fato médica.",
+        "Se Pedro não for policial (mesmo que Maria seja médica), a conjunção inteira é falsa."
+      ],
+      "dica": "Pense na conjunção como uma corrente: se um elo quebra (uma parte é falsa), a corrente toda quebra (a conjunção é falsa)."
+    },
+    "lote": 902
+  },
+  {
+    "id": "rac-0266",
+    "tema": "rlm-094",
+    "enunciado": "A proposição composta \"Carlos fala inglês ou espanhol\" (disjunção inclusiva) é falsa em qual situação?",
+    "alternativas": [
+      "Somente quando Carlos não fala nem inglês nem espanhol",
+      "Quando Carlos fala apenas um dos dois idiomas",
+      "Quando Carlos fala os dois idiomas",
+      "Sempre, pois a disjunção inclusiva é sempre falsa"
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "A disjunção inclusiva (conectivo \"ou\", símbolo ∨) é verdadeira sempre que pelo menos uma das proposições for verdadeira, sendo falsa apenas quando ambas as proposições forem falsas. Diferente do uso comum da palavra \"ou\" no dia a dia, a disjunção inclusiva admite que as duas partes sejam verdadeiras ao mesmo tempo e ainda assim a proposição composta é verdadeira.",
+      "exemplos": [
+        "\"Carlos fala inglês ou espanhol\" é verdadeira se ele falar apenas inglês, apenas espanhol, ou os dois.",
+        "Só seria falsa se Carlos não falasse nenhum dos dois idiomas."
+      ],
+      "dica": "A disjunção inclusiva é \"tolerante\": só é falsa no pior cenário possível, quando nada do que foi dito é verdade."
+    },
+    "lote": 902
+  },
+  {
+    "id": "rac-0267",
+    "tema": "rlm-095",
+    "enunciado": "A disjunção exclusiva (\"ou...ou\"), como em \"Ou o réu é condenado, ou é absolvido\", é verdadeira em qual situação?",
+    "alternativas": [
+      "Quando as duas proposições são verdadeiras ao mesmo tempo",
+      "Quando exatamente uma das duas proposições é verdadeira, nunca as duas ao mesmo tempo",
+      "Quando pelo menos uma das proposições é verdadeira, podendo ser as duas",
+      "Quando as duas proposições são falsas"
+    ],
+    "gabarito": "B",
+    "explicacao": {
+      "texto": "A disjunção exclusiva (\"ou...ou\") é verdadeira quando exatamente uma das proposições é verdadeira, nunca as duas ao mesmo tempo e nunca nenhuma delas. Essa é a principal diferença em relação à disjunção inclusiva comum: na exclusiva, o caso em que as duas proposições são verdadeiras torna a composta falsa, pois ela proíbe que ambas as alternativas ocorram simultaneamente.",
+      "exemplos": [
+        "\"Ou o réu é condenado, ou é absolvido\": as duas situações não podem ocorrer ao mesmo tempo, exatamente uma delas deve se verificar.",
+        "Se o réu fosse, ao mesmo tempo, condenado e absolvido (hipoteticamente), a disjunção exclusiva seria falsa, embora a inclusiva fosse verdadeira."
+      ],
+      "dica": "\"Ou...ou\" (repetindo a palavra) costuma indicar a disjunção exclusiva nas provas; \"ou\" isolado entre duas proposições costuma indicar a disjunção inclusiva comum."
+    },
+    "lote": 902
+  },
+  {
+    "id": "rac-0268",
+    "tema": "rlm-096",
+    "enunciado": "A proposição condicional \"Se p, então q\" (p→q) só é falsa em qual situação?",
+    "alternativas": [
+      "Quando o antecedente p é falso e o consequente q é verdadeiro",
+      "Quando tanto p quanto q são falsos",
+      "Quando o antecedente p é verdadeiro e o consequente q é falso",
+      "Quando tanto p quanto q são verdadeiros"
+    ],
+    "gabarito": "C",
+    "explicacao": {
+      "texto": "O condicional \"se p, então q\" só é falso em uma única situação: quando o antecedente p é verdadeiro e o consequente q é falso; em todos os outros três casos (incluindo quando o antecedente é falso), a condicional é considerada verdadeira, numa propriedade chamada de \"verdade vácua\".",
+      "exemplos": [
+        "\"Se 2+2=5, então Brasília é a capital do Brasil\" é uma condicional verdadeira, mesmo soando estranho, porque o antecedente (2+2=5) é falso.",
+        "\"Se estudo, então passo\" só é falsa se a pessoa estudar e mesmo assim não passar."
+      ],
+      "dica": "Decore só o caso em que a condicional é falsa (antecedente V, consequente F) — todos os outros três casos são automaticamente verdadeiros, inclusive quando o antecedente é falso."
+    },
+    "lote": 902
+  },
+  {
+    "id": "rac-0269",
+    "tema": "rlm-097",
+    "enunciado": "O bicondicional \"p se e somente se q\" (p↔q), como em \"Um número é par se e somente se é divisível por 2\", é verdadeiro em qual situação?",
+    "alternativas": [
+      "Quando apenas p é verdadeira",
+      "Quando apenas q é verdadeira",
+      "Quando p e q têm valores lógicos diferentes",
+      "Quando p e q têm o mesmo valor lógico (ambas verdadeiras ou ambas falsas)"
+    ],
+    "gabarito": "D",
+    "explicacao": {
+      "texto": "O bicondicional é verdadeiro exatamente quando p e q possuem o mesmo valor lógico, isto é, quando ambas são verdadeiras ou ambas são falsas; é falso quando os valores de p e q diferem. Pode ser entendido como a conjunção das duas condicionais p→q e q→p.",
+      "exemplos": [
+        "\"Um número é par se e somente se é divisível por 2\" é verdadeira nos dois sentidos: se é par, é divisível por 2, e se é divisível por 2, é par.",
+        "Expressões como \"é condição necessária e suficiente para\" costumam indicar o bicondicional em provas."
+      ],
+      "dica": "Pense no bicondicional como duas condicionais \"andando juntas\" (p→q e q→p) — se uma falhar, o bicondicional inteiro é falso."
+    },
+    "lote": 902
+  },
+  {
+    "id": "rac-0270",
+    "tema": "rlm-098",
+    "enunciado": "A proposição \"p ou não p\" (p∨~p) é sempre verdadeira, qualquer que seja o valor lógico de p. Como se classifica essa proposição composta?",
+    "alternativas": [
+      "Tautologia",
+      "Contradição",
+      "Contingência",
+      "Proposição simples"
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "Uma tautologia é uma proposição composta cujo valor lógico é sempre verdadeiro, para todas as combinações possíveis dos valores das proposições simples que a compõem. \"p ou não p\" é o exemplo clássico de tautologia, pois ou p é verdadeira, ou sua negação é — nunca as duas são falsas ao mesmo tempo. Já uma contradição é sempre falsa (como \"p e não p\"), e uma contingência não é nem sempre verdadeira nem sempre falsa, dependendo dos valores específicos das proposições simples.",
+      "exemplos": [
+        "\"p e não p\" (p∧~p) é uma contradição: nunca pode ser verdadeira.",
+        "A conjunção comum p∧q é uma contingência: seu valor depende dos valores específicos de p e q."
+      ],
+      "dica": "A negação de uma tautologia é sempre uma contradição, e vice-versa — útil para resolver questões que pedem a negação de uma fórmula sempre verdadeira."
+    },
+    "lote": 902
+  },
+  {
+    "id": "rac-0271",
+    "tema": "rlm-099",
+    "enunciado": "Qual proposição é logicamente equivalente ao condicional \"p→q\" (se p, então q), sendo muito útil para transformar \"se...então\" em \"ou\"?",
+    "alternativas": [
+      "p∧q (p e q)",
+      "~p∨q (não p, ou q)",
+      "~p∧~q (não p e não q)",
+      "p∨q (p ou q)"
+    ],
+    "gabarito": "B",
+    "explicacao": {
+      "texto": "Entre as principais equivalências lógicas cobradas em concurso está a equivalência do condicional com a disjunção: p→q ≡ ~p∨q. Também valem a equivalência entre o condicional e sua contrapositiva (p→q ≡ ~q→~p), a dupla negação (~(~p)≡p), e as leis de De Morgan.",
+      "exemplos": [
+        "\"Se chove, então levo guarda-chuva\" equivale a \"Não chove ou levo guarda-chuva\".",
+        "\"Se estudo, então passo\" é equivalente à sua contrapositiva \"Se não passo, então não estudei\", mas NÃO equivalente à recíproca \"Se passo, então estudei\"."
+      ],
+      "dica": "Para transformar qualquer condicional em uma disjunção equivalente, basta negar o antecedente e manter o consequente, ligando os dois por 'ou'."
+    },
+    "lote": 902
+  },
+  {
+    "id": "rac-0272",
+    "tema": "rlm-100",
+    "enunciado": "Um argumento composto pelas premissas \"Se p, então q\" e \"p\" permite concluir validamente \"q\". Como se chama essa forma de argumento válido?",
+    "alternativas": [
+      "Modus tollens",
+      "Falácia da afirmação do consequente",
+      "Modus ponens",
+      "Falácia da negação do antecedente"
+    ],
+    "gabarito": "C",
+    "explicacao": {
+      "texto": "O modus ponens é uma forma de argumento válida: de \"p→q\" e \"p\", conclui-se \"q\". Outra forma válida e muito cobrada é o modus tollens: de \"p→q\" e \"~q\", conclui-se \"~p\". Um argumento é válido quando, sempre que todas as premissas são verdadeiras, a conclusão também é necessariamente verdadeira, testável verificando se (P1∧P2∧...∧Pn)→C é uma tautologia.",
+      "exemplos": [
+        "Modus ponens: \"Se chove, a rua molha\" + \"Chove\" → \"A rua molha\".",
+        "Modus tollens: \"Se chove, a rua molha\" + \"A rua não molha\" → \"Não chove\"."
+      ],
+      "dica": "Concluir a partir da negação do antecedente ou da afirmação do consequente são falácias (não garantem validade) — só modus ponens e modus tollens são formas válidas clássicas."
+    },
+    "lote": 902
   }
 ]
