@@ -24,6 +24,7 @@
         <a href="#stamina" data-v="stamina"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M13 2 4 14h7l-1 8 9-12h-7l1-8z"/></svg>Stamina</a>
         <a href="#stamina-desempenho" data-v="desempenho"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3v18h18"/><path d="m7 14 4-4 3 3 6-7"/></svg>Desempenho</a>
         <a href="#simulado" data-v="simulado"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 4h6v3H9z"/><path d="M9 5H6v16h12V5h-3"/><path d="m9 14 2 2 4-4"/></svg>Simulado</a>
+        <a href="#rotina" data-v="rotina"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg>Rotina</a>
       </div>
     </nav>
   </header>
@@ -32,6 +33,7 @@
   <section id="v-stamina" class="view" aria-label="Stamina diária" hidden></section>
   <section id="v-stamina-desempenho" class="view" aria-label="Desempenho da Stamina" hidden></section>
   <section id="v-simulado" class="view" aria-label="Simulado" hidden></section>
+  <section id="v-rotina" class="view" aria-label="Rotina de estudo" hidden></section>
   <section id="v-prova" class="view" aria-label="Simulado em andamento" hidden></section>
   <section id="v-resultado" class="view" aria-label="Resultado do simulado" hidden></section>
   <section id="v-desempenho" class="view" aria-label="Desempenho" hidden></section>
@@ -69,7 +71,7 @@ const ICO = {
 /* ============ A prova da PRF (edital de 2021, Cebraspe) ============ */
 // Ordem das matérias no caderno e itens de cada uma numa prova completa (contagem de cursinhos; o edital não fixa).
 const ORDEM = ['portugues', 'raciocinio', 'informatica', 'fisica', 'etica', 'geopolitica', 'historia', 'ingles', 'espanhol', 'transito', 'ferrovias', 'hidrovias', 'administrativo', 'constitucional', 'penal', 'processo-penal', 'leg-especial', 'direitos-humanos'];
-const PESOS = { portugues: 18, raciocinio: 6, informatica: 7, fisica: 5, etica: 6, geopolitica: 5, historia: 5, ingles: 8, transito: 30, ferrovias: 5, hidrovias: 5, administrativo: 7, constitucional: 7, penal: 5, 'processo-penal': 5, 'leg-especial': 6, 'direitos-humanos': 5 }; // ferrovias/hidrovias: peso provisório (5) — ainda não há edital oficial com o SNT ferroviário/aquaviário publicado; ajustar quando sair.
+const PESOS = { portugues: 18, raciocinio: 6, informatica: 7, fisica: 5, etica: 6, geopolitica: 5, historia: 5, ingles: 8, espanhol: 8, transito: 30, ferrovias: 5, hidrovias: 5, administrativo: 7, constitucional: 7, penal: 5, 'processo-penal': 5, 'leg-especial': 6, 'direitos-humanos': 5 }; // ferrovias/hidrovias: peso provisório (5) — ainda não há edital oficial com o SNT ferroviário/aquaviário publicado; ajustar quando sair. espanhol: peso espelhado do inglês (na prova real só UMA língua cai, a que o candidato escolher) — aqui conta pra Rotina porque o usuário ainda está estudando as duas.
 const BLOCO_DE = { portugues: 'I', raciocinio: 'I', informatica: 'I', fisica: 'I', etica: 'I', geopolitica: 'I', historia: 'I', ingles: 'I', espanhol: 'I', transito: 'II', ferrovias: 'II', hidrovias: 'II', administrativo: 'III', constitucional: 'III', penal: 'III', 'processo-penal': 'III', 'leg-especial': 'III', 'direitos-humanos': 'III' };
 const CURTO = { portugues: 'Português', raciocinio: 'Raciocínio', informatica: 'Informática', fisica: 'Física', etica: 'Ética', geopolitica: 'Geopolítica', historia: 'História', ingles: 'Inglês', espanhol: 'Espanhol', transito: 'Trânsito', ferrovias: 'Ferrovias', hidrovias: 'Hidrovias', administrativo: 'Administrativo', constitucional: 'Constitucional', penal: 'Penal', 'processo-penal': 'Processo Penal', 'leg-especial': 'Leg. Especial', 'direitos-humanos': 'Dir. Humanos' };
 // Mínimos do edital de 2021 e metas de folga (85 no total, cerca de 71% líquido em cada bloco).
@@ -88,6 +90,51 @@ const NIVEIS = [
 const BASE_FATOR = 2.5;      // base do nível: os últimos (2,5 × peso) itens de simulado de cada matéria; 300 no total
 const MIN_MAT = 5;           // itens mínimos de uma matéria para entrar na projeção
 const META_STAMINA = 10;     // perguntas por dia
+const ROTINA_MIN_DIA = 10;   // perguntas mínimas da matéria do dia pra contar o selo verde da Rotina
+// Temas mais cobrados dentro de cada matéria, por incidência real em provas anteriores da Cebraspe (PRF/2018,
+// contagem de questões) + consenso de cursinhos sobre PRF/2021 (reta final) — pesquisado em 2026-12-30.
+// Só informativo (mostra foco de estudo); não existe contagem oficial nova equivalente para história/ferrovias/hidrovias
+// (matérias fora do edital oficial encontrado na pesquisa — por isso ficam sem lista aqui).
+const ROTINA_TEMAS = {
+  portugues: ['Interpretação de texto', 'Reescrita/substituição de palavras ou trechos', 'Pontuação (vírgula)', 'Crase', 'Conjunções e orações coordenadas/subordinadas'],
+  raciocinio: ['Sequências numéricas e projeções bidimensionais', 'Raciocínio lógico (proposições e argumentação)', 'Funções, conjuntos e progressões', 'Probabilidade básica'],
+  informatica: ['Internet', 'Segurança da informação', 'Intranet, navegadores e buscadores', 'Windows (conceitos e atalhos)'],
+  fisica: ['Balística e cinemática', 'Movimento circular', 'Colisões e conservação de energia'],
+  etica: ['Decreto 1.171/1994 — Código de Ética do Servidor Público Civil'],
+  geopolitica: ['Geopolítica brasileira', 'Globalização e temas internacionais'],
+  ingles: ['Interpretação de texto', 'Vocabulário básico', 'Tempos verbais e conectores'],
+  espanhol: ['Interpretação de texto', 'Vocabulário básico', 'Tempos verbais e conectores'],
+  transito: ['Resoluções do CONTRAN (14/98, 432/13, 552/08, 619/16, 789/20, 803/20)', 'Infrações administrativas e penalidades', 'Sistema Nacional de Trânsito', 'Normas gerais de circulação e conduta', 'Crimes de trânsito'],
+  administrativo: ['Licitações', 'Poder de polícia', 'Atos administrativos (atributos/requisitos)', 'Administração indireta', 'Agentes públicos / legislação da carreira PRF'],
+  constitucional: ['Art. 5º — direitos e deveres individuais e coletivos', 'Art. 144 — segurança pública', 'Nacionalidade e direitos políticos', 'Bens e competências da União (arts. 20–24)'],
+  penal: ['Crimes contra a Administração Pública', 'Crimes contra o patrimônio (roubo/furto)', 'Crimes contra a pessoa (vida)', 'Princípios (legalidade/anterioridade) e fato típico'],
+  'processo-penal': ['Prisão em flagrante', 'Busca e apreensão', 'Provas (corpo de delito, cadeia de custódia, perícia)', 'Inquérito policial e ação penal'],
+  'leg-especial': ['Lei de Drogas (11.343/06)', 'Estatuto do Desarmamento (10.826/03)', 'Abuso de Autoridade (13.869/19)', 'ECA (8.069/90)', 'Crimes Hediondos (8.072/90)', 'Identificação Criminal (12.037/09)'],
+  'direitos-humanos': ['Fontes, classificação e princípios do DIDH', 'Declaração Universal dos Direitos Humanos', 'Convenção Americana de Direitos Humanos', 'Interseção com a Constituição Federal'],
+};
+// Gera o ciclo de rotação por peso (algoritmo de round-robin ponderado suave, tipo nginx SWRR): cada matéria aparece
+// no ciclo na proporção do seu peso no edital (PESOS), sem nenhuma escolha do usuário. É puramente determinístico —
+// sempre gera o mesmo ciclo pra um mesmo PESOS, então a matéria de qualquer dia (passado, hoje ou futuro) é sempre a mesma.
+function gerarCicloRotina() {
+  const itens = ORDEM.filter(m => PESOS[m] != null).map(m => ({ slug: m, peso: PESOS[m], atual: 0 }));
+  const total = itens.reduce((n, it) => n + it.peso, 0);
+  const ciclo = [];
+  for (let i = 0; i < total; i++) {
+    itens.forEach(it => { it.atual += it.peso; });
+    let escolhido = itens[0];
+    itens.forEach(it => { if (it.atual > escolhido.atual) escolhido = it; });
+    ciclo.push(escolhido.slug);
+    escolhido.atual -= total;
+  }
+  return ciclo;
+}
+const ROTINA_CICLO = gerarCicloRotina();
+const ROTINA_EPOCA = Date.UTC(2025, 0, 1); // âncora fixa só pra contar dias; não precisa ser nenhuma data especial
+function materiaDoDia(diaStr) {
+  const dias = Math.round((new Date(diaStr + 'T00:00:00Z').getTime() - ROTINA_EPOCA) / 86400000);
+  const n = ROTINA_CICLO.length, idx = ((dias % n) + n) % n;
+  return ROTINA_CICLO[idx];
+}
 const MIN_POR_ITEM = 2.25;   // 4h30 para 120 itens
 const POR_MATERIA = 20, MAX_ERROS = 30, FRACAO_TEXTO = 0.72; // Português: ~13 de 18 itens vêm de textos, como em 2021
 const REGRA = { dificeis_e_erradas: 0.4, faceis: 0.1, padrao_da_banca: 0.5, observacao: 'Temas com erro ou voto difícil recebem 40% das questões novas; temas votados fácil, 10%; os outros 50% seguem a incidência da banca no edital, priorizando temas ainda não cobertos. Questões novas nunca apagam as existentes.' };
@@ -216,7 +263,14 @@ const local = {
     const pool = this.rodadaObj.pool;
     // Dias antigos guardavam só a contagem: o acerto deles fica desconhecido (c = null).
     const dias = Object.entries(this.HOD).map(([dia, v]) => typeof v === 'number' ? { dia, n: v, c: null } : { dia, n: v.n, c: v.c }).sort((a, b) => a.dia < b.dia ? -1 : 1);
-    return { total: pool.length, itens: pool.slice(offset, offset + limite), temas, dias };
+    // Mesma ideia, mas por matéria também (pra tela de Rotina saber se bateu 90% na matéria do dia).
+    const diasMateria = [];
+    for (const [dia, v] of Object.entries(this.HOD)) {
+      const m = typeof v === 'number' ? { portugues: { n: v, c: null } } : (v.m || {});
+      for (const [materia, pm] of Object.entries(m)) diasMateria.push({ materia, dia, n: pm.n, c: pm.c });
+    }
+    diasMateria.sort((a, b) => a.dia < b.dia ? -1 : 1);
+    return { total: pool.length, itens: pool.slice(offset, offset + limite), temas, dias, diasMateria };
   },
   async responderObj(q, resposta) {
     const ok = resposta === q.gabarito, h = this.HO[q.id] || {}, d = diaLocal(new Date());
@@ -335,7 +389,8 @@ const banco = {
 };
 
 let dados = local, MODO = 'navegador', MATERIAS = [];
-let HIST = { simulados: [], itens: [] }, ROAD = null, OBJ = { temas: [], dias: [] };
+let HIST = { simulados: [], itens: [] }, ROAD = null, OBJ = { temas: [], dias: [], diasMateria: [] };
+let ROT_VISTA = null, ROT_DIA_SEL = null; // Rotina agora é 100% automática (materiaDoDia); nada aqui é dado do usuário, só estado de navegação do calendário
 let TOPICOS = {};
 const PR_KEY = 'simulado-prf-prova-v1', RES_KEY = 'simulado-prf-resultado-v1';
 let PR = ler(PR_KEY, null), RES = ler(RES_KEY, null);
@@ -402,7 +457,7 @@ const PENDENTES = new Set();
 function enviar(prom) { PENDENTES.add(prom); prom.finally(() => PENDENTES.delete(prom)).catch(() => {}); return prom; }
 async function atualizarObj() {
   await Promise.allSettled([...PENDENTES]);
-  try { const r = await dados.objetivas({ materia: 'todas', tema: 'todos', seed: 'resumo', offset: 0, limite: 1 }); OBJ = { temas: r.temas || [], dias: r.dias || [] }; } catch (e) {}
+  try { const r = await dados.objetivas({ materia: 'todas', tema: 'todos', seed: 'resumo', offset: 0, limite: 1 }); OBJ = { temas: r.temas || [], dias: r.dias || [], diasMateria: r.diasMateria || [] }; } catch (e) {}
 }
 async function atualizarTopicos() {
   try {
@@ -472,9 +527,79 @@ function renderInicio() {
       <p class="desc">Certo ou Errado por bloco e matéria. Erro anula acerto; daqui sai seu nível.</p>
       <span class="pe"><span>${siPe}</span><span class="btn azul">${PR ? 'Continuar' : 'Abrir'}</span></span>
     </a>
+    <a class="card modo" href="#rotina">
+      <span class="cab"><span class="ic"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg></span><span class="nome">Rotina</span></span>
+      <p class="desc">A matéria do dia é escolhida sozinha pelo peso dela no edital. Bata 90% na Stamina pra deixar o dia verde.</p>
+      <span class="pe"><span>${(() => { const m = materiaDoDia(hojeStr()); const st = statusRotinaDia(hojeStr(), m); return `Hoje: ${esc(curto(m))}${st && st.meta ? ' · meta batida' : ''}`; })()}</span><span class="btn cinza">Abrir</span></span>
+    </a>
     <p class="nota">${MODO === 'banco' ? 'Conectado ao banco: suas respostas valem em qualquer aparelho.' : 'Sem banco: usando os arquivos do site, com o histórico guardado neste navegador.'}</p>
   </div>`;
 }
+
+/* ============ Rotina: calendário automático por peso do edital ============ */
+function statusRotinaDia(dia, materia) {
+  if (!materia) return null;
+  const e = (OBJ.diasMateria || []).find(d => d.dia === dia && d.materia === materia);
+  const n = e ? e.n : 0, c = e ? (e.c || 0) : 0;
+  return { n, c, pct: n ? c / n : 0, meta: n >= ROTINA_MIN_DIA && (n ? c / n : 0) >= 0.9 };
+}
+function comecarSessaoRotina(materia) {
+  ST.materia = materia; ST.tema = 'todos'; ST.iniciado = false;
+  irPara('stamina');
+}
+function renderRotina() {
+  const el = $('v-rotina'), hoje = new Date(), hojeStrV = diaLocal(hoje);
+  if (!ROT_VISTA) ROT_VISTA = { ano: hoje.getFullYear(), mes: hoje.getMonth() };
+  if (!ROT_DIA_SEL) ROT_DIA_SEL = hojeStrV;
+  const { ano, mes } = ROT_VISTA;
+  const nomeMes = new Date(ano, mes, 1).toLocaleDateString('pt-BR', { month: 'long', year: 'numeric' });
+  const primeiroDow = new Date(ano, mes, 1).getDay();
+  const totalDias = new Date(ano, mes + 1, 0).getDate();
+  let celulas = '';
+  for (let i = 0; i < primeiroDow; i++) celulas += '<i class="rot-vazia"></i>';
+  for (let d = 1; d <= totalDias; d++) {
+    const diaStr = `${ano}-${pad(mes + 1)}-${pad(d)}`;
+    const materiaDia = materiaDoDia(diaStr);
+    const st = statusRotinaDia(diaStr, materiaDia);
+    const estado = !st || !st.n ? 'vazio' : (st.meta ? 'ok' : 'parcial');
+    celulas += `<button type="button" class="rot-dia ${estado}${diaStr === hojeStrV ? ' hoje' : ''}${diaStr === ROT_DIA_SEL ? ' selecionado' : ''}" data-rot-dia="${diaStr}"><b>${d}</b><small>${esc(curto(materiaDia))}</small></button>`;
+  }
+  const semanaCab = ['D', 'S', 'T', 'Q', 'Q', 'S', 'S'].map(l => `<span>${l}</span>`).join('');
+  const diaSelNoMes = ROT_DIA_SEL.slice(0, 7) === `${ano}-${pad(mes + 1)}`;
+  let painel = '';
+  if (diaSelNoMes) {
+    const materiaSel = materiaDoDia(ROT_DIA_SEL), st = statusRotinaDia(ROT_DIA_SEL, materiaSel);
+    const dataFmt = new Date(ROT_DIA_SEL + 'T00:00:00').toLocaleDateString('pt-BR', { weekday: 'long', day: 'numeric', month: 'long' });
+    const temas = ROTINA_TEMAS[materiaSel] || [];
+    const ehHoje = ROT_DIA_SEL === hojeStrV;
+    painel = `<div class="card rot-editor">
+      <b style="text-transform:capitalize">${esc(dataFmt)}</b>
+      <span class="pill-materia">${esc(curto(materiaSel))} · peso ${PESOS[materiaSel]} na prova</span>
+      <p class="nota">${st.n ? `${st.c} de ${st.n} na Stamina nesse dia${st.meta ? ' · meta de 90% batida' : (st.n < ROTINA_MIN_DIA ? ` · faltam ${ROTINA_MIN_DIA - st.n} perguntas pra valer` : ' · ainda não chegou em 90%')}` : 'Sem respostas da Stamina ainda nesse dia.'}</p>
+      ${temas.length ? `<div><span class="nota">Temas mais cobrados dessa matéria:</span><ol class="rot-temas">${temas.map(t => `<li>${esc(t)}</li>`).join('')}</ol></div>` : ''}
+      ${ehHoje ? `<button type="button" class="btn azul largo" data-rot-comecar="${esc(materiaSel)}">Começar sessão de hoje na Stamina</button>` : ''}
+    </div>`;
+  }
+  el.innerHTML = `<div class="pag">
+    <div class="topo"><span class="marca">ROTINA</span><span class="nota">Matéria do dia automática</span></div>
+    <h1 style="font-size:24px">Sua rotina de estudo</h1>
+    <p class="nota">A matéria de cada dia é escolhida sozinha, na proporção do peso dela no edital da PRF — sem escolha manual. O dia fica verde quando você responde pelo menos ${ROTINA_MIN_DIA} perguntas da Stamina dessa matéria com 90% de acerto.</p>
+    <div class="card rot-cal">
+      <div class="rot-cal-head"><button type="button" class="btn cinza" data-rot-mes="-1" aria-label="Mês anterior">‹</button><b style="text-transform:capitalize">${esc(nomeMes)}</b><button type="button" class="btn cinza" data-rot-mes="1" aria-label="Próximo mês">›</button></div>
+      <div class="rot-semana-cab">${semanaCab}</div>
+      <div class="rot-grade">${celulas}</div>
+    </div>
+    ${painel}
+  </div>`;
+}
+$('v-rotina').addEventListener('click', ev => {
+  const dia = ev.target.closest('[data-rot-dia]');
+  if (dia) { ROT_DIA_SEL = dia.dataset.rotDia; renderRotina(); return; }
+  const mesBtn = ev.target.closest('[data-rot-mes]');
+  if (mesBtn) { const delta = Number(mesBtn.dataset.rotMes); let { ano, mes } = ROT_VISTA; mes += delta; if (mes < 0) { mes = 11; ano--; } else if (mes > 11) { mes = 0; ano++; } ROT_VISTA = { ano, mes }; renderRotina(); return; }
+  const comecar = ev.target.closest('[data-rot-comecar]');
+  if (comecar) { comecarSessaoRotina(comecar.dataset.rotComecar); return; }
+});
 
 /* ============ Simulado: Resolver ============ */
 const SV = { abertos: new Set(['I', 'II', 'III']), msg: '' };
@@ -2246,7 +2371,7 @@ function carregarSt() {
           certas: Math.max(Number(t.certas || 0), Number(antigo.certas || 0)),
           respondidas: Math.max(Number(t.respondidas || 0), Number(antigo.respondidas || 0)) };
       });
-      OBJ = { temas, dias: r.dias || OBJ.dias };
+      OBJ = { temas, dias: r.dias || OBJ.dias, diasMateria: r.diasMateria || OBJ.diasMateria };
     })
     .finally(() => { if (ST.carregando === prom) ST.carregando = null; });
   ST.carregando = prom; return prom;
@@ -2784,8 +2909,8 @@ document.addEventListener('keydown', ev => {
 });
 
 /* ============ Navegação ============ */
-const VIEWS = ['inicio', 'stamina', 'stamina-desempenho', 'simulado', 'prova', 'resultado', 'desempenho'];
-const ABA_DA_VIEW = { inicio: 'inicio', stamina: 'stamina', 'stamina-desempenho': 'desempenho', simulado: 'simulado', prova: 'simulado', resultado: 'simulado', desempenho: 'desempenho' };
+const VIEWS = ['inicio', 'stamina', 'stamina-desempenho', 'simulado', 'prova', 'resultado', 'desempenho', 'rotina'];
+const ABA_DA_VIEW = { inicio: 'inicio', stamina: 'stamina', 'stamina-desempenho': 'desempenho', simulado: 'simulado', prova: 'simulado', resultado: 'simulado', desempenho: 'desempenho', rotina: 'rotina' };
 function mostrarView() {
   const v = VIEWS.includes(location.hash.slice(1)) ? location.hash.slice(1) : 'inicio';
   VIEWS.forEach(n => { $('v-' + n).hidden = n !== v; });
@@ -2795,6 +2920,7 @@ function mostrarView() {
   if (v === 'inicio') renderInicio();
   if (v === 'simulado') renderSimulado();
   if (v === 'desempenho') renderDesempenho();
+  if (v === 'rotina') renderRotina();
   if (v === 'resultado') renderResultado();
   if (v === 'prova') { if (PR && PR._autoConfirmar) { PR._autoConfirmar = false; PR.confirmar = true; PR.cartao = false; PR.erro = ''; renderProva('conf'); } else { PR && (PR.confirmar = false); renderProva(); } relogio = setInterval(tickRelogio, 1000); }
   if (v === 'stamina') { if (!ST.iniciado) abrirStamina(ST.materia, ST.tema); else renderStamina(); }

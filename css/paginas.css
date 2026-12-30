@@ -386,3 +386,25 @@ body[data-view=prova] .pv-top{background:rgba(17,26,42,.96);border-bottom:1px so
 .pv-side-note{font-size:10px;color:#8e9caf;margin:10px 2px}
 .pv-side .pv-entregar-top{margin-top:8px}
 .pv-cart-btn{display:none}
+
+/* ============ Rotina: calendário automático por peso do edital ============ */
+.rot-cal{display:flex;flex-direction:column;gap:10px}
+.rot-cal-head{display:flex;align-items:center;justify-content:space-between}
+.rot-cal-head b{font-size:15px}
+.rot-semana-cab{display:grid;grid-template-columns:repeat(7,1fr);gap:4px;font-size:11px;color:var(--mute);text-align:center}
+.rot-grade{display:grid;grid-template-columns:repeat(7,1fr);gap:4px}
+.rot-dia,.rot-vazia{aspect-ratio:1/1;min-height:44px}
+.rot-vazia{visibility:hidden}
+.rot-dia{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;padding:2px;border-radius:10px;background:var(--bg);border:1px solid var(--rule);color:var(--ink);cursor:pointer;font:inherit}
+.rot-dia b{font-size:13px;font-weight:600}
+.rot-dia small{font-size:9px;line-height:1.15;text-align:center;color:var(--mute);max-width:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.rot-dia.parcial{background:var(--orange-soft);border-color:var(--orange)}
+.rot-dia.parcial small{color:var(--orange)}
+.rot-dia.ok{background:var(--green);border-color:var(--green)}
+.rot-dia.ok b,.rot-dia.ok small{color:#fff}
+.rot-dia.hoje{box-shadow:0 0 0 2px var(--blue) inset}
+.rot-dia.selecionado{outline:2px solid var(--blue);outline-offset:1px}
+.rot-editor{display:flex;flex-direction:column;align-items:flex-start;gap:8px;margin-top:4px}
+.rot-editor .pill-materia{display:inline-flex;background:var(--blue-soft);color:var(--blue);border-radius:999px;padding:4px 12px;font-size:13px;font-weight:600}
+.rot-editor .btn.largo{align-self:stretch;text-align:center}
+.rot-temas{margin:4px 0 0;padding-left:18px;font-size:13px;color:var(--ink2);display:flex;flex-direction:column;gap:3px}
