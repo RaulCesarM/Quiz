@@ -292,6 +292,12 @@ Valores reais já usados no site (não invente novos sem necessidade):
 - **Linha de leitura:** textos longos (explicações, parágrafos) devem ter um `max-width` (algo como 640–680px, igual ao `.app{max-width:680px}` da visão mobile) para não esticar a largura toda da tela e parecer "inchado" — isso importa mais que reduzir a fonte.
 - **Regra geral:** qualquer componente novo de conteúdo (não pergunta/resposta) deve primeiro copiar as medidas de `.exp2` (padding 16px, gap 10px, radius 8px, fonte 14–16px) e só ajustar cor/ícone, nunca aumentar escala "para destacar". Depois de montar, tire um screenshot lado a lado com uma tela da Stamina (mesma largura de viewport) e compare o tamanho do texto e dos espaçamentos antes de considerar pronto.
 
+## Preferência do usuário: não gosta de scroll (2026-12-30)
+
+O usuário disse explicitamente que não gosta de precisar rolar a tela pra ver o conteúdo de uma página. Ao desenhar ou ajustar qualquer tela (não só Stamina/pergunta-resposta), priorizar caber o conteúdo principal numa altura de tela razoável (~900px de viewport) sem scroll vertical, e evitar cards/listas que empurrem a página pra baixo sem necessidade (paddings/gaps generosos demais, títulos e parágrafos redundantes que só repetem o que já está óbvio na tela, listas em uma coluna só quando caberiam em duas, etc.). Exemplo real: a tela de Rotina tinha um `<h1>` + parágrafo explicativo grandes acima do calendário, e o calendário e o painel do dia ficavam empilhados (um embaixo do outro) em vez de lado a lado — a soma dessas duas coisas empurrava o conteúdo útil (o calendário, o painel com o botão de começar a sessão) pra baixo da dobra, exigindo scroll à toa. Corrigido removendo o texto repetitivo e colocando os dois cards lado a lado (ver `.rot-layout` em `css/paginas.css`).
+
+Ao criar um layout novo, pensar primeiro em largura/altura disponíveis e organizar os elementos lado a lado (grid/flex) sempre que fizer sentido, em vez de só empilhar verticalmente por padrão — isso é o que mais gera scroll desnecessário.
+
 ## Lições do split do CSS em arquivos (dezembro/2026)
 
 Ao separar o `<style>` único em `css/*.css`, dois bugs apareceram que vale lembrar:
