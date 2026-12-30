@@ -12115,5 +12115,77 @@
       "dica": "'Automático' é a palavra-chave: na Lei de Tortura, a perda do cargo não exige motivação específica do juiz."
     },
     "lote": 901
+  },
+  {
+    "id": "leg-0578",
+    "tema": "les-029",
+    "enunciado": "Em relação à Lei nº 9.605/1998 (Lei de Crimes Ambientais), é correto afirmar que",
+    "alternativas": [
+      "a pessoa jurídica pode ser responsabilizada penalmente por crime ambiental quando a infração for cometida por decisão de seu representante legal ou contratual, ou de seu órgão colegiado, no interesse ou benefício da entidade",
+      "somente pessoas físicas podem ser responsabilizadas penalmente por crimes ambientais, cabendo à pessoa jurídica apenas sanções de natureza civil",
+      "a responsabilização penal da pessoa jurídica afasta automaticamente a responsabilização das pessoas físicas que concorreram para o crime",
+      "a Lei de Crimes Ambientais não prevê qualquer sanção direcionada especificamente à pessoa jurídica"
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "O art. 3º da Lei 9.605/1998 prevê a responsabilidade penal da pessoa jurídica nos casos em que a infração seja cometida por decisão de seu representante legal ou contratual, ou de seu órgão colegiado, no interesse ou benefício de sua entidade. A responsabilização da pessoa jurídica não exclui a das pessoas físicas, autoras, coautoras ou partícipes do mesmo fato.",
+      "exemplos": "As sanções aplicáveis à pessoa jurídica incluem multa, penas restritivas de direitos e prestação de serviços à comunidade (art. 21), já que pena privativa de liberdade é incompatível com a natureza da pessoa jurídica.",
+      "dica": "A Lei 9.605/1998 foi uma das pioneiras no Brasil a prever expressamente a responsabilidade penal de pessoas jurídicas, o que é exceção à regra geral (penas são, em regra, pensadas para pessoas físicas)."
+    },
+    "lote": 903
+  },
+  {
+    "id": "leg-0579",
+    "tema": "les-083",
+    "enunciado": "Conforme a Lei nº 11.340/2006 (Lei Maria da Penha), para a configuração de violência doméstica e familiar contra a mulher,",
+    "alternativas": [
+      "é exigido, obrigatoriamente, que agressor e vítima residam sob o mesmo teto (coabitação) no momento do fato",
+      "não é exigido vínculo de coabitação entre agressor e vítima, bastando a relação íntima de afeto, e a lei se aplica independentemente de orientação sexual",
+      "a lei somente se aplica a relações heteroafetivas, excluindo expressamente uniões homoafetivas de seu âmbito de proteção",
+      "a lei exige que exista vínculo de casamento formal entre agressor e vítima para sua incidência"
+    ],
+    "gabarito": "B",
+    "explicacao": {
+      "texto": "A Lei Maria da Penha configura violência doméstica e familiar contra a mulher em qualquer ação ou omissão baseada no gênero, no âmbito da unidade doméstica, da família ou em qualquer relação íntima de afeto na qual o agressor conviva ou tenha convivido com a ofendida, independentemente de coabitação e de orientação sexual.",
+      "exemplos": "São formas de violência previstas: física, psicológica, sexual, patrimonial e moral (calúnia, difamação ou injúria).",
+      "dica": "Não exigir coabitação é um ponto frequentemente cobrado em prova — mesmo namorados que nunca moraram juntos podem estar sob a proteção da lei."
+    },
+    "lote": 903
+  },
+  {
+    "id": "leg-0580",
+    "tema": "les-084",
+    "enunciado": "Sobre as medidas protetivas de urgência previstas na Lei Maria da Penha, é correto afirmar que",
+    "alternativas": [
+      "somente podem ser concedidas após a realização de audiência de instrução e julgamento, com participação do agressor",
+      "dependem sempre de representação formal da vítima perante a autoridade policial, não podendo ser requeridas diretamente ao juiz",
+      "podem ser concedidas pelo juiz de imediato, a pedido da ofendida ou do Ministério Público, independentemente de audiência das partes ou de manifestação prévia do Ministério Público",
+      "uma vez concedidas, não podem ser revistas ou revogadas até o trânsito em julgado da ação penal"
+    ],
+    "gabarito": "C",
+    "explicacao": {
+      "texto": "As medidas protetivas de urgência podem ser concedidas pelo juiz de imediato, a pedido do Ministério Público ou da ofendida, independentemente de audiência das partes e de manifestação prévia do Ministério Público (que deve ser prontamente comunicado). Elas incluem medidas que obrigam o agressor (afastamento do lar, proibição de aproximação e contato, restrição de porte de arma) e medidas de proteção à ofendida.",
+      "exemplos": "O descumprimento de medida protetiva de urgência pode justificar a decretação de prisão preventiva do agressor e constitui, hoje, crime autônomo no Código Penal.",
+      "dica": "A urgência é a marca dessas medidas: concessão imediata, sem necessidade de ouvir previamente o agressor."
+    },
+    "lote": 903
+  },
+  {
+    "id": "leg-0581",
+    "tema": "les-085",
+    "enunciado": "Em relação à competência e ao procedimento aplicável aos crimes praticados no contexto da Lei Maria da Penha, é correto afirmar que",
+    "alternativas": [
+      "aplica-se normalmente a Lei 9.099/1995, inclusive a transação penal, por se tratar via de regra de infrações de menor potencial ofensivo",
+      "a ação penal nos crimes de lesão corporal leve no contexto da Lei Maria da Penha depende de representação da vítima, podendo esta se retratar a qualquer momento",
+      "a competência para julgar esses crimes é sempre da Justiça Federal, em razão da relevância do bem jurídico tutelado",
+      "é vedada a aplicação da Lei 9.099/1995 aos crimes praticados com violência doméstica e familiar contra a mulher, afastando institutos como transação penal e composição civil dos danos, independentemente da pena prevista"
+    ],
+    "gabarito": "D",
+    "explicacao": {
+      "texto": "A Lei Maria da Penha veda expressamente a aplicação da Lei 9.099/1995 aos crimes praticados com violência doméstica e familiar contra a mulher, independentemente da pena prevista, afastando institutos como composição civil dos danos, transação penal e rito sumaríssimo. A jurisprudência também afasta a suspensão condicional do processo nesses casos. A ação penal nos crimes de lesão corporal leve nesse contexto é pública incondicionada (entendimento consolidado pelo STF), não se exigindo representação da vítima.",
+      "exemplos": "A competência é da Justiça Estadual (Juizados de Violência Doméstica e Familiar contra a Mulher, ou, enquanto não estruturados, varas criminais comuns), e não da Justiça Federal.",
+      "dica": "Memorize: SEM Lei 9.099 (sem JECRIM, sem transação penal, sem composição civil) e AÇÃO PÚBLICA INCONDICIONADA na lesão corporal leve."
+    },
+    "lote": 903
   }
 ]

@@ -3754,5 +3754,23 @@
       "dica": "SMTP é sempre envio; a dúvida maior fica entre POP3 (baixa e apaga do servidor) e IMAP (mantém tudo sincronizado no servidor)."
     },
     "lote": 901
+  },
+  {
+    "id": "oin-0258",
+    "tema": "inf-028",
+    "enunciado": "Em relação aos protocolos de e-mail utilizados na internet, é correto afirmar que",
+    "alternativas": [
+      "o SMTP é responsável pelo envio de mensagens, enquanto o POP3 e o IMAP são protocolos usados para o recebimento (acesso) das mensagens no servidor",
+      "o SMTP é usado exclusivamente para o recebimento de mensagens, enquanto o POP3 é usado para o envio",
+      "o IMAP e o POP3 são protocolos de envio de e-mail, equivalentes e intercambiáveis com o SMTP",
+      "o SMTP, o POP3 e o IMAP são sinônimos do mesmo protocolo, variando apenas o nome conforme o provedor de e-mail"
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "SMTP (Simple Mail Transfer Protocol) é o protocolo responsável pelo envio de mensagens de e-mail, tanto do cliente até o servidor quanto entre servidores. POP3 (Post Office Protocol versão 3) e IMAP (Internet Message Access Protocol) são protocolos de recebimento: o cliente de e-mail os usa para acessar as mensagens armazenadas no servidor.",
+      "exemplos": "Diferença chave entre POP3 e IMAP: o POP3 tipicamente baixa e remove as mensagens do servidor, enquanto o IMAP mantém as mensagens sincronizadas no servidor, permitindo acesso a partir de vários dispositivos.",
+      "dica": "Lembre: SMTP = Send (envia); POP3/IMAP = recebem/acessam."
+    },
+    "lote": 903
   }
 ]

@@ -12837,5 +12837,77 @@
       "dica": "As fases que envolvem coerção direta do Estado (ordem e sanção) são indelegáveis; consentimento e fiscalização admitem delegação em certas hipóteses."
     },
     "lote": 901
+  },
+  {
+    "id": "oad-0614",
+    "tema": "adm-036",
+    "enunciado": "Nos termos do art. 33 da Lei nº 8.112/1990, são causas de vacância de cargo público, EXCETO:",
+    "alternativas": [
+      "Readaptação, quando o servidor permanece no mesmo cargo de origem sem qualquer alteração de atribuições",
+      "Exoneração",
+      "Demissão",
+      "Promoção"
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "A vacância é o fenômeno pelo qual o cargo público fica desocupado. O art. 33 da Lei 8.112/1990 elenca como causas de vacância: exoneração, demissão, promoção, readaptação, aposentadoria, posse em outro cargo inacumulável e falecimento. A alternativa errada inverte o conceito de readaptação: ela NÃO mantém o servidor no cargo de origem — é a investidura em cargo de atribuições compatíveis com a limitação física ou mental do servidor, portanto desocupa o cargo anterior (causando vacância nele) e ocupa outro (gerando provimento).",
+      "exemplos": "Vacância e provimento derivado costumam andar juntos: a mesma readaptação, por exemplo, é causa de vacância no cargo de origem e, ao mesmo tempo, forma de provimento derivado no cargo de destino.",
+      "dica": "Decore as 7 causas de vacância do art. 33: Exoneração, Demissão, Promoção, Readaptação, Aposentadoria, Posse em outro cargo inacumulável, Falecimento."
+    },
+    "lote": 903
+  },
+  {
+    "id": "oad-0615",
+    "tema": "adm-078",
+    "enunciado": "Em relação à responsabilidade civil do Estado no ordenamento jurídico brasileiro, é correto afirmar que, nos termos do art. 37, §6º, da CF/88,",
+    "alternativas": [
+      "é sempre subjetiva, exigindo-se a comprovação de dolo ou culpa do agente público causador do dano",
+      "é objetiva, bastando a comprovação da conduta do agente público, do dano e do nexo de causalidade entre eles, sendo dispensada a prova de dolo ou culpa",
+      "somente se aplica às pessoas jurídicas de direito público, nunca às de direito privado prestadoras de serviço público",
+      "depende de prévio processo administrativo disciplinar contra o agente público responsável pelo dano"
+    ],
+    "gabarito": "B",
+    "explicacao": {
+      "texto": "A responsabilidade civil do Estado é objetiva, com base na teoria do risco administrativo, nos termos do art. 37, §6º, da CF/88: as pessoas jurídicas de direito público e as de direito privado prestadoras de serviços públicos responderão pelos danos que seus agentes, nessa qualidade, causarem a terceiros, independentemente de dolo ou culpa, assegurado o direito de regresso contra o responsável nos casos de dolo ou culpa.",
+      "exemplos": "A responsabilidade objetiva dispensa a prova de culpa da Administração, mas não dispensa a prova do nexo de causalidade entre a conduta do agente e o dano — por isso pode ser afastada pelas excludentes (caso fortuito, força maior, culpa exclusiva da vítima, fato exclusivo de terceiro).",
+      "dica": "Não confunda: a responsabilidade do ESTADO perante o particular é objetiva; já a responsabilidade do AGENTE perante o Estado, na ação de regresso, é subjetiva (exige dolo ou culpa)."
+    },
+    "lote": 903
+  },
+  {
+    "id": "oad-0616",
+    "tema": "adm-080",
+    "enunciado": "São excludentes da responsabilidade civil objetiva do Estado, por romperem o nexo de causalidade entre a conduta do agente público e o dano, EXCETO:",
+    "alternativas": [
+      "Caso fortuito e força maior",
+      "Culpa exclusiva da vítima",
+      "Culpa concorrente da vítima, que afasta integralmente o dever de indenizar do Estado",
+      "Fato exclusivo de terceiro"
+    ],
+    "gabarito": "C",
+    "explicacao": {
+      "texto": "As excludentes de responsabilidade civil do Estado, aplicáveis à teoria do risco administrativo, são o caso fortuito e a força maior, a culpa exclusiva da vítima e o fato exclusivo de terceiro — hipóteses em que se rompe o nexo de causalidade, afastando integralmente o dever de indenizar. A culpa CONCORRENTE da vítima é diferente: ela não afasta integralmente a responsabilidade do Estado, apenas atenua o valor da indenização, na proporção da participação da vítima para o evento danoso.",
+      "exemplos": "Culpa EXCLUSIVA da vítima = exclui a responsabilidade do Estado. Culpa CONCORRENTE da vítima = apenas reduz o valor da indenização, proporcionalmente.",
+      "dica": "Cuidado com essa troca de 'exclusiva' por 'concorrente' — é uma pegadinha clássica de banca."
+    },
+    "lote": 903
+  },
+  {
+    "id": "oad-0617",
+    "tema": "adm-068",
+    "enunciado": "Um colega de estudos usa o mnemônico 'PCDIL' para memorizar as modalidades de licitação da Lei nº 14.133/2021: Pregão, Concorrência, Diálogo competitivo, Inexigibilidade e Leilão. Sobre esse mnemônico, é correto afirmar que",
+    "alternativas": [
+      "está correto, pois a Lei 14.133/2021 prevê exatamente essas cinco modalidades: Pregão, Concorrência, Diálogo Competitivo, Inexigibilidade e Leilão",
+      "está correto, mas desatualizado, pois a Inexigibilidade foi convertida em modalidade autônoma pela Lei 14.133/2021",
+      "contém um erro: o correto seria substituir 'Concorrência' por 'Convite', modalidade ainda vigente na Lei 14.133/2021",
+      "contém um erro: Inexigibilidade não é modalidade de licitação, mas hipótese de contratação direta (art. 74); as 5 modalidades da Lei 14.133/2021 são Pregão, Concorrência, Concurso, Leilão e Diálogo Competitivo"
+    ],
+    "gabarito": "D",
+    "explicacao": {
+      "texto": "O art. 28 da Lei nº 14.133/2021 estabelece como modalidades de licitação: pregão, concorrência, concurso, leilão e diálogo competitivo. A inexigibilidade (art. 74) e a dispensa (art. 75) não são modalidades — são hipóteses de contratação direta, ou seja, formas de a Administração contratar SEM realizar licitação. Já o convite e a tomada de preços, modalidades da antiga Lei 8.666/1993, foram extintos pela nova lei.",
+      "exemplos": "Mnemônicos encontrados em materiais de estudo às vezes misturam conceitos distintos (modalidade x hipótese de contratação direta) — sempre vale conferir a lista oficial do art. 28 antes de confiar cegamente num mnemônico.",
+      "dica": "Memorize as 5 modalidades reais com as iniciais: Pregão, Concorrência, Concurso, Leilão, Diálogo competitivo — PCCLD (ou lembre que são as únicas 5 do art. 28, nenhuma outra pode ser criada por ato infralegal)."
+    },
+    "lote": 903
   }
 ]

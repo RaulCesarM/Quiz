@@ -41694,5 +41694,23 @@
       "dica": "Explicativa normalmente vem depois de uma ordem, pedido ou afirmação enfática, justificando-a — e sempre é separada por vírgula."
     },
     "lote": 901
+  },
+  {
+    "id": "pob-1980",
+    "tema": "por-042",
+    "enunciado": "Assinale a alternativa em que a forma do 'porquê' foi empregada corretamente.",
+    "alternativas": [
+      "Não sei por que ele faltou à aula ontem.",
+      "Não sei porque ele faltou à aula ontem.",
+      "Ninguém sabe o porque da sua ausência.",
+      "Ele faltou, por quê a aula tinha sido cancelada."
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "Os quatro porquês se distinguem pela função na frase. 'Por que' (separado, sem acento) é usado em perguntas diretas ou indiretas e antes de substantivo equivalente a 'pelo qual' — como em 'Não sei por que ele faltou' (pergunta indireta). 'Porque' (junto) introduz uma explicação ou causa. 'Por quê' (separado e com acento) é usado ao final de frase ou isoladamente. 'O porquê' (junto e com acento) é substantivo, equivalente a 'o motivo', por isso exige artigo ('o porquê' e não apenas 'porque').",
+      "exemplos": "'Ele faltou porque estava doente' (explicação); 'Por que você faltou?' (pergunta direta); 'Você faltou por quê?' (pergunta no final da frase); 'Ninguém sabe o porquê da ausência' (substantivo, com acento).",
+      "dica": "Pergunta → 'por que' (início) ou 'por quê' (fim); Resposta/explicação → 'porque'; Substantivo (= motivo) → 'o porquê', sempre com acento e artigo."
+    },
+    "lote": 903
   }
 ]
