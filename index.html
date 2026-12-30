@@ -606,12 +606,14 @@ function renderRotina() {
     <div class="topo"><span class="marca">ROTINA</span><span class="nota">Matéria do dia automática</span></div>
     <h1 style="font-size:24px">Sua rotina de estudo</h1>
     <p class="nota">A matéria de cada dia é escolhida sozinha, na proporção do peso dela no edital da PRF — sem escolha manual. O dia fica verde quando você responde pelo menos ${ROTINA_MIN_DIA} perguntas da Stamina dessa matéria com 90% de acerto.</p>
-    <div class="card rot-cal">
-      <div class="rot-cal-head"><button type="button" class="btn cinza" data-rot-mes="-1" aria-label="Mês anterior">‹</button><b style="text-transform:capitalize">${esc(nomeMes)}</b><button type="button" class="btn cinza" data-rot-mes="1" aria-label="Próximo mês">›</button></div>
-      <div class="rot-semana-cab">${semanaCab}</div>
-      <div class="rot-grade">${celulas}</div>
+    <div class="rot-layout">
+      <div class="card rot-cal">
+        <div class="rot-cal-head"><button type="button" class="btn cinza" data-rot-mes="-1" aria-label="Mês anterior">‹</button><b style="text-transform:capitalize">${esc(nomeMes)}</b><button type="button" class="btn cinza" data-rot-mes="1" aria-label="Próximo mês">›</button></div>
+        <div class="rot-semana-cab">${semanaCab}</div>
+        <div class="rot-grade">${celulas}</div>
+      </div>
+      ${painel}
     </div>
-    ${painel}
   </div>`;
 }
 $('v-rotina').addEventListener('click', ev => {

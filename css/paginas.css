@@ -388,7 +388,8 @@ body[data-view=prova] .pv-top{background:rgba(17,26,42,.96);border-bottom:1px so
 .pv-cart-btn{display:none}
 
 /* ============ Rotina: calendário automático por peso do edital ============ */
-.rot-cal{display:flex;flex-direction:column;gap:10px;max-width:620px}
+.rot-layout{display:flex;flex-wrap:wrap;align-items:flex-start;gap:18px}
+.rot-cal{display:flex;flex-direction:column;gap:10px;flex:1 1 380px;max-width:460px}
 .rot-cal-head{display:flex;align-items:center;justify-content:space-between}
 .rot-cal-head b{font-size:15px}
 .rot-semana-cab{display:grid;grid-template-columns:repeat(7,1fr);gap:4px;font-size:11px;color:var(--mute);text-align:center}
@@ -404,7 +405,7 @@ body[data-view=prova] .pv-top{background:rgba(17,26,42,.96);border-bottom:1px so
 .rot-dia.ok b,.rot-dia.ok small{color:#fff}
 .rot-dia.hoje{box-shadow:0 0 0 2px var(--blue) inset}
 .rot-dia.selecionado{outline:2px solid var(--blue);outline-offset:1px}
-.rot-editor{display:flex;flex-direction:column;align-items:flex-start;gap:8px;margin-top:4px;max-width:620px;width:100%}
+.rot-editor{display:flex;flex-direction:column;align-items:flex-start;gap:8px;margin-top:0;flex:1 1 320px;max-width:460px}
 .rot-editor .pill-materia{display:inline-flex;background:var(--blue-soft);color:var(--blue);border-radius:999px;padding:4px 12px;font-size:13px;font-weight:600}
 .rot-editor .btn.largo{align-self:stretch;text-align:center}
 .rot-temas{margin:4px 0 0;padding-left:18px;font-size:13px;color:var(--ink2);columns:2;column-gap:20px}
