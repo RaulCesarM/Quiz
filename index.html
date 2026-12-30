@@ -2520,7 +2520,7 @@ function imagemOverlay() {
       <div class="st-imagem-palco-wrap"><div class="st-imagem-palco" data-st-palco>${palco}${fecharCheio}</div>${legendaHtml}</div>
     </div>`;
   return `<div class="st-imagem-overlay${cheio ? ' cheio' : ''}" data-acao="fechar-imagem-fundo" role="dialog" aria-label="Imagens de ${esc(nome)}">
-    <header class="st-imagem-head"><b>${esc(nome)}</b><div class="acts">
+    <header class="st-imagem-head"><div class="acts">
       <button type="button" class="st-imagem-acao st-imagem-acao-icone" data-st-add-imagem data-st-materia="${esc(materia)}" data-st-colar-tema="${esc(tema)}" aria-label="${atual ? 'Adicionar outra' : 'Colar imagem'}" title="${atual ? 'Adicionar outra' : 'Colar imagem'}">${ICO.mais}</button>
       ${botaoTextoHtml}
       ${acaoApagar}
