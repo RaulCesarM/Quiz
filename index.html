@@ -2464,7 +2464,9 @@ function imagemOverlay() {
   // mesmo texto duas vezes, já que o nome padrão de uma imagem colada é o nome do próprio arquivo,
   // que às vezes é salvo com o nome igual ao do tema).
   const mesmoNome = atual && atual.nome.trim().toLowerCase() === nome.trim().toLowerCase();
-  const nomeAtualHtml = (atual && !mesmoNome) ? ` · <button type="button" class="st-imagem-nome" data-st-renomear data-st-img-id="${esc(atual.id)}" title="Clique para renomear">${esc(atual.nome)}</button>` : (atual ? ` <button type="button" class="st-imagem-nome" data-st-renomear data-st-img-id="${esc(atual.id)}" title="Clique para dar um nome diferente a esta imagem">(renomear)</button>` : '');
+  const legendaHtml = atual
+    ? `<p class="st-imagem-legenda"><button type="button" class="st-imagem-nome" data-st-renomear data-st-img-id="${esc(atual.id)}" title="Clique para renomear">${mesmoNome ? '(renomear esta imagem)' : esc(atual.nome)}</button></p>`
+    : '';
   const fecharCheio = atual ? `<button type="button" class="st-imagem-fechar-cheio" data-acao="alternar-imagem-cheia" aria-label="Sair da tela cheia">✕</button>` : '';
   // Texto oficial do(s) artigo(s) do CTB mapeados pra essa ficha (domínio público, Lei 9.503/97) — é
   // consulta, não galeria: por isso vive dentro do mesmo overlay, sem ícone nem navegação própria.
@@ -2515,10 +2517,10 @@ function imagemOverlay() {
     ? textoLeiHtml
     : `<div class="st-imagem-corpo">
       ${miniaturas ? `<nav class="st-miniaturas" aria-label="Imagens desta pasta">${miniaturas}</nav>` : ''}
-      <div class="st-imagem-palco" data-st-palco>${palco}${fecharCheio}</div>
+      <div class="st-imagem-palco-wrap"><div class="st-imagem-palco" data-st-palco>${palco}${fecharCheio}</div>${legendaHtml}</div>
     </div>`;
   return `<div class="st-imagem-overlay${cheio ? ' cheio' : ''}" data-acao="fechar-imagem-fundo" role="dialog" aria-label="Imagens de ${esc(nome)}">
-    <header class="st-imagem-head"><b>${esc(nome)}${nomeAtualHtml}</b><div class="acts">
+    <header class="st-imagem-head"><b>${esc(nome)}</b><div class="acts">
       <button type="button" class="st-imagem-acao st-imagem-acao-icone" data-st-add-imagem data-st-materia="${esc(materia)}" data-st-colar-tema="${esc(tema)}" aria-label="${atual ? 'Adicionar outra' : 'Colar imagem'}" title="${atual ? 'Adicionar outra' : 'Colar imagem'}">${ICO.mais}</button>
       ${botaoTextoHtml}
       ${acaoApagar}
