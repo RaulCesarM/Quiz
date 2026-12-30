@@ -7550,5 +7550,869 @@
     },
     "lote": 1,
     "origem": "banca"
+  },
+  {
+    "id": "adm-0473",
+    "tema": "Revisão de penalidades no processo administrativo",
+    "ref": "Cebraspe · Câmara dos Deputados · Policial Legislativo · 2026",
+    "enunciado": "A aplicação de sanções no âmbito de processo administrativo poderá ser revista de ofício, a qualquer tempo, desde que surjam fatos novos ou circunstâncias relevantes suscetíveis de justificar a inadequação da sanção aplicada, sendo vedada a reformatio in pejus.",
+    "gabarito": "C",
+    "mecanica": "literal",
+    "explicacao": {
+      "porque": "A Lei 9.784/1999 permite a revisão de processos de que resultem sanções a qualquer tempo, de ofício ou a pedido, quando surgirem fatos novos ou circunstâncias relevantes capazes de justificar a inadequação da sanção.",
+      "fundamento": "Lei 9.784/1999, art. 65.",
+      "pegadinha": "A revisão não pode agravar a sanção já aplicada (vedação à reformatio in pejus), exatamente como consta no item.",
+      "dica": "Revisão de sanção: a qualquer tempo, fatos novos, nunca para piorar a pena."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "adm-0474",
+    "tema": "Personalidade judiciária dos órgãos",
+    "ref": "Cebraspe · Câmara dos Deputados · Policial Legislativo · 2026",
+    "enunciado": "As câmaras de vereadores, por serem desprovidas de personalidade jurídica própria, não possuem capacidade processual para propor ações judiciais, cabendo exclusivamente às pessoas jurídicas de direito público a defesa dos seus direitos institucionais.",
+    "gabarito": "E",
+    "mecanica": "excecao",
+    "explicacao": {
+      "porque": "Órgãos despersonalizados, como câmaras municipais e assembleias legislativas, não têm personalidade jurídica, mas a jurisprudência lhes reconhece personalidade judiciária para defender em juízo suas prerrogativas institucionais.",
+      "fundamento": "STJ, Súmula 525; teoria do órgão.",
+      "pegadinha": "Confundir ausência de personalidade jurídica com ausência total de capacidade de ir a juízo: a capacidade existe, mas é restrita às questões institucionais.",
+      "dica": "Órgão sem personalidade jurídica pode ter personalidade judiciária limitada."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "adm-0475",
+    "tema": "Delegação de competência - limites",
+    "ref": "Cebraspe · Câmara dos Deputados · Policial Legislativo · 2026",
+    "enunciado": "A decisão de recursos administrativos pode ser objeto de delegação de competência, conforme a conveniência e a oportunidade, em razão de circunstâncias de cunho técnico e jurídico.",
+    "gabarito": "E",
+    "mecanica": "excecao",
+    "explicacao": {
+      "porque": "A Lei 9.784/1999 proíbe expressamente a delegação da competência para decidir recursos administrativos, não havendo espaço para o administrador avaliar conveniência técnica para afastar a vedação.",
+      "fundamento": "Lei 9.784/1999, art. 13, II.",
+      "pegadinha": "O art. 13 também veda delegar matéria de competência exclusiva e a edição de atos normativos; aqui o enunciado trata especificamente de recursos.",
+      "dica": "Art. 13: não se delega edição de ato normativo, decisão de recursos e competência exclusiva."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "adm-0476",
+    "tema": "Decadência administrativa",
+    "ref": "Cebraspe · Câmara dos Deputados · Policial Legislativo · 2026",
+    "enunciado": "O prazo decadencial de cinco anos para a administração anular os atos administrativos ilegais contar-se-á, no caso de efeitos patrimoniais contínuos, da percepção do primeiro pagamento ao beneficiário.",
+    "gabarito": "C",
+    "mecanica": "literal",
+    "explicacao": {
+      "porque": "A Lei 9.784/1999 fixa prazo decadencial de cinco anos para a Administração anular atos de que decorram efeitos favoráveis, contado, nos efeitos patrimoniais contínuos, da percepção do primeiro pagamento.",
+      "fundamento": "Lei 9.784/1999, art. 54, caput e § 1º.",
+      "pegadinha": "O prazo só protege o beneficiário de boa-fé; havendo comprovada má-fé, não há decadência.",
+      "dica": "Efeito patrimonial contínuo: conta do primeiro pagamento, não do ato."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "adm-0477",
+    "tema": "Rol de infrações do servidor e inabilitação",
+    "ref": "Cebraspe · Câmara dos Deputados · Policial Legislativo · 2026",
+    "enunciado": "O servidor que foi demitido por se ter valido do cargo para lograr proveito pessoal, em detrimento da dignidade da função pública, não poderá retornar ao serviço público federal pelo período de 10 anos, ainda que aprovado em outro concurso público.",
+    "gabarito": "E",
+    "mecanica": "pegadinha",
+    "explicacao": {
+      "porque": "A conduta de valer-se do cargo para lograr proveito pessoal é causa de demissão, mas a incompatibilidade para nova investidura em cargo federal, nesse caso, é de cinco anos, e não de dez.",
+      "fundamento": "Lei 8.112/1990, arts. 117, IX, e 137.",
+      "pegadinha": "O prazo de 10 anos existe na Lei 8.112/1990, mas para outra hipótese (crime contra a administração pública); aqui a banca trocou o prazo correto de 5 anos.",
+      "dica": "Demissão comum: 5 anos de inabilitação; crime contra a administração: 10 anos."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "adm-0478",
+    "tema": "Impedimentos do servidor público",
+    "ref": "Cebraspe · Câmara dos Deputados · Policial Legislativo · 2026",
+    "enunciado": "É permitido ao servidor público atuar como procurador de seu cônjuge para tratar de benefícios previdenciários ou assistenciais junto a repartições públicas.",
+    "gabarito": "C",
+    "mecanica": "excecao",
+    "explicacao": {
+      "porque": "A vedação legal a que o servidor atue como procurador perante repartições públicas admite exceção quando se trata de benefícios previdenciários ou assistenciais de parentes até o segundo grau, cônjuge ou companheiro.",
+      "fundamento": "Lei 8.112/1990, art. 117, XI.",
+      "pegadinha": "A regra geral proíbe o servidor de atuar como procurador perante repartição pública; o item cobra justamente a exceção prevista em lei.",
+      "dica": "Regra: proibido ser procurador perante repartição. Exceção: benefício previdenciário/assistencial de parente próximo."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "adm-0479",
+    "tema": "Responsabilidade civil do Estado e ação regressiva",
+    "ref": "Cebraspe · Câmara dos Deputados · Policial Legislativo · 2026",
+    "enunciado": "No caso de ilícito praticado por agente público contra terceiro, a ação de indenização por danos materiais deve ser ajuizada diretamente contra o Estado, que tem o direito de regresso contra o servidor em caso de culpa ou dolo.",
+    "gabarito": "C",
+    "mecanica": "literal",
+    "explicacao": {
+      "porque": "A vítima deve demandar o Estado (responsabilidade objetiva), cabendo a este, posteriormente, ação regressiva contra o agente causador do dano caso comprovado dolo ou culpa.",
+      "fundamento": "CF, art. 37, § 6º; STF, Tema 940.",
+      "pegadinha": "O STF (Tema 940) vedou que a vítima demande diretamente o agente público, devendo acionar apenas o Estado.",
+      "dica": "Vítima aciona só o Estado; Estado aciona o servidor depois, em regresso."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "adm-0480",
+    "tema": "Improbidade administrativa - enriquecimento ilícito",
+    "ref": "Cebraspe · Câmara dos Deputados · Policial Legislativo · 2026",
+    "enunciado": "Constitui ato de improbidade administrativa caracterizado como enriquecimento ilícito auferir, seja de forma dolosa, seja de forma culposa, qualquer tipo de vantagem patrimonial indevida em razão do exercício de cargo público.",
+    "gabarito": "E",
+    "mecanica": "excecao",
+    "explicacao": {
+      "porque": "Desde a Lei 14.230/2021, todos os tipos de improbidade, inclusive o enriquecimento ilícito, exigem dolo do agente, não sendo mais admitida a modalidade culposa.",
+      "fundamento": "Lei 8.429/1992, arts. 1º e 9º, com redação da Lei 14.230/2021.",
+      "pegadinha": "Antes da reforma de 2021 havia discussão sobre modalidade culposa em dano ao erário; hoje a exigência de dolo é geral para todas as espécies.",
+      "dica": "Pós-reforma de 2021: toda improbidade exige dolo, nunca culpa."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "adm-0481",
+    "tema": "Licitação - dispensa x inexigibilidade",
+    "ref": "Cebraspe · Câmara dos Deputados · Policial Legislativo · 2026",
+    "enunciado": "Há dispensa de licitação quando inviável a competição, como no caso de aquisição de materiais, de equipamentos ou de gêneros ou contratação de serviços que só possam ser fornecidos por produtor, empresa ou representante comercial exclusivos.",
+    "gabarito": "E",
+    "mecanica": "pegadinha",
+    "explicacao": {
+      "porque": "A exclusividade de fornecedor torna a competição inviável, o que configura hipótese de inexigibilidade de licitação, e não de dispensa.",
+      "fundamento": "Lei 14.133/2021, arts. 74 e 75.",
+      "pegadinha": "Dispensa pressupõe que a competição é possível, mas a lei autoriza não licitar; inexigibilidade pressupõe que a competição é inviável.",
+      "dica": "Fornecedor exclusivo = inexigibilidade (competição impossível)."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "adm-0482",
+    "tema": "Diálogo competitivo",
+    "ref": "Cebraspe · Câmara dos Deputados · Policial Legislativo · 2026",
+    "enunciado": "Diálogo competitivo é a modalidade de licitação para a contratação de obras, serviços e compras em que a administração pública realiza conversas com licitantes previamente selecionados mediante critérios objetivos, com o intuito de desenvolver uma ou mais alternativas capazes de atender às suas necessidades, devendo os licitantes apresentar proposta final após o encerramento dos diálogos.",
+    "gabarito": "C",
+    "mecanica": "literal",
+    "explicacao": {
+      "porque": "O enunciado reproduz o conceito legal do diálogo competitivo, modalidade voltada a soluções inovadoras ou complexas que exigem a construção prévia de alternativas junto a licitantes previamente selecionados.",
+      "fundamento": "Lei 14.133/2021, arts. 6º, XLII, e 32.",
+      "pegadinha": "O diálogo competitivo é indicado justamente quando a administração não consegue definir de antemão a solução técnica adequada.",
+      "dica": "Diálogo competitivo: conversa prévia para construir a solução, proposta final só no fim."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "adm-0483",
+    "tema": "Recebimento de obras e serviços",
+    "ref": "Cebraspe · Câmara dos Deputados · Policial Legislativo · 2026",
+    "enunciado": "Quando se tratar de obras e serviços, o objeto do contrato será recebido definitivamente pelo responsável por seu acompanhamento e fiscalização, mediante termo detalhado, verificado o cumprimento das exigências de caráter técnico.",
+    "gabarito": "E",
+    "mecanica": "pegadinha",
+    "explicacao": {
+      "porque": "O recebimento provisório é que cabe ao responsável pelo acompanhamento e fiscalização; o recebimento definitivo é feito por servidor ou comissão designada pela autoridade competente.",
+      "fundamento": "Lei 14.133/2021, art. 140, I.",
+      "pegadinha": "A banca trocou as fases: atribuiu ao fiscal a competência do recebimento definitivo, que na lei pertence a outro agente/comissão.",
+      "dica": "Fiscal recebe provisoriamente; comissão/servidor designado recebe definitivamente."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "adm-0484",
+    "tema": "Portal Nacional de Contratações Públicas",
+    "ref": "Cebraspe · PCDF · Delegado · 2026",
+    "enunciado": "O Portal Nacional de Contratações Públicas (PNCP) é um sítio eletrônico oficial destinado à divulgação centralizada e obrigatória dos atos exigidos pela Lei n.º 14.133/2021, bem como destinado à realização facultativa das contratações pelos órgãos e entidades dos Poderes Executivo, Legislativo e Judiciário, no âmbito exclusivo da União.",
+    "gabarito": "E",
+    "mecanica": "pegadinha",
+    "explicacao": {
+      "porque": "O PNCP não se restringe à União: atende a todos os entes federativos (União, Estados, DF e Municípios) e aos três Poderes.",
+      "fundamento": "Lei 14.133/2021, art. 174.",
+      "pegadinha": "A descrição da divulgação obrigatória e da realização facultativa de contratações está correta; o erro está apenas em limitar o alcance do PNCP à União.",
+      "dica": "PNCP é de todos os entes federativos, não só da União."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "adm-0485",
+    "tema": "Independência de instâncias - improbidade e eleitoral",
+    "ref": "Cebraspe · PCDF · Delegado · 2026",
+    "enunciado": "Não é possível a dupla responsabilização pelo crime eleitoral conhecido como \"caixa dois\" e por ato de improbidade administrativa.",
+    "gabarito": "E",
+    "mecanica": "excecao",
+    "explicacao": {
+      "porque": "As instâncias eleitoral e de improbidade são autônomas, admitindo-se a responsabilização cumulativa quando presentes os pressupostos próprios de cada regime sancionatório, observadas as regras de comunicabilidade entre esferas.",
+      "fundamento": "STF, Tema 1.260.",
+      "pegadinha": "Responsabilização em uma esfera não exclui automaticamente a outra: são sistemas de sanção distintos.",
+      "dica": "Independência das instâncias: eleitoral, civil, penal e por improbidade podem coexistir."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "adm-0486",
+    "tema": "Órgãos públicos e personalidade jurídica",
+    "ref": "Cebraspe · PCDF · Delegado · 2026",
+    "enunciado": "Os órgãos públicos independentes, a exemplo da câmara de vereadores e da assembleia legislativa, possuem personalidade jurídica e, por isso, podem demandar em juízo para defender os seus direitos institucionais.",
+    "gabarito": "E",
+    "mecanica": "pegadinha",
+    "explicacao": {
+      "porque": "Órgãos públicos, inclusive os independentes, não possuem personalidade jurídica própria; o que a jurisprudência lhes reconhece é personalidade judiciária restrita à defesa de prerrogativas institucionais.",
+      "fundamento": "STJ, Súmula 525; teoria do órgão.",
+      "pegadinha": "A capacidade de ir a juízo existe, mas não decorre de personalidade jurídica, e sim de personalidade judiciária, conceito mais restrito.",
+      "dica": "Órgão: sem personalidade jurídica, mas pode ter personalidade judiciária."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "adm-0487",
+    "tema": "Criação de empresas estatais",
+    "ref": "Cebraspe · PCDF · Delegado · 2026",
+    "enunciado": "É possível a criação, por lei federal, de empresa pública com personalidade jurídica de direito privado e patrimônio próprio e com capital social pertencente exclusivamente à União.",
+    "gabarito": "E",
+    "mecanica": "pegadinha",
+    "explicacao": {
+      "porque": "A lei específica apenas autoriza a instituição da empresa pública; a personalidade jurídica de direito privado só nasce com os atos constitutivos e o respectivo registro, não diretamente da lei.",
+      "fundamento": "CF, art. 37, XIX; Lei 13.303/2016, art. 3º.",
+      "pegadinha": "A distinção entre lei que cria (autarquia) e lei que autoriza a criação (empresa pública e sociedade de economia mista) é frequentemente cobrada.",
+      "dica": "Autarquia: lei cria diretamente. Empresa estatal: lei apenas autoriza."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "adm-0488",
+    "tema": "Espécies de atos administrativos",
+    "ref": "Cebraspe · PCDF · Delegado · 2026",
+    "enunciado": "A distinção entre decreto e resolução decorre exclusivamente da finalidade normativa de cada ato.",
+    "gabarito": "E",
+    "mecanica": "excecao",
+    "explicacao": {
+      "porque": "A distinção entre as espécies de atos administrativos normativos não se baseia apenas na finalidade; a forma, a autoridade competente para editá-los e o fundamento legal também são critérios relevantes.",
+      "fundamento": "Classificação doutrinária dos atos administrativos quanto à forma e à competência.",
+      "pegadinha": "O termo 'exclusivamente' costuma indicar afirmação absoluta passível de exceção — aqui há mais de um critério de distinção.",
+      "dica": "Cuidado com palavras como 'exclusivamente', 'somente', 'sempre' em questões de atos administrativos."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "adm-0489",
+    "tema": "Teoria dos motivos determinantes",
+    "ref": "Cebraspe · PCDF · Delegado · 2026",
+    "enunciado": "A teoria dos motivos determinantes aplica-se tanto aos atos administrativos vinculados quanto aos discricionários.",
+    "gabarito": "C",
+    "mecanica": "conceito",
+    "explicacao": {
+      "porque": "Uma vez declarados os motivos do ato, a Administração fica a eles vinculada quanto à existência e à veracidade, regra que alcança tanto os atos vinculados quanto os discricionários, mesmo quando a motivação não era originalmente obrigatória.",
+      "fundamento": "Teoria dos motivos determinantes.",
+      "pegadinha": "Não se deve restringir a teoria apenas a atos vinculados: ela também vale para discricionários motivados por escolha do administrador.",
+      "dica": "Motivo declarado vincula o ato, seja ele vinculado ou discricionário."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "adm-0490",
+    "tema": "Avocação de competência",
+    "ref": "Cebraspe · PCDF · Delegado · 2026",
+    "enunciado": "Em razão do poder hierárquico, inerente à administração pública, permite-se, em caráter excepcional e por motivos relevantes devidamente justificados, a avocação permanente de competência privativa atribuída a órgão hierarquicamente inferior.",
+    "gabarito": "E",
+    "mecanica": "pegadinha",
+    "explicacao": {
+      "porque": "A avocação prevista em lei é temporária, não permanente, além de excepcional e justificada por motivos relevantes.",
+      "fundamento": "Lei 9.784/1999, art. 15.",
+      "pegadinha": "A banca manteve corretos os requisitos de excepcionalidade e justificativa, mas trocou 'temporária' por 'permanente'.",
+      "dica": "Avocação: sempre temporária, nunca permanente."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "adm-0491",
+    "tema": "Modalidade de licitação - concurso",
+    "ref": "Cebraspe · PCDF · Delegado · 2026",
+    "enunciado": "Na modalidade de licitação concurso, deve-se considerar vencedor o licitante que apresentar proposta de menor preço.",
+    "gabarito": "E",
+    "mecanica": "excecao",
+    "explicacao": {
+      "porque": "No concurso, o critério de julgamento é a melhor técnica ou o melhor conteúdo artístico, escolhendo-se trabalho técnico, científico ou artístico, e não o menor preço.",
+      "fundamento": "Lei 14.133/2021, arts. 6º, XXXIX, e 30.",
+      "pegadinha": "Menor preço é critério típico de outras modalidades/julgamentos, não do concurso, que valoriza a qualidade técnica ou artística.",
+      "dica": "Concurso: melhor técnica/trabalho, nunca menor preço."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "adm-0492",
+    "tema": "Controle interno da administração",
+    "ref": "Cebraspe · PCDF · Delegado · 2026",
+    "enunciado": "O controle administrativo interno é exercido no âmbito de cada um dos três Poderes, sobre os seus próprios atos e agentes.",
+    "gabarito": "C",
+    "mecanica": "conceito",
+    "explicacao": {
+      "porque": "Cada um dos Poderes exerce controle sobre seus próprios atos e agentes no exercício da função administrativa, não sendo o controle interno exclusividade do Poder Executivo.",
+      "fundamento": "CF, arts. 70 e 74.",
+      "pegadinha": "É comum a banca tentar restringir o controle interno apenas ao Executivo, o que é incorreto: Legislativo e Judiciário também mantêm sistemas próprios de controle interno.",
+      "dica": "Controle interno existe nos três Poderes, cada um sobre si mesmo."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "adm-0493",
+    "tema": "Reversão e readaptação do servidor",
+    "ref": "Cebraspe · PCDF · Delegado · 2026",
+    "enunciado": "Readaptação é a modalidade de investidura na qual o servidor público aposentado por invalidez retorna à ativa devido a parecer da junta médica oficial ter declarado insubsistentes os motivos da aposentadoria.",
+    "gabarito": "E",
+    "mecanica": "pegadinha",
+    "explicacao": {
+      "porque": "O retorno do aposentado por invalidez quando cessam os motivos da aposentadoria é a reversão; readaptação é a investidura em cargo compatível com limitação física ou mental superveniente do servidor em atividade.",
+      "fundamento": "Lei 8.112/1990, arts. 24 e 25.",
+      "pegadinha": "Reversão e readaptação são institutos frequentemente trocados entre si pelas bancas.",
+      "dica": "Reversão: volta do aposentado. Readaptação: mudança de cargo por limitação."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "adm-0494",
+    "tema": "Natureza jurídica da OAB",
+    "ref": "Cebraspe · PCDF · Delegado · 2026",
+    "enunciado": "Diferentemente das autarquias, a OAB não é entidade da administração indireta, portanto não se sujeita a controle hierárquico da administração pública, não estando vinculada a qualquer de suas partes.",
+    "gabarito": "C",
+    "mecanica": "conceito",
+    "explicacao": {
+      "porque": "O STF reconhece à OAB natureza institucional singular, não a enquadrando como autarquia nem como integrante da administração indireta, razão pela qual não se submete ao controle hierárquico estatal.",
+      "fundamento": "STF, ADI 3.026.",
+      "pegadinha": "Não se deve transportar automaticamente o regime das autarquias corporativas comuns para a OAB, que tem status diferenciado.",
+      "dica": "OAB: entidade sui generis, fora da administração indireta."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "adm-0495",
+    "tema": "LINDB - consequências práticas da decisão",
+    "ref": "Cebraspe · PCDF · Delegado · 2026",
+    "enunciado": "A decisão administrativa, controladora ou judicial fundada exclusivamente em valores jurídicos abstratos deverá indicar as consequências práticas da decisão e demonstrar a necessidade e a adequação da medida imposta, consideradas as possíveis alternativas e observados os critérios de proporcionalidade e razoabilidade.",
+    "gabarito": "C",
+    "mecanica": "literal",
+    "explicacao": {
+      "porque": "A LINDB exige que decisões baseadas em valores jurídicos abstratos indiquem as consequências práticas, demonstrando necessidade e adequação da medida diante das alternativas possíveis.",
+      "fundamento": "LINDB, art. 20.",
+      "pegadinha": "A exigência vale para as três esferas (administrativa, controladora e judicial), não apenas para a judicial.",
+      "dica": "Valor jurídico abstrato invocado exige análise concreta de consequências."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "adm-0496",
+    "tema": "LINDB - invalidação e consequências",
+    "ref": "Cebraspe · PCDF · Delegado · 2026",
+    "enunciado": "Nas esferas administrativa, controladora e judicial, a invalidação de ato, contrato, ajuste, processo ou norma administrativa prescinde da análise das consequências práticas da decisão.",
+    "gabarito": "E",
+    "mecanica": "pegadinha",
+    "explicacao": {
+      "porque": "A LINDB exige que a decisão que invalida ato, contrato, ajuste, processo ou norma indique de modo expresso suas consequências jurídicas e administrativas, não podendo dela prescindir.",
+      "fundamento": "LINDB, art. 21.",
+      "pegadinha": "O verbo 'prescinde' inverte o sentido da norma, que exige, e não dispensa, a análise das consequências.",
+      "dica": "Atenção a 'prescinde' (dispensa) versus 'exige' nas questões de LINDB."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "adm-0497",
+    "tema": "LINDB - regularização proporcional",
+    "ref": "Cebraspe · PCDF · Delegado · 2026",
+    "enunciado": "A decisão administrativa que decretar a invalidação de ato administrativo deverá indicar, quando for o caso, as condições para que a regularização do ato ocorra de modo proporcional e equânime, sem impor ônus ou perdas anormais aos atingidos.",
+    "gabarito": "C",
+    "mecanica": "literal",
+    "explicacao": {
+      "porque": "Quando cabível, a decisão que invalida o ato deve indicar as condições de regularização de modo proporcional e equânime, sem impor ônus ou perdas anormais ou excessivas aos administrados atingidos.",
+      "fundamento": "LINDB, art. 21, parágrafo único.",
+      "pegadinha": "A regra visa proteger a segurança jurídica sem legitimar a manutenção arbitrária de ilegalidades, mas isso não impede a invalidação.",
+      "dica": "Invalidação com regularização proporcional, equânime e sem ônus anormal."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "adm-0498",
+    "tema": "Atributos do ato administrativo - imperatividade e autoexecutoriedade",
+    "ref": "Cebraspe · PF · Agente, Escrivão e Papiloscopista · 2025",
+    "enunciado": "A presunção de veracidade dos atos administrativos refere-se aos fatos, ou seja, presumem-se verdadeiros os fatos alegados pela administração pública, ao passo que a autoexecutoriedade constitui atributo pelo qual os atos administrativos se impõem a terceiros, independentemente de sua concordância.",
+    "gabarito": "E",
+    "mecanica": "pegadinha",
+    "explicacao": {
+      "porque": "A primeira parte, sobre presunção de veracidade, está correta, mas a segunda descreve a imperatividade, não a autoexecutoriedade, que é o atributo de executar decisões sem prévia ordem judicial, nos casos autorizados por lei ou urgência.",
+      "fundamento": "Teoria dos atos administrativos — atributos.",
+      "pegadinha": "Imperatividade (impor obrigação unilateralmente) e autoexecutoriedade (executar diretamente sem o Judiciário) são atributos distintos, frequentemente trocados pelas bancas.",
+      "dica": "Imperatividade: impõe obrigação. Autoexecutoriedade: executa sem precisar de juiz."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "adm-0499",
+    "tema": "Empresas estatais",
+    "ref": "Cebraspe · PF · Agente, Escrivão e Papiloscopista · 2025",
+    "enunciado": "As sociedades de economia mista e as empresas públicas desempenham atividade de natureza econômica e se distinguem pela forma de organização e pela composição do capital.",
+    "gabarito": "C",
+    "mecanica": "conceito",
+    "explicacao": {
+      "porque": "Empresa pública tem capital integralmente público e pode adotar diversas formas jurídicas, enquanto a sociedade de economia mista é obrigatoriamente sociedade anônima, com maioria do capital votante estatal e participação privada admitida — a distinção está na forma e na composição do capital.",
+      "fundamento": "Decreto-Lei 200/1967, art. 5º, II e III; Lei 13.303/2016, arts. 3º e 4º.",
+      "pegadinha": "A distinção não se baseia na atividade desempenhada, que pode ser a mesma em ambas, e sim na forma societária e na composição acionária.",
+      "dica": "Empresa pública: capital 100% público, forma livre. S.E.M.: sociedade anônima, capital misto."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "adm-0500",
+    "tema": "Cancelamento de registro de penalidade disciplinar",
+    "ref": "Cebraspe · PF · Agente, Escrivão e Papiloscopista · 2025",
+    "enunciado": "O cancelamento do registro da penalidade de suspensão de servidor público, que ocorre após o decurso de dois anos de efetivo exercício, surtirá efeitos retroativos caso o servidor não pratique, nesse período, nova infração disciplinar.",
+    "gabarito": "E",
+    "mecanica": "pegadinha",
+    "explicacao": {
+      "porque": "O registro da suspensão é cancelado após cinco anos de efetivo exercício sem nova infração (e o da advertência, após três anos), e esse cancelamento não produz efeito retroativo.",
+      "fundamento": "Lei 8.112/1990, art. 131.",
+      "pegadinha": "O item erra tanto o prazo (dois anos, quando o correto é cinco para suspensão) quanto o efeito (afirma retroatividade, que não existe).",
+      "dica": "Cancelamento de registro: advertência 3 anos, suspensão 5 anos, nunca retroativo."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "adm-0501",
+    "tema": "Licitação - inexigibilidade por segurança nacional",
+    "ref": "Cebraspe · PF · Agente, Escrivão e Papiloscopista · 2025",
+    "enunciado": "É inexigível a licitação para a contratação que possa acarretar comprometimento da segurança nacional, nos casos estabelecidos pelo Ministério da Defesa, mediante demanda dos comandos das Forças Armadas.",
+    "gabarito": "E",
+    "mecanica": "pegadinha",
+    "explicacao": {
+      "porque": "A hipótese de comprometimento da segurança nacional, nos casos estabelecidos pelo Ministro de Estado da Defesa, mediante demanda dos comandos das Forças Armadas, caracteriza licitação dispensável, e não inexigível.",
+      "fundamento": "Lei 14.133/2021, arts. 74 e 75, VI.",
+      "pegadinha": "Inexigibilidade pressupõe inviabilidade de competição; essa hipótese específica está prevista como dispensa, não inexigibilidade.",
+      "dica": "Segurança nacional (Defesa/Forças Armadas): licitação dispensável, não inexigível."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "adm-0502",
+    "tema": "Princípio da razoabilidade",
+    "ref": "Cebraspe · PF · Agente, Escrivão e Papiloscopista · 2025",
+    "enunciado": "O princípio da razoabilidade é considerado um princípio implícito da administração pública e se baseia naquilo que se situa dentro de limites aceitáveis.",
+    "gabarito": "C",
+    "mecanica": "conceito",
+    "explicacao": {
+      "porque": "A razoabilidade, embora não conste expressamente no rol do caput do art. 37 da Constituição, é reconhecida como princípio implícito da administração pública e exige escolhas administrativas coerentes e dentro de limites aceitáveis.",
+      "fundamento": "CF, art. 37; Lei 9.784/1999, art. 2º.",
+      "pegadinha": "A razoabilidade aparece expressamente na Lei do Processo Administrativo Federal, mas é tida como implícita em relação ao texto constitucional.",
+      "dica": "Razoabilidade: implícita na CF, expressa na Lei 9.784/1999."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "adm-0503",
+    "tema": "Autotutela - anulação e revogação",
+    "ref": "Cebraspe · PF · Delegado · 2025",
+    "enunciado": "Nas licitações, a administração pública deve anular, de ofício ou mediante provocação de terceiros, os próprios atos que contenham vício de legalidade, podendo revogar o procedimento licitatório por motivo de conveniência ou oportunidade, respeitados os direitos adquiridos.",
+    "gabarito": "C",
+    "mecanica": "conceito",
+    "explicacao": {
+      "porque": "A autotutela administrativa distingue ilegalidade (que impõe anulação) de juízo de conveniência e oportunidade (que pode ensejar revogação), sempre respeitados os direitos adquiridos.",
+      "fundamento": "Lei 14.133/2021, art. 71; STF, Súmula 473.",
+      "pegadinha": "Na licitação, a revogação exige motivo decorrente de fato superveniente devidamente comprovado, e não mera conveniência genérica e irrestrita.",
+      "dica": "Vício de legalidade: anula. Conveniência/oportunidade: pode revogar, respeitado direito adquirido."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "adm-0504",
+    "tema": "Improbidade administrativa - dano ao erário x princípios",
+    "ref": "Cebraspe · PF · Delegado · 2025",
+    "enunciado": "Constitui ato de improbidade administrativa que atenta contra os princípios da administração pública a dispensa indevida de processo licitatório com consequente perda patrimonial efetiva.",
+    "gabarito": "E",
+    "mecanica": "pegadinha",
+    "explicacao": {
+      "porque": "A dispensa indevida de licitação acompanhada de efetiva perda patrimonial se enquadra, em regra, na categoria de atos que causam dano ao erário, e não na de atos que atentam contra os princípios da administração.",
+      "fundamento": "Lei 8.429/1992, arts. 1º, 10, VIII, e 11.",
+      "pegadinha": "A presença de perda patrimonial efetiva é o elemento que desloca a conduta de 'atentado a princípios' para 'dano ao erário'; além disso, a lei exige dolo.",
+      "dica": "Dispensa indevida + perda patrimonial efetiva = dano ao erário, não princípios."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "adm-0505",
+    "tema": "Improbidade administrativa - erro grosseiro e dolo",
+    "ref": "Cebraspe · PF · Delegado · 2025",
+    "enunciado": "Consideram-se atos de improbidade administrativa as condutas dos agentes públicos eivadas de erros grosseiros.",
+    "gabarito": "E",
+    "mecanica": "excecao",
+    "explicacao": {
+      "porque": "O erro grosseiro, isoladamente, não equivale ao dolo exigido pela Lei de Improbidade; é necessário demonstrar a vontade livre e consciente de alcançar o resultado ilícito tipificado.",
+      "fundamento": "Lei 8.429/1992, art. 1º, §§ 1º a 3º.",
+      "pegadinha": "A gravidade do erro, por si só, não supre a ausência de dolo específico exigido pela lei.",
+      "dica": "Erro grosseiro não é dolo; improbidade pós-2021 exige sempre dolo."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "adm-0506",
+    "tema": "Improbidade administrativa - frustração de licitação",
+    "ref": "Cebraspe · PF · Delegado · 2025",
+    "enunciado": "A conduta de frustrar, em ofensa à imparcialidade, o caráter concorrencial de procedimento licitatório, com vistas à obtenção de benefício de terceiros, constitui ato de improbidade administrativa que atenta contra os princípios da administração pública.",
+    "gabarito": "C",
+    "mecanica": "literal",
+    "explicacao": {
+      "porque": "A lei tipifica expressamente, entre os atos que atentam contra os princípios da administração pública, a conduta de frustrar a licitude de concurso público, bem como frustrar o caráter concorrencial de procedimento licitatório com o fim de obter benefício próprio ou de terceiro.",
+      "fundamento": "Lei 8.429/1992, art. 11, V.",
+      "pegadinha": "A finalidade de obter benefício próprio ou de terceiro é elemento essencial do tipo; mera irregularidade procedimental sem essa finalidade não basta.",
+      "dica": "Frustrar concorrência com fim de benefício a terceiro = atentado a princípios (art. 11, V)."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "adm-0507",
+    "tema": "Improbidade administrativa - elemento subjetivo",
+    "ref": "Cebraspe · PF · Delegado · 2025",
+    "enunciado": "A prática de ato de improbidade administrativa, por ação ou omissão, requer a demonstração de culpa ou dolo por parte do agente público.",
+    "gabarito": "E",
+    "mecanica": "excecao",
+    "explicacao": {
+      "porque": "Após a reforma de 2021, a Lei de Improbidade passou a exigir conduta dolosa em todas as categorias de atos, não subsistindo mais a modalidade culposa, inclusive para dano ao erário.",
+      "fundamento": "Lei 8.429/1992, arts. 1º e 10; Lei 14.230/2021.",
+      "pegadinha": "A alternativa 'culpa ou dolo' é o erro: hoje só o dolo caracteriza improbidade, não bastando culpa.",
+      "dica": "Pós-2021: só dolo configura improbidade, nunca culpa."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "adm-0508",
+    "tema": "Improbidade administrativa - participação de terceiro",
+    "ref": "Cebraspe · PF · Delegado · 2025",
+    "enunciado": "Aquele que, não sendo agente público, concorrer dolosamente para a prática de ato de improbidade não estará sujeito às disposições da Lei de Improbidade Administrativa e deverá responder por seus atos de acordo com a legislação penal comum.",
+    "gabarito": "E",
+    "mecanica": "excecao",
+    "explicacao": {
+      "porque": "A Lei de Improbidade alcança também o terceiro que, mesmo não sendo agente público, induza ou concorra dolosamente para a prática do ato ou dele se beneficie.",
+      "fundamento": "Lei 8.429/1992, art. 3º.",
+      "pegadinha": "A condição de particular não cria imunidade às sanções da Lei de Improbidade nem restringe a responsabilização à esfera penal.",
+      "dica": "Particular que concorre dolosamente também responde pela Lei de Improbidade."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "adm-0509",
+    "tema": "Atributos do ato administrativo - presunção de legitimidade",
+    "ref": "Cebraspe · PF · Delegado · 2025",
+    "enunciado": "Em decorrência dos atributos da presunção de legitimidade e da imperatividade, o ato administrativo cria obrigações aos administrados desde a sua expedição, produzindo normalmente os seus efeitos, até que - se for o caso - seja anulado pela própria administração pública, de ofício ou por provocação, ou pelo Poder Judiciário.",
+    "gabarito": "C",
+    "mecanica": "conceito",
+    "explicacao": {
+      "porque": "A presunção de legitimidade permite que o ato produza efeitos desde logo, sem necessidade de confirmação judicial prévia, e a imperatividade impõe obrigações independentemente da concordância do destinatário, até eventual anulação.",
+      "fundamento": "Teoria dos atos administrativos; Lei 9.784/1999, art. 53.",
+      "pegadinha": "A presunção é relativa (juris tantum): o ato pode ser revisto pela própria Administração ou pelo Judiciário.",
+      "dica": "Ato produz efeitos desde a expedição até ser anulado; presunção é relativa."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "adm-0510",
+    "tema": "Classificação dos atos - gestão e império",
+    "ref": "Cebraspe · PF · Delegado · 2025",
+    "enunciado": "Atos administrativos de gestão são aqueles praticados pela administração pública na qualidade de gestora de seus bens e serviços, sem exercício de supremacia sobre os particulares.",
+    "gabarito": "C",
+    "mecanica": "conceito",
+    "explicacao": {
+      "porque": "Nos atos de gestão, a Administração atua administrando seus bens e serviços sem impor unilateralmente sua supremacia ao particular, em contraposição aos atos de império.",
+      "fundamento": "Classificação doutrinária dos atos administrativos: gestão e império.",
+      "pegadinha": "Ausência de supremacia não dispensa a observância da lei pelo gestor público.",
+      "dica": "Atos de gestão: sem império. Atos de império: com supremacia estatal."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "adm-0511",
+    "tema": "Vícios do ato administrativo - convalidação",
+    "ref": "Cebraspe · PF · Delegado · 2025",
+    "enunciado": "A prática de ato administrativo em desacordo com o que a lei estabeleça para qualquer de seus requisitos de validade torna-o nulo de pleno direito.",
+    "gabarito": "E",
+    "mecanica": "excecao",
+    "explicacao": {
+      "porque": "Nem todo defeito acarreta nulidade insanável; defeitos sanáveis, como vícios de competência não exclusiva ou de forma não essencial, podem ser convalidados, desde que não haja lesão ao interesse público nem prejuízo a terceiros.",
+      "fundamento": "Lei 9.784/1999, art. 55.",
+      "pegadinha": "A afirmação de que qualquer desacordo gera nulidade absoluta ignora a possibilidade de convalidação dos vícios sanáveis.",
+      "dica": "Vício sanável pode ser convalidado; nem todo defeito é nulidade de pleno direito."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "adm-0512",
+    "tema": "Penalidade de suspensão - prazo máximo",
+    "ref": "Cebraspe · PF · Agente Administrativo · 2025",
+    "enunciado": "A penalidade de suspensão aplicável ao servidor público não poderá exceder o prazo de 90 dias.",
+    "gabarito": "C",
+    "mecanica": "literal",
+    "explicacao": {
+      "porque": "A Lei 8.112/1990 fixa noventa dias como o limite máximo da penalidade de suspensão disciplinar aplicável ao servidor.",
+      "fundamento": "Lei 8.112/1990, art. 130, caput.",
+      "pegadinha": "Esse é o teto legal, não a duração obrigatória; não se deve confundir suspensão (penalidade) com afastamento preventivo durante a apuração.",
+      "dica": "Suspensão: até 90 dias, no máximo."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "adm-0513",
+    "tema": "Deveres do servidor público",
+    "ref": "Cebraspe · PF · Agente Administrativo · 2025",
+    "enunciado": "Zelar pela economia do material utilizado no exercício de suas funções constitui um dos deveres do servidor público.",
+    "gabarito": "C",
+    "mecanica": "literal",
+    "explicacao": {
+      "porque": "A Lei 8.112/1990 inclui entre os deveres do servidor zelar pela economia do material e pela conservação do patrimônio público, independentemente de dano já consumado.",
+      "fundamento": "Lei 8.112/1990, art. 116, VII.",
+      "pegadinha": "O dever existe mesmo sem prejuízo concreto já ocorrido: é obrigação preventiva de cuidado com o patrimônio.",
+      "dica": "Zelar pela economia do material é dever funcional expresso no art. 116."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "adm-0514",
+    "tema": "Responsabilidade do servidor - ação regressiva",
+    "ref": "Cebraspe · PF · Agente Administrativo · 2025",
+    "enunciado": "A restituição dos valores de indenização pagos pelo Estado a particular em razão de danos causados a este devido a ato doloso praticado por servidor público será, preferencialmente, realizada mediante desconto na remuneração do servidor.",
+    "gabarito": "E",
+    "mecanica": "pegadinha",
+    "explicacao": {
+      "porque": "Quando o dano atinge terceiro, o servidor responde perante a Fazenda Pública por meio de ação regressiva, não havendo previsão legal de desconto preferencial em folha de pagamento como forma de restituição.",
+      "fundamento": "Lei 8.112/1990, art. 122, § 2º.",
+      "pegadinha": "A ideia de 'desconto preferencial na remuneração' não corresponde ao regime legal da ação regressiva contra o servidor.",
+      "dica": "Dano a terceiro: Estado indeniza e depois aciona o servidor em regresso, não por desconto direto preferencial."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "adm-0515",
+    "tema": "Improbidade administrativa - voluntariedade e dolo",
+    "ref": "Cebraspe · PF · Agente Administrativo · 2025",
+    "enunciado": "A voluntariedade do agente na prática de um ato de improbidade administrativa é condição insuficiente para caracterizar o dolo para fins de responsabilização nos termos da Lei de Improbidade Administrativa.",
+    "gabarito": "C",
+    "mecanica": "conceito",
+    "explicacao": {
+      "porque": "Após a Lei 14.230/2021, exige-se a vontade livre e consciente de alcançar o resultado ilícito tipificado, não bastando a mera realização voluntária da conduta para caracterizar o dolo exigido.",
+      "fundamento": "Lei 8.429/1992, art. 1º, §§ 1º e 2º, redação da Lei 14.230/2021.",
+      "pegadinha": "Voluntariedade é apenas um elemento da conduta; o dolo exige, além disso, a vontade dirigida ao resultado ilícito específico do tipo.",
+      "dica": "Agir voluntariamente não é o mesmo que agir com dolo específico de improbidade."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "adm-0516",
+    "tema": "Lei de Improbidade - declaração patrimonial",
+    "ref": "Cebraspe · PF · Agente Administrativo · 2025",
+    "enunciado": "A apresentação da declaração de imposto de renda e proventos de qualquer natureza é exigida para a posse de agente público e para o seu exercício no cargo público.",
+    "gabarito": "C",
+    "mecanica": "literal",
+    "explicacao": {
+      "porque": "A posse e o exercício do agente público ficam condicionados à apresentação da declaração de bens e rendas, que integra o controle da evolução patrimonial exigido pela Lei de Improbidade.",
+      "fundamento": "Lei 8.429/1992, art. 13.",
+      "pegadinha": "A exigência não se limita ao ato da posse; persiste durante o exercício, devendo ser atualizada.",
+      "dica": "Declaração de bens: exigida na posse e também durante o exercício do cargo."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "adm-0517",
+    "tema": "Improbidade administrativa - enriquecimento ilícito x dano ao erário",
+    "ref": "Cebraspe · PF · Agente Administrativo · 2025",
+    "enunciado": "A conduta de servidor público permitir, de forma dolosa, a locação de bem patrimonial do Estado por preço inferior ao de mercado consiste em ato de improbidade administrativa que importa enriquecimento ilícito.",
+    "gabarito": "E",
+    "mecanica": "pegadinha",
+    "explicacao": {
+      "porque": "Permitir dolosamente a locação de bem público por valor inferior ao de mercado enquadra-se, em regra, na categoria de atos que causam lesão ao erário, e não na de enriquecimento ilícito do próprio agente.",
+      "fundamento": "Lei 8.429/1992, art. 10, IV.",
+      "pegadinha": "O enriquecimento ilícito pressupõe vantagem patrimonial indevida auferida pelo próprio agente; aqui o prejuízo recai sobre o patrimônio público.",
+      "dica": "Locar bem público por preço menor que o de mercado = dano ao erário, não enriquecimento ilícito."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "adm-0518",
+    "tema": "Classificação dos atos - atos de expediente",
+    "ref": "Cebraspe · PF · Agente Administrativo · 2025",
+    "enunciado": "São classificados como atos de gestão os atos administrativos que se destinam a dar andamento aos processos e documentos que tramitam na administração pública, preparando-os para posterior decisão de mérito a ser proferida pela autoridade competente.",
+    "gabarito": "E",
+    "mecanica": "excecao",
+    "explicacao": {
+      "porque": "Os atos que apenas impulsionam a tramitação de processos e documentos, preparando decisão posterior, são classificados como atos de expediente, categoria distinta dos atos de gestão.",
+      "fundamento": "Classificação doutrinária dos atos administrativos.",
+      "pegadinha": "Atos de gestão dizem respeito à administração de bens e serviços sem prerrogativa de império, conceito diferente do de atos de mero expediente/impulso processual.",
+      "dica": "Impulsionar processo para decisão futura = ato de expediente, não de gestão."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "adm-0519",
+    "tema": "Desconcentração x descentralização",
+    "ref": "Cebraspe · PF · Agente Administrativo · 2025",
+    "enunciado": "A criação do Departamento de Polícia Federal (DPF) é exemplo de desconcentração administrativa, uma vez que o DPF não goza de personalidade jurídica própria.",
+    "gabarito": "C",
+    "mecanica": "conceito",
+    "explicacao": {
+      "porque": "A Polícia Federal integra a administração direta da União, sem personalidade jurídica própria, caracterizando desconcentração (distribuição interna de competências dentro da mesma pessoa jurídica), e não descentralização.",
+      "fundamento": "Decreto-Lei 200/1967, art. 4º; classificação doutrinária da organização administrativa.",
+      "pegadinha": "A descentralização pressupõe a criação de nova pessoa jurídica (p. ex., uma autarquia), o que não ocorre no caso do DPF.",
+      "dica": "Existe nova pessoa jurídica? Não = desconcentração. Sim = descentralização."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "adm-0520",
+    "tema": "Controle externo - TCU e empresas supranacionais",
+    "ref": "Cebraspe · PF · Agente Administrativo · 2025",
+    "enunciado": "O controle legislativo sobre os atos da administração pública federal é exercido pelo Congresso Nacional com o auxílio do Tribunal de Contas da União (TCU), competindo a este último, entre outras atribuições, fiscalizar as contas nacionais das empresas supranacionais de cujo capital social a União participe, de forma direta ou indireta, nos termos do tratado constitutivo.",
+    "gabarito": "C",
+    "mecanica": "literal",
+    "explicacao": {
+      "porque": "O Congresso Nacional exerce o controle externo com o auxílio do TCU, a quem compete, entre outras atribuições constitucionais, fiscalizar as contas das empresas supranacionais com participação da União.",
+      "fundamento": "CF, arts. 70 e 71, V.",
+      "pegadinha": "Essa competência específica sobre empresas supranacionais costuma ser pouco lembrada, mas está expressa no rol do art. 71.",
+      "dica": "TCU fiscaliza inclusive contas de empresas supranacionais com participação da União."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "adm-0521",
+    "tema": "Responsabilidade civil do Estado - teoria do risco",
+    "ref": "Cebraspe · PF · Agente Administrativo · 2025",
+    "enunciado": "A CF adota como regra a responsabilidade civil objetiva do Estado, com fundamento na teoria do risco integral, nas hipóteses em que um agente público, por meio de ação comissiva, causar dano a particular, bastando, para fins de responsabilização do Estado, a comprovação do dano e da atuação administrativa.",
+    "gabarito": "E",
+    "mecanica": "pegadinha",
+    "explicacao": {
+      "porque": "A regra geral é a teoria do risco administrativo, que exige dano e nexo causal mas admite excludentes de responsabilidade; a teoria do risco integral, que não admite excludentes, é excepcional.",
+      "fundamento": "CF, art. 37, § 6º.",
+      "pegadinha": "Não basta comprovar dano e atuação estatal: é preciso nexo causal, e o Estado pode se valer de excludentes (regra do risco administrativo, não do risco integral).",
+      "dica": "Regra: risco administrativo (admite excludentes). Exceção: risco integral (não admite)."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "adm-0522",
+    "tema": "Modalidades de licitação - vedação de combinação",
+    "ref": "Cebraspe · PF · Agente Administrativo · 2025",
+    "enunciado": "É permitido ao administrador público, com justificativa no interesse público e na particularidade do caso concreto, combinar duas das modalidades de licitação previstas em lei.",
+    "gabarito": "E",
+    "mecanica": "excecao",
+    "explicacao": {
+      "porque": "A lei veda expressamente a criação de novas modalidades de licitação ou a combinação das já existentes, não havendo exceção por alegação de interesse público ou peculiaridade do caso concreto.",
+      "fundamento": "Lei 14.133/2021, art. 28, § 2º.",
+      "pegadinha": "Nenhuma justificativa de conveniência afasta essa vedação legal expressa.",
+      "dica": "Modalidades de licitação: taxativas, não se combinam nem se inventam novas."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "adm-0523",
+    "tema": "Contratação direta - dispensa e inexigibilidade",
+    "ref": "Cebraspe · PF · Agente Administrativo · 2025",
+    "enunciado": "A contratação direta por inexigibilidade de licitação é admitida quando há inviabilidade de competição, ao passo que, nos casos de contratação direta por dispensa de licitação, existe a possibilidade de competição que justifique a licitação, todavia a lei autoriza que a administração pública opte pela realização, ou não, do procedimento licitatório.",
+    "gabarito": "C",
+    "mecanica": "conceito",
+    "explicacao": {
+      "porque": "Na inexigibilidade, a competição é inviável; na dispensa, a competição é possível, mas o legislador autoriza, nas hipóteses legais, que a Administração opte por não licitar.",
+      "fundamento": "Lei 14.133/2021, arts. 74 e 75.",
+      "pegadinha": "A distinção central é: inexigibilidade = impossível competir; dispensa = possível competir, mas a lei libera não licitar.",
+      "dica": "Inexigibilidade: competição impossível. Dispensa: competição possível, mas dispensada por lei."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "adm-0524",
+    "tema": "Competência no processo administrativo - irrenunciabilidade",
+    "ref": "Cebraspe · PF · Agente Administrativo · 2025",
+    "enunciado": "A competência, no âmbito do processo administrativo federal, é irrenunciável e exercida pelos órgãos administrativos aos quais foi atribuída como própria, ressalvados os casos de delegação e avocação legalmente admitidos.",
+    "gabarito": "C",
+    "mecanica": "literal",
+    "explicacao": {
+      "porque": "A Lei 9.784/1999 estabelece que a competência é irrenunciável, exercida pelos órgãos a que foi atribuída como própria, salvo os casos de delegação e avocação legalmente previstos.",
+      "fundamento": "Lei 9.784/1999, art. 11.",
+      "pegadinha": "Delegação e avocação são formas de exercício da competência disciplinadas em lei, e não hipóteses de renúncia à titularidade.",
+      "dica": "Competência: irrenunciável; delegação/avocação não é exceção à irrenunciabilidade, apenas forma de exercício."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "adm-0525",
+    "tema": "Motivação por remissão (aliunde)",
+    "ref": "Cebraspe · PF · Agente Administrativo · 2025",
+    "enunciado": "A motivação de uma decisão administrativa deve ser específica, não podendo ser constituída por declaração de concordância com o conteúdo de notas técnicas, pareceres, informações, decisões ou propostas que tenham precedido a decisão.",
+    "gabarito": "E",
+    "mecanica": "excecao",
+    "explicacao": {
+      "porque": "É válida a motivação por remissão (aliunde): a declaração expressa de concordância com fundamentos de pareceres, informações ou decisões anteriores passa a integrar a motivação do ato.",
+      "fundamento": "Lei 9.784/1999, art. 50, § 1º.",
+      "pegadinha": "A lei admite expressamente essa forma de motivação, que o item nega existir.",
+      "dica": "Motivação aliunde (por remissão a parecer/nota técnica anterior) é válida."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "adm-0526",
+    "tema": "Princípio da motivação - forma",
+    "ref": "Cebraspe · PF · Agente Administrativo · 2025",
+    "enunciado": "Em decorrência do princípio da motivação, a administração pública deve indicar os fundamentos de fato e de direito de suas decisões, não se exigindo, em regra, formalidade específica.",
+    "gabarito": "C",
+    "mecanica": "conceito",
+    "explicacao": {
+      "porque": "A motivação apresenta as razões de fato e de direito da decisão, podendo ser simples, desde que suficiente e inteligível, não se exigindo, como regra geral, forma especial.",
+      "fundamento": "Lei 9.784/1999, arts. 2º e 50.",
+      "pegadinha": "A regra geral é informalidade da motivação; exigências específicas de forma existem apenas para determinados atos, como exceção.",
+      "dica": "Motivação: precisa de fundamento de fato e de direito, mas não de forma rígida, salvo exceções legais."
+    },
+    "lote": 900,
+    "origem": "banca"
   }
 ]

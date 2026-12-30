@@ -35170,5 +35170,661 @@
     },
     "lote": 1,
     "origem": "banca"
+  },
+  {
+    "id": "por-2151",
+    "tema": "Pontuação entre sujeito e predicado",
+    "ref": "Cebraspe · Câmara dos Deputados · Policial Legislativo · 2026",
+    "enunciado": "No trecho \"mesmo ideias inicialmente controversas tornam-se inevitáveis\" (final do segundo parágrafo do texto sobre a história da ciência), haveria prejuízo da correção gramatical caso se inserisse vírgula após a palavra \"controversas\".",
+    "gabarito": "C",
+    "mecanica": "conceito",
+    "explicacao": {
+      "porque": "Inserir vírgula entre sujeito e predicado prejudicaria a correção gramatical, pois a regra de pontuação proíbe separar esses termos por vírgula, mesmo quando o sujeito é extenso.",
+      "fundamento": "Regra geral de pontuação: não se separa sujeito de predicado por vírgula, independentemente do tamanho do sujeito.",
+      "pegadinha": "O candidato pode achar que um sujeito longo \"pede\" uma pausa gráfica antes do verbo, mas a extensão do sujeito não autoriza o uso da vírgula.",
+      "dica": "Sujeito extenso não é motivo para vírgula antes do verbo — essa regra não tem exceção por tamanho."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "por-2152",
+    "tema": "Oração subordinada substantiva subjetiva",
+    "ref": "Cebraspe · Câmara dos Deputados · Policial Legislativo · 2026",
+    "enunciado": "No segmento \"é preciso haver, sobretudo, convergência\" (final do primeiro parágrafo do texto sobre a história da ciência), a oração \"haver, sobretudo, convergência\" liga-se sintaticamente ao adjetivo \"preciso\".",
+    "gabarito": "E",
+    "mecanica": "conceito",
+    "explicacao": {
+      "porque": "A oração \"haver, sobretudo, convergência\" exerce função de sujeito da oração principal, e não de complemento do adjetivo \"preciso\".",
+      "fundamento": "Em construções como \"é preciso + infinitivo\", a oração infinitiva funciona como sujeito oracional (oração subordinada substantiva subjetiva), equivalente a \"haver convergência é preciso\".",
+      "pegadinha": "A proximidade entre o adjetivo \"preciso\" e a oração seguinte pode sugerir uma ligação de complemento nominal, quando na verdade se trata do sujeito da oração.",
+      "dica": "Teste a inversão: \"Haver convergência é preciso\" — o que vem antes do verbo de ligação é sujeito, não complemento do adjetivo."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "por-2153",
+    "tema": "Compreensão textual — hierarquia de informações",
+    "ref": "Cebraspe · Câmara dos Deputados · Policial Legislativo · 2026",
+    "enunciado": "De acordo com o texto sobre a história da ciência, as sincronizações provenientes de massas de dados e de ideias que, aos poucos, se vão articulando têm mais peso que a sucessão de lampejos isolados.",
+    "gabarito": "C",
+    "mecanica": "literal",
+    "explicacao": {
+      "porque": "O texto afirma que a história da ciência é \"menos uma sucessão de lampejos isolados e mais\" o resultado de sincronizações de dados e ideias, atribuindo maior peso a essas sincronizações.",
+      "fundamento": "Interpretação literal do último parágrafo, que estabelece uma comparação explícita entre as duas explicações para a história da ciência.",
+      "pegadinha": "É preciso identificar o conectivo \"menos... e mais\" como indicador de hierarquia entre as duas explicações, não apenas como uma lista de elementos equivalentes.",
+      "dica": "Em comparações do tipo \"menos X e mais Y\", o texto está atribuindo peso maior a Y."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "por-2154",
+    "tema": "Colocação pronominal em locução verbal",
+    "ref": "Cebraspe · Câmara dos Deputados · Policial Legislativo · 2026",
+    "enunciado": "Na oração \"Uma nova ideia pode se aproximar mais da verdade\" (segundo parágrafo), o emprego do pronome \"se\" entre as formas verbais \"pode\" e \"aproximar\" é típico de textos informais, de modo que, para garantir a formalidade e a correção gramatical do texto, tal pronome deveria ser deslocado para a posição enclítica à forma verbal \"aproximar\".",
+    "gabarito": "E",
+    "mecanica": "pegadinha",
+    "explicacao": {
+      "porque": "A posição do pronome \"se\" entre as formas verbais \"pode\" e \"aproximar\" é plenamente aceita na norma culta, não havendo necessidade de deslocá-lo para a ênclise em \"aproximar-se\".",
+      "fundamento": "Em locuções verbais (verbo auxiliar + infinitivo/gerúndio), o pronome átono pode ser colocado antes do auxiliar, entre os dois verbos (com hífen), ou depois do verbo principal, sendo as três posições gramaticalmente corretas.",
+      "pegadinha": "O item tenta fazer parecer que a intercalação do pronome é marca de informalidade, mas essa colocação é regular e formal em locuções verbais.",
+      "dica": "Em locuções verbais, pronome antes, no meio (com hífen) ou depois do verbo principal: as três posições são corretas."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "por-2155",
+    "tema": "Infinitivo pessoal",
+    "ref": "Cebraspe · Câmara dos Deputados · Policial Legislativo · 2026",
+    "enunciado": "Na oração \"para tornar mais rápido o atendimento telefônico em casos de emergência por engasgo\" (primeiro parágrafo do texto sobre atendimento a emergências), a flexão da forma verbal \"tornar\" no plural — tornarem — prejudicaria tanto a correção gramatical quanto o sentido original do texto.",
+    "gabarito": "E",
+    "mecanica": "conceito",
+    "explicacao": {
+      "porque": "A flexão do infinitivo \"tornarem\" é compatível com a referência a um sujeito plural, como \"medidas\", não causando prejuízo à correção nem ao sentido do texto.",
+      "fundamento": "O infinitivo pessoal flexiona-se livremente conforme seu sujeito, sobretudo quando esse sujeito é diferente do sujeito da oração principal ou pode ser identificado no contexto.",
+      "pegadinha": "O item generaliza, afirmando que a flexão prejudicaria \"tanto a correção quanto o sentido\"; basta encontrar um referente plural plausível para refutar as duas afirmações.",
+      "dica": "Infinitivo pessoal flexionado nunca é erro — ele apenas reforça a referência a um sujeito plural identificável."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "por-2156",
+    "tema": "Termos de especificação (adjunto adnominal)",
+    "ref": "Cebraspe · Câmara dos Deputados · Policial Legislativo · 2026",
+    "enunciado": "No último parágrafo do texto sobre atendimento a emergências, os termos \"do Voluntariado\" e \"Lucas\" (referentes à Lei do Voluntariado e à Lei Lucas) desempenham funções sintáticas distintas.",
+    "gabarito": "E",
+    "mecanica": "conceito",
+    "explicacao": {
+      "porque": "As duas expressões especificam o nome das leis a que se referem, exercendo a mesma função sintática de adjunto adnominal especificador.",
+      "fundamento": "Tanto um sintagma preposicionado (\"da Lei do Voluntariado\") quanto um nome próprio em especificação (\"Lei Lucas\") podem funcionar como especificadores de um substantivo, sem que a diferença de forma implique função distinta.",
+      "pegadinha": "A diferença formal entre uma expressão preposicionada e um nome próprio pode levar a crer, erradamente, que as funções sintáticas também diferem.",
+      "dica": "Forma diferente não implica função diferente — aqui, ambos os termos apenas identificam a lei mencionada."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "por-2157",
+    "tema": "Substituição lexical e sentido",
+    "ref": "Cebraspe · Câmara dos Deputados · Policial Legislativo · 2026",
+    "enunciado": "A substituição do termo preposicionado \"de morte\", em \"risco de morte iminente\" (segundo parágrafo do texto sobre atendimento a emergências), por \"mortal\" prejudicaria tanto as relações sintáticas estabelecidas no trecho quanto seu sentido original.",
+    "gabarito": "C",
+    "mecanica": "parafrase",
+    "explicacao": {
+      "porque": "A substituição por \"mortal\" alteraria a estrutura sintática (que passaria a dispensar a preposição) e o sentido, já que \"mortal\" qualifica o que causa morte, e não o que apenas representa possibilidade de morte.",
+      "fundamento": "Substituições vocabulares devem preservar a regência e o sentido original; \"risco de morte\" indica probabilidade, enquanto \"mortal\" indica causa efetiva de morte.",
+      "pegadinha": "Palavras do mesmo campo semântico (morte/mortal) parecem intercambiáveis, mas têm sentidos e construções sintáticas diferentes.",
+      "dica": "Antes de trocar uma palavra, verifique se a nova mantém a mesma regência e o mesmo sentido, não apenas o mesmo campo semântico."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "por-2158",
+    "tema": "Tipologia textual",
+    "ref": "Cebraspe · Câmara dos Deputados · Policial Legislativo · 2026",
+    "enunciado": "O texto sobre o projeto de lei de atendimento a emergências caracteriza-se como predominantemente expositivo.",
+    "gabarito": "C",
+    "mecanica": "conceito",
+    "explicacao": {
+      "porque": "O texto informa o conteúdo de uma proposta legislativa e explica as medidas nela previstas, o que caracteriza predominância da tipologia expositiva.",
+      "fundamento": "Textos expositivos têm como objetivo informar e explicar fatos ou ideias, podendo conter verbos de ação sem que isso descaracterize essa tipologia.",
+      "pegadinha": "A presença de verbos de ação (como \"acionar\", \"priorizar\") pode sugerir, erradamente, uma tipologia narrativa ou injuntiva, mas o objetivo central do texto continua sendo informar.",
+      "dica": "A tipologia se define pela finalidade predominante do texto, não apenas pela presença isolada de certos verbos."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "por-2159",
+    "tema": "Hierarquia informacional",
+    "ref": "Cebraspe · Câmara dos Deputados · Policial Legislativo · 2026",
+    "enunciado": "O período que inicia o primeiro parágrafo do texto sobre atendimento a emergências encerra a informação nuclear do texto.",
+    "gabarito": "C",
+    "mecanica": "conceito",
+    "explicacao": {
+      "porque": "O primeiro período apresenta o fato central — a aprovação do projeto de lei pela comissão —, enquanto os parágrafos seguintes apenas detalham essa informação.",
+      "fundamento": "Em textos jornalísticos, é comum que o período inicial condense a informação nuclear (lead), ficando os demais parágrafos responsáveis pelo detalhamento.",
+      "pegadinha": "O candidato pode considerar \"nuclear\" apenas o trecho com mais detalhes, mas o critério correto é o fato central do qual os demais decorrem.",
+      "dica": "Em textos de notícia, a informação mais importante costuma vir logo no início (lead), e o restante apenas detalha."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "por-2160",
+    "tema": "Partícula apassivadora x índice de indeterminação",
+    "ref": "Cebraspe · Câmara dos Deputados · Policial Legislativo · 2026",
+    "enunciado": "No segmento \"quando se perguntou a estudantes de séries iniciais em Chicago o que eles mais temiam\" (último parágrafo do texto sobre medos e fobias), o emprego do vocábulo \"se\" indica que o sujeito da primeira oração é indeterminado.",
+    "gabarito": "E",
+    "mecanica": "pegadinha",
+    "explicacao": {
+      "porque": "A oração \"o que eles mais temiam\" funciona como sujeito da construção passiva com \"se\"; ou seja, o \"se\" funciona como partícula apassivadora, e não como índice de indeterminação do sujeito.",
+      "fundamento": "Para distinguir as duas funções do \"se\", verifica-se se há um termo capaz de funcionar como sujeito paciente: havendo esse termo (aqui, a oração substantiva), trata-se de voz passiva sintética, não de indeterminação.",
+      "pegadinha": "A presença de um verbo que normalmente pede complemento preposicionado (\"perguntar a alguém\") pode induzir à leitura de indeterminação, mas o verdadeiro sujeito da construção é a oração que se segue.",
+      "dica": "Se é possível encontrar um \"sujeito paciente\" na frase, o \"se\" é apassivador, não indeterminador."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "por-2161",
+    "tema": "Verbos impessoais: haver x existir",
+    "ref": "Cebraspe · Câmara dos Deputados · Policial Legislativo · 2026",
+    "enunciado": "No segmento \"Há pessoas que realmente desmaiam ao ver sangue\" (terceiro parágrafo do texto sobre medos e fobias), a oração \"Há pessoas\" poderia ser reescrita como \"Existem pessoas\", sem prejuízo dos sentidos e da correção gramatical do texto; entretanto, as relações sintáticas estabelecidas na oração seriam alteradas, pois o termo \"pessoas\" deixaria de exercer a função de complemento verbal e passaria a funcionar como sujeito da oração.",
+    "gabarito": "C",
+    "mecanica": "conceito",
+    "explicacao": {
+      "porque": "A substituição de \"Há pessoas\" por \"Existem pessoas\" realmente altera a função sintática do termo \"pessoas\", que passa de complemento do verbo impessoal \"haver\" para sujeito do verbo pessoal \"existir\".",
+      "fundamento": "O verbo \"haver\" no sentido de existir é impessoal e não tem sujeito, sendo \"pessoas\" seu complemento; já \"existir\" é pessoal e concorda normalmente com seu sujeito.",
+      "pegadinha": "As duas frases têm sentido equivalente e são gramaticalmente corretas, o que pode levar a ignorar que a estrutura sintática interna mudou com a troca do verbo.",
+      "dica": "\"Haver\" (no sentido de existir) não tem sujeito; \"existir\" sempre tem — por isso a troca muda a função do termo seguinte."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "por-2162",
+    "tema": "Inferência textual",
+    "ref": "Cebraspe · Câmara dos Deputados · Policial Legislativo · 2026",
+    "enunciado": "Diferentemente do medo de armas de fogo, o medo de cobra é caracterizado no texto sobre medos e fobias como algo que independe de experiência prévia, é constante, ocorre em diferentes culturas e tem base biológica.",
+    "gabarito": "C",
+    "mecanica": "pegadinha",
+    "explicacao": {
+      "porque": "O texto associa o medo de cobras a uma reação inata, presente mesmo em chimpanzés sem contato prévio com o animal, e constante em diferentes culturas, o que indica base biológica; já o medo de armas de fogo é apresentado como algo que deveria ser aprendido.",
+      "fundamento": "A comparação entre reações inatas (evolutivas) e reações aprendidas (culturais) é central ao argumento do texto sobre a origem dos medos humanos.",
+      "pegadinha": "É preciso reunir informações de parágrafos diferentes (o exemplo dos chimpanzés e a menção às armas de fogo) para validar a comparação proposta no item.",
+      "dica": "Questões de inferência cruzam informações de partes distintas do texto — não busque a resposta em uma única frase isolada."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "por-2163",
+    "tema": "Significação de palavras",
+    "ref": "Cebraspe · Câmara dos Deputados · Policial Legislativo · 2026",
+    "enunciado": "No trecho \"as pessoas reagem de modos diferentes a diferentes estímulos atemorizantes\" (terceiro parágrafo do texto sobre medos e fobias), o vocábulo \"atemorizantes\" é empregado com o mesmo sentido de \"temerários\".",
+    "gabarito": "E",
+    "mecanica": "pegadinha",
+    "explicacao": {
+      "porque": "\"Atemorizante\" refere-se ao que causa medo, enquanto \"temerário\" qualifica quem age com imprudência ou algo arriscado; são sentidos diferentes, não sinônimos.",
+      "fundamento": "Palavras com radicais parecidos (temor/temerário) podem ter sentidos distintos; a análise semântica deve considerar o uso em contexto, não apenas a semelhança morfológica.",
+      "pegadinha": "A semelhança sonora e morfológica entre \"atemorizante\" e \"temerário\" induz à falsa impressão de sinonímia.",
+      "dica": "Palavras parecidas na forma nem sempre têm o mesmo sentido — desconfie de pares assim."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "por-2164",
+    "tema": "Aposto explicativo",
+    "ref": "Cebraspe · Câmara dos Deputados · Policial Legislativo · 2026",
+    "enunciado": "No texto sobre medos e fobias, tanto a expressão \"presumivelmente uma reação que minimizaria uma perda adicional de sangue\" (final do terceiro parágrafo) quanto a expressão \"perigos improváveis naquela cidade\" (final do último parágrafo) exercem a função sintática de aposto.",
+    "gabarito": "C",
+    "mecanica": "conceito",
+    "explicacao": {
+      "porque": "Ambas as expressões citadas acrescentam um comentário explicativo sobre um termo ou ideia anterior (a reação do desmaio e os perigos citados pelas crianças), caracterizando-se como apostos.",
+      "fundamento": "O aposto explicativo é um termo que esclarece, resume ou explica outro termo da oração, frequentemente isolado por vírgulas ou travessões.",
+      "pegadinha": "As duas expressões têm estruturas internas diferentes, o que pode sugerir que exercem funções diferentes, mas o critério de classificação é a função de explicar, não a forma.",
+      "dica": "Aposto explicativo é reconhecido pela função (explicar/comentar), não pela estrutura gramatical do segmento."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "por-2165",
+    "tema": "Concordância verbal com expressões partitivas",
+    "ref": "Cebraspe · Câmara dos Deputados · Policial Legislativo · 2026",
+    "enunciado": "Seria mantida a correção gramatical do texto, embora sua coerência fosse prejudicada, caso a forma verbal presente no trecho \"a maioria dos outros medos representa perigos evidentes\" (segundo parágrafo do texto sobre medos e fobias) fosse flexionada no plural — representam.",
+    "gabarito": "E",
+    "mecanica": "conceito",
+    "explicacao": {
+      "porque": "Com expressões partitivas como \"a maioria de\", admite-se a concordância tanto com o núcleo singular (\"a maioria\") quanto com o termo especificador no plural (\"dos outros medos\"), de modo que \"representam\" também é gramatical.",
+      "fundamento": "A concordância verbal com sujeitos partitivos é facultativa, podendo o verbo concordar com o substantivo coletivo partitivo ou com seu complemento no plural.",
+      "pegadinha": "O item afirma que a flexão no plural prejudicaria a coerência, mas essa é uma concordância tradicionalmente aceita e que não altera o sentido da frase.",
+      "dica": "Com \"a maioria/parte/metade de + plural\", o verbo pode ficar no singular ou no plural — ambas as formas são corretas."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "por-2166",
+    "tema": "Sinonímia contextual",
+    "ref": "Cebraspe · Câmara dos Deputados · Policial Legislativo · 2026",
+    "enunciado": "No primeiro parágrafo do texto sobre medos e fobias, os vocábulos \"medo\" e \"cautela\" são empregados como sinônimos.",
+    "gabarito": "E",
+    "mecanica": "pegadinha",
+    "explicacao": {
+      "porque": "No contexto, \"medo\" e \"cautela\" não são sinônimos: sentir medo é uma reação emocional, enquanto agir com cautela é uma atitude de prudência que pode ocorrer mesmo sem medo.",
+      "fundamento": "A análise de sinonímia deve considerar o contexto de uso; o texto mostra que é possível haver cautela sem necessariamente haver medo, como no caso das culturas que veneram as serpentes.",
+      "pegadinha": "Ambas as palavras pertencem a um campo semântico relacionado a reações diante do perigo, o que pode confundir quanto à sinonímia.",
+      "dica": "Palavras do mesmo campo semântico não são automaticamente sinônimas — verifique se podem ser trocadas sem mudar o sentido da frase."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "por-2167",
+    "tema": "Classes gramaticais e homonímia",
+    "ref": "Cebraspe · Câmara dos Deputados · Policial Legislativo · 2026",
+    "enunciado": "No último parágrafo do texto sobre medos e fobias, os vocábulos \"são\", em \"medos são adaptações\", e \"vão\", em \"geralmente em vão\", pertencem a classes de palavras distintas.",
+    "gabarito": "C",
+    "mecanica": "conceito",
+    "explicacao": {
+      "porque": "\"São\" é forma do verbo \"ser\", enquanto \"vão\" em \"em vão\" integra uma locução adverbial de sentido \"inutilmente\", não sendo forma verbal nesse contexto.",
+      "fundamento": "Palavras graficamente semelhantes a formas verbais podem pertencer a classes diferentes quando integram locuções fixas, como \"em vão\".",
+      "pegadinha": "A coincidência de forma com o verbo \"ir\" (\"vão\") pode levar à classificação errada do termo como verbo nos dois casos.",
+      "dica": "Em locuções fixas como \"em vão\" e \"à toa\", o elemento não funciona mais como a classe gramatical de sua forma de origem."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "por-2168",
+    "tema": "Predicativo do sujeito",
+    "ref": "Cebraspe · Câmara dos Deputados · Policial Legislativo · 2026",
+    "enunciado": "O termo \"aterrorizados\", em \"chimpanzés nascidos em cativeiro gritam aterrorizados\" (primeiro parágrafo do texto sobre medos e fobias), exerce a mesma função sintática que o termo \"óbvia\", em \"A linha comum é óbvia\" (segundo parágrafo).",
+    "gabarito": "C",
+    "mecanica": "conceito",
+    "explicacao": {
+      "porque": "Tanto \"aterrorizados\" quanto \"óbvia\" atribuem uma característica ou estado ao sujeito de suas respectivas orações, exercendo a mesma função sintática de predicativo do sujeito.",
+      "fundamento": "O predicativo do sujeito pode aparecer em orações com verbo de ligação (\"é óbvia\") ou com verbos significativos que admitem valor atributivo (\"gritam aterrorizados\"), não se restringindo a uma única estrutura.",
+      "pegadinha": "As estruturas são diferentes (um verbo de ligação clássico e outro verbo pleno), o que pode sugerir funções diferentes, mas isso não impede a mesma classificação.",
+      "dica": "Predicativo do sujeito pode ocorrer mesmo com verbos que não são de ligação, desde que atribuam estado ou qualidade ao sujeito."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "por-2169",
+    "tema": "Pontuação em enumerações",
+    "ref": "Cebraspe · Câmara dos Deputados · Policial Legislativo · 2026",
+    "enunciado": "No trecho \"Deveríamos ter medo de armas de fogo, de dirigir em alta velocidade, de andar de carro sem cinto de segurança, de fluido de isqueiro e do secador de cabelo perto da banheira, e não de cobras\" (último parágrafo do texto sobre medos e fobias), a substituição da vírgula empregada imediatamente após \"banheira\" por ponto e vírgula e a supressão do termo \"e\", em \"e não de cobras\", manteriam a correção gramatical e a coerência das ideias do texto.",
+    "gabarito": "C",
+    "mecanica": "conceito",
+    "explicacao": {
+      "porque": "O ponto e vírgula pode isolar o último item de uma enumeração mais complexa para dar-lhe destaque, e a retirada do \"e\" não compromete a leitura, pois a pontuação proposta já sinaliza a quebra entre os elementos.",
+      "fundamento": "Em enumerações extensas, o ponto e vírgula separa itens de forma mais marcada que a vírgula, permitindo inclusive a supressão de conjunções aditivas sem prejuízo da coerência.",
+      "pegadinha": "A supressão do \"e\" pode parecer, à primeira vista, prejudicial à conexão entre os itens, mas a pontuação proposta compensa essa função conectiva.",
+      "dica": "Pontuação forte (ponto e vírgula) pode substituir a função de uma conjunção em enumerações."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "por-2170",
+    "tema": "Redação oficial — impessoalidade",
+    "ref": "Cebraspe · Polícia Federal · Agente, Escrivão e Papiloscopista · 2025",
+    "enunciado": "Com base no Manual de Redação da Presidência da República, julgue o item: os assuntos objetos dos expedientes oficiais devem ser tratados de forma estritamente impessoal, uma vez que a redação oficial é elaborada sempre em nome do serviço público e em atendimento ao interesse geral dos cidadãos.",
+    "gabarito": "C",
+    "mecanica": "conceito",
+    "explicacao": {
+      "porque": "A redação oficial deve tratar os assuntos de forma impessoal, pois representa o serviço público e atende ao interesse geral, e não interesses pessoais de quem a redige.",
+      "fundamento": "Um dos princípios da redação oficial, segundo o Manual de Redação da Presidência da República, é a impessoalidade, que afasta impressões ou interesses particulares do texto administrativo.",
+      "pegadinha": "Pode-se confundir impessoalidade com ausência de clareza ou de cortesia, mas o princípio trata apenas da ausência de marcas pessoais e subjetivas.",
+      "dica": "Impessoalidade significa que o texto fala em nome do serviço público, não da pessoa que escreve."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "por-2171",
+    "tema": "Redação oficial — pronomes de tratamento",
+    "ref": "Cebraspe · Polícia Federal · Agente, Escrivão e Papiloscopista · 2025",
+    "enunciado": "Com base no Manual de Redação da Presidência da República, julgue o item: na redação oficial, os pronomes de tratamento são empregados em três contextos: endereçamento, vocativo e corpo do texto.",
+    "gabarito": "C",
+    "mecanica": "literal",
+    "explicacao": {
+      "porque": "O Manual distingue endereçamento, vocativo e corpo do texto como contextos de emprego dos pronomes de tratamento, cada um com regras próprias.",
+      "fundamento": "Essa distinção evita, por exemplo, que a forma usada no vocativo seja empregada da mesma maneira no endereçamento de um documento oficial.",
+      "pegadinha": "Pode-se supor que há uma única forma de emprego para os pronomes de tratamento em qualquer posição do documento, mas as regras variam conforme o contexto.",
+      "dica": "Memorize os três contextos de uso dos pronomes de tratamento: endereçamento, vocativo e corpo do texto."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "por-2172",
+    "tema": "Crase",
+    "ref": "Cebraspe · Polícia Federal · Agente Administrativo · 2025",
+    "enunciado": "No texto sobre criatividade e pensamento, que afirma que a criatividade parece a muitos \"restrita apenas àqueles que já nasceram com aptidões artísticas ou inventivas\", é opcional o emprego do acento indicativo de crase no vocábulo \"àqueles\".",
+    "gabarito": "E",
+    "mecanica": "conceito",
+    "explicacao": {
+      "porque": "A crase em \"àqueles\" é obrigatória, e não opcional, pois o adjetivo \"restrita\" exige a preposição \"a\", que se funde ao \"a\" inicial do pronome demonstrativo \"aqueles\".",
+      "fundamento": "Ocorre crase diante de pronomes demonstrativos iniciados por \"a\" (aquele, aquela, aquilo) sempre que o termo regente exigir a preposição \"a\", como fazem adjetivos de regência (restrito a).",
+      "pegadinha": "O candidato pode pensar que há opcionalidade porque o pronome demonstrativo \"parece\" facultativo, mas a regência do adjetivo \"restrita\" torna a crase obrigatória.",
+      "dica": "\"Restrito/restrita A\" exige preposição; antes de \"aquele(s)/aquela(s)\" com essa regência, a crase é obrigatória."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "por-2173",
+    "tema": "Compreensão textual",
+    "ref": "Cebraspe · Polícia Federal · Agente Administrativo · 2025",
+    "enunciado": "De acordo com o texto sobre criatividade e pensamento, muitas pessoas descreem da própria capacidade criativa.",
+    "gabarito": "C",
+    "mecanica": "parafrase",
+    "explicacao": {
+      "porque": "O texto afirma que a criatividade parece a muitos \"algo inacessível\", o que equivale a dizer que muitas pessoas descreem da própria capacidade criativa.",
+      "fundamento": "A paráfrase de uma ideia do texto é válida desde que preserve o sentido original, mesmo usando palavras diferentes das do texto-base.",
+      "pegadinha": "O item usa palavras diferentes das do texto (\"descreem\"), o que pode gerar dúvida sobre se a ideia é realmente a mesma, mas o sentido é equivalente.",
+      "dica": "Em questões de compreensão textual, busque a equivalência de sentido, não a repetição literal das palavras do texto."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "por-2174",
+    "tema": "Coesão referencial",
+    "ref": "Cebraspe · Polícia Federal · Agente Administrativo · 2025",
+    "enunciado": "No quinto parágrafo do texto sobre criatividade e pensamento, os termos \"aquele\" (primeiro período) e \"Ele\" (segundo período) têm o mesmo referente.",
+    "gabarito": "C",
+    "mecanica": "conceito",
+    "explicacao": {
+      "porque": "O termo \"aquele\" identifica o pensamento convergente, e o pronome \"Ele\" retoma esse mesmo pensamento no período seguinte, mantendo a continuidade temática.",
+      "fundamento": "Pronomes pessoais retos (ele/ela) frequentemente retomam um referente já mencionado anteriormente no texto, garantindo a coesão referencial.",
+      "pegadinha": "É preciso rastrear corretamente a que elemento cada pronome se refere no parágrafo, já que há dois tipos de pensamento (convergente e divergente) em discussão.",
+      "dica": "Para checar a coesão referencial, substitua o pronome pelo termo que você acredita ser o referente e veja se o sentido se mantém."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "por-2175",
+    "tema": "Fidelidade ao texto",
+    "ref": "Cebraspe · Polícia Federal · Agente Administrativo · 2025",
+    "enunciado": "Entende-se da leitura do texto sobre criatividade e pensamento que a criatividade é fruto da combinação entre os pensamentos convergente e divergente.",
+    "gabarito": "E",
+    "mecanica": "pegadinha",
+    "explicacao": {
+      "porque": "O texto atribui a criatividade diretamente à capacidade de pensamento divergente, segundo Guilford, sem afirmar que ela resulte de uma combinação entre os dois tipos de pensamento.",
+      "fundamento": "Questões de fidelidade textual exigem que a informação apresentada no item corresponda exatamente ao que o texto afirma, sem acréscimos.",
+      "pegadinha": "O item acrescenta uma relação de \"combinação\" entre os dois pensamentos que não está no texto, o que pode parecer uma conclusão lógica, mas extrapola o conteúdo.",
+      "dica": "Cuidado com itens que \"somam\" conceitos do texto de forma que o autor não afirmou."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "por-2176",
+    "tema": "Posicionamento do autor no texto",
+    "ref": "Cebraspe · Polícia Federal · Agente Administrativo · 2025",
+    "enunciado": "O autor do texto sobre criatividade e pensamento argumenta contra a proposta de J. P. Guilford sobre o raciocínio humano.",
+    "gabarito": "E",
+    "mecanica": "pegadinha",
+    "explicacao": {
+      "porque": "O autor apresenta a proposta de Guilford de forma expositiva e informa que ela segue aceita pela comunidade científica, sem construir nenhuma argumentação contrária a ela.",
+      "fundamento": "Identificar o posicionamento do autor exige observar se há marcas de concordância, neutralidade ou discordância explícitas no texto.",
+      "pegadinha": "A simples exposição de uma teoria pode ser confundida com uma tomada de posição crítica, quando na verdade o autor apenas relata e endossa a teoria.",
+      "dica": "Expor uma teoria de forma neutra ou favorável não é o mesmo que argumentar contra ela."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "por-2177",
+    "tema": "Interpretação — comparação de conceitos",
+    "ref": "Cebraspe · Polícia Federal · Agente Administrativo · 2025",
+    "enunciado": "No texto sobre criatividade e pensamento, o pensamento convergente é apresentado como mais complexo para os seres humanos que o divergente.",
+    "gabarito": "E",
+    "mecanica": "pegadinha",
+    "explicacao": {
+      "porque": "O texto não atribui maior complexidade ao pensamento convergente; pelo contrário, apresenta-o como mais estruturado e direto, enquanto o divergente é descrito como mais fluido e que explora conexões menos óbvias.",
+      "fundamento": "Comparações de grau (mais complexo, mais simples) só podem ser confirmadas se estiverem textualmente sustentadas; aqui o texto não faz esse juízo de complexidade.",
+      "pegadinha": "O caráter \"estruturado\" do pensamento convergente pode ser confundido com maior complexidade, quando na verdade indica apenas um percurso mais linear.",
+      "dica": "Não confunda \"estruturado/organizado\" com \"mais complexo\" — são noções diferentes."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "por-2178",
+    "tema": "Referência de adjetivo",
+    "ref": "Cebraspe · Polícia Federal · Agente Administrativo · 2025",
+    "enunciado": "No primeiro período do texto sobre criatividade e pensamento, o termo \"incapazes\" refere-se ao substantivo \"animais\".",
+    "gabarito": "C",
+    "mecanica": "conceito",
+    "explicacao": {
+      "porque": "O adjetivo \"incapazes\" refere-se aos \"outros animais\", mencionados imediatamente antes no período, concordando com esse substantivo no plural.",
+      "fundamento": "Adjetivos geralmente se referem ao substantivo mais próximo com o qual concordam em gênero e número, sobretudo quando o sentido reforça essa relação.",
+      "pegadinha": "A oração é longa, o que pode dificultar a identificação rápida do substantivo ao qual o adjetivo se refere.",
+      "dica": "Para achar o referente de um adjetivo, procure o substantivo mais próximo que concorde em gênero e número e faça sentido com ele."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "por-2179",
+    "tema": "Paralelismo sintático e flexão verbal",
+    "ref": "Cebraspe · Polícia Federal · Agente Administrativo · 2025",
+    "enunciado": "No trecho \"ou chegar a conclusões após uma análise\" (segundo período do quarto parágrafo do texto sobre criatividade e pensamento), o verbo \"chegar\" poderia ser flexionado no plural — chegarem — sem prejuízo da correção gramatical e do sentido original do texto.",
+    "gabarito": "E",
+    "mecanica": "conceito",
+    "explicacao": {
+      "porque": "\"Resolver\" e \"chegar\" estão coordenados sob a mesma estrutura (\"podem ser usados para\"), de modo que flexionar apenas \"chegar\" no plural quebraria esse paralelismo.",
+      "fundamento": "Em estruturas coordenadas com verbos no infinitivo, os dois termos devem manter a mesma forma para preservar o paralelismo sintático.",
+      "pegadinha": "O item isola o verbo \"chegar\" da estrutura coordenada em que está inserido, fazendo parecer que sua flexão isolada seria inofensiva.",
+      "dica": "Antes de flexionar um verbo isolado, veja se ele está coordenado a outro — a flexão precisa respeitar o paralelismo."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "por-2180",
+    "tema": "Concordância nominal na voz passiva",
+    "ref": "Cebraspe · Polícia Federal · Agente Administrativo · 2025",
+    "enunciado": "No último período do terceiro parágrafo do texto sobre IA e segurança cibernética, o termo \"utilizadas\" está flexionado no feminino plural porque estabelece concordância com \"pessoas famosas e celebridades\".",
+    "gabarito": "E",
+    "mecanica": "pegadinha",
+    "explicacao": {
+      "porque": "O particípio \"utilizadas\" concorda com o núcleo do sujeito da oração, \"imagens\", e não com \"pessoas famosas e celebridades\", que apenas especifica de quem são as imagens.",
+      "fundamento": "Na voz passiva analítica, o particípio concorda em gênero e número com o sujeito paciente da oração.",
+      "pegadinha": "A proximidade entre \"utilizadas\" e \"pessoas famosas e celebridades\" pode induzir à concordância incorreta com esse termo, ignorando o verdadeiro sujeito da oração.",
+      "dica": "Para achar com quem o particípio concorda na passiva, identifique o sujeito da oração, não o termo mais próximo."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "por-2181",
+    "tema": "Interpretação — informação não afirmada",
+    "ref": "Cebraspe · Polícia Federal · Agente Administrativo · 2025",
+    "enunciado": "Segundo o texto sobre IA e segurança cibernética, a IA generativa tem crescido de forma exponencial, assim como a adoção de medidas de segurança cibernética.",
+    "gabarito": "E",
+    "mecanica": "pegadinha",
+    "explicacao": {
+      "porque": "O texto afirma apenas que a adoção de medidas de segurança se tornou essencial, mas não declara que essa adoção venha efetivamente crescendo de forma exponencial, como o crescimento da IA generativa.",
+      "fundamento": "Itens de interpretação exigem que cada afirmação tenha correspondência explícita ou logicamente necessária no texto, sem acréscimos não autorizados.",
+      "pegadinha": "A proximidade entre as duas ideias (crescimento da IA e necessidade de segurança) no mesmo parágrafo pode sugerir, erradamente, que ambas crescem no mesmo ritmo.",
+      "dica": "\"Necessário\" não é sinônimo de \"crescente\" — não confunda necessidade de algo com sua efetiva expansão."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "por-2182",
+    "tema": "Regência verbal",
+    "ref": "Cebraspe · Polícia Federal · Agente Administrativo · 2025",
+    "enunciado": "O verbo \"induzir\" (terceiro período do terceiro parágrafo do texto sobre IA e segurança cibernética, em \"induzir fraudes\"), na acepção em que está empregado no texto, comporta-se como transitivo direto, não admitindo, portanto, que seu complemento seja introduzido pela preposição \"a\".",
+    "gabarito": "C",
+    "mecanica": "conceito",
+    "explicacao": {
+      "porque": "Na acepção empregada no texto (\"induzir fraudes\"), o verbo \"induzir\" tem sentido de provocar/ocasionar e é transitivo direto, recebendo complemento sem preposição.",
+      "fundamento": "A regência de um verbo pode variar conforme sua acepção; \"induzir\" também admite uso transitivo indireto com \"a\" em outros sentidos (como \"induzir alguém a erro\"), mas não na acepção do texto.",
+      "pegadinha": "O item pode ser confundido com uma generalização sobre todos os usos do verbo, quando na verdade o julgamento está restrito à acepção específica do texto.",
+      "dica": "A regência de um verbo pode mudar conforme o sentido empregado — analise sempre o contexto, não apenas o verbo isolado."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "por-2183",
+    "tema": "Interpretação — limites da inferência",
+    "ref": "Cebraspe · Polícia Federal · Agente Administrativo · 2025",
+    "enunciado": "De acordo com o texto sobre IA e segurança cibernética, os crimes cibernéticos em que se utiliza a tecnologia deepfake são os que mais crescem no Brasil.",
+    "gabarito": "E",
+    "mecanica": "pegadinha",
+    "explicacao": {
+      "porque": "O texto apresenta apenas o percentual de crescimento das deepfakes, sem compará-lo ao crescimento de outros tipos de crimes cibernéticos, de modo que não é possível concluir que sejam os que mais crescem no Brasil.",
+      "fundamento": "Uma conclusão comparativa (mais, menos, o que mais cresce) só é válida se o texto fornecer uma base de comparação entre os elementos citados.",
+      "pegadinha": "O alto percentual citado (830%) impressiona e pode levar à falsa conclusão de liderança em crescimento, mesmo sem comparação explícita com outros crimes.",
+      "dica": "Um número alto isolado não prova superioridade relativa — é preciso haver comparação explícita no texto."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "por-2184",
+    "tema": "Interpretação — extrapolação indevida",
+    "ref": "Cebraspe · Polícia Federal · Agente Administrativo · 2025",
+    "enunciado": "Conclui-se do texto sobre IA e segurança cibernética que o Brasil lidera o ranking mundial de fraudes cometidas em ambiente virtual baseadas na utilização de imagens de pessoas famosas e celebridades.",
+    "gabarito": "E",
+    "mecanica": "pegadinha",
+    "explicacao": {
+      "porque": "Os dados do texto referem-se apenas ao Brasil, sem qualquer comparação com outros países, de modo que não é possível concluir que o Brasil lidere um ranking mundial de fraudes com deepfakes.",
+      "fundamento": "Conclusões sobre liderança ou comparação internacional exigem dados comparativos entre países, que o texto não apresenta.",
+      "pegadinha": "Dados percentuais expressivos sobre o Brasil podem levar à falsa generalização de uma liderança mundial, que extrapola o que foi informado.",
+      "dica": "Dados nacionais isolados nunca sustentam, por si, conclusões sobre ranking mundial."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "por-2185",
+    "tema": "Coesão e pronomes relativos/demonstrativos",
+    "ref": "Cebraspe · Polícia Federal · Agente Administrativo · 2025",
+    "enunciado": "A substituição de \"Isso\" (segundo período do segundo parágrafo do texto sobre IA e segurança cibernética) por \"O que\" prejudicaria a correção gramatical do texto.",
+    "gabarito": "C",
+    "mecanica": "conceito",
+    "explicacao": {
+      "porque": "A substituição de \"Isso\" por \"O que\" prejudicaria a correção gramatical, pois \"O que\" inicia tipicamente uma oração relativa ou subordinada, e não um período independente que retoma uma ideia anterior.",
+      "fundamento": "Pronomes demonstrativos como \"isso\" podem iniciar períodos retomando ideias anteriores; já pronomes relativos como \"o que\" exigem uma oração anterior da qual dependam sintaticamente.",
+      "pegadinha": "\"Isso\" e \"o que\" podem parecer intercambiáveis por retomarem informação anterior, mas pertencem a classes diferentes com exigências sintáticas distintas.",
+      "dica": "\"O que\" normalmente inicia uma oração subordinada, dependente de outra; \"isso\" pode abrir período novo e independente."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "por-2186",
+    "tema": "Reescrita e funções sintáticas",
+    "ref": "Cebraspe · Polícia Federal · Agente Administrativo · 2025",
+    "enunciado": "No primeiro período do terceiro parágrafo do texto sobre IA e segurança cibernética, a supressão da expressão \"é o que\" alteraria as relações sintáticas entre elementos do período, mas manteria a coerência das ideias e a correção gramatical do texto.",
+    "gabarito": "C",
+    "mecanica": "conceito",
+    "explicacao": {
+      "porque": "Com a supressão de \"é o que\", o termo \"Um exemplo...\" passa a exercer a função de sujeito do verbo \"ocorre\", alterando a relação sintática original sem comprometer a coerência ou a correção gramatical.",
+      "fundamento": "Reescritas que eliminam expressões expletivas ou de realce costumam reorganizar as funções sintáticas da frase, mas podem preservar o sentido geral.",
+      "pegadinha": "Qualquer alteração estrutural pode parecer, por si, um erro gramatical, mas a nova estrutura, embora diferente, permanece correta.",
+      "dica": "Alterar a estrutura sintática de uma frase não é, por si, errado — avalie se a nova versão continua gramatical e com o mesmo sentido."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "por-2187",
+    "tema": "Pontuação — travessão e aposto",
+    "ref": "Cebraspe · Polícia Federal · Agente Administrativo · 2025",
+    "enunciado": "O emprego de travessão no lugar da vírgula após \"deepfakes\" (primeiro período do terceiro parágrafo do texto sobre IA e segurança cibernética) manteria a correção gramatical do texto sem prejuízo de seu sentido original.",
+    "gabarito": "C",
+    "mecanica": "conceito",
+    "explicacao": {
+      "porque": "O travessão pode substituir a vírgula para introduzir o aposto explicativo que define o termo \"deepfakes\", sem alterar a correção gramatical nem o sentido do texto.",
+      "fundamento": "Travessão e vírgula podem, em certos contextos, cumprir função equivalente ao isolar explicações, apostos ou comentários dentro do período.",
+      "pegadinha": "O travessão costuma ser associado a rupturas bruscas no discurso, o que pode levar à rejeição de seu uso em uma explicação mais \"suave\" como essa.",
+      "dica": "Travessão e vírgula podem alternar-se para isolar apostos explicativos, sem mudança de sentido."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "por-2188",
+    "tema": "Partícula apassivadora x índice de indeterminação",
+    "ref": "Cebraspe · Polícia Federal · Agente Administrativo · 2025",
+    "enunciado": "Em \"Trata-se de uma tática\" (terceiro período do terceiro parágrafo do texto sobre IA e segurança cibernética), o vocábulo \"se\" funciona como pronome apassivador.",
+    "gabarito": "E",
+    "mecanica": "pegadinha",
+    "explicacao": {
+      "porque": "Em \"trata-se de\", o verbo é transitivo indireto, estrutura incompatível com a voz passiva sintética; portanto, o \"se\" funciona como índice de indeterminação do sujeito, e não como partícula apassivadora.",
+      "fundamento": "A partícula apassivadora exige verbo transitivo direto e um sujeito paciente; verbos de regência com preposição obrigatória, como \"tratar-se de\", indeterminam o sujeito com o \"se\".",
+      "pegadinha": "A expressão \"trata-se de\" é frequentemente confundida com uma construção passiva por conter o \"se\", mas sua regência indireta impede essa classificação.",
+      "dica": "Verbo exigindo preposição obrigatória + \"se\" = índice de indeterminação do sujeito, nunca partícula apassivadora."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "por-2189",
+    "tema": "Crase em locuções adverbiais",
+    "ref": "Cebraspe · Polícia Federal · Agente Administrativo · 2025",
+    "enunciado": "Na expressão \"Não à toa\" (último período do terceiro parágrafo do texto sobre IA e segurança cibernética), é facultativo o emprego do sinal indicativo de crase no vocábulo \"à\".",
+    "gabarito": "E",
+    "mecanica": "conceito",
+    "explicacao": {
+      "porque": "Na locução adverbial feminina \"à toa\", o acento indicativo de crase é obrigatório, não sendo facultativa sua supressão.",
+      "fundamento": "Locuções adverbiais femininas formadas por \"a\" + substantivo feminino (à toa, às pressas, à noite) recebem crase obrigatória, por tradição e uso consagrado.",
+      "pegadinha": "O caráter idiomático da expressão \"à toa\" pode levar a pensar que o acento é apenas estilístico ou facultativo.",
+      "dica": "Em locuções adverbiais femininas fixas como \"à toa\", \"às vezes\", \"à vontade\", a crase é obrigatória."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "por-2190",
+    "tema": "Redação oficial — pronomes de tratamento",
+    "ref": "Cebraspe · Polícia Federal · Agente Administrativo · 2025",
+    "enunciado": "Com base no Manual de Redação da Presidência da República, julgue o item: no corpo do texto de uma correspondência oficial, os pronomes de tratamento podem ser empregados em sua forma abreviada ou por extenso.",
+    "gabarito": "C",
+    "mecanica": "literal",
+    "explicacao": {
+      "porque": "O Manual de Redação da Presidência da República admite o uso dos pronomes de tratamento tanto na forma abreviada quanto por extenso no corpo do texto de correspondências oficiais.",
+      "fundamento": "A flexibilidade entre forma abreviada e forma por extenso é prevista especificamente para o corpo do texto, havendo orientações distintas para vocativo e endereçamento.",
+      "pegadinha": "Pode-se supor que há uma única forma obrigatória (abreviada ou por extenso) para todo o documento, quando a regra específica trata apenas do corpo do texto.",
+      "dica": "No corpo do texto, tanto a forma abreviada quanto a forma por extenso dos pronomes de tratamento são aceitas."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "por-2191",
+    "tema": "Redação oficial — clareza e precisão",
+    "ref": "Cebraspe · Polícia Federal · Agente Administrativo · 2025",
+    "enunciado": "Com base no Manual de Redação da Presidência da República, julgue o item: nas comunicações oficiais, deve-se evitar o emprego de palavras e expressões simples, assim como o de frases curtas.",
+    "gabarito": "E",
+    "mecanica": "pegadinha",
+    "explicacao": {
+      "porque": "O Manual de Redação recomenda exatamente o oposto do que o item afirma: o uso de palavras e expressões simples e de frases curtas favorece a clareza e a precisão da comunicação oficial.",
+      "fundamento": "Clareza e precisão, como qualidades da redação oficial, dependem de linguagem direta e acessível, ainda que termos técnicos sejam eventualmente necessários.",
+      "pegadinha": "O item inverte a orientação do Manual, associando simplicidade a algo que \"deve ser evitado\", quando na verdade é recomendada.",
+      "dica": "Clareza na redação oficial pede frases curtas e palavras simples — o contrário do que itens assim costumam insinuar."
+    },
+    "lote": 900,
+    "origem": "banca"
   }
 ]

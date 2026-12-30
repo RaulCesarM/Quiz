@@ -7710,5 +7710,837 @@
     },
     "lote": 1,
     "origem": "banca"
+  },
+  {
+    "id": "ppe-0483",
+    "tema": "Juizados especiais criminais - oralidade",
+    "ref": "Cebraspe · Câmara dos Deputados · Policial Legislativo · 2026",
+    "enunciado": "Nos juizados especiais criminais, é vedada a prolação de sentença exclusivamente oral, sendo obrigatória a sua reprodução integral a termo escrito, sob pena de nulidade absoluta.",
+    "gabarito": "E",
+    "mecanica": "pegadinha",
+    "explicacao": {
+      "porque": "A Lei dos Juizados Especiais Criminais é informada pelos critérios de oralidade, simplicidade e informalidade, o que é incompatível com uma exigência genérica de transcrição integral de toda sentença sob pena de nulidade absoluta.",
+      "fundamento": "Lei 9.099/1995, arts. 62, 65 e 81, § 3º.",
+      "pegadinha": "O item tenta transformar a oralidade, que é a marca do procedimento sumaríssimo, em causa de nulidade, invertendo a lógica da lei.",
+      "dica": "Juizado especial = oralidade e simplicidade; não existe regra geral de nulidade por falta de transcrição integral."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "ppe-0484",
+    "tema": "Termo circunstanciado de ocorrência",
+    "ref": "Cebraspe · Câmara dos Deputados · Policial Legislativo · 2026",
+    "enunciado": "O termo circunstanciado de ocorrência deve ser lavrado obrigatoriamente na delegacia de polícia, pela autoridade policial competente - o delegado de polícia -, sendo vedada sua elaboração no local dos fatos ou por outra autoridade pública.",
+    "gabarito": "E",
+    "mecanica": "excecao",
+    "explicacao": {
+      "porque": "O TCO é um registro simplificado de infração de menor potencial ofensivo; a jurisprudência do STF admite sua lavratura por outros agentes e órgãos de segurança habilitados, e não apenas pelo delegado dentro da delegacia.",
+      "fundamento": "Lei 9.099/1995, art. 69; STF, ADI 5.637.",
+      "pegadinha": "A banca restringe algo que a lei e o STF tratam de forma mais flexível quanto ao agente e ao local de lavratura.",
+      "dica": "TCO não é monopólio do delegado nem precisa ser feito só na delegacia."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "ppe-0485",
+    "tema": "Transação penal - efeitos",
+    "ref": "Cebraspe · Câmara dos Deputados · Policial Legislativo · 2026",
+    "enunciado": "A transação penal, no âmbito dos juizados especiais criminais, apesar de não implicar reconhecimento de culpa, gera antecedentes criminais e produz efeitos de reincidência.",
+    "gabarito": "E",
+    "mecanica": "conceito",
+    "explicacao": {
+      "porque": "A transação penal é um acordo despenalizador que expressamente não gera reincidência nem maus antecedentes; existe apenas um registro específico, usado só para impedir nova transação no prazo legal.",
+      "fundamento": "Lei 9.099/1995, art. 76, §§ 4º e 6º.",
+      "pegadinha": "O item inverte a regra: a transação é desenhada justamente para não gerar os efeitos estigmatizantes de uma condenação.",
+      "dica": "Transação penal não é condenação: sem reincidência, sem antecedentes, só um controle interno de 5 anos."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "ppe-0486",
+    "tema": "Prisão preventiva - sistema acusatório",
+    "ref": "Cebraspe · Câmara dos Deputados · Policial Legislativo · 2026",
+    "enunciado": "É vedada ao juiz, de ofício, a conversão da prisão em flagrante em prisão preventiva sem a provocação do Ministério Público, do querelante ou mediante representação da autoridade policial.",
+    "gabarito": "C",
+    "mecanica": "literal",
+    "explicacao": {
+      "porque": "O modelo acusatório adotado pelo CPP impede a atuação judicial de ofício para decretar prisões cautelares: o juiz depende de provocação do MP, do querelante ou de representação da autoridade policial.",
+      "fundamento": "CPP, art. 311.",
+      "pegadinha": "Não há pegadinha: o item reproduz corretamente a vedação à iniciativa judicial de ofício nessa fase.",
+      "dica": "Juiz não decreta prisão de ofício na fase pré-processual: precisa ser provocado."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "ppe-0487",
+    "tema": "Liberdade provisória no tráfico",
+    "ref": "Cebraspe · Câmara dos Deputados · Policial Legislativo · 2026",
+    "enunciado": "É incabível a liberdade provisória, com ou sem fiança, ao preso em flagrante por tráfico ilícito de entorpecente, em razão da vedação prevista na legislação que disciplina a matéria.",
+    "gabarito": "E",
+    "mecanica": "pegadinha",
+    "explicacao": {
+      "porque": "A vedação constitucional à fiança no tráfico não equivale a uma prisão preventiva automática; o STF afastou a interpretação de que a liberdade provisória seria sempre incabível, exigindo fundamentação concreta para a prisão.",
+      "fundamento": "STF, HC 104.339; CPP, arts. 312 e 321.",
+      "pegadinha": "Inafiançável não é sinônimo de preso obrigatoriamente: a prisão cautelar continua exigindo motivação concreta de necessidade.",
+      "dica": "Tráfico: pode não ter fiança, mas a liberdade provisória sem fiança pode ser concedida se não houver motivo para prisão."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "ppe-0488",
+    "tema": "Cumprimento de mandado de prisão",
+    "ref": "Cebraspe · Câmara dos Deputados · Policial Legislativo · 2026",
+    "enunciado": "No caso específico de prisão preventiva, o mandado de prisão regularmente decretado poderá ser cumprido pela autoridade policial no domicílio do infrator, independentemente do seu consentimento, a qualquer dia e horário, inclusive durante a noite.",
+    "gabarito": "E",
+    "mecanica": "literal",
+    "explicacao": {
+      "porque": "A garantia constitucional da inviolabilidade domiciliar somente permite o ingresso forçado, sem consentimento, durante o dia; à noite, o ingresso depende de consentimento do morador ou de hipóteses excepcionais como flagrante, desastre ou prestação de socorro.",
+      "fundamento": "CF, art. 5º, XI; CPP, art. 293.",
+      "pegadinha": "O mandado judicial autoriza a entrada forçada apenas de dia; a afirmação de que vale 'a qualquer dia e horário' ignora essa limitação constitucional.",
+      "dica": "Mandado de prisão: ingresso forçado só de dia; à noite, precisa de consentimento ou situação excepcional."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "ppe-0489",
+    "tema": "Prisão temporária - identidade",
+    "ref": "Cebraspe · Câmara dos Deputados · Policial Legislativo · 2026",
+    "enunciado": "A recusa do indiciado ao fornecimento de elementos necessários ao esclarecimento da sua identidade poderá acarretar a decretação da prisão temporária, nos termos da legislação vigente.",
+    "gabarito": "C",
+    "mecanica": "literal",
+    "explicacao": {
+      "porque": "A dúvida sobre a identidade, somada à recusa em fornecer os elementos de esclarecimento, é uma das hipóteses legais de cabimento da prisão temporária, desde que também presentes os demais requisitos de imprescindibilidade para a investigação.",
+      "fundamento": "Lei 7.960/1989, art. 1º; STF, ADIs 3.360 e 4.109.",
+      "pegadinha": "O item não afirma que a recusa, isolada, basta para a prisão automática; apenas que ela 'poderá acarretar' a prisão, o que é compatível com a exigência de requisitos cumulativos.",
+      "dica": "Dúvida sobre identidade + recusa em esclarecer = hipótese legal de temporária, sempre com os demais requisitos."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "ppe-0490",
+    "tema": "Condução coercitiva para interrogatório",
+    "ref": "Cebraspe · Câmara dos Deputados · Policial Legislativo · 2026",
+    "enunciado": "Os investigados, mesmo que formalmente denunciados em ação penal, não podem ser submetidos à condução coercitiva para fins de interrogatório, seja no âmbito policial, seja no judicial.",
+    "gabarito": "C",
+    "mecanica": "literal",
+    "explicacao": {
+      "porque": "O STF declarou não recepcionada a condução coercitiva para interrogatório, por violar o direito ao silêncio e a não autoincriminação, abrangendo tanto a fase investigativa quanto a judicial, mesmo após o oferecimento da denúncia.",
+      "fundamento": "STF, ADPFs 395 e 444.",
+      "pegadinha": "Não há exceção para o processo já em curso: a vedação permanece mesmo com denúncia recebida.",
+      "dica": "Condução coercitiva para interrogatório está banida pelo STF, em qualquer fase."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "ppe-0491",
+    "tema": "Prazo do laudo pericial",
+    "ref": "Cebraspe · Câmara dos Deputados · Policial Legislativo · 2026",
+    "enunciado": "Os laudos periciais em que constem a descrição do objeto de exame e as respostas aos quesitos deverão ser elaborados pelos peritos no prazo máximo de 10 dias, não se admitindo prorrogação.",
+    "gabarito": "E",
+    "mecanica": "pegadinha",
+    "explicacao": {
+      "porque": "O CPP fixa o prazo geral de 10 dias para o laudo, mas permite expressamente a prorrogação desse prazo mediante requerimento justificado dos peritos, quando necessário.",
+      "fundamento": "CPP, art. 160, parágrafo único.",
+      "pegadinha": "O erro está em negar a prorrogação, que a lei autoriza em caráter excepcional.",
+      "dica": "10 dias é regra, mas a lei permite prorrogar mediante justificativa do perito."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "ppe-0492",
+    "tema": "Prioridade no exame de corpo de delito",
+    "ref": "Cebraspe · Câmara dos Deputados · Policial Legislativo · 2026",
+    "enunciado": "Haverá prioridade na realização do exame de corpo de delito em qualquer crime cometido contra mulheres.",
+    "gabarito": "E",
+    "mecanica": "pegadinha",
+    "explicacao": {
+      "porque": "A prioridade legal no exame de corpo de delito é voltada a vítimas de violência doméstica e familiar (e outras hipóteses de especial vulnerabilidade), não a qualquer crime praticado contra uma mulher.",
+      "fundamento": "CPP, art. 158, parágrafo único.",
+      "pegadinha": "O item generaliza 'qualquer crime contra mulheres', quando a prioridade legal é mais restrita, ligada ao contexto de violência doméstica/familiar.",
+      "dica": "Prioridade pericial: violência doméstica e familiar contra a mulher, não qualquer crime envolvendo mulher."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "ppe-0493",
+    "tema": "Indispensabilidade do exame de corpo de delito",
+    "ref": "Cebraspe · Câmara dos Deputados · Policial Legislativo · 2026",
+    "enunciado": "Na hipótese em que da infração penal resultarem vestígios, será indispensável o exame de corpo de delito, direto ou indireto, não podendo a confissão do acusado suprir-lhe a falta.",
+    "gabarito": "C",
+    "mecanica": "literal",
+    "explicacao": {
+      "porque": "Quando a infração deixa vestígios materiais, o exame de corpo de delito é indispensável, podendo ser direto (no próprio vestígio) ou indireto (por outros meios de prova), e a confissão do acusado não substitui essa prova técnica.",
+      "fundamento": "CPP, arts. 158 e 167.",
+      "pegadinha": "Não há pegadinha relevante: reproduz corretamente a regra geral; a exceção (desaparecimento dos vestígios) é tratada em dispositivo à parte.",
+      "dica": "Vestígio existente = perícia obrigatória; confissão sozinha não substitui o exame."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "ppe-0494",
+    "tema": "Coleta de vestígios e central de custódia",
+    "ref": "Cebraspe · Câmara dos Deputados · Policial Legislativo · 2026",
+    "enunciado": "A coleta dos vestígios deverá ser realizada preferencialmente por perito oficial, que dará o encaminhamento necessário para a central de custódia, ainda que seja necessária a realização de exames complementares.",
+    "gabarito": "C",
+    "mecanica": "literal",
+    "explicacao": {
+      "porque": "A lei processual penal estabelece a preferência pela coleta por perito oficial, e os vestígios devem seguir para a central de custódia mesmo quando ainda pendentes de exames complementares.",
+      "fundamento": "CPP, art. 158-C.",
+      "pegadinha": "Não há armadilha: o encaminhamento à central de custódia independe de exames complementares já terem sido feitos.",
+      "dica": "Coleta: preferencialmente perito oficial, e o vestígio vai para a central de custódia mesmo pendente de mais exames."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "ppe-0495",
+    "tema": "Fixação na cadeia de custódia",
+    "ref": "Cebraspe · Câmara dos Deputados · Policial Legislativo · 2026",
+    "enunciado": "Denomina-se fixação a manipulação do vestígio de acordo com a metodologia adequada às suas características biológicas, físicas e químicas, a fim de se obter o resultado desejado.",
+    "gabarito": "E",
+    "mecanica": "conceito",
+    "explicacao": {
+      "porque": "A descrição apresentada corresponde à etapa de processamento, e não de fixação; a fixação é a descrição detalhada do vestígio e de sua posição no local, incluindo registros como fotografias.",
+      "fundamento": "CPP, art. 158-B, III e VIII.",
+      "pegadinha": "O item troca os conceitos de duas etapas da cadeia de custódia (fixação x processamento).",
+      "dica": "Fixação = registrar/fotografar a posição do vestígio; processamento = manipular tecnicamente para obter o resultado."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "ppe-0496",
+    "tema": "Irregularidade no acondicionamento",
+    "ref": "Cebraspe · Câmara dos Deputados · Policial Legislativo · 2026",
+    "enunciado": "A inobservância do procedimento de acondicionamento de vestígios acarreta, automaticamente, a imprestabilidade dessas provas.",
+    "gabarito": "E",
+    "mecanica": "pegadinha",
+    "explicacao": {
+      "porque": "A falha formal no acondicionamento não torna a prova automaticamente imprestável; é preciso avaliar, no caso concreto, se a irregularidade efetivamente comprometeu a integridade e a confiabilidade do vestígio.",
+      "fundamento": "CPP, arts. 158-A a 158-F.",
+      "pegadinha": "O item usa a palavra 'automaticamente', incompatível com a necessidade de análise caso a caso da repercussão da falha.",
+      "dica": "Irregularidade na cadeia de custódia não invalida a prova automaticamente: depende do impacto real na confiabilidade."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "ppe-0497",
+    "tema": "Fases interna e externa da cadeia de custódia",
+    "ref": "Cebraspe · Câmara dos Deputados · Policial Legislativo · 2026",
+    "enunciado": "A guarda e a devolução do vestígio de prova é uma das etapas da fase externa da cadeia de custódia.",
+    "gabarito": "E",
+    "mecanica": "conceito",
+    "explicacao": {
+      "porque": "Guarda e devolução são etapas da fase interna da cadeia de custódia, que ocorre após o ingresso do vestígio no sistema de custódia; a fase externa reúne os atos de preservação, coleta e encaminhamento anteriores a esse ingresso.",
+      "fundamento": "CPP, arts. 158-B a 158-F.",
+      "pegadinha": "O item troca a fase interna pela externa.",
+      "dica": "Fase externa = do local do crime até a central; fase interna = dentro da central (recebimento, guarda, devolução etc.)."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "ppe-0498",
+    "tema": "Rastreabilidade da prova",
+    "ref": "Cebraspe · Câmara dos Deputados · Policial Legislativo · 2026",
+    "enunciado": "A quebra da cadeia de custódia prejudica a rastreabilidade da prova, o que ocasiona perda da credibilidade desse elemento probatório.",
+    "gabarito": "C",
+    "mecanica": "conceito",
+    "explicacao": {
+      "porque": "A documentação contínua do percurso do vestígio garante que se possa verificar sua identidade e integridade; quando essa cadeia se rompe, a rastreabilidade e, por consequência, a confiabilidade da prova ficam comprometidas, a ser avaliado no caso concreto.",
+      "fundamento": "CPP, art. 158-A.",
+      "pegadinha": "Não há pegadinha: a afirmação está alinhada à finalidade da cadeia de custódia.",
+      "dica": "Cadeia de custódia existe justamente para manter a rastreabilidade; quebrá-la abala a credibilidade da prova."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "ppe-0499",
+    "tema": "Fraude processual por remoção de vestígios",
+    "ref": "Cebraspe · Câmara dos Deputados · Policial Legislativo · 2026",
+    "enunciado": "Considera-se fraude processual a remoção de quaisquer vestígios do local de crime antes que o perito responsável o libere.",
+    "gabarito": "C",
+    "mecanica": "literal",
+    "explicacao": {
+      "porque": "O CPP veda o ingresso em local isolado e a remoção de vestígios antes da liberação pelo perito responsável, qualificando essa conduta como fraude processual.",
+      "fundamento": "CPP, art. 158-C, § 2º.",
+      "pegadinha": "Não há pegadinha relevante: a tipificação como fraude processual está correta.",
+      "dica": "Remover vestígio antes da liberação do perito = fraude processual, por expressa previsão legal."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "ppe-0500",
+    "tema": "Momento de início da cadeia de custódia",
+    "ref": "Cebraspe · Câmara dos Deputados · Policial Legislativo · 2026",
+    "enunciado": "Durante a busca de vestígios, é permitido ao perito manipular e coletar objetos sem qualquer registro prévio, desde que a coleta seja imediata e rápida, pois a cadeia de custódia só se inicia no momento em que o vestígio é entregue ao laboratório.",
+    "gabarito": "E",
+    "mecanica": "pegadinha",
+    "explicacao": {
+      "porque": "A cadeia de custódia tem início já com a preservação do local do crime ou com o procedimento em que o vestígio é detectado, e não apenas quando o material é entregue ao laboratório.",
+      "fundamento": "CPP, art. 158-A, § 1º.",
+      "pegadinha": "O item antecipa de forma equivocada o marco inicial da cadeia de custódia para um momento muito posterior (entrega ao laboratório).",
+      "dica": "Cadeia de custódia começa na detecção/preservação do vestígio, não na entrada no laboratório."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "ppe-0501",
+    "tema": "Exame de DNA e filiação",
+    "ref": "Cebraspe · PCDF · Delegado · 2026",
+    "enunciado": "Suponha que um caso de estupro ocorrido há dois anos seja reaberto após a identificação de um suspeito pela vítima; suponha, ainda, que da agressão tenha resultado uma gestação e o nascimento de uma criança, hoje com 1 ano e 3 meses de idade; por fim, suponha que, à época do crime, não tenham sido coletados vestígios biológicos do agressor (esperma ou células epiteliais). Nessa situação hipotética, o exame de DNA realizado entre o suspeito e o filho da vítima pode ser utilizado como prova fundamental para a elucidação da autoria do crime, possuindo valor probatório robusto para a condenação, desde que confirmada a paternidade.",
+    "gabarito": "C",
+    "mecanica": "literal",
+    "explicacao": {
+      "porque": "Mesmo sem vestígios biológicos colhidos no momento do crime, o exame de DNA que confirma a paternidade entre o suspeito e a criança nascida da agressão constitui prova pericial robusta, a ser valorada em conjunto com os demais elementos de autoria e materialidade.",
+      "fundamento": "CPP, arts. 155 e 158.",
+      "pegadinha": "A ressalva 'desde que confirmada a paternidade' é a condição que sustenta a força probatória; sem ela, o exame nada diria sobre a autoria do crime.",
+      "dica": "DNA de filiação pode ser prova pericial relevante de autoria, mesmo sem material colhido na época do crime."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "ppe-0502",
+    "tema": "Afastamento da prova pericial pelo juiz",
+    "ref": "Cebraspe · PCDF · Delegado · 2026",
+    "enunciado": "O afastamento da prova pericial pelo magistrado não enseja, por si só, nulidade processual, desde que a decisão esteja fundamentada na apreciação global da prova, ainda que de forma implícita e parcial.",
+    "gabarito": "E",
+    "mecanica": "pegadinha",
+    "explicacao": {
+      "porque": "O juiz não está vinculado ao laudo pericial e pode afastá-lo, mas deve fazê-lo com fundamentação explícita e suficiente; uma motivação meramente implícita e parcial não atende ao dever constitucional de fundamentação das decisões judiciais.",
+      "fundamento": "CPP, art. 182; CF, art. 93, IX.",
+      "pegadinha": "O item tenta validar uma fundamentação frágil ('implícita e parcial'), o que contraria a exigência de motivação consistente.",
+      "dica": "Juiz pode discordar do laudo, mas precisa fundamentar de forma real, não apenas de modo implícito ou parcial."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "ppe-0503",
+    "tema": "Fonte independente e prova ilícita por derivação",
+    "ref": "Cebraspe · PCDF · Delegado · 2026",
+    "enunciado": "A prova ilícita por derivação poderá ser admitida no processo penal quando demonstrado que a prova subsequente seria inevitavelmente descoberta por fonte independente, hipótese que afasta a incidência da teoria dos frutos da árvore envenenada.",
+    "gabarito": "C",
+    "mecanica": "literal",
+    "explicacao": {
+      "porque": "A teoria dos frutos da árvore envenenada não se aplica quando se demonstra que a prova derivada seria obtida de qualquer forma por fonte independente da ilicitude originária, afastando a contaminação.",
+      "fundamento": "CPP, art. 157, §§ 1º e 2º.",
+      "pegadinha": "Não há pegadinha: o item descreve corretamente a exceção da fonte independente/descoberta inevitável.",
+      "dica": "Fonte independente comprovada = a prova derivada escapa da contaminação da ilicitude original."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "ppe-0504",
+    "tema": "Consentimento para busca domiciliar noturna",
+    "ref": "Cebraspe · PCDF · Delegado · 2026",
+    "enunciado": "A licitude da busca domiciliar no período noturno sem mandado judicial prescinde da demonstração de situação de flagrante delito ou de desastre caso haja consentimento válido, livre e esclarecido do morador, sendo a validade desse consentimento condicionada à possibilidade de posterior controle judicial do ato, conforme a jurisprudência dos tribunais superiores.",
+    "gabarito": "C",
+    "mecanica": "literal",
+    "explicacao": {
+      "porque": "O consentimento livre, inequívoco e esclarecido do morador autoriza o ingresso domiciliar noturno mesmo sem flagrante, desastre ou mandado, desde que esse consentimento possa ser objeto de controle judicial posterior, para evitar presunções baseadas apenas na versão policial.",
+      "fundamento": "CF, art. 5º, XI; STJ, HC 598.051.",
+      "pegadinha": "A condição de 'controle judicial posterior' é o que valida o consentimento como hipótese autônoma de ingresso, afastando abusos.",
+      "dica": "Consentimento válido do morador permite entrada mesmo à noite, mas deve poder ser verificado depois pelo Judiciário."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "ppe-0505",
+    "tema": "Reconhecimento fotográfico na fase inquisitiva",
+    "ref": "Cebraspe · PCDF · Delegado · 2026",
+    "enunciado": "O reconhecimento de pessoas por fotografia, na fase inquisitiva, ainda que realizado em desconformidade com o procedimento previsto no Código de Processo Penal, poderá ser valorado como elemento probatório idôneo se confirmado em juízo sob o crivo do contraditório.",
+    "gabarito": "E",
+    "mecanica": "pegadinha",
+    "explicacao": {
+      "porque": "Um reconhecimento realizado em desacordo com o procedimento legal é viciado desde a origem, e sua simples repetição ou confirmação em juízo não convalida automaticamente esse vício, já que o procedimento legal existe para prevenir falsas memórias e induções.",
+      "fundamento": "CPP, art. 226; STJ, Tema 1.258.",
+      "pegadinha": "A ideia de que a confirmação judicial 'sana' qualquer irregularidade anterior é o ponto que a jurisprudência do STJ rejeita.",
+      "dica": "Reconhecimento fora do procedimento legal não vira válido só porque foi repetido depois em juízo."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "ppe-0506",
+    "tema": "Inafiançabilidade e liberdade provisória",
+    "ref": "Cebraspe · PCDF · Delegado · 2026",
+    "enunciado": "Nos casos de infração insuscetível de fiança, ainda que se trate de delito hediondo ou equiparado, a vedação legal à fiança, por si só, não implica a inadmissibilidade de liberdade provisória, sendo irrelevante a mera hediondez da conduta para a segregação cautelar.",
+    "gabarito": "C",
+    "mecanica": "literal",
+    "explicacao": {
+      "porque": "A vedação de fiança não equivale, por si só, à impossibilidade de liberdade provisória; a prisão cautelar depende de fundamentos concretos de necessidade, não bastando a gravidade abstrata do crime ou o rótulo de hediondo.",
+      "fundamento": "CF, art. 5º, LXVI; CPP, arts. 312 e 321.",
+      "pegadinha": "Não há pegadinha: o item está alinhado ao entendimento de que a prisão cautelar exige motivação concreta, além da mera classificação do delito.",
+      "dica": "Crime inafiançável não é sinônimo de prisão obrigatória: ainda é preciso fundamento concreto para a cautelar."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "ppe-0507",
+    "tema": "Oitiva do Ministério Público na prisão temporária",
+    "ref": "Cebraspe · PCDF · Delegado · 2026",
+    "enunciado": "Suponha que, no curso de uma investigação acerca de suposta organização criminosa, a autoridade policial tenha submetido ao juízo competente representação que visa decretar a prisão temporária do grupo investigado. Nesse caso, o juiz pode decretar a prisão cautelar sem a prévia manifestação ministerial, sob o fundamento da necessidade da custódia cautelar e da garantia da eficácia investigativa.",
+    "gabarito": "E",
+    "mecanica": "literal",
+    "explicacao": {
+      "porque": "Quando o pedido de prisão temporária parte da autoridade policial, a lei exige que o juiz ouça previamente o Ministério Público antes de decidir, e a urgência alegada não dispensa essa manifestação prévia.",
+      "fundamento": "Lei 7.960/1989, art. 2º, § 1º.",
+      "pegadinha": "O item tenta justificar a dispensa da oitiva do MP com base em urgência, mas a exigência legal de manifestação prévia não comporta essa exceção quando o pedido é policial.",
+      "dica": "Representação policial para temporária: juiz precisa ouvir o MP antes de decidir, sem exceção por urgência."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "ppe-0508",
+    "tema": "Competência para conceder fiança",
+    "ref": "Cebraspe · PCDF · Delegado · 2026",
+    "enunciado": "Após a lavratura do auto de prisão em flagrante por infração penal cuja pena privativa de liberdade máxima cominada não exceda quatro anos, compete, em regra, à autoridade policial conceder fiança, independentemente de prévia manifestação judicial, desde que atendidos os requisitos legais para a sua concessão.",
+    "gabarito": "C",
+    "mecanica": "literal",
+    "explicacao": {
+      "porque": "A lei processual penal atribui à autoridade policial competência para conceder fiança quando a pena máxima cominada ao delito não ultrapassa quatro anos, respeitados os demais requisitos e vedações legais; acima desse patamar, a decisão cabe ao juiz.",
+      "fundamento": "CPP, art. 322.",
+      "pegadinha": "Não há pegadinha relevante: o item reproduz corretamente o limite de pena para a fiança policial.",
+      "dica": "Pena máxima até 4 anos: delegado pode arbitrar fiança; acima disso, só o juiz."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "ppe-0509",
+    "tema": "Requerimento do ofendido no inquérito",
+    "ref": "Cebraspe · PF · Agente, Escrivão e Papiloscopista · 2025",
+    "enunciado": "O inquérito policial poderá ser iniciado mediante requerimento do ofendido, mesmo nos crimes de ação pública incondicionada.",
+    "gabarito": "C",
+    "mecanica": "literal",
+    "explicacao": {
+      "porque": "Nos crimes de ação penal pública, o inquérito pode ser instaurado de ofício, por requisição da autoridade competente ou por requerimento do ofendido; a condição de 'incondicionada' refere-se à dispensa de representação como condição de procedibilidade, e não a uma proibição de a vítima provocar a investigação.",
+      "fundamento": "CPP, art. 5º, I e II.",
+      "pegadinha": "O item explora a confusão entre 'ação incondicionada' e 'vítima não pode requerer'; são coisas distintas.",
+      "dica": "Incondicionada = não depende de representação para começar; mas a vítima ainda pode requerer a instauração."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "ppe-0510",
+    "tema": "Instauração mediante notícia de qualquer pessoa",
+    "ref": "Cebraspe · PF · Agente, Escrivão e Papiloscopista · 2025",
+    "enunciado": "A autoridade policial deve instaurar inquérito policial sempre que qualquer pessoa do povo comunicar, verbalmente ou por escrito, a ocorrência de uma infração penal, independentemente da natureza da ação penal ou da verificação da procedência das informações.",
+    "gabarito": "E",
+    "mecanica": "literal",
+    "explicacao": {
+      "porque": "Antes de instaurar o inquérito a partir da notícia de um particular, a autoridade deve verificar a procedência da informação, lavrando, se necessário, verificação preliminar, e ainda respeitar os requisitos próprios das ações penais condicionadas ou privadas.",
+      "fundamento": "CPP, art. 5º, §§ 3º a 5º.",
+      "pegadinha": "A palavra 'sempre' e a dispensa de 'verificação da procedência' tornam a afirmação incorreta, pois a lei exige exatamente essa checagem prévia.",
+      "dica": "Notícia de crime por qualquer pessoa: a autoridade verifica a procedência antes de instaurar, e observa o tipo de ação penal."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "ppe-0511",
+    "tema": "Prosseguimento do inquérito sem oitiva do investigado",
+    "ref": "Cebraspe · PF · Delegado · 2025",
+    "enunciado": "Ainda que o investigado se recuse a prestar depoimento, o inquérito policial pode prosseguir regularmente, sendo possível sua conclusão com relatório final sem oitiva do investigado.",
+    "gabarito": "C",
+    "mecanica": "literal",
+    "explicacao": {
+      "porque": "O direito ao silêncio e à não autoincriminação garante ao investigado a possibilidade de não depor, sem que isso paralise a investigação; o inquérito pode ser concluído com relatório final baseado nos demais elementos regularmente colhidos.",
+      "fundamento": "CF, art. 5º, LXIII; CPP, arts. 6º e 10.",
+      "pegadinha": "Não há pegadinha: a afirmação está de acordo com o direito ao silêncio e a autonomia da investigação em relação à colaboração do investigado.",
+      "dica": "Recusa em depor não trava o inquérito: ele segue e pode ser concluído com os demais elementos colhidos."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "ppe-0512",
+    "tema": "Controle judicial sem indiciamento",
+    "ref": "Cebraspe · PF · Delegado · 2025",
+    "enunciado": "A ausência de indiciamento formal em inquérito policial não impede o controle judicial da legalidade das diligências investigativas.",
+    "gabarito": "C",
+    "mecanica": "literal",
+    "explicacao": {
+      "porque": "O controle judicial sobre a legalidade dos atos de investigação e sobre eventuais restrições a direitos fundamentais não depende do indiciamento formal, que é ato próprio e discricionário da autoridade policial; a ausência desse ato não torna a investigação imune a fiscalização.",
+      "fundamento": "CF, art. 5º, XXXV; Lei 12.830/2013, art. 2º, § 6º.",
+      "pegadinha": "Não há pegadinha: indiciamento e controle judicial de legalidade são questões distintas e independentes.",
+      "dica": "Indiciar é ato do delegado; controlar a legalidade das diligências é função do Judiciário, independentemente do indiciamento."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "ppe-0513",
+    "tema": "Acesso da defesa aos autos do inquérito",
+    "ref": "Cebraspe · PF · Delegado · 2025",
+    "enunciado": "Eventual advogado do investigado terá acesso apenas aos documentos do inquérito policial em que haja prévia autorização judicial ou que digam respeito diretamente à defesa.",
+    "gabarito": "E",
+    "mecanica": "pegadinha",
+    "explicacao": {
+      "porque": "O advogado tem direito de acesso aos elementos de prova já documentados nos autos do inquérito que digam respeito ao exercício do direito de defesa, sem necessidade de autorização judicial prévia para cada documento; apenas as diligências em andamento, ainda não documentadas, podem permanecer sob sigilo.",
+      "fundamento": "STF, Súmula Vinculante 14; Lei 8.906/1994, art. 7º, XIV.",
+      "pegadinha": "O item cria uma exigência de 'autorização judicial prévia' que a Súmula Vinculante 14 não impõe para documentos já constantes dos autos.",
+      "dica": "Defesa acessa o que já está documentado e interessa à defesa, sem precisar de autorização judicial prévia a cada vez."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "ppe-0514",
+    "tema": "Ônus da prova e presunção de inocência",
+    "ref": "Cebraspe · PF · Delegado · 2025",
+    "enunciado": "Em matéria penal, admite-se a inversão do ônus da prova contra o réu quando houver indícios consistentes de autoria e materialidade colhidos durante o inquérito policial.",
+    "gabarito": "E",
+    "mecanica": "conceito",
+    "explicacao": {
+      "porque": "A presunção de inocência impõe que caiba à acusação demonstrar os fatos necessários à condenação; meros indícios colhidos no inquérito não transferem ao réu o encargo de provar sua inocência, sob pena de esvaziar essa garantia constitucional.",
+      "fundamento": "CF, art. 5º, LVII; CPP, arts. 155, 156 e 386, VII.",
+      "pegadinha": "O item tenta justificar a inversão do ônus com base em 'indícios consistentes', mas isso não altera a regra constitucional de que a acusação prova, e a dúvida favorece o réu.",
+      "dica": "Presunção de inocência: cabe à acusação provar; indícios do inquérito não transferem o ônus ao réu."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "ppe-0515",
+    "tema": "Horário da busca domiciliar",
+    "ref": "Cebraspe · PF · Delegado · 2025",
+    "enunciado": "O procedimento de busca e apreensão em domicílio realizado fora do horário comercial, ainda que com autorização judicial, é nulo, por desrespeitar o princípio da inviolabilidade domiciliar.",
+    "gabarito": "E",
+    "mecanica": "pegadinha",
+    "explicacao": {
+      "porque": "A Constituição utiliza o critério 'durante o dia' para autorizar o ingresso domiciliar forçado com mandado judicial, e não o conceito de 'horário comercial'; cumprir o mandado fora do expediente comercial, mas ainda durante o dia, não gera nulidade automática.",
+      "fundamento": "CF, art. 5º, XI; CPP, art. 245.",
+      "pegadinha": "O item confunde 'horário comercial' com o critério constitucional de 'durante o dia', que são parâmetros diferentes.",
+      "dica": "O limite constitucional é 'de dia', não 'em horário comercial'."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "ppe-0516",
+    "tema": "Prova ilícita por derivação - regra e exceções",
+    "ref": "Cebraspe · PF · Delegado · 2025",
+    "enunciado": "As provas ilícitas por derivação, em regra, são inadmissíveis, salvo se demonstrada a existência de fonte independente ou a descoberta inevitável do elemento probatório.",
+    "gabarito": "C",
+    "mecanica": "literal",
+    "explicacao": {
+      "porque": "A regra geral de exclusão da prova derivada de uma ilicitude comporta exceções quando se demonstra concretamente que a prova seria obtida por fonte independente da ilicitude ou que sua descoberta seria inevitável por meios lícitos.",
+      "fundamento": "CPP, art. 157, §§ 1º e 2º.",
+      "pegadinha": "A exigência de demonstração concreta (e não mera suposição) das exceções é o ponto de atenção, mas o item está correto ao afirmar a regra e suas exceções.",
+      "dica": "Prova derivada de ilícita: inadmissível, salvo fonte independente comprovada ou descoberta inevitável comprovada."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "ppe-0517",
+    "tema": "Acompanhamento do interrogatório de corréu",
+    "ref": "Cebraspe · PF · Delegado · 2025",
+    "enunciado": "Na fase do interrogatório, a defesa de corréus não pode acompanhar o ato referente aos demais acusados, salvo se houver prova de prejuízo concreto.",
+    "gabarito": "E",
+    "mecanica": "literal",
+    "explicacao": {
+      "porque": "O contraditório e a ampla defesa asseguram aos defensores de todos os corréus a possibilidade de acompanhar o interrogatório dos demais acusados e formular perguntas pertinentes, especialmente quando as declarações possam incriminá-los, sem depender de prova prévia de prejuízo.",
+      "fundamento": "CF, art. 5º, LV; CPP, arts. 188 e 191.",
+      "pegadinha": "O item cria uma proibição geral condicionada a 'prova de prejuízo concreto', que inverte a lógica de garantia ampla do contraditório entre corréus.",
+      "dica": "Defensores de corréus podem acompanhar e perguntar no interrogatório uns dos outros, sem precisar provar prejuízo antes."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "ppe-0518",
+    "tema": "Direito ao silêncio e formulação de perguntas",
+    "ref": "Cebraspe · PF · Delegado · 2025",
+    "enunciado": "É ilegítimo encerrar o interrogatório judicial sem facultar ao defensor do acusado a formulação de perguntas, ainda que o réu se tenha limitado a permanecer em silêncio perante o magistrado.",
+    "gabarito": "C",
+    "mecanica": "literal",
+    "explicacao": {
+      "porque": "O acusado pode optar por responder apenas às perguntas formuladas por sua própria defesa; permanecer em silêncio perante o juiz não autoriza o encerramento do interrogatório sem antes oferecer ao defensor a oportunidade de perguntar.",
+      "fundamento": "CF, art. 5º, LXIII; CPP, art. 186.",
+      "pegadinha": "Não há pegadinha: o item protege corretamente uma estratégia defensiva legítima (silêncio seletivo).",
+      "dica": "Réu pode calar diante do juiz e mesmo assim responder ao próprio defensor; isso deve ser facultado antes de encerrar o ato."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "ppe-0519",
+    "tema": "Valoração do exercício parcial do silêncio",
+    "ref": "Cebraspe · PF · Delegado · 2025",
+    "enunciado": "O interrogatório, como meio de defesa, assegura ao acusado a prerrogativa de responder a todas as perguntas, a nenhuma delas ou a apenas algumas delas, mas o exercício parcial do direito ao silêncio pode ser valorado negativamente pelo juiz em sua decisão, desde que ele o faça de forma motivada.",
+    "gabarito": "E",
+    "mecanica": "pegadinha",
+    "explicacao": {
+      "porque": "O direito ao silêncio pode ser exercido de forma total ou parcial, e seu exercício, seja qual for a extensão, não pode ser interpretado em prejuízo da defesa; a simples motivação da decisão não legitima uma inferência negativa que a Constituição veda.",
+      "fundamento": "CPP, art. 186, parágrafo único.",
+      "pegadinha": "O item tenta validar a valoração negativa do silêncio desde que 'motivada', mas a vedação constitucional independe da motivação apresentada.",
+      "dica": "Silêncio total ou parcial não pode ser usado contra o réu, mesmo que o juiz explique sua decisão."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "ppe-0520",
+    "tema": "Condutor da prisão em flagrante",
+    "ref": "Cebraspe · STM · Agente da Polícia Judicial · 2025",
+    "enunciado": "Conforme as circunstâncias em que se der a prisão, o condutor da prisão em flagrante pode ser um agente público ou um particular.",
+    "gabarito": "C",
+    "mecanica": "literal",
+    "explicacao": {
+      "porque": "Qualquer pessoa do povo pode efetuar a prisão de quem esteja em flagrante delito (faculdade), enquanto autoridades policiais e seus agentes têm o dever de fazê-lo; por isso, o condutor que apresenta o preso à autoridade pode ser tanto um agente público quanto um particular.",
+      "fundamento": "CPP, arts. 301 e 304.",
+      "pegadinha": "Não há pegadinha: o item descreve corretamente a dualidade faculdade/dever na prisão em flagrante.",
+      "dica": "Flagrante: qualquer um pode prender (faculdade); policial deve prender (dever). O condutor pode ser qualquer um dos dois."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "ppe-0521",
+    "tema": "Negativa de perícia no exame de corpo de delito",
+    "ref": "Cebraspe · STM · Agente da Polícia Judicial · 2025",
+    "enunciado": "O juiz ou a autoridade policial poderá negar perícia requerida pelo autor do delito, mesmo em se tratando de exame de corpo de delito, quando a perícia não for necessária ao esclarecimento da verdade.",
+    "gabarito": "E",
+    "mecanica": "excecao",
+    "explicacao": {
+      "porque": "A possibilidade de negar perícia desnecessária existe, mas a lei ressalva expressamente o exame de corpo de delito: havendo vestígios da infração, esse exame é indispensável, direto ou indireto, e não pode ser recusado sob o argumento de desnecessidade.",
+      "fundamento": "CPP, arts. 158 e 184.",
+      "pegadinha": "O item elimina a ressalva legal que protege justamente o exame de corpo de delito da recusa genérica por 'desnecessidade'.",
+      "dica": "Perícia desnecessária pode ser negada, mas o exame de corpo de delito (quando há vestígio) é exceção: não pode ser recusado."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "ppe-0522",
+    "tema": "Recusa de assinatura no auto de prisão em flagrante",
+    "ref": "Cebraspe · STM · Agente da Polícia Judicial · 2025",
+    "enunciado": "A recusa de assinatura do acusado no auto de prisão em flagrante deverá ser sanada quando da apresentação do preso na audiência de custódia, sob pena de nulidade a ser decretada no âmbito da ação penal.",
+    "gabarito": "E",
+    "mecanica": "literal",
+    "explicacao": {
+      "porque": "Quando o conduzido se recusa, não sabe ou não pode assinar o auto, a própria lei resolve a questão no ato, exigindo que duas testemunhas que presenciaram a leitura do auto o assinem, sem necessidade de aguardar a audiência de custódia.",
+      "fundamento": "CPP, art. 304, § 3º.",
+      "pegadinha": "O item cria uma exigência de aguardar a audiência de custódia que a lei não prevê: a solução é imediata, no próprio auto.",
+      "dica": "Recusa de assinatura: resolve-se na hora, com duas testemunhas da leitura do auto, sem esperar a audiência de custódia."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "ppe-0523",
+    "tema": "Prioridade pericial na violência doméstica",
+    "ref": "Cebraspe · STM · Agente da Polícia Judicial · 2025",
+    "enunciado": "À mulher em situação de violência doméstica e familiar é legalmente conferida prioridade na realização do exame de corpo de delito.",
+    "gabarito": "C",
+    "mecanica": "literal",
+    "explicacao": {
+      "porque": "A lei processual penal confere prioridade na realização do exame de corpo de delito a vítimas de violência doméstica e familiar, entre outras hipóteses de especial vulnerabilidade.",
+      "fundamento": "CPP, art. 158, parágrafo único.",
+      "pegadinha": "Não há pegadinha: o item está correto e mais restrito do que a generalização indevida vista no item 388.",
+      "dica": "Violência doméstica e familiar contra a mulher: prioridade legal expressa no exame de corpo de delito."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "ppe-0524",
+    "tema": "Testemunhas no auto de prisão em flagrante",
+    "ref": "Cebraspe · STM · Agente da Polícia Judicial · 2025",
+    "enunciado": "A ausência de testemunhas do crime impede a autuação em flagrante do suspeito, sendo necessária pelo menos uma testemunha para a lavratura do respectivo auto de prisão.",
+    "gabarito": "E",
+    "mecanica": "literal",
+    "explicacao": {
+      "porque": "A falta de testemunhas que tenham presenciado a própria infração não impede a lavratura do auto de prisão em flagrante; nesse caso, a lei exige que, além do condutor, ao menos duas pessoas que tenham testemunhado a apresentação do preso à autoridade assinem o auto.",
+      "fundamento": "CPP, art. 304, § 2º.",
+      "pegadinha": "O item erra tanto na premissa (ausência de testemunhas impediria o auto) quanto no número exigido (uma, quando a lei pede duas testemunhas da apresentação).",
+      "dica": "Sem testemunha do crime, o auto ainda é lavrado: bastam duas testemunhas de que o preso foi apresentado à autoridade."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "ppe-0525",
+    "tema": "Início da cadeia de custódia com isolamento do local",
+    "ref": "Cebraspe · STJ · Inspetor da Polícia Judicial · 2024",
+    "enunciado": "Um crime de homicídio foi praticado nas dependências de um tribunal de justiça, e o local onde se encontrava o cadáver foi devidamente isolado pela equipe de segurança da instituição. Nessa situação, de acordo com o Código de Processo Penal, o isolamento do local do crime dá início à primeira etapa da cadeia de custódia.",
+    "gabarito": "C",
+    "mecanica": "literal",
+    "explicacao": {
+      "porque": "A cadeia de custódia tem início com a preservação do local do crime ou com a detecção do vestígio em procedimento policial ou pericial; isolar o ambiente para evitar alteração ou contaminação integra justamente essa etapa inicial de preservação.",
+      "fundamento": "CPP, art. 158-A, § 1º, e art. 158-B.",
+      "pegadinha": "Não há pegadinha: o isolamento por equipe de segurança (não necessariamente policial) já caracteriza o início da preservação.",
+      "dica": "Preservar/isolar o local de crime já é a primeira etapa da cadeia de custódia, mesmo antes da chegada da perícia."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "ppe-0526",
+    "tema": "Flagrante por agente sem atribuição policial",
+    "ref": "Cebraspe · STJ · Inspetor da Polícia Judicial · 2024",
+    "enunciado": "Um agente público que não detém competência para o exercício de atos de polícia efetuou a prisão em flagrante de um cidadão penalmente imputável no momento em que este praticava um crime de furto no interior de um veículo estacionado em via pública. Nessa situação, a prisão é considerada ilegal, uma vez que foi realizada por agente público que não detém competência para realizá-la.",
+    "gabarito": "E",
+    "mecanica": "pegadinha",
+    "explicacao": {
+      "porque": "A prisão em flagrante pode ser realizada por qualquer pessoa do povo, tenha ou não atribuições de polícia; a ausência de competência específica para atos de polícia não torna, por si só, ilegal a prisão em flagrante efetuada.",
+      "fundamento": "CPP, art. 301.",
+      "pegadinha": "O item trata como causa de ilegalidade algo que a lei trata como faculdade de qualquer pessoa, com ou sem atribuição policial.",
+      "dica": "Falta de atribuição policial não invalida o flagrante: qualquer pessoa pode prender quem está em flagrante delito."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "ppe-0527",
+    "tema": "Flagrante presenciado pela autoridade judicial",
+    "ref": "Cebraspe · STJ · Inspetor da Polícia Judicial · 2024",
+    "enunciado": "No decorrer de audiência judicial criminal, o culpado praticou um crime na presença do juiz que conduzia a audiência. Nessa situação, o próprio magistrado pode, além de dar voz de prisão ao infrator, lavrar o auto de prisão em flagrante, dispensando a figura do condutor da prisão.",
+    "gabarito": "C",
+    "mecanica": "literal",
+    "explicacao": {
+      "porque": "Quando o fato é praticado na presença da autoridade, ou contra ela no exercício da função, o próprio agente pode narrar o ocorrido e declarar a prisão em auto específico, dispensando a figura de um condutor intermediário.",
+      "fundamento": "CPP, art. 307.",
+      "pegadinha": "Não há pegadinha: o item descreve corretamente essa hipótese especial de flagrante presenciado pela própria autoridade.",
+      "dica": "Crime praticado na presença da autoridade: ela mesma lavra o auto, sem precisar de condutor."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "ppe-0528",
+    "tema": "Flagrante impróprio e prazo de perseguição",
+    "ref": "Cebraspe · STJ · Inspetor da Polícia Judicial · 2024",
+    "enunciado": "Um indivíduo foi perseguido ininterruptamente pela polícia logo após ter cometido um crime, mas foi capturado e preso somente dois dias depois da prática do delito. Nessa situação, apesar de decorridas mais de 24 horas do crime, a prisão é considerada legal.",
+    "gabarito": "C",
+    "mecanica": "literal",
+    "explicacao": {
+      "porque": "O flagrante impróprio exige que a pessoa seja perseguida logo após o crime, em situação que faça presumir ser ela a autora, mas não há um limite temporal fixo de 24 horas para a conclusão da perseguição, desde que mantida a sua continuidade.",
+      "fundamento": "CPP, art. 302, III, e art. 290, § 1º.",
+      "pegadinha": "O item testa a crença equivocada de que existiria um limite rígido de 24 horas para o flagrante impróprio.",
+      "dica": "Flagrante impróprio: o que importa é a perseguição contínua logo após o crime, não um prazo fixo de 24 horas."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "ppe-0529",
+    "tema": "Acareação entre ofendidos",
+    "ref": "Cebraspe · TRF6 · Agente da Polícia Judicial · 2025",
+    "enunciado": "A acareação, cuja finalidade é a apuração da verdade, será admitida entre acusados, entre acusado e testemunha, entre testemunhas, bem como entre acusado ou testemunha e a pessoa ofendida, sempre que divergirem, em suas declarações, sobre fatos ou circunstâncias relevantes, não podendo ocorrer entre as pessoas ofendidas.",
+    "gabarito": "E",
+    "mecanica": "pegadinha",
+    "explicacao": {
+      "porque": "A acareação também é admitida entre as próprias pessoas ofendidas quando suas declarações divergirem sobre fatos ou circunstâncias relevantes; o item elenca corretamente várias combinações, mas erra ao excluir essa última hipótese.",
+      "fundamento": "CPP, art. 229.",
+      "pegadinha": "O item lista quase todas as combinações corretas e só erra na parte final, ao vedar a acareação entre ofendidos.",
+      "dica": "Acareação cabe entre acusados, testemunhas, ofendidos e combinações entre eles - inclusive entre ofendidos."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "ppe-0530",
+    "tema": "Instauração do inquérito e prazos de conclusão",
+    "ref": "Cebraspe · TRF6 · Agente da Polícia Judicial · 2025",
+    "enunciado": "Nos crimes processados via ação pública, o inquérito policial será iniciado sempre de ofício e deverá terminar no prazo de 10 dias, se o indiciado tiver sido preso em flagrante ou estiver preso preventivamente, contado o prazo, nesta hipótese, a partir do dia em que se executar a ordem de prisão, ou no prazo de 30 dias, quando o indiciado estiver solto em razão do pagamento de fiança.",
+    "gabarito": "E",
+    "mecanica": "literal",
+    "explicacao": {
+      "porque": "Nos crimes de ação pública, o inquérito pode ser iniciado de ofício, por requisição ou por requerimento do ofendido, e não 'sempre de ofício'; além disso, a ação penal pública condicionada exige representação, convivendo com os prazos gerais de conclusão do inquérito.",
+      "fundamento": "CPP, arts. 5º e 10.",
+      "pegadinha": "O uso da palavra 'sempre' para a instauração de ofício já torna o item incorreto, independentemente dos prazos descritos.",
+      "dica": "Ação pública não é sempre instaurada de ofício: também cabe requisição ou requerimento do ofendido."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "ppe-0531",
+    "tema": "Busca pessoal para apreensão de correspondência",
+    "ref": "Cebraspe · TRF6 · Agente da Polícia Judicial · 2025",
+    "enunciado": "Devido ao direito fundamental ao sigilo da correspondência, não é permitido proceder-se à busca pessoal a fim de apreender cartas, ainda não abertas, destinadas ao acusado ou em seu poder, quando haja suspeita de que o conhecimento do seu conteúdo possa ser útil à elucidação do fato.",
+    "gabarito": "E",
+    "mecanica": "literal",
+    "explicacao": {
+      "porque": "O CPP autoriza expressamente a busca para apreensão de cartas destinadas ao acusado ou em seu poder, quando houver suspeita de que seu conteúdo possa ser útil à elucidação do fato, respeitados os requisitos legais e constitucionais; o sigilo da correspondência não gera uma proibição absoluta.",
+      "fundamento": "CPP, art. 240, § 1º, f, e § 2º.",
+      "pegadinha": "O item transforma uma garantia relativa (sigilo da correspondência) em proibição absoluta, ignorando a previsão legal específica de busca.",
+      "dica": "Sigilo de correspondência não impede a busca de cartas úteis à elucidação do fato, respeitados os requisitos legais."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "ppe-0532",
+    "tema": "Início e responsabilidade pela cadeia de custódia",
+    "ref": "Cebraspe · TRF6 · Agente da Polícia Judicial · 2025",
+    "enunciado": "O início da cadeia de custódia dá-se com a preservação do local de crime ou com procedimentos policiais ou periciais nos quais seja detectada a existência de vestígio, devendo o agente público que reconhecer um elemento como de potencial interesse para a produção da prova pericial ficar responsável por sua preservação.",
+    "gabarito": "C",
+    "mecanica": "literal",
+    "explicacao": {
+      "porque": "A cadeia de custódia começa com a preservação do local do crime ou com o procedimento em que se detecta o vestígio, e o agente público que identifica o elemento de interesse para a perícia torna-se responsável por preservá-lo até o encaminhamento adequado.",
+      "fundamento": "CPP, art. 158-A, §§ 1º e 2º.",
+      "pegadinha": "Não há pegadinha: o item reproduz corretamente o marco inicial e a responsabilidade imediata pela preservação do vestígio.",
+      "dica": "Quem primeiro reconhece o vestígio de interesse pericial já se torna responsável por preservá-lo."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "ppe-0533",
+    "tema": "Prorrogação da prisão temporária",
+    "ref": "Cebraspe · TRF6 · Agente da Polícia Judicial · 2025",
+    "enunciado": "A prisão temporária terá o prazo de cinco dias, prorrogável, de forma automática, por igual período.",
+    "gabarito": "E",
+    "mecanica": "pegadinha",
+    "explicacao": {
+      "porque": "No prazo geral, a prisão temporária dura cinco dias e pode ser prorrogada por igual período, mas essa prorrogação depende de decisão judicial fundamentada, demonstrando extrema e comprovada necessidade, não ocorrendo de forma automática.",
+      "fundamento": "Lei 7.960/1989, art. 2º.",
+      "pegadinha": "O erro está em 'de forma automática': a prorrogação sempre exige decisão fundamentada sobre a necessidade.",
+      "dica": "5 dias, prorrogáveis por mais 5 - mas só com decisão fundamentada, nunca automaticamente."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "ppe-0534",
+    "tema": "Preventiva por dúvida de identidade civil",
+    "ref": "Cebraspe · TRF6 · Agente da Polícia Judicial · 2025",
+    "enunciado": "Suponha que um policial flagre uma pessoa praticando furtos na rua e consiga abordá-la, mas que, no momento, ela não porte nenhum documento de identificação, havendo dúvidas sobre sua identidade civil. Nesse caso, é admitida a decretação da prisão preventiva.",
+    "gabarito": "C",
+    "mecanica": "literal",
+    "explicacao": {
+      "porque": "O CPP admite a decretação da prisão preventiva quando houver dúvida sobre a identidade civil do investigado ou insuficiência de elementos para esclarecê-la, sem prejuízo da necessidade de decisão judicial e dos demais requisitos legais; a pessoa deve ser solta assim que identificada, salvo outro fundamento autônomo para a manutenção da prisão.",
+      "fundamento": "CPP, art. 313, § 1º.",
+      "pegadinha": "Não há pegadinha: o item reproduz corretamente essa hipótese específica de prisão preventiva por dúvida de identidade.",
+      "dica": "Dúvida sobre identidade civil é hipótese própria de preventiva, mas a soltura ocorre assim que a identificação é feita."
+    },
+    "lote": 900,
+    "origem": "banca"
   }
 ]

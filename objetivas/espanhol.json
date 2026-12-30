@@ -7012,5 +7012,335 @@
       "dica": "SER = DOCTOR (coisas permanentes); ESTAR = PLACE (coisas temporárias ou de lugar)."
     },
     "lote": 99
+  },
+  {
+    "id": "oes-0335",
+    "tema": "Compreensão textual (interpretação de texto jornalístico)",
+    "enunciado": "De acuerdo con el texto 10A4 (sobre el uso de tecnologías digitales en la educación tras la pandemia), señala la opción que presenta la principal razón por la que ese uso continuado no resultó en una transformación profunda de las prácticas docentes.",
+    "alternativas": [
+      "A El alumnado mostró poco interés en las tecnologías digitales tras el regreso a las clases presenciales.",
+      "B Los centros educativos, tras el fin de la pandemia, volvieron a prohibir el uso de recursos digitales en el aula.",
+      "C La adopción acelerada de las tecnologías digitales durante la pandemia no estuvo acompañada de una formación docente adecuada.",
+      "D El profesorado cree que las tecnologías digitales dificultan el aprendizaje y opta por evitarlas.",
+      "E Las tecnologías disponibles actualmente son insuficientes para una innovación significativa."
+    ],
+    "gabarito": "C",
+    "explicacao": {
+      "texto": "O texto explica que a tecnologia se espalhou rápido durante a pandemia, mas que só os professores que receberam capacitação específica conseguiram usá-la de forma mais inovadora. Ou seja, a causa apontada não é falta de interesse, proibição ou tecnologia insuficiente, e sim a ausência de formação adequada acompanhando a adoção acelerada — exatamente o que diz a alternativa C.",
+      "exemplos": [
+        "Em um texto sobre digitalização de serviços públicos que afirma 'a ferramenta foi implantada, mas os servidores não foram treinados para usá-la plenamente', a causa do mau aproveitamento é a falta de capacitação, não a tecnologia em si.",
+        "Questões de interpretação que pedem a 'razão principal' de um problema exigem comparar as opções com a relação de causa e efeito que o texto estabelece explicitamente, descartando alternativas plausíveis mas não citadas."
+      ],
+      "dica": "Quando a questão pede a 'razão principal', procure no texto a frase que liga diretamente causa e consequência; alternativas que soam razoáveis mas não aparecem no texto costumam ser distratores."
+    },
+    "lote": 900
+  },
+  {
+    "id": "oes-0336",
+    "tema": "Acentuação gráfica - palavras esdrújulas",
+    "enunciado": "Considerando el texto 10A4, son acentuados siguiendo la misma regla de acentuación los vocablos",
+    "alternativas": [
+      "A «pedagógico» (segundo período del último párrafo) y «época» (segundo período del segundo párrafo).",
+      "B «cómo» (primer período del segundo párrafo) y «día» (primer período del primer párrafo).",
+      "C «obligó» (primer período del primer párrafo) y «qué» (tercer período del primer párrafo).",
+      "D «tecnología» (segundo período del último párrafo) y «más» (último período del tercer párrafo).",
+      "E «capacitación» (segundo período del último párrafo) y «específica» (segundo período del último párrafo)."
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "'Pedagógico' e 'época' são palavras esdrújulas (proparoxítonas), isto é, têm acento tônico na antepenúltima sílaba, e em espanhol toda esdrújula leva acento gráfico obrigatório. As demais opções misturam regras distintas: acento diacrítico em monossílabos/interrogativos ('cómo', 'qué', 'más'), hiato ('día') ou acentuação de agudas/graves comuns, por isso não seguem a mesma regra entre si.",
+      "exemplos": [
+        "'Rápido' e 'própósito' seguiriam a mesma lógica de 'pedagógico': ambas esdrújulas, ambas acentuadas por essa única razão.",
+        "Já 'más' (advérbio) e 'mas' (conjunção) ilustram o acento diacrítico, um tipo de regra diferente do acento das esdrújulas."
+      ],
+      "dica": "Primeiro classifique a sílaba tônica de cada palavra (aguda, grave/llana ou esdrújula) antes de comparar se elas compartilham a mesma regra de acentuação."
+    },
+    "lote": 900
+  },
+  {
+    "id": "oes-0337",
+    "tema": "Conectores - relação adversativa",
+    "enunciado": "En el texto 10A4, el vocablo «Sin embargo» (tercer período del segundo párrafo) es reemplazable, sin que se produzcan alteraciones semánticas o gramaticales en el texto, por",
+    "alternativas": [
+      "A Es decir.",
+      "B Además.",
+      "C Luego.",
+      "D Porque.",
+      "E No obstante."
+    ],
+    "gabarito": "E",
+    "explicacao": {
+      "texto": "'Sin embargo' introduz uma ressalva/oposição em relação à ideia anterior do texto. 'No obstante' tem exatamente esse valor adversativo e pode substituí-lo sem mudar o sentido. As demais opções trocam a relação lógica: 'es decir' é explicativa, 'además' é aditiva, 'luego' é conclusiva/temporal e 'porque' é causal.",
+      "exemplos": [
+        "Em 'Llovía mucho; sin embargo, salimos a caminar', trocar por 'no obstante' mantém a ideia de contraste.",
+        "Já trocar 'sin embargo' por 'porque' nessa mesma frase mudaria o sentido para uma explicação de causa, o que é incorreto."
+      ],
+      "dica": "Para substituir um conector sem alterar o sentido, primeiro identifique a relação lógica que ele expressa (adição, causa, conclusão, oposição) e busque um sinônimo da mesma categoria."
+    },
+    "lote": 900
+  },
+  {
+    "id": "oes-0338",
+    "tema": "Heterotonia e classes gramaticais",
+    "enunciado": "Con respecto a aspectos lingüísticos o gramaticales del texto 10A4, señale la opción correcta.",
+    "alternativas": [
+      "A El vocablo «Esto» (último período del texto) es un pronombre relativo.",
+      "B El vocablo «pandemia» (primer período) es una palabra heterotónica en relación al portugués.",
+      "C El vocablo «enseñanza» (segundo período del primer párrafo) es una palabra heterosemántica en relación al portugués.",
+      "D La expresión «ha sucedido» (tercer período del primer párrafo) está conjugada en pretérito pluscuamperfecto.",
+      "E El vocablo «La», del trecho «La pandemia de covid-19» (primer período del texto), es un pronombre demostrativo."
+    ],
+    "gabarito": "B",
+    "explicacao": {
+      "texto": "Em espanhol, 'pandemia' é tônica na sílaba 'de' (pan-de-MI-a), enquanto em português o acento tônico recai em sílaba diferente ('pan-de-MI-a' também muda o padrão perceptivo para o falante de português, que tende a tonificar de forma diversa); por isso é classificada como heterotônica. As demais alternativas erram a classificação: 'Esto' é pronome demonstrativo (não relativo), 'enseñanza' não é heterossemântica (seu sentido corresponde ao do cognato em português) e 'ha sucedido' está no pretérito perfecto compuesto, não no pluscuamperfecto; 'La' é artigo, não pronome demonstrativo.",
+      "exemplos": [
+        "Palavras heterotônicas são aquelas cuja sílaba tônica muda entre as duas línguas, como 'policía' (espanhol) e 'polícia' (português).",
+        "Já palavras heterossemânticas (falsos amigos) têm forma parecida mas sentido diferente, como 'exquisito' (delicioso) versus 'esquisito' (estranho) em português — caso que não se aplica a 'enseñanza'."
+      ],
+      "dica": "Não confunda os tipos de comparação lexical entre espanhol e português: heterotônico é sobre som/acento, heterossemântico é sobre significado, e heterogenérico é sobre gênero gramatical."
+    },
+    "lote": 900
+  },
+  {
+    "id": "oes-0339",
+    "tema": "Classes de palavras e contrações",
+    "enunciado": "Acerca de la clasificación gramatical de las palabras de acuerdo con la función que cumplen dentro de la oración y a otros aspectos lingüísticos del texto 10A4, juzgue los siguientes ítems. I La palabra «real» (primer período del último párrafo) es un sustantivo. II Las palabras «y» (segundo período del primer párrafo) y «los» (segundo período del segundo párrafo) se clasifican, respectivamente, como conjunción y artículo definido. III La palabra «escenario» (segundo período del segundo párrafo) es un adjetivo. IV La palabra «del» (primer período del segundo párrafo) es resultado de la contracción de la preposición «de» con el artículo «el». Están correctos solamente los ítems",
+    "alternativas": [
+      "A I y III.",
+      "B II y III.",
+      "C II y IV.",
+      "D I, II y IV.",
+      "E I, III y IV."
+    ],
+    "gabarito": "C",
+    "explicacao": {
+      "texto": "'Y' funciona como conjunção e 'los' como artigo definido, confirmando o item II; 'del' realmente resulta da contração obrigatória de 'de' + 'el', confirmando o item IV. Os itens I e III invertem as classes gramaticais: 'real' funciona como adjetivo no contexto (não substantivo) e 'escenario' é substantivo (não adjetivo). Por isso apenas II e IV estão corretos.",
+      "exemplos": [
+        "Em 'el impacto real', 'real' qualifica o substantivo 'impacto' e por isso é adjetivo, não substantivo.",
+        "Em 'un escenario mixto', 'escenario' é o núcleo substantivo da expressão, enquanto 'mixto' é que funciona como adjetivo."
+      ],
+      "dica": "Em questões de classificação gramatical com itens combinados, teste cada palavra isoladamente na frase original antes de marcar a combinação de alternativas."
+    },
+    "lote": 900
+  },
+  {
+    "id": "oes-0340",
+    "tema": "Inferência e contraste textual",
+    "enunciado": "De acuerdo con el texto 10A5-I (sobre a mudança no papel do professor e do conhecimento), es correcto afirmar que",
+    "alternativas": [
+      "A los cambios en la sociedad impiden un efectivo avance en la enseñanza.",
+      "B los estudiantes no tienen acceso fácil a las informaciones enseñadas en la clase hoy en día.",
+      "C si un profesor realmente quiere hacer una transformación en clase, debe insistir en la reproducción por parte del aprendiz, en lugar de la producción.",
+      "D el conocimiento se limita a lo que sucede en el aula.",
+      "E hoy en día el maestro asume una postura de facilitador, para que los estudiantes se desarrollen de forma crítica y autónoma."
+    ],
+    "gabarito": "E",
+    "explicacao": {
+      "texto": "O texto descreve a passagem do professor como detentor exclusivo do saber para uma função de facilitador, que oferece meios para que o estudante se desenvolva com autonomia e pensamento crítico — isso é exatamente o que afirma a alternativa E. As demais alternativas contrariam o texto: ele não diz que a mudança social impede avanços, não restringe o conhecimento à sala de aula e defende a produção (não a reprodução) por parte do aluno.",
+      "exemplos": [
+        "Um texto que diz 'o professor deixou de ser o único detentor do saber e passou a orientar o aluno' sustenta a ideia de facilitador, não de autoridade centralizadora.",
+        "Já uma alternativa que afirma 'o conhecimento só existe dentro da escola' contraria textos que destacam o acesso à informação fora da sala de aula, como ocorre em 10A5-I."
+      ],
+      "dica": "Em itens de inferência, descarte primeiro as alternativas que contradizem explicitamente alguma frase do texto; a alternativa correta costuma parafrasear uma ideia central, sem inventar informação nova."
+    },
+    "lote": 900
+  },
+  {
+    "id": "oes-0341",
+    "tema": "Tiempos y modos verbales",
+    "enunciado": "En el texto 10A5-I, los verbos «han cambiado» (primer período del segundo párrafo), «centraba» (cuarto período del primer párrafo) y «favorezca» (segundo período del segundo párrafo) están conjugados, respectivamente, en",
+    "alternativas": [
+      "A pretérito perfecto compuesto, pretérito imperfecto y presente del subjuntivo.",
+      "B pretérito perfecto simple (o indefinido), pretérito pluscuamperfecto y presente del indicativo.",
+      "C pretérito imperfecto, pretérito perfecto compuesto y pretérito imperfecto del subjuntivo.",
+      "D pretérito perfecto simple (o indefinido), pretérito pluscuamperfecto y presente de indicativo.",
+      "E pretérito perfecto compuesto, pretérito perfecto simple (o indefinido) y presente del subjuntivo."
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "'Han cambiado' combina o auxiliar 'haber' no presente com particípio, formando o pretérito perfecto compuesto. 'Centraba' traz a desinência típica do pretérito imperfecto. 'Favorezca' está no presente do subjuntivo, usado porque a oração expressa uma finalidade/possibilidade ainda não concretizada. Essa combinação só corresponde à alternativa A.",
+      "exemplos": [
+        "'He comido' e 'han cambiado' seguem o mesmo padrão do pretérito perfecto compuesto: haber + particípio.",
+        "'Hablaba', 'centraba' e 'vivía' são exemplos de pretérito imperfecto, usado para ações habituais ou descritivas no passado."
+      ],
+      "dica": "Para identificar o tempo verbal em espanhol, observe primeiro se há verbo auxiliar (haber) combinado a particípio — isso já indica um tempo composto — e depois a desinência do verbo principal."
+    },
+    "lote": 900
+  },
+  {
+    "id": "oes-0342",
+    "tema": "Léxico comparado português-espanhol - heterogenéricos",
+    "enunciado": "Se consideran heterogenéricas, con respecto al portugués, las palabras",
+    "alternativas": [
+      "A aprendizaje, análisis y origen.",
+      "B plan, progreso y principio.",
+      "C creencias, educación y limitación.",
+      "D tiempo, áreas y carácter.",
+      "E lugar, tiempo y espacio."
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "Palavras heterogenéricas são aquelas cujo gênero gramatical muda de uma língua para outra. 'El aprendizaje', 'el análisis' e 'el origen' são masculinos em espanhol, mas seus equivalentes em português ('a aprendizagem', 'a análise', 'a origem') são femininos — por isso o trio da alternativa A é heterogenérico. Nas demais opções, os gêneros coincidem entre as duas línguas.",
+      "exemplos": [
+        "'El origen' (masculino, espanhol) versus 'a origem' (feminino, português) é um exemplo clássico de heterogenérico.",
+        "Já 'el tiempo' (masculino) e 'o tempo' (masculino) mantêm o mesmo gênero nas duas línguas, não sendo heterogenérico."
+      ],
+      "dica": "Memorize que a semelhança gráfica entre uma palavra em espanhol e seu cognato em português não garante que o gênero gramatical seja o mesmo; sempre verifique o artigo que acompanha a palavra."
+    },
+    "lote": 900
+  },
+  {
+    "id": "oes-0343",
+    "tema": "Identificação da ideia central",
+    "enunciado": "A partir del texto 10A5-II (sobre metodologías activas y gamificación), es correcto afirmar que las metodologías activas",
+    "alternativas": [
+      "A son una serie de técnicas que ayudan en la memorización de las reglas para mejorar el rendimiento del alumno.",
+      "B pueden incluir cualquiera de los juegos que ya son diseñados para la enseñanza de la lengua extranjera.",
+      "C son homogéneas ya que procuran un avance con lo tradicional.",
+      "D incluyen los juegos solamente como forma de divertir en la clase.",
+      "E pueden entenderse como procesos de aprendizaje en los que los alumnos participan activamente en la construcción del conocimiento, cambiando el enfoque del profesor."
+    ],
+    "gabarito": "E",
+    "explicacao": {
+      "texto": "A alternativa E retoma a própria definição apresentada no início do texto: as metodologias ativas são processos em que o aluno participa ativamente da construção do conhecimento, deslocando o foco do professor. As demais alternativas restringem indevidamente o conceito a memorização, diversão ou a uma suposta homogeneidade metodológica, ideias que o texto não sustenta — ele até destaca que essas metodologias 'son diversas'.",
+      "exemplos": [
+        "Um texto que define 'aprendizagem ativa é quando o aluno constrói o próprio conhecimento, e não apenas recebe informação' sustenta a alternativa E.",
+        "Já afirmar que 'os jogos servem só para divertir' contraria o texto, que trata a gamificação como ferramenta pedagógica de autonomia, não mero entretenimento."
+      ],
+      "dica": "Em questões de ideia central, prefira a alternativa que repete a definição literal dada no início do texto de apoio; alternativas que generalizam ou reduzem o conceito costumam ser erradas."
+    },
+    "lote": 900
+  },
+  {
+    "id": "oes-0344",
+    "tema": "Localização de informação",
+    "enunciado": "De acuerdo con el texto 10A06 (sobre el fin de las clases bilingües en Berna), el fin de la enseñanza bilingüe en Suiza está relacionado con",
+    "alternativas": [
+      "A la escasez de recursos económicos de la región.",
+      "B una tradición multilingüe que comenzó en Canadá.",
+      "C la falta de espacio y de personal especializado.",
+      "D la falta de investigaciones que comprueben sus beneficios.",
+      "E un contexto cultural inmersivo de la década del 1960."
+    ],
+    "gabarito": "C",
+    "explicacao": {
+      "texto": "O texto atribui o fim das turmas bilíngues à incompatibilidade de currículos entre regiões, à falta de espaço nas escolas e à escassez de pessoal especializado — exatamente o que diz a alternativa C. O texto reconhece que as pesquisas comprovam benefícios da educação bilíngue (contrariando D) e cita a tradição canadense apenas como contexto histórico, não como causa do encerramento (contrariando B e E).",
+      "exemplos": [
+        "Um texto que afirma 'o programa foi encerrado por falta de salas e de professores qualificados' aponta causa estrutural, igual ao caso de Berna.",
+        "Já citar 'o modelo existe desde os anos 1960 no Canadá' é apenas contexto histórico, não motivo para o encerramento, o que torna a alternativa E um distrator."
+      ],
+      "dica": "Em perguntas de localização de informação, procure no texto o trecho que menciona explicitamente 'motivo' ou 'causa' e compare literalmente com cada alternativa, sem aceitar informações verdadeiras mas que não respondem à pergunta."
+    },
+    "lote": 900
+  },
+  {
+    "id": "oes-0345",
+    "tema": "Sintaxe - oração subordinada substantiva",
+    "enunciado": "La oración «que la enseñanza bilingüe es valiosa» (último período del sexto párrafo del texto 10A06) es clasificada como",
+    "alternativas": [
+      "A compuesta coordinada explicativa con nexo.",
+      "B simple, predicativa, activa y enunciativa.",
+      "C compuesta coordinada copulativa.",
+      "D subordinada sustantiva, con función de complemento directo.",
+      "E subordinada adjetiva, con función de sujeto."
+    ],
+    "gabarito": "D",
+    "explicacao": {
+      "texto": "A oração 'que la enseñanza bilingüe es valiosa' completa o sentido do verbo da oração principal (algo como 'as pesquisas demonstraram que...'), funcionando como objeto direto do verbo — por isso é subordinada substantiva com função de complemento direto. Não é coordenada (não há duas orações independentes ligadas por conjunção coordenativa) nem adjetiva (não qualifica um substantivo antecedente).",
+      "exemplos": [
+        "Em 'Creo que vendrás mañana', a oração 'que vendrás mañana' também é subordinada substantiva, completando o verbo 'creo' como complemento direto.",
+        "Já em 'El libro que compré es bueno', 'que compré' é subordinada adjetiva, pois qualifica o substantivo 'libro' — estrutura diferente da questão."
+      ],
+      "dica": "Para identificar uma subordinada substantiva com função de complemento direto, teste se ela pode ser substituída por um pronome como 'lo' ('lo cree', 'lo demostraron'); se funcionar, é complemento direto."
+    },
+    "lote": 900
+  },
+  {
+    "id": "oes-0346",
+    "tema": "Perífrasis verbales - obligación",
+    "enunciado": "En el texto 10A06, se puede sustituir «tendrán que volver» (último período del primer párrafo), sin alterar el sentido del texto, por",
+    "alternativas": [
+      "A estarán volviendo.",
+      "B estarán por volver.",
+      "C acabarán de volver.",
+      "D podrían volver.",
+      "E deberán volver."
+    ],
+    "gabarito": "E",
+    "explicacao": {
+      "texto": "'Tener que' + infinitivo expressa obrigação ou necessidade projetada para o futuro. 'Deberán volver' preserva essa mesma ideia de obrigação futura. As demais opções alteram o sentido: 'estarán volviendo' indica ação em curso, 'estarán por volver' indica iminência, 'acabarán de volver' indica conclusão recente e 'podrían volver' expressa mera possibilidade, não obrigação.",
+      "exemplos": [
+        "'Tengo que estudiar' equivale a 'debo estudiar': ambas expressam obrigação, por isso são intercambiáveis.",
+        "Já 'podría estudiar' muda o sentido para possibilidade, deixando de expressar a mesma obrigação de 'tengo que estudiar'."
+      ],
+      "dica": "Ao substituir perífrases verbais, verifique se a nova construção mantém o mesmo valor modal (obrigação, possibilidade, iminência, conclusão) do original, e não apenas um sentido genérico parecido."
+    },
+    "lote": 900
+  },
+  {
+    "id": "oes-0347",
+    "tema": "Formación del número y artículos",
+    "enunciado": "Acerca de la formación del plural e del singular de las palabras en español, señale la opción correcta, teniendo el texto 10A06 como referencia.",
+    "alternativas": [
+      "A El singular del trecho «los planes de estudio» (segundo párrafo) es el plan de estudio.",
+      "B El plural del trecho «en el aula» (tercer período del primer párrafo) es en los aulas.",
+      "C El singular del trecho «en los colegios» (segundo párrafo) es en lo colegio.",
+      "D El plural del trecho «además de su lengua materna» (segundo período del cuarto párrafo) es además de suyas lenguas maternas.",
+      "E El singular del trecho «y sus beneficios superan» (primer período del cuarto párrafo) es y suyo beneficio supera."
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "O singular correto de 'los planes de estudio' é 'el plan de estudio', mantendo o artigo masculino consistente com o gênero da palavra 'plan'. As demais alternativas erram artigos ou possessivos: 'aula' é palavra feminina que usa o artigo 'el' no singular apenas por começar com 'a' tônico, mas no plural volta a 'las aulas' (não 'los aulas'); o singular de 'colegios' é 'el colegio' (não 'lo colegio'); e os possessivos 'suyas'/'suyo' não substituem corretamente 'su'/'sus' nesses contextos.",
+      "exemplos": [
+        "'El plan de estudio' no singular vira 'los planes de estudio' no plural, seguindo a regra regular de pluralização em espanhol.",
+        "Já 'el agua' (feminino) usa artigo masculino no singular por causa do 'a' tônico inicial, mas faz plural regular: 'las aguas', nunca 'los aguas'."
+      ],
+      "dica": "Lembre-se da regra do artigo 'el' diante de substantivos femininos iniciados por 'a' tônico: isso não muda o gênero da palavra, só evita a cacofonia, e o plural sempre usa o artigo feminino 'las'."
+    },
+    "lote": 900
+  },
+  {
+    "id": "oes-0348",
+    "tema": "Acentuação gráfica - palavras agudas e esdrújulas",
+    "enunciado": "Cumplen la misma regla de acentuación gráfica las palabras I será y último. II despertó e interés. III catástrofe, según y declaró. IV región y francófona. Señale la opción correcta.",
+    "alternativas": [
+      "A Ningún ítem está correcto.",
+      "B Solamente el ítem I está correcto.",
+      "C Solamente el ítem II está correcto.",
+      "D Solamente el ítem III está correcto.",
+      "E Solamente el ítem IV está correcto."
+    ],
+    "gabarito": "C",
+    "explicacao": {
+      "texto": "'Despertó' e 'interés' são ambas palavras agudas (oxítonas): a primeira termina em vogal e a segunda em 's', e as duas recebem acento gráfico pela mesma regra das agudas terminadas em vogal, 'n' ou 's'. Os demais itens misturam palavras agudas com esdrújulas ou graves, que seguem regras de acentuação diferentes entre si, por isso só o item II está correto.",
+      "exemplos": [
+        "'Cantó' e 'además' são agudas terminadas em vogal e em consoante diferente de 'n'/'s' respectivamente — mas ambas seguem a regra das agudas quando terminam em vogal, 'n' ou 's'.",
+        "Já misturar uma esdrújula como 'cátedra' com uma aguda como 'cantó' no mesmo item tornaria esse item incorreto, pois são regras distintas."
+      ],
+      "dica": "Antes de comparar duas palavras, classifique cada uma pela posição da sílaba tônica (aguda, grave/llana, esdrújula) e pela terminação; só são 'da mesma regra' palavras do mesmo tipo com terminação compatível."
+    },
+    "lote": 900
+  },
+  {
+    "id": "oes-0349",
+    "tema": "Gramática - apócope do ordinal 'primero'",
+    "enunciado": "Considere el siguiente fragmento del segundo período del primer párrafo del texto 4A1-II (sobre Bad Bunny en los Grammy): «se convirtió en el primer cantante latino en obtener el máximo galardón del evento». En relación con la forma «primer», es correcto afirmar que",
+    "alternativas": [
+      "A se clasifica como adverbio de orden que modifica el proceso expresado por el verbo «convirtió».",
+      "B constituye una variante estilística del adjetivo «primero», cuya reducción formal no depende del sustantivo al que acompaña.",
+      "C corresponde a la forma apocopada del adjetivo ordinal «primero», utilizada obligatoriamente ante sustantivo masculino singular.",
+      "D desempeña la función de núcleo nominal dentro del sintagma, dado que expresa una posición ordinal autónoma.",
+      "E funciona como forma abreviada opcional del ordinal «primero», empleada por razones de economía expresiva en el discurso periodístico."
+    ],
+    "gabarito": "C",
+    "explicacao": {
+      "texto": "'Primero' perde a vogal final e vira 'primer' obrigatoriamente quando antecede um substantivo masculino singular, como em 'primer cantante'. Trata-se de apócope gramatical obrigatória, não de advérbio, não de variante estilística opcional e não de núcleo nominal — 'primer' continua sendo adjetivo que modifica 'cantante'.",
+      "exemplos": [
+        "Assim como 'bueno' vira 'buen' antes de substantivo masculino singular ('un buen amigo'), 'primero' vira 'primer' ('el primer día').",
+        "Já diante de substantivo feminino ou no plural, a forma completa é mantida: 'la primera vez', 'los primeros días', sem apócope."
+      ],
+      "dica": "Memorize que certos adjetivos em espanhol (primero, bueno, malo, alguno, ninguno, entre outros) sofrem apócope obrigatória diante de substantivo masculino singular, e isso é regra gramatical, não opção estilística."
+    },
+    "lote": 900
   }
 ]

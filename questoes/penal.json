@@ -1598,5 +1598,885 @@
     },
     "lote": 2,
     "origem": "banca"
+  },
+  {
+    "id": "pen-0101",
+    "tema": "Peculato — progressão de regime",
+    "ref": "Cebraspe · Câmara dos Deputados · Policial Legislativo · 2026",
+    "enunciado": "Em caso de condenação de Luciana pelo segundo fato, a progressão de regime dependerá da devolução do valor apropriado, não sendo suficiente para tal progressão a reparação anteriormente realizada em relação ao primeiro fato.",
+    "gabarito": "C",
+    "mecanica": "excecao",
+    "explicacao": {
+      "porque": "Nos crimes contra a Administração Pública, a progressão de regime fica condicionada à reparação do dano ou à devolução do produto do ilícito relativo àquela condenação específica. Cada fato apurado gera sua própria exigência, de modo que satisfazer a obrigação relativa a um deles não libera o condenado da obrigação referente a outro fato distinto.",
+      "fundamento": "CP, art. 33, § 4º.",
+      "pegadinha": "O item tenta fazer parecer que uma reparação já feita \"vale\" para qualquer condenação por crime contra a Administração; mas a exigência é vinculada a cada fato julgado.",
+      "dica": "Progressão em crime contra a Administração: sem reparação ou devolução daquele fato, não progride — e um fato não cobre o outro."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "pen-0102",
+    "tema": "Peculato mediante erro de outrem",
+    "ref": "Cebraspe · Câmara dos Deputados · Policial Legislativo · 2026",
+    "enunciado": "Em relação ao segundo fato, a conduta de Luciana configura, em tese, peculato mediante erro de outrem, crime sobre o qual incide causa de aumento de pena de um terço em razão de a autora ocupar cargo em comissão de direção.",
+    "gabarito": "C",
+    "mecanica": "conceito",
+    "explicacao": {
+      "porque": "Quem, no exercício do cargo, recebe por erro valor público e, ciente do engano, se apropria dele, pratica o peculato mediante erro de outrem. Como esse crime é funcional, aplica-se a causa de aumento destinada a quem ocupa cargo de direção, chefia ou assessoramento, pois o exercício dessas funções facilita ou agrava a lesão ao erário.",
+      "fundamento": "CP, arts. 313 e 327, § 2º.",
+      "pegadinha": "É comum a banca tentar separar a majorante do crime funcional, como se ela só valesse para peculato-desvio; na verdade, ela alcança as demais modalidades de crime funcional contra a Administração quando presente a condição de direção, chefia ou assessoramento.",
+      "dica": "Cargo em comissão de direção + crime funcional = aumento de 1/3, independentemente da modalidade de peculato."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "pen-0103",
+    "tema": "Peculato culposo — reparação do dano",
+    "ref": "Cebraspe · Câmara dos Deputados · Policial Legislativo · 2026",
+    "enunciado": "A reparação integral do dano, realizada por Luciana antes de sentença irrecorrível, reduz pela metade a pena aplicável ao primeiro fato.",
+    "gabarito": "E",
+    "mecanica": "excecao",
+    "explicacao": {
+      "porque": "No peculato culposo, a lei dá dois tratamentos conforme o momento da reparação: se ela ocorre antes do trânsito em julgado da sentença condenatória, extingue a punibilidade; só a reparação posterior ao trânsito em julgado é que opera a redução da pena pela metade. O item inverte essa ordem temporal.",
+      "fundamento": "CP, art. 312, § 3º.",
+      "pegadinha": "A banca troca o efeito da reparação anterior (extinção da punibilidade) pelo efeito da reparação posterior (redução de pena), fazendo o candidato aplicar a consequência errada ao momento certo.",
+      "dica": "Peculato culposo: reparou antes do trânsito em julgado = extingue a punibilidade; reparou depois = reduz a pena pela metade."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "pen-0104",
+    "tema": "Peculato culposo",
+    "ref": "Cebraspe · Câmara dos Deputados · Policial Legislativo · 2026",
+    "enunciado": "A conduta de Luciana, no primeiro fato, configura, em tese, peculato culposo.",
+    "gabarito": "C",
+    "mecanica": "conceito",
+    "explicacao": {
+      "porque": "O peculato culposo pune o funcionário que, por negligência, concorre para que outrem pratique o crime de peculato. No caso, Luciana autorizou o acesso de um subordinado sem as cautelas devidas, e foi essa falha que permitiu o desvio por parte dele, caracterizando concorrência culposa, e não dolosa.",
+      "fundamento": "CP, art. 312, § 2º.",
+      "pegadinha": "O enunciado não traz elementos que indiquem que Luciana quis ou assumiu o risco do desvio; sem esse dolo, o enquadramento correto é o peculato culposo, e não o peculato doloso comum.",
+      "dica": "Falta de cautela do funcionário que permite o desvio de outrem, sem dolo próprio: peculato culposo."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "pen-0105",
+    "tema": "Arrependimento posterior",
+    "ref": "Cebraspe · Câmara dos Deputados · Policial Legislativo · 2026",
+    "enunciado": "Nos crimes cometidos sem violência ou grave ameaça à pessoa, a reparação do dano ou a restituição da coisa, se realizada até o recebimento da denúncia ou da queixa, por ato voluntário do agente, constitui causa de extinção da punibilidade.",
+    "gabarito": "E",
+    "mecanica": "pegadinha",
+    "explicacao": {
+      "porque": "O arrependimento posterior, presentes seus requisitos, não extingue a punibilidade: ele apenas reduz a pena de um a dois terços. A reparação ou restituição voluntária até o recebimento da denúncia ou queixa, em crime sem violência ou grave ameaça à pessoa, é causa de diminuição de pena, categoria distinta da extinção da punibilidade.",
+      "fundamento": "CP, art. 16.",
+      "pegadinha": "O item copia quase todos os requisitos corretos do instituto, mas substitui a consequência legal (diminuição de pena) por outra mais drástica e incorreta (extinção da punibilidade).",
+      "dica": "Arrependimento posterior reduz a pena de 1 a 2/3; não extingue a punibilidade."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "pen-0106",
+    "tema": "Comunicação de elementares",
+    "ref": "Cebraspe · Câmara dos Deputados · Policial Legislativo · 2026",
+    "enunciado": "As condições de caráter pessoal não se comunicam entre os agentes, ainda que constituam elementares do tipo penal.",
+    "gabarito": "E",
+    "mecanica": "excecao",
+    "explicacao": {
+      "porque": "A regra geral é mesmo a de que circunstâncias e condições pessoais não se comunicam entre os coautores e partícipes. Porém a própria lei estabelece uma exceção expressa: quando essas condições pessoais integrarem o tipo penal como elementares, elas se comunicam a quem concorre para o crime, desde que o partícipe ou coautor tenha conhecimento delas.",
+      "fundamento": "CP, art. 30.",
+      "pegadinha": "O item enuncia corretamente a regra geral, mas nega a exceção legal expressa relativa às elementares, tornando a assertiva incompleta e, por isso, errada.",
+      "dica": "Condição pessoal comum não se comunica; condição pessoal que é elementar do crime, comunica-se."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "pen-0107",
+    "tema": "Causa superveniente relativamente independente",
+    "ref": "Cebraspe · Câmara dos Deputados · Policial Legislativo · 2026",
+    "enunciado": "A superveniência de causa relativamente independente que, por si só, produz o resultado rompe o nexo causal, afastando a imputação desse resultado ao agente anterior.",
+    "gabarito": "C",
+    "mecanica": "conceito",
+    "explicacao": {
+      "porque": "Quando uma causa superveniente, ainda que relativamente independente da conduta anterior, é capaz de produzir o resultado por si só, ela rompe a cadeia causal em relação a esse resultado específico. O agente que praticou a conduta anterior não responde pelo resultado final, mas continua respondendo pelos atos que já havia praticado até ali, na medida do dolo e da tipicidade correspondentes.",
+      "fundamento": "CP, art. 13, § 1º.",
+      "pegadinha": "O candidato pode confundir esse desdobramento com a causa relativamente independente que não produz o resultado por si só, hipótese em que o nexo não se rompe e o agente responde pelo resultado.",
+      "dica": "Causa relativamente independente que por si só causa o resultado: rompe o nexo quanto ao resultado, mas não apaga os atos anteriores."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "pen-0108",
+    "tema": "Combinação de leis penais no tempo",
+    "ref": "Cebraspe · Câmara dos Deputados · Policial Legislativo · 2026",
+    "enunciado": "Na hipótese de sucessão de leis penais no tempo, é permitido ao juiz aplicar parte de uma lei anterior e parte de uma lei posterior, desde que o resultado seja mais favorável ao réu.",
+    "gabarito": "E",
+    "mecanica": "jurisprudencia",
+    "explicacao": {
+      "porque": "Diante de leis sucessivas sobre o mesmo fato, o juiz deve identificar qual delas, em seu conjunto, é mais benéfica ao réu e aplicá-la integralmente; não lhe é permitido extrair trechos favoráveis de cada diploma para montar um regime jurídico novo, mais benéfico do que qualquer das leis isoladamente consideradas.",
+      "fundamento": "STJ, Súmula 501.",
+      "pegadinha": "A ideia de \"escolher o que for melhor em cada lei\" soa lógica ao candidato desavisado, mas é exatamente essa combinação (lex tertia) que a jurisprudência veda.",
+      "dica": "Súmula 501 do STJ: é vedada a combinação de leis penais (lex tertia)."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "pen-0109",
+    "tema": "Lei penal benéfica — abolitio criminis",
+    "ref": "Cebraspe · Câmara dos Deputados · Policial Legislativo · 2026",
+    "enunciado": "A abolitio criminis extingue a punibilidade e faz cessar a execução e os efeitos penais da condenação, ao passo que a lei posterior mais benéfica retroage para beneficiar o réu, podendo implicar redução de pena ou modificação do regime jurídico aplicável.",
+    "gabarito": "C",
+    "mecanica": "conceito",
+    "explicacao": {
+      "porque": "Quando uma lei posterior deixa de considerar certa conduta como crime (abolitio criminis), extinguem-se a punibilidade e os efeitos penais da condenação anterior, ainda que já transitada em julgado. Já quando a lei nova apenas se mostra mais favorável sem descriminalizar a conduta, ela também retroage, podendo, por exemplo, reduzir a pena ou alterar o regime de cumprimento, sem, contudo, apagar o próprio crime.",
+      "fundamento": "CP, art. 2º.",
+      "pegadinha": "É preciso distinguir a abolitio criminis (apaga o crime e seus efeitos penais) da simples lei posterior mais benéfica (mantém o crime, mas melhora a situação do condenado).",
+      "dica": "Abolitio criminis apaga o crime; lei mais benéfica sem descriminalizar apenas melhora a pena ou o regime."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "pen-0110",
+    "tema": "Extraterritorialidade condicionada",
+    "ref": "Cebraspe · Câmara dos Deputados · Policial Legislativo · 2026",
+    "enunciado": "A lei penal brasileira aplica-se a crime praticado no estrangeiro por brasileiro, ainda que o fato não seja punível no país em que tenha sido praticado, desde que o agente ingresse no território nacional.",
+    "gabarito": "E",
+    "mecanica": "excecao",
+    "explicacao": {
+      "porque": "A extraterritorialidade condicionada exige o preenchimento cumulativo de diversos requisitos, entre eles que o fato seja punível também no país em que foi praticado. O simples ingresso do agente em território nacional não basta para que a lei brasileira seja aplicada se essa dupla tipicidade não estiver presente.",
+      "fundamento": "CP, art. 7º, II, b, e § 2º.",
+      "pegadinha": "O item isola apenas um dos requisitos cumulativos (ingresso no território nacional) e o apresenta como suficiente, ignorando os demais, entre eles a punibilidade do fato no local do crime.",
+      "dica": "Extraterritorialidade condicionada: requisitos cumulativos — entre eles, punibilidade também no local do fato."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "pen-0111",
+    "tema": "Erro de proibição evitável",
+    "ref": "Cebraspe · Câmara dos Deputados · Policial Legislativo · 2026",
+    "enunciado": "O agente que, por erro evitável, supõe estar acobertado por uma causa de exclusão da ilicitude atua sem culpabilidade, devendo ser a pena afastada.",
+    "gabarito": "E",
+    "mecanica": "conceito",
+    "explicacao": {
+      "porque": "Nas descriminantes putativas por erro de tipo permissivo, o que importa para afastar a culpabilidade é a inevitabilidade do erro: só quando o erro é inevitável a pena é afastada por completo. Sendo evitável, como descrito no item, o agente responde pelo crime, com a pena apenas reduzida, e não isenta.",
+      "fundamento": "CP, arts. 20, § 1º, e 21.",
+      "pegadinha": "O item usa a palavra \"evitável\" mas atribui a ela a consequência jurídica do erro inevitável (isenção de pena), invertendo o tratamento legal.",
+      "dica": "Erro sobre causa de exclusão da ilicitude: inevitável isenta de pena; evitável só reduz a pena."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "pen-0112",
+    "tema": "Inimputabilidade por doença mental",
+    "ref": "Cebraspe · Câmara dos Deputados · Policial Legislativo · 2026",
+    "enunciado": "O agente que, ao tempo da ação, em razão de doença mental ou desenvolvimento mental incompleto ou retardado, era inteiramente incapaz de entender o caráter ilícito do fato é isento de pena, ficando sujeito, contudo, à imposição de medida de segurança.",
+    "gabarito": "C",
+    "mecanica": "literal",
+    "explicacao": {
+      "porque": "O item reproduz, em essência, a hipótese legal de inimputabilidade por doença mental ou desenvolvimento mental incompleto ou retardado, que exige incapacidade total de entendimento ou de autodeterminação ao tempo da conduta. Reconhecida essa inimputabilidade, o agente é isento de pena, mas pode ser submetido à medida de segurança, observados os pressupostos legais.",
+      "fundamento": "CP, arts. 26 e 97.",
+      "pegadinha": "A armadilha típica desse tema é confundir inimputabilidade total (isenção de pena) com a semi-imputabilidade (redução de pena); o item descreve corretamente a incapacidade total.",
+      "dica": "Incapacidade total de entender o caráter ilícito = isenção de pena + possível medida de segurança."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "pen-0113",
+    "tema": "Erro de proibição",
+    "ref": "Cebraspe · PCDF · Delegado · 2026",
+    "enunciado": "De acordo com o Código Penal, o desconhecimento da lei é inescusável, mas o erro sobre a ilicitude do fato, se plenamente inevitável nas circunstâncias, afasta a responsabilidade penal, isentando o agente de pena.",
+    "gabarito": "C",
+    "mecanica": "literal",
+    "explicacao": {
+      "porque": "O desconhecimento da lei em si não desculpa o agente, mas o erro quanto à ilicitude do fato concreto é tratado de forma diferente: se plenamente inevitável, exclui a culpabilidade e isenta de pena; se evitável, apenas reduz a pena. O item descreve corretamente a hipótese do erro inevitável.",
+      "fundamento": "CP, art. 21.",
+      "pegadinha": "É preciso não confundir \"desconhecimento da lei\" (irrelevante) com \"erro sobre a ilicitude do fato\" (relevante quando inevitável) — são coisas diferentes tratadas no mesmo dispositivo.",
+      "dica": "Desconhecer a lei não isenta; erro de proibição inevitável, sim."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "pen-0114",
+    "tema": "Tipificação do estupro",
+    "ref": "Cebraspe · PCDF · Delegado · 2026",
+    "enunciado": "De acordo com a legislação penal brasileira vigente, o crime de estupro é configurado exclusivamente pela conjunção carnal, portanto qualquer outro ato libidinoso, ainda que praticado mediante violência ou grave ameaça, deve ser tipificado como crime de atentado violento ao pudor, exigindo-se laudos periciais distintos para cada conduta.",
+    "gabarito": "E",
+    "mecanica": "conceito",
+    "explicacao": {
+      "porque": "Desde a Lei 12.015/2009, o crime de estupro unificou, em um único tipo penal, a conjunção carnal e a prática de outros atos libidinosos obtidos mediante violência ou grave ameaça. A antiga figura autônoma de atentado violento ao pudor deixou de existir como crime separado, sendo absorvida pelo tipo do estupro.",
+      "fundamento": "CP, art. 213; Lei 12.015/2009.",
+      "pegadinha": "O item ressuscita uma distinção legal que não existe mais desde 2009, tratando como crimes distintos condutas hoje unificadas no mesmo tipo penal.",
+      "dica": "Desde 2009: conjunção carnal e outros atos libidinosos mediante violência/grave ameaça = mesmo crime de estupro."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "pen-0115",
+    "tema": "Consumação da conjunção carnal",
+    "ref": "Cebraspe · PCDF · Delegado · 2026",
+    "enunciado": "A conjunção carnal, para fins de tipificação do crime de estupro, é caracterizada juridicamente pela penetração, ainda que parcial, do pênis na cavidade vaginal, ocorrendo ou não ejaculação ou a ruptura do hímen.",
+    "gabarito": "C",
+    "mecanica": "literal",
+    "explicacao": {
+      "porque": "Para a configuração jurídica da conjunção carnal, basta a penetração, mesmo que parcial, do órgão sexual masculino na cavidade vaginal. Nem a ejaculação, nem a ruptura do hímen são exigidas como requisitos para a consumação dessa modalidade de estupro.",
+      "fundamento": "CP, art. 213.",
+      "pegadinha": "O candidato pode achar que elementos como ejaculação ou rompimento do hímen são indispensáveis à consumação; a doutrina e a jurisprudência não exigem nenhum deles.",
+      "dica": "Conjunção carnal: penetração ainda que parcial já basta; sem exigir ejaculação ou ruptura de hímen."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "pen-0116",
+    "tema": "Infanticídio",
+    "ref": "Cebraspe · PCDF · Delegado · 2026",
+    "enunciado": "Considere que uma mulher mate, sob a influência do estado puerperal, o próprio filho logo após o parto. Nesse caso, a conduta é tipificada como infanticídio, crime de homicídio, sendo a pena prevista reduzida com base no critério biopsicossocial.",
+    "gabarito": "E",
+    "mecanica": "conceito",
+    "explicacao": {
+      "porque": "O infanticídio é um tipo penal próprio e autônomo, com pena específica prevista em lei, e não uma simples modalidade atenuada do homicídio aplicada por meio de um critério biopsicossocial. Para sua configuração, exige-se que a morte do próprio filho ocorra durante o parto ou logo após, sob a influência do estado puerperal.",
+      "fundamento": "CP, art. 123.",
+      "pegadinha": "O item tenta reduzir o infanticídio a uma causa de diminuição de pena do homicídio, quando na verdade se trata de crime autônomo com preceito secundário próprio.",
+      "dica": "Infanticídio é crime próprio e autônomo, não um homicídio com pena reduzida."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "pen-0117",
+    "tema": "Prevaricação",
+    "ref": "Cebraspe · PF · Agente, Escrivão e Papiloscopista · 2025",
+    "enunciado": "O crime de prevaricação exige, além da conduta típica de retardar, deixar de praticar ou praticar indevidamente ato de ofício, o dolo específico de satisfazer interesse ou sentimento pessoal, não sendo suficiente a constatação de mera negligência ou descompromisso funcional.",
+    "gabarito": "C",
+    "mecanica": "conceito",
+    "explicacao": {
+      "porque": "A prevaricação não se satisfaz apenas com a conduta objetiva de retardar, omitir ou praticar indevidamente ato de ofício: a lei exige também o elemento subjetivo especial consistente na finalidade de satisfazer interesse ou sentimento pessoal. Sem esse dolo específico, a conduta pode até gerar outras consequências funcionais, mas não configura o crime.",
+      "fundamento": "CP, art. 319.",
+      "pegadinha": "O candidato pode achar que basta a desídia ou o descumprimento funcional do servidor para configurar o crime; falta, nesses casos, o elemento subjetivo específico exigido pelo tipo.",
+      "dica": "Prevaricação exige dolo específico (interesse ou sentimento pessoal), além da conduta objetiva."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "pen-0118",
+    "tema": "Arma branca como causa de aumento no roubo",
+    "ref": "Cebraspe · PF · Agente, Escrivão e Papiloscopista · 2025",
+    "enunciado": "O uso de um cabo de vassoura contra a vítima durante a prática de roubo pode justificar a aplicação da causa de aumento de pena prevista no art. 157, § 2.º, VII, do CP, desde que comprovada sua potencialidade lesiva, ainda que não haja perícia ou apreensão do objeto.",
+    "gabarito": "C",
+    "mecanica": "conceito",
+    "explicacao": {
+      "porque": "Qualquer instrumento, mesmo improvisado, pode ser considerado arma branca para fins de aumento de pena no roubo, desde que empregado de forma ofensiva e demonstrada a sua capacidade de causar lesão. A comprovação dessa potencialidade lesiva pode decorrer de outros elementos de prova, não dependendo necessariamente de perícia técnica ou da apreensão física do objeto.",
+      "fundamento": "CP, art. 157, § 2º, VII.",
+      "pegadinha": "O candidato pode pensar que, sem laudo pericial ou apreensão, é impossível reconhecer a majorante; a prova da potencialidade lesiva pode vir de outras fontes, como depoimentos.",
+      "dica": "Arma branca improvisada: majorante do roubo cabe se provada a potencialidade lesiva, mesmo sem perícia/apreensão."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "pen-0119",
+    "tema": "Qualificadora da escalada — prova",
+    "ref": "Cebraspe · PF · Agente, Escrivão e Papiloscopista · 2025",
+    "enunciado": "Considere que um casal tenha sido preso em flagrante enquanto furtava cabos de energia elétrica em via pública: a mulher encontrava-se ao lado do poste de energia com uma mochila onde estavam armazenados diversos metros de fios já cortados e perto dela havia um facão utilizado para o corte; o homem se encontrava no alto do poste, com o facão em mãos, em plena retirada de novos cabos. Nessa situação, a ausência de laudo pericial sobre o local e os meios utilizados impede, em relação à mulher, a configuração da qualificadora da escalada no crime de furto, ainda que policiais tenham presenciado diretamente a prática delitiva e narrado detalhadamente os fatos.",
+    "gabarito": "E",
+    "mecanica": "pegadinha",
+    "explicacao": {
+      "porque": "A falta de laudo pericial sobre o local e o meio empregado não impede, de forma automática, o reconhecimento da qualificadora da escalada, quando há flagrante acompanhado por policiais capazes de relatar detalhadamente a execução do crime. Nesse cenário, a prova testemunhal qualificada supre a ausência do exame pericial, e a atuação conjunta do casal não afasta a incidência da qualificadora em relação a quem permaneceu no solo.",
+      "fundamento": "CP, art. 155, § 4º, II; CPP, art. 167.",
+      "pegadinha": "O item tenta usar a ausência de perícia como escudo automático contra a qualificadora, ignorando que, no caso narrado, o próprio flagrante com relato policial detalhado é prova suficiente.",
+      "dica": "Sem perícia, mas com flagrante bem documentado por testemunhas: a qualificadora pode ser reconhecida mesmo assim."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "pen-0120",
+    "tema": "Território por extensão",
+    "ref": "Cebraspe · PF · Agente, Escrivão e Papiloscopista · 2025",
+    "enunciado": "Como o crime ocorreu fora do território brasileiro, em alto-mar, e não envolveu embarcação pública, a lei penal brasileira não pode ser aplicada ao caso.",
+    "gabarito": "E",
+    "mecanica": "excecao",
+    "explicacao": {
+      "porque": "Para fins de aplicação da lei penal, embarcações brasileiras, mercantes ou de propriedade privada, são consideradas extensão do território nacional quando em alto-mar. Assim, o simples fato de o crime ter ocorrido fora das águas territoriais e de a embarcação não ser pública não é suficiente, por si só, para afastar a incidência da lei penal brasileira.",
+      "fundamento": "CP, art. 5º, § 1º.",
+      "pegadinha": "O item tenta associar a aplicação da lei brasileira apenas a embarcações públicas, esquecendo que embarcações privadas em alto-mar também são extensão do território nacional.",
+      "dica": "Embarcação brasileira privada em alto-mar também é extensão do território nacional."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "pen-0121",
+    "tema": "Funcionário público por equiparação",
+    "ref": "Cebraspe · PF · Delegado · 2025",
+    "enunciado": "Empregados de associações civis qualificadas como organizações sociais (OS) podem ser considerados funcionários públicos por equiparação, para fins de responsabilização por crimes funcionais.",
+    "gabarito": "C",
+    "mecanica": "conceito",
+    "explicacao": {
+      "porque": "Para fins penais, o conceito de funcionário público é mais amplo do que o de servidor estatutário, podendo alcançar quem exerce atividade em entidade paraestatal ou conveniada que exerça função típica da Administração Pública. É o caso de empregados de organizações sociais, quando sua atuação concreta se aproxima dessa função típica.",
+      "fundamento": "CP, art. 327, § 1º.",
+      "pegadinha": "O candidato pode restringir o conceito penal de funcionário público aos ocupantes de cargo público formal, ignorando a equiparação prevista para quem exerce função pública em entidade paraestatal.",
+      "dica": "Funcionário público \"por equiparação\" alcança quem exerce função típica da Administração em entidade paraestatal ou conveniada."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "pen-0122",
+    "tema": "Exploração de prestígio x tráfico de influência",
+    "ref": "Cebraspe · PF · Delegado · 2025",
+    "enunciado": "Aquele que, agindo fraudulentamente e sob o falso pretexto de influir em uma decisão judicial, ludibria alguém e recebe dinheiro da pessoa enganada comete crime de tráfico de influência, não podendo a pessoa que entrega o dinheiro ser responsabilizada por tentativa de corrupção passiva, pois houve um delito putativo.",
+    "gabarito": "E",
+    "mecanica": "conceito",
+    "explicacao": {
+      "porque": "Quando a vantagem é cobrada sob o pretexto de influenciar decisão judicial, o enquadramento correto é a exploração de prestígio, figura específica relativa à administração da justiça, e não o tráfico de influência, que é a figura geral relacionada a ato de funcionário público em sentido amplo. Além disso, o pagamento da vantagem pela vítima enganada não configura tentativa de corrupção passiva, por faltar a qualidade de funcionário público ao autor do engodo.",
+      "fundamento": "CP, arts. 332 e 357.",
+      "pegadinha": "O item troca o tipo específico (exploração de prestígio, voltado à Justiça) pelo tipo geral (tráfico de influência), além de sugerir indevidamente uma responsabilização por tentativa de corrupção passiva.",
+      "dica": "Influência sobre decisão judicial: exploração de prestígio (específico); influência sobre ato de funcionário em geral: tráfico de influência."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "pen-0123",
+    "tema": "Denunciação caluniosa — modalidade culposa",
+    "ref": "Cebraspe · PF · Delegado · 2025",
+    "enunciado": "No crime de denunciação caluniosa, é necessária, segundo a doutrina, a caracterização de dolo direto no que concerne ao fato imputado, pois o autor deve conhecer a inocência da pessoa a quem atribui sua prática; contudo, é possível o reconhecimento de culpa no tocante ao comportamento imprudente caracterizado como dar causa à instauração de inquérito policial, de procedimento investigatório criminal, de processo judicial, de processo administrativo disciplinar, de inquérito civil ou de ação de improbidade administrativa contra alguém.",
+    "gabarito": "E",
+    "mecanica": "pegadinha",
+    "explicacao": {
+      "porque": "A denunciação caluniosa exige dolo em toda a sua extensão: o agente deve saber que a pessoa denunciada é inocente e, mesmo assim, dar causa à instauração do procedimento contra ela. A lei não prevê modalidade culposa para esse crime, de modo que não há espaço para responsabilização a título de imprudência quanto a esse comportamento.",
+      "fundamento": "CP, art. 339.",
+      "pegadinha": "O item começa descrevendo corretamente a exigência de dolo direto quanto à inocência da vítima, mas em seguida admite indevidamente uma parcela culposa, que a lei não contempla para esse crime.",
+      "dica": "Denunciação caluniosa é crime só doloso; não existe forma culposa."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "pen-0124",
+    "tema": "Falsificação de papéis públicos",
+    "ref": "Cebraspe · PF · Delegado · 2025",
+    "enunciado": "Considere que, durante o cumprimento de medida judicialmente deferida de busca e apreensão, policiais federais encontrem, em uma fábrica clandestina, diversos selos de imposto sobre importação de produtos industrializados (IPI) falsificados que seriam posteriormente afixados em maços de cigarro fabricados naquele mesmo local, os quais, simulando procedência estrangeira, dariam aparência de autenticidade aos maços. Nessa hipótese, em relação aos selos, segundo o STJ, não há crime tributário contra a União, mas existe crime contra a fé pública.",
+    "gabarito": "C",
+    "mecanica": "conceito",
+    "explicacao": {
+      "porque": "Selos tributários falsificados atingem diretamente a confiança pública depositada em documentos de arrecadação, e a conduta relativa a eles é tratada como falsificação de papéis públicos, crime contra a fé pública. O fato de os selos serem usados para simular origem estrangeira dos cigarros não transforma, por si só, essa conduta em crime tributário contra a União.",
+      "fundamento": "CP, art. 293, I.",
+      "pegadinha": "O candidato pode achar que a falsificação de selo de imposto é automaticamente crime tributário; o STJ situa essa conduta no âmbito dos crimes contra a fé pública.",
+      "dica": "Selo de imposto falsificado: falsificação de papéis públicos (fé pública), não necessariamente crime tributário."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "pen-0125",
+    "tema": "Falsificação de documento — imitatio veri",
+    "ref": "Cebraspe · PF · Delegado · 2025",
+    "enunciado": "No crime de falsificação de documento público, na situação em que o documento seja fabricado pelo sujeito ativo, exige-se como requisito para a configuração do delito a imitatio veri, sem a qual a conduta não terá aptidão para lesionar a fé pública.",
+    "gabarito": "C",
+    "mecanica": "conceito",
+    "explicacao": {
+      "porque": "Para que a falsificação de documento seja penalmente relevante, exige-se que ela tenha aptidão para enganar, ou seja, que imite a verdade de modo a confundir quem a examina no contexto de uso. Uma falsificação grosseira, incapaz de iludir ninguém, não tem a potencialidade lesiva exigida pelo tipo penal, podendo configurar crime impossível.",
+      "fundamento": "CP, arts. 17 e 297.",
+      "pegadinha": "O candidato pode achar que qualquer falsificação, por mais grosseira que seja, já configura o crime; a exigência de aptidão para enganar (imitatio veri) é requisito do tipo.",
+      "dica": "Falsificação grosseira, sem aptidão para enganar: afasta a lesão à fé pública (crime impossível)."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "pen-0126",
+    "tema": "Consumação do tráfico de pessoas",
+    "ref": "Cebraspe · PF · Delegado · 2025",
+    "enunciado": "Ao tipificar o crime de tráfico de pessoas, o Código Penal enumera uma série de finalidades especiais que devem se concretizar para que se repute consumado o delito.",
+    "gabarito": "E",
+    "mecanica": "conceito",
+    "explicacao": {
+      "porque": "O tráfico de pessoas se consuma com a prática de uma das ações típicas previstas (como agenciar, aliciar, recrutar, transportar ou transferir), por um dos meios legais, associada a uma das finalidades especiais enumeradas na lei. Essas finalidades integram o dolo do agente, mas a lei não exige que elas sejam efetivamente alcançadas para que o crime esteja consumado.",
+      "fundamento": "CP, art. 149-A.",
+      "pegadinha": "O item trata o tráfico de pessoas como crime material, exigindo a realização da finalidade; na verdade, é crime formal, que se consuma independentemente do resultado pretendido pelo agente.",
+      "dica": "Tráfico de pessoas é crime formal: basta a ação típica com a finalidade especial no dolo, sem exigir sua realização."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "pen-0127",
+    "tema": "Qualificadora da arma de fogo no homicídio",
+    "ref": "Cebraspe · PF · Delegado · 2025",
+    "enunciado": "Considere que Marcelino, policial federal, tenha falecido durante uma troca de tiros ocorrida no desempenho de sua função, depois de ter sido atingido por um disparo realizado por um contrabandista que tentava escapar à ação policial. Considere, ainda, que, após a captura desse contrabandista, tenha sido descoberto que a arma usada no disparo fatal era um revólver calibre 32, com os sinais identificadores suprimidos por ação mecânica voluntária. Nessa situação, como o Estatuto do Desarmamento equipara em punibilidade o porte de arma de fogo de uso restrito e o porte de arma de fogo com sinais identificadores suprimidos, a conduta do contrabandista, em relação ao resultado morte, caracteriza homicídio qualificado pelo emprego de arma de fogo de uso restrito.",
+    "gabarito": "E",
+    "mecanica": "pegadinha",
+    "explicacao": {
+      "porque": "A equiparação de penas feita pelo Estatuto do Desarmamento entre o porte de arma de uso restrito e o porte de arma com numeração suprimida é uma regra própria daquela lei especial, e não altera a classificação técnica da arma para fins da qualificadora do homicídio. Um revólver de uso permitido, mesmo com os sinais identificadores suprimidos, continua sendo arma de uso permitido, não autorizando o enquadramento como qualificadora de arma de uso restrito.",
+      "fundamento": "CP, art. 121, § 2º, VIII; Lei 10.826/2003, art. 16, § 1º, IV.",
+      "pegadinha": "O item usa uma equiparação de punibilidade prevista em lei especial, para fins de porte ilegal, e tenta estendê-la, indevidamente, à classificação técnica da arma para a qualificadora do homicídio.",
+      "dica": "Equiparação de pena no porte ilegal não muda a classe técnica da arma para fins de qualificadora do homicídio."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "pen-0128",
+    "tema": "Perseguição contra mulher",
+    "ref": "Cebraspe · PF · Delegado · 2025",
+    "enunciado": "Conforme previsto no Código Penal, o crime de perseguição é majorado quando praticado contra mulher por razões da condição do sexo feminino.",
+    "gabarito": "C",
+    "mecanica": "literal",
+    "explicacao": {
+      "porque": "O crime de perseguição possui causa de aumento de pena quando praticado contra mulher por razões ligadas à sua condição de sexo feminino. Não basta que a vítima seja mulher: é necessário que o motivo ou o contexto da perseguição esteja relacionado a essa condição, nos termos exigidos pela lei.",
+      "fundamento": "CP, art. 147-A, § 1º, II.",
+      "pegadinha": "O candidato pode achar que basta a vítima ser mulher para incidir a majorante; a lei exige o motivo de gênero, e não apenas o sexo da vítima.",
+      "dica": "Majorante de gênero: exige motivo ligado à condição de mulher, não apenas o fato de a vítima ser mulher."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "pen-0129",
+    "tema": "Redução à condição análoga à de escravo",
+    "ref": "Cebraspe · PF · Delegado · 2025",
+    "enunciado": "Segundo entendimento do STF, nem toda violação a direitos trabalhistas serve à caracterização do crime de redução à condição análoga à de escravo, exigindo-se, para tanto, que a violação a direitos seja intensa e persistente, embora se dispensem a coação física e o cerceamento da liberdade de locomoção, bastando, por exemplo, como meios executórios, a submissão a trabalhos forçados ou a jornada exaustiva, ou a sujeição a condições degradantes de trabalho, naquilo que constitui um tipo misto alternativo.",
+    "gabarito": "C",
+    "mecanica": "conceito",
+    "explicacao": {
+      "porque": "O crime de redução à condição análoga à de escravo tem natureza de tipo misto alternativo, admitindo diferentes meios de execução, como jornada exaustiva ou condições degradantes de trabalho, que podem caracterizar o crime mesmo sem confinamento físico ou coação direta. Ainda assim, uma violação isolada e pontual de direitos trabalhistas não equivale, por si só, a essa espécie de exploração, exigindo-se intensidade e persistência da violação.",
+      "fundamento": "CP, art. 149.",
+      "pegadinha": "O item é extenso, mas descreve corretamente tanto a flexibilidade dos meios de execução quanto o limite que separa uma mera infração trabalhista do crime propriamente dito.",
+      "dica": "Jornada exaustiva ou condições degradantes bastam, sem precisar de coação física; mas exige-se intensidade e persistência da violação."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "pen-0130",
+    "tema": "Contagem do prazo penal",
+    "ref": "Cebraspe · STM · Agente da Polícia Judicial · 2025",
+    "enunciado": "De acordo com a teoria que determina o tempo do crime, para efeitos penais, não se computa no prazo o dia em que este se inicia, incluindo-se, porém, o dia de seu vencimento.",
+    "gabarito": "E",
+    "mecanica": "pegadinha",
+    "explicacao": {
+      "porque": "A regra material de contagem de prazos no Código Penal inclui o dia do início no cômputo do prazo, diferentemente da regra processual, que, em geral, exclui o dia inicial e inclui o dia do vencimento. O item inverte essas regras, aplicando ao prazo penal a lógica da contagem processual.",
+      "fundamento": "CP, art. 10; CPP, art. 798, § 1º.",
+      "pegadinha": "É muito comum confundir a contagem de prazo penal (material) com a contagem de prazo processual; cada uma segue uma lógica distinta, e a banca costuma trocar uma pela outra.",
+      "dica": "Prazo penal (material): inclui o dia do começo. Prazo processual: normalmente exclui o dia do começo."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "pen-0131",
+    "tema": "Abolitio criminis",
+    "ref": "Cebraspe · STM · Agente da Polícia Judicial · 2025",
+    "enunciado": "Considere que uma nova lei penal que tenha sido publicada tenha deixado de considerar determinada conduta como crime. Nessa situação, a referida lei deverá ser aplicada a todos os fatos anteriores, mesmo que já tenham sido decididos por sentença condenatória já transitada em julgado.",
+    "gabarito": "C",
+    "mecanica": "literal",
+    "explicacao": {
+      "porque": "Quando uma lei posterior deixa de considerar certa conduta como crime, cessam a execução da pena e os efeitos penais da condenação anterior, retroagindo essa descriminalização mesmo em relação a quem já possui condenação com trânsito em julgado. Os efeitos civis da sentença, no entanto, não são automaticamente apagados.",
+      "fundamento": "CP, art. 2º, caput.",
+      "pegadinha": "O candidato pode achar que a coisa julgada impede qualquer alteração na situação do condenado; a abolitio criminis é uma das exceções expressas que retroagem mesmo após o trânsito em julgado.",
+      "dica": "Abolitio criminis retroage até para quem já tem condenação transitada em julgado."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "pen-0132",
+    "tema": "Lugar do crime — teoria da ubiquidade",
+    "ref": "Cebraspe · STM · Agente da Polícia Judicial · 2025",
+    "enunciado": "No caso dos crimes “a distância”, em que a ação delituosa ocorre em determinado local, mas o resultado é produzido em localidade diversa, o lugar do crime, para efeitos penais, em regra, é aquele em que ocorreu a ação ou omissão, independentemente do resultado.",
+    "gabarito": "E",
+    "mecanica": "conceito",
+    "explicacao": {
+      "porque": "Para determinar o lugar do crime, o Código Penal adota a teoria da ubiquidade, que considera tanto o local da ação ou omissão quanto o local em que o resultado ocorreu ou deveria ter ocorrido. A regra de que o crime se considera praticado apenas no momento da conduta (teoria da atividade) diz respeito ao tempo do crime, não ao seu lugar.",
+      "fundamento": "CP, arts. 4º e 6º.",
+      "pegadinha": "O item confunde as duas teorias adotadas pelo Código: a teoria da atividade, usada para o tempo do crime, e a teoria da ubiquidade, usada para o lugar do crime.",
+      "dica": "Tempo do crime: teoria da atividade. Lugar do crime: teoria da ubiquidade (ação ou resultado)."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "pen-0133",
+    "tema": "Lei temporária e excepcional — ultratividade",
+    "ref": "Cebraspe · STM · Agente da Polícia Judicial · 2025",
+    "enunciado": "Se uma lei excepcional ou temporária estiver vigente no momento da prática de um crime, ela será aplicada ao fato, ainda que ela tenha perdido sua vigência no momento do julgamento.",
+    "gabarito": "C",
+    "mecanica": "literal",
+    "explicacao": {
+      "porque": "As leis temporárias e excepcionais têm ultratividade: continuam a ser aplicadas aos fatos praticados durante o período de sua vigência, mesmo depois de encerrado esse período ou cessada a situação excepcional que as justificou. Isso evita que a simples expiração natural da lei torne inaplicável a punição de condutas praticadas sob sua vigência.",
+      "fundamento": "CP, art. 3º.",
+      "pegadinha": "O candidato pode achar que, com o fim da vigência, a lei não pode mais ser aplicada a nenhum fato; a ultratividade é justamente a exceção que garante a aplicação mesmo após o fim da vigência.",
+      "dica": "Lei temporária/excepcional tem ultratividade: aplica-se aos fatos do período, mesmo depois de expirada."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "pen-0134",
+    "tema": "Tempo do crime — teoria da atividade",
+    "ref": "Cebraspe · STM · Agente da Polícia Judicial · 2025",
+    "enunciado": "O ordenamento penal brasileiro, em regra, adota a teoria da atividade para determinar o momento do crime, sendo considerado praticado o crime no instante da conduta, seja esta comissiva ou omissiva, independentemente do momento em que se verifica o resultado.",
+    "gabarito": "C",
+    "mecanica": "literal",
+    "explicacao": {
+      "porque": "O Código Penal adota, como regra, a teoria da atividade para o tempo do crime: considera-se praticado o crime no momento da ação ou omissão, ainda que o resultado se verifique em momento posterior. Essa regra é relevante, por exemplo, para aferir a imputabilidade etária do agente e a lei vigente à época da conduta.",
+      "fundamento": "CP, art. 4º.",
+      "pegadinha": "O candidato pode achar que o momento do crime é o do resultado; a teoria da atividade fixa o momento do crime na conduta, não no resultado.",
+      "dica": "Tempo do crime: momento da conduta (ação/omissão), não do resultado — teoria da atividade."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "pen-0135",
+    "tema": "Perseguição — reiteração da conduta",
+    "ref": "Cebraspe · STM · Agente da Polícia Judicial · 2025",
+    "enunciado": "Para a configuração do crime de perseguição, é suficiente a demonstração da conduta e de sua autoria e materialidade por uma única vez, não sendo necessária a reiteração do comportamento do agente.",
+    "gabarito": "E",
+    "mecanica": "literal",
+    "explicacao": {
+      "porque": "O tipo penal da perseguição exige, pela própria descrição legal, um comportamento reiterado do agente, e não um ato isolado. Uma conduta praticada uma única vez pode até configurar outra infração penal, conforme suas características, mas não preenche, por si só, o requisito de reiteração próprio desse crime.",
+      "fundamento": "CP, art. 147-A.",
+      "pegadinha": "O item dispensa justamente o elemento que a lei exige expressamente: a reiteração da conduta perseguidora.",
+      "dica": "Perseguição exige reiteração da conduta; ato único não basta para esse tipo."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "pen-0136",
+    "tema": "Homicídio privilegiado",
+    "ref": "Cebraspe · STM · Agente da Polícia Judicial · 2025",
+    "enunciado": "A forma privilegiada do homicídio tem por natureza jurídica causa especial de aumento de pena.",
+    "gabarito": "E",
+    "mecanica": "conceito",
+    "explicacao": {
+      "porque": "O privilégio no homicídio tem natureza jurídica de causa especial de diminuição de pena, e não de aumento. Ele pode decorrer de relevante valor social ou moral, ou do domínio de violenta emoção logo em seguida a injusta provocação da vítima, sempre observados os requisitos legais.",
+      "fundamento": "CP, art. 121, § 1º.",
+      "pegadinha": "O candidato pode se confundir pela palavra \"causa especial\", associando-a automaticamente a um aumento de pena; nesse caso, trata-se de uma diminuição.",
+      "dica": "Homicídio privilegiado: causa de diminuição de pena, não de aumento."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "pen-0137",
+    "tema": "Homicídio culposo",
+    "ref": "Cebraspe · STM · Agente da Polícia Judicial · 2025",
+    "enunciado": "No caso do homicídio culposo, no qual não existe conduta dirigida ao resultado morte, exige-se, para a caracterização do tipo penal, a prova cabal da culpa, reputada imprudente, negligente ou imperita.",
+    "gabarito": "C",
+    "mecanica": "conceito",
+    "explicacao": {
+      "porque": "No homicídio culposo, o agente não quer a morte da vítima nem assume o risco de produzi-la; por isso, a configuração do crime depende da comprovação efetiva da violação do dever objetivo de cuidado, caracterizada como imprudência, negligência ou imperícia, além do nexo causal e dos demais elementos do delito.",
+      "fundamento": "CP, arts. 18, II, e 121, § 3º.",
+      "pegadinha": "O candidato pode achar que basta o resultado morte para presumir a culpa; é necessária a prova efetiva da conduta culposa, e não uma presunção automática.",
+      "dica": "Homicídio culposo exige prova efetiva de imprudência, negligência ou imperícia, além do nexo causal."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "pen-0138",
+    "tema": "Documento equiparado a público — cheque",
+    "ref": "Cebraspe · STM · Agente da Polícia Judicial · 2025",
+    "enunciado": "De regra, por ser um título ao portador, o cheque não é elencado como documento público para efeitos penais, sendo sua falsificação tipificada sob o título de falsificação de documento particular.",
+    "gabarito": "E",
+    "mecanica": "excecao",
+    "explicacao": {
+      "porque": "Para fins de falsificação documental, a lei equipara expressamente a documento público o título ao portador ou transmissível por endosso, categoria em que o cheque pode se enquadrar. A natureza originalmente privada do título não impede essa equiparação legal, que foi criada justamente para ampliar a proteção da fé pública sobre esses papéis de circulação.",
+      "fundamento": "CP, art. 297, § 2º.",
+      "pegadinha": "O item parte da premissa correta de que o cheque é título ao portador, mas chega à conclusão errada, ignorando a equiparação legal a documento público para fins de falsificação.",
+      "dica": "Título ao portador/transmissível por endosso (como o cheque) é equiparado a documento público para falsificação."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "pen-0139",
+    "tema": "Tráfico de influência",
+    "ref": "Cebraspe · STM · Agente da Polícia Judicial · 2025",
+    "enunciado": "Em qualquer uma das ações nucleares do crime de tráfico de influência, dispensa-se a prática de qualquer ato de funcionário público, circunstância irrelevante para a configuração do injusto penal.",
+    "gabarito": "C",
+    "mecanica": "conceito",
+    "explicacao": {
+      "porque": "O tráfico de influência pune quem solicita, exige, cobra ou obtém vantagem ou promessa de vantagem a pretexto de influir em ato praticado por funcionário público. A consumação do crime não depende de o funcionário efetivamente praticar o ato almejado: basta que o agente alegue ter essa influência e pratique uma das condutas típicas, presentes os demais elementos do tipo.",
+      "fundamento": "CP, art. 332.",
+      "pegadinha": "O candidato pode achar que é preciso que o funcionário público realmente pratique o ato pretendido; a consumação independe desse resultado.",
+      "dica": "Tráfico de influência não depende da prática efetiva do ato pelo funcionário público."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "pen-0140",
+    "tema": "Coisa abandonada não é objeto de furto",
+    "ref": "Cebraspe · STM · Agente da Polícia Judicial · 2025",
+    "enunciado": "Um objeto abandonado, ainda que de expressivo valor econômico, não pode ser considerado objeto de furto, mesmo que o indivíduo que o encontre não o restitua a quem posteriormente o reivindique.",
+    "gabarito": "C",
+    "mecanica": "conceito",
+    "explicacao": {
+      "porque": "O furto exige, como elemento do tipo, que a coisa subtraída seja alheia; a coisa efetivamente abandonada (res derelicta) deixou de ter dono e, por isso, não preenche esse requisito. É preciso diferenciar o abandono, que afasta a propriedade, da simples perda da coisa, situação para a qual a lei reserva disciplina penal própria (apropriação de coisa achada).",
+      "fundamento": "CP, arts. 155 e 169, parágrafo único, II.",
+      "pegadinha": "O candidato pode confundir coisa abandonada com coisa perdida; apenas esta última, quando apropriada indevidamente, gera outro crime específico, e não o furto.",
+      "dica": "Coisa abandonada: sem dono, não há furto. Coisa perdida apropriada indevidamente: outro crime, não o furto."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "pen-0141",
+    "tema": "Autonomia da corrupção ativa e passiva",
+    "ref": "Cebraspe · STM · Agente da Polícia Judicial · 2025",
+    "enunciado": "A bilateralidade é indispensável para a configuração do crime de corrupção ativa, ocorrendo, simultaneamente, com a prática de corrupção passiva.",
+    "gabarito": "E",
+    "mecanica": "conceito",
+    "explicacao": {
+      "porque": "A corrupção ativa e a corrupção passiva são crimes autônomos entre si, e não exigem ocorrência simultânea. A oferta de vantagem pode consumar a corrupção ativa mesmo que o funcionário público a recuse, assim como a solicitação de vantagem pelo funcionário pode consumar a corrupção passiva ainda que o particular não aceite pagá-la.",
+      "fundamento": "CP, arts. 317 e 333.",
+      "pegadinha": "O candidato pode achar que uma corrupção depende da outra para se consumar, como se fossem um só crime bilateral; a lei as trata como tipos autônomos e independentes.",
+      "dica": "Corrupção ativa e passiva são crimes autônomos: cada uma se consuma independentemente da outra."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "pen-0142",
+    "tema": "Receptação qualificada",
+    "ref": "Cebraspe · STM · Agente da Polícia Judicial · 2025",
+    "enunciado": "Um comerciante que adquire maquinário proveniente de crime de roubo, estando ciente da origem ilícita do objeto, e o utiliza em seu próprio negócio incorre no crime de receptação qualificada, ainda que a atividade comercial por ele desenvolvida seja lícita e legalmente regulamentada.",
+    "gabarito": "C",
+    "mecanica": "conceito",
+    "explicacao": {
+      "porque": "A modalidade qualificada da receptação alcança quem, no exercício de atividade comercial ou industrial, adquire ou utiliza coisa de origem criminosa, independentemente de a atividade desenvolvida ser lícita e regularmente constituída. A licitude do estabelecimento não contamina nem descaracteriza a origem ilícita da mercadoria, e a ciência da procedência criminosa mantém o enquadramento na forma qualificada.",
+      "fundamento": "CP, art. 180, § 1º.",
+      "pegadinha": "O candidato pode achar que a licitude da atividade comercial afasta a qualificadora; na verdade, o que importa é a ciência da origem ilícita do bem, não a regularidade do negócio.",
+      "dica": "Receptação qualificada: no exercício de atividade comercial, mesmo lícita, adquirindo ou usando bem de origem criminosa conhecida."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "pen-0143",
+    "tema": "Peculato-furto",
+    "ref": "Cebraspe · STJ · Inspetor da Polícia Judicial · 2024",
+    "enunciado": "Suponha que um funcionário público, sem ter a posse direta de bem móvel sob o poder da administração, concorreu para que tal bem fosse subtraído em proveito de terceiro, valendo-se da facilidade que o cargo público lhe oferecia. Nesse caso, o funcionário público praticou o crime de peculato.",
+    "gabarito": "C",
+    "mecanica": "conceito",
+    "explicacao": {
+      "porque": "Na modalidade conhecida como peculato-furto, o funcionário não precisa ter a posse prévia do bem: basta que ele subtraia o bem ou concorra para que outrem o subtraia, em proveito próprio ou alheio, valendo-se da facilidade proporcionada pelo exercício do cargo. A situação descrita se enquadra exatamente nessa hipótese.",
+      "fundamento": "CP, art. 312, § 1º.",
+      "pegadinha": "O candidato pode achar que o peculato sempre pressupõe posse prévia do bem pelo funcionário; o peculato-furto é justamente a exceção, dispensando essa posse anterior.",
+      "dica": "Peculato-furto: sem posse prévia, mas concorrendo para a subtração valendo-se da facilidade do cargo."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "pen-0144",
+    "tema": "Sujeito passivo nos crimes contra a fé pública",
+    "ref": "Cebraspe · STJ · Inspetor da Polícia Judicial · 2024",
+    "enunciado": "Para a configuração dos crimes contra a fé pública, como o delito de moeda falsa, é prescindível a existência de um sujeito passivo específico e determinado.",
+    "gabarito": "C",
+    "mecanica": "conceito",
+    "explicacao": {
+      "porque": "Os crimes contra a fé pública tutelam a confiança coletiva na autenticidade de moedas, documentos e sinais públicos, e não dependem da existência de uma vítima individual previamente identificada. Pode até existir um prejudicado específico em determinada situação concreta, mas a sua identificação não é requisito geral exigido pelo tipo penal.",
+      "fundamento": "CP, Título X: crimes contra a fé pública.",
+      "pegadinha": "O candidato pode achar que todo crime precisa de uma vítima concreta e identificável; nos crimes contra a fé pública, o bem jurídico protegido é a confiança coletiva, de titularidade difusa.",
+      "dica": "Crimes contra a fé pública: bem jurídico é a confiança coletiva, sem exigir vítima individual determinada."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "pen-0145",
+    "tema": "Falsidade de atestado médico — sujeito ativo",
+    "ref": "Cebraspe · STJ · Inspetor da Polícia Judicial · 2024",
+    "enunciado": "Considere que um enfermeiro tenha se apropriado de formulários de atestados médicos devidamente carimbados em nome de determinado médico e tenha passado a utilizá-los para emitir atestados médicos falsos para terceiros, com o fito de lucro. Nessa situação, conforme as disposições do Código Penal, a conduta do enfermeiro caracteriza o crime de falsidade de atestado médico.",
+    "gabarito": "E",
+    "mecanica": "excecao",
+    "explicacao": {
+      "porque": "A figura específica da falsidade de atestado médico é crime próprio, que exige que o autor seja médico no exercício da profissão. Um enfermeiro que fabrica documento em nome de médico não preenche essa condição pessoal exigida pelo tipo, de modo que sua conduta deve ser enquadrada em outra modalidade de falsidade documental, conforme a natureza do documento forjado.",
+      "fundamento": "CP, arts. 297, 298 e 302.",
+      "pegadinha": "O candidato pode achar que qualquer falsificação de atestado médico se enquadra no tipo específico do art. 302; esse tipo exige a qualidade de médico do autor, ausente no caso do enfermeiro.",
+      "dica": "Falsidade de atestado médico é crime próprio do médico; não médico responde por outra falsidade documental."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "pen-0146",
+    "tema": "Feminicídio",
+    "ref": "Cebraspe · STJ · Inspetor da Polícia Judicial · 2024",
+    "enunciado": "Todo homicídio praticado por homem contra mulher caracteriza o crime de feminicídio.",
+    "gabarito": "E",
+    "mecanica": "conceito",
+    "explicacao": {
+      "porque": "Não basta a combinação de autor homem e vítima mulher para configurar o feminicídio: é necessário que a morte da mulher ocorra por razões da condição do sexo feminino, presentes especialmente em contextos de violência doméstica e familiar ou de menosprezo e discriminação à condição de mulher. Desde 2024, o feminicídio passou a ser tratado como crime autônomo no Código Penal, e não mais apenas como qualificadora do homicídio.",
+      "fundamento": "CP, art. 121-A, incluído pela Lei 14.994/2024.",
+      "pegadinha": "O item simplifica indevidamente o crime, reduzindo-o à mera combinação de sexo do autor e da vítima, quando na verdade a motivação de gênero é elemento essencial.",
+      "dica": "Feminicídio exige motivação de gênero, não basta autor homem e vítima mulher."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "pen-0147",
+    "tema": "Lesão corporal grave — perigo de vida",
+    "ref": "Cebraspe · STJ · Inspetor da Polícia Judicial · 2024",
+    "enunciado": "Suponha que um cidadão penalmente imputável tenha ofendido dolosamente a integridade física de um desafeto, de tal forma que sua conduta resultou em risco de morte para o ofendido. Nessa situação, de acordo com a classificação das lesões corporais prevista no Código Penal, foi cometido o crime de lesão corporal grave.",
+    "gabarito": "C",
+    "mecanica": "conceito",
+    "explicacao": {
+      "porque": "O perigo de vida efetivamente produzido pela lesão é uma das hipóteses que caracterizam a lesão corporal grave, não sendo necessário que a vítima efetivamente venha a falecer. É também importante distinguir a intenção de apenas lesionar da intenção de matar, pois esta última poderia levar a outro enquadramento, como a tentativa de homicídio.",
+      "fundamento": "CP, art. 129, § 1º, II.",
+      "pegadinha": "O candidato pode achar que é preciso a morte da vítima para configurar lesão grave por perigo de vida; o próprio risco concreto de morte, sem o óbito, já caracteriza essa forma qualificada.",
+      "dica": "Perigo de vida (sem morte) já caracteriza lesão corporal grave."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "pen-0148",
+    "tema": "Embriaguez acidental completa x incompleta",
+    "ref": "Cebraspe · TRF6 · Agente da Polícia Judicial · 2025",
+    "enunciado": "É isento de pena o agente que, por embriaguez proveniente de caso fortuito ou força maior, não possuía, ao tempo da ação ou da omissão, a plena capacidade de entender o caráter ilícito do fato ou de determinar-se de acordo com esse entendimento.",
+    "gabarito": "E",
+    "mecanica": "pegadinha",
+    "explicacao": {
+      "porque": "A isenção de pena pela embriaguez acidental exige que ela seja completa, proveniente de caso fortuito ou força maior, e que torne o agente inteiramente incapaz de entender o caráter ilícito do fato ou de se determinar conforme esse entendimento. Quando o agente apenas não possui plena capacidade, isto é, quando a incapacidade é parcial, a consequência legal é a redução da pena, e não a isenção.",
+      "fundamento": "CP, art. 28, §§ 1º e 2º.",
+      "pegadinha": "O item usa a expressão \"não possuía plena capacidade\", própria da embriaguez incompleta (que reduz a pena), para descrever uma hipótese de isenção total, que exige incapacidade completa.",
+      "dica": "Embriaguez acidental completa (incapacidade total): isenta de pena. Incompleta (capacidade reduzida): só diminui a pena."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "pen-0149",
+    "tema": "Coação moral x coação física irresistível",
+    "ref": "Cebraspe · TRF6 · Agente da Polícia Judicial · 2025",
+    "enunciado": "É isento de pena o agente que houver praticado conduta típica e ilícita, mas não culpável, sob coação, moral ou física, irresistível.",
+    "gabarito": "E",
+    "mecanica": "conceito",
+    "explicacao": {
+      "porque": "A coação moral irresistível exclui a culpabilidade, por inexigibilidade de conduta diversa, pressupondo que o agente ainda tenha praticado uma conduta voluntária, embora condicionada pela coação. Já na coação física irresistível, falta a própria voluntariedade da conduta, de modo que nem sequer existe fato típico a ser analisado. O item reúne essas duas situações distintas sob uma única classificação, como se produzissem o mesmo efeito.",
+      "fundamento": "CP, art. 22.",
+      "pegadinha": "O candidato pode achar que coação física e coação moral produzem exatamente o mesmo efeito jurídico (excluir apenas a culpabilidade); na coação física, o que se exclui é a própria conduta, afastando o fato típico.",
+      "dica": "Coação moral irresistível: exclui a culpabilidade. Coação física irresistível: exclui a própria conduta (fato atípico)."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "pen-0150",
+    "tema": "Legítima defesa sucessiva",
+    "ref": "Cebraspe · TRF6 · Agente da Polícia Judicial · 2025",
+    "enunciado": "Suponha que Roberto, com animus laedendi e de forma injusta, tenha começado a agredir Amarildo, sem que este tenha dado causa a tal conduta, e que Amarildo, depois de cessadas as agressões contra si, tenha passado a agredir Roberto. Nessa circunstância, Roberto agirá em legítima defesa sucessiva caso se defenda das agressões perpetradas por Amarildo.",
+    "gabarito": "C",
+    "mecanica": "conceito",
+    "explicacao": {
+      "porque": "A legítima defesa deve cessar quando termina a agressão injusta que a justificava. Se Amarildo, depois de cessadas as agressões de Roberto contra ele, passa a agredi-lo, essa nova investida configura um excesso que caracteriza, por si, uma nova agressão injusta, da qual Roberto pode validamente se defender, surgindo para ele uma legítima defesa sucessiva, desde que presentes os requisitos usuais do instituto.",
+      "fundamento": "CP, arts. 23, parágrafo único, e 25.",
+      "pegadinha": "O candidato pode achar que quem iniciou a agressão original nunca pode, depois, agir em legítima defesa; porém, cessada a agressão inicial, o excesso da vítima original cria nova agressão injusta, autorizando reação legítima.",
+      "dica": "Cessada a agressão original, o excesso do antigo agredido gera nova agressão injusta, cabendo legítima defesa sucessiva contra ela."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "pen-0151",
+    "tema": "Arrependimento posterior — prazo",
+    "ref": "Cebraspe · TRF6 · Agente da Polícia Judicial · 2025",
+    "enunciado": "Deve-se aplicar o arrependimento posterior quando o acusado de crime cometido sem violência ou grave ameaça à pessoa reparar, integral e voluntariamente, o dano até o momento da prolação da sentença.",
+    "gabarito": "E",
+    "mecanica": "pegadinha",
+    "explicacao": {
+      "porque": "O arrependimento posterior exige que a reparação do dano ou a restituição da coisa, por ato voluntário do agente, ocorra até o recebimento da denúncia ou da queixa, e não até a prolação da sentença. Além desse prazo, continua sendo necessário que o crime tenha sido cometido sem violência ou grave ameaça à pessoa.",
+      "fundamento": "CP, art. 16.",
+      "pegadinha": "O item amplia indevidamente o limite temporal da reparação, trocando \"recebimento da denúncia ou queixa\" por \"prolação da sentença\", prazo bem mais elástico e incorreto.",
+      "dica": "Arrependimento posterior: reparação até o recebimento da denúncia/queixa, não até a sentença."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "pen-0152",
+    "tema": "Divulgação de cena de estupro — excludente científica/acadêmica",
+    "ref": "Cebraspe · TRF6 · Agente da Polícia Judicial · 2025",
+    "enunciado": "Suponha que um indivíduo, durante um seminário acadêmico sobre violência sexual na faculdade em que estuda, tenha divulgado vídeo com cenas de um estupro cuja vítima era uma amiga sua, maior de idade, que havia consentido com a divulgação do material. Nessa situação, não se configura o crime de divulgação de cena de estupro.",
+    "gabarito": "C",
+    "mecanica": "excecao",
+    "explicacao": {
+      "porque": "A lei exclui expressamente o crime quando a divulgação do material tem natureza jornalística, científica, cultural ou acadêmica, observadas as condições legais. No caso narrado, há consentimento prévio da vítima maior de idade e contexto de seminário acadêmico sobre o tema, enquadrando a hipótese na ressalva legal que afasta a tipicidade.",
+      "fundamento": "CP, art. 218-C, § 2º.",
+      "pegadinha": "O candidato pode achar que qualquer divulgação de cena de estupro é sempre criminosa; a lei prevê excludente específica para contextos como o acadêmico, desde que presentes seus requisitos.",
+      "dica": "Divulgação em contexto acadêmico/científico, com consentimento da vítima maior: excludente legal afasta o crime."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "pen-0153",
+    "tema": "Qualificadora de arma de fogo no homicídio",
+    "ref": "Cebraspe · TRF6 · Agente da Polícia Judicial · 2025",
+    "enunciado": "Considere que um indivíduo, utilizando-se de arma de fogo de uso permitido, mate um desafeto dele. Nessas condições, o delito será tipificado como homicídio qualificado, com todos os seus consectários legais.",
+    "gabarito": "E",
+    "mecanica": "pegadinha",
+    "explicacao": {
+      "porque": "O simples emprego de arma de fogo não torna automaticamente o homicídio qualificado: a qualificadora relativa ao uso de arma de fogo exige que ela seja de uso restrito ou proibido. O emprego de arma de uso permitido, isoladamente, não preenche esse requisito, e outras qualificadoras dependeriam de circunstâncias adicionais não descritas no enunciado.",
+      "fundamento": "CP, art. 121, § 2º, VIII.",
+      "pegadinha": "O candidato pode achar que basta o uso de qualquer arma de fogo para qualificar o homicídio; a qualificadora é restrita às armas de uso restrito ou proibido.",
+      "dica": "Qualificadora de arma de fogo no homicídio: exige uso restrito ou proibido, não basta arma de uso permitido."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "pen-0154",
+    "tema": "Consumação do furto",
+    "ref": "Cebraspe · TRF6 · Agente da Polícia Judicial · 2025",
+    "enunciado": "É prescindível para a consumação do crime de furto a posse mansa, pacífica e desvigiada do bem subtraído, bastando a posse de fato da res furtiva.",
+    "gabarito": "C",
+    "mecanica": "jurisprudencia",
+    "explicacao": {
+      "porque": "Segundo entendimento consolidado do STJ, o crime de furto se consuma com a inversão da posse do bem subtraído, ainda que essa posse seja breve e seguida de perseguição ou de recuperação do objeto. Não se exige que o agente obtenha posse mansa e pacífica da coisa, bastando a posse de fato, ainda que vigiada ou efêmera.",
+      "fundamento": "STJ, Tema Repetitivo 934; CP, art. 155.",
+      "pegadinha": "O candidato pode achar que o furto só se consuma quando o agente consegue efetivamente fruir do bem, livre de perseguição; a jurisprudência dissocia a consumação dessa fruição tranquila.",
+      "dica": "Furto se consuma com a mera inversão da posse, ainda que seguida de perseguição; não exige posse mansa e pacífica."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "pen-0155",
+    "tema": "Desacato e liberdade de expressão",
+    "ref": "Cebraspe · TRF6 · Agente da Polícia Judicial · 2025",
+    "enunciado": "Em recente decisão, o STF entendeu que o crime de desacato previsto no Código Penal não foi recepcionado pela Constituição Federal de 1988, podendo, no entanto, as ofensas proferidas contra agentes públicos ser enquadradas no crime de injúria, com acréscimo de pena quando a vítima for servidor público.",
+    "gabarito": "E",
+    "mecanica": "jurisprudencia",
+    "explicacao": {
+      "porque": "A proteção constitucional à liberdade de expressão não levou à revogação nem à não recepção automática do crime de desacato pela ordem jurídica vigente; a jurisprudência reconhece a compatibilidade desse tipo penal com a Constituição e com tratados internacionais, exigindo, isso sim, exame concreto dos elementos do delito em cada caso, sem descartar o tipo como um todo.",
+      "fundamento": "CP, art. 331; STF, ADPF 496.",
+      "pegadinha": "O item apresenta como consolidado um entendimento de não recepção do desacato que não corresponde à posição do STF, que manteve a validade do tipo penal.",
+      "dica": "Desacato continua válido e recepcionado pela CF/88, segundo o STF, compatibilizado com a liberdade de expressão."
+    },
+    "lote": 900,
+    "origem": "banca"
   }
 ]

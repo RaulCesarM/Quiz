@@ -4151,5 +4151,37 @@
     },
     "lote": 1,
     "origem": "banca"
+  },
+  {
+    "id": "fis-0260",
+    "tema": "Grandezas físicas",
+    "ref": "Cebraspe · PF · Perito / Física Forense · 2025",
+    "enunciado": "Grandezas físicas são sempre quantidades escalares expressas por números reais.",
+    "gabarito": "E",
+    "mecanica": "conceito",
+    "explicacao": {
+      "porque": "Deslocamento, velocidade, aceleração e força são grandezas vetoriais: precisam de módulo, direção e sentido para serem totalmente descritas. Já massa, tempo e energia são escalares, bastando um número e uma unidade. Logo, é falso dizer que toda grandeza física é escalar.",
+      "fundamento": "Classificação das grandezas físicas em escalares (apenas módulo) e vetoriais (módulo, direção e sentido).",
+      "pegadinha": "O item usa a palavra 'sempre', uma generalização que um único contraexemplo (uma grandeza vetorial) já derruba.",
+      "dica": "Em itens Cebraspe, desconfie de afirmações com 'sempre', 'nunca' ou 'toda/todo' — costumam cair por causa de uma exceção."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "fis-0261",
+    "tema": "Lançamento de projéteis",
+    "ref": "Cebraspe · PF · Perito / Física Forense · 2025",
+    "enunciado": "Um projétil é lançado em trajetória balística, com ângulo de elevação θ (0° < θ ≤ 90°) em relação a um solo plano, sob aceleração da gravidade constante, sofrendo arrasto atmosférico dado por Fₐ = −k·v², em que k é constante e v é a velocidade instantânea. Se k = 0, então, para que o tempo de voo do projétil seja máximo, é necessário que θ = 45°.",
+    "gabarito": "E",
+    "mecanica": "calculo",
+    "explicacao": {
+      "porque": "Com k = 0 não há arrasto, e o tempo de voo de um lançamento oblíquo é T = 2·v₀·senθ/g. Essa expressão cresce conforme senθ aumenta, sendo máxima quando θ = 90° (lançamento vertical), e não em 45°.",
+      "fundamento": "Cinemática do lançamento oblíquo: decomposição da velocidade inicial em componentes horizontal e vertical, com o tempo de voo dependendo só da componente vertical.",
+      "pegadinha": "O examinador troca o ângulo que maximiza o alcance horizontal (45°, quando lançamento e chegada têm a mesma altura) pelo que maximiza o tempo de voo (90°) — são duas otimizações diferentes.",
+      "dica": "Memorize: alcance máximo em 45°; tempo de voo máximo em 90° (toda a velocidade inicial é vertical)."
+    },
+    "lote": 900,
+    "origem": "banca"
   }
 ]

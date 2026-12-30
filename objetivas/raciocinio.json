@@ -4131,5 +4131,159 @@
       "dica": "Concluir a partir da negação do antecedente ou da afirmação do consequente são falácias (não garantem validade) — só modus ponens e modus tollens são formas válidas clássicas."
     },
     "lote": 902
+  },
+  {
+    "id": "rac-0273",
+    "tema": "Escala cartográfica",
+    "enunciado": "Um professor de geografia propõe para a turma de ensino fundamental uma atividade em que devem ser analisados detalhadamente as ruas, as quadras, os equipamentos urbanos e o uso da terra de um bairro da cidade. Considerando a relação entre escala cartográfica, nível de redução e grau de detalhamento, assinale a opção que indica corretamente qual a escala mais adequada para os mapas a serem utilizados na atividade proposta.",
+    "alternativas": [
+      "1:10.000",
+      "1:1.000.000",
+      "1:5.000.000",
+      "1:20.000.000",
+      "1:30.000.000"
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "Quanto menor o denominador de uma escala, menor a redução aplicada à realidade e maior o detalhamento possível no mapa. Como a tarefa exige analisar ruas, quadras e equipamentos urbanos de um único bairro (uma área pequena), é preciso a escala com o menor denominador entre as opções, que é 1:10.000.",
+      "exemplos": [
+        "Um mapa 1:10.000 consegue mostrar cada quadra e cada rua de um bairro com riqueza de detalhes.",
+        "Um mapa 1:30.000.000 mostra um continente inteiro, perdendo completamente ruas e quadras individuais."
+      ],
+      "dica": "Área pequena e muito detalhe pedem escala “grande” (denominador pequeno); área grande e pouco detalhe pedem escala “pequena” (denominador grande)."
+    },
+    "lote": 900
+  },
+  {
+    "id": "rac-0274",
+    "tema": "Conversão de unidades",
+    "enunciado": "Uma equipe de bombeiros realiza determinado procedimento em 50 minutos. Se um treinamento for realizado para que esse tempo seja diminuído em 0,2 hora, então o tempo máximo que se deseja obter na realização desse procedimento após o treinamento será de",
+    "alternativas": [
+      "12 minutos.",
+      "30 minutos.",
+      "38 minutos.",
+      "40 minutos.",
+      "48 minutos."
+    ],
+    "gabarito": "C",
+    "explicacao": {
+      "texto": "Antes de subtrair, é preciso converter 0,2 hora para minutos, já que o tempo inicial está em minutos: 0,2 × 60 = 12 minutos. Subtraindo essa redução dos 50 minutos iniciais, obtém-se 50 − 12 = 38 minutos.",
+      "exemplos": [
+        "0,5 hora equivale a 30 minutos (0,5 × 60), não a “0,5 minuto” subtraído diretamente.",
+        "Se a redução fosse de 1 hora inteira (60 minutos) em vez de 0,2 hora, o novo tempo seria 50 − 60, o que nem faria sentido sem converter primeiro — reforçando que a conversão de unidade vem antes da subtração."
+      ],
+      "dica": "Nunca subtraia valores em unidades diferentes: converta tudo para a mesma unidade antes de operar."
+    },
+    "lote": 900
+  },
+  {
+    "id": "rac-0275",
+    "tema": "Progressão geométrica e porcentagem",
+    "enunciado": "Em uma central telefônica de serviços de emergência de certo município, 20% das chamadas recebidas eram trotes. Após a modernização do sistema, a porcentagem mensal desse tipo de chamada decresceu em progressão geométrica com razão igual a 0,8 ao mês. Considerando que 0,8¹² = 0,07 e que, no décimo segundo mês após a modernização, a quantidade de ligações recebidas na central tenha sido igual a 250.000, o número de trotes recebidos no referido mês foi igual a",
+    "alternativas": [
+      "3.500.",
+      "14.000.",
+      "17.500.",
+      "40.000.",
+      "50.000."
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "A porcentagem de trotes no 12º mês é o valor inicial (20%) multiplicado pela razão elevada a 12 períodos: 20% × 0,8¹² = 0,20 × 0,07 = 0,014, ou seja, 1,4%. Aplicando esse percentual sobre as 250.000 chamadas do mês, obtém-se 250.000 × 0,014 = 3.500 trotes.",
+      "exemplos": [
+        "Em uma progressão geométrica de razão 0,8, o termo do mês 12 é sempre o termo inicial multiplicado por 0,8 elevado a 12, nunca por 0,8 vezes 12.",
+        "Se a central tivesse recebido 500.000 chamadas no mês, o número de trotes seria o dobro, 7.000, mantendo a mesma porcentagem de 1,4%."
+      ],
+      "dica": "Em progressão geométrica, o termo de ordem n é o termo inicial multiplicado pela razão elevada a n — nunca multiplicada por n."
+    },
+    "lote": 900
+  },
+  {
+    "id": "rac-0276",
+    "tema": "Progressão aritmética",
+    "enunciado": "Em determinado dia, uma central telefônica da segurança pública para chamadas de emergência registrou, entre 6 e 7 horas da manhã, um total de 12 ligações. Nesse dia, entre as 6 e as 19 horas, a quantidade de ligações por hora aumentou em progressão aritmética com razão igual a 4. A quantidade de ligações registrada entre 18 e 19 horas foi igual a",
+    "alternativas": [
+      "52.",
+      "56.",
+      "60.",
+      "64.",
+      "72."
+    ],
+    "gabarito": "C",
+    "explicacao": {
+      "texto": "O intervalo das 6 às 7 horas é o primeiro termo da progressão (a₁ = 12), e o intervalo das 18 às 19 horas é o décimo terceiro termo (há 13 intervalos de uma hora entre 6h e 19h). Usando a fórmula do termo geral, a₁₃ = a₁ + (13 − 1) × 4 = 12 + 12 × 4 = 60.",
+      "exemplos": [
+        "O segundo intervalo (7h-8h) teria 12 + 4 = 16 ligações, o terceiro (8h-9h) teria 16 + 4 = 20, e assim sucessivamente até o 13º termo.",
+        "Se a razão fosse 2 em vez de 4, o 13º termo seria 12 + 12×2 = 36, mostrando como a razão afeta diretamente o crescimento acumulado."
+      ],
+      "dica": "Para achar o n-ésimo termo de uma PA, conte quantos “saltos” de razão existem até ele: são sempre (n − 1) saltos, não n."
+    },
+    "lote": 900
+  },
+  {
+    "id": "rac-0277",
+    "tema": "Área e porcentagem",
+    "enunciado": "“...e, graças à atuação do corpo de bombeiros, apenas 5% da reserva florestal foi perdida no incêndio”. Considerando-se que o formato da reserva florestal citada corresponda a um retângulo de 800 metros de largura por 1.200 metros de comprimento, conclui-se que a área queimada no incêndio, em m², corresponde a",
+    "alternativas": [
+      "760.",
+      "1.140.",
+      "48.000.",
+      "192.000.",
+      "480.000."
+    ],
+    "gabarito": "C",
+    "explicacao": {
+      "texto": "Primeiro calcula-se a área total do retângulo: 800 × 1.200 = 960.000 m². Em seguida, aplica-se o percentual de perda sobre essa área total: 5% de 960.000 = 0,05 × 960.000 = 48.000 m².",
+      "exemplos": [
+        "Se a perda fosse de 10% em vez de 5%, a área queimada seria o dobro, 96.000 m².",
+        "Calcular 5% apenas sobre uma das dimensões (por exemplo, 5% de 800 = 40) ignoraria que o percentual incide sobre a área total, não sobre um lado do retângulo."
+      ],
+      "dica": "Porcentagem de uma figura incide sobre sua área total; calcule a área primeiro, depois aplique o percentual."
+    },
+    "lote": 900
+  },
+  {
+    "id": "rac-0278",
+    "tema": "Conservação do volume",
+    "enunciado": "Um reservatório com a forma de um cilindro circular reto de raio igual a 1 metro e altura igual a 3 metros, totalmente cheio, teve todo o volume de água transferido para outra caixa de mesmo formato, porém com raio igual a 2 metros e altura igual a 4 metros, inicialmente vazia. É correto afirmar que a altura do nível de água nessa nova caixa é igual a",
+    "alternativas": [
+      "75 cm.",
+      "300 cm.",
+      "225 cm.",
+      "150 cm.",
+      "100 cm."
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "O volume de água transferido é o volume do primeiro cilindro: V = π × r² × h = π × 1² × 3 = 3π m³. Esse mesmo volume ocupa a segunda caixa, cuja área da base é π × 2² = 4π m². A altura ocupada é V dividido pela área da base: 3π / 4π = 0,75 m, ou seja, 75 cm.",
+      "exemplos": [
+        "Se a segunda caixa tivesse o mesmo raio da primeira (1 m), a água ocuparia 3 m de altura, o volume total do primeiro reservatório.",
+        "Dobrar o raio da base (sem mudar o volume de água) sempre reduz a altura ocupada a um quarto, pois a área da base cresce com o quadrado do raio."
+      ],
+      "dica": "Ao transferir líquido entre recipientes, o volume se conserva; divida sempre o volume pela área da nova base para achar a nova altura."
+    },
+    "lote": 900
+  },
+  {
+    "id": "rac-0279",
+    "tema": "Máximo da função quadrática",
+    "enunciado": "Se a função Q(i) = −i² + 40i + 84 expressar a quantidade Q(i) de chamadas telefônicas diárias, registrada em uma central de emergência, no i-ésimo dia de um certo mês, com i = 1, 2, 3, ..., 30, então a maior quantidade de chamadas diárias registrada nesse mês será igual a",
+    "alternativas": [
+      "1.936.",
+      "484.",
+      "20.",
+      "459.",
+      "42."
+    ],
+    "gabarito": "B",
+    "explicacao": {
+      "texto": "Como o coeficiente de i² é negativo (a = −1), a parábola tem concavidade para baixo, e seu ponto mais alto (vértice) ocorre em i = −b/(2a) = −40/(2×(−1)) = 20, valor que está dentro do domínio de 1 a 30.",
+      "exemplos": [
+        "Substituindo i = 20 na função: Q(20) = −(20²) + 40×20 + 84 = −400 + 800 + 84 = 484.",
+        "Em dias próximos ao vértice, como i = 19 ou i = 21, o valor de Q seria ligeiramente menor que 484, confirmando que 20 é o ponto de máximo dentro do domínio permitido."
+      ],
+      "dica": "Em uma função quadrática com coeficiente de i² negativo, o valor máximo sempre ocorre no vértice i = −b/(2a), desde que esse ponto esteja dentro do domínio da variável."
+    },
+    "lote": 900
   }
 ]

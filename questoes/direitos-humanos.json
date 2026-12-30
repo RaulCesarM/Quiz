@@ -5342,5 +5342,741 @@
     },
     "lote": 1,
     "origem": "banca"
+  },
+  {
+    "id": "dhu-0335",
+    "tema": "dhi-tratados",
+    "ref": "Cebraspe · Câmara dos Deputados · Policial Legislativo · 2026",
+    "enunciado": "A Constituição Federal de 1988 dispõe de procedimento de aprovação específico para a incorporação dos tratados e convenções internacionais sobre direitos humanos ao ordenamento jurídico pátrio.",
+    "gabarito": "C",
+    "mecanica": "literal",
+    "explicacao": {
+      "porque": "A CF/1988 realmente prevê um rito especial de aprovação para tratados de direitos humanos.",
+      "fundamento": "Pelo art. 5º, § 3º, da CF, tratados e convenções sobre direitos humanos aprovados em cada Casa do Congresso, em dois turnos, por três quintos dos votos dos respectivos membros, equivalem às emendas constitucionais.",
+      "pegadinha": "Não confundir esse rito qualificado com o procedimento comum de aprovação por maioria simples, aplicável aos tratados em geral.",
+      "dica": "Rito especial = 3/5, dois turnos, cada Casa = equivalência a emenda constitucional."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "dhu-0336",
+    "tema": "dhi-tratados",
+    "ref": "Cebraspe · Câmara dos Deputados · Policial Legislativo · 2026",
+    "enunciado": "Tradicionalmente, alguns direitos podem ser considerados tanto direitos humanos quanto direitos fundamentais, se constarem de instrumentos internacionais, considerado o rol de direitos e garantias em uma Constituição.",
+    "gabarito": "C",
+    "mecanica": "conceito",
+    "explicacao": {
+      "porque": "As categorias de direitos humanos (plano internacional) e direitos fundamentais (plano constitucional interno) não são estanques e podem se sobrepor em seu conteúdo.",
+      "fundamento": "Um mesmo direito pode estar protegido simultaneamente por tratados internacionais e por normas constitucionais internas, variando apenas o plano normativo de positivação.",
+      "pegadinha": "A diferença entre os dois conceitos está no plano normativo (internacional x interno/constitucional), não na incompatibilidade de conteúdo.",
+      "dica": "Direitos humanos = plano internacional; direitos fundamentais = plano constitucional interno; podem coincidir em conteúdo."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "dhu-0337",
+    "tema": "dhi-dimensoes",
+    "ref": "Cebraspe · Câmara dos Deputados · Policial Legislativo · 2026",
+    "enunciado": "As gerações (ou dimensões) dos direitos humanos contemplam a evolução histórica desses direitos, que abrange tanto a noção de direitos civis e políticos, direitos econômicos, sociais e culturais quanto a de direitos difusos e coletivos, por exemplo.",
+    "gabarito": "C",
+    "mecanica": "conceito",
+    "explicacao": {
+      "porque": "A teoria das dimensões descreve justamente essa evolução histórica, da primeira à terceira dimensão (e além).",
+      "fundamento": "A primeira dimensão corresponde aos direitos civis e políticos (liberdade); a segunda, aos direitos econômicos, sociais e culturais (igualdade); a terceira, aos direitos difusos e coletivos, como meio ambiente e paz (solidariedade/fraternidade).",
+      "pegadinha": "As dimensões não se excluem: cada nova dimensão se soma às anteriores, sem substituí-las.",
+      "dica": "Pense em 1ª = liberdade, 2ª = igualdade, 3ª = fraternidade/solidariedade — dimensões cumulativas."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "dhu-0338",
+    "tema": "dhi-cadh-direitos-sociais",
+    "ref": "Cebraspe · Câmara dos Deputados · Policial Legislativo · 2026",
+    "enunciado": "Os Estados-partes da Convenção Americana de Direitos Humanos comprometem-se a adotar providências tanto internas quanto mediante cooperação internacional para a obtenção progressiva da plena efetividade dos direitos decorrentes das normas econômicas, sociais e sobre educação, ciência e cultura, constantes da Carta da Organização dos Estados Americanos.",
+    "gabarito": "C",
+    "mecanica": "literal",
+    "explicacao": {
+      "porque": "O art. 26 da CADH consagra exatamente esse compromisso de desenvolvimento progressivo dos direitos econômicos, sociais e culturais.",
+      "fundamento": "A CADH (Pacto de San José, promulgada pelo Decreto 678/1992) prevê que os Estados-partes adotem providências, tanto no plano interno quanto por cooperação internacional, para alcançar progressivamente a efetividade desses direitos, na medida dos recursos disponíveis.",
+      "pegadinha": "A obrigação é de efetivação progressiva (conforme recursos disponíveis), e não de resultado imediato.",
+      "dica": "CADH art. 26 = compromisso de progressividade nos direitos econômicos, sociais e culturais."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "dhu-0339",
+    "tema": "dhi-cadh-personalidade",
+    "ref": "Cebraspe · Câmara dos Deputados · Policial Legislativo · 2026",
+    "enunciado": "A Convenção Americana sobre Direitos Humanos, que versa sobre várias espécies de direitos, entre os quais se incluem os direitos civis e políticos, assegura a toda pessoa o reconhecimento de sua personalidade jurídica.",
+    "gabarito": "C",
+    "mecanica": "literal",
+    "explicacao": {
+      "porque": "O direito ao reconhecimento da personalidade jurídica está expressamente previsto na CADH como garantia universal.",
+      "fundamento": "O art. 3º da CADH assegura a toda pessoa o direito ao reconhecimento de sua personalidade jurídica, independentemente de condição social, patrimonial ou política.",
+      "pegadinha": "Não há condicionantes: o direito não depende de a pessoa exercer direitos políticos ou possuir patrimônio.",
+      "dica": "Personalidade jurídica é reconhecida a 'toda pessoa', sem exceções ou condições."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "dhu-0340",
+    "tema": "dhi-cadh-interpretacao",
+    "ref": "Cebraspe · Câmara dos Deputados · Policial Legislativo · 2026",
+    "enunciado": "O Pacto de São José da Costa Rica proíbe interpretações que limitem o gozo e exercício de qualquer direito ou liberdade que possam ser reconhecidos de acordo com as leis de qualquer dos Estados-partes.",
+    "gabarito": "C",
+    "mecanica": "literal",
+    "explicacao": {
+      "porque": "Trata-se da chamada cláusula de interpretação pro homine, prevista no art. 29 da CADH.",
+      "fundamento": "O art. 29, alínea b, da CADH veda interpretação que limite o gozo e exercício de direito ou liberdade reconhecido pelas leis de qualquer Estado-parte ou por outra convenção da qual seja parte.",
+      "pegadinha": "A norma funciona como garantia mínima: a CADH não pode ser usada para restringir direitos já assegurados por outras fontes normativas.",
+      "dica": "Regra pro homine: a CADH sempre amplia, nunca restringe direitos já reconhecidos."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "dhu-0341",
+    "tema": "dhi-sistema-interamericano",
+    "ref": "Cebraspe · Câmara dos Deputados · Policial Legislativo · 2026",
+    "enunciado": "O Sistema Interamericano de Direitos Humanos, previsto na Convenção Americana sobre Direitos Humanos, permite a apreciação, pela Corte Interamericana de Direitos Humanos, de demandas que envolvam direitos humanos que, uma vez ali acolhidas, serão objeto de julgamento pela Comissão Interamericana de Direitos Humanos.",
+    "gabarito": "E",
+    "mecanica": "inversão de papeis",
+    "explicacao": {
+      "porque": "O item inverte as funções da Comissão e da Corte Interamericanas.",
+      "fundamento": "Pela CADH (arts. 41, 44, 61 e 63), é a Comissão Interamericana que recebe e examina petições, podendo submeter casos à Corte; a Corte, por sua vez, é o órgão jurisdicional que profere sentenças definitivas.",
+      "pegadinha": "A banca troca a ordem: não é a Corte que acolhe e a Comissão que julga, e sim o contrário.",
+      "dica": "Comissão recebe/examina e pode encaminhar; Corte julga e sentencia."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "dhu-0342",
+    "tema": "dhi-cadh-peticoes",
+    "ref": "Cebraspe · Câmara dos Deputados · Policial Legislativo · 2026",
+    "enunciado": "A competência para apresentar petições que contenham denúncias ou queixas de violação da Convenção Interamericana de Direitos Humanos é restrita aos Estados-membros dessa convenção.",
+    "gabarito": "E",
+    "mecanica": "restricao-indevida",
+    "explicacao": {
+      "porque": "A legitimidade para peticionar à Comissão não é restrita aos Estados.",
+      "fundamento": "Conforme o art. 44 da CADH, qualquer pessoa, grupo de pessoas ou entidade não governamental legalmente reconhecida em um ou mais Estados-membros da OEA pode apresentar petições à Comissão Interamericana.",
+      "pegadinha": "A banca tenta restringir o acesso aos Estados, quando na verdade o sistema permite petições de indivíduos e ONGs.",
+      "dica": "Petição à Comissão: qualquer pessoa, grupo ou ONG reconhecida — não só Estados."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "dhu-0343",
+    "tema": "dhi-cadh-sentenca",
+    "ref": "Cebraspe · Câmara dos Deputados · Policial Legislativo · 2026",
+    "enunciado": "Da sentença da Corte Interamericana de Direitos Humanos é cabível apelação por qualquer das partes, desde que o respectivo pedido seja realizado no prazo máximo de 180 dias a partir da data da notificação da sentença.",
+    "gabarito": "E",
+    "mecanica": "troca-de-dado",
+    "explicacao": {
+      "porque": "Não existe apelação contra sentença da Corte Interamericana; ela é definitiva e inapelável.",
+      "fundamento": "O art. 67 da CADH estabelece que a sentença da Corte é definitiva e inapelável; em caso de divergência sobre seu sentido ou alcance, cabe apenas pedido de interpretação, no prazo de 90 dias a partir da notificação.",
+      "pegadinha": "A banca troca 'pedido de interpretação em 90 dias' por 'apelação em 180 dias' — ambos os dados estão errados.",
+      "dica": "Sentença da Corte: definitiva e inapelável; cabe só pedido de interpretação em 90 dias."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "dhu-0344",
+    "tema": "dhi-cadh-competencia-corte",
+    "ref": "Cebraspe · Câmara dos Deputados · Policial Legislativo · 2026",
+    "enunciado": "Todo Estado-parte pode, no momento de adesão à Convenção Americana sobre Direitos Humanos, ou em qualquer momento posterior, declarar que reconhece como obrigatória a competência da Corte Interamericana de Direitos Humanos em todos os casos relativos à interpretação ou aplicação da referida convenção.",
+    "gabarito": "C",
+    "mecanica": "literal",
+    "explicacao": {
+      "porque": "O reconhecimento da competência contenciosa da Corte é facultativo e pode se dar a qualquer tempo, conforme o art. 62 da CADH.",
+      "fundamento": "O Estado-parte pode declarar, no momento do depósito do instrumento de ratificação/adesão ou posteriormente, que reconhece como obrigatória a competência da Corte, de pleno direito e sem necessidade de convenção especial.",
+      "pegadinha": "A declaração é facultativa e pode ser feita a qualquer momento, não apenas no ato de adesão.",
+      "dica": "Competência contenciosa da Corte depende de declaração do Estado, feita na adesão ou depois."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "dhu-0345",
+    "tema": "dhi-dudh-natureza",
+    "ref": "Cebraspe · Câmara dos Deputados · Policial Legislativo · 2026",
+    "enunciado": "A DUDH tem cunho de hard law, de modo que a sua observância pelos países signatários é obrigatória, consoante os preceitos do direito internacional.",
+    "gabarito": "E",
+    "mecanica": "conceito",
+    "explicacao": {
+      "porque": "A DUDH não tem natureza de tratado vinculante (hard law); foi adotada como resolução da Assembleia Geral da ONU.",
+      "fundamento": "A Declaração Universal dos Direitos Humanos (Resolução 217 A III, de 1948) é, em sua origem formal, instrumento de soft law, por não ter sido aprovada como tratado internacional, embora goze de elevado prestígio moral e jurídico, sendo referência para normas costumeiras.",
+      "pegadinha": "Relevância histórica e força moral não equivalem a caráter vinculante formal de tratado.",
+      "dica": "DUDH = resolução da ONU, não tratado; natureza de soft law, apesar de grande força simbólica."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "dhu-0346",
+    "tema": "dhi-dudh-asilo",
+    "ref": "Cebraspe · Câmara dos Deputados · Policial Legislativo · 2026",
+    "enunciado": "A DUDH assegura a todo indivíduo o direito ao devido processo legal, à presunção de inocência e à busca de asilo em outros países, independentemente da prática de crimes comuns.",
+    "gabarito": "E",
+    "mecanica": "excecao",
+    "explicacao": {
+      "porque": "O direito de buscar asilo sofre exceção quando a perseguição decorre legitimamente da prática de crime comum.",
+      "fundamento": "O art. 14, § 2º, da DUDH estabelece que o direito de buscar asilo não pode ser invocado em caso de perseguição legitimamente motivada por crimes de direito comum ou por atos contrários aos propósitos e princípios das Nações Unidas.",
+      "pegadinha": "A expressão 'independentemente da prática de crimes comuns' contraria a exceção expressa no próprio texto da DUDH.",
+      "dica": "Asilo tem limite: não vale para quem é perseguido por crime comum verdadeiro."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "dhu-0347",
+    "tema": "dhi-dudh-tortura",
+    "ref": "Cebraspe · Câmara dos Deputados · Policial Legislativo · 2026",
+    "enunciado": "Segundo o disposto na DUDH, nenhuma pessoa será submetida a tortura, tratamento ou castigo cruel, desumano ou degradante.",
+    "gabarito": "C",
+    "mecanica": "literal",
+    "explicacao": {
+      "porque": "Trata-se de reprodução literal do art. 5º da DUDH.",
+      "fundamento": "O art. 5º da DUDH proíbe de forma absoluta a submissão de qualquer pessoa a tortura ou a tratamento ou castigo cruel, desumano ou degradante, proteção que se estende também a presos e acusados.",
+      "pegadinha": "Não há exceção a essa vedação, nem mesmo para pessoas presas ou acusadas de crimes graves.",
+      "dica": "Proibição da tortura é absoluta e vale para toda pessoa, presa ou não."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "dhu-0348",
+    "tema": "dhi-dudh-historico",
+    "ref": "Cebraspe · Câmara dos Deputados · Policial Legislativo · 2026",
+    "enunciado": "Durante a Segunda Guerra Mundial, percebeu-se que a proclamação da DUDH não fora suficiente para impedir o advento daquele conflito, tendo sido, então, criados os sistemas internacionais regionais de proteção dos direitos humanos, no intuito de impedir novos conflitos globais e regionais.",
+    "gabarito": "E",
+    "mecanica": "inconsistencia-temporal",
+    "explicacao": {
+      "porque": "Há uma inversão cronológica: a DUDH é posterior à Segunda Guerra Mundial, não anterior.",
+      "fundamento": "A Segunda Guerra Mundial terminou em 1945, e a DUDH foi proclamada apenas em 10 de dezembro de 1948, pela Resolução 217 A (III) da Assembleia Geral da ONU; logo, a Declaração não poderia ter 'falhado' em impedir um conflito que já havia terminado antes de sua existência.",
+      "pegadinha": "Atenção a datas: a DUDH nasce justamente como resposta às atrocidades da guerra, e não antes dela.",
+      "dica": "DUDH é de 1948, após o fim da 2ª Guerra (1945) — relação de causa e efeito invertida no item."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "dhu-0349",
+    "tema": "dhi-uso-forca-excecoes",
+    "ref": "Cebraspe · Câmara dos Deputados · Policial Legislativo · 2026",
+    "enunciado": "É aceitável a invocação de circunstâncias excepcionais, tais como instabilidade política interna ou outras situações de emergência pública, como justificativa para o abandono dos princípios básicos sobre a utilização da força e de armas de fogo pelos funcionários responsáveis pela aplicação da lei.",
+    "gabarito": "E",
+    "mecanica": "excecao",
+    "explicacao": {
+      "porque": "Os Princípios Básicos da ONU vedam expressamente a invocação de circunstâncias excepcionais para afastar as regras sobre uso da força.",
+      "fundamento": "O princípio 8 dos Princípios Básicos sobre o Uso da Força e Armas de Fogo estabelece que circunstâncias excepcionais, como instabilidade política interna ou qualquer outra emergência pública, não podem ser invocadas para justificar o abandono dos princípios básicos de necessidade e proporcionalidade.",
+      "pegadinha": "A banca tenta validar uma exceção que o próprio instrumento internacional nega expressamente.",
+      "dica": "Emergência pública não é carta branca: os princípios de necessidade/proporcionalidade continuam valendo."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "dhu-0350",
+    "tema": "dhi-desescalada",
+    "ref": "Cebraspe · Câmara dos Deputados · Policial Legislativo · 2026",
+    "enunciado": "Em resposta a uma ameaça real ou potencial, os profissionais de segurança pública deverão priorizar a comunicação, a negociação e o emprego de técnicas que impeçam uma escalada da violência.",
+    "gabarito": "C",
+    "mecanica": "literal",
+    "explicacao": {
+      "porque": "A priorização de técnicas de desescalada é diretriz expressa da legislação sobre uso da força.",
+      "fundamento": "A Lei 13.060/2014 (regulamentada pelo Decreto 12.341/2024) determina que, diante de ameaça real ou potencial, deve-se priorizar comunicação, negociação e técnicas de desescalada, reservando o uso da força ao que for necessário e proporcional.",
+      "pegadinha": "Não há pegadinha relevante: o item reproduz corretamente a diretriz de desescalada.",
+      "dica": "Antes da força: comunicar, negociar, desescalar."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "dhu-0351",
+    "tema": "dhi-disparo-veiculo",
+    "ref": "Cebraspe · Câmara dos Deputados · Policial Legislativo · 2026",
+    "enunciado": "É legítimo o uso de arma de fogo contra veículo em caso de desrespeito a bloqueio policial em via pública, independentemente de haver ou não risco de morte aos agentes de segurança pública ou a terceiros.",
+    "gabarito": "E",
+    "mecanica": "excecao",
+    "explicacao": {
+      "porque": "O simples desrespeito ao bloqueio, isoladamente, não autoriza o disparo contra o veículo.",
+      "fundamento": "A Lei 13.060/2014, art. 2º, parágrafo único, inciso II, somente autoriza o disparo de arma de fogo contra veículo quando a ação representar risco de morte ou lesão aos agentes de segurança pública ou a terceiros.",
+      "pegadinha": "A banca retira a condição (risco de morte/lesão) que a própria lei exige para legitimar o disparo.",
+      "dica": "Disparo contra veículo só se legitima havendo risco de morte/lesão — nunca pelo mero desrespeito ao bloqueio."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "dhu-0352",
+    "tema": "dhi-codigo-conduta",
+    "ref": "Cebraspe · Câmara dos Deputados · Policial Legislativo · 2026",
+    "enunciado": "Os funcionários responsáveis pela aplicação da lei devem sempre cumprir o dever que a lei lhes impõe, servindo a comunidade e protegendo todas as pessoas contra atos ilegais, em conformidade com o elevado grau de responsabilidade de sua profissão.",
+    "gabarito": "C",
+    "mecanica": "literal",
+    "explicacao": {
+      "porque": "O item reproduz o dever fundamental previsto no Código de Conduta da ONU para funcionários responsáveis pela aplicação da lei.",
+      "fundamento": "O art. 1º do Código de Conduta da ONU para Funcionários Responsáveis pela Aplicação da Lei estabelece que esses agentes devem cumprir seu dever, servindo a comunidade e protegendo todas as pessoas contra atos ilegais, respeitando a dignidade humana.",
+      "pegadinha": "Não há pegadinha: afirmação fiel ao texto normativo de referência.",
+      "dica": "Lembrar do trinômio: servir a comunidade, proteger contra atos ilegais, respeitar a dignidade humana."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "dhu-0353",
+    "tema": "dhi-reunioes-nao-violentas",
+    "ref": "Cebraspe · Câmara dos Deputados · Policial Legislativo · 2026",
+    "enunciado": "Ao dispersar grupos ilegais não violentos, os responsáveis pela aplicação da lei deverão evitar o uso da força ou, quando tal não for possível, deverão restringir tal força ao mínimo necessário.",
+    "gabarito": "C",
+    "mecanica": "literal",
+    "explicacao": {
+      "porque": "Trata-se de regra expressa dos Princípios Básicos da ONU para dispersão de reuniões ilegais, mas não violentas.",
+      "fundamento": "O princípio 13 dos Princípios Básicos sobre Uso da Força e Armas de Fogo estabelece que, na dispersão de reuniões ilegais não violentas, deve-se evitar o uso da força e, quando inevitável, restringi-lo ao mínimo necessário.",
+      "pegadinha": "A ilegalidade da reunião, por si só, não autoriza força desproporcional, se não houver violência.",
+      "dica": "Reunião ilegal mas pacífica: evitar força; se inevitável, usar o mínimo necessário."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "dhu-0354",
+    "tema": "dhi-bloco-constitucionalidade",
+    "ref": "Cebraspe · PCDF · Delegado · 2026",
+    "enunciado": "O STF adota a teoria do bloco de constitucionalidade, de sorte que os tratados internacionais sobre direitos humanos, independentemente da forma de sua aprovação, gozam de força constitucional.",
+    "gabarito": "E",
+    "mecanica": "generalizacao-indevida",
+    "explicacao": {
+      "porque": "Nem todo tratado de direitos humanos tem status constitucional; isso depende do rito de aprovação.",
+      "fundamento": "Apenas os tratados de direitos humanos aprovados pelo rito do art. 5º, § 3º, da CF (3/5, dois turnos, cada Casa) equivalem a emendas constitucionais; os demais, segundo o STF (RE 466.343), têm caráter supralegal, situando-se abaixo da Constituição e acima das leis ordinárias.",
+      "pegadinha": "A expressão 'independentemente da forma de sua aprovação' é o erro: a forma de aprovação é justamente o que define o status do tratado.",
+      "dica": "Tratado de DH: com rito do § 3º = status de emenda; sem o rito = supralegal (STF, RE 466.343)."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "dhu-0355",
+    "tema": "dhi-mandela-registro",
+    "ref": "Cebraspe · Polícia Federal · Agente/Escrivão/Papiloscopista · 2025",
+    "enunciado": "Na admissão de indivíduos em estabelecimentos prisionais, deverá ser adicionado, no sistema de registro do recluso, inventário dos seus bens pessoais.",
+    "gabarito": "C",
+    "mecanica": "literal",
+    "explicacao": {
+      "porque": "As Regras de Mandela exigem o registro do inventário de bens pessoais no momento da admissão do preso.",
+      "fundamento": "A Regra 7, alínea g, das Regras Mínimas das Nações Unidas para o Tratamento de Presos (Regras de Mandela) determina que o sistema de registro de admissão contenha inventário dos bens pessoais do recluso, viabilizando sua guarda e eventual restituição.",
+      "pegadinha": "Não há pegadinha relevante: o item reflete corretamente a exigência de inventário no registro de admissão.",
+      "dica": "Admissão do preso: registro completo, incluindo inventário de seus pertences pessoais."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "dhu-0356",
+    "tema": "dhi-mandela-trabalho",
+    "ref": "Cebraspe · Polícia Federal · Agente/Escrivão/Papiloscopista · 2025",
+    "enunciado": "As Regras de Mandela contemplam a possibilidade de se impor ao recluso a realização de trabalho no estabelecimento prisional em cumprimento de qualquer medida disciplinar.",
+    "gabarito": "E",
+    "mecanica": "generalizacao-indevida",
+    "explicacao": {
+      "porque": "O trabalho prisional não pode ser imposto como qualquer medida disciplinar, pois as Regras de Mandela vinculam o trabalho à reabilitação e vedam seu uso como castigo.",
+      "fundamento": "As Regras 96 e 97 das Regras de Mandela associam o trabalho prisional à finalidade de reabilitação do recluso, vedando que ele seja empregado como instrumento de punição disciplinar ou que assuma caráter aflitivo, além de proibir expressamente escravidão e servidão.",
+      "pegadinha": "A banca generaliza o trabalho como sanção disciplinar 'de qualquer medida', contrariando a vedação ao caráter punitivo/aflitivo do trabalho prisional.",
+      "dica": "Trabalho prisional serve à reabilitação, não pode ser usado como castigo disciplinar."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "dhu-0357",
+    "tema": "dhi-mandela-separacao",
+    "ref": "Cebraspe · Polícia Federal · Agente/Escrivão/Papiloscopista · 2025",
+    "enunciado": "A separação de categorias de pessoas presas deve orientar-se por critérios de gênero, idade e natureza dos delitos, não havendo regra que determine a separação dos presos em razão da natureza da detenção, isto é, se preventiva ou se oriunda de condenação definitiva.",
+    "gabarito": "E",
+    "mecanica": "omissao-de-criterio",
+    "explicacao": {
+      "porque": "Existe, sim, regra específica determinando a separação entre presos provisórios e condenados.",
+      "fundamento": "A Regra 11, alínea b, das Regras de Mandela determina, entre outros critérios de separação (gênero, idade, antecedentes, natureza da infração), a separação entre presos que ainda não foram julgados (preventivos) e os já condenados definitivamente.",
+      "pegadinha": "O item nega expressamente a existência de um critério (natureza da detenção/situação jurídica) que de fato consta das Regras de Mandela.",
+      "dica": "Separação de presos também considera a situação jurídica: provisório x condenado definitivo."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "dhu-0358",
+    "tema": "dhi-direito-recurso",
+    "ref": "Cebraspe · Polícia Federal · Agente/Escrivão/Papiloscopista · 2025",
+    "enunciado": "Qualquer pessoa declarada culpada por um delito terá o direito de recorrer a uma instância superior para rever a sentença condenatória que lhe tenha sido imposta e a pena que lhe tenha sido aplicada.",
+    "gabarito": "C",
+    "mecanica": "literal",
+    "explicacao": {
+      "porque": "O direito ao duplo grau de jurisdição em matéria penal está consagrado no Pacto Internacional sobre Direitos Civis e Políticos.",
+      "fundamento": "O art. 14, item 5, do Pacto Internacional sobre Direitos Civis e Políticos (Decreto 592/1992) assegura a toda pessoa condenada por um delito o direito de ter sua condenação e pena reexaminadas por instância superior, de acordo com a lei.",
+      "pegadinha": "O direito se refere à revisão judicial da condenação e da pena, não a questões meramente administrativas da execução penal.",
+      "dica": "Direito ao duplo grau: revisão da condenação e da pena por tribunal superior."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "dhu-0359",
+    "tema": "dhi-tortura-extradicao",
+    "ref": "Cebraspe · Polícia Federal · Agente/Escrivão/Papiloscopista · 2025",
+    "enunciado": "Os Estados-partes da Convenção contra a Tortura e Outros Tratamentos ou Penas Cruéis, Desumanos ou Degradantes devem incluir os atos de tortura como crimes extraditáveis em todos os tratados de extradição que vierem a concluir entre si.",
+    "gabarito": "C",
+    "mecanica": "literal",
+    "explicacao": {
+      "porque": "A Convenção contra a Tortura exige expressamente a extraditabilidade do crime de tortura nos tratados futuros entre os Estados-partes.",
+      "fundamento": "O art. 8º da Convenção contra a Tortura (Decreto 40/1991) determina que os Estados-partes incluam a tortura como delito extraditável em todo tratado de extradição a ser concluído entre eles, considerando-a ainda incluída nos tratados já existentes, para evitar que fronteiras sejam usadas para garantir impunidade.",
+      "pegadinha": "A obrigação não se limita a tratados futuros: a tortura é considerada incluída também nos tratados já vigentes entre as partes.",
+      "dica": "Tortura = crime extraditável obrigatório entre Estados-partes, em tratados novos e já existentes."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "dhu-0360",
+    "tema": "dhi-refugiados-expulsao",
+    "ref": "Cebraspe · Polícia Federal · Agente/Escrivão/Papiloscopista · 2025",
+    "enunciado": "A Convenção Relativa ao Estatuto dos Refugiados veda aos Estados contratantes, em qualquer circunstância, a expulsão de refugiados.",
+    "gabarito": "E",
+    "mecanica": "generalizacao-indevida",
+    "explicacao": {
+      "porque": "A vedação à expulsão de refugiados não é absoluta, admitindo exceções por segurança nacional ou ordem pública.",
+      "fundamento": "Os arts. 32 e 33 da Convenção sobre o Estatuto dos Refugiados admitem a expulsão de refugiado por motivos de segurança nacional ou ordem pública, observadas garantias processuais, distinguindo-se essa hipótese da proibição de devolução (non-refoulement) a território onde a vida ou liberdade do refugiado esteja ameaçada.",
+      "pegadinha": "A expressão 'em qualquer circunstância' é o erro: há exceções legais expressamente previstas.",
+      "dica": "Expulsão de refugiado é possível por segurança nacional/ordem pública, com garantias processuais — não é vedação absoluta."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "dhu-0361",
+    "tema": "dhi-cedaw-guarda",
+    "ref": "Cebraspe · Polícia Federal · Delegado · 2025",
+    "enunciado": "Os Estados-partes da Convenção sobre a Eliminação de Todas as Formas de Discriminação contra a Mulher devem conceder às mulheres prioridades no que diz respeito a direitos e responsabilidades referentes a tutela, curatela, guarda e adoção dos filhos, ou institutos análogos.",
+    "gabarito": "E",
+    "mecanica": "troca-de-dado",
+    "explicacao": {
+      "porque": "A CEDAW determina igualdade entre homens e mulheres nessas matérias, não prioridade para as mulheres.",
+      "fundamento": "O art. 16, 1, f, da CEDAW (Decreto 4.377/2002) estabelece que os Estados-partes assegurem, com base na igualdade entre homens e mulheres, os mesmos direitos e responsabilidades quanto à tutela, curatela, guarda e adoção, sempre tendo como consideração primordial o interesse das crianças.",
+      "pegadinha": "A banca troca 'igualdade' por 'prioridade feminina', o que não corresponde ao texto convencional.",
+      "dica": "CEDAW busca igualdade de gênero, não privilégio da mulher, em matéria de guarda e tutela dos filhos."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "dhu-0362",
+    "tema": "dhi-refugiados-tributacao",
+    "ref": "Cebraspe · Polícia Federal · Delegado · 2025",
+    "enunciado": "De acordo com a Convenção Relativa ao Estatuto dos Refugiados, os Estados contratantes não devem impor aos refugiados despesas fiscais, a exemplo de taxas e impostos.",
+    "gabarito": "E",
+    "mecanica": "generalizacao-indevida",
+    "explicacao": {
+      "porque": "Não há isenção tributária absoluta para refugiados; a convenção assegura apenas tratamento tributário equivalente ao dos nacionais.",
+      "fundamento": "O art. 29 da Convenção sobre o Estatuto dos Refugiados (Decreto 50.215/1961) veda que se imponham aos refugiados despesas fiscais superiores ou diferentes das exigidas dos nacionais em situação análoga, mas não concede isenção tributária geral.",
+      "pegadinha": "Igualdade de tratamento tributário não equivale a ausência de tributação, como sugere o item.",
+      "dica": "Refugiado paga tributos como nacional em situação análoga; não há isenção geral."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "dhu-0363",
+    "tema": "dhi-refugiados-educacao",
+    "ref": "Cebraspe · Polícia Federal · Delegado · 2025",
+    "enunciado": "A adesão à Convenção Relativa ao Estatuto dos Refugiados impõe ao Estado contratante a obrigação de conceder aos refugiados o mesmo tratamento concedido aos nacionais no que se refere ao ensino primário.",
+    "gabarito": "C",
+    "mecanica": "literal",
+    "explicacao": {
+      "porque": "A equiparação integral ao tratamento nacional, nessa convenção, está limitada ao ensino primário.",
+      "fundamento": "O art. 22 da Convenção sobre o Estatuto dos Refugiados (Decreto 50.215/1961) exige tratamento idêntico ao concedido aos nacionais quanto ao ensino primário, reservando para os demais graus de ensino apenas tratamento tão favorável quanto possível.",
+      "pegadinha": "A equiparação plena vale apenas para o ensino primário; para os demais graus, a obrigação é mais branda.",
+      "dica": "Ensino primário = equiparação total ao nacional; demais graus = tratamento apenas 'tão favorável quanto possível'."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "dhu-0364",
+    "tema": "dhi-discriminacao-racial-reparacao",
+    "ref": "Cebraspe · Polícia Federal · Delegado · 2025",
+    "enunciado": "Os Estados-partes da Convenção sobre a Eliminação de Todas as Formas de Discriminação Racial devem assegurar a qualquer pessoa que estiver sob sua jurisdição o direito de pleitear, perante os tribunais nacionais, reparação justa e adequada por qualquer dano de que tenha sido vítima em decorrência de tal discriminação.",
+    "gabarito": "C",
+    "mecanica": "literal",
+    "explicacao": {
+      "porque": "A convenção assegura acesso à justiça e reparação a qualquer pessoa sob a jurisdição do Estado, não apenas a seus nacionais.",
+      "fundamento": "O art. 6º da Convenção sobre a Eliminação da Discriminação Racial (Decreto 65.810/1969) garante a toda pessoa sob a jurisdição do Estado-parte proteção e reparação justa e adequada perante tribunais nacionais, por danos sofridos em razão de discriminação racial.",
+      "pegadinha": "A garantia alcança qualquer pessoa sob jurisdição do Estado, não se restringindo a nacionais.",
+      "dica": "Proteção contra discriminação racial abrange qualquer pessoa sob a jurisdição do Estado, nacional ou não."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "dhu-0365",
+    "tema": "dhi-grave-violacao-stf",
+    "ref": "Cebraspe · Polícia Federal · Delegado · 2025",
+    "enunciado": "De acordo com o STF, a expressão \"grave violação dos direitos humanos\" remete especificamente ao rol taxativo e restritivo de atentados de grande monta aos direitos humanos previstos nos instrumentos normativos internacionais de proteção a cuja aplicabilidade o Brasil formalmente aderiu.",
+    "gabarito": "E",
+    "mecanica": "generalizacao-indevida",
+    "explicacao": {
+      "porque": "Não existe, segundo a jurisprudência do STF, um rol taxativo e fechado que defina exaustivamente o que é grave violação de direitos humanos.",
+      "fundamento": "A expressão 'grave violação de direitos humanos' (art. 109, § 5º, da CF, que trata do incidente de deslocamento de competência) é analisada caso a caso, conforme a gravidade concreta dos fatos e as obrigações internacionais de proteção assumidas pelo Estado, não se limitando a um catálogo internacional fechado.",
+      "pegadinha": "A ideia de rol 'taxativo e restritivo' é o erro central: a aferição é concreta e não se esgota em lista pré-definida.",
+      "dica": "Grave violação de DH: conceito aberto, aferido no caso concreto — não há lista taxativa."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "dhu-0366",
+    "tema": "dhi-inerencia-transnacionalidade",
+    "ref": "Cebraspe · Polícia Federal · Delegado · 2025",
+    "enunciado": "Pelo atributo da inerência dos direitos humanos, esses direitos são extensíveis a todos os indivíduos, sem qualquer distinção, enquanto, pelo atributo da transnacionalidade, reconhecem-se os direitos humanos onde quer que o indivíduo esteja.",
+    "gabarito": "C",
+    "mecanica": "conceito",
+    "explicacao": {
+      "porque": "O item descreve corretamente dois atributos clássicos da teoria geral dos direitos humanos.",
+      "fundamento": "A inerência vincula os direitos humanos à própria condição humana, sem discriminações (DUDH, arts. 1º e 2º); a transnacionalidade afirma que tais direitos acompanham a pessoa independentemente de fronteiras, território ou nacionalidade.",
+      "pegadinha": "Esses atributos explicam por que a condição de estrangeiro não retira da pessoa a titularidade de direitos fundamentais.",
+      "dica": "Inerência = universalidade sem distinção; transnacionalidade = direitos acompanham a pessoa além das fronteiras."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "dhu-0367",
+    "tema": "dhi-nao-devolucao",
+    "ref": "Cebraspe · Polícia Federal · Delegado · 2025",
+    "enunciado": "Os Estados-partes das citadas convenções referentes a tortura e desaparecimento forçado são impedidos de promover a expulsão, devolução ou extradição de pessoa a Estado onde haja risco de ela ser vítima de desaparecimento forçado ou submetida a tortura.",
+    "gabarito": "C",
+    "mecanica": "literal",
+    "explicacao": {
+      "porque": "Trata-se do princípio do non-refoulement (não devolução), previsto tanto na Convenção contra a Tortura quanto na Convenção contra o Desaparecimento Forçado.",
+      "fundamento": "O art. 3º da Convenção contra a Tortura e o art. 16 da Convenção Internacional para a Proteção de Todas as Pessoas contra o Desaparecimento Forçado proíbem a expulsão, devolução ou extradição de pessoa para Estado onde haja razões para crer que corra risco de tortura ou desaparecimento forçado.",
+      "pegadinha": "Não há pegadinha relevante: o item reproduz corretamente o alcance do princípio da não devolução.",
+      "dica": "Non-refoulement: proíbe mandar a pessoa para onde ela corra risco de tortura ou desaparecimento forçado."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "dhu-0368",
+    "tema": "dhi-genocidio-extradicao",
+    "ref": "Cebraspe · Polícia Federal · Delegado · 2025",
+    "enunciado": "O genocídio não pode ser considerado crime político para efeitos de extradição.",
+    "gabarito": "C",
+    "mecanica": "literal",
+    "explicacao": {
+      "porque": "A Convenção contra o Genocídio afasta expressamente a natureza de crime político do genocídio para fins de extradição.",
+      "fundamento": "O art. VII da Convenção para a Prevenção e Repressão do Crime de Genocídio (Decreto 30.822/1952) estabelece que o genocídio não será considerado crime político para efeitos de extradição, de modo que a proteção normalmente conferida a perseguidos políticos não pode ser invocada para impedir a entrega do acusado de genocídio.",
+      "pegadinha": "Não há pegadinha: afirmação fiel ao texto convencional.",
+      "dica": "Genocídio nunca é 'crime político' para fins de extradição — regra expressa da convenção."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "dhu-0369",
+    "tema": "dhi-uso-forca-necessidade",
+    "ref": "Cebraspe · Polícia Federal · Delegado · 2025",
+    "enunciado": "A conduta dos policiais de não atirar no momento em que o caminhão acelerou para o lado oposto do bloqueio policial foi adequada, considerada a inexistência de risco de morte ou lesão aos policiais naquele momento.",
+    "gabarito": "C",
+    "mecanica": "aplicacao-de-principio",
+    "explicacao": {
+      "porque": "A mera fuga, sem risco concreto de morte ou lesão, não autoriza o uso de força potencialmente letal.",
+      "fundamento": "Os princípios 9 e 10 dos Princípios Básicos da ONU sobre Uso da Força e Armas de Fogo condicionam o uso de força letal à existência de ameaça iminente de morte ou lesão grave; não havendo tal risco no momento da fuga, a abstenção de disparos atende aos critérios de necessidade e proporcionalidade.",
+      "pegadinha": "Fuga isolada, sem ameaça concreta à vida, não é motivo suficiente para disparos letais.",
+      "dica": "Sem risco de morte/lesão no momento, não se justifica força letal — só a fuga não basta."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "dhu-0370",
+    "tema": "dhi-identificacao-advertencia",
+    "ref": "Cebraspe · Polícia Federal · Delegado · 2025",
+    "enunciado": "A conduta dos policiais de se identificarem perante o motorista do caminhão antes de atirar foi equivocada, uma vez que, ante a probabilidade de reação, o recomendado é agir de imediato, no intuito de interromper a ação delituosa.",
+    "gabarito": "E",
+    "mecanica": "excecao",
+    "explicacao": {
+      "porque": "A regra geral é identificar-se e advertir antes de usar arma de fogo, dando tempo para que a advertência seja atendida; a mera possibilidade de reação não dispensa essa exigência.",
+      "fundamento": "O princípio 10 dos Princípios Básicos da ONU exige que o agente se identifique como tal e faça advertência clara da intenção de usar arma de fogo, com tempo suficiente para que seja atendida, salvo quando isso colocar em risco indevido o agente, outras pessoas, ou for manifestamente inadequado ou inútil diante das circunstâncias.",
+      "pegadinha": "A banca transforma uma garantia protetiva (identificação e advertência) em erro, com base apenas na possibilidade abstrata de reação, o que não configura por si só uma das exceções previstas.",
+      "dica": "Regra: identificar e advertir antes de atirar; exceções são específicas (risco indevido/inutilidade manifesta), não a mera possibilidade de reação."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "dhu-0371",
+    "tema": "dhi-comissao-corte-funcoes",
+    "ref": "Cebraspe · TRF6 · Agente da Polícia Judicial · 2025",
+    "enunciado": "A Comissão Interamericana de Direitos Humanos tem competência para realizar visitas in loco e para solicitar opiniões consultivas à Corte Interamericana de Direitos Humanos.",
+    "gabarito": "C",
+    "mecanica": "literal",
+    "explicacao": {
+      "porque": "A Comissão de fato tem competência tanto para observações/visitas in loco quanto para solicitar opiniões consultivas à Corte.",
+      "fundamento": "Conforme os arts. 41, 48 e 64 da CADH e o Estatuto/Regulamento da CIDH, a Comissão pode realizar observações in loco no exercício de suas atribuições e solicitar pareceres consultivos à Corte Interamericana, sendo órgãos distintos, já que a Corte exerce função jurisdicional contenciosa que a Comissão não exerce.",
+      "pegadinha": "Não confundir a função consultiva (que a Comissão pode acionar) com a função jurisdicional contenciosa, exclusiva da Corte.",
+      "dica": "Comissão: visitas in loco + pode provocar opinião consultiva da Corte; Corte: função jurisdicional."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "dhu-0372",
+    "tema": "dhi-dudh-educacao",
+    "ref": "Cebraspe · TRF6 · Agente da Polícia Judicial · 2025",
+    "enunciado": "A DUDH prevê a gratuidade de instrução ao menos nos graus elementares e fundamentais.",
+    "gabarito": "C",
+    "mecanica": "literal",
+    "explicacao": {
+      "porque": "A gratuidade mínima do ensino elementar e fundamental está prevista expressamente na DUDH.",
+      "fundamento": "O art. 26, 1, da DUDH estabelece que a instrução será gratuita, pelo menos nos graus elementares e fundamentais, sendo a instrução elementar obrigatória.",
+      "pegadinha": "O item fixa corretamente o patamar mínimo (elementar/fundamental), sem afirmar gratuidade universal em todos os níveis de ensino.",
+      "dica": "DUDH garante gratuidade mínima no ensino elementar/fundamental, não em todos os níveis."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "dhu-0373",
+    "tema": "dhi-denuncia-tratado",
+    "ref": "Cebraspe · TRF6 · Agente da Polícia Judicial · 2025",
+    "enunciado": "A denúncia de um tratado de direitos humanos não é admitida pelo ordenamento jurídico brasileiro.",
+    "gabarito": "E",
+    "mecanica": "generalizacao-indevida",
+    "explicacao": {
+      "porque": "A denúncia (saída do tratado) não é proibida de forma absoluta; a própria CADH prevê esse mecanismo.",
+      "fundamento": "A denúncia é o ato pelo qual o Estado manifesta a intenção de deixar de ser parte de um tratado, observadas as regras deste e o procedimento interno aplicável; o art. 78 da CADH prevê expressamente essa possibilidade, havendo debate, conforme a ADI 1.625 do STF, sobre a necessidade de participação do Congresso Nacional no ato.",
+      "pegadinha": "Não há vedação absoluta a denúncia de tratado de direitos humanos pelo ordenamento brasileiro.",
+      "dica": "Denúncia de tratado de DH é possível (ex.: CADH, art. 78); discute-se é o procedimento interno exigido (ADI 1.625)."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "dhu-0374",
+    "tema": "dhi-convencionalidade-originario",
+    "ref": "Cebraspe · TRF6 · Agente da Polícia Judicial · 2025",
+    "enunciado": "No âmbito do controle de convencionalidade nacional, diferentemente do que ocorre em âmbito internacional, é possível a submissão de norma oriunda do poder constituinte originário ao crivo de compatibilidade com determinado tratado de direitos humanos.",
+    "gabarito": "E",
+    "mecanica": "inversao-de-planos",
+    "explicacao": {
+      "porque": "O item inverte a lógica correta: no plano internacional o Estado não pode invocar seu direito interno (nem constitucional) para descumprir tratado; no plano interno brasileiro, o parâmetro constitucional originário não é invalidado por tratado.",
+      "fundamento": "Pelo art. 27 da Convenção de Viena sobre o Direito dos Tratados, o Estado não pode invocar disposições de seu direito interno, inclusive constitucional, para justificar o descumprimento de um tratado; já no controle interno de convencionalidade no Brasil, a norma constitucional originária permanece como parâmetro de validade, não sendo submetida a controle de compatibilidade com tratados.",
+      "pegadinha": "A banca troca as posições: afirma internamente o que vale no plano internacional, e vice-versa.",
+      "dica": "Plano internacional: direito interno (até constitucional) não afasta tratado; plano interno: Constituição originária não se submete a tratado."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "dhu-0375",
+    "tema": "dhi-controle-convencionalidade-stf",
+    "ref": "Cebraspe · TRF6 · Agente da Polícia Judicial · 2025",
+    "enunciado": "É do STF a competência interna para a realização do controle de convencionalidade, que consiste na verificação da compatibilidade da norma legal interna com os tratados e as convenções supralegais, inclusive aquelas que integrem o bloco de constitucionalidade restrito.",
+    "gabarito": "C",
+    "mecanica": "literal",
+    "explicacao": {
+      "porque": "O STF pode exercer o controle de convencionalidade de leis internas em face de tratados de direitos humanos, inclusive aqueles com status de emenda constitucional.",
+      "fundamento": "Conforme o art. 5º, §§ 2º e 3º, da CF e o entendimento do STF no RE 466.343, cabe à Corte verificar a compatibilidade de normas legais internas com tratados supralegais e também com tratados de direitos humanos aprovados pelo rito especial, que integram o bloco de constitucionalidade restrito.",
+      "pegadinha": "O item apenas atribui a competência ao STF, sem afirmar que seja exclusiva — por isso não há erro nessa formulação.",
+      "dica": "STF controla convencionalidade de leis frente a tratados supralegais e também frente aos de status constitucional."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "dhu-0376",
+    "tema": "dhi-rito-equivalencia-constitucional",
+    "ref": "Cebraspe · TRF6 · Agente da Polícia Judicial · 2025",
+    "enunciado": "Para que os tratados de direitos humanos internalizados ao ordenamento pátrio alcancem o status de norma constitucional, é preciso sujeitar seu texto ao procedimento de votação no Congresso Nacional, semelhante àquele exigido para a aprovação de leis complementares.",
+    "gabarito": "E",
+    "mecanica": "troca-de-dado",
+    "explicacao": {
+      "porque": "O rito para tratado de direitos humanos alcançar status constitucional não é o de lei complementar, e sim o rito especial de emenda constitucional.",
+      "fundamento": "O art. 5º, § 3º, da CF exige aprovação em cada Casa do Congresso Nacional, em dois turnos, por três quintos dos votos dos respectivos membros — rito mais rigoroso que o de lei complementar, que exige apenas maioria absoluta (art. 69 da CF).",
+      "pegadinha": "A banca equipara indevidamente o rito do tratado de direitos humanos ao de lei complementar, quando na verdade ele corresponde ao de emenda constitucional.",
+      "dica": "Rito de equivalência constitucional: 3/5, dois turnos, cada Casa — igual ao de emenda, não ao de lei complementar."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "dhu-0377",
+    "tema": "dhi-primeira-afirmacao-historica",
+    "ref": "Cebraspe · TRF6 · Agente da Polícia Judicial · 2025",
+    "enunciado": "A primeira afirmação histórica dos direitos humanos coincide com a internacionalização desses direitos, materializada por meio da DUDH, também denominada Declaração de Paris, no contexto da criação da ONU.",
+    "gabarito": "E",
+    "mecanica": "troca-de-dado",
+    "explicacao": {
+      "porque": "A afirmação histórica dos direitos humanos é anterior à internacionalização contemporânea representada pela DUDH.",
+      "fundamento": "A DUDH, de 1948, marca a fase de internacionalização contemporânea dos direitos humanos, mas é precedida por declarações e movimentos constitucionais mais antigos (como as declarações de direitos dos séculos XVII e XVIII), de modo que não corresponde à 'primeira' afirmação histórica desses direitos.",
+      "pegadinha": "O item erra ao fazer coincidir toda a história dos direitos humanos com o marco de 1948, ignorando desenvolvimentos anteriores.",
+      "dica": "DUDH (1948) é marco da internacionalização contemporânea, não da 'primeira' afirmação histórica dos direitos humanos."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "dhu-0378",
+    "tema": "dhi-indivisibilidade",
+    "ref": "Cebraspe · TRF6 · Agente da Polícia Judicial · 2025",
+    "enunciado": "O atributo da indivisibilidade denota que todos os direitos humanos gozam da mesma proteção jurídica.",
+    "gabarito": "C",
+    "mecanica": "conceito",
+    "explicacao": {
+      "porque": "A indivisibilidade significa justamente que não há hierarquia que permita sacrificar uma categoria de direitos em favor de outra.",
+      "fundamento": "Conforme a Declaração de Viena de 1993 e a teoria geral dos direitos humanos, a indivisibilidade afirma que direitos civis, políticos, econômicos, sociais e culturais formam um conjunto integrado e de igual importância, afastando a ideia de que uma categoria possa ser inteiramente sacrificada ou relativizada em prol de outra.",
+      "pegadinha": "Não há pegadinha relevante: a definição de indivisibilidade está corretamente descrita.",
+      "dica": "Indivisibilidade = todas as categorias de direitos têm igual proteção/importância, sem hierarquia entre elas."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "dhu-0379",
+    "tema": "dhi-eficacia-horizontal",
+    "ref": "Cebraspe · TRF6 · Agente da Polícia Judicial · 2025",
+    "enunciado": "A eficácia horizontal dos direitos humanos, sob o ângulo da função de defesa desses direitos, refere-se à proteção na relação entre Estados soberanos.",
+    "gabarito": "E",
+    "mecanica": "troca-de-dado",
+    "explicacao": {
+      "porque": "A eficácia horizontal trata da aplicação dos direitos fundamentais nas relações entre particulares, não entre Estados.",
+      "fundamento": "A doutrina da eficácia dos direitos fundamentais distingue a eficácia vertical (relação entre o indivíduo e o Estado) da eficácia horizontal (incidência dos direitos fundamentais nas relações entre particulares); a relação entre Estados soberanos pertence a outro plano (direito internacional), não definindo a horizontalidade.",
+      "pegadinha": "A banca troca o conceito de eficácia horizontal (particulares) pela ideia de relação interestatal.",
+      "dica": "Horizontal = particular-particular; vertical = indivíduo-Estado; relação entre Estados é outro plano, nem um nem outro."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "dhu-0380",
+    "tema": "dhi-terceira-geracao",
+    "ref": "Cebraspe · TRF6 · Agente da Polícia Judicial · 2025",
+    "enunciado": "A terceira geração dos direitos humanos diz respeito aos direitos de titularidade coletiva, a exemplo da paz mundial e do meio ambiente equilibrado, consagrando o princípio da solidariedade.",
+    "gabarito": "C",
+    "mecanica": "literal",
+    "explicacao": {
+      "porque": "A terceira dimensão dos direitos humanos é, de fato, associada aos direitos de titularidade coletiva/difusa e ao valor da solidariedade/fraternidade.",
+      "fundamento": "A terceira dimensão (ou geração) dos direitos humanos abrange interesses de titularidade coletiva ou difusa, como a paz mundial, o desenvolvimento e o meio ambiente equilibrado (CF, art. 225), consagrando o valor da solidariedade/fraternidade, sem substituir as dimensões anteriores, com as quais coexiste.",
+      "pegadinha": "Não há pegadinha relevante: descrição correta da terceira dimensão.",
+      "dica": "3ª dimensão = direitos coletivos/difusos (paz, meio ambiente) + valor da solidariedade/fraternidade."
+    },
+    "lote": 900,
+    "origem": "banca"
   }
 ]

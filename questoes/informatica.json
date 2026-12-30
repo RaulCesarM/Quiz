@@ -1598,5 +1598,645 @@
     },
     "lote": 2,
     "origem": "banca"
+  },
+  {
+    "id": "inf-0101",
+    "tema": "Navegação anônima",
+    "ref": "Cebraspe · Câmara dos Deputados · Policial Legislativo · 2026",
+    "enunciado": "Em navegadores web comuns, como Google Chrome ou Microsoft Edge, o modo anônimo protege a navegação na darkweb, sem que nenhum registro dos sites acessados e das informações transitadas seja rastreável por outros usuários da darkweb.",
+    "gabarito": "E",
+    "mecanica": "excecao",
+    "explicacao": {
+      "porque": "O modo anônimo (ou de navegação privada) apenas evita que o histórico, cookies e dados de formulário fiquem salvos no próprio computador usado.",
+      "fundamento": "Ele não cria uma rede anônima nem criptografa o tráfego perante o provedor de internet, os sites visitados ou administradores de rede, e não tem qualquer relação com a proteção oferecida por redes como Tor na darkweb.",
+      "pegadinha": "A banca troca 'não guardar histórico local' por 'rastreamento impossível por terceiros', que é uma promessa que o modo anônimo nunca fez.",
+      "dica": "Modo anônimo = sem rastro no PC local; não é anonimato na rede."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "inf-0102",
+    "tema": "Resposta a incidentes",
+    "ref": "Cebraspe · Câmara dos Deputados · Policial Legislativo · 2026",
+    "enunciado": "Ferramentas de EDR (endpoint detection and response) identificam atividades suspeitas em computadores e servidores e sinalizam aos analistas para que estes acionem os procedimentos de segurança necessários, o que deve ser feito manualmente.",
+    "gabarito": "E",
+    "mecanica": "excecao",
+    "explicacao": {
+      "porque": "Soluções de EDR modernas vão além da simples detecção e alerta: elas são capazes de executar respostas automatizadas, como isolar um endpoint da rede, encerrar processos maliciosos ou reverter alterações, sem depender de ação manual imediata do analista.",
+      "fundamento": "A automação de contenção é um dos diferenciais do EDR frente a um antivírus tradicional.",
+      "pegadinha": "O item afirma que a resposta 'deve ser feito manualmente', generalizando uma limitação que não existe nas ferramentas atuais.",
+      "dica": "EDR detecta E pode responder automaticamente; não depende só do humano."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "inf-0103",
+    "tema": "Dados não estruturados",
+    "ref": "Cebraspe · Câmara dos Deputados · Policial Legislativo · 2026",
+    "enunciado": "Por não possuírem um formato predefinido, dados não estruturados são mais simples de manipular que dados estruturados.",
+    "gabarito": "E",
+    "mecanica": "conceito",
+    "explicacao": {
+      "porque": "A ausência de um esquema fixo (como colunas e tipos definidos) torna os dados não estruturados mais difíceis de organizar, indexar e consultar, não mais fáceis.",
+      "fundamento": "Dados estruturados, por terem um modelo rígido (tabelas relacionais), são historicamente mais simples de manipular com ferramentas de consulta como SQL.",
+      "pegadinha": "A banca inverte a relação de complexidade: falta de estrutura gera mais trabalho de tratamento, não menos.",
+      "dica": "Sem esquema definido = mais difícil de manipular, não mais fácil."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "inf-0104",
+    "tema": "Redes privadas virtuais",
+    "ref": "Cebraspe · Câmara dos Deputados · Policial Legislativo · 2026",
+    "enunciado": "Um dos princípios de uma VPN é garantir a privacidade do usuário, ocultando o endereço IP de seu computador e protegendo com criptografia as informações enviadas.",
+    "gabarito": "C",
+    "mecanica": "literal",
+    "explicacao": {
+      "porque": "A VPN estabelece um túnel criptografado entre o dispositivo do usuário e o servidor VPN, de modo que o tráfego é cifrado e o IP de origem do usuário fica oculto para o destino final, que passa a ver o IP do servidor VPN.",
+      "fundamento": "Isso corresponde exatamente à função de privacidade e confidencialidade atribuída a uma VPN.",
+      "pegadinha": "O item é cauteloso ao falar em 'um dos princípios', sem afirmar anonimato absoluto; não há erro a explorar aqui.",
+      "dica": "VPN = túnel cifrado + IP de saída trocado pelo do servidor."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "inf-0105",
+    "tema": "Dimensões do Big Data",
+    "ref": "Cebraspe · Câmara dos Deputados · Policial Legislativo · 2026",
+    "enunciado": "Value, pilar fundamental do Big Data, está relacionado à qualidade, à confiabilidade e à precisão dos dados, assim como à garantia de que esses dados não se tornem ruído.",
+    "gabarito": "E",
+    "mecanica": "conceito",
+    "explicacao": {
+      "porque": "Qualidade, confiabilidade e precisão dos dados são características associadas ao pilar 'Veracidade' (Veracity), não ao 'Valor' (Value).",
+      "fundamento": "Valor (Value) refere-se à capacidade de extrair benefícios práticos e utilidade de negócio a partir dos dados coletados.",
+      "pegadinha": "A banca troca o nome de um dos 'V's do Big Data pelo conceito de outro, armadilha clássica desse tema.",
+      "dica": "Veracidade = qualidade/confiabilidade; Valor = utilidade para decisões."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "inf-0106",
+    "tema": "Malware multifuncional",
+    "ref": "Cebraspe · Câmara dos Deputados · Policial Legislativo · 2026",
+    "enunciado": "Ataques de ransomware que incorporam mecanismos típicos de keyloggers caracterizam-se como ataques multifuncionais, nos quais o agente malicioso realiza a criptografia de dados e a exfiltração de credenciais e de outras informações sensíveis.",
+    "gabarito": "C",
+    "mecanica": "literal",
+    "explicacao": {
+      "porque": "Um mesmo malware pode combinar diferentes funções maliciosas: cifrar arquivos (comportamento de ransomware) e capturar teclas digitadas para roubar credenciais (comportamento de keylogger).",
+      "fundamento": "Essa combinação caracteriza efetivamente um ataque multifuncional, ampliando o dano além do simples bloqueio de arquivos.",
+      "pegadinha": "Não há pegadinha: o item descreve corretamente a convergência de técnicas maliciosas.",
+      "dica": "Malware pode acumular funções: cifrar + espionar + exfiltrar dados."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "inf-0107",
+    "tema": "Geração autorregressiva",
+    "ref": "Cebraspe · Câmara dos Deputados · Policial Legislativo · 2026",
+    "enunciado": "Em sistemas de IA generativa baseados em modelos de linguagem, o processo de geração de saída envolve a predição iterativa autorregressiva de tokens com base em distribuições de probabilidade condicionadas ao contexto de entrada e ao histórico de tokens previamente gerados, o que permite a construção incremental de sequências coerentes.",
+    "gabarito": "C",
+    "mecanica": "literal",
+    "explicacao": {
+      "porque": "Modelos de linguagem geram texto token a token, estimando a cada passo a probabilidade do próximo token com base no contexto (prompt) e nos tokens já gerados, repetindo esse processo de forma autorregressiva.",
+      "fundamento": "Essa construção incremental é o que permite montar sequências coerentes de texto.",
+      "pegadinha": "O item é tecnicamente correto e não afirma que o texto gerado é sempre verdadeiro, apenas que é coerente.",
+      "dica": "Geração autorregressiva = prevê o próximo token usando o que já foi gerado."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "inf-0108",
+    "tema": "Acesso remoto e aplicativos",
+    "ref": "Cebraspe · PF · Agente e Escrivão · 2025",
+    "enunciado": "O Microsoft Remote Desktop e o TeamViewer permitem acesso remoto a computadores, o que possibilita a transferência de arquivos, e os ambientes Microsoft Office e LibreOffice oferecem ferramentas para criação de textos, planilhas e apresentações, garantindo compatibilidade com diversos formatos.",
+    "gabarito": "C",
+    "mecanica": "literal",
+    "explicacao": {
+      "porque": "Remote Desktop e TeamViewer são ferramentas de acesso remoto que, entre outras funções, permitem transferir arquivos entre máquina local e remota, conforme permissões configuradas.",
+      "fundamento": "Office e LibreOffice, por sua vez, oferecem suítes de editor de texto, planilha e apresentação, com suporte a formatos comuns como .docx, .xlsx e .pptx.",
+      "pegadinha": "O item fala em 'compatibilidade', não em 'identidade perfeita' de formatação entre suítes, evitando a armadilha de uma afirmação absoluta.",
+      "dica": "Remote Desktop/TeamViewer = acesso remoto + transferência de arquivos; Office/LibreOffice = edição com compatibilidade de formatos."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "inf-0109",
+    "tema": "Comandos de rede",
+    "ref": "Cebraspe · PF · Agente e Escrivão · 2025",
+    "enunciado": "Em distribuições Linux, o comando ipconfig é utilizado para exibir informações de configuração de rede, como endereço IP e máscara de sub-rede; no Windows, o comando ifconfig desempenha a mesma função, permitindo a visualização e configuração de interfaces de rede.",
+    "gabarito": "E",
+    "mecanica": "excecao",
+    "explicacao": {
+      "porque": "Os nomes dos comandos foram invertidos: ipconfig é o comando nativo do Windows para exibir configurações de rede.",
+      "fundamento": "No Linux, o comando tradicionalmente usado é o ifconfig (hoje substituído, em muitas distribuições, pelo comando ip).",
+      "pegadinha": "A troca de nomes entre sistemas operacionais é a pegadinha central do item.",
+      "dica": "ipconfig é do Windows; ifconfig (ou ip) é do Linux — nunca o contrário."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "inf-0110",
+    "tema": "Firewall e antivírus",
+    "ref": "Cebraspe · PF · Agente e Escrivão · 2025",
+    "enunciado": "Firewalls são ferramentas de segurança que monitoram e controlam o tráfego de dados entre redes, podendo bloquear acessos não autorizados, ao passo que os antivírus são projetados para detectar, remover e prevenir a ação de vírus e outras pragas virtuais.",
+    "gabarito": "C",
+    "mecanica": "literal",
+    "explicacao": {
+      "porque": "Firewall atua filtrando o tráfego de rede segundo regras de acesso, podendo bloquear conexões não autorizadas.",
+      "fundamento": "Antivírus atua na detecção, remoção e prevenção de códigos maliciosos nos arquivos e processos do sistema; são ferramentas complementares, com funções distintas e corretamente descritas no item.",
+      "pegadinha": "Não há inversão nem erro conceitual: a definição de cada ferramenta está correta.",
+      "dica": "Firewall controla tráfego de rede; antivírus trata de malware em arquivos/processos."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "inf-0111",
+    "tema": "Endereçamento IP",
+    "ref": "Cebraspe · PF · Agente e Escrivão · 2025",
+    "enunciado": "No protocolo IPv6, cada endereço tem 256 bits, que são divididos em duas partes (a primeira define a rede e a segunda identifica o host); esse protocolo elimina o uso de máscaras de sub-rede, substituindo-as por prefixos de rede fixos; por sua vez, o IPv4 utiliza endereços de 32 bits e máscaras de sub-rede variáveis para definir a separação entre rede e host.",
+    "gabarito": "E",
+    "mecanica": "excecao",
+    "explicacao": {
+      "porque": "O endereço IPv6 tem 128 bits, e não 256 bits como afirma o item.",
+      "fundamento": "Além disso, o IPv6 admite prefixos de rede de comprimento variável (não fixos), e o IPv4 realmente usa endereços de 32 bits com máscaras variáveis — mas o erro no tamanho do IPv6 já torna o item inteiro errado.",
+      "pegadinha": "Basta um dado numérico equivocado (256 em vez de 128 bits) para invalidar toda a assertiva.",
+      "dica": "IPv6 = 128 bits; IPv4 = 32 bits. Decore esses dois números."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "inf-0112",
+    "tema": "Computação em nuvem",
+    "ref": "Cebraspe · PF · Agente e Escrivão · 2025",
+    "enunciado": "A computação em nuvem permite que os usuários acessem recursos computacionais sob demanda, como armazenamento e processamento, sem a necessidade de conexão com a Internet, pois os dados e serviços são armazenados localmente nos dispositivos dos usuários.",
+    "gabarito": "E",
+    "mecanica": "conceito",
+    "explicacao": {
+      "porque": "Computação em nuvem é, por definição, o fornecimento de recursos computacionais (armazenamento, processamento etc.) por meio de rede, sob demanda e com acesso amplo via rede.",
+      "fundamento": "O item descreve o oposto: armazenamento e processamento exclusivamente locais, dispensando qualquer conectividade, o que descaracteriza o próprio conceito de nuvem.",
+      "pegadinha": "Confundir 'nuvem' com 'armazenamento local no dispositivo' é a armadilha.",
+      "dica": "Nuvem = recursos entregues via rede; sem rede, não existe 'nuvem' de fato."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "inf-0113",
+    "tema": "Big data e mineração",
+    "ref": "Cebraspe · PF · Agente e Escrivão · 2025",
+    "enunciado": "A mineração de dados é uma técnica em que se utilizam exclusivamente algoritmos de aprendizado supervisionado para a identificação de padrões em grandes volumes de dados; no contexto de Big Data, a premissa principal é a utilização de bancos de dados relacionais tradicionais, que são suficientes para o enfrentamento dos desafios de volume, variedade e velocidade característicos desse ambiente.",
+    "gabarito": "E",
+    "mecanica": "excecao",
+    "explicacao": {
+      "porque": "A mineração de dados emprega diversas técnicas, incluindo aprendizado não supervisionado, como agrupamento (clustering) e descoberta de associações, e não apenas algoritmos supervisionados.",
+      "fundamento": "Em Big Data, os desafios de volume, variedade e velocidade costumam exigir arquiteturas além dos bancos relacionais tradicionais, como bancos NoSQL e sistemas distribuídos.",
+      "pegadinha": "O item usa duas palavras fortes, 'exclusivamente' e 'suficientes', que restringem demais os conceitos e já indicam a armadilha.",
+      "dica": "Palavras como 'exclusivamente' e 'suficientes' costumam sinalizar item errado por generalização indevida."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "inf-0114",
+    "tema": "Dados estruturados",
+    "ref": "Cebraspe · PF · Agente e Escrivão · 2025",
+    "enunciado": "No contexto de banco de dados, dados estruturados são aqueles que não possuem um formato fixo e são armazenados em sistemas como bancos NoSQL, ao passo que dados não estruturados possuem um formato rígido e são armazenados em tabelas relacionais.",
+    "gabarito": "E",
+    "mecanica": "excecao",
+    "explicacao": {
+      "porque": "As definições foram trocadas: dados estruturados seguem um esquema fixo e predefinido, organizados tipicamente em tabelas relacionais (linhas e colunas).",
+      "fundamento": "Dados não estruturados, como textos livres, imagens e vídeos, não possuem formato rígido e costumam ser armazenados em bancos NoSQL ou sistemas de arquivos.",
+      "pegadinha": "A inversão completa dos conceitos é a pegadinha, exigindo atenção a qual termo recebe qual definição.",
+      "dica": "Estruturado = esquema fixo/tabelas; não estruturado = sem esquema/NoSQL, arquivos, mídia."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "inf-0115",
+    "tema": "Informação e segurança",
+    "ref": "Cebraspe · PF · Agente e Escrivão · 2025",
+    "enunciado": "Na teoria da informação, dados representam fatos brutos que, quando organizados e interpretados, se transformam em informação, e a segurança da informação busca protegê-los contra acessos não autorizados, garantindo sua confidencialidade, integridade e disponibilidade.",
+    "gabarito": "C",
+    "mecanica": "literal",
+    "explicacao": {
+      "porque": "Dados são registros brutos que ganham significado (tornam-se informação) quando organizados, processados e interpretados em um contexto.",
+      "fundamento": "A segurança da informação tem como pilares clássicos a confidencialidade, a integridade e a disponibilidade (tríade CID), exatamente como descrito no item.",
+      "pegadinha": "Não há erro: o item apenas junta dois conceitos corretos (dado→informação e tríade CID) sem distorcê-los.",
+      "dica": "Tríade CID: Confidencialidade, Integridade, Disponibilidade — pilares da segurança da informação."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "inf-0116",
+    "tema": "Falsos positivos biométricos",
+    "ref": "Cebraspe · PF · Agente e Escrivão · 2025",
+    "enunciado": "Em sistemas biométricos de alta segurança, o controle do FNIR é mais relevante que o do FPIR, pois rejeitar um usuário legítimo acarreta maior risco que aceitar um impostor.",
+    "gabarito": "E",
+    "mecanica": "excecao",
+    "explicacao": {
+      "porque": "FPIR (taxa de falsos positivos) mede a chance de aceitar indevidamente um impostor como se fosse o usuário legítimo, o que representa risco de segurança — acesso não autorizado.",
+      "fundamento": "FNIR (taxa de falsos negativos) mede a rejeição indevida de um usuário legítimo, o que afeta a usabilidade, mas não a segurança do sistema; em ambientes de alta segurança, reduzir o FPIR costuma ser prioridade sobre reduzir o FNIR.",
+      "pegadinha": "O item inverte a prioridade: trata como mais grave o erro que compromete a usabilidade (FNIR), quando o mais crítico para segurança é o FPIR.",
+      "dica": "FPIR = deixa entrar impostor (risco de segurança); FNIR = barra usuário legítimo (risco de usabilidade)."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "inf-0117",
+    "tema": "Limiar de autenticação",
+    "ref": "Cebraspe · PF · Agente e Escrivão · 2025",
+    "enunciado": "O indicador FPIR é diretamente influenciado por um limiar de decisão mal ajustado, o que pode comprometer a segurança de sistemas biométricos ao se aceitarem usuários não autorizados.",
+    "gabarito": "C",
+    "mecanica": "literal",
+    "explicacao": {
+      "porque": "O limiar (threshold) de decisão define o grau de similaridade exigido para considerar uma correspondência biométrica válida.",
+      "fundamento": "Um limiar muito permissivo tende a aumentar o FPIR, elevando a chance de aceitar impostores como usuários legítimos, o que compromete diretamente a segurança do sistema.",
+      "pegadinha": "Não há pegadinha: a relação causal entre limiar permissivo e aumento do FPIR está corretamente descrita.",
+      "dica": "Limiar permissivo demais → mais falsos positivos → mais risco de aceitar impostor."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "inf-0118",
+    "tema": "Full-duplex",
+    "ref": "Cebraspe · PF · Agente e Escrivão · 2025",
+    "enunciado": "No modo de transmissão full-duplex, para que os dados sejam transmitidos simultaneamente em ambos os sentidos, os dispositivos devem estar sincronizados no mesmo clock lógico de rede.",
+    "gabarito": "E",
+    "mecanica": "excecao",
+    "explicacao": {
+      "porque": "Full-duplex significa apenas que a transmissão pode ocorrer simultaneamente nos dois sentidos (envio e recebimento ao mesmo tempo), geralmente por canais ou frequências distintas.",
+      "fundamento": "Essa capacidade não depende de um sincronismo de 'clock lógico de rede' compartilhado entre os dispositivos; essa condição extra não faz parte da definição de duplexação.",
+      "pegadinha": "O item acrescenta um requisito técnico inexistente (clock lógico comum) à definição simples de full-duplex.",
+      "dica": "Full-duplex = envia e recebe ao mesmo tempo; não exige clock de rede compartilhado."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "inf-0119",
+    "tema": "Camadas de rede",
+    "ref": "Cebraspe · PF · Agente e Escrivão · 2025",
+    "enunciado": "A camada de sessão do modelo OSI é a principal responsável pela fragmentação e reconstrução de pacotes IP entre sistemas finais na rede.",
+    "gabarito": "E",
+    "mecanica": "excecao",
+    "explicacao": {
+      "porque": "A fragmentação e remontagem de datagramas IP é uma função associada à camada de rede (camada 3), relacionada ao protocolo IP.",
+      "fundamento": "A camada de sessão (camada 5) é responsável por estabelecer, gerenciar e encerrar o diálogo entre aplicações, não por fragmentar pacotes.",
+      "pegadinha": "O item atribui a uma camada (sessão) uma função que pertence a outra camada (rede), erro clássico de troca de camadas OSI.",
+      "dica": "Fragmentação de pacotes IP = camada de rede; sessão cuida do diálogo entre aplicações."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "inf-0120",
+    "tema": "Modelos de serviço em nuvem",
+    "ref": "Cebraspe · PF · Agente e Escrivão · 2025",
+    "enunciado": "Em serviços de nuvem, a utilização de plataforma como serviço (PaaS) é mais recomendada para empresas que desejem controlar totalmente o hardware e o sistema operacional utilizados.",
+    "gabarito": "E",
+    "mecanica": "excecao",
+    "explicacao": {
+      "porque": "PaaS entrega uma plataforma gerenciada para desenvolvimento e execução de aplicações, na qual o provedor administra a infraestrutura, o sistema operacional e o middleware.",
+      "fundamento": "Quem deseja controle total sobre o hardware virtualizado e o sistema operacional deve optar por IaaS, não por PaaS.",
+      "pegadinha": "O item troca o modelo de serviço adequado ao cenário descrito (controle de SO/hardware pede IaaS, não PaaS).",
+      "dica": "Quer controlar SO e hardware? IaaS. Quer só codar e publicar? PaaS."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "inf-0121",
+    "tema": "Aprendizado supervisionado",
+    "ref": "Cebraspe · PF · Agente e Escrivão · 2025",
+    "enunciado": "Em machine learning supervisionado, o algoritmo aprende, a partir de um conjunto de dados rotulados, a identificar padrões e realizar previsões em novos dados.",
+    "gabarito": "C",
+    "mecanica": "literal",
+    "explicacao": {
+      "porque": "No aprendizado supervisionado, o modelo é treinado com exemplos que já possuem rótulos ou resultados conhecidos (entrada e saída esperada).",
+      "fundamento": "A partir desses exemplos, o algoritmo aprende relações que lhe permitem classificar ou prever resultados para dados novos, não vistos no treinamento.",
+      "pegadinha": "Definição direta e correta, sem armadilhas.",
+      "dica": "Supervisionado = dados rotulados → aprende padrão → prevê em dados novos."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "inf-0122",
+    "tema": "Permissões no Linux",
+    "ref": "Cebraspe · PF · Agente e Escrivão · 2025",
+    "enunciado": "No ambiente Linux, a execução do comando apresentado a seguir atribuirá permissões de leitura, escrita e execução para o proprietário do arquivo policial.pdf, e atribuirá permissões de leitura e execução para grupo e outros usuários. chmod 755 policial.pdf",
+    "gabarito": "C",
+    "mecanica": "literal",
+    "explicacao": {
+      "porque": "Na notação octal do chmod, cada dígito representa a soma de leitura (4), escrita (2) e execução (1).",
+      "fundamento": "O dígito 7 (4+2+1) concede rwx ao proprietário, e cada dígito 5 (4+1) concede r-x (leitura e execução, sem escrita) ao grupo e aos demais usuários — exatamente como descrito no item.",
+      "pegadinha": "Não há erro: basta dominar a conversão octal de permissões Linux.",
+      "dica": "chmod 755 = dono: rwx (7); grupo e outros: r-x (5)."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "inf-0123",
+    "tema": "Infraestrutura como serviço",
+    "ref": "Cebraspe · PF · Agente e Escrivão · 2025",
+    "enunciado": "A infraestrutura como serviço (IaaS) oferece aos usuários recursos computacionais virtuais como servidores, armazenamento e redes, mas o gerenciamento do sistema operacional fica sob responsabilidade do cliente.",
+    "gabarito": "C",
+    "mecanica": "literal",
+    "explicacao": {
+      "porque": "Em IaaS, o provedor entrega a infraestrutura computacional virtualizada (servidores, armazenamento, redes), e cabe ao cliente administrar o sistema operacional, as aplicações e suas configurações.",
+      "fundamento": "Essa divisão de responsabilidades é o que diferencia IaaS de modelos mais gerenciados, como PaaS e SaaS, nos quais o provedor assume mais camadas.",
+      "pegadinha": "Não há pegadinha: a descrição da responsabilidade do cliente sobre o SO em IaaS está correta.",
+      "dica": "IaaS: provedor cuida do hardware virtual; cliente cuida do SO e aplicações."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "inf-0124",
+    "tema": "Função do DNS",
+    "ref": "Cebraspe · PF · Agente e Escrivão · 2025",
+    "enunciado": "O DNS é responsável por garantir a confidencialidade das comunicações entre cliente e servidor por meio de criptografia ponta a ponta embutida no próprio protocolo desde a sua concepção.",
+    "gabarito": "E",
+    "mecanica": "excecao",
+    "explicacao": {
+      "porque": "O DNS, em sua concepção clássica, tem a função de resolver nomes de domínio em endereços IP (e outros registros), sem incorporar originalmente criptografia ponta a ponta para garantir confidencialidade.",
+      "fundamento": "Mecanismos de criptografia para consultas DNS, como DNS sobre TLS (DoT) ou DNS sobre HTTPS (DoH), são extensões posteriores, adicionadas para suprir essa lacuna de segurança.",
+      "pegadinha": "O item atribui ao protocolo original uma característica (cripto nativa) que só surgiu décadas depois, em extensões específicas.",
+      "dica": "DNS clássico não cifra por padrão; DoT/DoH são adições de segurança posteriores."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "inf-0125",
+    "tema": "DNS sobre UDP e TCP",
+    "ref": "Cebraspe · PF · Agente e Escrivão · 2025",
+    "enunciado": "O DNS utiliza o protocolo UDP para a maioria das consultas, mas pode usar o TCP para transferência de zonas e consultas que excedam 512 bytes.",
+    "gabarito": "C",
+    "mecanica": "literal",
+    "explicacao": {
+      "porque": "O DNS tradicionalmente usa UDP para a maior parte de suas consultas, por ser mais leve e rápido.",
+      "fundamento": "Quando a resposta excede o limite clássico de 512 bytes (sem extensões) ou em operações como transferência de zona entre servidores, o protocolo TCP é utilizado, garantindo entrega confiável de mensagens maiores.",
+      "pegadinha": "Não há erro: a descrição do uso combinado de UDP e TCP pelo DNS está correta e é um tema recorrente em provas.",
+      "dica": "DNS: UDP no dia a dia; TCP para zonas e respostas grandes."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "inf-0126",
+    "tema": "Fator de posse",
+    "ref": "Cebraspe · PF · Agente e Escrivão · 2025",
+    "enunciado": "Em autenticação multifator (MFA), hardwares tokens equivalem a dispositivos físicos que geram códigos de autenticação ou permitem autenticação via porta USB em computadores com esse tipo de interface.",
+    "gabarito": "C",
+    "mecanica": "literal",
+    "explicacao": {
+      "porque": "Um hardware token é um dispositivo físico que o usuário possui, podendo gerar códigos temporários de autenticação ou conectar-se via USB para autenticação, representando o fator 'posse'.",
+      "fundamento": "Para caracterizar autenticação multifator de fato, esse fator de posse deve ser combinado com outro fator, como conhecimento (senha) ou característica biométrica.",
+      "pegadinha": "O item descreve corretamente o que é um hardware token, sem erro conceitual.",
+      "dica": "Hardware token = fator de posse; MFA real combina posse + outro fator (senha/biometria)."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "inf-0127",
+    "tema": "Sandbox",
+    "ref": "Cebraspe · PF · Agente e Escrivão · 2025",
+    "enunciado": "A técnica sandboxing, ao executar programas em um ambiente compartilhado para observar seu comportamento, altera o sistema principal.",
+    "gabarito": "E",
+    "mecanica": "excecao",
+    "explicacao": {
+      "porque": "Sandboxing cria um ambiente isolado e controlado, e não compartilhado, para executar código suspeito e observar seu comportamento.",
+      "fundamento": "A finalidade dessa técnica é justamente impedir ou reduzir efeitos sobre o sistema principal, não alterá-lo.",
+      "pegadinha": "O item inverte duas características centrais da técnica: isolado vira 'compartilhado' e 'preserva o sistema' vira 'altera o sistema'.",
+      "dica": "Sandbox = ambiente isolado que protege o sistema real, não o contrário."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "inf-0128",
+    "tema": "Detecção heurística",
+    "ref": "Cebraspe · PF · Agente e Escrivão · 2025",
+    "enunciado": "Detecção heurística é uma técnica de análise do comportamento e da estrutura do código para a identificação de características típicas de vírus, ainda que a assinatura específica não seja conhecida.",
+    "gabarito": "C",
+    "mecanica": "literal",
+    "explicacao": {
+      "porque": "A análise heurística examina padrões de comportamento e estrutura do código em busca de características suspeitas típicas de malware.",
+      "fundamento": "Essa técnica permite detectar ameaças mesmo quando a assinatura específica ainda não está catalogada em bases de antivírus, complementando a detecção por assinatura tradicional.",
+      "pegadinha": "Não há erro: a definição de heurística como análise comportamental/estrutural está correta.",
+      "dica": "Heurística detecta por comportamento/padrão, mesmo sem assinatura conhecida."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "inf-0129",
+    "tema": "Classificação e regressão",
+    "ref": "Cebraspe · PF · Agente e Escrivão · 2025",
+    "enunciado": "Em aprendizado de máquina, as técnicas de classificação e regressão são exemplos de aplicações práticas para a solução de problemas.",
+    "gabarito": "C",
+    "mecanica": "literal",
+    "explicacao": {
+      "porque": "Classificação é a tarefa de atribuir uma categoria (por exemplo, 'spam' ou 'não spam') a uma entrada, enquanto regressão estima um valor numérico contínuo (por exemplo, um preço ou uma previsão de demanda).",
+      "fundamento": "Ambas são aplicações práticas e amplamente usadas do aprendizado de máquina supervisionado para resolver problemas reais a partir de padrões nos dados.",
+      "pegadinha": "Afirmação genérica e correta, sem armadilha.",
+      "dica": "Classificação = categoria; regressão = valor numérico. Ambas são tarefas de ML."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "inf-0130",
+    "tema": "Sobreajuste",
+    "ref": "Cebraspe · PF · Agente e Escrivão · 2025",
+    "enunciado": "Em aprendizado de máquina, não há overfitting.",
+    "gabarito": "E",
+    "mecanica": "excecao",
+    "explicacao": {
+      "porque": "Overfitting (sobreajuste) é um fenômeno real e bem documentado em aprendizado de máquina, no qual o modelo se ajusta excessivamente aos dados de treinamento, incluindo ruídos e particularidades.",
+      "fundamento": "Isso faz o modelo perder capacidade de generalizar para dados novos; técnicas como separação treino/teste e validação cruzada existem justamente para identificar e mitigar esse problema.",
+      "pegadinha": "A afirmação categórica 'não há overfitting' nega um conceito central e amplamente estudado da área.",
+      "dica": "Overfitting existe e é um dos principais problemas combatidos em machine learning."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "inf-0131",
+    "tema": "Redes locais",
+    "ref": "Cebraspe · PF · Agente Administrativo · 2025",
+    "enunciado": "LAN é uma rede de computadores geralmente restrita a um único ambiente físico, como um escritório ou uma escola, permitindo a comunicação entre dispositivos locais.",
+    "gabarito": "C",
+    "mecanica": "literal",
+    "explicacao": {
+      "porque": "LAN (Local Area Network) é uma rede que cobre uma área geograficamente limitada, como um escritório, uma escola ou um prédio, permitindo a comunicação entre dispositivos próximos, por cabo ou sem fio.",
+      "fundamento": "O uso de 'geralmente' no item evita generalizar demais, reconhecendo que a definição é típica, não uma regra absoluta e rígida.",
+      "pegadinha": "Não há erro: a definição de LAN está correta e com a ressalva adequada ('geralmente').",
+      "dica": "LAN = rede de área local e limitada, tipicamente um prédio ou campus."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "inf-0132",
+    "tema": "IP, DNS e endereçamento",
+    "ref": "Cebraspe · PF · Agente Administrativo · 2025",
+    "enunciado": "Em redes de computadores, o endereço IP é definido como o protocolo responsável pela conversão de nomes de domínio em endereços físicos de dispositivos.",
+    "gabarito": "E",
+    "mecanica": "excecao",
+    "explicacao": {
+      "porque": "O endereço IP é um identificador lógico usado na comunicação em redes IP, e não um 'protocolo' de conversão de nomes.",
+      "fundamento": "A função de converter nomes de domínio em endereços IP é do DNS; já a associação entre endereço IP e endereço físico (MAC) da interface de rede local é feita pelo protocolo ARP (no IPv4). O item mistura esses três conceitos distintos.",
+      "pegadinha": "A banca embaralha três elementos diferentes — endereço IP, DNS e ARP/endereço físico — atribuindo ao IP funções que não são dele.",
+      "dica": "IP = endereço lógico; DNS = nome→IP; ARP = IP→MAC (endereço físico)."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "inf-0133",
+    "tema": "Visão de Tarefas",
+    "ref": "Cebraspe · PF · Agente Administrativo · 2025",
+    "enunciado": "No Windows 10, o recurso Visão de Tarefas permite visualizar, em segundo plano, as tarefas que estão sendo executadas pelo Gerenciador de Tarefas.",
+    "gabarito": "E",
+    "mecanica": "excecao",
+    "explicacao": {
+      "porque": "A Visão de Tarefas é um recurso do Windows 10 voltado para alternar entre janelas abertas e áreas de trabalho virtuais, facilitando a organização visual do ambiente de trabalho.",
+      "fundamento": "O Gerenciador de Tarefas é uma ferramenta distinta, focada em exibir e gerenciar processos em execução, consumo de CPU, memória e aplicativos ativos.",
+      "pegadinha": "O item confunde dois recursos do Windows com propósitos diferentes, atribuindo à Visão de Tarefas uma função que pertence ao Gerenciador de Tarefas.",
+      "dica": "Visão de Tarefas = janelas/áreas de trabalho; Gerenciador de Tarefas = processos e desempenho."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "inf-0134",
+    "tema": "Critérios no Excel",
+    "ref": "Cebraspe · PF · Agente Administrativo · 2025",
+    "enunciado": "Ao se utilizar a função SOMASE do Excel 2019, caso haja um critério que inclua símbolos lógicos ou matemáticos, ele deve estar entre aspas duplas.",
+    "gabarito": "C",
+    "mecanica": "literal",
+    "explicacao": {
+      "porque": "Na função SOMASE, um critério que contenha operadores como '>', '<' ou '=' precisa ser escrito como texto, delimitado por aspas duplas, por exemplo \">10\".",
+      "fundamento": "Esse critério em aspas também pode ser combinado com referência de célula via concatenação, mas a regra básica das aspas para operadores está corretamente descrita no item.",
+      "pegadinha": "Não há erro: é uma regra de sintaxe bem conhecida do Excel.",
+      "dica": "Critério com operador em SOMASE/SOMASES sempre vai entre aspas duplas: \">10\"."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "inf-0135",
+    "tema": "Contagem condicional",
+    "ref": "Cebraspe · PF · Agente Administrativo · 2025",
+    "enunciado": "Considere que, em uma planilha do Excel 2019, nas células de A2 até A200 da coluna A, estejam registrados diferentes tipos de crimes, nomeados como furto, roubo, homicídio etc., e, nas células de B2 até B200 da coluna B, as datas de ocorrências desses crimes. Nessa situação, para contar quantas vezes o crime de furto aparece registrado nessa planilha, é correto utilizar a fórmula =CONT.SE(A2:A200;\"furto\").",
+    "gabarito": "C",
+    "mecanica": "literal",
+    "explicacao": {
+      "porque": "A função CONT.SE(intervalo;critério) conta quantas células de um intervalo atendem a um critério específico.",
+      "fundamento": "Aplicada a A2:A200 com o critério \"furto\", ela conta corretamente as ocorrências desse valor na coluna A, sem que a coluna B (datas) interfira no resultado, já que não faz parte do intervalo analisado.",
+      "pegadinha": "Não há pegadinha: a fórmula e o intervalo usados estão corretos para o objetivo descrito.",
+      "dica": "CONT.SE(intervalo;\"critério\") conta ocorrências de um valor específico em uma única coluna."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "inf-0136",
+    "tema": "Computação em nuvem",
+    "ref": "Cebraspe · PF · Agente Administrativo · 2025",
+    "enunciado": "No armazenamento de dados em nuvem, a escalabilidade de recursos pode ser automática, conforme a demanda.",
+    "gabarito": "C",
+    "mecanica": "literal",
+    "explicacao": {
+      "porque": "Serviços de nuvem frequentemente oferecem escalabilidade automática (autoscaling), ajustando recursos de armazenamento e processamento de acordo com a demanda em tempo real.",
+      "fundamento": "O uso da palavra 'pode' no item é importante: reconhece essa possibilidade sem afirmar que toda solução em nuvem oferece escalabilidade ilimitada ou totalmente automática em qualquer configuração.",
+      "pegadinha": "Não há erro: a afirmação é cautelosa e compatível com a definição de elasticidade da computação em nuvem (NIST SP 800-145).",
+      "dica": "Nuvem pode escalar automaticamente conforme a demanda — é a característica de 'elasticidade rápida'."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "inf-0137",
+    "tema": "Exibição de arquivos",
+    "ref": "Cebraspe · PF · Agente Administrativo · 2025",
+    "enunciado": "No Explorador de Arquivos do Windows 10, é possível, depois de selecionadas as opções correspondentes, exibir arquivos ocultos e extensões de nomes de arquivos.",
+    "gabarito": "C",
+    "mecanica": "literal",
+    "explicacao": {
+      "porque": "O Explorador de Arquivos do Windows 10 possui opções específicas, nas configurações de exibição, para mostrar itens ocultos e para mostrar as extensões dos nomes de arquivos.",
+      "fundamento": "Ativar essas opções apenas muda a forma como os arquivos são exibidos ao usuário, sem alterar o atributo real de 'oculto' do arquivo em si.",
+      "pegadinha": "Não há erro: a descrição da funcionalidade do Explorador de Arquivos está correta.",
+      "dica": "Explorador de Arquivos permite exibir ocultos e extensões via opções de exibição/pasta."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "inf-0138",
+    "tema": "Nuvem pública",
+    "ref": "Cebraspe · PF · Agente Administrativo · 2025",
+    "enunciado": "O armazenamento de dados em nuvem pública garante total controle físico dos dados pelo usuário, o que melhora a segurança da informação.",
+    "gabarito": "E",
+    "mecanica": "excecao",
+    "explicacao": {
+      "porque": "Em nuvem pública, a infraestrutura física (servidores, discos, data centers) é administrada pelo provedor do serviço, não pelo usuário/cliente.",
+      "fundamento": "O cliente mantém responsabilidades sobre a configuração de seus dados e controles de acesso, mas não possui controle físico total sobre os equipamentos, como descreve o modelo de responsabilidade compartilhada.",
+      "pegadinha": "O item afirma 'total controle físico' pelo usuário, o que contraria a própria natureza terceirizada da nuvem pública.",
+      "dica": "Nuvem pública: provedor controla a infraestrutura física; cliente não tem controle físico total."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "inf-0139",
+    "tema": "Segurança e malware",
+    "ref": "Cebraspe · PF · Agente Administrativo · 2025",
+    "enunciado": "Rootkit é um conjunto de ferramentas que permite ao atacante ocultar a presença de outros malwares, contudo sua principal fragilidade é a facilidade de ser detectado.",
+    "gabarito": "E",
+    "mecanica": "excecao",
+    "explicacao": {
+      "porque": "A primeira parte do item está correta: rootkits são conjuntos de ferramentas usados para ocultar a presença de um invasor ou de outros programas maliciosos em um sistema comprometido.",
+      "fundamento": "O erro está na segunda parte: rootkits são projetados justamente para dificultar a detecção, muitas vezes alterando componentes do próprio sistema operacional para se esconder, e não para serem facilmente detectados.",
+      "pegadinha": "O item descreve corretamente a função do rootkit, mas inventa uma 'fragilidade' que contradiz sua própria finalidade.",
+      "dica": "Rootkit existe para se esconder bem, não para ser fácil de detectar."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "inf-0140",
+    "tema": "Vetor de infecção",
+    "ref": "Cebraspe · PF · Agente Administrativo · 2025",
+    "enunciado": "Ransomware é um tipo de malware que não pode ser propagado por phishing, mas bloqueia o acesso ao sistema ou criptografa os arquivos da vítima, sendo exigido um pagamento de resgate para que o acesso seja restaurado.",
+    "gabarito": "E",
+    "mecanica": "excecao",
+    "explicacao": {
+      "porque": "A descrição do comportamento do ransomware (bloquear o acesso ou criptografar arquivos e exigir resgate) está correta.",
+      "fundamento": "O erro está em afirmar que ele 'não pode ser propagado por phishing': mensagens de phishing, com anexos ou links maliciosos, são justamente um dos vetores mais comuns de infecção por ransomware.",
+      "pegadinha": "O item nega uma das formas mais usuais de propagação desse malware, criando uma exclusão falsa.",
+      "dica": "Phishing é um dos principais vetores de propagação de ransomware, não uma exceção a ele."
+    },
+    "lote": 900,
+    "origem": "banca"
   }
 ]

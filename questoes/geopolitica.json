@@ -7342,5 +7342,293 @@
     },
     "lote": 1,
     "origem": "banca"
+  },
+  {
+    "id": "geo-0460",
+    "tema": "Índice de Desenvolvimento Humano (IDH)",
+    "ref": "Cebraspe · Instituto Rio Branco · Diplomata · 2026",
+    "enunciado": "O índice de desenvolvimento humano (IDH) é utilizado como referência para medir o desempenho dos países em termos de melhorias da qualidade de vida das pessoas e avalia quatro dimensões básicas: saúde, educação, moradia e renda.",
+    "gabarito": "E",
+    "mecanica": "conceito",
+    "explicacao": {
+      "porque": "O IDH não tem quatro dimensões básicas, e sim três.",
+      "fundamento": "A metodologia do PNUD combina três dimensões: uma vida longa e saudável (longevidade), acesso ao conhecimento (educação) e um padrão de vida digno (renda). Moradia não entra como quarta dimensão do índice.",
+      "pegadinha": "A banca acrescenta 'moradia' à lista para parecer plausível, já que habitação é um tema relevante de qualidade de vida, mas não é componente do cálculo do IDH.",
+      "dica": "Memorize o trio fixo do IDH: longevidade + educação + renda. Qualquer quarta dimensão incluída na lista torna o item errado."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "geo-0461",
+    "tema": "Migrações internas no Brasil",
+    "ref": "Cebraspe · Instituto Rio Branco · Diplomata · 2026",
+    "enunciado": "Na segunda metade do século XX, São Paulo foi um dos principais destinos dos movimentos migratórios no Brasil, principalmente de pessoas advindas da região Nordeste, tendo, todavia, a partir das primeiras décadas do século XXI, passado por um processo de perdas migratórias.",
+    "gabarito": "C",
+    "mecanica": "literal",
+    "explicacao": {
+      "porque": "A afirmação está correta: São Paulo atraiu grandes contingentes nordestinos durante sua industrialização e, mais recentemente, passou a ter saldo migratório negativo.",
+      "fundamento": "Dados de censos recentes mostram que o estado de São Paulo tem registrado perdas líquidas em seu saldo migratório interno, com movimentos de retorno para outras regiões.",
+      "pegadinha": "Perder saldo migratório não significa deixar de receber migrantes; é apenas uma mudança no balanço entre quem entra e quem sai.",
+      "dica": "Separe sempre 'fluxo de entrada' de 'saldo migratório líquido' ao interpretar dados de migração interna."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "geo-0462",
+    "tema": "BRICS e geopolítica",
+    "ref": "Cebraspe · Instituto Rio Branco · Diplomata · 2026",
+    "enunciado": "O BRICS, bloco econômico inicialmente formado por Brasil, Rússia, Índia, China e África do Sul, passou por uma ampliação de cooperação nos últimos anos, tendo incorporado países como Arábia Saudita, Argentina, Egito, Etiópia, Emirados Árabes Unidos, Irã e Indonésia.",
+    "gabarito": "E",
+    "mecanica": "pegadinha",
+    "explicacao": {
+      "porque": "A Argentina não chegou a ingressar efetivamente no bloco, embora tenha recebido convite em determinado momento.",
+      "fundamento": "O governo argentino que assumiu após o convite optou por não formalizar a adesão, diferentemente dos demais países citados, que avançaram no processo de incorporação.",
+      "pegadinha": "Inserir um único nome que não se efetivou dentro de uma lista majoritariamente correta é uma tática clássica para induzir o candidato a marcar certo sem conferir item por item.",
+      "dica": "Em listas de países ou itens, um único elemento errado já torna toda a assertiva errada — confira nome por nome."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "geo-0463",
+    "tema": "Geografia crítica e globalização (Milton Santos)",
+    "ref": "Cebraspe · Instituto Rio Branco · Diplomata · 2026",
+    "enunciado": "Milton Santos apresentava a globalização como fábula, como perversidade e, ao mesmo tempo, como possibilidade de ser \"uma outra globalização\": um mundo integrado, com distâncias encurtadas, pessoas informadas e com poder de consumo ― uma aldeia global.",
+    "gabarito": "E",
+    "mecanica": "conceito",
+    "explicacao": {
+      "porque": "A descrição de mundo plenamente integrado, com distâncias encurtadas e consumidores bem informados corresponde à globalização como fábula, não à proposta de 'uma outra globalização'.",
+      "fundamento": "Milton Santos descreve três leituras da globalização: a fábula (visão idealizada de aldeia global), a perversidade (efeitos concretos de exclusão e competição) e 'uma outra globalização', que seria uma alternativa voltada a necessidades humanas, não ao consumo.",
+      "pegadinha": "O item transfere a imagem idealizada e consumista (própria da fábula) para o conceito de alternativa emancipatória do autor, invertendo o sentido da crítica.",
+      "dica": "Associe: 'aldeia global perfeita e consumista' = fábula; 'outra globalização' = alternativa centrada em necessidades humanas, não em consumo."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "geo-0464",
+    "tema": "Geografia agrária e capital no campo",
+    "ref": "Cebraspe · Instituto Rio Branco · Diplomata · 2026",
+    "enunciado": "A agricultura sob o capitalismo mundializado articula, em especial, dois processos monopolistas: territorialização de monopólios e monopolização do território.",
+    "gabarito": "C",
+    "mecanica": "conceito",
+    "explicacao": {
+      "porque": "A afirmação está correta e descreve dois processos centrais da geografia agrária crítica.",
+      "fundamento": "Na territorialização do monopólio, o capital controla diretamente a terra e a produção; na monopolização do território, o capital controla fluxos, crédito, insumos e comercialização sem necessariamente possuir a terra.",
+      "pegadinha": "Nenhuma; trata-se de item afirmativo direto, sem termos restritivos problemáticos.",
+      "dica": "Diferencie: territorialização = controle direto da terra; monopolização = controle dos fluxos em torno dela (crédito, insumos, comercialização)."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "geo-0465",
+    "tema": "Estrutura fundiária e Censo Agropecuário",
+    "ref": "Cebraspe · Instituto Rio Branco · Diplomata · 2026",
+    "enunciado": "Segundo o Censo Agropecuário de 2017, a agricultura familiar ocupava cerca de 23% do total da área dedicada a atividades agropecuárias no Brasil, e a maior parte dos produtores estavam na condição de proprietários das terras.",
+    "gabarito": "C",
+    "mecanica": "literal",
+    "explicacao": {
+      "porque": "O percentual citado está correto quando referido à área ocupada, que é o recorte usado na assertiva.",
+      "fundamento": "Pelo Censo Agropecuário de 2017 do IBGE, a agricultura familiar correspondia a cerca de 77% dos estabelecimentos rurais, mas ocupava apenas cerca de 23% da área total.",
+      "pegadinha": "A principal armadilha nesse tema é confundir o percentual de área (23%) com o percentual de estabelecimentos (77%); aqui a questão usa o recorte correto.",
+      "dica": "Decore os dois números do Censo 2017: 77% dos estabelecimentos x 23% da área, e sempre identifique a qual dos dois a questão se refere."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "geo-0466",
+    "tema": "Lei de Terras de 1850",
+    "ref": "Cebraspe · Instituto Rio Branco · Diplomata · 2026",
+    "enunciado": "A Lei n.º 601, de 1850, popularmente conhecida como Lei de Terras, regulou que a aquisição de terras devolutas no Império deveria ser realizada mediante compra, instituindo o acesso privado à terra no Brasil.",
+    "gabarito": "C",
+    "mecanica": "literal",
+    "explicacao": {
+      "porque": "A afirmação é historicamente correta.",
+      "fundamento": "A Lei de Terras de 1850 substituiu o acesso à terra por simples ocupação pela exigência de compra, formalizando o acesso privado e mercantilizado à propriedade fundiária no país.",
+      "pegadinha": "Nenhuma; é uma afirmativa histórica direta, sem termos absolutos problemáticos.",
+      "dica": "Associe sempre a Lei de Terras de 1850 ao início da mercantilização da terra e ao fim do acesso livre por ocupação no Brasil Império."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "geo-0467",
+    "tema": "Campesinato e território",
+    "ref": "Cebraspe · Instituto Rio Branco · Diplomata · 2026",
+    "enunciado": "A formação do campesinato ocorre pela reprodução ampliada das contradições do capitalismo, especialmente a luta de classes, e pela política camponesa de construção de sua existência, em que possuir território possibilita a reprodução da vida.",
+    "gabarito": "C",
+    "mecanica": "conceito",
+    "explicacao": {
+      "porque": "A afirmação está alinhada à leitura da geografia agrária crítica sobre a permanência do campesinato.",
+      "fundamento": "A existência camponesa se renova a partir das contradições do capitalismo e da luta pela terra, sendo o território uma condição para o trabalho, a vida comunitária e a reprodução social, e não apenas espaço físico de produção.",
+      "pegadinha": "Nenhuma; item afirmativo direto.",
+      "dica": "Lembre que, para essa corrente teórica, território camponês é condição de vida e de trabalho, não só superfície produtiva."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "geo-0468",
+    "tema": "Zoneamento ambiental",
+    "ref": "Cebraspe · Instituto Rio Branco · Diplomata · 2026",
+    "enunciado": "O zoneamento ambiental é um instrumento de gestão ambiental que deve ser realizado pelos municípios apenas nas zonas urbanas, onde se encontram unidades de conservação e áreas de proteção ambiental.",
+    "gabarito": "E",
+    "mecanica": "excecao",
+    "explicacao": {
+      "porque": "O zoneamento ambiental não é restrito às zonas urbanas nem é atribuição exclusiva dos municípios.",
+      "fundamento": "O instrumento pode orientar o uso de áreas urbanas e rurais, sendo aplicado em diferentes escalas de governo (federal, estadual e municipal), conforme a legislação ambiental.",
+      "pegadinha": "O item restringe um instrumento amplo a um recorte espacial (só urbano) e administrativo (só municipal) que não corresponde à realidade legal.",
+      "dica": "Desconfie de termos como 'apenas' e 'exclusivamente' quando a questão trata de competências e instrumentos ambientais."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "geo-0469",
+    "tema": "SISNAMA",
+    "ref": "Cebraspe · Instituto Rio Branco · Diplomata · 2026",
+    "enunciado": "Os órgãos e entidades da União, dos estados, do Distrito Federal, dos territórios e dos municípios, bem como as fundações instituídas pelo poder público, responsáveis pela proteção e melhoria da qualidade ambiental, constituem o Sistema Nacional do Meio Ambiente (SISNAMA).",
+    "gabarito": "C",
+    "mecanica": "literal",
+    "explicacao": {
+      "porque": "A definição apresentada corresponde à composição legal do SISNAMA.",
+      "fundamento": "O SISNAMA reúne órgãos e entidades de todos os entes federativos responsáveis pela proteção e melhoria da qualidade ambiental, combinando coordenação nacional com atuação estadual e municipal.",
+      "pegadinha": "Nenhuma; item afirmativo direto e completo.",
+      "dica": "SISNAMA é um sistema que integra todos os níveis federativos, não um único órgão ou uma gestão centralizada."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "geo-0470",
+    "tema": "Gestão de recursos hídricos",
+    "ref": "Cebraspe · Instituto Rio Branco · Diplomata · 2026",
+    "enunciado": "Há temas na política e na gestão ambiental no Brasil que, por seus aspectos multiescalares e complexidade territorial, são de responsabilidade exclusiva da União, como a gestão de bacias hidrográficas e a gestão e a proteção de recursos hídricos.",
+    "gabarito": "E",
+    "mecanica": "excecao",
+    "explicacao": {
+      "porque": "A gestão de recursos hídricos não é responsabilidade exclusiva da União.",
+      "fundamento": "A titularidade das águas é dividida constitucionalmente entre União e estados, e a gestão é descentralizada, envolvendo poder público, usuários e comunidades, já que as bacias hidrográficas ultrapassam limites administrativos.",
+      "pegadinha": "O item usa a palavra 'exclusiva' para um tema que, na prática, é compartilhado entre entes federativos.",
+      "dica": "Sempre que a questão atribuir 'exclusividade' a um único ente federativo em tema ambiental, desconfie da afirmação."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "geo-0471",
+    "tema": "Justiça climática",
+    "ref": "Cebraspe · Instituto Rio Branco · Diplomata · 2026",
+    "enunciado": "O Brasil carece de instrumentos e políticas relacionadas à justiça climática, tema que emerge da crise socioambiental contemporânea apenas de modo secundário.",
+    "gabarito": "E",
+    "mecanica": "excecao",
+    "explicacao": {
+      "porque": "O Brasil possui instrumentos de política climática, de modo que não há carência nem tratamento apenas secundário do tema.",
+      "fundamento": "Existem leis nacionais voltadas à política climática e à adaptação a vulnerabilidades socioambientais, ainda que sua efetividade possa ser debatida.",
+      "pegadinha": "O item nega a existência de algo que de fato existe, mesmo que sua aplicação prática seja questionável.",
+      "dica": "Existência de instrumento legal é diferente de eficácia; a questão cobra a existência, que é um fato objetivo."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "geo-0472",
+    "tema": "Escalas da política ambiental",
+    "ref": "Cebraspe · Instituto Rio Branco · Diplomata · 2026",
+    "enunciado": "A política e a gestão ambiental no Brasil são temas da agenda pautada somente no interesse nacional, sendo os órgãos ambientais na escala da União, estados e municípios responsáveis pela gestão, pelo planejamento e pelo financiamento de políticas ambientais.",
+    "gabarito": "E",
+    "mecanica": "excecao",
+    "explicacao": {
+      "porque": "A política ambiental brasileira não se pauta somente pelo interesse nacional.",
+      "fundamento": "O Brasil participa de tratados e compromissos internacionais sobre clima e biodiversidade, que também orientam sua política ambiental interna, ao lado da atuação federativa doméstica.",
+      "pegadinha": "A palavra 'somente' torna a afirmativa restritiva demais, ignorando a dimensão internacional da política ambiental.",
+      "dica": "Termos absolutos como 'somente', 'apenas' e 'exclusivamente' costumam sinalizar erro em questões sobre competências ambientais."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "geo-0473",
+    "tema": "Governança ambiental",
+    "ref": "Cebraspe · Instituto Rio Branco · Diplomata · 2026",
+    "enunciado": "A governança ambiental envolve os processos, as regras e as instituições, formais ou informais, presentes na política e gestão ambiental no Brasil, marcada por disputas de poder e conflitos na gestão de recursos naturais.",
+    "gabarito": "C",
+    "mecanica": "conceito",
+    "explicacao": {
+      "porque": "A definição apresentada está correta e condiz com o conceito amplo de governança ambiental.",
+      "fundamento": "Governança abrange regras, instituições e formas de participação e decisão, envolvendo diferentes atores que disputam usos e benefícios dos recursos naturais.",
+      "pegadinha": "Nenhuma; item afirmativo direto.",
+      "dica": "Governança ambiental não é só gestão estatal: inclui processos de poder, participação social e conflitos de interesse."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "geo-0474",
+    "tema": "Fronteiras e Estado-nação",
+    "ref": "Cebraspe · Instituto Rio Branco · Diplomata · 2026",
+    "enunciado": "A fronteira é parte de um organismo maior, o Estado, sendo o limite do território nacional; é um espaço de controle e de trocas, que variam em virtude do relacionamento estabelecido com os Estados vizinhos.",
+    "gabarito": "C",
+    "mecanica": "conceito",
+    "explicacao": {
+      "porque": "A definição está correta: a fronteira combina função de delimitação de soberania com função de interação.",
+      "fundamento": "A intensidade do controle e das trocas na fronteira depende das relações diplomáticas e econômicas entre os países vizinhos e das dinâmicas locais.",
+      "pegadinha": "Nenhuma; item afirmativo direto.",
+      "dica": "Fronteira = linha de soberania e fiscalização + espaço vivido de interação; nunca é apenas uma linha estática."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "geo-0475",
+    "tema": "Permeabilidade das fronteiras",
+    "ref": "Cebraspe · Instituto Rio Branco · Diplomata · 2026",
+    "enunciado": "A fronteira é um elemento espacial delimitado pela política entre Estados nacionais, onde há total controle sobre a entrada e saída capital e controle quase total de pessoas e mercadorias.",
+    "gabarito": "E",
+    "mecanica": "excecao",
+    "explicacao": {
+      "porque": "Não existe controle total sobre capitais e controle quase total sobre pessoas e mercadorias nas fronteiras.",
+      "fundamento": "Fluxos formais e informais, redes de circulação e diferentes capacidades de fiscalização tornam as fronteiras seletivamente permeáveis, não hermeticamente controladas.",
+      "pegadinha": "Os termos absolutos ('total', 'quase total') não correspondem à realidade dos fluxos transfronteiriços, sempre parcialmente permeáveis.",
+      "dica": "Fronteiras são seletivamente permeáveis; nenhuma fronteira tem controle total sobre capitais, pessoas ou mercadorias."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "geo-0476",
+    "tema": "Metropolização no Brasil",
+    "ref": "Cebraspe · Instituto Rio Branco · Diplomata · 2026",
+    "enunciado": "A metropolização das cidades brasileiras é em grande parte marcada por expansão da mancha urbana sobre áreas rurais e municípios menores de maneira desordenada, com segregação socioespacial e conurbação entre cidades.",
+    "gabarito": "C",
+    "mecanica": "conceito",
+    "explicacao": {
+      "porque": "A descrição está correta e reflete o padrão observado na metropolização brasileira.",
+      "fundamento": "A expansão urbana costuma ultrapassar limites municipais, incorporar áreas rurais e formar conurbações, acompanhada de desigualdade de acesso a infraestrutura e segregação socioespacial.",
+      "pegadinha": "Nenhuma; item afirmativo direto.",
+      "dica": "Associe metropolização brasileira a três elementos: expansão desordenada, segregação socioespacial e conurbação."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "geo-0477",
+    "tema": "Metrópole e região metropolitana",
+    "ref": "Cebraspe · Instituto Rio Branco · Diplomata · 2026",
+    "enunciado": "Metrópole difere de região metropolitana, sendo a região metropolitana instituída por legislação estadual com a finalidade de promover a organização, o planejamento e a execução de políticas públicas de interesse comum e podendo ocorrer em aglomerações urbanas com menor porte demográfico do que as metrópoles.",
+    "gabarito": "C",
+    "mecanica": "conceito",
+    "explicacao": {
+      "porque": "A distinção apresentada entre os dois conceitos está correta.",
+      "fundamento": "Metrópole é uma categoria da rede urbana ligada à centralidade e influência da cidade; região metropolitana é uma unidade jurídica criada por lei complementar estadual para funções públicas de interesse comum, podendo abranger cidades sem centralidade metropolitana.",
+      "pegadinha": "Nenhuma; item afirmativo direto.",
+      "dica": "A criação jurídica de uma região metropolitana não garante, por si só, que a cidade seja de fato uma metrópole na classificação geográfica."
+    },
+    "lote": 900,
+    "origem": "banca"
   }
 ]

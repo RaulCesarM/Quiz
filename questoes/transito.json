@@ -71934,5 +71934,469 @@
     },
     "lote": 1,
     "origem": "banca"
+  },
+  {
+    "id": "tra-4497",
+    "tema": "Fiscalização e infrações",
+    "ref": "Cebraspe · Cachoeiro de Itapemirim · Fiscal de Transportes · 2024",
+    "enunciado": "A retenção de veículo de transporte coletivo de passageiros, quando cabível, deve ser obrigatoriamente executada pelo agente de trânsito, haja vista o risco oferecido à vida e à integridade física das pessoas.",
+    "gabarito": "E",
+    "mecanica": "excecao",
+    "explicacao": {
+      "porque": "O CTB não impõe retenção imediata e automática do veículo coletivo com passageiros a bordo; o agente tem margem para avaliar as condições de segurança antes de agir.",
+      "fundamento": "CTB, art. 270, § 5º: havendo passageiros, o agente pode deixar de reter de imediato o veículo, desde que haja segurança para a circulação até a solução da irregularidade.",
+      "pegadinha": "A banca usa a palavra 'obrigatoriamente' para transformar uma faculdade do agente em dever absoluto, o que contraria o texto legal.",
+      "dica": "Sempre que o item usar 'obrigatoriamente' ou 'sem exceção' para descrever atuação de agente de trânsito, desconfie: o CTB costuma abrir espaço para juízo de conveniência e segurança."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "tra-4498",
+    "tema": "Transporte de passageiros",
+    "ref": "Cebraspe · Cachoeiro de Itapemirim · Fiscal de Transportes · 2024",
+    "enunciado": "Onde não houver linha regular de ônibus, a autoridade com circunscrição sobre a via poderá autorizar o transporte de passageiros em veículo de carga, desde que observadas as condições de segurança.",
+    "gabarito": "C",
+    "mecanica": "literal",
+    "explicacao": {
+      "porque": "O CTB admite essa autorização excepcional, atribuída à autoridade com circunscrição sobre a via, justamente para suprir a ausência de transporte coletivo regular.",
+      "fundamento": "CTB, art. 108: autorização condicionada à inexistência de linha regular de ônibus e ao atendimento das condições de segurança.",
+      "pegadinha": "O item pode ser invertido para sugerir autorização geral e irrestrita; aqui ele preserva corretamente a excepcionalidade e a exigência de segurança.",
+      "dica": "Transporte de pessoas em veículo de carga é sempre exceção: exige ausência de linha regular e autorização específica da autoridade competente."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "tra-4499",
+    "tema": "Competências do SNT",
+    "ref": "Cebraspe · Cachoeiro de Itapemirim · Fiscal de Transportes · 2024",
+    "enunciado": "Compete ao órgão ou à entidade executiva de trânsito dos municípios, no âmbito de sua circunscrição, conceder autorização para condutores de veículos de propulsão humana e tração animal, bem como registrar e licenciar esses veículos.",
+    "gabarito": "C",
+    "mecanica": "literal",
+    "explicacao": {
+      "porque": "O CTB atribui ao órgão municipal competência cumulativa de registro, licenciamento e autorização de condução para esses veículos não motorizados.",
+      "fundamento": "CTB, art. 24, XVII e XVIII (competências municipais) e art. 129 (sujeição ao registro e licenciamento municipal).",
+      "pegadinha": "A banca pode tentar deslocar essa competência para o órgão estadual; o item mantém corretamente a competência municipal.",
+      "dica": "Veículo de propulsão humana ou tração animal: pense sempre em competência do município, não do DETRAN estadual."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "tra-4500",
+    "tema": "Competências do SNT",
+    "ref": "Cebraspe · Cachoeiro de Itapemirim · Fiscal de Transportes · 2024",
+    "enunciado": "A autorização do órgão competente dos estados para a circulação de motofrete depende do cumprimento de alguns requisitos, o que não impede os municípios de, no âmbito de sua circunscrição, estabelecerem outras exigências para esse tipo de atividade.",
+    "gabarito": "C",
+    "mecanica": "conceito",
+    "explicacao": {
+      "porque": "A disciplina federal/estadual do motofrete não esgota a matéria; o município conserva competência para fixar exigências complementares em sua circunscrição.",
+      "fundamento": "CTB, arts. 139-A e 139-B, que tratam dos requisitos para o serviço remunerado de transporte de passageiros em motocicleta (mototáxi) e de cargas (motofrete).",
+      "pegadinha": "O item poderia induzir à ideia de que a exigência estadual é exclusiva e exaustiva; na verdade, coexistem competências em níveis diferentes.",
+      "dica": "Em temas de competência, lembre que a regra federal fixa o piso; estados e municípios podem complementar, nunca reduzir, as exigências de segurança."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "tra-4501",
+    "tema": "RNPC",
+    "ref": "Cebraspe · Cachoeiro de Itapemirim · Fiscal de Transportes · 2024",
+    "enunciado": "Após a criação do Registro Nacional Positivo de Condutores, foram automaticamente inseridos nesse registro os nomes dos condutores brasileiros que, nos últimos 12 meses, não tenham cometido infração de trânsito sujeita a pontuação.",
+    "gabarito": "E",
+    "mecanica": "pegadinha",
+    "explicacao": {
+      "porque": "O ingresso no RNPC não é automático: embora a ausência de infrações pontuadas no período seja condição, a inclusão depende de manifestação de vontade do próprio condutor.",
+      "fundamento": "CTB, art. 268-A, § 2º: a inclusão no cadastro exige autorização prévia e expressa do condutor.",
+      "pegadinha": "A banca junta um requisito verdadeiro (ausência de pontuação) com uma consequência falsa (inclusão automática), tornando o item errado apesar de parecer coerente.",
+      "dica": "Sempre que o item falar em inclusão 'automática' em cadastros que envolvam dados pessoais do condutor, desconfie: normalmente a lei exige consentimento ou requerimento."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "tra-4502",
+    "tema": "Transporte escolar",
+    "ref": "Cebraspe · Cachoeiro de Itapemirim · Fiscal de Transportes · 2024",
+    "enunciado": "A circulação de veículos especialmente destinados à condução coletiva de escolares depende de autorização emitida pelo órgão ou pela entidade executiva de trânsito do município, no âmbito de sua circunscrição.",
+    "gabarito": "E",
+    "mecanica": "excecao",
+    "explicacao": {
+      "porque": "A autorização para esse tipo de veículo não é municipal, e sim estadual (ou distrital), ainda que o município possa complementar exigências.",
+      "fundamento": "CTB, art. 136 (requisitos do veículo) combinado com o art. 139 (autorização pelo órgão executivo de trânsito dos estados ou do Distrito Federal).",
+      "pegadinha": "O item troca a esfera competente (estadual/distrital) pela municipal, erro comum quando o candidato generaliza toda autorização de trânsito como municipal.",
+      "dica": "Transporte escolar: autorização de circulação é estadual/distrital (art. 139); o município só pode acrescentar exigências locais, não substituir a autoridade emissora."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "tra-4503",
+    "tema": "Transporte escolar",
+    "ref": "Cebraspe · Cachoeiro de Itapemirim · Fiscal de Transportes · 2024",
+    "enunciado": "Nos veículos especialmente destinados à condução coletiva de escolares, é facultativo o uso de equipamento registrador instantâneo inalterável de velocidade e tempo.",
+    "gabarito": "E",
+    "mecanica": "pegadinha",
+    "explicacao": {
+      "porque": "Esse equipamento (cronotacógrafo) é requisito obrigatório para o veículo escolar, não uma opção do proprietário.",
+      "fundamento": "CTB, art. 136, IV, que lista o equipamento registrador instantâneo inalterável de velocidade e tempo entre as exigências para o veículo escolar.",
+      "pegadinha": "A troca de 'obrigatório' por 'facultativo' é o padrão clássico de inversão de requisito legal.",
+      "dica": "Decore os requisitos do art. 136 como lista fechada e obrigatória: cinto em todos os assentos, cronotacógrafo, pintura e equipamento de segurança."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "tra-4504",
+    "tema": "Competências do SNT",
+    "ref": "Cebraspe · Cachoeiro de Itapemirim · Fiscal de Transportes · 2024",
+    "enunciado": "A implantação e a operação do sistema de estacionamento rotativo pago nas vias competem aos municípios, no âmbito de suas circunscrições.",
+    "gabarito": "C",
+    "mecanica": "literal",
+    "explicacao": {
+      "porque": "O CTB inclui expressamente essa atribuição entre as competências dos órgãos municipais de trânsito.",
+      "fundamento": "CTB, art. 24, X.",
+      "pegadinha": "A banca poderia deslocar a competência para o órgão estadual; aqui o item preserva corretamente a competência municipal.",
+      "dica": "'Zona azul'/estacionamento rotativo pago: competência típica municipal, junto com sinalização local e fiscalização de estacionamento."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "tra-4505",
+    "tema": "Transporte escolar",
+    "ref": "Cebraspe · Cachoeiro de Itapemirim · Fiscal de Transportes · 2024",
+    "enunciado": "O condutor de veículo destinado à condução de escolares deverá, entre outros requisitos, ser habilitado na categoria D e não poderá ter cometido mais de uma infração gravíssima nos últimos 12 meses.",
+    "gabarito": "C",
+    "mecanica": "literal",
+    "explicacao": {
+      "porque": "Esses dois requisitos (categoria D e limite de uma infração gravíssima no período) constam expressamente entre as exigências cumulativas para o condutor escolar.",
+      "fundamento": "CTB, art. 138, incisos II e IV.",
+      "pegadinha": "A banca pode trocar a categoria exigida (ex.: B ou C) ou o número de infrações admitido; aqui os dados conferem com a lei.",
+      "dica": "Condutor escolar: habilitação categoria D + curso especializado + idade mínima + no máximo uma gravíssima em 12 meses — requisitos cumulativos do art. 138."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "tra-4506",
+    "tema": "Velocidade e classificação de vias",
+    "ref": "Cebraspe · Cachoeiro de Itapemirim · Engenheiro de Trânsito · 2024",
+    "enunciado": "De acordo com o CTB, as vias urbanas destinadas a coletar e distribuir o trânsito em que haja necessidade de entrar ou sair das vias de trânsito rápido ou arteriais, possibilitando o trânsito dentro das regiões da cidade, são chamadas vias coletoras, devendo ser considerada nessas vias, onde não existir sinalização regulamentadora, a velocidade máxima de 60 km/h.",
+    "gabarito": "E",
+    "mecanica": "literal",
+    "explicacao": {
+      "porque": "A definição de via coletora está correta, mas o limite de velocidade padrão sem sinalização regulamentadora para essa classe de via é 40 km/h, não 60 km/h.",
+      "fundamento": "CTB, art. 61, § 1º, I, e Anexo I (velocidades regulamentares por classificação de via: via de trânsito rápido 80, arterial 60, coletora 40, local 30, sem sinalização).",
+      "pegadinha": "A banca mistura corretamente o conceito de via coletora com o limite de velocidade de via arterial (60 km/h), que pertence a outra classe.",
+      "dica": "Memorize a escala decrescente de 10 em 10: trânsito rápido 80, arterial 60, coletora 40, local 30 km/h, sem sinalização regulamentadora."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "tra-4507",
+    "tema": "Sinalização",
+    "ref": "Cebraspe · Cachoeiro de Itapemirim · Engenheiro de Trânsito · 2024",
+    "enunciado": "Visando à redução da velocidade, podem ser planejadas alterações nas características do pavimento de vias, bem como a instalação, transversalmente às vias, de dispositivos auxiliares, como tachões.",
+    "gabarito": "E",
+    "mecanica": "excecao",
+    "explicacao": {
+      "porque": "Tachas e tachões têm função de sinalização e canalização de fluxo, não de redutor físico de velocidade; não podem ser instalados transversalmente à via para esse fim.",
+      "fundamento": "Regulamento de Sinalização Viária, Resolução CONTRAN n.º 973/2022, volume VI.",
+      "pegadinha": "O item tenta equiparar dispositivo de sinalização (tachão) a dispositivo de engenharia para redução de velocidade (lombada/ondulação transversal), funções distintas.",
+      "dica": "Redução física de velocidade exige dispositivos próprios (ondulações, lombadas); tachas/tachões servem para delimitar e canalizar, nunca como obstáculo transversal."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "tra-4508",
+    "tema": "Velocidade e classificação de vias",
+    "ref": "Cebraspe · Cachoeiro de Itapemirim · Engenheiro de Trânsito · 2024",
+    "enunciado": "Recomenda-se que o estudo de tráfego em questão relacione a redução de velocidade quando a situação operacional da via assim exigir, seja ela uma curva, uma travessia de pedestres, um perímetro urbano, uma escola, uma ondulação transversal, uma interseção ou outra situação de restrição/proibição operacional.",
+    "gabarito": "C",
+    "mecanica": "conceito",
+    "explicacao": {
+      "porque": "O estudo técnico de velocidade deve considerar as condições reais de uso da via, reduzindo o limite nos pontos em que a segurança operacional exigir.",
+      "fundamento": "Manual Brasileiro de Sinalização de Trânsito, volume I, capítulo de regulamentação de velocidade.",
+      "pegadinha": "O item é longo e enumera várias situações; a tentação é desconfiar de enumerações extensas, mas aqui todas as hipóteses listadas são tecnicamente pertinentes.",
+      "dica": "Enumerações longas não são, por si só, sinal de item errado: avalie cada hipótese listada antes de julgar."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "tra-4509",
+    "tema": "Sinalização",
+    "ref": "Cebraspe · Cachoeiro de Itapemirim · Engenheiro de Trânsito · 2024",
+    "enunciado": "A sinalização horizontal pode ser utilizada para reforçar a sinalização vertical, porém é obrigatória nos casos em que ela tem o poder de regulamentação, como no caso das marcas longitudinais duplas de proibição de ultrapassagem (cor amarela) e faixa de travessia de pedestres (cor branca).",
+    "gabarito": "C",
+    "mecanica": "conceito",
+    "explicacao": {
+      "porque": "Além de reforçar placas, certas marcas viárias têm função regulamentadora própria e, por isso, são obrigatórias, como a proibição de ultrapassagem e a faixa de pedestres.",
+      "fundamento": "Manual Brasileiro de Sinalização de Trânsito, volume IV (sinalização horizontal).",
+      "pegadinha": "O item poderia tratar toda sinalização horizontal como meramente complementar/facultativa; a exceção das marcas regulamentadoras está corretamente ressalvada.",
+      "dica": "Nem toda marca no asfalto é reforço: linha dupla amarela contínua e faixa de pedestres têm função regulamentadora própria e obrigatória."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "tra-4510",
+    "tema": "Moderação de tráfego",
+    "ref": "Cebraspe · Cachoeiro de Itapemirim · Engenheiro de Trânsito · 2024",
+    "enunciado": "Os principais objetivos da moderação de tráfego são: melhorar a segurança viária; reduzir o tráfego de passagem; reduzir a velocidade dos veículos; criar mais espaços para pedestres e ciclistas; melhorar as condições ambientais.",
+    "gabarito": "C",
+    "mecanica": "conceito",
+    "explicacao": {
+      "porque": "Esses são, de fato, os objetivos centrais das técnicas de moderação de tráfego (traffic calming), que buscam equilibrar segurança, fluidez e uso do espaço viário.",
+      "fundamento": "Literatura técnica de engenharia de tráfego sobre moderação de tráfego e segurança viária.",
+      "pegadinha": "Nenhuma pegadinha relevante: o item apenas enumera objetivos consolidados na engenharia de tráfego.",
+      "dica": "Associe 'moderação de tráfego' a: menos velocidade, menos tráfego de passagem, mais espaço para pedestres/ciclistas e mais segurança — não a aumento de fluidez veicular."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "tra-4511",
+    "tema": "Sinalização",
+    "ref": "Cebraspe · Cachoeiro de Itapemirim · Engenheiro de Trânsito · 2024",
+    "enunciado": "Na sinalização de orientação de destino e de pontos turísticos, para se evitar que o usuário perca o acesso ao local desejado, ou tenha dúvidas se já passou ou não do ponto turístico, deve-se proceder de modo a que, a partir do momento que uma localidade for mencionada em uma placa indicativa de sentido, ela seja continuamente indicada nas placas seguintes, até que se chegue ao destino almejado, ou à via que dê acesso ao local.",
+    "gabarito": "C",
+    "mecanica": "conceito",
+    "explicacao": {
+      "porque": "O princípio da continuidade da informação exige que, uma vez citado o destino, ele seja mantido nas placas subsequentes até o acesso final, evitando dúvidas ao usuário.",
+      "fundamento": "Manual Brasileiro de Sinalização de Trânsito, volume III (sinalização de indicação).",
+      "pegadinha": "Item longo e descritivo, mas tecnicamente correto: não há erro a apontar, trata-se apenas de aplicação do princípio da continuidade.",
+      "dica": "Sinalização de destino segue a lógica de uma 'trilha': uma vez mencionado o local, ele deve reaparecer nas placas seguintes até o acesso."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "tra-4512",
+    "tema": "Sinalização",
+    "ref": "Cebraspe · Cachoeiro de Itapemirim · Engenheiro de Trânsito · 2024",
+    "enunciado": "Se determinado cruzamento no centro de uma cidade estiver completamente congestionado e, buscando resolver essa situação, um agente de trânsito tomar a iniciativa e ordenar a passagem de veículos de modo a desobstruir a interseção, ignorando as indicações luminosas de semáforo instalado no local, tal atitude do agente de trânsito, mesmo que resolva o problema do congestionamento, será considerada uma violação, por desrespeitar a prevalência da sinalização, prevista no CTB.",
+    "gabarito": "E",
+    "mecanica": "excecao",
+    "explicacao": {
+      "porque": "Na ordem de prevalência da sinalização, as determinações do agente de trânsito estão acima das indicações do semáforo; não há violação ao se priorizar a ordem do agente.",
+      "fundamento": "CTB, art. 89: ordens do agente prevalecem sobre a sinalização luminosa, que por sua vez prevalece sobre as demais formas de sinalização.",
+      "pegadinha": "O item assume, de forma invertida, que o semáforo prevalece sobre o agente; na verdade é o contrário, o que torna o item errado.",
+      "dica": "Ordem de prevalência (CTB art. 89): agente > sinalização luminosa (semáforo) > sinalização vertical > sinalização horizontal > dispositivos de segurança > demais."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "tra-4513",
+    "tema": "Sinalização",
+    "ref": "Cebraspe · Cachoeiro de Itapemirim · Engenheiro de Trânsito · 2024",
+    "enunciado": "Recomenda-se que, nas vias rurais (estradas não pavimentadas e rodovias pavimentadas) e vias urbanas de trânsito rápido, a não ser que o espaço existente seja muito limitado, o afastamento mínimo entre placas de sinalização de trânsito seja de 50 m, com o intuito de permitir a leitura e compreensão das mensagens.",
+    "gabarito": "C",
+    "mecanica": "conceito",
+    "explicacao": {
+      "porque": "O manual técnico recomenda esse afastamento mínimo para garantir tempo de leitura e reação do condutor em vias de maior velocidade, ressalvando apenas limitação de espaço.",
+      "fundamento": "Manual Brasileiro de Sinalização de Trânsito, volume I (posicionamento e espaçamento de placas).",
+      "pegadinha": "O item traz uma recomendação técnica com ressalva (espaço limitado), e não uma regra absoluta aplicável sem exceção; está corretamente formulado como recomendação.",
+      "dica": "Distinga 'recomendação técnica com ressalva' de 'regra absoluta': o enunciado que já prevê exceções tende a estar correto quando reproduz fielmente o manual."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "tra-4514",
+    "tema": "Sinalização",
+    "ref": "Cebraspe · Cachoeiro de Itapemirim · Engenheiro de Trânsito · 2024",
+    "enunciado": "Admite-se acrescentar informação complementar (como período de validade, características e uso do veículo e condições de estacionamento, entre outras) para os sinais de regulamentação R-1 - Parada Obrigatória e R-2 - Dê a Preferência.",
+    "gabarito": "E",
+    "mecanica": "excecao",
+    "explicacao": {
+      "porque": "R-1 (Parada Obrigatória) e R-2 (Dê a Preferência) são exceções à regra geral: não admitem informação complementar, diferentemente de outros sinais de regulamentação.",
+      "fundamento": "Manual Brasileiro de Sinalização de Trânsito, volume I (painéis de informação complementar).",
+      "pegadinha": "A regra geral de que placas de regulamentação podem ter complemento é verdadeira, mas o item ignora a exceção expressa para R-1 e R-2.",
+      "dica": "Grave como exceção fixa: R-1 e R-2 nunca recebem complemento, mesmo que a maioria dos sinais de regulamentação admita."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "tra-4515",
+    "tema": "Sinalização semafórica",
+    "ref": "Cebraspe · Cachoeiro de Itapemirim · Engenheiro de Trânsito · 2024",
+    "enunciado": "A avaliação da necessidade da permanência de uma sinalização semafórica é tão importante quanto a decisão de se implantar uma nova. Nesse sentido, há de ser levada em conta a variação que ocorre, ao longo do tempo, da dinâmica do trânsito em um local, por motivos diversos, tais como: variação do número de usuários do local; alteração no uso e ocupação do solo; modificação nas condições de circulação no entorno.",
+    "gabarito": "C",
+    "mecanica": "conceito",
+    "explicacao": {
+      "porque": "A manutenção de um semáforo deve ser reavaliada periodicamente, pois fatores como volume de usuários, uso do solo e condições do entorno mudam com o tempo.",
+      "fundamento": "Manual Brasileiro de Sinalização de Trânsito, volume V (sinalização semafórica).",
+      "pegadinha": "Não há inversão de conceito no item; ele apenas descreve corretamente a lógica de reavaliação periódica dos semáforos instalados.",
+      "dica": "Semáforo instalado não é definitivo: a necessidade de mantê-lo deve ser reavaliada com a mesma atenção dada à decisão de implantação."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "tra-4516",
+    "tema": "Sinalização semafórica",
+    "ref": "Cebraspe · Cachoeiro de Itapemirim · Engenheiro de Trânsito · 2024",
+    "enunciado": "A sinalização semafórica é utilizada somente para regulamentar o direito de passagem dos vários fluxos de veículos (motorizados ou não) e(ou) pedestres em uma interseção ou seção de via.",
+    "gabarito": "E",
+    "mecanica": "excecao",
+    "explicacao": {
+      "porque": "Além da função de regulamentação do direito de passagem, a sinalização semafórica também cumpre função de advertência, como no funcionamento em amarelo intermitente.",
+      "fundamento": "Manual Brasileiro de Sinalização de Trânsito, volume V.",
+      "pegadinha": "A palavra 'somente' restringe indevidamente a função do semáforo, ignorando sua função de advertência.",
+      "dica": "Sempre que o item usar 'somente'/'apenas' para descrever a função de um sinal de trânsito, verifique se não existe outra função igualmente prevista no manual."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "tra-4517",
+    "tema": "Infraestrutura cicloviária",
+    "ref": "Cebraspe · Cachoeiro de Itapemirim · Engenheiro de Trânsito · 2024",
+    "enunciado": "A definição das infraestruturas cicloviárias em função da classificação viária é uma das ações prévias a serem avaliadas por ocasião do estudo de implantação de redes cicloviárias. Por exemplo, em via arterial ou coletora com velocidade de 50 km/h, a tipologia de infraestrutura permitida pode ser: ciclovia; ciclofaixa; e espaço compartilhado entre ciclistas e pedestres, sinalizado e separado fisicamente do tráfego de veículos automotores.",
+    "gabarito": "C",
+    "mecanica": "conceito",
+    "explicacao": {
+      "porque": "A escolha do tipo de infraestrutura cicloviária depende da classificação e da velocidade da via, e as três soluções citadas são efetivamente admitidas para o cenário descrito.",
+      "fundamento": "Manual Brasileiro de Sinalização de Trânsito, volume VIII (critérios de seleção de infraestrutura cicloviária).",
+      "pegadinha": "O item não mistura conceitos de ciclovia e ciclofaixa; apenas lista corretamente as opções técnicas compatíveis com a velocidade indicada.",
+      "dica": "Quanto maior a velocidade e o volume da via, maior deve ser a separação física exigida entre ciclistas e tráfego motorizado."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "tra-4518",
+    "tema": "Infraestrutura cicloviária",
+    "ref": "Cebraspe · Cachoeiro de Itapemirim · Engenheiro de Trânsito · 2024",
+    "enunciado": "As ciclovias, necessariamente, têm de possuir uma separação física em relação à pista automotiva; já as ciclofaixas podem ou não possuir essa separação física, podendo, ainda, abranger espaço da referida pista, de calçada ou de canteiro central, sendo delimitadas somente por sinalização específica.",
+    "gabarito": "E",
+    "mecanica": "conceito",
+    "explicacao": {
+      "porque": "A ciclofaixa é parte da pista destinada exclusivamente a ciclos e delimitada por sinalização específica, sem a possibilidade de separação física que o item lhe atribui; essa é a ciclovia que exige separação física própria.",
+      "fundamento": "CTB, Anexo I (definições); Manual Brasileiro de Sinalização de Trânsito, volume VIII.",
+      "pegadinha": "O item mistura corretamente a exigência de separação física da ciclovia com uma descrição equivocada e ampliada da ciclofaixa, tornando a assertiva errada.",
+      "dica": "Ciclovia = pista própria, fisicamente separada. Ciclofaixa = parte da pista, delimitada por sinalização, sem separação física obrigatória."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "tra-4519",
+    "tema": "Sinalização",
+    "ref": "Cebraspe · Cachoeiro de Itapemirim · Engenheiro de Trânsito · 2024",
+    "enunciado": "Dentro do escopo da segurança viária, a sinalização vertical de advertência tem como finalidade ser utilizada para alertar os condutores sobre as condições potencialmente perigosas e as situações de obstáculos ou restrições existentes em uma via, ou em áreas adjacentes a ela, indicando a natureza dessas situações à frente, quer sejam permanentes ou eventuais.",
+    "gabarito": "C",
+    "mecanica": "conceito",
+    "explicacao": {
+      "porque": "Essa é exatamente a função da sinalização de advertência: alertar antecipadamente sobre riscos e condições especiais da via ou de seu entorno, permanentes ou eventuais.",
+      "fundamento": "Manual Brasileiro de Sinalização de Trânsito, volume II (sinalização de advertência).",
+      "pegadinha": "Não há inversão conceitual no item; o risco de erro está em confundir essa descrição com a de sinalização de regulamentação, que impõe obrigações e proibições.",
+      "dica": "Advertência alerta sobre risco; regulamentação impõe obrigação/proibição. Separe bem essas duas famílias de sinalização vertical."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "tra-4520",
+    "tema": "Sinalização",
+    "ref": "Cebraspe · Cachoeiro de Itapemirim · Engenheiro de Trânsito · 2024",
+    "enunciado": "Na concepção e na implantação da sinalização de trânsito, deve-se ter como princípio básico as condições de percepção dos usuários da via, garantindo a real eficácia dos sinais. Um dos princípios da sinalização é o princípio da padronização, segundo o qual a sinalização deve seguir um padrão legalmente estabelecido e situações iguais devem ser sinalizadas com o mesmo critério.",
+    "gabarito": "C",
+    "mecanica": "conceito",
+    "explicacao": {
+      "porque": "O princípio da padronização exige que situações equivalentes recebam tratamento uniforme, dentro de um padrão legal, o que é descrito corretamente no item.",
+      "fundamento": "Manuais Brasileiros de Sinalização de Trânsito — princípios gerais da sinalização.",
+      "pegadinha": "Nenhuma armadilha relevante: trata-se de descrição direta de um dos princípios consagrados da sinalização viária.",
+      "dica": "Associe 'padronização' a uniformidade de critério para situações iguais, e não a flexibilidade de interpretação local."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "tra-4521",
+    "tema": "Engenharia de tráfego",
+    "ref": "Cebraspe · Cachoeiro de Itapemirim · Engenheiro de Trânsito · 2024",
+    "enunciado": "A realização de evento que possa perturbar a livre circulação de veículos dependerá de permissão prévia e do pagamento de taxa ao poder público, a fim de que este providencie a sinalização adequada do local.",
+    "gabarito": "E",
+    "mecanica": "pegadinha",
+    "explicacao": {
+      "porque": "A permissão prévia da autoridade competente é exigida, mas a sinalização adequada do evento é obrigação do responsável pelo evento, não do poder público em razão de taxa paga.",
+      "fundamento": "CTB, art. 95, caput e § 1º.",
+      "pegadinha": "O item cria uma relação de causa e efeito inexistente entre pagamento de taxa e dever do poder público de sinalizar, invertendo a responsabilidade legal.",
+      "dica": "Em obras e eventos que afetem a via, quem sinaliza é, via de regra, o responsável pela obra/evento, mediante prévia permissão da autoridade de trânsito."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "tra-4522",
+    "tema": "Competências do SNT",
+    "ref": "Cebraspe · Cachoeiro de Itapemirim · Engenheiro de Trânsito · 2024",
+    "enunciado": "Como órgão máximo normativo e consultivo do sistema nacional de trânsito, compete ao Conselho Nacional de Trânsito (CONTRAN) estabelecer as normas para a implementação das soluções adotadas pela engenharia de tráfego.",
+    "gabarito": "C",
+    "mecanica": "literal",
+    "explicacao": {
+      "porque": "O CONTRAN é o órgão máximo normativo e consultivo do SNT, cabendo-lhe, entre outras competências, normatizar a implementação de soluções de engenharia de tráfego.",
+      "fundamento": "CTB, arts. 7º, I, e 12, X.",
+      "pegadinha": "A banca poderia atribuir essa competência a um órgão executivo (como o DENATRAN); o item mantém corretamente a atribuição normativa do CONTRAN.",
+      "dica": "CONTRAN = função normativa e consultiva máxima; órgão executivo de trânsito da União = função executiva/supervisão. Não confunda as duas esferas."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "tra-4523",
+    "tema": "Competências do SNT",
+    "ref": "Cebraspe · Cachoeiro de Itapemirim · Engenheiro de Trânsito · 2024",
+    "enunciado": "Compete ao órgão máximo executivo de trânsito da União supervisionar a implantação de projetos e programas relacionados com a engenharia de tráfego, visando à uniformidade de procedimento.",
+    "gabarito": "C",
+    "mecanica": "literal",
+    "explicacao": {
+      "porque": "Essa atribuição de supervisão, voltada à uniformidade de procedimentos de engenharia de tráfego, é própria do órgão máximo executivo de trânsito da União.",
+      "fundamento": "CTB, art. 19, V.",
+      "pegadinha": "O item poderia confundir essa função executiva com a função normativa do CONTRAN; aqui a atribuição está corretamente situada na esfera executiva.",
+      "dica": "Função executiva (supervisionar, implementar, uniformizar procedimentos) pertence ao órgão máximo executivo da União; função normativa pertence ao CONTRAN."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "tra-4524",
+    "tema": "Engenharia de tráfego",
+    "ref": "Cebraspe · Cachoeiro de Itapemirim · Engenheiro de Trânsito · 2024",
+    "enunciado": "O projeto de edificação que possa se transformar em polo atrativo de trânsito somente será aprovado se possuir a anuência prévia do órgão ou da entidade competente, se dele constar a área para estacionamento e se houver indicação das vias de acesso adequadas.",
+    "gabarito": "C",
+    "mecanica": "literal",
+    "explicacao": {
+      "porque": "Projetos que geram polos atrativos de trânsito exigem, cumulativamente, anuência prévia do órgão competente, previsão de área de estacionamento e indicação de vias de acesso adequadas.",
+      "fundamento": "CTB, art. 93.",
+      "pegadinha": "O item lista três exigências cumulativas; a banca poderia tentar tornar uma delas dispensável, mas aqui todas aparecem corretamente exigidas.",
+      "dica": "Polo atrativo de trânsito: pense sempre em três exigências cumulativas — anuência prévia, estacionamento previsto e vias de acesso adequadas."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "tra-4525",
+    "tema": "Receita de multas",
+    "ref": "Cebraspe · Cachoeiro de Itapemirim · Engenheiro de Trânsito · 2024",
+    "enunciado": "A receita decorrente das multas de trânsito será aplicada, exclusivamente, em educação de trânsito, configurando desvio de finalidade a sua destinação para projetos de engenharia de tráfego.",
+    "gabarito": "E",
+    "mecanica": "pegadinha",
+    "explicacao": {
+      "porque": "A destinação da receita de multas é vinculada, mas não exclusiva à educação de trânsito; a lei também permite aplicação em sinalização, engenharia de tráfego e de campo, policiamento e fiscalização, entre outras finalidades.",
+      "fundamento": "CTB, art. 320.",
+      "pegadinha": "A palavra 'exclusivamente' restringe indevidamente as finalidades legais, fazendo parecer irregular uma aplicação que a lei expressamente autoriza.",
+      "dica": "Receita de multas tem destinação vinculada ao trânsito, mas plural: educação, sinalização, engenharia, policiamento e fiscalização, nunca uma finalidade única."
+    },
+    "lote": 900,
+    "origem": "banca"
   }
 ]

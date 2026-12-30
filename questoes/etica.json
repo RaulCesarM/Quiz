@@ -7374,5 +7374,165 @@
     },
     "lote": 1,
     "origem": "banca"
+  },
+  {
+    "id": "eti-0462",
+    "tema": "Acesso à informação e proteção de dados pessoais",
+    "ref": "Cebraspe · Câmara dos Deputados · Policial Legislativo · 2026",
+    "enunciado": "O acesso às informações pessoais relativas à intimidade, à vida privada, à honra e à imagem restringe-se a agentes públicos legalmente autorizados e à pessoa a que tais informações se refiram, independentemente de classificação de sigilo e pelo prazo máximo de 100 anos a contar da sua data de produção.",
+    "gabarito": "C",
+    "mecanica": "literal",
+    "explicacao": {
+      "porque": "A Lei de Acesso à Informação restringe o acesso a dados pessoais sensíveis a quem é legalmente autorizado e ao próprio titular, estabelecendo um teto temporal de proteção.",
+      "fundamento": "Lei 12.527/2011, art. 31.",
+      "pegadinha": "O prazo de 100 anos é contado da data de produção do documento e não depende de o documento ter sido classificado como sigiloso: a restrição existe mesmo sem classificação formal.",
+      "dica": "Informação pessoal sensível: acesso restrito por até 100 anos, com ou sem carimbo de sigilo."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "eti-0463",
+    "tema": "Nepotismo e princípios constitucionais",
+    "ref": "Cebraspe · PCDF · Delegado · 2026",
+    "enunciado": "A vedação ao nepotismo decorre diretamente dos princípios mencionados no art. 37, caput, da Constituição Federal de 1988, não se exigindo edição de lei formal para coibir tal prática.",
+    "gabarito": "C",
+    "mecanica": "conceito",
+    "explicacao": {
+      "porque": "A proibição do nepotismo é extraída diretamente dos princípios constitucionais da impessoalidade e da moralidade, que já vinculam toda a Administração Pública.",
+      "fundamento": "CF, art. 37, caput; STF, Súmula Vinculante 13.",
+      "pegadinha": "Muitos candidatos acham que é preciso uma lei específica de cada ente para proibir o nepotismo; na verdade, a vedação já decorre diretamente da Constituição, dispensando lei formal.",
+      "dica": "Nepotismo é vedado pela própria Constituição: nenhuma lei específica é pré-requisito."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "eti-0464",
+    "tema": "Princípios constitucionais da Administração Pública",
+    "ref": "Cebraspe · PF · Agente Administrativo · 2025",
+    "enunciado": "A moralidade é princípio que rege a atuação da administração pública.",
+    "gabarito": "C",
+    "mecanica": "literal",
+    "explicacao": {
+      "porque": "A moralidade administrativa é um dos princípios expressos que orientam toda a atuação da Administração Pública, exigindo honestidade e boa-fé, além da simples legalidade.",
+      "fundamento": "CF, art. 37, caput.",
+      "pegadinha": "A questão não pede uma mera recomendação de conduta, mas o reconhecimento de que a moralidade é princípio constitucional expresso, ao lado de legalidade, impessoalidade, publicidade e eficiência.",
+      "dica": "LIMPE: Legalidade, Impessoalidade, Moralidade, Publicidade, Eficiência — os 5 princípios do art. 37."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "eti-0465",
+    "tema": "Comissão de ética e regime disciplinar",
+    "ref": "Cebraspe · PF · Agente Administrativo · 2025",
+    "enunciado": "Advertência, suspensão e demissão são penas aplicáveis ao servidor público pela comissão de ética.",
+    "gabarito": "E",
+    "mecanica": "pegadinha",
+    "explicacao": {
+      "porque": "A comissão de ética aplica apenas a pena de censura; advertência, suspensão e demissão são penalidades do regime disciplinar, aplicadas pela autoridade competente, não pela comissão de ética.",
+      "fundamento": "Decreto 1.171/1994, Anexo, item XXII; Lei 8.112/1990, arts. 127 e 141.",
+      "pegadinha": "A banca mistura a esfera ética (censura, pela comissão de ética) com a esfera disciplinar (advertência, suspensão, demissão, aplicadas pela chefia/autoridade competente).",
+      "dica": "Comissão de ética só aplica censura; as demais penas são do processo disciplinar comum."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "eti-0466",
+    "tema": "Repercussão da vida privada na vida funcional",
+    "ref": "Cebraspe · PF · Agente Administrativo · 2025",
+    "enunciado": "A função pública é segregada da vida particular do servidor público, razão pela qual fatos e atos verificados em sua vida privada não interferem no bom conceito de sua vida funcional.",
+    "gabarito": "E",
+    "mecanica": "pegadinha",
+    "explicacao": {
+      "porque": "O Código de Ética do Servidor Público estabelece que a função pública se integra à vida particular do servidor, de modo que sua conduta privada pode, sim, repercutir no conceito de sua vida funcional.",
+      "fundamento": "Decreto 1.171/1994, Anexo, item VI.",
+      "pegadinha": "O erro está em afirmar uma separação absoluta entre vida privada e função pública; isso não significa que toda conduta privada vire automaticamente infração, mas que pode haver repercussão ética.",
+      "dica": "Para o Código de Ética, vida privada e função pública se comunicam, não se separam totalmente."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "eti-0467",
+    "tema": "Dever de comunicar irregularidades",
+    "ref": "Cebraspe · PF · Agente Administrativo · 2025",
+    "enunciado": "O Código de Ética Profissional do Serviço Público (Decreto n.º 1.171/1994) estabelece como dever fundamental do servidor público a imediata comunicação a seus superiores de qualquer ato ou fato contrário ao interesse público, bem como a exigência das providências cabíveis.",
+    "gabarito": "C",
+    "mecanica": "literal",
+    "explicacao": {
+      "porque": "Entre os deveres fundamentais do servidor previstos no Código de Ética está a comunicação imediata de condutas contrárias ao interesse público e a cobrança das providências necessárias.",
+      "fundamento": "Decreto 1.171/1994, Anexo, item XIV, alínea m.",
+      "pegadinha": "O dever não se esgota em apenas comunicar: o servidor também deve exigir as providências cabíveis, sem que isso autorize atuação fora de suas competências legais.",
+      "dica": "Comunicar + exigir providências: as duas partes do dever devem estar presentes."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "eti-0468",
+    "tema": "Conceito de servidor público para fins éticos",
+    "ref": "Cebraspe · PF · Agente Administrativo · 2025",
+    "enunciado": "Para fins de apuração do comprometimento ético, só é considerado servidor público aquele que, após aprovação em concurso público, preste serviços de natureza permanente, com retribuição financeira, a órgão do poder estatal.",
+    "gabarito": "E",
+    "mecanica": "excecao",
+    "explicacao": {
+      "porque": "O Código de Ética adota conceito amplo de servidor público, abrangendo também quem presta serviço de natureza temporária ou excepcional, ainda que sem remuneração.",
+      "fundamento": "Decreto 1.171/1994, Anexo, item XXIV.",
+      "pegadinha": "A questão tenta restringir o conceito exigindo concurso, permanência e remuneração como requisitos cumulativos, mas nenhum desses três é indispensável para a incidência das regras éticas.",
+      "dica": "Para o Código de Ética, até quem serve de forma temporária e sem remuneração conta como servidor."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "eti-0469",
+    "tema": "Vedação à conivência com condutas antiéticas",
+    "ref": "Cebraspe · PF · Agente Administrativo · 2025",
+    "enunciado": "Ao servidor público é defeso ser, em decorrência do seu espírito de solidariedade, conivente com condutas imorais, ilegais ou aéticas no exercício da função pública.",
+    "gabarito": "C",
+    "mecanica": "literal",
+    "explicacao": {
+      "porque": "O Código de Ética veda expressamente que o servidor tolere, por solidariedade pessoal, condutas imorais, ilegais ou aéticas de colegas no exercício da função pública.",
+      "fundamento": "Decreto 1.171/1994, Anexo, item XV, alínea c.",
+      "pegadinha": "'Defeso' significa proibido; a solidariedade entre colegas não é justificativa válida para encobrir irregularidades.",
+      "dica": "Defeso = proibido. Solidariedade não pode virar desculpa para conivência."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "eti-0470",
+    "tema": "Conflito de interesses",
+    "ref": "Cebraspe · PF · Agente Administrativo · 2025",
+    "enunciado": "A prestação de serviços, ainda que eventuais, por agente público a empresa cuja atividade seja fiscalizada pelo ente ao qual o agente público está vinculado constitui situação de conflito de interesses.",
+    "gabarito": "C",
+    "mecanica": "conceito",
+    "explicacao": {
+      "porque": "Prestar serviço, mesmo que ocasional, a empresa fiscalizada pelo órgão ao qual o agente está vinculado compromete sua imparcialidade e caracteriza conflito de interesses.",
+      "fundamento": "Lei 12.813/2013, art. 5º, VII.",
+      "pegadinha": "O caráter eventual da prestação de serviço não afasta a configuração do conflito de interesses: basta a vinculação entre o agente fiscalizador e a empresa fiscalizada.",
+      "dica": "Fiscalizou e prestou serviço à fiscalizada, mesmo uma vez: já é conflito de interesses."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "eti-0471",
+    "tema": "Conflito de interesses sem dano patrimonial",
+    "ref": "Cebraspe · PF · Agente Administrativo · 2025",
+    "enunciado": "A ocorrência de lesão ao patrimônio público é indispensável para a caracterização de situação de conflito de interesses.",
+    "gabarito": "E",
+    "mecanica": "excecao",
+    "explicacao": {
+      "porque": "O conflito de interesses se configura independentemente de lesão efetiva ao patrimônio público ou de vantagem já recebida, pois a norma tem caráter preventivo.",
+      "fundamento": "Lei 12.813/2013, art. 4º, § 2º.",
+      "pegadinha": "A Lei de Conflito de Interesses busca prevenir a interferência do interesse privado sobre a função pública antes mesmo que ocorra qualquer dano concreto.",
+      "dica": "Conflito de interesses é preventivo: não precisa de prejuízo consumado para existir."
+    },
+    "lote": 900,
+    "origem": "banca"
   }
 ]

@@ -11950,5 +11950,677 @@
     },
     "lote": 1,
     "origem": "banca"
+  },
+  {
+    "id": "con-0748",
+    "tema": "Regime próprio de previdência e sanção disciplinar",
+    "ref": "Cebraspe · Câmara dos Deputados · Policial Legislativo · 2026",
+    "enunciado": "A aplicação da penalidade de cassação de aposentadoria ou disponibilidade de servidor é compatível com o caráter contributivo e solidário do regime próprio de previdência dos servidores públicos.",
+    "gabarito": "C",
+    "mecanica": "conceito",
+    "explicacao": {
+      "porque": "O caráter contributivo e solidário do regime próprio de previdência não imuniza o servidor de responder por falta funcional cometida em atividade; a sanção disciplinar e o regime previdenciário atuam em planos distintos.",
+      "fundamento": "CF, art. 40 (regime próprio de previdência); Lei 8.112/1990, art. 134; STF, ADPF 418.",
+      "pegadinha": "A banca tenta sugerir que, por já ter contribuído para a previdência, o servidor estaria livre de qualquer punição disciplinar — não é o caso.",
+      "dica": "Contribuir para a previdência não gera imunidade disciplinar."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "con-0749",
+    "tema": "Competência privativa da União sobre material bélico",
+    "ref": "Cebraspe · Câmara dos Deputados · Policial Legislativo · 2026",
+    "enunciado": "Compete às assembleias legislativas disciplinar sua própria polícia interna, inclusive quanto à definição dos agentes autorizados ao porte de arma de fogo, no âmbito da polícia legislativa, como inspetores e agentes.",
+    "gabarito": "E",
+    "mecanica": "excecao",
+    "explicacao": {
+      "porque": "A autonomia das Casas Legislativas para organizar sua polícia interna não alcança a definição de regras sobre porte de arma de fogo, matéria submetida à disciplina nacional sobre material bélico e armamento.",
+      "fundamento": "CF, art. 22, XXI; Lei 10.826/2003 (Estatuto do Desarmamento).",
+      "pegadinha": "Mistura autonomia organizacional (válida) com competência normativa sobre armas, que é privativa da União.",
+      "dica": "Autonomia para organizar a polícia legislativa não é competência para legislar sobre armas."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "con-0750",
+    "tema": "Competência concorrente em perícia criminal",
+    "ref": "Cebraspe · Câmara dos Deputados · Policial Legislativo · 2026",
+    "enunciado": "Os estados-membros podem legitimamente disciplinar as carreiras de peritos de natureza criminal e seu regime jurídico para atender às suas peculiaridades, incluindo-se a criação de especialidades não previstas na legislação federal.",
+    "gabarito": "C",
+    "mecanica": "conceito",
+    "explicacao": {
+      "porque": "A perícia oficial de natureza criminal está sujeita à competência legislativa concorrente; os estados podem estruturar suas carreiras periciais e criar especialidades conforme suas necessidades, observadas as normas gerais federais.",
+      "fundamento": "CF, art. 24, XVI, e art. 25; Lei 12.030/2009.",
+      "pegadinha": "Pode parecer que só a União legisla sobre perícia oficial, mas a competência é concorrente.",
+      "dica": "Perícia oficial criminal: competência legislativa concorrente (art. 24, XVI)."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "con-0751",
+    "tema": "Habeas corpus para trancamento de ação penal",
+    "ref": "Cebraspe · Câmara dos Deputados · Policial Legislativo · 2026",
+    "enunciado": "É cabível o trancamento da ação penal por meio de habeas corpus, admitido diante de situações excepcionalíssimas, como quando constatada, de plano, ausência de justa causa para a propositura da ação penal.",
+    "gabarito": "C",
+    "mecanica": "excecao",
+    "explicacao": {
+      "porque": "O habeas corpus pode trancar ação penal manifestamente desprovida de justa causa, quando a ilegalidade é evidente e dispensa reexame aprofundado de provas, hipótese excepcional admitida pela jurisprudência.",
+      "fundamento": "CF, art. 5º, LXVIII; CPP, art. 648, I.",
+      "pegadinha": "Soa restritivo dizer que HC não serve para trancar ação penal, mas a exceção é reconhecida quando a falta de justa causa é patente.",
+      "dica": "HC tranca ação penal só quando a falta de justa causa é flagrante, sem precisar de exame aprofundado de provas."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "con-0752",
+    "tema": "Conceito de casa — áreas comuns",
+    "ref": "Cebraspe · Câmara dos Deputados · Policial Legislativo · 2026",
+    "enunciado": "Área comum do pátio de uma pousada não é abrangida pela proteção conferida pela cláusula da inviolabilidade domiciliar.",
+    "gabarito": "C",
+    "mecanica": "conceito",
+    "explicacao": {
+      "porque": "O quarto ocupado em hospedagem recebe proteção domiciliar, mas a área comum do pátio não se equipara ao espaço privado de habitação, não sendo abrangida pela inviolabilidade domiciliar.",
+      "fundamento": "CF, art. 5º, XI; conceito jurisprudencial de domicílio.",
+      "pegadinha": "A extensão do conceito de casa a hotéis/pousadas não cobre qualquer área do estabelecimento, só o espaço de ocupação privativa.",
+      "dica": "Quarto ocupado = domicílio protegido; área comum = fora da proteção."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "con-0753",
+    "tema": "Repartição das atribuições de segurança pública",
+    "ref": "Cebraspe · Câmara dos Deputados · Policial Legislativo · 2026",
+    "enunciado": "É constitucional a atribuição exclusiva ao Corpo de Bombeiros Militar da realização de perícias em locais de incêndio ou explosão.",
+    "gabarito": "E",
+    "mecanica": "excecao",
+    "explicacao": {
+      "porque": "Não há previsão constitucional de exclusividade do Corpo de Bombeiros Militar para perícias em local de incêndio ou explosão; tal exclusividade afastaria indevidamente a atuação investigativa da polícia judiciária.",
+      "fundamento": "CF, art. 144 (repartição das atribuições de segurança pública).",
+      "pegadinha": "Generaliza uma competência técnica dos bombeiros como se fosse exclusividade constitucional absoluta.",
+      "dica": "Nenhum órgão de segurança pública tem exclusividade absoluta sem previsão expressa."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "con-0754",
+    "tema": "Atribuições da Polícia Federal (art. 144)",
+    "ref": "Cebraspe · Câmara dos Deputados · Policial Legislativo · 2026",
+    "enunciado": "No sistema de segurança pública constitucionalmente instituído, à Polícia Federal cabe o exercício das funções de polícia marítima, aeroportuária, rodoviária, judiciária da União e de fronteiras.",
+    "gabarito": "E",
+    "mecanica": "pegadinha",
+    "explicacao": {
+      "porque": "O patrulhamento ostensivo das rodovias federais é atribuição da Polícia Rodoviária Federal, e não da Polícia Federal; o item inclui indevidamente a função rodoviária entre as atribuições da PF.",
+      "fundamento": "CF, art. 144, §§ 1º e 2º.",
+      "pegadinha": "Troca de órgãos responsáveis por cada modal: marítima/aeroportuária/fronteiras/judiciária da União são da PF; rodoviária é da PRF.",
+      "dica": "PF não cuida de rodovias — isso é atribuição da PRF."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "con-0755",
+    "tema": "Vedação de habeas corpus em punição disciplinar militar",
+    "ref": "Cebraspe · Câmara dos Deputados · Policial Legislativo · 2026",
+    "enunciado": "É assegurada a concessão de habeas corpus contra ato de violência ou coação à liberdade de locomoção de membros das Forças Armadas, inclusive em razão de prisões disciplinares militares.",
+    "gabarito": "E",
+    "mecanica": "excecao",
+    "explicacao": {
+      "porque": "A Constituição veda expressamente a concessão de habeas corpus em relação a punições disciplinares militares; o controle judicial se limita aos pressupostos de legalidade, sem alcançar o mérito da punição.",
+      "fundamento": "CF, art. 142, § 2º.",
+      "pegadinha": "Generaliza a possibilidade de HC como se não houvesse essa vedação específica para punições disciplinares militares.",
+      "dica": "Punição disciplinar militar: HC é vedado; só cabe controle de legalidade formal."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "con-0756",
+    "tema": "Requisitos da iniciativa popular",
+    "ref": "Cebraspe · Câmara dos Deputados · Policial Legislativo · 2026",
+    "enunciado": "Projeto de lei de iniciativa popular deve ser encaminhado à Câmara dos Deputados, subscrito por, no mínimo, um por cento do eleitorado nacional, distribuído por pelo menos cinco estados, com não menos de três décimos por cento dos eleitores de cada um deles.",
+    "gabarito": "C",
+    "mecanica": "literal",
+    "explicacao": {
+      "porque": "A proposta de iniciativa popular deve alcançar 1% do eleitorado nacional, distribuído por ao menos cinco estados, com no mínimo 0,3% dos eleitores de cada um deles — requisitos cumulativos reproduzidos corretamente pelo item.",
+      "fundamento": "CF, art. 61, § 2º.",
+      "pegadinha": "Os números costumam ser trocados em outras questões; aqui estão corretos.",
+      "dica": "Iniciativa popular: 1% do eleitorado nacional, em 5 estados, com 0,3% em cada um."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "con-0757",
+    "tema": "Competência exclusiva do Congresso Nacional",
+    "ref": "Cebraspe · Câmara dos Deputados · Policial Legislativo · 2026",
+    "enunciado": "Compete ao Congresso Nacional, com a sanção do presidente da República, mudar temporariamente sua sede.",
+    "gabarito": "E",
+    "mecanica": "pegadinha",
+    "explicacao": {
+      "porque": "Mudar temporariamente a sede do Congresso Nacional é competência exclusiva, exercida sem sanção presidencial, por se tratar de ato formalizado por decreto legislativo, não por lei.",
+      "fundamento": "CF, art. 49, VI.",
+      "pegadinha": "Inclui indevidamente a sanção do presidente, inexistente nas competências exclusivas do Congresso.",
+      "dica": "Competência exclusiva do Congresso (art. 49): nunca passa por sanção presidencial."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "con-0758",
+    "tema": "Imunidade formal — prisão de parlamentares",
+    "ref": "Cebraspe · Câmara dos Deputados · Policial Legislativo · 2026",
+    "enunciado": "Desde a expedição do diploma, o eleito para o cargo de deputado federal só poderá ser preso em caso de flagrante de crime inafiançável.",
+    "gabarito": "C",
+    "mecanica": "literal",
+    "explicacao": {
+      "porque": "A partir da diplomação, o parlamentar só pode ser preso em flagrante de crime inafiançável, devendo os autos ser remetidos à Casa respectiva para deliberar sobre a prisão.",
+      "fundamento": "CF, art. 53, § 2º.",
+      "pegadinha": "Algumas questões trocam 'diplomação' por 'posse'; aqui o marco temporal está correto.",
+      "dica": "Imunidade formal contra prisão começa na diplomação, não na posse."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "con-0759",
+    "tema": "Limites materiais implícitos ao poder de reforma",
+    "ref": "Cebraspe · PCDF · Delegado · 2026",
+    "enunciado": "No Brasil, entre as limitações ao poder constituinte derivado reformador há limitações materiais implícitas, a exemplo da vedação à dupla revisão das cláusulas pétreas.",
+    "gabarito": "C",
+    "mecanica": "conceito",
+    "explicacao": {
+      "porque": "Além das cláusulas pétreas expressas, a doutrina reconhece limitações materiais implícitas ao poder de reforma, entre elas a vedação à dupla revisão, que buscaria suprimir a proteção de uma cláusula pétrea para depois aboli-la.",
+      "fundamento": "CF, art. 60, § 4º; limites materiais implícitos ao poder constituinte derivado.",
+      "pegadinha": "A dupla revisão é tema avançado, cobrado de forma literal — atenção ao conceito.",
+      "dica": "Dupla revisão: tentar burlar cláusula pétrea em duas etapas; é vedada por limite implícito."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "con-0760",
+    "tema": "Conceito amplo de casa — quarto de hotel",
+    "ref": "Cebraspe · PCDF · Delegado · 2026",
+    "enunciado": "Para fins de proteção jurídica da inviolabilidade domiciliar, o conceito de casa revela-se abrangente e, por isso, estende-se a qualquer aposento de habitação coletiva, desde que ocupado, compreendendo os quartos de hotel.",
+    "gabarito": "C",
+    "mecanica": "conceito",
+    "explicacao": {
+      "porque": "O conceito constitucional de casa é amplo e abrange qualquer aposento de habitação coletiva ocupado, inclusive quarto de hotel, independentemente de propriedade imobiliária ou residência permanente.",
+      "fundamento": "CF, art. 5º, XI.",
+      "pegadinha": "Contraste com o item sobre área comum de pousada: o quarto ocupado é protegido, a área comum não.",
+      "dica": "Quarto de hotel ocupado = domicílio protegido pela inviolabilidade."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "con-0761",
+    "tema": "Efeito da lei federal superveniente sobre lei estadual",
+    "ref": "Cebraspe · PCDF · Delegado · 2026",
+    "enunciado": "Dada a competência legislativa concorrente entre União, Distrito Federal e estados, a superveniência de lei federal sobre normas gerais revoga a lei estadual no que lhe seja contrário.",
+    "gabarito": "E",
+    "mecanica": "pegadinha",
+    "explicacao": {
+      "porque": "A superveniência de lei federal sobre normas gerais apenas suspende a eficácia da lei estadual no que lhe for contrário, não a revoga — distinção expressa na Constituição.",
+      "fundamento": "CF, art. 24, § 4º.",
+      "pegadinha": "Troca 'suspende' por 'revoga', erro clássico em competência concorrente.",
+      "dica": "Lei federal superveniente: suspende (não revoga) a lei estadual contrária."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "con-0762",
+    "tema": "Competências legislativas do Distrito Federal",
+    "ref": "Cebraspe · PCDF · Delegado · 2026",
+    "enunciado": "São atribuídas ao Distrito Federal as competências legislativas reservadas aos estados e municípios.",
+    "gabarito": "C",
+    "mecanica": "literal",
+    "explicacao": {
+      "porque": "O Distrito Federal acumula as competências legislativas de estados e de municípios, já que não pode ser dividido em municípios.",
+      "fundamento": "CF, art. 32, § 1º.",
+      "pegadinha": "Item literal, sem armadilha relevante.",
+      "dica": "DF = competências de estado + competências de município."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "con-0763",
+    "tema": "Vedação de ampliar RPPS a cargo em comissão",
+    "ref": "Cebraspe · PCDF · Delegado · 2026",
+    "enunciado": "Em razão da competência legislativa suplementar dos estados em relação ao respectivo regime próprio de previdência social (RPPS), lei estadual pode ampliá-lo aos servidores ocupantes de cargo em comissão, desde que haja a respectiva contribuição.",
+    "gabarito": "E",
+    "mecanica": "excecao",
+    "explicacao": {
+      "porque": "O ocupante exclusivamente de cargo em comissão está vinculado ao Regime Geral de Previdência Social; lei estadual não pode ampliar o RPPS para alcançá-lo, mesmo havendo contribuição.",
+      "fundamento": "CF, art. 40, § 13.",
+      "pegadinha": "A existência de contribuição não supre a vedação constitucional de inclusão do comissionado puro no RPPS.",
+      "dica": "Cargo em comissão exclusivo: sempre RGPS, nunca RPPS."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "con-0764",
+    "tema": "Reserva de jurisdição e poderes da CPI",
+    "ref": "Cebraspe · PCDF · Delegado · 2026",
+    "enunciado": "Comissão parlamentar de inquérito não pode determinar busca e apreensão domiciliar ante a cláusula de reserva de jurisdição, podendo ordenar, entretanto, busca e apreensão de bens, objetos e computadores, desde que essa diligência não se efetive em local inviolável.",
+    "gabarito": "C",
+    "mecanica": "literal",
+    "explicacao": {
+      "porque": "A CPI tem amplos poderes investigatórios, mas não pode autorizar busca domiciliar, por força da reserva de jurisdição; fora de espaço inviolável, pode determinar apreensão de bens e objetos relacionados à investigação.",
+      "fundamento": "CF, art. 5º, XI, e art. 58, § 3º.",
+      "pegadinha": "Item completo e tecnicamente correto, sem armadilha.",
+      "dica": "CPI investiga amplamente, mas busca domiciliar depende sempre de ordem judicial."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "con-0765",
+    "tema": "Rol taxativo de órgãos de segurança pública",
+    "ref": "Cebraspe · PCDF · Delegado · 2026",
+    "enunciado": "O rol de órgãos encarregados do exercício da segurança pública é taxativo, devendo o modelo federal ser observado pelos estados-membros e pelo Distrito Federal.",
+    "gabarito": "C",
+    "mecanica": "conceito",
+    "explicacao": {
+      "porque": "O modelo constitucional de segurança pública vincula a organização estadual e distrital; mesmo com a inserção das guardas municipais no rol, a taxatividade e a estrutura do art. 144 devem ser respeitadas pelos entes federativos.",
+      "fundamento": "CF, art. 144; STF, ADPF 995 e Tema 656.",
+      "pegadinha": "Pode parecer contraditório falar em 'taxativo' havendo guardas municipais, mas elas foram constitucionalmente inseridas no próprio rol.",
+      "dica": "Rol do art. 144 é taxativo; estados e DF seguem o modelo federal de segurança pública."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "con-0766",
+    "tema": "Limites da interceptação telefônica",
+    "ref": "Cebraspe · PF · Agente, Escrivão e Papiloscopista · 2025",
+    "enunciado": "O sigilo da correspondência e das comunicações telefônicas pode ser afastado por determinação judicial, quando isso for necessário à apuração de infrações penais ou administrativas, conforme dispuser a lei.",
+    "gabarito": "E",
+    "mecanica": "pegadinha",
+    "explicacao": {
+      "porque": "A exceção constitucional para interceptação telefônica destina-se à investigação criminal ou à instrução processual penal, mediante ordem judicial; o item amplia indevidamente essa finalidade para a apuração de infrações administrativas.",
+      "fundamento": "CF, art. 5º, XII; Lei 9.296/1996.",
+      "pegadinha": "Inclui 'infrações administrativas' ao lado das penais, extrapolando a hipótese constitucional.",
+      "dica": "Interceptação telefônica: só para investigação criminal/instrução processual penal."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "con-0767",
+    "tema": "Forma de governo x sistema de governo",
+    "ref": "Cebraspe · PF · Agente, Escrivão e Papiloscopista · 2025",
+    "enunciado": "A forma de governo diz respeito à relação entre os Poderes Executivo e Legislativo, ao passo que o sistema de governo refere-se à origem e à titularidade do poder político.",
+    "gabarito": "E",
+    "mecanica": "pegadinha",
+    "explicacao": {
+      "porque": "Os conceitos estão invertidos: forma de governo trata da titularidade e do exercício do poder (república/monarquia), enquanto sistema de governo trata da relação entre Executivo e Legislativo (presidencialismo/parlamentarismo).",
+      "fundamento": "Teoria do Estado; CF, arts. 1º e 76.",
+      "pegadinha": "Troca proposital das definições de forma e sistema de governo.",
+      "dica": "Forma = quem detém o poder (república/monarquia); Sistema = como os Poderes se relacionam (presidencialismo/parlamentarismo)."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "con-0768",
+    "tema": "Exclusividade da polícia judiciária da União",
+    "ref": "Cebraspe · PF · Agente, Escrivão e Papiloscopista · 2025",
+    "enunciado": "Cabe à Polícia Federal exercer, com exclusividade, as funções de polícia judiciária da União, dos estados e do Distrito Federal.",
+    "gabarito": "E",
+    "mecanica": "pegadinha",
+    "explicacao": {
+      "porque": "A exclusividade constitucional da Polícia Federal refere-se apenas à polícia judiciária da União; a polícia judiciária dos estados e do Distrito Federal cabe às polícias civis, ressalvada competência da União e infrações penais militares.",
+      "fundamento": "CF, art. 144, § 1º, IV, e § 4º.",
+      "pegadinha": "Estende indevidamente a exclusividade da PF à esfera estadual e distrital.",
+      "dica": "PF = polícia judiciária exclusiva da União; Polícia Civil = polícia judiciária dos estados/DF."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "con-0769",
+    "tema": "Responsabilidade penal da pessoa jurídica por dano ambiental",
+    "ref": "Cebraspe · PF · Agente, Escrivão e Papiloscopista · 2025",
+    "enunciado": "Além das pessoas físicas, as pessoas jurídicas também podem ser responsabilizadas penalmente pela prática de crimes ambientais.",
+    "gabarito": "C",
+    "mecanica": "literal",
+    "explicacao": {
+      "porque": "A Constituição admite expressamente a responsabilização penal e administrativa de pessoas físicas e jurídicas por condutas lesivas ao meio ambiente, independentemente da obrigação de reparar os danos.",
+      "fundamento": "CF, art. 225, § 3º; Lei 9.605/1998, art. 3º.",
+      "pegadinha": "Item literal, sem armadilha.",
+      "dica": "Dano ambiental: pessoa física e jurídica podem responder penal e administrativamente."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "con-0770",
+    "tema": "Minérios em terras indígenas",
+    "ref": "Cebraspe · PF · Agente, Escrivão e Papiloscopista · 2025",
+    "enunciado": "A pesquisa e a lavra de minerais em terras indígenas só podem ser efetivadas mediante autorização do Congresso Nacional.",
+    "gabarito": "C",
+    "mecanica": "literal",
+    "explicacao": {
+      "porque": "A Constituição exige autorização do Congresso Nacional para a pesquisa e a lavra de riquezas minerais em terras indígenas, ouvidas as comunidades afetadas, assegurada participação nos resultados da lavra.",
+      "fundamento": "CF, art. 231, § 3º.",
+      "pegadinha": "Item literal e correto.",
+      "dica": "Minério em terra indígena: autorização do Congresso Nacional + oitiva das comunidades."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "con-0771",
+    "tema": "Patrulhamento de rodovias x ferrovias federais",
+    "ref": "Cebraspe · PF · Agente, Escrivão e Papiloscopista · 2025",
+    "enunciado": "O patrulhamento ostensivo das ferrovias federais compete à Polícia Rodoviária Federal.",
+    "gabarito": "E",
+    "mecanica": "pegadinha",
+    "explicacao": {
+      "porque": "A PRF realiza o patrulhamento ostensivo das rodovias federais; o patrulhamento das ferrovias federais é atribuído constitucionalmente à Polícia Ferroviária Federal. O item troca o modal de transporte e, por consequência, o órgão competente.",
+      "fundamento": "CF, art. 144, §§ 2º e 3º.",
+      "pegadinha": "Troca 'rodovias' por 'ferrovias', confundindo os órgãos competentes.",
+      "dica": "PRF = rodovias federais; Polícia Ferroviária Federal = ferrovias federais."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "con-0772",
+    "tema": "Limites da liberdade de imprensa",
+    "ref": "Cebraspe · PF · Delegado · 2025",
+    "enunciado": "Considere que uma empresa jornalística tenha publicado entrevista na qual o entrevistado tenha imputado falsamente a prática de crime a terceiro, mesmo havendo, à época da divulgação da informação, indícios concretos da falsidade da imputação, de modo que não fora observado o dever de cuidado da veracidade dos fatos. Nessa situação, em razão da proteção constitucional à liberdade de imprensa, a empresa jornalística que publicou a entrevista não será responsabilizada.",
+    "gabarito": "E",
+    "mecanica": "excecao",
+    "explicacao": {
+      "porque": "A liberdade de imprensa não confere imunidade absoluta; havendo indícios concretos de falsidade da imputação e descumprimento do dever de cuidado quanto à veracidade dos fatos, a empresa jornalística pode ser responsabilizada civilmente.",
+      "fundamento": "CF, art. 5º, V e X; STF, Tema 995.",
+      "pegadinha": "A própria descrição do caso (indícios de falsidade + ausência de dever de cuidado) afasta a imunidade absoluta que o item afirma existir.",
+      "dica": "Liberdade de imprensa não blinda publicação feita sem dever de cuidado com a veracidade."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "con-0773",
+    "tema": "Matérias vedadas à medida provisória",
+    "ref": "Cebraspe · PF · Delegado · 2025",
+    "enunciado": "É possível a edição de medida provisória que trate de matérias relacionadas a cidadania e a direito civil, tributário, urbanístico e financeiro.",
+    "gabarito": "E",
+    "mecanica": "excecao",
+    "explicacao": {
+      "porque": "A Constituição veda expressamente a edição de medida provisória sobre nacionalidade, cidadania, direitos políticos, partidos políticos e direito eleitoral, entre outras matérias; o item inclui indevidamente 'cidadania' entre as matérias permitidas.",
+      "fundamento": "CF, art. 62, § 1º, I, a.",
+      "pegadinha": "Insere uma matéria vedada (cidadania) no meio de matérias que podem, em tese, ser tratadas por MP.",
+      "dica": "MP não pode tratar de nacionalidade, cidadania, direitos políticos, partidos políticos e direito eleitoral."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "con-0774",
+    "tema": "Fundamentos e objetivos da ordem social",
+    "ref": "Cebraspe · PF · Delegado · 2025",
+    "enunciado": "A ordem social tem como fundamentos o trabalho e a justiça social e, como objetivos, o bem-estar e a distribuição de renda.",
+    "gabarito": "E",
+    "mecanica": "pegadinha",
+    "explicacao": {
+      "porque": "A base da ordem social é o primado do trabalho, e seus objetivos são o bem-estar e a justiça sociais; o item inverte essa estrutura e substitui 'justiça social' por 'distribuição de renda', termo estranho ao texto constitucional.",
+      "fundamento": "CF, art. 193.",
+      "pegadinha": "Troca a posição de fundamento e objetivo e insere expressão não prevista no dispositivo.",
+      "dica": "Ordem social: base = primado do trabalho; objetivos = bem-estar e justiça sociais."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "con-0775",
+    "tema": "Conceito de terras tradicionalmente ocupadas",
+    "ref": "Cebraspe · PF · Delegado · 2025",
+    "enunciado": "A tradicionalidade da ocupação indígena abrange as áreas habitadas por indígenas em caráter permanente, as utilizadas para suas atividades produtivas, as imprescindíveis à preservação dos recursos ambientais necessários a seu bem-estar e as necessárias à sua reprodução física e cultural sempre segundo os usos, costumes e tradição da comunidade.",
+    "gabarito": "C",
+    "mecanica": "literal",
+    "explicacao": {
+      "porque": "A Constituição não restringe a ocupação tradicional à habitação; inclui áreas produtivas, as necessárias à preservação de recursos ambientais e as indispensáveis à reprodução física e cultural da comunidade, conforme seus usos e costumes.",
+      "fundamento": "CF, art. 231, § 1º.",
+      "pegadinha": "Item literal e completo, cobrindo todos os elementos do conceito.",
+      "dica": "Terra indígena tradicional: habitação + produção + meio ambiente + reprodução física e cultural."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "con-0776",
+    "tema": "Cabimento do mandado de segurança individual",
+    "ref": "Cebraspe · PF · Delegado · 2025",
+    "enunciado": "Não cabe mandado de segurança individual para a proteção de interesses coletivos ou a defesa da ordem jurídica de forma abstrata.",
+    "gabarito": "C",
+    "mecanica": "conceito",
+    "explicacao": {
+      "porque": "O mandado de segurança individual protege direito líquido e certo do próprio impetrante, comprovável de plano, não servindo como instrumento genérico de defesa abstrata da legalidade nem substituindo os remédios próprios da tutela coletiva.",
+      "fundamento": "CF, art. 5º, LXIX e LXX; Lei 12.016/2009.",
+      "pegadinha": "Item correto, sem armadilha relevante.",
+      "dica": "MS individual = direito líquido e certo próprio; não serve para defesa abstrata ou coletiva."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "con-0777",
+    "tema": "Cabimento da ação popular",
+    "ref": "Cebraspe · PF · Delegado · 2025",
+    "enunciado": "A demonstração de prejuízo material aos cofres públicos não é condição para o cabimento da ação popular.",
+    "gabarito": "C",
+    "mecanica": "conceito",
+    "explicacao": {
+      "porque": "A ação popular protege também a moralidade administrativa, o meio ambiente e o patrimônio histórico e cultural; por isso, seu cabimento não depende exclusivamente de prejuízo financeiro aos cofres públicos.",
+      "fundamento": "CF, art. 5º, LXXIII.",
+      "pegadinha": "Item correto, sem armadilha relevante.",
+      "dica": "Ação popular não exige prejuízo financeiro; basta lesão a um dos bens constitucionalmente tutelados."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "con-0778",
+    "tema": "Fonte normativa da vedação à expulsão por vínculo familiar",
+    "ref": "Cebraspe · PF · Delegado · 2025",
+    "enunciado": "Estrangeiros com prole brasileira sob sua guarda, dependência econômica ou socioafetiva não estão sujeitos a expulsão, conforme previsto nos direitos e garantias constitucionais fundamentais.",
+    "gabarito": "E",
+    "mecanica": "pegadinha",
+    "explicacao": {
+      "porque": "A restrição à expulsão do estrangeiro com filho brasileiro sob guarda, dependência econômica ou socioafetiva está disciplinada na Lei de Migração, e não no rol constitucional de direitos e garantias fundamentais, embora relacionada à proteção da família.",
+      "fundamento": "Lei 13.445/2017, art. 55, II, a; CF, art. 5º.",
+      "pegadinha": "Confunde a fonte legal da regra (infraconstitucional) com previsão constitucional expressa.",
+      "dica": "Vedação à expulsão por vínculo familiar: Lei de Migração, não dispositivo constitucional específico."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "con-0779",
+    "tema": "Asilo político como princípio das relações internacionais",
+    "ref": "Cebraspe · PF · Delegado · 2025",
+    "enunciado": "A concessão de asilo político constitui princípio que rege as relações internacionais da República Federativa do Brasil.",
+    "gabarito": "C",
+    "mecanica": "literal",
+    "explicacao": {
+      "porque": "A concessão de asilo político figura entre os princípios constitucionais que regem as relações internacionais do Brasil, instituto distinto da naturalização e do reconhecimento de refúgio.",
+      "fundamento": "CF, art. 4º, X.",
+      "pegadinha": "Item literal, sem armadilha.",
+      "dica": "Asilo político = princípio constitucional das relações internacionais (art. 4º)."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "con-0780",
+    "tema": "Localização normativa da vedação à extradição por crime político",
+    "ref": "Cebraspe · PF · Delegado · 2025",
+    "enunciado": "Como princípio constitucional que rege as relações internacionais brasileiras, não será concedida a extradição de estrangeiros por crime político ou de opinião.",
+    "gabarito": "E",
+    "mecanica": "pegadinha",
+    "explicacao": {
+      "porque": "A vedação à extradição por crime político ou de opinião existe, mas está prevista no rol de direitos e garantias fundamentais, e não entre os princípios que regem as relações internacionais; o item confunde os arts. 5º e 4º da Constituição.",
+      "fundamento": "CF, art. 5º, LII.",
+      "pegadinha": "Atribui à vedação de extradição a classificação de princípio das relações internacionais (art. 4º), quando na verdade é direito fundamental (art. 5º).",
+      "dica": "Vedação a extraditar por crime político = art. 5º, LII, não art. 4º."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "con-0781",
+    "tema": "Hipóteses de extradição do naturalizado",
+    "ref": "Cebraspe · PF · Delegado · 2025",
+    "enunciado": "Por ser vedada a distinção entre brasileiros natos e naturalizados, estes não estão sujeitos a extradição.",
+    "gabarito": "E",
+    "mecanica": "excecao",
+    "explicacao": {
+      "porque": "O brasileiro nato não é extraditado; já o naturalizado pode ser extraditado por crime comum praticado antes da naturalização ou por comprovado envolvimento em tráfico ilícito de entorpecentes, na forma da lei — distinções previstas na própria Constituição.",
+      "fundamento": "CF, art. 5º, LI, e art. 12, § 2º.",
+      "pegadinha": "Generaliza a vedação de extradição a todo naturalizado, ignorando as exceções expressas do art. 5º, LI.",
+      "dica": "Naturalizado pode ser extraditado: crime comum pré-naturalização ou tráfico de drogas."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "con-0782",
+    "tema": "Solidariedade intergeracional na proteção ambiental",
+    "ref": "Cebraspe · PF · Delegado · 2025",
+    "enunciado": "A CF consagra o princípio da responsabilidade ambiental entre as gerações, impondo às gerações presentes o dever de defender e preservar o meio ambiente ecologicamente equilibrado para si e para as gerações vindouras.",
+    "gabarito": "C",
+    "mecanica": "literal",
+    "explicacao": {
+      "porque": "A Constituição impõe ao Poder Público e à coletividade o dever de defender e preservar o meio ambiente ecologicamente equilibrado tanto para as gerações presentes quanto para as futuras.",
+      "fundamento": "CF, art. 225, caput.",
+      "pegadinha": "Item literal, sem armadilha.",
+      "dica": "Meio ambiente: dever de proteção para gerações presentes e futuras."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "con-0783",
+    "tema": "Revista invertida em visitas a pessoas vulneráveis",
+    "ref": "Cebraspe · PF · Agente Administrativo · 2025",
+    "enunciado": "Nos presídios, o procedimento de revista em criança, adolescente ou pessoa com deficiência intelectual que não possa expressar seu consentimento válido deve ser substituído pela revista invertida, que é direcionada à pessoa a ser visitada.",
+    "gabarito": "C",
+    "mecanica": "literal",
+    "explicacao": {
+      "porque": "O STF determinou que, quando o visitante é criança, adolescente ou pessoa com deficiência intelectual incapaz de consentir validamente, a revista deve recair sobre a pessoa visitada (revista invertida), evitando submeter o vulnerável a procedimento invasivo.",
+      "fundamento": "STF, Tema 998.",
+      "pegadinha": "Item literal, reflete entendimento consolidado do STF.",
+      "dica": "Revista invertida: recai sobre o visitado quando o visitante é vulnerável e não pode consentir."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "con-0784",
+    "tema": "Competência da União sobre diretrizes e bases da educação",
+    "ref": "Cebraspe · PF · Agente Administrativo · 2025",
+    "enunciado": "Norma estadual ou municipal que proíbe o uso da linguagem neutra de gênero nas instituições de ensino e nos órgãos públicos é inconstitucional, por invadir competência legislativa da União.",
+    "gabarito": "C",
+    "mecanica": "conceito",
+    "explicacao": {
+      "porque": "O STF considera inconstitucionais normas estaduais ou municipais que proíbem a linguagem neutra de gênero no ensino, por invadirem a competência privativa da União para legislar sobre diretrizes e bases da educação nacional.",
+      "fundamento": "CF, art. 22, XXIV; jurisprudência do STF sobre linguagem neutra.",
+      "pegadinha": "A inconstitucionalidade decorre da invasão de competência, não de a Constituição impor o uso da linguagem neutra.",
+      "dica": "Proibir/permitir linguagem neutra no ensino é tema de competência da União (diretrizes e bases)."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "con-0785",
+    "tema": "Atribuições do presidente e dos ministros de Estado",
+    "ref": "Cebraspe · PF · Agente Administrativo · 2025",
+    "enunciado": "Compete ao presidente da República expedir instruções para a execução de leis, decretos e regulamentos.",
+    "gabarito": "E",
+    "mecanica": "pegadinha",
+    "explicacao": {
+      "porque": "Expedir instruções para a execução de leis, decretos e regulamentos é atribuição constitucional dos ministros de Estado; ao presidente cabe expedir decretos e regulamentos para a fiel execução das leis.",
+      "fundamento": "CF, art. 84, IV, e art. 87, parágrafo único, II.",
+      "pegadinha": "Troca a autoridade competente (presidente em vez de ministro de Estado) e o tipo de ato praticado.",
+      "dica": "Decretos e regulamentos = presidente; instruções para sua execução = ministros de Estado."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "con-0786",
+    "tema": "Filiação partidária como condição de elegibilidade",
+    "ref": "Cebraspe · PF · Agente Administrativo · 2025",
+    "enunciado": "Conforme o entendimento jurisprudencial do STF, a candidatura aos cargos de presidente ou de vice-presidente da República é permitida a indivíduos que não tenham filiação partidária.",
+    "gabarito": "E",
+    "mecanica": "excecao",
+    "explicacao": {
+      "porque": "A filiação partidária é condição constitucional de elegibilidade; o sistema brasileiro não admite, por essa regra, candidatura avulsa à Presidência ou à Vice-Presidência da República.",
+      "fundamento": "CF, art. 14, § 3º, V.",
+      "pegadinha": "Nega uma regra vigente (exigência de filiação partidária) como se houvesse exceção para a Presidência.",
+      "dica": "Candidatura a qualquer cargo eletivo exige filiação partidária, inclusive para presidente."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "con-0787",
+    "tema": "Competência legislativa municipal do Distrito Federal",
+    "ref": "Cebraspe · PF · Agente Administrativo · 2025",
+    "enunciado": "O Distrito Federal possui as mesmas competências legislativas dos estados, porém, por não ser dividido em municípios, não pode legislar a respeito de matérias afetas aos municípios.",
+    "gabarito": "E",
+    "mecanica": "pegadinha",
+    "explicacao": {
+      "porque": "A Constituição veda a divisão do Distrito Federal em municípios, mas lhe atribui as competências legislativas reservadas tanto a estados quanto a municípios; a ausência de municípios não elimina essa competência legislativa municipal.",
+      "fundamento": "CF, art. 32, caput e § 1º.",
+      "pegadinha": "Nega exatamente a regra do art. 32, § 1º, que soma as competências estaduais e municipais no DF.",
+      "dica": "DF não é dividido em municípios, mas tem competência legislativa sobre matérias municipais."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "con-0788",
+    "tema": "Teto remuneratório e verbas estaduais",
+    "ref": "Cebraspe · PF · Agente Administrativo · 2025",
+    "enunciado": "Lei estadual não pode estabelecer a inclusão de verbas remuneratórias para servidores públicos como exceção ao teto constitucional.",
+    "gabarito": "C",
+    "mecanica": "conceito",
+    "explicacao": {
+      "porque": "Lei estadual não pode criar exceção remuneratória ao teto constitucional por meio da simples denominação de verbas; é a natureza jurídica da verba, e não o rótulo dado pela lei, que determina sua inclusão no teto.",
+      "fundamento": "CF, art. 37, XI e § 11.",
+      "pegadinha": "Item correto, sem armadilha relevante.",
+      "dica": "Teto remuneratório: natureza da verba importa, não o nome que a lei estadual lhe dá."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "con-0789",
+    "tema": "Piso de um salário mínimo para benefícios substitutivos",
+    "ref": "Cebraspe · PF · Agente Administrativo · 2025",
+    "enunciado": "Qualquer benefício que venha a substituir o salário de contribuição ou o rendimento do trabalho do segurado da previdência social não poderá ser estabelecido em valor mensal inferior ao salário mínimo.",
+    "gabarito": "C",
+    "mecanica": "literal",
+    "explicacao": {
+      "porque": "O piso de um salário mínimo mensal aplica-se aos benefícios que substituem o salário de contribuição ou o rendimento do trabalho do segurado, não devendo ser estendido automaticamente a toda prestação previdenciária acessória.",
+      "fundamento": "CF, art. 201, § 2º.",
+      "pegadinha": "Pode-se tentar estender esse piso a benefícios acessórios que não substituem renda, o que não é correto.",
+      "dica": "Piso de 1 salário mínimo vale só para benefícios substitutivos de renda/contribuição."
+    },
+    "lote": 900,
+    "origem": "banca"
   }
 ]

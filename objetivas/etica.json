@@ -6859,5 +6859,49 @@
       "dica": "Pense no sistema como dois níveis complementares: orientação nacional (CEP) e execução local (Comissões setoriais)."
     },
     "lote": 1
+  },
+  {
+    "id": "oet-0324",
+    "tema": "etic-900",
+    "enunciado": "No contexto de um programa de compliance e integridade em um órgão público, assinale a alternativa correta acerca do alcance dos treinamentos regulares sobre condutas éticas e legais.",
+    "alternativas": [
+      "Os treinamentos devem ser direcionados apenas aos colaboradores de níveis hierárquicos superiores, por terem maior responsabilidade sobre as políticas internas.",
+      "Os treinamentos devem alcançar os diferentes níveis da organização, com conteúdo adequado às responsabilidades e aos riscos de cada função.",
+      "Os treinamentos são dispensáveis quando já existe um código de ética formalmente aprovado pela instituição.",
+      "Os treinamentos devem se restringir aos setores jurídico e de auditoria, por serem os responsáveis legais pela apuração de desvios.",
+      "Os treinamentos só são obrigatórios para servidores recém-ingressos, não havendo necessidade de reciclagem periódica."
+    ],
+    "gabarito": "B",
+    "explicacao": {
+      "texto": "Um programa de integridade eficaz pressupõe que o treinamento em compliance alcance todos os níveis hierárquicos, com conteúdo ajustado às responsabilidades e aos riscos de cada posição, e não apenas a cúpula da organização.",
+      "exemplos": [
+        "Um servidor de atendimento ao público também precisa saber identificar e reportar uma tentativa de suborno, não só o diretor do órgão.",
+        "Um operador de sistemas que lida com dados sigilosos deve ser treinado sobre os limites éticos de acesso, mesmo sem cargo de chefia."
+      ],
+      "dica": "Compliance eficaz é para todos os níveis, do estagiário à direção, cada um com o treinamento proporcional ao seu risco."
+    },
+    "lote": 900
+  },
+  {
+    "id": "oet-0325",
+    "tema": "etic-900",
+    "enunciado": "Em relação aos fatores de sucesso de um programa de compliance em uma organização pública, assinale a alternativa correta.",
+    "alternativas": [
+      "O sucesso do programa depende essencialmente de sua existência formal, independentemente do apoio da alta administração.",
+      "O sucesso do programa depende do comprometimento da alta administração, que deve apoiar a implementação de controles internos eficazes e promover uma cultura de comunicação aberta sobre condutas éticas.",
+      "O sucesso do programa está condicionado exclusivamente à aplicação de sanções exemplares aos servidores de baixo escalão.",
+      "O sucesso do programa prescinde de qualquer forma de controle interno, bastando a publicação de um código de conduta.",
+      "O sucesso do programa depende apenas de auditorias externas periódicas, sendo irrelevante o papel da liderança interna."
+    ],
+    "gabarito": "B",
+    "explicacao": {
+      "texto": "Um programa de integridade só se sustenta quando a alta administração apoia diretamente a implementação de controles internos e estimula uma cultura de comunicação aberta sobre condutas éticas; sem esse apoio, o programa tende a ser apenas formal e perder efetividade.",
+      "exemplos": [
+        "Uma direção que incentiva canais de denúncia e trata reclamações com seriedade fortalece a cultura de integridade.",
+        "Um programa de compliance que existe só no papel, sem apoio da cúpula para investigar denúncias, tende a ser ineficaz na prática."
+      ],
+      "dica": "Sem o compromisso visível da alta administração, compliance vira letra morta."
+    },
+    "lote": 900
   }
 ]

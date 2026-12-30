@@ -53902,5 +53902,389 @@
     },
     "lote": 1,
     "origem": "banca"
+  },
+  {
+    "id": "lep-3370",
+    "tema": "Ação penal no abuso de autoridade",
+    "ref": "Cebraspe · Câmara dos Deputados · Policial Legislativo · 2026",
+    "enunciado": "Os crimes previstos na Lei n.º 13.869/2019 são de ação penal pública incondicionada, sendo incabível a queixa subsidiária.",
+    "gabarito": "E",
+    "mecanica": "excecao",
+    "explicacao": {
+      "porque": "A ação penal nos crimes de abuso de autoridade é pública incondicionada, mas isso não afasta a ação penal privada subsidiária quando o Ministério Público fica inerte além do prazo legal.",
+      "fundamento": "Lei 13.869/2019, art. 3º.",
+      "pegadinha": "O item generaliza a regra da ação pública incondicionada para excluir uma garantia constitucional (a queixa subsidiária), que existe justamente para suprir a inércia do MP.",
+      "dica": "Ação pública incondicionada não elimina a queixa subsidiária: MP inerte abre espaço para o ofendido agir."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "lep-3371",
+    "tema": "Investigação sem indícios e abuso de autoridade",
+    "ref": "Cebraspe · Câmara dos Deputados · Policial Legislativo · 2026",
+    "enunciado": "A instauração de procedimento investigatório penal contra alguém, sem a existência de qualquer indício da prática de crime, configura abuso de autoridade, ressalvada a hipótese de investigação preliminar devidamente fundamentada.",
+    "gabarito": "C",
+    "mecanica": "literal",
+    "explicacao": {
+      "porque": "A lei pune expressamente a instauração de investigação sem qualquer indício de autoria ou materialidade, mas afasta a tipicidade quando existe fundamentação legítima para diligências preliminares.",
+      "fundamento": "Lei 13.869/2019, arts. 1º, § 1º, e 27.",
+      "pegadinha": "A exceção da investigação preliminar fundamentada é o detalhe que, se ignorado, faria parecer que toda investigação sem indícios é automaticamente crime.",
+      "dica": "Investigar sem qualquer indício é abuso; investigação preliminar fundamentada é exceção válida."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "lep-3372",
+    "tema": "Reparação de danos no abuso de autoridade",
+    "ref": "Cebraspe · PCDF · Delegado · 2026",
+    "enunciado": "Conforme o microssistema de proteção contra o abuso de autoridade (Lei n.º 13.869/2019), a fixação na sentença do valor mínimo para reparação dos danos causados pela infração é considerada um efeito automático da condenação, devendo o juiz estabelecer esse montante indenizatório de ofício.",
+    "gabarito": "E",
+    "mecanica": "pegadinha",
+    "explicacao": {
+      "porque": "A fixação do valor mínimo de reparação depende de pedido expresso do ofendido na denúncia ou queixa; o juiz não pode arbitrá-lo de ofício como efeito automático.",
+      "fundamento": "Lei 13.869/2019, art. 4º, I.",
+      "pegadinha": "O item troca 'efeito a requerimento' por 'efeito automático de ofício', o que inverte a exigência de provocação da parte interessada.",
+      "dica": "Reparação mínima no abuso de autoridade exige requerimento do ofendido; não é de ofício."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "lep-3373",
+    "tema": "Efeitos da condenação por tortura",
+    "ref": "Cebraspe · PCDF · Delegado · 2026",
+    "enunciado": "A perda do cargo, da função ou do emprego público da pessoa condenada pelo crime de tortura é efeito automático da sentença condenatória.",
+    "gabarito": "C",
+    "mecanica": "literal",
+    "explicacao": {
+      "porque": "A Lei de Tortura prevê a perda do cargo, função ou emprego público como efeito automático da condenação, além da interdição para seu exercício pelo dobro do prazo da pena.",
+      "fundamento": "Lei 9.455/1997, art. 1º, § 5º.",
+      "pegadinha": "Diferente de outros efeitos penais que dependem de motivação específica na sentença, aqui a perda do cargo decorre diretamente da condenação.",
+      "dica": "Tortura: perda do cargo é automática; interdição dura o dobro da pena."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "lep-3374",
+    "tema": "Colaboração premiada e momento de celebração",
+    "ref": "Cebraspe · PCDF · Delegado · 2026",
+    "enunciado": "A Lei de Combate às Organizações Criminosas autoriza que a formalização de colaboração premiada seja realizada somente após o oferecimento da denúncia, vedando a sua celebração no curso do inquérito policial em razão da ausência de contraditório e de controle jurisdicional neste momento.",
+    "gabarito": "E",
+    "mecanica": "pegadinha",
+    "explicacao": {
+      "porque": "A colaboração premiada pode ser negociada e formalizada já durante a fase de investigação, inclusive no inquérito policial, estando sempre sujeita a homologação e controle judicial de legalidade e voluntariedade.",
+      "fundamento": "Lei 12.850/2013, arts. 3º-A a 7º.",
+      "pegadinha": "O item inventa uma exigência (denúncia prévia) que a lei não traz; o controle judicial ocorre na homologação, não impede o acordo na fase investigativa.",
+      "dica": "Colaboração premiada pode nascer no inquérito; o controle judicial vem na homologação."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "lep-3375",
+    "tema": "Ação controlada nos crimes de drogas",
+    "ref": "Cebraspe · PCDF · Delegado · 2026",
+    "enunciado": "Em qualquer fase da persecução penal dos crimes previstos na Lei Antidrogas, admite-se, mediante autorização judicial e prévia oitiva do Ministério Público, a não atuação policial imediata sobre portadores de drogas ilícitas ou de insumos destinados à sua produção, com o objetivo de identificar e responsabilizar maior número de integrantes da cadeia criminosa, sem óbice à futura responsabilização penal dos envolvidos.",
+    "gabarito": "C",
+    "mecanica": "literal",
+    "explicacao": {
+      "porque": "A ação controlada permite retardar a intervenção policial para mapear toda a cadeia criminosa, desde que haja autorização judicial precedida de manifestação do Ministério Público.",
+      "fundamento": "Lei 11.343/2006, art. 53, II.",
+      "pegadinha": "A exigência dupla — autorização judicial e oitiva prévia do MP — é o ponto que costuma ser suprimido ou invertido em itens sobre o tema.",
+      "dica": "Ação controlada no tráfico: autorização judicial + MP ouvido antes, em qualquer fase."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "lep-3376",
+    "tema": "Prescrição nos crimes ambientais de pessoa jurídica",
+    "ref": "Cebraspe · PCDF · Delegado · 2026",
+    "enunciado": "Suponha que uma pessoa jurídica tenha sido condenada por poluição hídrica (Lei n.º 9.605/1998) e que, na execução da pena de multa, alegue prescrição com prazo próprio e distinto do Código Penal, afastando a aplicação subsidiária deste. A tese defensiva estaria correta.",
+    "gabarito": "E",
+    "mecanica": "pegadinha",
+    "explicacao": {
+      "porque": "A legislação ambiental admite a aplicação subsidiária do Código Penal, inclusive quanto aos prazos prescricionais; a existência de penas específicas para pessoas jurídicas não cria, por si só, um sistema prescricional totalmente autônomo.",
+      "fundamento": "Lei 9.605/1998, art. 79; CP, arts. 109 e 114.",
+      "pegadinha": "O item usa a especialização das penas da pessoa jurídica para sugerir uma 'prescrição própria' que a lei não estabelece de forma independente do CP.",
+      "dica": "Lei ambiental é especial, mas não exclui a aplicação subsidiária do CP para prescrição."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "lep-3377",
+    "tema": "Hipóteses de improcedência na representação do ECA",
+    "ref": "Cebraspe · PF · Agente, Escrivão e Papiloscopista · 2025",
+    "enunciado": "O pedido do Ministério Público para aplicação de medida socioeducativa deverá ser julgado improcedente pela autoridade judiciária nas seguintes hipóteses: comprovação da inexistência do fato; ausência de prova da existência do fato; não caracterização do fato como ato infracional; e falta de prova da participação do adolescente no ato infracional.",
+    "gabarito": "C",
+    "mecanica": "literal",
+    "explicacao": {
+      "porque": "O ECA elenca exatamente essas quatro hipóteses como causas de improcedência da representação, todas ligadas à falta de certeza sobre o fato ou sobre a autoria/participação do adolescente.",
+      "fundamento": "ECA, art. 189, I a IV.",
+      "pegadinha": "É uma enumeração literal da lei; o risco é confundir 'não caracterização como ato infracional' com outras causas de extinção de punibilidade.",
+      "dica": "Quatro causas de improcedência no ECA: fato inexistente, fato não provado, não é infração, autoria não provada."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "lep-3378",
+    "tema": "Apreensão e alienação de bens no tráfico",
+    "ref": "Cebraspe · PF · Agente, Escrivão e Papiloscopista · 2025",
+    "enunciado": "A apreensão dos meios de transporte e dos maquinários, utensílios, instrumentos e objetos de qualquer natureza utilizados para a prática, habitual ou não, do tráfico ilícito de drogas deve ser imediatamente comunicada pela autoridade de polícia judiciária ao juízo competente, que, no prazo de trinta dias, deve determinar a alienação dos bens apreendidos, excetuadas as armas.",
+    "gabarito": "C",
+    "mecanica": "literal",
+    "explicacao": {
+      "porque": "A lei exige comunicação imediata ao juízo e fixa prazo de trinta dias para a decisão sobre alienação dos bens apreendidos, ressalvando expressamente as armas dessa destinação.",
+      "fundamento": "Lei 11.343/2006, art. 61, caput e § 1º.",
+      "pegadinha": "O item não exige uso habitual do bem no tráfico para a apreensão, e a ressalva das armas é o detalhe que mais costuma ser testado.",
+      "dica": "Bens do tráfico: comunicação imediata, alienação em 30 dias, armas ficam de fora dessa regra."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "lep-3379",
+    "tema": "Regime inicial no crime de tortura por omissão",
+    "ref": "Cebraspe · PF · Agente, Escrivão e Papiloscopista · 2025",
+    "enunciado": "O condenado por crime de tortura, bem como aquele que se houver omitido em face das condutas que o caracterizam quando tinha o dever de evitá-las ou apurá-las, iniciará o cumprimento da pena em regime fechado.",
+    "gabarito": "E",
+    "mecanica": "excecao",
+    "explicacao": {
+      "porque": "A própria Lei de Tortura excepciona a modalidade omissiva da regra de início obrigatório em regime fechado, que se aplica à forma comissiva; além disso, a fixação do regime deve observar a individualização da pena.",
+      "fundamento": "Lei 9.455/1997, art. 1º, §§ 2º e 7º; princípio da individualização da pena.",
+      "pegadinha": "O item generaliza o regime fechado obrigatório para a tortura por omissão, ignorando a exceção expressa da lei para essa modalidade.",
+      "dica": "Tortura comissiva: regime fechado obrigatório. Tortura por omissão: a lei abre exceção."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "lep-3380",
+    "tema": "Comunicação de extravio de arma por empresa de segurança",
+    "ref": "Cebraspe · PF · Agente, Escrivão e Papiloscopista · 2025",
+    "enunciado": "Pratica crime o proprietário de empresa de segurança e transporte de valores que, nas primeiras 24 horas depois de sofrer perda, furto, roubo ou outra forma de extravio de arma de fogo, acessório ou munição que estejam sob sua guarda, deixa de registrar ocorrência policial e de comunicar o fato à Polícia Federal.",
+    "gabarito": "C",
+    "mecanica": "literal",
+    "explicacao": {
+      "porque": "O Estatuto do Desarmamento impõe ao responsável pela empresa de segurança o dever de registrar ocorrência e comunicar o extravio à Polícia Federal dentro das primeiras 24 horas, sob pena de responsabilização penal pela omissão.",
+      "fundamento": "Lei 10.826/2003, art. 13, parágrafo único.",
+      "pegadinha": "O prazo de 24 horas e o dever de comunicar à Polícia Federal (não a qualquer órgão) são os pontos centrais desse tipo penal omissivo.",
+      "dica": "Empresa de segurança: extraviou arma, tem 24h para registrar ocorrência e avisar a PF."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "lep-3381",
+    "tema": "Natureza da ação penal nos crimes ambientais",
+    "ref": "Cebraspe · PF · Agente, Escrivão e Papiloscopista · 2025",
+    "enunciado": "Nas infrações penais derivadas de condutas e atividades lesivas ao meio ambiente, a ação penal é pública incondicionada.",
+    "gabarito": "C",
+    "mecanica": "literal",
+    "explicacao": {
+      "porque": "Os crimes ambientais são processados mediante ação penal pública incondicionada, não dependendo de representação da vítima nem de queixa privada.",
+      "fundamento": "Lei 9.605/1998, art. 26.",
+      "pegadinha": "A regra é direta, mas não dispensa a observância dos demais pressupostos processuais comuns a qualquer ação penal.",
+      "dica": "Crime ambiental: ação penal pública incondicionada, sem necessidade de representação."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "lep-3382",
+    "tema": "Transmissão de responsabilidade penal em incorporação empresarial",
+    "ref": "Cebraspe · PF · Delegado · 2025",
+    "enunciado": "Considere que a empresa fabricante de solventes XRT tenha sido denunciada por poluição (art. 54 da Lei n.º 9.605/1998) e que, no curso da ação penal, tenha ocorrido sua incorporação legítima e regular pela empresa ABC Química. Nessa situação, segundo entendimento do STJ, a sanção penal atingirá a empresa incorporadora.",
+    "gabarito": "E",
+    "mecanica": "pegadinha",
+    "explicacao": {
+      "porque": "A responsabilidade penal é pessoal e não se transmite automaticamente à pessoa jurídica incorporadora em caso de incorporação legítima e regular; a sucessão de obrigações civis não autoriza, por si, transportar a sanção penal.",
+      "fundamento": "CF, art. 5º, XLV; Lei 9.605/1998, art. 3º; STJ, REsp 1.977.172/PR.",
+      "pegadinha": "O item usa a lógica da sucessão empresarial (válida para dívidas civis) para tentar justificar a transferência de pena, o que viola a pessoalidade da responsabilidade penal.",
+      "dica": "Incorporação regular não transfere automaticamente a responsabilidade penal da incorporada para a incorporadora."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "lep-3383",
+    "tema": "Crimes ambientais de acumulação",
+    "ref": "Cebraspe · PF · Delegado · 2025",
+    "enunciado": "Diversos delitos previstos na Lei n.º 9.605/1998 são classificados como crimes de acumulação, ou seja, crimes em que a lesividade da conduta individual é diminuta, mas, quando o comportamento é repetido por um grande número de pessoas em um mesmo contexto de risco, a soma dessas ações gera lesividade relevante, justificando a punição da conduta individual em prol da proteção do bem jurídico a longo prazo.",
+    "gabarito": "C",
+    "mecanica": "conceito",
+    "explicacao": {
+      "porque": "A descrição corresponde à técnica dos crimes de acumulação na tutela ambiental: condutas isoladamente pouco lesivas são tipificadas porque, repetidas em escala, comprometem o bem jurídico coletivo.",
+      "fundamento": "Lei 9.605/1998; doutrina sobre delitos de acumulação na tutela penal ambiental.",
+      "pegadinha": "Isso não dispensa a tipicidade da conduta individual nem autoriza punir qualquer comportamento; é uma justificativa para a técnica legislativa, não uma flexibilização da prova do crime.",
+      "dica": "Crime de acumulação: pouco lesivo isoladamente, mas grave quando multiplicado por muitos agentes."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "lep-3384",
+    "tema": "Busca domiciliar noturna e abuso de autoridade",
+    "ref": "Cebraspe · PF · Delegado · 2025",
+    "enunciado": "Caracteriza o crime de violação de domicílio qualificada a ação de um policial, consciente e voluntariamente, conhecendo a ilegalidade de sua conduta, ingressar em casa alheia às 4 horas da madrugada, em cumprimento a mandado de busca e apreensão.",
+    "gabarito": "E",
+    "mecanica": "pegadinha",
+    "explicacao": {
+      "porque": "O cumprimento de mandado de busca domiciliar antes das 5 horas, quando irregular, é enquadrado como figura específica da Lei de Abuso de Autoridade, e não como violação de domicílio qualificada do Código Penal.",
+      "fundamento": "Lei 13.869/2019, arts. 1º, § 1º, e 22, § 1º, III.",
+      "pegadinha": "O item usa o tipo penal comum (violação de domicílio) quando a situação narrada já é tratada por norma especial mais específica para agentes públicos.",
+      "dica": "Busca domiciliar fora do horário por policial: figura específica do abuso de autoridade, não violação de domicílio comum."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "lep-3385",
+    "tema": "Destinação de instrumentos apreendidos em infração ambiental",
+    "ref": "Cebraspe · PF · Delegado · 2025",
+    "enunciado": "A Lei de Crimes Ambientais determina que os instrumentos utilizados na prática de infração ambiental sejam doados a instituições científicas e educacionais.",
+    "gabarito": "E",
+    "mecanica": "pegadinha",
+    "explicacao": {
+      "porque": "A lei prevê a venda dos instrumentos utilizados na infração, garantida sua descaracterização por meio de reciclagem, e não a doação a instituições científicas e educacionais, destinação prevista para outros bens apreendidos.",
+      "fundamento": "Lei 9.605/1998, art. 25, § 5º.",
+      "pegadinha": "O item confunde a destinação dos instrumentos (venda com reciclagem) com a regra aplicável a produtos e subprodutos, que pode envolver doação.",
+      "dica": "Instrumentos da infração ambiental: regra é a venda com reciclagem, não doação."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "lep-3386",
+    "tema": "Requisitos para apreensão de instrumentos em infração ambiental",
+    "ref": "Cebraspe · PF · Delegado · 2025",
+    "enunciado": "Considerando a jurisprudência do STJ, é correto afirmar que, independentemente de o uso dos instrumentos apreendidos ser específico, exclusivo ou habitual, é permitida sua apreensão, em razão da prática de infração ambiental.",
+    "gabarito": "C",
+    "mecanica": "literal",
+    "explicacao": {
+      "porque": "A apreensão de instrumento utilizado em infração ambiental não exige que o uso ilícito seja específico, exclusivo ou habitual; basta o vínculo do bem com a conduta infracional descrita.",
+      "fundamento": "Lei 9.605/1998, art. 25; STJ, Tema Repetitivo 1.036.",
+      "pegadinha": "A tentação é exigir requisitos adicionais (uso exclusivo ou habitual) que o STJ expressamente afastou para autorizar a apreensão.",
+      "dica": "Para apreender instrumento de infração ambiental, basta o vínculo com a prática, sem exigir uso exclusivo ou habitual."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "lep-3387",
+    "tema": "Arma desmuniciada e posse irregular",
+    "ref": "Cebraspe · PF · Perito (Física Forense) · 2025",
+    "enunciado": "Não se configura o crime de posse irregular de arma de fogo quando a arma está desmuniciada ou com defeito de funcionamento, uma vez que, nesses casos, não há efetiva lesão ao bem jurídico tutelado pela norma penal.",
+    "gabarito": "E",
+    "mecanica": "excecao",
+    "explicacao": {
+      "porque": "A posse irregular de arma de fogo é crime de perigo abstrato: o fato de a arma estar desmuniciada ou com defeito não a torna automaticamente atípica, diferente da hipótese de incapacidade absoluta e comprovada de disparar, tratada de forma própria pela jurisprudência.",
+      "fundamento": "Lei 10.826/2003, art. 12; STJ, HC 445.564/SP.",
+      "pegadinha": "O item generaliza para 'desmuniciada ou com defeito' uma exceção que o STJ reserva apenas para a ineficácia absoluta e comprovada da arma.",
+      "dica": "Arma desmuniciada ou com defeito simples ainda configura posse irregular; só a ineficácia absoluta tem tratamento diferenciado."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "lep-3388",
+    "tema": "Registro de arma e autorização de porte",
+    "ref": "Cebraspe · PF · Perito (Física Forense) · 2025",
+    "enunciado": "A expedição do registro da arma de fogo autoriza seu proprietário a transportá-la consigo em via pública, desde que com a documentação regular e a arma desmuniciada.",
+    "gabarito": "E",
+    "mecanica": "pegadinha",
+    "explicacao": {
+      "porque": "O registro autoriza manter a arma nos locais permitidos por lei, mas não concede, por si só, autorização para transportá-la ou portá-la em via pública; essa autorização depende de porte ou trânsito específico, independentemente de estar desmuniciada e com documentação regular.",
+      "fundamento": "Lei 10.826/2003, arts. 5º, 6º e 10.",
+      "pegadinha": "O item mistura dois institutos distintos: registro (posse em local autorizado) e porte/trânsito (circulação em via pública), tratando-os como equivalentes.",
+      "dica": "Registro autoriza manter a arma em casa; portar na rua exige autorização específica de porte ou trânsito."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "lep-3389",
+    "tema": "Aquisição de munição vinculada ao calibre registrado",
+    "ref": "Cebraspe · PF · Perito (Física Forense) · 2025",
+    "enunciado": "A aquisição de munição somente é permitida no calibre correspondente à arma registrada e na quantidade estabelecida no regulamento da referida lei.",
+    "gabarito": "C",
+    "mecanica": "literal",
+    "explicacao": {
+      "porque": "A lei vincula a compra de munição ao calibre da arma registrada e limita a quantidade conforme o regulamento, de modo que ter arma registrada não autoriza aquisição de munição de qualquer calibre ou em quantidade ilimitada.",
+      "fundamento": "Lei 10.826/2003, art. 4º, § 2º.",
+      "pegadinha": "A dupla limitação — calibre compatível e quantidade regulamentar — é o que costuma ser testado nesse tipo de item.",
+      "dica": "Munição só no calibre da arma registrada e dentro da quantidade do regulamento."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "lep-3390",
+    "tema": "Porte funcional não regulariza posse irregular de arma de terceiro",
+    "ref": "Cebraspe · PF · Perito (Física Forense) · 2025",
+    "enunciado": "É típica a conduta de policial que, mesmo tendo autorização legal para portar arma de fogo, mantém em sua residência arma de fogo de uso permitido registrada em nome de terceiro e sem certificado federal, pois o Estatuto do Desarmamento exige o cumprimento das formalidades legais mesmo pelos agentes públicos.",
+    "gabarito": "C",
+    "mecanica": "pegadinha",
+    "explicacao": {
+      "porque": "A autorização funcional para portar arma não regulariza automaticamente a posse de qualquer arma em casa: registro em nome de terceiro e ausência da documentação exigida mantêm a irregularidade, mesmo tratando-se de policial.",
+      "fundamento": "Lei 10.826/2003, arts. 5º, 6º e 12.",
+      "pegadinha": "A condição de agente público com porte funcional não afasta a exigência de que cada arma esteja devidamente registrada em nome de quem a possui.",
+      "dica": "Porte funcional do policial não cobre arma de terceiro sem certificado em sua casa: continua irregular."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "lep-3391",
+    "tema": "Omissão de cautela com arma acessível a menor",
+    "ref": "Cebraspe · PF · Perito (Física Forense) · 2025",
+    "enunciado": "Considere que João, colecionador de armas legalmente autorizado, guardasse em sua residência uma arma de fogo em armário sem tranca, e que seu filho de 15 anos, aproveitando a ausência dos pais, tenha pegado a arma e levado à rua, apontando-a em direção aos vizinhos durante uma brincadeira. Nesse caso, João poderá responder pelo crime de omissão de cautela, por deixar de observar as precauções necessárias para impedir que menor de 18 anos se apoderasse de arma sob sua posse.",
+    "gabarito": "C",
+    "mecanica": "literal",
+    "explicacao": {
+      "porque": "A lei impõe ao responsável pela arma o dever de impedir que menor de 18 anos dela se apodere; deixá-la acessível em armário sem tranca, e o filho efetivamente a pegando, preenche a conduta típica, mesmo sendo o pai colecionador autorizado.",
+      "fundamento": "Lei 10.826/2003, art. 13.",
+      "pegadinha": "A autorização de colecionador não afasta o dever de cautela quanto ao acesso de menores à arma, que é um dever autônomo.",
+      "dica": "Omissão de cautela: deixar arma acessível a menor de 18 anos configura o crime, mesmo com posse legal da arma."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "lep-3392",
+    "tema": "Omissão de cautela independe de dano efetivo",
+    "ref": "Cebraspe · STM · Agente da Polícia Judicial · 2025",
+    "enunciado": "A omissão de cautela é punível apenas se resultar em efetivo dano, como o causado por menor com arma de fogo deixada acessível.",
+    "gabarito": "E",
+    "mecanica": "excecao",
+    "explicacao": {
+      "porque": "A omissão de cautela não exige a ocorrência de dano ou lesão efetiva provocada pelo menor; o tipo penal protege a segurança ao impor o dever de precaução, consumando-se com o simples apoderamento indevido.",
+      "fundamento": "Lei 10.826/2003, art. 13.",
+      "pegadinha": "O item acrescenta uma exigência de resultado lesivo que não consta da figura penal, que é de mera conduta quanto ao dever de cautela.",
+      "dica": "Omissão de cautela se consuma com o apoderamento pelo menor; não precisa haver dano ou lesão concreta."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "lep-3393",
+    "tema": "Ação penal e substituição de penas no abuso de autoridade",
+    "ref": "Cebraspe · TRF6 · Agente da Polícia Judicial · 2025",
+    "enunciado": "Os crimes de abuso de autoridade são de ação penal pública incondicionada, admitindo a substituição das penas privativas de liberdade por penas restritivas de direito, que poderão ser aplicadas autônoma ou cumulativamente.",
+    "gabarito": "C",
+    "mecanica": "literal",
+    "explicacao": {
+      "porque": "Os crimes da Lei de Abuso de Autoridade seguem ação penal pública incondicionada e a própria lei prevê penas restritivas de direitos substitutivas, como prestação de serviços à comunidade e suspensão do exercício da função, aplicáveis de forma autônoma ou cumulativa.",
+      "fundamento": "Lei 13.869/2019, arts. 3º e 5º.",
+      "pegadinha": "A lei não se limita a prever a ação pública incondicionada; também traz um rol próprio de penas restritivas de direitos substitutivas, distinto do regime geral do Código Penal.",
+      "dica": "Abuso de autoridade: ação pública incondicionada + penas restritivas de direitos próprias da lei, cumuláveis ou autônomas."
+    },
+    "lote": 900,
+    "origem": "banca"
   }
 ]

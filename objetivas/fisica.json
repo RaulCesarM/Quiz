@@ -7004,5 +7004,247 @@
       "dica": "A energia potencial gravitacional só tem sentido físico relativo a um referencial — o que importa fisicamente é a VARIAÇÃO entre dois pontos."
     },
     "lote": 901
+  },
+  {
+    "id": "ofs-0331",
+    "tema": "Velocidades médias",
+    "enunciado": "A respeito da velocidade escalar média e da velocidade vetorial média, assinale a opção correta.",
+    "alternativas": [
+      "Em uma pista circular, a velocidade vetorial média é equivalente à velocidade escalar média.",
+      "A velocidade vetorial média é sempre maior que a velocidade escalar.",
+      "A velocidade escalar média é nula quando o deslocamento é nulo.",
+      "Tanto a velocidade escalar média quanto a velocidade vetorial média dependem apenas do deslocamento total.",
+      "A velocidade escalar média depende do tempo e da distância percorrida, enquanto a velocidade vetorial média depende do deslocamento e do tempo."
+    ],
+    "gabarito": "E",
+    "explicacao": {
+      "texto": "A velocidade escalar média é a distância total percorrida dividida pelo tempo gasto, enquanto a velocidade vetorial média é o deslocamento (vetor que liga o ponto inicial ao final) dividido pelo mesmo tempo. Por usarem grandezas diferentes no numerador (distância x deslocamento), elas só coincidem quando o percurso é retilíneo e sem retorno.",
+      "exemplos": [
+        "Em uma volta completa numa pista circular, a distância percorrida é positiva, mas o deslocamento é nulo, logo a velocidade vetorial média é zero enquanto a escalar não é.",
+        "Um corredor que vai e volta no mesmo trajeto tem velocidade escalar média alta (percorreu bastante distância), mas velocidade vetorial média nula, pois terminou onde começou."
+      ],
+      "dica": "Associe: velocidade ESCALAR → distância; velocidade VETORIAL → deslocamento. Se o percurso 'volta ao início', a vetorial tende a zero."
+    },
+    "lote": 900
+  },
+  {
+    "id": "ofs-0332",
+    "tema": "Movimento circular e referenciais não inerciais",
+    "enunciado": "Em determinada avenida, o motorista de um veículo coletivo fez uma manobra em curva, e um passageiro teve a sensação de que uma força o estava empurrando para fora da curva. Considerando a situação hipotética precedente, julgue os itens: I A sensação descrita pelo passageiro é causada por uma força centrífuga real que atua sobre ele. II A força que mantém o veículo na trajetória curva é a força centrípeta, cujo vetor aponta para o ponto central da curva. III A sensação descrita pelo passageiro é explicada pelo princípio da inércia, pois o corpo tende a manter sua trajetória retilínea. IV Como o veículo é um referencial não inercial, a sensação descrita pelo passageiro só poderá ser explicada caso seja introduzida uma força fictícia. Estão certos apenas os itens",
+    "alternativas": [
+      "I e II.",
+      "I e IV.",
+      "II e III.",
+      "I, III e IV.",
+      "II, III e IV."
+    ],
+    "gabarito": "E",
+    "explicacao": {
+      "texto": "Do ponto de vista de quem está fora do veículo (referencial inercial), não existe força centrífuga real: o passageiro apenas tende a seguir em linha reta por inércia, enquanto o veículo é empurrado pela força centrípeta real em direção ao centro da curva. Já do ponto de vista de quem está dentro do veículo (referencial não inercial, pois acelera), para explicar a sensação de ser 'jogado para fora' é preciso inventar uma força fictícia, a centrífuga. Por isso o item I é falso (a força centrífuga não é real) e os itens II, III e IV são verdadeiros.",
+      "exemplos": [
+        "Um passageiro em pé num ônibus que faz uma curva sente-se empurrado para o lado de fora; na verdade, seu corpo tende a seguir reto e é o ônibus que muda de direção sob ele.",
+        "Ao girar um balde de água na ponta de uma corda, a tração da corda é a força centrípeta real que mantém o balde em círculo; não existe uma força externa real 'puxando' o balde para fora."
+      ],
+      "dica": "Força centrípeta é sempre real e aponta para o centro; força centrífuga só existe em referenciais não inerciais, como um artifício para 'equilibrar' as equações."
+    },
+    "lote": 900
+  },
+  {
+    "id": "ofs-0333",
+    "tema": "Primeira lei de Newton",
+    "enunciado": "De acordo com a 1.ª lei de Newton, um corpo",
+    "alternativas": [
+      "tende a resistir à força que atua sobre ele, em sentido contrário.",
+      "tende a permanecer em repouso sempre.",
+      "tende a acelerar quando não há forças externas.",
+      "tende a manter seu estado de movimento ou repouso, a menos que uma força externa atue sobre ele.",
+      "tende a parar quando não há forças externas."
+    ],
+    "gabarito": "D",
+    "explicacao": {
+      "texto": "A primeira lei de Newton (lei da inércia) diz que, na ausência de força resultante externa, um corpo mantém seu estado de movimento: se estava parado, continua parado; se estava em movimento retilíneo uniforme, continua nesse movimento. Ela não diz que o corpo sempre tende a parar, nem que sempre tende ao repouso — isso só vale se ele já estava parado.",
+      "exemplos": [
+        "Uma bola de boliche lançada numa pista sem atrito continuaria em linha reta e com velocidade constante indefinidamente, sem forças externas para alterá-la.",
+        "Um livro parado sobre a mesa permanece parado justamente porque não há força resultante atuando sobre ele."
+      ],
+      "dica": "Inércia = resistência à mudança de estado de movimento, não tendência a parar ou a acelerar."
+    },
+    "lote": 900
+  },
+  {
+    "id": "ofs-0334",
+    "tema": "Gravitação e movimento circular",
+    "enunciado": "Os satélites artificiais não caem sobre a Terra porque",
+    "alternativas": [
+      "eles estão fora do alcance da gravidade terrestre.",
+      "a força centrípeta é maior que a força gravitacional.",
+      "a força de empuxo os mantém em órbita.",
+      "eles não sofrem ação da gravidade.",
+      "sua velocidade tangencial cria uma trajetória curva que acompanha a curvatura da Terra."
+    ],
+    "gabarito": "E",
+    "explicacao": {
+      "texto": "A gravidade continua atuando normalmente sobre o satélite, fornecendo a aceleração centrípeta necessária para curvar sua trajetória. A velocidade tangencial do satélite é tal que, enquanto ele 'cai' em direção ao centro da Terra, a superfície terrestre também se curva para baixo na mesma proporção, de modo que o satélite nunca se aproxima do solo: ele está em queda livre contínua em torno do planeta.",
+      "exemplos": [
+        "É como lançar uma pedra cada vez mais forte horizontalmente de um penhasco: em certo ponto, a velocidade é tão alta que a pedra 'cai' na mesma taxa em que a Terra se curva, e ela nunca toca o chão — isso é, essencialmente, uma órbita.",
+        "A Estação Espacial Internacional está sob forte atração gravitacional (quase a mesma de perto da superfície), mas sua alta velocidade tangencial a mantém em órbita, em vez de cair."
+      ],
+      "dica": "Não existe 'ausência de gravidade' no espaço próximo à Terra; o que existe é queda livre orbital, graças à velocidade tangencial adequada."
+    },
+    "lote": 900
+  },
+  {
+    "id": "ofs-0335",
+    "tema": "Segunda lei de Newton e lei de Hooke",
+    "enunciado": "Por meio de um acelerômetro rudimentar formado por uma mola ideal à qual está presa uma massa de 50 g, deseja-se saber a aceleração de subida de um elevador (a partir do repouso até atingir a velocidade final). Para tanto, primeiro mediu-se, ainda no solo, fora do elevador, a deformação da mola em relação ao seu comprimento natural, tendo sido obtido o valor de 5,0 cm. Em seguida, já dentro do elevador, com a mola nele fixada, mediu-se novamente a deformação da mola durante o período em que o elevador subia, com aceleração constante. Nessa nova situação, obteve-se uma deformação de 5,5 cm. Com base na situação hipotética descrita, e assumindo o módulo da aceleração gravitacional local como igual a 10,0 m/s², assinale a opção que apresenta a aceleração do elevador.",
+    "alternativas": [
+      "1,0 m/s²",
+      "1,2 m/s²",
+      "1,5 m/s²",
+      "2,0 m/s²",
+      "2,2 m/s²"
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "Em repouso no solo, a força elástica equilibra o peso: k·(0,050 m) = (0,050 kg)·(10,0 m/s²), o que dá k = 10 N/m. Dentro do elevador acelerando, a mola estica mais (0,055 m), exercendo força F = k·x = 10 × 0,055 = 0,55 N. O peso continua sendo 0,50 N, então a força resultante sobre a massa é 0,55 − 0,50 = 0,05 N. Pela segunda lei de Newton, a = F/m = 0,05 / 0,050 = 1,0 m/s².",
+      "exemplos": [
+        "É o mesmo princípio de uma balança de mola em um elevador: quando ele acelera para cima, o peso aparente (indicado pela mola) aumenta em relação ao peso real.",
+        "Se o elevador descesse acelerando, a deformação da mola diminuiria, indicando uma aceleração resultante para baixo."
+      ],
+      "dica": "Primeiro calcule a constante elástica k usando a situação de equilíbrio (fora do elevador); depois use F_resultante = k·Δx − P para achar a aceleração pela 2ª lei de Newton."
+    },
+    "lote": 900
+  },
+  {
+    "id": "ofs-0336",
+    "tema": "Movimento circular: projeção sobre um eixo",
+    "enunciado": "Suponha que uma máquina de costura antiga, acionada por manivela montada na borda de uma roda que se conecta a engrenagens que transmitem um movimento de sobe e desce ao eixo vertical da agulha, tenha sido colocada sobre uma mesa plana e horizontal, iluminada por uma fonte de luz cujos raios incidem verticalmente sobre a mesa. Suponha, ainda, que a roda da máquina gire em movimento circular e uniforme em torno de seu eixo horizontal. Nesse caso, o movimento descrito pela sombra da manivela sobre a superfície horizontal da mesa é do tipo",
+    "alternativas": [
+      "circular e uniformemente variado.",
+      "retilíneo e uniforme.",
+      "harmônico simples.",
+      "circular e uniforme.",
+      "retilíneo e uniformemente variado."
+    ],
+    "gabarito": "C",
+    "explicacao": {
+      "texto": "Quando se projeta um ponto que descreve movimento circular uniforme sobre um diâmetro (ou sobre uma reta no plano da mesa, perpendicular aos raios de luz verticais), a posição projetada varia de forma senoidal com o tempo — isto é, oscila entre dois extremos passando por velocidades e acelerações que também variam de forma senoidal. Essa é exatamente a definição de movimento harmônico simples (MHS), e não um movimento retilíneo uniforme nem circular.",
+      "exemplos": [
+        "É o mesmo efeito de observar, de perfil, um cavalo de um carrossel girando: seu movimento vertical aparente é um vaivém suave, típico de MHS.",
+        "O ponteiro de um relógio analógico, se observado apenas por sua sombra projetada numa parede sob luz frontal, pareceria oscilar para frente e para trás em vez de girar."
+      ],
+      "dica": "Toda projeção de um MCU sobre uma reta do seu plano é um MHS — relação clássica entre movimento circular e movimento oscilatório."
+    },
+    "lote": 900
+  },
+  {
+    "id": "ofs-0337",
+    "tema": "Movimento periódico: período e frequência",
+    "enunciado": "Ainda com base na descrição da máquina de costura cuja manivela projeta uma sombra em movimento harmônico simples, é correto concluir que, se a roda da máquina girar a uma razão de duas revoluções por segundo, o período e a frequência do movimento da sombra serão, respectivamente, iguais a",
+    "alternativas": [
+      "1 segundo e 1 Hz.",
+      "1 segundo e 2 Hz.",
+      "0,5 segundo e 2 Hz.",
+      "0,5 segundo e 1 Hz.",
+      "2 segundos e 0,5 Hz."
+    ],
+    "gabarito": "C",
+    "explicacao": {
+      "texto": "Duas revoluções por segundo equivalem diretamente a uma frequência de 2 Hz. O período é o inverso da frequência, logo T = 1/f = 1/2 = 0,5 s. Como a sombra completa uma oscilação completa a cada volta da roda, ela tem exatamente o mesmo período e a mesma frequência do movimento circular que a origina.",
+      "exemplos": [
+        "Se um ventilador gira a 3 voltas por segundo, sua frequência é 3 Hz e o período é 1/3 s ≈ 0,33 s.",
+        "Um pêndulo que oscila 1 vez a cada 2 segundos tem frequência de 0,5 Hz e período de 2 s — a relação T = 1/f é sempre recíproca."
+      ],
+      "dica": "Frequência e período são sempre inversos um do outro: T = 1/f e f = 1/T, nunca se somam nem se multiplicam diretamente."
+    },
+    "lote": 900
+  },
+  {
+    "id": "ofs-0338",
+    "tema": "Movimento circular e projeção harmônica (equação do MHS)",
+    "enunciado": "A roda de uma máquina de costura (cuja manivela projeta uma sombra em MHS) tem diâmetro igual a 20 cm e gira a uma razão de cinco revoluções por segundo. Considerando essa situação hipotética e sabendo que a fase inicial é nula, assinale a opção em que é corretamente apresentada a equação que descreve o deslocamento x da sombra da manivela em função do tempo, em unidades do SI.",
+    "alternativas": [
+      "x = 0,10 cos(10πt) m",
+      "x = 0,20 sen(5,0πt) m",
+      "x = 0,10 cos(10πt + 10) m",
+      "x = 0,20 sen(5,0πt + 0,10) m",
+      "x = 0,10 cos(5,0t) m"
+    ],
+    "gabarito": "A",
+    "explicacao": {
+      "texto": "A amplitude do MHS é o raio da roda, metade do diâmetro: A = 0,20/2 = 0,10 m. A frequência angular é ω = 2πf = 2π × 5,0 = 10π rad/s. Com fase inicial nula, a equação padrão do MHS em cosseno é x = A·cos(ωt), o que dá x = 0,10 cos(10πt), em metros, já em unidades do SI.",
+      "exemplos": [
+        "Se o diâmetro fosse 10 cm e a frequência 2 Hz, teríamos A = 0,05 m e ω = 4π rad/s, logo x = 0,05 cos(4πt) m.",
+        "Dobrar a frequência de rotação dobra ω e, portanto, deixa a oscilação da sombra duas vezes mais rápida, sem alterar a amplitude."
+      ],
+      "dica": "Amplitude = raio (metade do diâmetro); ω = 2πf; com fase inicial zero, use x = A·cos(ωt). Sempre converta cm para m antes de montar a equação."
+    },
+    "lote": 900
+  },
+  {
+    "id": "ofs-0339",
+    "tema": "Cinemática do MHS: aceleração máxima",
+    "enunciado": "Considerando-se que π = 3 e que o movimento da agulha de uma máquina de costura seja harmônico simples, com amplitude de 0,3 cm e frequência de 600 vibrações por minuto, é correto afirmar que o módulo da máxima aceleração da agulha será igual a",
+    "alternativas": [
+      "3,24 m/s² quando a agulha estiver na posição central de equilíbrio.",
+      "10,8 m/s² quando a agulha estiver na posição central de equilíbrio.",
+      "3,60 m/s² quando a agulha atingir o máximo afastamento da posição central de equilíbrio.",
+      "3,60 m/s² quando a agulha estiver na posição central de equilíbrio.",
+      "10,8 m/s² quando a agulha atingir o máximo afastamento da posição central de equilíbrio."
+    ],
+    "gabarito": "E",
+    "explicacao": {
+      "texto": "Primeiro converte-se a frequência: 600 vibrações por minuto equivalem a 600/60 = 10 Hz. A amplitude em metros é 0,3 cm = 0,003 m. A frequência angular é ω = 2πf = 2 × 3 × 10 = 60 rad/s (usando π = 3 como pede o enunciado). No MHS, a aceleração máxima vale ω²·A = 60² × 0,003 = 3.600 × 0,003 = 10,8 m/s², e ela ocorre justamente nos extremos do movimento, onde o afastamento em relação ao centro é máximo (não no centro, onde a aceleração é nula).",
+      "exemplos": [
+        "Em um pêndulo simples, a aceleração também é máxima nos pontos de maior afastamento (onde a velocidade é zero) e nula no ponto mais baixo (onde a velocidade é máxima).",
+        "Se a amplitude da agulha fosse dobrada para 0,6 cm, mantendo a mesma frequência, a aceleração máxima também dobraria, pois a = ω²A é diretamente proporcional à amplitude."
+      ],
+      "dica": "No MHS, a aceleração é máxima nos extremos (afastamento máximo) e nula no centro — o oposto da velocidade, que é máxima no centro e nula nos extremos."
+    },
+    "lote": 900
+  },
+  {
+    "id": "ofs-0340",
+    "tema": "Primeira e segunda leis de Newton",
+    "enunciado": "Caso alguém suba, em velocidade constante, por uma corda presa ao teto, a intensidade da força média com que essa pessoa puxa a corda",
+    "alternativas": [
+      "será maior que a da força peso.",
+      "será igual a da força peso.",
+      "será menor que a da força peso.",
+      "irá variar de acordo com a distância entre a pessoa e o chão.",
+      "não dependerá da massa da pessoa."
+    ],
+    "gabarito": "B",
+    "explicacao": {
+      "texto": "Velocidade constante significa aceleração nula, e pela segunda lei de Newton isso exige que a força resultante sobre a pessoa também seja nula. Como as únicas forças atuando são o peso (para baixo) e a tração da corda (para cima, por reação à puxada da pessoa), essas duas forças devem ter a mesma intensidade para se equilibrarem. Logo, a força com que a pessoa puxa a corda tem a mesma intensidade do seu peso.",
+      "exemplos": [
+        "Uma pessoa pendurada parada (velocidade zero, que também é 'constante') também puxa a corda com força igual ao próprio peso, pelo mesmo motivo de equilíbrio.",
+        "Se a pessoa acelerasse para cima, precisaria puxar a corda com força maior que o peso, já que haveria uma força resultante para cima."
+      ],
+      "dica": "Velocidade constante (incluindo repouso) sempre implica resultante nula — não confunda 'subir' com 'acelerar': aqui a subida é uniforme, sem aceleração."
+    },
+    "lote": 900
+  },
+  {
+    "id": "ofs-0341",
+    "tema": "Energia mecânica: cinética, potencial gravitacional e elástica",
+    "enunciado": "Considere que um prédio esteja em chamas, que uma pessoa esteja no 4.º andar desse prédio, a 10 metros de altura, e que a única saída possível para essa pessoa seja a janela. Considere, ainda, que uma cama elástica tenha sido colocada no solo para amortecer a queda dessa pessoa, caso ela pule. Com base nessa situação hipotética e considerando que essa pessoa tenha pulado, julgue os itens: I A energia potencial gravitacional dessa pessoa irá se transformar em energia cinética durante a queda, antes de atingir a cama elástica. II Ao atingir a cama elástica, a energia potencial gravitacional e a energia cinética dessa pessoa serão transformadas em energia potencial elástica. III Ao final, não houve perda de energia, pois toda energia potencial gravitacional foi transformada em energia cinética. Assinale a opção correta.",
+    "alternativas": [
+      "Apenas o item II está certo.",
+      "Apenas o item III está certo.",
+      "Apenas os itens I e II estão certos.",
+      "Apenas os itens I e III estão certos.",
+      "Todos os itens estão certos."
+    ],
+    "gabarito": "C",
+    "explicacao": {
+      "texto": "Durante a queda livre (antes de tocar a cama elástica), a energia potencial gravitacional da pessoa realmente se converte em energia cinética, o que torna o item I correto. Ao entrar em contato com a cama elástica e deformá-la, a energia (tanto a que já era cinética quanto o que restava de potencial gravitacional, enquanto ainda desce um pouco) é armazenada como energia potencial elástica da cama, confirmando o item II. Já o item III está errado porque, ao final, nem toda a energia potencial gravitacional virou energia cinética: parte dela foi armazenada como energia potencial elástica na cama, e ainda pode haver perdas por dissipação (calor, deformação permanente etc.).",
+      "exemplos": [
+        "É análogo a uma bola de borracha caindo e comprimindo uma mola no chão: a energia de queda vira energia elástica armazenada na mola antes de ser devolvida (parcialmente) à bola.",
+        "Um saltador de bungee jump tem sua energia potencial gravitacional convertida em cinética durante a queda e depois em energia potencial elástica do elástico esticado, com uma pequena perda de energia em cada oscilação."
+      ],
+      "dica": "Em transformações de energia, sempre pergunte 'para onde foi cada parcela?' — raramente toda a energia potencial vira só cinética quando há um elemento elástico envolvido."
+    },
+    "lote": 900
   }
 ]

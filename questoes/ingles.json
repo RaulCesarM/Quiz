@@ -7442,5 +7442,245 @@
     },
     "lote": 1,
     "origem": "banca"
+  },
+  {
+    "id": "ing-0557",
+    "tema": "sentido contextual de adjetivo (ordinary)",
+    "ref": "Cebraspe · Câmara dos Deputados · Policial Legislativo · 2026",
+    "enunciado": "No trecho \"police have carefully circumscribed roles that require close and positive relations with ordinary citizens\", \"ordinary citizens\" são pessoas que representam o cidadão comum de uma sociedade democrática.",
+    "gabarito": "C",
+    "mecanica": "literal",
+    "explicacao": {
+      "porque": "O adjetivo 'ordinary' é usado em oposição a autoridades ou grupos específicos, indicando as pessoas comuns da sociedade.",
+      "fundamento": "No texto-base, o contraste é entre o trabalho da polícia e a população em geral, não especialistas ou elites.",
+      "pegadinha": "Candidatos podem associar 'ordinary' a sentido pejorativo (pessoas sem importância), o que não é o caso aqui.",
+      "dica": "'Ordinary' em inglês formal costuma significar 'comum/usual', raramente tem conotação negativa como em alguns usos informais."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "ing-0558",
+    "tema": "comparação entre modelos de policiamento",
+    "ref": "Cebraspe · Câmara dos Deputados · Policial Legislativo · 2026",
+    "enunciado": "Os autores contrapõem dois papéis distintos da polícia, cada um associado a uma forma específica de exercício do poder político em uma sociedade.",
+    "gabarito": "C",
+    "mecanica": "conceito",
+    "explicacao": {
+      "porque": "O texto estrutura-se em dois parágrafos que descrevem o papel da polícia em regimes autocráticos e em regimes democráticos.",
+      "fundamento": "A conjunção 'By contrast' no início do segundo parágrafo sinaliza explicitamente essa comparação estrutural.",
+      "pegadinha": "O item é uma descrição correta da organização argumentativa do texto, sem distorções.",
+      "dica": "Fique atento a marcadores de contraste ('by contrast', 'however', 'whereas'): eles costumam indicar a divisão central do texto."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "ing-0559",
+    "tema": "inferência sobre escopo de atuação policial",
+    "ref": "Cebraspe · Câmara dos Deputados · Policial Legislativo · 2026",
+    "enunciado": "É correto inferir do primeiro parágrafo do texto que investigar crimes comuns contra cidadãos não faz parte das atribuições da polícia em nações autocráticas.",
+    "gabarito": "E",
+    "mecanica": "pegadinha",
+    "explicacao": {
+      "porque": "O texto diz apenas que esse tipo de crime é 'uma preocupação menor' para a polícia autocrática, não que ela não tenha essa atribuição.",
+      "fundamento": "Há diferença entre baixa prioridade e ausência total de competência; o texto afirma apenas a primeira.",
+      "pegadinha": "O item transforma uma gradação ('less of a concern') em uma exclusão absoluta, o que extrapola o que está escrito.",
+      "dica": "Expressões como 'less of a concern' indicam grau, não eliminação total de uma função — desconfie de itens que absolutizam gradações."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "ing-0560",
+    "tema": "relação de causa entre limites institucionais e uso de armas",
+    "ref": "Cebraspe · Câmara dos Deputados · Policial Legislativo · 2026",
+    "enunciado": "Segundo o texto, as limitações impostas ao trabalho policial em sociedades democráticas são motivadas pelo fato de o uso de armas ser quase inexistente.",
+    "gabarito": "E",
+    "mecanica": "pegadinha",
+    "explicacao": {
+      "porque": "O texto apresenta a raridade do uso de armas como uma característica do policiamento democrático, não como a causa dos limites impostos a ele.",
+      "fundamento": "Os limites institucionais decorrem do modelo democrático de proximidade com a comunidade, e não de uma suposta escassez de armamento.",
+      "pegadinha": "O item inverte a relação lógica, transformando uma consequência/característica em causa.",
+      "dica": "Questões sobre causa e efeito em inglês exigem atenção a conectores como 'because', 'due to', 'since' — quando ausentes, desconfie de relações causais inventadas pelo item."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "ing-0561",
+    "tema": "conectores de alternativa (rather / instead)",
+    "ref": "Cebraspe · Câmara dos Deputados · Policial Legislativo · 2026",
+    "enunciado": "As palavras \"Rather\" e \"Instead\", usadas respectivamente no final do primeiro parágrafo e no quarto período do segundo parágrafo, poderiam ser trocadas entre si sem tornar o texto incoerente.",
+    "gabarito": "C",
+    "mecanica": "conceito",
+    "explicacao": {
+      "porque": "Ambos os conectores introduzem uma alternativa à ideia anterior, cumprindo função semântica equivalente nos dois trechos.",
+      "fundamento": "'Rather' e 'instead' indicam substituição de uma expectativa por outra opção, mantendo a lógica argumentativa do texto.",
+      "pegadinha": "Não há diferença de sentido relevante entre os dois usos no contexto apresentado.",
+      "dica": "'Rather' e 'instead' são frequentemente intercambiáveis quando introduzem uma alternativa a algo mencionado antes."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "ing-0562",
+    "tema": "inferência sobre sistema de favorecimento (patronage)",
+    "ref": "Cebraspe · Câmara dos Deputados · Policial Legislativo · 2026",
+    "enunciado": "Na frase \"The police are therefore typically politicized, with appointments being part of the patronage system that rewards regime loyalists\", os autores sugerem que, em sociedades autoritárias, a qualificação adequada pode não ser suficiente para alguém se tornar policial.",
+    "gabarito": "C",
+    "mecanica": "parafrase",
+    "explicacao": {
+      "porque": "Um sistema de nomeações baseado em lealdade política implica que critérios técnicos de qualificação não são o fator decisivo para o ingresso.",
+      "fundamento": "'Patronage system' descreve nomeações por favorecimento político, e não por mérito profissional isoladamente.",
+      "pegadinha": "O item exige inferência (não está escrito literalmente), mas é consistente com o que o texto descreve sobre o sistema de nomeações.",
+      "dica": "'Patronage' remete a favorecimento/apadrinhamento político — associe sempre a critérios não meritocráticos."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "ing-0563",
+    "tema": "conectores de causa e finalidade",
+    "ref": "Cebraspe · Câmara dos Deputados · Policial Legislativo · 2026",
+    "enunciado": "\"Given that\", em \"Given that risk is a product of threat\", e \"to the effect that\", em \"can convey a discouraging message to potential attackers, to the effect that they should expect to confront professional security measures\", podem ser respectivamente substituídos por \"Because\" e \"because\" sem alterar o sentido original do texto.",
+    "gabarito": "E",
+    "mecanica": "pegadinha",
+    "explicacao": {
+      "porque": "'Given that' realmente introduz uma premissa de natureza causal, mas 'to the effect that' apresenta o conteúdo/teor de uma mensagem, não sua causa.",
+      "fundamento": "Substituir 'to the effect that' por 'because' trocaria uma relação de conteúdo por uma relação causal, alterando o sentido.",
+      "pegadinha": "O item generaliza para os dois conectores uma equivalência que só é válida para o primeiro.",
+      "dica": "'To the effect that' introduz o teor/sentido de uma afirmação, equivalente a 'no sentido de que' — não é sinônimo de 'porque'."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "ing-0564",
+    "tema": "efeitos duplos de uma mensagem de segurança",
+    "ref": "Cebraspe · Câmara dos Deputados · Policial Legislativo · 2026",
+    "enunciado": "Como mencionado ao final do texto, a mensagem sobre a revista do tipo aeroportuária divulgada em um site parlamentar pode ter um efeito duplo sobre as pessoas, mesmo que não lhes sejam reveladas suas implicações exatas.",
+    "gabarito": "C",
+    "mecanica": "parafrase",
+    "explicacao": {
+      "porque": "O texto indica que a mesma mensagem pode tranquilizar o público em geral e, ao mesmo tempo, dissuadir potenciais atacantes.",
+      "fundamento": "Esse duplo efeito é descrito no período final do trecho de apoio, sem detalhamento do procedimento de segurança em si.",
+      "pegadinha": "Nenhuma armadilha relevante: o item resume corretamente a ideia central do último período.",
+      "dica": "Em textos sobre comunicação estratégica, busque sempre dois públicos-alvo distintos (aqui: público geral e ameaças) e seus efeitos diferentes."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "ing-0565",
+    "tema": "referência pronominal (which)",
+    "ref": "Cebraspe · Câmara dos Deputados · Policial Legislativo · 2026",
+    "enunciado": "No trecho \"threat actors differ enormously in their intentions and capabilities, which also change over time\", \"which\" refere-se a \"threat actors\".",
+    "gabarito": "E",
+    "mecanica": "pegadinha",
+    "explicacao": {
+      "porque": "O pronome relativo 'which' retoma o elemento mais próximo e semanticamente compatível, que são 'intentions and capabilities', e não os agentes em si.",
+      "fundamento": "São as intenções e capacidades que mudam com o tempo, não os próprios atores de ameaça enquanto categoria.",
+      "pegadinha": "O item atribui o referente ao sujeito da oração anterior, ignorando a proximidade e a coerência semântica com o objeto.",
+      "dica": "Em referência pronominal, verifique sempre qual elemento faz sentido lógico com o verbo que segue o pronome (aqui, 'change over time' combina com características, não com pessoas)."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "ing-0566",
+    "tema": "inferência sobre sucesso na redução de ameaças",
+    "ref": "Cebraspe · Câmara dos Deputados · Policial Legislativo · 2026",
+    "enunciado": "Com base no texto, é correto concluir que a possibilidade de êxito na redução de ameaças varia conforme o grau de determinação e a capacidade dos agentes que representam o risco.",
+    "gabarito": "C",
+    "mecanica": "parafrase",
+    "explicacao": {
+      "porque": "O texto afirma que reduzir ameaças é especialmente difícil quando os agentes são determinados e capazes, o que implica variação de dificuldade conforme essas características.",
+      "fundamento": "Essa relação está no segundo parágrafo, ao tratar da dificuldade de reduzir o elemento 'ameaça' do risco de segurança.",
+      "pegadinha": "O item apenas reformula a ideia de proporcionalidade já presente no texto, sem distorção.",
+      "dica": "Questões de inferência 'correta' costumam apenas reformular uma relação já explícita no texto — compare termo a termo antes de marcar errado."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "ing-0567",
+    "tema": "modalização (risk / might) e grau de certeza",
+    "ref": "Cebraspe · Câmara dos Deputados · Policial Legislativo · 2026",
+    "enunciado": "De acordo com o texto, com as \"carefully crafted security-minded communications\", os potenciais atacantes são desencorajados e capturados antes de conseguirem causar qualquer dano.",
+    "gabarito": "E",
+    "mecanica": "pegadinha",
+    "explicacao": {
+      "porque": "O texto usa termos de possibilidade ('risk of being caught', 'might be deterred'), não de certeza ou garantia de captura.",
+      "fundamento": "Modalizadores como 'risk' e 'might' indicam probabilidade, não um resultado assegurado.",
+      "pegadinha": "O item transforma uma possibilidade/risco em um resultado garantido e automático, o que não está no texto.",
+      "dica": "Palavras como 'might', 'may', 'risk of' sinalizam modalização (possibilidade) — itens que as convertem em certeza absoluta tendem a estar errados."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "ing-0568",
+    "tema": "referência de thereof",
+    "ref": "Cebraspe · Câmara dos Deputados · Policial Legislativo · 2026",
+    "enunciado": "A expressão \"some combination thereof\", em \"reducing the threat, reducing the vulnerability, or reducing the impact (or some combination thereof)\", indica necessariamente uma combinação apenas dos dois últimos fatores mencionados: redução de vulnerabilidade e redução de impacto.",
+    "gabarito": "E",
+    "mecanica": "pegadinha",
+    "explicacao": {
+      "porque": "'Thereof' retoma o conjunto dos três elementos enumerados antes (ameaça, vulnerabilidade e impacto), não apenas os dois últimos.",
+      "fundamento": "A expressão é usada para indicar qualquer combinação possível entre as três formas de redução de risco citadas.",
+      "pegadinha": "O item restringe indevidamente o alcance do referente a apenas parte dos elementos enumerados.",
+      "dica": "'Thereof' geralmente retoma todo o conjunto citado anteriormente, não apenas o elemento mais próximo — confira a lista completa antes de aceitar uma restrição."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "ing-0569",
+    "tema": "vocabulário em contexto (gaps)",
+    "ref": "Cebraspe · Instituto Rio Branco · Diplomata · 2026",
+    "enunciado": "A palavra \"gaps\", usada no segundo parágrafo, refere-se a falhas ou lacunas na implementação de padrões internacionais de direitos humanos.",
+    "gabarito": "C",
+    "mecanica": "literal",
+    "explicacao": {
+      "porque": "No contexto, 'gaps' está associado à implementação de padrões internacionais, indicando lacunas ou deficiências nesse processo.",
+      "fundamento": "O sentido de 'gap' como 'lacuna/falha' é o mais comum quando o substantivo vem ligado a palavras como 'implementation'.",
+      "pegadinha": "Candidatos podem pensar em 'gap' como espaço físico, sentido que não se aplica aqui.",
+      "dica": "Observe sempre o substantivo ao qual 'gap' se conecta: com 'implementation', 'knowledge', 'skills' etc., o sentido é de lacuna/deficiência, não de espaço físico."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "ing-0570",
+    "tema": "agentes da violação (estatais e privados)",
+    "ref": "Cebraspe · Instituto Rio Branco · Diplomata · 2026",
+    "enunciado": "Ao longo do texto, as referências à violência e à discriminação contra pessoas LGBT e intersexo destacam violações características de agentes estatais, bem como outras que também podem resultar de ações de particulares.",
+    "gabarito": "C",
+    "mecanica": "conceito",
+    "explicacao": {
+      "porque": "O texto menciona violações cometidas tanto por autoridades/Estado quanto práticas discriminatórias que ocorrem no âmbito privado, como no acesso a emprego e moradia.",
+      "fundamento": "A proteção descrita no texto abrange tanto a atuação do poder público quanto a conduta de particulares.",
+      "pegadinha": "Nenhuma armadilha relevante: o item sintetiza corretamente o alcance das violações descritas.",
+      "dica": "Em textos sobre direitos humanos, distinga sempre violações 'estatais' (leis, políticas) de violações 'privadas' (discriminação individual, no emprego etc.)."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "ing-0571",
+    "tema": "grau de certeza (stops short of)",
+    "ref": "Cebraspe · Instituto Rio Branco · Diplomata · 2026",
+    "enunciado": "A afirmação feita no último período do texto não chega a fazer uma declaração categórica de que os países mencionados alcançaram o maior progresso na proteção dos direitos de gays e lésbicas.",
+    "gabarito": "C",
+    "mecanica": "literal",
+    "explicacao": {
+      "porque": "A expressão 'stops short of' indica que algo chega perto de uma afirmação plena, mas não a completa, suavizando o grau de certeza.",
+      "fundamento": "O trecho final usa uma formulação qualificada, e não uma afirmação absoluta sobre o progresso desses países.",
+      "pegadinha": "Nenhuma armadilha relevante: o item descreve corretamente o efeito do modalizador sobre a força da afirmação.",
+      "dica": "'Stop short of' significa 'não chegar a', 'ficar aquém de' — útil para identificar afirmações propositalmente não categóricas."
+    },
+    "lote": 900,
+    "origem": "banca"
   }
 ]

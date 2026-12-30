@@ -1609,5 +1609,325 @@
     },
     "lote": 2,
     "origem": "banca"
+  },
+  {
+    "id": "rlm-0101",
+    "tema": "Argumentação",
+    "ref": "Cebraspe · Câmara dos Deputados · Policial Legislativo · 2026",
+    "enunciado": "Considere as seguintes proposições de determinado deputado: A: “Se eu não voto favorável à matéria, serei punido pela legenda.”; B: “Se sou punido pela legenda, posso decepcionar os eleitores.”; C: “Vou votar favorável à matéria.”. Com base no argumento cujas premissas sejam as proposições A, B e C, é correto concluir que os eleitores não poderão ficar decepcionados.",
+    "gabarito": "E",
+    "mecanica": "pegadinha",
+    "explicacao": {
+      "porque": "A premissa C afirma que o deputado vota favoravelmente, o que torna falso o antecedente de A (“não voto favorável”). Uma condicional com antecedente falso não garante nada sobre o consequente: não se pode concluir se ele será ou não punido, nem, por extensão, se os eleitores ficarão ou não decepcionados.",
+      "fundamento": "Uma implicação P→Q só obriga a concluir Q quando se sabe que P é verdadeiro. Sabendo que P é falso, Q fica indeterminado.",
+      "pegadinha": "A banca tenta induzir a negar o antecedente de A e, a partir disso, negar o consequente em cadeia até B — isso é a falácia da negação do antecedente, não uma dedução válida.",
+      "dica": "Antecedente falso nunca autoriza concluir o consequente nem sua negação: a implicação simplesmente não informa nada sobre esse caso."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "rlm-0102",
+    "tema": "Equivalências",
+    "ref": "Cebraspe · Câmara dos Deputados · Policial Legislativo · 2026",
+    "enunciado": "Considere o conjunto universo dos deputados e os predicados a seguir: p(x): x é favorável à matéria. q(x): x vota favorável. Nesse caso, a frase “Existe deputado que não é favorável à matéria e sua votação não é favorável.” pode ser escrita, em representação simbólica, como ∃x ¬(p(x) → q(x)).",
+    "gabarito": "E",
+    "mecanica": "conceito",
+    "explicacao": {
+      "porque": "A negação de p(x)→q(x) equivale, pela regra da negação da condicional, a p(x) ∧ ¬q(x) — ou seja, “x é favorável e não vota favorável”. A frase do enunciado pede exatamente o oposto do antecedente: “não é favorável e não vota favorável”, isto é, ¬p(x) ∧ ¬q(x).",
+      "fundamento": "¬(P→Q) ≡ P ∧ ¬Q (negação da condicional).",
+      "pegadinha": "É fácil confundir “não p e não q” com a negação de “p implica q”; a negação da condicional mantém o antecedente afirmado e só nega o consequente.",
+      "dica": "Para negar p→q, escreva sempre p ∧ ¬q — nunca ¬p ∧ ¬q."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "rlm-0103",
+    "tema": "Contagem",
+    "ref": "Cebraspe · Câmara dos Deputados · Policial Legislativo · 2026",
+    "enunciado": "Duas comissões de avaliação serão formadas na Câmara dos Deputados: a CP, com exatos 5 membros (2 do partido A, 2 do partido B e 1 do partido R), e a CQ, com 5 ou 4 membros conforme o caso. Além dessas comissões, o presidente da Câmara pode solicitar grupos de trabalho com membros da bancada governamental (A e B), independente (R e S) e de oposição (Y e Z), com pelo menos um membro de cada bancada e, no máximo, 11 membros. O número total de formas distintas de se definirem as quantidades de membros de cada bancada que podem compor o grupo de trabalho técnico é 165.",
+    "gabarito": "C",
+    "mecanica": "calculo",
+    "explicacao": {
+      "porque": "Para cada total n de membros do grupo (de 3 a 11, já que há pelo menos 1 de cada uma das 3 bancadas), o número de formas de repartir n unidades em 3 bancadas com no mínimo 1 cada é C(n−1,2). Somando esse valor para n de 3 até 11, obtém-se C(2,2)+C(3,2)+...+C(10,2).",
+      "fundamento": "Pela identidade do taco de hóquei, ∑(k=2 até 10) C(k,2) = C(11,3) = 165, que é exatamente a soma pedida.",
+      "pegadinha": "O item pede apenas as quantidades por bancada (uma contagem de composições), não quais pessoas específicas ocupam as vagas — por isso não se usa combinação sobre os membros individuais aqui.",
+      "dica": "“Pelo menos 1 de cada, total variável até um máximo” é sinal de somar soluções inteiras positivas usando a identidade do taco de hóquei."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "rlm-0104",
+    "tema": "Contagem",
+    "ref": "Cebraspe · Câmara dos Deputados · Policial Legislativo · 2026",
+    "enunciado": "A comissão CP deverá ser formada obrigatoriamente por exatos 5 membros, em que 2 devem ser deputados do partido A (que tem 4 disponíveis), 2 do partido B (5 disponíveis) e 1 do partido R (8 disponíveis). O número de comissões CP que podem ser formadas é superior a 500.",
+    "gabarito": "E",
+    "mecanica": "calculo",
+    "explicacao": {
+      "porque": "Como as escolhas em A, B e R são independentes, o total de comissões é o produto das combinações possíveis em cada partido: C(4,2) para A, C(5,2) para B e C(8,1) para R.",
+      "fundamento": "C(4,2)=6, C(5,2)=10, C(8,1)=8; pelo princípio multiplicativo, 6×10×8=480, que é menor que 500.",
+      "pegadinha": "480 está próximo de 500, o que tenta levar a um arredondamento apressado para “mais de 500”; o cálculo exato mostra que fica abaixo.",
+      "dica": "Em escolhas de grupos independentes dentro de partidos diferentes, multiplique as combinações — nunca some."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "rlm-0105",
+    "tema": "Estatística",
+    "ref": "Cebraspe · Câmara dos Deputados · Policial Legislativo · 2026",
+    "enunciado": "Uma comissão da Câmara dos Deputados está analisando a distribuição de salários de determinada categoria funcional no Brasil, com salário médio de R$ 6.000 e desvio padrão de R$ 800. Se o pesquisador tivesse escolhido uma nova amostra de trabalhadores 9 vezes maior que a do primeiro estudo, o erro padrão seria reduzido a um terço, caso fossem considerados os mesmos valores para o desvio padrão e a média do estudo inicial.",
+    "gabarito": "C",
+    "mecanica": "calculo",
+    "explicacao": {
+      "porque": "O erro padrão da média é dado por σ/√n. Multiplicar o tamanho da amostra n por 9 faz o denominador √n ser multiplicado por √9 = 3.",
+      "fundamento": "Erro padrão = σ/√n; se n' = 9n, então √n' = 3√n, logo o novo erro padrão é um terço do original (mantendo σ fixo).",
+      "pegadinha": "A tentação é achar que multiplicar a amostra por 9 divide o erro por 9 — mas o efeito passa pela raiz quadrada, não é linear.",
+      "dica": "No erro padrão, o tamanho da amostra entra sob raiz quadrada: para dividir o erro por k, é preciso multiplicar n por k²."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "rlm-0106",
+    "tema": "Estatística",
+    "ref": "Cebraspe · Câmara dos Deputados · Policial Legislativo · 2026",
+    "enunciado": "Uma comissão da Câmara dos Deputados está analisando a distribuição de salários de determinada categoria funcional no Brasil, com salário médio de R$ 6.000 e desvio padrão de R$ 800. Se, no seu relatório, a comissão decidir aprovar um aumento de R$ 750 para todos os funcionários da referida categoria funcional no Brasil, a média dos salários irá aumentar, assim como o desvio padrão e a variância dos salários de todos os trabalhadores dessa categoria.",
+    "gabarito": "E",
+    "mecanica": "conceito",
+    "explicacao": {
+      "porque": "Somar uma mesma constante a todos os valores de um conjunto desloca a média nessa mesma quantidade, mas não altera a dispersão dos dados em torno dela, pois as diferenças entre cada valor e a nova média continuam idênticas às diferenças anteriores.",
+      "fundamento": "Para uma transformação Y = X + k, tem-se média(Y) = média(X) + k, porém variância(Y) = variância(X) e desvio padrão(Y) = desvio padrão(X).",
+      "pegadinha": "O item generaliza corretamente o efeito sobre a média, mas erra ao estender esse mesmo efeito para variância e desvio padrão, que são insensíveis a deslocamentos constantes.",
+      "dica": "Somar constante desloca a média; multiplicar por constante é que afeta desvio padrão e variância."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "rlm-0107",
+    "tema": "Estatística",
+    "ref": "Cebraspe · Câmara dos Deputados · Policial Legislativo · 2026",
+    "enunciado": "No Brasil, o salário médio da categoria é R$ 6.000 com desvio padrão R$ 800; no país P, o salário médio tabelado é US$ 3.500 com desvio padrão US$ 250. Considere que, no Brasil, o salário de um indivíduo com determinado tempo de experiência seja R$ 7.600, enquanto, no país P, o salário de uma pessoa com o mesmo tempo de experiência seja US$ 3.950. Após a padronização, o salário do indivíduo no Brasil é estatisticamente inferior ao da pessoa no país P.",
+    "gabarito": "E",
+    "mecanica": "calculo",
+    "explicacao": {
+      "porque": "Padronizando cada salário pelo escore z = (valor − média)/desvio padrão: no Brasil, z = (7.600 − 6.000)/800 = 2; no país P, z = (3.950 − 3.500)/250 = 1,8.",
+      "fundamento": "Quanto maior o escore z, mais acima da própria média (em unidades de desvio padrão) está o valor, permitindo comparação entre escalas diferentes.",
+      "pegadinha": "Como 2 > 1,8, o salário brasileiro é relativamente superior ao do país P, o contrário do que o item afirma.",
+      "dica": "Para comparar valores de escalas distintas, sempre converta para escore z antes de julgar qual é “maior”."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "rlm-0108",
+    "tema": "Argumentação",
+    "ref": "Cebraspe · PF · Agente, Escrivão e Papiloscopista · 2025",
+    "enunciado": "Considere que um crime foi cometido e três suspeitos desse crime, X, Y e Z, foram intimados e conduzidos a um interrogatório. Nessa ocasião, sobre o crime, X afirmou: “nem Y nem Z são culpados”; Z afirmou: “os culpados foram Y e X”; e Y afirmou: “o culpado foi Z ou X”. Sabendo-se que todos os suspeitos mentiram, é correto concluir que o culpado do crime é X.",
+    "gabarito": "E",
+    "mecanica": "calculo",
+    "explicacao": {
+      "porque": "A fala de Y (“Z ou X é culpado”) é falsa, logo nem Z nem X são culpados. A fala de X (“nem Y nem Z são culpados”) também é falsa, logo pelo menos um entre Y e Z é culpado; como Z já foi descartado, o culpado é Y.",
+      "fundamento": "Negação de uma disjunção (nem P nem Q) exige que ambas sejam falsas; negação de outra disjunção (P ou Q) exige que pelo menos uma seja verdadeira.",
+      "pegadinha": "A fala de Z (“Y e X são culpados”) ser falsa só exclui a culpa simultânea de ambos, mas não impede que Y sozinho seja o culpado — por isso não contradiz a conclusão de que é Y.",
+      "dica": "Em problemas de mentirosos, converta cada frase mentirosa em sua negação lógica (De Morgan) antes de cruzar as informações."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "rlm-0109",
+    "tema": "Condicional",
+    "ref": "Cebraspe · PF · Agente, Escrivão e Papiloscopista · 2025",
+    "enunciado": "Considere que as seguintes proposições sejam verdadeiras. P: “Se Paulo é parente da vítima, então ele é inocente e estava no exterior no dia do crime”. Q: “Se Paulo tem o mesmo sobrenome da vítima ou tem o mesmo tipo sanguíneo, então ele é parente da vítima”. Com base nessas proposições, é correto afirmar que, se Paulo não estava no exterior no dia do crime, então ele não tem o mesmo tipo sanguíneo da vítima.",
+    "gabarito": "C",
+    "mecanica": "calculo",
+    "explicacao": {
+      "porque": "Se Paulo não estava no exterior, o consequente de P (inocente e estava no exterior) é falso, pois é uma conjunção. Pela contraposição de P, isso implica que Paulo não é parente da vítima.",
+      "fundamento": "Pela contraposição de Q, não ser parente implica não ter o mesmo sobrenome e não ter o mesmo tipo sanguíneo (De Morgan sobre a disjunção do antecedente de Q).",
+      "pegadinha": "É preciso encadear duas contraposições em sequência (de P e depois de Q) — parar na primeira não chega à conclusão sobre o tipo sanguíneo.",
+      "dica": "Quando o consequente de uma condicional é uma conjunção, basta uma parte falhar para que ele seja falso e a contraposição se aplique."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "rlm-0110",
+    "tema": "Condicional",
+    "ref": "Cebraspe · PF · Agente, Escrivão e Papiloscopista · 2025",
+    "enunciado": "Suponha que a sentença “Se Aldo ou Bruno é filho de Carlos, então Daniel é pai de Elza e de Fernanda” seja verdadeira. Nesse caso, se Elza não for filha de Daniel, então Carlos não é pai de Aldo nem de Bruno.",
+    "gabarito": "C",
+    "mecanica": "calculo",
+    "explicacao": {
+      "porque": "O consequente da condicional é a conjunção “Daniel é pai de Elza e de Fernanda”. Se Elza não é filha de Daniel, essa conjunção já é falsa, independentemente de Fernanda.",
+      "fundamento": "Pela contraposição, consequente falso implica antecedente falso: “Aldo ou Bruno é filho de Carlos” é falso.",
+      "pegadinha": "Negar uma disjunção falsa exige negar as duas partes simultaneamente (De Morgan), concluindo que nem Aldo nem Bruno é filho de Carlos — não apenas um deles.",
+      "dica": "Consequente composto por “e”: basta uma parte falhar para torná-lo falso e acionar a contraposição."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "rlm-0111",
+    "tema": "Negações",
+    "ref": "Cebraspe · PF · Agente, Escrivão e Papiloscopista · 2025",
+    "enunciado": "Em determinado dia, 1.000 veículos de carga passaram por um posto de fiscalização de fronteira. A negação da sentença “todo condutor abordado na fiscalização era brasileiro ou estrangeiro” é a seguinte sentença: “nenhum condutor abordado na fiscalização era brasileiro ou estrangeiro”.",
+    "gabarito": "E",
+    "mecanica": "conceito",
+    "explicacao": {
+      "porque": "A negação de uma proposição universal (“todo x tem a propriedade P”) é uma proposição existencial (“existe pelo menos um x que não tem a propriedade P”), e não outra proposição universal.",
+      "fundamento": "¬(∀x, P(x)) ≡ ∃x, ¬P(x). A negação correta seria “existe condutor que não era brasileiro nem estrangeiro”.",
+      "pegadinha": "“Nenhum… era brasileiro ou estrangeiro” equivale a “para todo condutor, ele não era brasileiro nem estrangeiro” — uma afirmação universal muito mais forte do que apenas negar o caso original para um único indivíduo.",
+      "dica": "Negação de “todo” é “existe um que não”; negação de “existe” é “nenhum” — nunca troque universal por universal."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "rlm-0112",
+    "tema": "Probabilidade",
+    "ref": "Cebraspe · PF · Agente, Escrivão e Papiloscopista · 2025",
+    "enunciado": "Em determinado dia, 1.000 veículos de carga passaram por um posto de fiscalização de fronteira. Desses, 800 estavam com a documentação regular e 200 apresentavam alguma irregularidade. Se duas placas forem aleatoriamente selecionadas, ao final do dia, entre as 1.000 placas registradas, será superior a 0,3 a probabilidade de uma delas pertencer a um veículo em situação irregular e a outra, a um veículo em situação regular.",
+    "gabarito": "C",
+    "mecanica": "calculo",
+    "explicacao": {
+      "porque": "Há duas ordens possíveis para o sorteio sem reposição: irregular depois regular, ou regular depois irregular. Cada ordem tem probabilidade (200/1.000)×(800/999).",
+      "fundamento": "Probabilidade total = 2 × (200/1.000) × (800/999) = 320.000/999.000 ≈ 0,3203.",
+      "pegadinha": "Esquecer de multiplicar por 2 (contando as duas ordens possíveis) faria o resultado cair para cerca de 0,16, abaixo de 0,3 — erro comum nesse tipo de item.",
+      "dica": "Em sorteios sem reposição com “um de cada tipo”, sempre conte as duas ordens de retirada possíveis."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "rlm-0113",
+    "tema": "Contagem",
+    "ref": "Cebraspe · PF · Agente, Escrivão e Papiloscopista · 2025",
+    "enunciado": "Considere que as placas de todos os veículos sejam constituídas por uma sequência de 4 letras justaposta a uma sequência de 3 dígitos numéricos entre 0 e 9, admitindo-se repetições, e que a soma dos dígitos numéricos da placa de cada um dos 1.000 veículos fiscalizados seja sempre superior ou igual a 26. Nessa situação, pelo menos 250 placas têm os mesmos dígitos numéricos, nas mesmas posições.",
+    "gabarito": "C",
+    "mecanica": "calculo",
+    "explicacao": {
+      "porque": "As únicas trincas de dígitos (0 a 9) cuja soma é maior ou igual a 26 são 999 (soma 27) e as três permutações de 899 (soma 26): 899, 989 e 998 — totalizando apenas 4 combinações possíveis de dígitos.",
+      "fundamento": "Distribuindo 1.000 veículos entre essas 4 combinações possíveis de dígitos, pelo princípio da casa dos pombos, pelo menos uma delas é usada por no mínimo ⌈1.000/4⌉ = 250 veículos.",
+      "pegadinha": "As letras da placa não entram nessa contagem: o item fala apenas da parte numérica, então elas são irrelevantes para a conclusão sobre repetição de dígitos.",
+      "dica": "Quando poucas combinações têm de acomodar muitos elementos, divida o total pelo número de combinações e arredonde para cima: esse é o mínimo garantido por pigeonhole."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "rlm-0114",
+    "tema": "Conjuntos",
+    "ref": "Cebraspe · PF · Agente, Escrivão e Papiloscopista · 2025",
+    "enunciado": "Considere que, entre os 200 veículos em situação irregular, 120 apresentavam problemas na documentação do veículo, 85 na documentação do condutor e 40 na documentação da carga transportada, sendo que os veículos com problema na documentação da carga não apresentavam problema na documentação do veículo nem na do condutor. Nessa situação, é inferior a 40 a quantidade de veículos que apresentavam, simultaneamente, irregularidades na documentação do veículo e do seu condutor.",
+    "gabarito": "E",
+    "mecanica": "calculo",
+    "explicacao": {
+      "porque": "Como os 40 veículos com problema na carga formam um grupo totalmente separado dos outros dois, restam 200 − 40 = 160 veículos distribuídos apenas entre os conjuntos “problema no veículo” e “problema no condutor”.",
+      "fundamento": "Pela inclusão-exclusão, |V∪C| = |V| + |C| − |V∩C|, logo 160 = 120 + 85 − |V∩C|, o que dá |V∩C| = 45.",
+      "pegadinha": "45 está próximo de 40 e pode levar a um arredondamento precipitado; o cálculo exato mostra que a interseção é maior, não menor, que 40.",
+      "dica": "Sempre que um subconjunto for disjunto dos demais, subtraia-o do total antes de aplicar inclusão-exclusão nos conjuntos restantes."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "rlm-0115",
+    "tema": "Equivalências",
+    "ref": "Cebraspe · PF · Agente Administrativo · 2025",
+    "enunciado": "P: “Não quero debate, mas não tenho receio de debater.” Com base na proposição P, a proposição P é equivalente à negação de “Se não quero debate, então tenho receio de debater.”.",
+    "gabarito": "C",
+    "mecanica": "conceito",
+    "explicacao": {
+      "porque": "Chamando A de “não quero debate” e B de “tenho receio de debater”, a proposição P tem a forma A ∧ ¬B, pois o “mas” funciona logicamente como uma conjunção.",
+      "fundamento": "A negação de “se A, então B” é exatamente A ∧ ¬B (negação da condicional), que é idêntica à forma de P.",
+      "pegadinha": "O conectivo “mas” pode parecer introduzir um contraste de sentido, mas em lógica proposicional seu valor-verdade funciona igual ao de “e”.",
+      "dica": "“P, mas Q” tem a mesma tabela-verdade de “P e Q”; trate “mas” como conjunção ao simbolizar."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "rlm-0116",
+    "tema": "Tabela-verdade",
+    "ref": "Cebraspe · PF · Agente Administrativo · 2025",
+    "enunciado": "P: “Não quero debate, mas não tenho receio de debater.” A tabela-verdade associada à proposição P tem mais de 5 linhas.",
+    "gabarito": "E",
+    "mecanica": "calculo",
+    "explicacao": {
+      "porque": "P é formada por apenas duas proposições simples independentes: “querer debate” e “ter receio de debater”. As negações aplicadas a cada uma e a conjunção entre elas não criam novas proposições simples.",
+      "fundamento": "Uma tabela-verdade completa com n proposições simples tem 2ⁿ linhas; aqui, n = 2, logo são 2² = 4 linhas.",
+      "pegadinha": "É fácil contar as palavras “não” e achar que cada negação gera uma linha extra; na verdade, a negação de uma proposição simples continua contando como a mesma proposição simples.",
+      "dica": "Para contar linhas de uma tabela-verdade, identifique apenas as proposições simples distintas (ignorando negações) e eleve 2 a essa quantidade."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "rlm-0117",
+    "tema": "Conjunção",
+    "ref": "Cebraspe · PF · Agente Administrativo · 2025",
+    "enunciado": "P: “Não quero debate, mas não tenho receio de debater.” “Não quero debate” é condição suficiente para a veracidade da proposição P.",
+    "gabarito": "E",
+    "mecanica": "conceito",
+    "explicacao": {
+      "porque": "P é uma conjunção de duas condições: “não quero debate” e “não tenho receio de debater”. Uma conjunção só é verdadeira quando ambas as partes são verdadeiras.",
+      "fundamento": "Se apenas “não quero debate” for verdadeira, mas a pessoa tiver receio de debater, a segunda parte de P será falsa e, portanto, P como um todo será falsa.",
+      "pegadinha": "O item tenta fazer parecer que apenas uma das partes da conjunção já garantiria o todo — isso só valeria se o conectivo fosse “ou”, não “e”.",
+      "dica": "Em uma conjunção A ∧ B, nenhuma das partes isoladamente é suficiente: é preciso que as duas sejam verdadeiras."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "rlm-0118",
+    "tema": "Probabilidade",
+    "ref": "Cebraspe · PF · Agente Administrativo · 2025",
+    "enunciado": "Em uma entrevista com 60 pessoas, 17 informaram que gostam de dirigir e 53 informaram que sentem nervosismo ao dirigir. Se uma das pessoas entrevistadas for escolhida aleatoriamente, a probabilidade de ela ter informado que gosta de dirigir é superior a 1/4.",
+    "gabarito": "C",
+    "mecanica": "calculo",
+    "explicacao": {
+      "porque": "A probabilidade pedida é 17/60, já que 17 das 60 pessoas declararam gostar de dirigir.",
+      "fundamento": "Para comparar frações sem arredondar, escreva 1/4 com denominador 60: 1/4 = 15/60.",
+      "pegadinha": "O dado sobre nervosismo ao dirigir é irrelevante para esta pergunta específica, servindo apenas para distrair, já que ela só pede a proporção de quem gosta de dirigir.",
+      "dica": "Para comparar uma fração com 1/4, converta ambas ao mesmo denominador em vez de usar aproximações decimais."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "rlm-0119",
+    "tema": "Conjuntos",
+    "ref": "Cebraspe · PF · Agente Administrativo · 2025",
+    "enunciado": "Em uma entrevista com 60 pessoas, 17 informaram que gostam de dirigir e 53 informaram que sentem nervosismo ao dirigir. Conclui-se das informações apresentadas que não há, entre as pessoas entrevistadas, quem tenha informado que não gosta de dirigir e que não sente nervosismo ao dirigir.",
+    "gabarito": "E",
+    "mecanica": "calculo",
+    "explicacao": {
+      "porque": "Os totais isolados de cada grupo não determinam exatamente o tamanho da interseção entre eles: ela pode variar entre 10 (mínimo, pela inclusão-exclusão) e 17 (máximo, já que não pode exceder o menor dos dois grupos).",
+      "fundamento": "O número de pessoas fora dos dois grupos é 60 − |A∪B| = 60 − (17 + 53 − |A∩B|) = |A∩B| − 10, que varia de 0 a 7 conforme a interseção varia de 10 a 17.",
+      "pegadinha": "Como esse número pode ser maior que zero (até 7 pessoas), não é possível concluir com certeza que ninguém está fora dos dois grupos — o item afirma uma certeza que os dados não garantem.",
+      "dica": "Quando a interseção de dois conjuntos não é dada diretamente, ela varia dentro de um intervalo: nunca afirme uma conclusão que dependa de um valor específico dentro desse intervalo."
+    },
+    "lote": 900,
+    "origem": "banca"
+  },
+  {
+    "id": "rlm-0120",
+    "tema": "Conjuntos",
+    "ref": "Cebraspe · PF · Agente Administrativo · 2025",
+    "enunciado": "Em uma entrevista com 60 pessoas, 17 informaram que gostam de dirigir e 53 informaram que sentem nervosismo ao dirigir. Pelo menos 10 entre as pessoas entrevistadas informaram tanto gostar de dirigir quanto sentir nervosismo ao dirigir.",
+    "gabarito": "C",
+    "mecanica": "calculo",
+    "explicacao": {
+      "porque": "A soma dos dois grupos é 17 + 53 = 70, mas há apenas 60 pessoas no total, logo os grupos obrigatoriamente se sobrepõem.",
+      "fundamento": "Pela inclusão-exclusão, |A∩B| = |A| + |B| − |A∪B| = 70 − |A∪B|. Como |A∪B| não pode ultrapassar 60 (o total de entrevistados), |A∩B| ≥ 70 − 60 = 10.",
+      "pegadinha": "Se houver entrevistados fora dos dois grupos, a união fica menor que 60, o que torna a interseção ainda maior que 10 — o item pede apenas o mínimo garantido, que já é 10.",
+      "dica": "Quando a soma de dois subconjuntos excede o total do universo, a diferença é o mínimo garantido para a interseção entre eles."
+    },
+    "lote": 900,
+    "origem": "banca"
   }
 ]
