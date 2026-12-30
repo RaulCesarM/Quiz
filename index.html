@@ -588,7 +588,7 @@ function renderRotina() {
   }
   const semanaCab = ['D', 'S', 'T', 'Q', 'Q', 'S', 'S'].map(l => `<span>${l}</span>`).join('');
   const diaSelNoMes = ROT_DIA_SEL.slice(0, 7) === `${ano}-${pad(mes + 1)}`;
-  let painel = '';
+  let painel = '', progresso = '';
   if (diaSelNoMes) {
     const materiaSel = materiaDoDia(ROT_DIA_SEL), st = statusRotinaDia(ROT_DIA_SEL, materiaSel);
     const dataFmt = new Date(ROT_DIA_SEL + 'T00:00:00').toLocaleDateString('pt-BR', { weekday: 'long', day: 'numeric', month: 'long' });
@@ -601,6 +601,25 @@ function renderRotina() {
       ${temas.length ? `<div><span class="nota">Temas mais cobrados dessa matéria:</span><ol class="rot-temas">${temas.map(t => `<li>${esc(t)}</li>`).join('')}</ol></div>` : ''}
       ${ehHoje ? `<button type="button" class="btn azul largo" data-rot-comecar="${esc(materiaSel)}">Começar sessão de hoje na Stamina</button>` : ''}
     </div>`;
+    // Só aparece no layout web (ver .rot-progresso em responsivo.css): dois anéis de progresso, um
+    // com o que já foi respondido na matéria do dia selecionado e outro com o banco de perguntas da
+    // Stamina inteiro. Usa OBJ.temas (populado no boot em modo banco; em modo navegador só depois
+    // que a Stamina é aberta pelo menos uma vez — ver atualizarObj/aquecerObjetivasEmSegundoPlano).
+    const temasMateria = OBJ.temas.filter(t => t.materia === materiaSel);
+    const totalMateria = temasMateria.reduce((s, t) => s + t.total, 0), respMateria = temasMateria.reduce((s, t) => s + t.respondidas, 0);
+    const totalBanco = OBJ.temas.reduce((s, t) => s + t.total, 0), respBanco = OBJ.temas.reduce((s, t) => s + t.respondidas, 0);
+    const pctMateria = totalMateria ? Math.round(respMateria / totalMateria * 100) : 0;
+    const pctBanco = totalBanco ? Math.round(respBanco / totalBanco * 100) : 0;
+    const barra = (pct, classe, numero, total, legenda) => `<div class="rot-barra-wrap">
+      <div class="rot-barra-cab"><span>${legenda}</span><b>${pct}%</b></div>
+      <div class="rot-barra ${classe}"><i style="width:${pct}%"></i></div>
+      <span class="nota">${numero} de ${total}</span>
+    </div>`;
+    progresso = `<div class="card rot-progresso">
+      <b>Perguntas já respondidas</b>
+      ${barra(pctMateria, 'materia', respMateria, totalMateria, esc(curto(materiaSel)))}
+      ${barra(pctBanco, 'banco', respBanco, totalBanco, 'No banco todo')}
+    </div>`;
   }
   el.innerHTML = `<div class="pag">
     <div class="topo"><span class="marca">ROTINA</span><span class="nota">Matéria do dia automática</span></div>
@@ -611,6 +630,7 @@ function renderRotina() {
         <div class="rot-grade">${celulas}</div>
       </div>
       ${painel}
+      ${progresso}
     </div>
   </div>`;
 }

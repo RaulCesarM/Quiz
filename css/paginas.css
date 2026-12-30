@@ -410,3 +410,20 @@ body[data-view=prova] .pv-top{background:rgba(17,26,42,.96);border-bottom:1px so
 .rot-editor .btn.largo{align-self:stretch;text-align:center;margin-top:auto}
 .rot-temas{margin:4px 0 0;padding-left:18px;font-size:13px;color:var(--ink2);columns:2;column-gap:20px}
 .rot-temas li{margin-bottom:3px;break-inside:avoid}
+/* Terceira coluna (barras de progresso): só no layout web -- no celular não tem espaço pra ela do
+   lado do calendário/painel do dia, então fica escondida por padrão e só aparece a partir de
+   851px (mesmo ponto de corte do modo "web-density" usado no resto do site). Barra, não anel: o
+   próprio web-density zera todo border-radius (ver `.web-density *{border-radius:0!important}` em
+   responsivo.css), então um anel/donut vira quadrado -- a mesma barra horizontal da "PROJEÇÃO DA
+   PROVA" (.road .trilho-b) já convive bem com isso. */
+.rot-progresso{display:none}
+@media(min-width:851px){
+  .rot-progresso{display:flex;flex-direction:column;justify-content:center;gap:20px;flex:1 1 220px;max-width:260px}
+}
+.rot-progresso>b{font-size:14px}
+.rot-barra-wrap{display:flex;flex-direction:column;gap:6px}
+.rot-barra-cab{display:flex;align-items:baseline;justify-content:space-between;gap:8px;font-size:13px}
+.rot-barra-cab b{font-size:19px}
+.rot-barra{position:relative;height:10px;border-radius:5px;background:var(--rule)}
+.rot-barra i{position:absolute;left:0;top:0;bottom:0;border-radius:5px;background:var(--blue)}
+.rot-barra.banco i{background:var(--green)}
