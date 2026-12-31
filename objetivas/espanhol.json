@@ -7036,28 +7036,6 @@
     "lote": 900
   },
   {
-    "id": "oes-0336",
-    "tema": "Acentuação gráfica - palavras esdrújulas",
-    "enunciado": "Considerando el texto 10A4, son acentuados siguiendo la misma regla de acentuación los vocablos",
-    "alternativas": [
-      "A «pedagógico» (segundo período del último párrafo) y «época» (segundo período del segundo párrafo).",
-      "B «cómo» (primer período del segundo párrafo) y «día» (primer período del primer párrafo).",
-      "C «obligó» (primer período del primer párrafo) y «qué» (tercer período del primer párrafo).",
-      "D «tecnología» (segundo período del último párrafo) y «más» (último período del tercer párrafo).",
-      "E «capacitación» (segundo período del último párrafo) y «específica» (segundo período del último párrafo)."
-    ],
-    "gabarito": "A",
-    "explicacao": {
-      "texto": "'Pedagógico' e 'época' são palavras esdrújulas (proparoxítonas), isto é, têm acento tônico na antepenúltima sílaba, e em espanhol toda esdrújula leva acento gráfico obrigatório. As demais opções misturam regras distintas: acento diacrítico em monossílabos/interrogativos ('cómo', 'qué', 'más'), hiato ('día') ou acentuação de agudas/graves comuns, por isso não seguem a mesma regra entre si.",
-      "exemplos": [
-        "'Rápido' e 'própósito' seguiriam a mesma lógica de 'pedagógico': ambas esdrújulas, ambas acentuadas por essa única razão.",
-        "Já 'más' (advérbio) e 'mas' (conjunção) ilustram o acento diacrítico, um tipo de regra diferente do acento das esdrújulas."
-      ],
-      "dica": "Primeiro classifique a sílaba tônica de cada palavra (aguda, grave/llana ou esdrújula) antes de comparar se elas compartilham a mesma regra de acentuação."
-    },
-    "lote": 900
-  },
-  {
     "id": "oes-0337",
     "tema": "Conectores - relação adversativa",
     "enunciado": "En el texto 10A4, el vocablo «Sin embargo» (tercer período del segundo párrafo) es reemplazable, sin que se produzcan alteraciones semánticas o gramaticales en el texto, por",
@@ -7234,50 +7212,6 @@
     "lote": 900
   },
   {
-    "id": "oes-0345",
-    "tema": "Sintaxe - oração subordinada substantiva",
-    "enunciado": "La oración «que la enseñanza bilingüe es valiosa» (último período del sexto párrafo del texto 10A06) es clasificada como",
-    "alternativas": [
-      "A compuesta coordinada explicativa con nexo.",
-      "B simple, predicativa, activa y enunciativa.",
-      "C compuesta coordinada copulativa.",
-      "D subordinada sustantiva, con función de complemento directo.",
-      "E subordinada adjetiva, con función de sujeto."
-    ],
-    "gabarito": "D",
-    "explicacao": {
-      "texto": "A oração 'que la enseñanza bilingüe es valiosa' completa o sentido do verbo da oração principal (algo como 'as pesquisas demonstraram que...'), funcionando como objeto direto do verbo — por isso é subordinada substantiva com função de complemento direto. Não é coordenada (não há duas orações independentes ligadas por conjunção coordenativa) nem adjetiva (não qualifica um substantivo antecedente).",
-      "exemplos": [
-        "Em 'Creo que vendrás mañana', a oração 'que vendrás mañana' também é subordinada substantiva, completando o verbo 'creo' como complemento direto.",
-        "Já em 'El libro que compré es bueno', 'que compré' é subordinada adjetiva, pois qualifica o substantivo 'libro' — estrutura diferente da questão."
-      ],
-      "dica": "Para identificar uma subordinada substantiva com função de complemento direto, teste se ela pode ser substituída por um pronome como 'lo' ('lo cree', 'lo demostraron'); se funcionar, é complemento direto."
-    },
-    "lote": 900
-  },
-  {
-    "id": "oes-0346",
-    "tema": "Perífrasis verbales - obligación",
-    "enunciado": "En el texto 10A06, se puede sustituir «tendrán que volver» (último período del primer párrafo), sin alterar el sentido del texto, por",
-    "alternativas": [
-      "A estarán volviendo.",
-      "B estarán por volver.",
-      "C acabarán de volver.",
-      "D podrían volver.",
-      "E deberán volver."
-    ],
-    "gabarito": "E",
-    "explicacao": {
-      "texto": "'Tener que' + infinitivo expressa obrigação ou necessidade projetada para o futuro. 'Deberán volver' preserva essa mesma ideia de obrigação futura. As demais opções alteram o sentido: 'estarán volviendo' indica ação em curso, 'estarán por volver' indica iminência, 'acabarán de volver' indica conclusão recente e 'podrían volver' expressa mera possibilidade, não obrigação.",
-      "exemplos": [
-        "'Tengo que estudiar' equivale a 'debo estudiar': ambas expressam obrigação, por isso são intercambiáveis.",
-        "Já 'podría estudiar' muda o sentido para possibilidade, deixando de expressar a mesma obrigação de 'tengo que estudiar'."
-      ],
-      "dica": "Ao substituir perífrases verbais, verifique se a nova construção mantém o mesmo valor modal (obrigação, possibilidade, iminência, conclusão) do original, e não apenas um sentido genérico parecido."
-    },
-    "lote": 900
-  },
-  {
     "id": "oes-0347",
     "tema": "Formación del número y artículos",
     "enunciado": "Acerca de la formación del plural e del singular de las palabras en español, señale la opción correcta, teniendo el texto 10A06 como referencia.",
@@ -7296,28 +7230,6 @@
         "Já 'el agua' (feminino) usa artigo masculino no singular por causa do 'a' tônico inicial, mas faz plural regular: 'las aguas', nunca 'los aguas'."
       ],
       "dica": "Lembre-se da regra do artigo 'el' diante de substantivos femininos iniciados por 'a' tônico: isso não muda o gênero da palavra, só evita a cacofonia, e o plural sempre usa o artigo feminino 'las'."
-    },
-    "lote": 900
-  },
-  {
-    "id": "oes-0348",
-    "tema": "Acentuação gráfica - palavras agudas e esdrújulas",
-    "enunciado": "Cumplen la misma regla de acentuación gráfica las palabras I será y último. II despertó e interés. III catástrofe, según y declaró. IV región y francófona. Señale la opción correcta.",
-    "alternativas": [
-      "A Ningún ítem está correcto.",
-      "B Solamente el ítem I está correcto.",
-      "C Solamente el ítem II está correcto.",
-      "D Solamente el ítem III está correcto.",
-      "E Solamente el ítem IV está correcto."
-    ],
-    "gabarito": "C",
-    "explicacao": {
-      "texto": "'Despertó' e 'interés' são ambas palavras agudas (oxítonas): a primeira termina em vogal e a segunda em 's', e as duas recebem acento gráfico pela mesma regra das agudas terminadas em vogal, 'n' ou 's'. Os demais itens misturam palavras agudas com esdrújulas ou graves, que seguem regras de acentuação diferentes entre si, por isso só o item II está correto.",
-      "exemplos": [
-        "'Cantó' e 'además' são agudas terminadas em vogal e em consoante diferente de 'n'/'s' respectivamente — mas ambas seguem a regra das agudas quando terminam em vogal, 'n' ou 's'.",
-        "Já misturar uma esdrújula como 'cátedra' com uma aguda como 'cantó' no mesmo item tornaria esse item incorreto, pois são regras distintas."
-      ],
-      "dica": "Antes de comparar duas palavras, classifique cada uma pela posição da sílaba tônica (aguda, grave/llana, esdrújula) e pela terminação; só são 'da mesma regra' palavras do mesmo tipo com terminação compatível."
     },
     "lote": 900
   },

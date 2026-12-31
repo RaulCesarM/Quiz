@@ -7028,28 +7028,6 @@
     "lote": 900
   },
   {
-    "id": "ofs-0332",
-    "tema": "Movimento circular e referenciais não inerciais",
-    "enunciado": "Em determinada avenida, o motorista de um veículo coletivo fez uma manobra em curva, e um passageiro teve a sensação de que uma força o estava empurrando para fora da curva. Considerando a situação hipotética precedente, julgue os itens: I A sensação descrita pelo passageiro é causada por uma força centrífuga real que atua sobre ele. II A força que mantém o veículo na trajetória curva é a força centrípeta, cujo vetor aponta para o ponto central da curva. III A sensação descrita pelo passageiro é explicada pelo princípio da inércia, pois o corpo tende a manter sua trajetória retilínea. IV Como o veículo é um referencial não inercial, a sensação descrita pelo passageiro só poderá ser explicada caso seja introduzida uma força fictícia. Estão certos apenas os itens",
-    "alternativas": [
-      "I e II.",
-      "I e IV.",
-      "II e III.",
-      "I, III e IV.",
-      "II, III e IV."
-    ],
-    "gabarito": "E",
-    "explicacao": {
-      "texto": "Do ponto de vista de quem está fora do veículo (referencial inercial), não existe força centrífuga real: o passageiro apenas tende a seguir em linha reta por inércia, enquanto o veículo é empurrado pela força centrípeta real em direção ao centro da curva. Já do ponto de vista de quem está dentro do veículo (referencial não inercial, pois acelera), para explicar a sensação de ser 'jogado para fora' é preciso inventar uma força fictícia, a centrífuga. Por isso o item I é falso (a força centrífuga não é real) e os itens II, III e IV são verdadeiros.",
-      "exemplos": [
-        "Um passageiro em pé num ônibus que faz uma curva sente-se empurrado para o lado de fora; na verdade, seu corpo tende a seguir reto e é o ônibus que muda de direção sob ele.",
-        "Ao girar um balde de água na ponta de uma corda, a tração da corda é a força centrípeta real que mantém o balde em círculo; não existe uma força externa real 'puxando' o balde para fora."
-      ],
-      "dica": "Força centrípeta é sempre real e aponta para o centro; força centrífuga só existe em referenciais não inerciais, como um artifício para 'equilibrar' as equações."
-    },
-    "lote": 900
-  },
-  {
     "id": "ofs-0333",
     "tema": "Primeira lei de Newton",
     "enunciado": "De acordo com a 1.ª lei de Newton, um corpo",
@@ -7068,28 +7046,6 @@
         "Um livro parado sobre a mesa permanece parado justamente porque não há força resultante atuando sobre ele."
       ],
       "dica": "Inércia = resistência à mudança de estado de movimento, não tendência a parar ou a acelerar."
-    },
-    "lote": 900
-  },
-  {
-    "id": "ofs-0334",
-    "tema": "Gravitação e movimento circular",
-    "enunciado": "Os satélites artificiais não caem sobre a Terra porque",
-    "alternativas": [
-      "eles estão fora do alcance da gravidade terrestre.",
-      "a força centrípeta é maior que a força gravitacional.",
-      "a força de empuxo os mantém em órbita.",
-      "eles não sofrem ação da gravidade.",
-      "sua velocidade tangencial cria uma trajetória curva que acompanha a curvatura da Terra."
-    ],
-    "gabarito": "E",
-    "explicacao": {
-      "texto": "A gravidade continua atuando normalmente sobre o satélite, fornecendo a aceleração centrípeta necessária para curvar sua trajetória. A velocidade tangencial do satélite é tal que, enquanto ele 'cai' em direção ao centro da Terra, a superfície terrestre também se curva para baixo na mesma proporção, de modo que o satélite nunca se aproxima do solo: ele está em queda livre contínua em torno do planeta.",
-      "exemplos": [
-        "É como lançar uma pedra cada vez mais forte horizontalmente de um penhasco: em certo ponto, a velocidade é tão alta que a pedra 'cai' na mesma taxa em que a Terra se curva, e ela nunca toca o chão — isso é, essencialmente, uma órbita.",
-        "A Estação Espacial Internacional está sob forte atração gravitacional (quase a mesma de perto da superfície), mas sua alta velocidade tangencial a mantém em órbita, em vez de cair."
-      ],
-      "dica": "Não existe 'ausência de gravidade' no espaço próximo à Terra; o que existe é queda livre orbital, graças à velocidade tangencial adequada."
     },
     "lote": 900
   },
@@ -7116,28 +7072,6 @@
     "lote": 900
   },
   {
-    "id": "ofs-0336",
-    "tema": "Movimento circular: projeção sobre um eixo",
-    "enunciado": "Suponha que uma máquina de costura antiga, acionada por manivela montada na borda de uma roda que se conecta a engrenagens que transmitem um movimento de sobe e desce ao eixo vertical da agulha, tenha sido colocada sobre uma mesa plana e horizontal, iluminada por uma fonte de luz cujos raios incidem verticalmente sobre a mesa. Suponha, ainda, que a roda da máquina gire em movimento circular e uniforme em torno de seu eixo horizontal. Nesse caso, o movimento descrito pela sombra da manivela sobre a superfície horizontal da mesa é do tipo",
-    "alternativas": [
-      "circular e uniformemente variado.",
-      "retilíneo e uniforme.",
-      "harmônico simples.",
-      "circular e uniforme.",
-      "retilíneo e uniformemente variado."
-    ],
-    "gabarito": "C",
-    "explicacao": {
-      "texto": "Quando se projeta um ponto que descreve movimento circular uniforme sobre um diâmetro (ou sobre uma reta no plano da mesa, perpendicular aos raios de luz verticais), a posição projetada varia de forma senoidal com o tempo — isto é, oscila entre dois extremos passando por velocidades e acelerações que também variam de forma senoidal. Essa é exatamente a definição de movimento harmônico simples (MHS), e não um movimento retilíneo uniforme nem circular.",
-      "exemplos": [
-        "É o mesmo efeito de observar, de perfil, um cavalo de um carrossel girando: seu movimento vertical aparente é um vaivém suave, típico de MHS.",
-        "O ponteiro de um relógio analógico, se observado apenas por sua sombra projetada numa parede sob luz frontal, pareceria oscilar para frente e para trás em vez de girar."
-      ],
-      "dica": "Toda projeção de um MCU sobre uma reta do seu plano é um MHS — relação clássica entre movimento circular e movimento oscilatório."
-    },
-    "lote": 900
-  },
-  {
     "id": "ofs-0337",
     "tema": "Movimento periódico: período e frequência",
     "enunciado": "Ainda com base na descrição da máquina de costura cuja manivela projeta uma sombra em movimento harmônico simples, é correto concluir que, se a roda da máquina girar a uma razão de duas revoluções por segundo, o período e a frequência do movimento da sombra serão, respectivamente, iguais a",
@@ -7156,50 +7090,6 @@
         "Um pêndulo que oscila 1 vez a cada 2 segundos tem frequência de 0,5 Hz e período de 2 s — a relação T = 1/f é sempre recíproca."
       ],
       "dica": "Frequência e período são sempre inversos um do outro: T = 1/f e f = 1/T, nunca se somam nem se multiplicam diretamente."
-    },
-    "lote": 900
-  },
-  {
-    "id": "ofs-0338",
-    "tema": "Movimento circular e projeção harmônica (equação do MHS)",
-    "enunciado": "A roda de uma máquina de costura (cuja manivela projeta uma sombra em MHS) tem diâmetro igual a 20 cm e gira a uma razão de cinco revoluções por segundo. Considerando essa situação hipotética e sabendo que a fase inicial é nula, assinale a opção em que é corretamente apresentada a equação que descreve o deslocamento x da sombra da manivela em função do tempo, em unidades do SI.",
-    "alternativas": [
-      "x = 0,10 cos(10πt) m",
-      "x = 0,20 sen(5,0πt) m",
-      "x = 0,10 cos(10πt + 10) m",
-      "x = 0,20 sen(5,0πt + 0,10) m",
-      "x = 0,10 cos(5,0t) m"
-    ],
-    "gabarito": "A",
-    "explicacao": {
-      "texto": "A amplitude do MHS é o raio da roda, metade do diâmetro: A = 0,20/2 = 0,10 m. A frequência angular é ω = 2πf = 2π × 5,0 = 10π rad/s. Com fase inicial nula, a equação padrão do MHS em cosseno é x = A·cos(ωt), o que dá x = 0,10 cos(10πt), em metros, já em unidades do SI.",
-      "exemplos": [
-        "Se o diâmetro fosse 10 cm e a frequência 2 Hz, teríamos A = 0,05 m e ω = 4π rad/s, logo x = 0,05 cos(4πt) m.",
-        "Dobrar a frequência de rotação dobra ω e, portanto, deixa a oscilação da sombra duas vezes mais rápida, sem alterar a amplitude."
-      ],
-      "dica": "Amplitude = raio (metade do diâmetro); ω = 2πf; com fase inicial zero, use x = A·cos(ωt). Sempre converta cm para m antes de montar a equação."
-    },
-    "lote": 900
-  },
-  {
-    "id": "ofs-0339",
-    "tema": "Cinemática do MHS: aceleração máxima",
-    "enunciado": "Considerando-se que π = 3 e que o movimento da agulha de uma máquina de costura seja harmônico simples, com amplitude de 0,3 cm e frequência de 600 vibrações por minuto, é correto afirmar que o módulo da máxima aceleração da agulha será igual a",
-    "alternativas": [
-      "3,24 m/s² quando a agulha estiver na posição central de equilíbrio.",
-      "10,8 m/s² quando a agulha estiver na posição central de equilíbrio.",
-      "3,60 m/s² quando a agulha atingir o máximo afastamento da posição central de equilíbrio.",
-      "3,60 m/s² quando a agulha estiver na posição central de equilíbrio.",
-      "10,8 m/s² quando a agulha atingir o máximo afastamento da posição central de equilíbrio."
-    ],
-    "gabarito": "E",
-    "explicacao": {
-      "texto": "Primeiro converte-se a frequência: 600 vibrações por minuto equivalem a 600/60 = 10 Hz. A amplitude em metros é 0,3 cm = 0,003 m. A frequência angular é ω = 2πf = 2 × 3 × 10 = 60 rad/s (usando π = 3 como pede o enunciado). No MHS, a aceleração máxima vale ω²·A = 60² × 0,003 = 3.600 × 0,003 = 10,8 m/s², e ela ocorre justamente nos extremos do movimento, onde o afastamento em relação ao centro é máximo (não no centro, onde a aceleração é nula).",
-      "exemplos": [
-        "Em um pêndulo simples, a aceleração também é máxima nos pontos de maior afastamento (onde a velocidade é zero) e nula no ponto mais baixo (onde a velocidade é máxima).",
-        "Se a amplitude da agulha fosse dobrada para 0,6 cm, mantendo a mesma frequência, a aceleração máxima também dobraria, pois a = ω²A é diretamente proporcional à amplitude."
-      ],
-      "dica": "No MHS, a aceleração é máxima nos extremos (afastamento máximo) e nula no centro — o oposto da velocidade, que é máxima no centro e nula nos extremos."
     },
     "lote": 900
   },
