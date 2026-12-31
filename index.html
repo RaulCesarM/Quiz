@@ -1279,7 +1279,7 @@ const TAXONOMIA_HIST = [{ id: 'hist-root', nome: 'História da PRF · fichas (Re
     { id: 'hist-026', nome: 'Da fiscalização rodoviária à segurança pública integrada', codigo: 'HPRF-026', imagens: ['imagens/historia/HPRF-026.jpg'] },
   ] },
 ] }];
-function percorrerTaxonomiaPt(nos = TAXONOMIA_PT, caminho = []) {
+function percorrerTaxonomiaPt(nos = TAXONOMIA_PT[0].filhos, caminho = []) {
   return nos.flatMap(n => {
     const atual = [...caminho, n.nome];
     const filhos = n.filhos || [];
@@ -1295,7 +1295,7 @@ function temasDaTaxonomia(materia, id) {
   const no = noTaxPorId(materia, id); if (!no) return [];
   return [...new Set(temasArvoreTaxonomia(no))];
 }
-const NOS_CTB = percorrerTaxonomiaPt(TAXONOMIA_CTB);
+const NOS_CTB = percorrerTaxonomiaPt(TAXONOMIA_CTB[0].filhos);
 /* Mapa materia -> taxonomia. Toda matéria nova com pastas (skills/hierarquia-pastas/<Materia>.md) entra aqui:
    adiciona a const TAXONOMIA_<SIGLA> (lista de nós {id,nome,filhos,temas}) acima e uma linha abaixo. */
 const TAXONOMIAS_POR_MATERIA = {
@@ -1318,7 +1318,7 @@ const TAXONOMIAS_POR_MATERIA = {
   'processo-penal': TAXONOMIA_PP2,
   raciocinio: TAXONOMIA_RLM2,
 };
-const NOS_POR_MATERIA = Object.fromEntries(Object.entries(TAXONOMIAS_POR_MATERIA).map(([k, v]) => [k, k === 'portugues' ? NOS_PT : k === 'transito' ? NOS_CTB : percorrerTaxonomiaPt(v)]));
+const NOS_POR_MATERIA = Object.fromEntries(Object.entries(TAXONOMIAS_POR_MATERIA).map(([k, v]) => [k, k === 'portugues' ? NOS_PT : k === 'transito' ? NOS_CTB : percorrerTaxonomiaPt(v[0].filhos)]));
 const taxonomiaMateria = materia => TAXONOMIAS_POR_MATERIA[materia] || null;
 const nosTaxonomia = materia => NOS_POR_MATERIA[materia] || [];
 const noTaxPorId = (materia, id) => nosTaxonomia(materia).find(n => n.id === id);
@@ -1784,7 +1784,7 @@ function renderStTree() {
         return '<button class="' + (status && status.dominado ? 'mastered ' : '') + (selected ? 'selected' : '') + '" data-st-materia="' + esc(m.slug) + '" data-st-tema="' + esc(t.tema) + '"><span>' + esc(nomeExibicaoTema(m.slug, t.tema)) + '</span><small class="st-count">' + Number(t.total || 0) + '</small>' + (status && status.dominado ? '<span class="check">✓</span>' : '') + '</button>';
       }).join('') + '</div></details>' : '';
       const materiaCompleto = temas.every(temaCompleto);
-      return '<details class="' + (materiaCompleto ? 'completo' : '') + '" data-st-key="materia:' + esc(m.slug) + '"' + (m.slug === ST.materia ? ' open' : '') + '><summary>' + esc(m.curto || curto(m.slug)) + '<small class="st-count">' + temas.reduce((s, t) => s + Number(t.total || 0), 0) + ' questões</small></summary><div class="children">' + taxonomia.map(n => renderNo(n)).join('') + outrosHtml + '</div></details>';
+      return '<details class="' + (materiaCompleto ? 'completo' : '') + '" data-st-key="materia:' + esc(m.slug) + '"' + (m.slug === ST.materia ? ' open' : '') + '><summary>' + esc(m.curto || curto(m.slug)) + '<small class="st-count">' + temas.reduce((s, t) => s + Number(t.total || 0), 0) + ' questões</small></summary><div class="children">' + taxonomia[0].filhos.map(n => renderNo(n)).join('') + outrosHtml + '</div></details>';
     }
     const groups = [...new Set(temas.map(t => grupoTaxonomia(m.slug, t.tema)))];
     const body = groups.map(g => {
